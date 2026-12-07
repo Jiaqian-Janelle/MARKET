@@ -11,6 +11,7 @@
     <a href="#news" data-v="news">Latest</a>
     <a href="#companies" data-v="companies">Companies</a>
     <a href="#investors" data-v="investors">Investors</a>
+    <a href="#talent" data-v="talent">Talent</a>
     <a href="#pro" data-v="pro">Pro</a>
     <a href="#about" data-v="about">Method</a>
   </nav>
@@ -154,7 +155,7 @@
     <span class="count" id="c-count"></span>
   </div>
   <div class="tbl-wrap"><table>
-    <thead><tr><th><button data-k="name">Company ↕</button></th><th><button data-k="layer">Industry ↕</button></th><th>Tier</th><th>HQ</th><th>Latest round / event</th><th>Valuation</th><th>Stage</th><th><button data-k="links">Links ↕</button></th><th>What it does</th></tr></thead>
+    <thead><tr><th><button data-k="name">Company ↕</button></th><th><button data-k="layer">Industry ↕</button></th><th>Tier</th><th>HQ</th><th>Latest round / event</th><th>Valuation</th><th>Stage</th><th><button data-k="links">Links ↕</button></th><th>Website</th><th>Core technology / what it does</th></tr></thead>
     <tbody id="c-rows"></tbody>
   </table></div>
 </section>
@@ -170,6 +171,25 @@
     <thead><tr><th>Investor</th><th>Type</th><th>Deals</th><th>Led</th><th>Layers</th><th>Portfolio in the Atlas</th></tr></thead>
     <tbody id="i-rows"></tbody>
   </table></div>
+</section>
+
+<section class="view" id="v-talent" aria-label="Talent" hidden>
+  <div class="prose"><div class="eyebrow">Talent network · founders, leaders and key technical staff</div>
+  <h2>Who builds these companies, and where they came from</h2>
+  <p class="muted">Each person is linked to the companies they lead, the organisations they worked at before and the schools they attended. Only public professional information from cited sources is recorded.</p></div>
+  <div class="kpis small" id="tl-kpis"></div>
+  <div class="t-grid two">
+    <div class="panel"><div class="p-head"><h2>Talent flow</h2><span class="note">prior employer → segment of the startup they lead</span></div><p class="take" id="tl-flow-t"></p><div class="sankey" id="tl-flow"></div></div>
+    <div class="panel detail" id="tl-card"><p class="muted">Select a person to see their companies, prior employers, schools and the people they are connected to.</p></div>
+  </div>
+  <div class="filters">
+    <input type="search" id="tl-q" placeholder="Search people, companies, employers, schools" aria-label="Search people">
+    <select id="tl-bg" aria-label="Background"></select>
+    <select id="tl-grp" aria-label="Segment"></select>
+    <select id="tl-reg" aria-label="Region"><option value="">All regions</option><option value="us">United States</option><option value="cn">China</option><option value="other">Other</option></select>
+    <span class="count" id="tl-count"></span>
+  </div>
+  <div class="tbl-wrap"><table><thead><tr><th>Person</th><th>Role and company</th><th>Background</th><th>Before</th><th>Education</th></tr></thead><tbody id="tl-rows"></tbody></table></div>
 </section>
 
 <section class="view" id="v-forecasts" aria-label="Forecasts" hidden>

@@ -271,6 +271,23 @@ for c in companies:
     c['std'] = re.sub(r'\s*\(.*?\)', '', IND[c['layer']][0]) if c['name'] in NEW_IND else (c['std'] or IND[c['layer']][0])
 LAYERS = [(k, re.sub(r'\s*\(.*?\)', '', n), (re.search(r'\((.*?)\)', n) or [None, ''])[1], g) for k, (n, g) in IND.items() if any(c['layer'] == k for c in companies)]
 
+# ---- profiles: website, core technology, products, financials (data/source/profiles.json) ----
+_pf = ROOT / 'data' / 'source' / 'profiles.json'
+PROFILES = json.loads(_pf.read_text()) if _pf.exists() else {}
+for c in companies:
+    pr = PROFILES.get(c['id'])
+    if not pr: continue
+    w = re.sub(r'^https?://(www\.)?', '', (pr.get('website') or '').strip()).rstrip('/')
+    if w and (not c.get('website') or c['website'] in ('', '—')): c['website'] = w
+    if pr.get('products'): c['profile'] = dict(c.get('profile') or {}, products=c.get('profile', {}).get('products') or pr['products'])
+    if pr.get('core_tech'): c['core_tech'] = pr['core_tech']
+    fin = {k: v for k, v in (pr.get('financials') or {}).items() if v not in (None, '', '—')}
+    if fin.get('revenue') or fin.get('profit') or fin.get('other'): c['financials'] = dict(fin, verify=pr.get('verify', 'S'))
+    for src in pr.get('sources', []):
+        if list(src) not in c['sources']: c['sources'].append(list(src))
+for c in companies:
+    if c.get('website'): c['website'] = re.sub(r'^https?://(www\.)?', '', c['website']).rstrip('/')
+
 # ---- tiers, regions, founders ----
 TIER = {'public': 'listed', 'pipeline': 'growth', 'big': 'listed', 'late': 'growth', 'seed': 'early', 'early': 'early'}
 CN = re.compile(r'China|Beijing|Shanghai|Shenzhen|Hangzhou|Suzhou|Nanjing|Guangzhou|Hong Kong|Hefei|Wuhan|Chengdu|Xi.an|Dongguan|Ningbo|Changzhou|Tianjin|Changsha|Chongqing|Jinan|Qingdao|Xiamen|Wuxi|Foshan|Zhuhai')
@@ -389,6 +406,45 @@ for i in inv.values():
     i['profile'] = dict(n=n, leads=leads, lead_rate=round(leads / n, 2), tiers=dict(tiers), groups=dict(groups), regions=dict(regs),
                         median_val=vals[len(vals) // 2] if vals else None, labels=lab or ['Generalist'])
 
+# ---- people: founders and key technical staff, linked to companies, prior employers and schools ----
+_kp = ROOT / 'data' / 'source' / 'key_people.json'
+KEYP = json.loads(_kp.read_text()) if _kp.exists() else {}
+people = {}
+def _person(name):
+    pid = 'p-' + slug(re.sub(r'\s*\(.*?\)', '', name))
+    return people.setdefault(pid, dict(id=pid, name=name, roles=[], orgs=[], schools=[], degree=None, background=[], notes=[]))
+import founder_norm as FN
+for c in companies:
+    staff = [dict(f, _kind='founder' if c['tier'] != 'listed' else 'leader') for f in (c.get('founders') or [])] + [dict(FN.normalise(dict(k)), _kind='key') for k in KEYP.get(c['id'], [])]
+    if staff and KEYP.get(c['id']): c['key_people'] = [x for x in staff if x['_kind'] == 'key']
+    for f in staff:
+        if not f.get('name'): continue
+        pr = _person(f['name'])
+        role = f.get('role') or ('Founder' if f['_kind'] == 'founder' else '')
+        if f['_kind'] == 'founder' and c['tier'] != 'listed' and 'founder' not in role.lower(): role = (role + ', founder').strip(', ')
+        pr['roles'].append(dict(c=c['id'], role=role, kind=f['_kind']))
+        for o in f.get('orgs') or []:
+            if o not in pr['orgs']: pr['orgs'].append(o)
+        for sc in f.get('schools') or []:
+            if sc not in pr['schools']: pr['schools'].append(sc)
+        if f.get('degree') and not pr['degree']: pr['degree'] = f['degree']
+        for b in f.get('background') or []:
+            if b not in pr['background']: pr['background'].append(b)
+        if f.get('note'): pr['notes'].append(f['note'])
+for c in companies:
+    for f in c.get('founders') or []:
+        f['pid'] = 'p-' + slug(re.sub(r'\s*\(.*?\)', '', f['name']))
+# talent flow: prior employer -> company group (people whose current company is early or growth stage)
+cmap = {c['id']: c for c in companies}
+flow = collections.Counter()
+for pr in people.values():
+    for r in pr['roles']:
+        c = cmap[r['c']]
+        if c['tier'] not in ('early', 'growth'): continue
+        for o in pr['orgs'][:3]:
+            flow[(o, c['group'])] += 1
+PEOPLE = sorted(people.values(), key=lambda p: p['name'])
+
 # ---- house style: no semicolons in published text ----
 LISTY = {'round', 'investors_raw', 'valuation', 'basis', 'core_what'}
 def _prose(t):
@@ -416,7 +472,7 @@ for q in QS:
 
 out = dict(verify_labels=AD.VERIFY_LABEL, groups=[dict(key=k, name=n) for k, n in GROUPS], meta=dict(title='Physical AI Atlas', as_of=AS_OF, refreshed=max([r['fetched'] for r in EV], default=''), reviewed='2026-12-06', events=len(EV), companies=len(companies), investors=len(inv),
                      corporates=len(corps), edges=len(edges)),
-           layers=lay, feed=feed, candidates=cand_out, questions=QS, stages=STAGES, status=STATUS, companies=companies,
+           layers=lay, feed=feed, candidates=cand_out, questions=QS, people=PEOPLE, talent_flow=[[o, g, n] for (o, g), n in flow.most_common()], stages=STAGES, status=STATUS, companies=companies,
            investors=list(inv.values()), corporates=list(corps.values()), edges=edges,
            sources=[[t.replace(';', ','), u] for t, u in dict.fromkeys(tuple(x) for c in companies for x in c['sources'])])
 (ROOT / 'data').mkdir(exist_ok=True)

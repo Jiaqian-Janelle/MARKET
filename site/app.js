@@ -48,7 +48,7 @@ function boot(data) {
   A.investors.forEach(i => { i.type = 'investor'; byId[i.id] = i; });
   A.corporates.forEach(k => { k.type = 'corporate'; byId[k.id] = k; });
   A.edges.forEach(e => { (adj[e.s] = adj[e.s] || []).push(e); (adj[e.t] = adj[e.t] || []).push(e); });
-  renderHero(); renderNews(); renderTerminal(); renderAnalysis(); renderPredict(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
+  renderHero(); renderNews(); renderTerminal(); renderAnalysis(); renderPredict(); renderTalent(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
   route();  // show the right view first, so the graph is only fitted when it is visible
   initGraph();
   window.addEventListener('hashchange', route);
@@ -56,7 +56,7 @@ function boot(data) {
 }
 
 // ---------- routing ----------
-const VIEWS = ['terminal', 'analysis', 'predict', 'explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
+const VIEWS = ['terminal', 'analysis', 'predict', 'talent', 'explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
 function route() {
   let v = (location.hash || '#terminal').slice(1);
   if (!VIEWS.includes(v)) v = 'terminal';
@@ -65,6 +65,7 @@ function route() {
   if (v === 'explore' && G.svg) G.resize();
   if (v === 'terminal' && G.termRedraw) G.termRedraw();
   if (v === 'analysis' && G.anaRedraw) G.anaRedraw();
+  if (v === 'talent' && G.talRedraw) G.talRedraw();
   Analytics.track('view', { view: v });
 }
 
@@ -108,6 +109,10 @@ function showDetail(id, from) {
       <h3>${esc(n.name)}</h3>
       ${(n.tags || []).length ? `<div class="taglist">${n.tags.map(t => `<span class="tag">${t === 'crypto' ? 'Crypto-native' : 'Crypto-backed'}</span>`).join('')}</div>` : ''}
       <p>${esc(n.desc)}</p>
+      ${n.website ? `<div class="cta"><a class="btn" href="https://${esc(n.website)}" target="_blank" rel="noopener">${esc(n.website)} ↗</a>${n.ticker ? `<a class="btn" href="https://www.tradingview.com/symbols/${esc(n.ticker.tv.replace(':', '-'))}/" target="_blank" rel="noopener">${esc(n.ticker.tv)} ↗</a>` : ''}</div>` : ''}
+      ${n.core_tech ? `<div class="block"><h4>Core technology</h4><p>${esc(n.core_tech)}</p></div>` : ''}
+      ${(n.profile || {}).products ? `<div class="block"><h4>Main products</h4><p>${esc(n.profile.products)}</p></div>` : ''}
+      ${n.financials ? `<div class="block"><h4>Financials${n.financials.period ? ' · ' + esc(n.financials.period) : ''}</h4><dl class="kv">${[['Revenue', n.financials.revenue], ['Growth', n.financials.growth], ['Profit', n.financials.profit], ['Also', n.financials.other]].filter(x => x[1]).map(([k, v]) => `<dt>${k}</dt><dd class="mono">${esc(v)}</dd>`).join('')}</dl><p class="note">As reported in the linked sources${n.tier === 'listed' ? ' (company filings or results releases)' : ''}.</p></div>` : ''}
       <dl class="kv">
         <dt>HQ</dt><dd>${esc(n.hq)}</dd>
         <dt>Stage</dt><dd>${esc(n.stage_label)}${n.status_label && n.status_label !== n.stage_label ? ` · <span class="muted">${esc(n.status_label)}</span>` : ''}</dd>
@@ -119,11 +124,11 @@ function showDetail(id, from) {
       </dl>`;
     if (n.ticker) h += `<div class="block"><h4>Share price${n.ticker.parent ? ' · ' + esc(n.ticker.parent) : ''}</h4>${LIVE ? '<div class="tvq" data-tv="' + esc(n.ticker.tv) + '"></div>' : ''}<div class="note"><span class="mono">${esc(n.ticker.tv)}</span> · <a href="https://www.tradingview.com/symbols/${esc(n.ticker.tv.replace(':', '-'))}/" target="_blank" rel="noopener">Open chart ↗</a></div></div>`;
     if ((n.news || []).length) h += `<div class="block"><h4>Recent coverage (${n.news.length})</h4><div class="feed mini">${n.news.map(r => feedItem(r, id)).join('')}</div><p class="note">Collected automatically and not individually reviewed.</p></div>`;
-    if ((n.founders || []).length) h += `<div class="block"><h4>${n.tier === 'listed' ? 'Leadership' : 'Founders'}${n.founded ? ' · founded ' + esc(n.founded) : ''}</h4>${n.founders.map(f => `<div class="fd"><b>${esc(f.name)}</b>${f.role ? ` <span class="note">${esc(f.role)}</span>` : ''}<div class="taglist">${(f.background || []).map(b => `<span class="tag">${esc(BG_NAME[b] || b)}</span>`).join('')}</div>${(f.prior || []).length ? `<div class="note">Before: ${esc(f.prior.join(', '))}</div>` : ''}${(f.education || []).length ? `<div class="note">${esc(f.education.join(', '))}</div>` : ''}${f.note ? `<div class="note">${esc(f.note)}</div>` : ''}</div>`).join('')}</div>`;
+    if ((n.founders || []).length) h += `<div class="block"><h4>${n.tier === 'listed' ? 'Leadership' : 'Founders'}${n.founded ? ' · founded ' + esc(n.founded) : ''}</h4>${n.founders.map(f => `<div class="fd"><b><a href="#talent" data-person="${esc(f.pid || '')}" class="plink">${esc(f.name)}</a></b>${f.role ? ` <span class="note">${esc(f.role)}</span>` : ''}<div class="taglist">${(f.background || []).map(b => `<span class="tag">${esc(BG_NAME[b] || b)}</span>`).join('')}</div>${(f.prior || []).length ? `<div class="note">Before: ${esc(f.prior.join(', '))}</div>` : ''}${(f.education || []).length ? `<div class="note">${esc(f.education.join(', '))}</div>` : ''}${f.note ? `<div class="note">${esc(f.note)}</div>` : ''}</div>`).join('')}</div>`;
     if (funders.length) h += `<div class="block"><h4>Funded by (${funders.length})</h4><div class="taglist">${funders.sort((a, b) => (b.e.type === 'lead') - (a.e.type === 'lead')).map(x => chip(x.other, x.e.type === 'lead' ? 'lead' : '')).join('')}</div><p class="note">Highlighted = led a round.</p></div>`;
     if (corp.length) h += `<div class="block"><h4>Corporate links</h4>${corp.map(x => `<div>${esc(x.out ? (x.e.type === 'acquired' ? 'Acquired' : x.e.type === 'spinout' ? 'Spun out' : x.e.type === 'parent' ? 'Owns' : x.e.type === 'partner' ? 'Partner of' : 'Holds a stake in') : EDGE_LABEL[x.e.type])} ${chip(x.other)} <span class="note">${esc(x.e.note || '')}</span></div>`).join('')}</div>`;
     if (invested.length) h += `<div class="block"><h4>Invests in (${invested.length})</h4><div class="taglist">${invested.map(x => chip(x.other, x.e.type === 'lead' ? 'lead' : '')).join('')}</div></div>`;
-    const deep = [['Products', p.products], ['Business model', p.model], ['Traction', p.traction], ['Market position', p.share], ['Pricing', p.price], ['Moat', p.moat], ['Weak points', p.weak], ['Hard problems', p.tech]].filter(x => x[1]);
+    const deep = [['Business model', p.model], ['Traction', p.traction], ['Market position', p.share], ['Pricing', p.price], ['Moat', p.moat], ['Weak points', p.weak], ['Hard problems', p.tech]].filter(x => x[1]);
     if (deep.length) h += `<div class="block"><h4>Profile</h4><dl class="kv">${deep.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div>`;
     if (n.sources && n.sources.length) h += `<div class="block"><h4>Sources</h4><ol class="srcs">${n.sources.map(s => `<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('')}</ol></div>`;
     h += `<div class="pro"><div><b>Pro deep dive · coming</b></div><div class="note" style="color:inherit">Verified cap table and round history, customer and revenue evidence, technical teardown, and alerts when anything changes.</div><div class="cta"><button class="btn" data-want="${esc(id)}">I want this deep dive</button></div></div>`;
@@ -161,6 +166,7 @@ function showDetail(id, from) {
   Analytics.track(n.type === 'company' ? 'view_company' : n.type === 'investor' ? 'view_investor' : 'view_corporate', { id, layer: n.layer || '' });
 }
 document.addEventListener('click', e => {
+  if (e.target.closest('a.ext')) return;
   const o = e.target.closest('[data-open]');
   if (o) { const id = o.dataset.open; if (location.hash !== '#explore') { location.hash = '#explore'; } setTimeout(() => { G.focus(id); showDetail(id, 'graph'); }, 30); return; }
   const f = e.target.closest('[data-focus]');
@@ -422,7 +428,7 @@ function renderTerminal() {
   box.addEventListener('mousemove', e => {
     const b = e.target.closest('.tm-c'); if (!b) return tip(e, null);
     const c = byId[b.dataset.id], lead = (adj[c.id] || []).filter(x => x.type === 'lead' && x.t === c.id).map(x => byId[x.s] && byId[x.s].name).filter(Boolean);
-    tip(e, `<b>${esc(c.name)}</b><div class="note">${esc(layerName[c.layer])} · ${esc(c.hq)}</div><dl><dt>Valuation</dt><dd>${esc(c.valuation || '—')}</dd><dt>Latest</dt><dd>${esc(c.round)}</dd>${lead.length ? `<dt>Lead</dt><dd>${esc(lead.slice(0, 3).join(', '))}</dd>` : ''}<dt>Signals</dt><dd>${c.activity.n30} in 30d · ${c.activity.n90} in 90d</dd></dl><div class="note">Click to open in the network</div>`);
+    tip(e, `<b>${esc(c.name)}</b><div class="note">${esc(layerName[c.layer])} · ${esc(c.hq)}</div><dl><dt>Valuation</dt><dd>${esc(c.valuation || '—')}</dd><dt>Latest</dt><dd>${esc(c.round)}</dd>${lead.length ? `<dt>Lead</dt><dd>${esc(lead.slice(0, 3).join(', '))}</dd>` : ''}${c.financials && c.financials.revenue ? `<dt>Revenue</dt><dd>${esc(c.financials.revenue)}${c.financials.period ? ' · ' + esc(c.financials.period) : ''}</dd>` : ''}<dt>Signals</dt><dd>${c.activity.n30} in 30d · ${c.activity.n90} in 90d</dd></dl><div class="note">Click to open in the network</div>`);
   });
   box.addEventListener('mouseleave', e => tip(e, null));
   document.querySelectorAll('[data-tier]').forEach(b => b.addEventListener('click', () => { tierF = b.dataset.tier; document.querySelectorAll('[data-tier]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawMap(); Analytics.track('terminal_tier', { tier: tierF }); }));
@@ -623,6 +629,68 @@ function renderPredict() {
   draw();
 }
 
+// ---------- talent ----------
+function renderTalent() {
+  const P = A.people || [], byP = {}; P.forEach(p => byP[p.id] = p);
+  const cos = p => p.roles.map(r => byId[r.c]).filter(Boolean);
+  const reg = p => (cos(p)[0] || {}).region, grp = p => (cos(p)[0] || {}).group;
+  const bgAll = [...new Set(P.flatMap(p => p.background))];
+  $('#tl-bg').innerHTML = '<option value="">All backgrounds</option>' + bgAll.map(b => `<option value="${esc(b)}">${esc(BG_NAME[b] || b)}</option>`).join('');
+  $('#tl-grp').innerHTML = '<option value="">All segments</option>' + A.groups.map(g => `<option value="${g.key}">${esc(g.name)}</option>`).join('');
+  const st = P.filter(p => p.roles.some(r => r.kind === 'founder'));
+  $('#tl-kpis').innerHTML = [[P.length, 'people'], [st.length, 'startup founders'], [P.filter(p => p.orgs.length).length, 'with prior employers'], [P.filter(p => p.degree === 'PhD').length, 'with a PhD (where known)'], [P.filter(p => p.background.includes('repeat_founder')).length, 'repeat founders'], [new Set(P.flatMap(p => p.orgs)).size, 'source organisations']]
+    .map(([v, k]) => `<div class="kpi"><div class="v mono">${v}</div><div class="k">${esc(k)}</div></div>`).join('');
+  // flow
+  function drawFlow() {
+    const el = $('#tl-flow'); if (!d3.sankey) return;
+    const tops = {}; (A.talent_flow || []).forEach(([o, , n]) => tops[o] = (tops[o] || 0) + n);
+    const keep = Object.entries(tops).sort((a, b) => b[1] - a[1]).slice(0, 14).map(x => x[0]);
+    const rows = (A.talent_flow || []).filter(([o]) => keep.includes(o));
+    if (!rows.length) { el.innerHTML = '<p class="note">No flows yet.</p>'; return; }
+    $('#tl-flow-t').textContent = `The largest sources of startup founders are ${keep.slice(0, 4).join(', ')}.`;
+    const W = Math.max(320, el.clientWidth), H = Math.max(300, keep.length * 24);
+    const nodes = [], idx = {}; const node = (k, label, col) => { if (!(k in idx)) { idx[k] = nodes.length; nodes.push({ k, label, col }); } return idx[k]; };
+    rows.forEach(([o, g]) => { node('O:' + o, o, 'var(--muted)'); node('G:' + g, GROUP_NAME[g], `var(--g-${g})`); });
+    const graph = d3.sankey().nodeWidth(10).nodePadding(8).extent([[1, 6], [W - 1, H - 6]])({ nodes: nodes.map(n => ({ ...n })), links: rows.map(([o, g, n]) => ({ source: idx['O:' + o], target: idx['G:' + g], value: n })) });
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Talent flow from prior employers to startup segments');
+    svg.append('g').selectAll('path').data(graph.links).join('path').attr('d', d3.sankeyLinkHorizontal()).attr('fill', 'none').attr('stroke', d => d.target.col).attr('stroke-opacity', .35).attr('stroke-width', d => Math.max(1, d.width))
+      .on('mousemove', (e, d) => tip(e, `<b>${esc(d.source.label)} → ${esc(d.target.label)}</b><div class="note">${d.value} founder link${d.value > 1 ? 's' : ''}</div>`)).on('mouseleave', e => tip(e, null))
+      .on('click', (e, d) => { $('#tl-q').value = d.source.label; draw(); });
+    const nd = svg.append('g').selectAll('g').data(graph.nodes).join('g');
+    nd.append('rect').attr('x', d => d.x0).attr('y', d => d.y0).attr('width', d => d.x1 - d.x0).attr('height', d => Math.max(1, d.y1 - d.y0)).attr('rx', 2).attr('fill', d => d.col);
+    nd.append('text').attr('x', d => d.x0 < W / 2 ? d.x1 + 6 : d.x0 - 6).attr('y', d => (d.y0 + d.y1) / 2).attr('dy', '.35em').attr('text-anchor', d => d.x0 < W / 2 ? 'start' : 'end').attr('class', 'sk-l').text(d => `${d.label} · ${d.value}`);
+    el.innerHTML = ''; el.appendChild(svg.node());
+  }
+  G.talRedraw = drawFlow;
+  // table
+  function rowsHtml(list) {
+    return list.map(p => `<tr data-person="${esc(p.id)}"><td><b>${esc(p.name)}</b></td><td>${p.roles.map(r => `${esc(r.role || '')} · ${byId[r.c] ? `<button class="linkish" data-open="${esc(r.c)}">${esc(short(byId[r.c].name))}</button>` : ''}`).join('<br>')}</td><td>${p.background.map(b => `<span class="tag">${esc(BG_NAME[b] || b)}</span>`).join(' ')}</td><td>${esc(p.orgs.slice(0, 3).join(', ') || '—')}</td><td>${esc([p.degree, p.schools.join(', ')].filter(Boolean).join(' · ') || '—')}</td></tr>`).join('');
+  }
+  function draw() {
+    const q = $('#tl-q').value.trim().toLowerCase(), b = $('#tl-bg').value, g = $('#tl-grp').value, r = $('#tl-reg').value;
+    const list = P.filter(p => (!b || p.background.includes(b)) && (!g || grp(p) === g) && (!r || reg(p) === r) && (!q || [p.name, ...p.orgs, ...p.schools, ...cos(p).map(c => c.name), ...p.notes].join(' ').toLowerCase().includes(q)));
+    $('#tl-count').textContent = list.length + ' people';
+    $('#tl-rows').innerHTML = rowsHtml(list.slice(0, 400));
+  }
+  ['#tl-q', '#tl-bg', '#tl-grp', '#tl-reg'].forEach(x => $(x).addEventListener('input', draw));
+  // person card
+  function card(pid) {
+    const p = byP[pid]; if (!p) return;
+    const mine = new Set(p.roles.map(r => r.c));
+    const peers = P.filter(x => x.id !== pid && (x.roles.some(r => mine.has(r.c)) || x.orgs.some(o => p.orgs.includes(o)) || x.schools.some(sc => p.schools.includes(sc))));
+    const why = x => [x.roles.some(r => mine.has(r.c)) ? 'same company' : '', x.orgs.filter(o => p.orgs.includes(o)).join(', '), x.schools.filter(sc => p.schools.includes(sc)).join(', ')].filter(Boolean).join(' · ');
+    $('#tl-card').innerHTML = `<div class="eyebrow">${esc(p.background.map(b => BG_NAME[b] || b).join(' · '))}</div><h3>${esc(p.name)}</h3>
+      <dl class="kv"><dt>Now</dt><dd>${p.roles.map(r => `${esc(r.role || '')} · ${byId[r.c] ? chip(byId[r.c]) : ''}`).join('<br>')}</dd>
+      ${p.orgs.length ? `<dt>Before</dt><dd>${esc(p.orgs.join(', '))}</dd>` : ''}
+      ${p.schools.length || p.degree ? `<dt>Education</dt><dd>${esc([p.degree, p.schools.join(', ')].filter(Boolean).join(' · '))}</dd>` : ''}</dl>
+      ${p.notes.length ? `<p class="note">${esc(p.notes.join(' '))}</p>` : ''}
+      ${peers.length ? `<div class="block"><h4>Connected people (${peers.length})</h4>${peers.slice(0, 14).map(x => `<div><button class="linkish" data-person="${esc(x.id)}">${esc(x.name)}</button> <span class="note">${esc(why(x))}</span></div>`).join('')}</div>` : ''}`;
+    Analytics.track('view_person', { id: pid });
+  }
+  document.addEventListener('click', e => { const t = e.target.closest('[data-person]'); if (!t || e.target.closest('[data-open]')) return; card(t.dataset.person); if (innerWidth < 1000) $('#tl-card').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  draw(); drawFlow();
+}
+
 function renderMarket() {
   const order = A.layers.map(l => l.key);
   const L = Object.fromEntries(A.layers.map(l => [l.key, l]));
@@ -653,7 +721,7 @@ function renderCompanies() {
     const deg = id => (adj[id] || []).length;
     r.sort(sortKey === 'links' ? (a, b) => deg(b.id) - deg(a.id) : sortKey === 'layer' ? (a, b) => a.layer.localeCompare(b.layer) : (a, b) => a.name.localeCompare(b.name));
     $('#c-count').textContent = r.length + ' of ' + A.companies.length;
-    $('#c-rows').innerHTML = r.map(c => `<tr data-open="${esc(c.id)}"><td class="cname">${esc(c.name)}</td><td>${esc(layerName[c.layer] || c.layer)}</td><td>${esc(TIER_NAME[c.tier] || '')}</td><td>${esc(c.hq)}</td><td>${esc(c.round)}</td><td class="n">${esc(c.valuation || '—')}</td><td>${esc(c.stage_label)}</td><td class="n">${deg(c.id)}</td><td class="desc">${esc(c.desc)}</td></tr>`).join('');
+    $('#c-rows').innerHTML = r.map(c => `<tr data-open="${esc(c.id)}"><td class="cname">${esc(c.name)}</td><td>${esc(layerName[c.layer] || c.layer)}</td><td>${esc(TIER_NAME[c.tier] || '')}</td><td>${esc(c.hq)}</td><td>${esc(c.round)}</td><td class="n">${esc(c.valuation || '—')}</td><td>${esc(c.stage_label)}</td><td class="n">${deg(c.id)}</td><td>${c.website ? `<a href="https://${esc(c.website)}" target="_blank" rel="noopener" class="ext">${esc(c.website)} ↗</a>` : '—'}</td><td class="desc">${esc(c.core_tech || c.desc)}</td></tr>`).join('');
   }
   ['#c-q', '#c-layer', '#c-stage', '#c-region', '#c-tier'].forEach(s => $(s).addEventListener('input', rows));
   document.querySelectorAll('#v-companies th button').forEach(b => b.addEventListener('click', () => { sortKey = b.dataset.k; rows(); }));
