@@ -243,9 +243,30 @@ for k, n, d, g in LAYERS:
     lay.append(dict(key=k, name=n, desc=d, group=g, count=len(cs), us=sum(c['us'] for c in cs), stages=st,
                     top_investors=invc.most_common(6)))
 
-out = dict(verify_labels=AD.VERIFY_LABEL, groups=[dict(key=k, name=n) for k, n in GROUPS], meta=dict(title='Physical AI Atlas', as_of='2026-12-06', companies=len(companies), investors=len(inv),
+# ---- daily collection: recent coverage, listings, run date ----
+TICK = {k: v for k, v in json.loads((ROOT / 'data' / 'source' / 'tickers.json').read_text()).items() if not k.startswith('_')}
+EV = []
+for f in sorted((ROOT / 'data' / 'events').glob('*.jsonl')) if (ROOT / 'data' / 'events').exists() else []:
+    EV += [json.loads(l) for l in f.read_text().splitlines() if l.strip()]
+EV.sort(key=lambda r: (r.get('published') or r['fetched'], r['id']), reverse=True)
+cids = {c['id'] for c in companies}
+slim = lambda r: dict(t=r['title'], u=r['url'], s=r['source'], d=(r.get('published') or r['fetched'])[:10], k=r['kind'],
+                      c=[x for x in r.get('companies', []) if x in cids])
+per = collections.defaultdict(list)
+for r in EV:
+    for x in r.get('companies', []):
+        if x in cids and len(per[x]) < 8: per[x].append(slim(r))
+for c in companies:
+    c['news'] = per.get(c['id'], [])
+    t = TICK.get(c['id'])
+    if t and t.get('tv'): c['ticker'] = dict(tv=t['tv'], parent=t.get('parent', ''), checked=t.get('checked', False))
+feed = [slim(r) for r in EV if any(x in cids for x in r.get('companies', []))][:150]
+STATE = json.loads((ROOT / 'data' / 'collect_state.json').read_text()) if (ROOT / 'data' / 'collect_state.json').exists() else {}
+AS_OF = STATE.get('last_run', '2026-12-06')
+
+out = dict(verify_labels=AD.VERIFY_LABEL, groups=[dict(key=k, name=n) for k, n in GROUPS], meta=dict(title='Physical AI Atlas', as_of=AS_OF, reviewed='2026-12-06', events=len(EV), companies=len(companies), investors=len(inv),
                      corporates=len(corps), edges=len(edges)),
-           layers=lay, stages=STAGES, status=STATUS, companies=companies,
+           layers=lay, feed=feed, stages=STAGES, status=STATUS, companies=companies,
            investors=list(inv.values()), corporates=list(corps.values()), edges=edges,
            sources=[list(x) for x in dict.fromkeys(tuple(x) for c in companies for x in c['sources'])])
 (ROOT / 'data').mkdir(exist_ok=True)

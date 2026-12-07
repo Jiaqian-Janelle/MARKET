@@ -39,6 +39,19 @@ python3 -m http.server 8000   # open http://localhost:8000
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and the data schema in [docs/SCHEMA.md](docs/SCHEMA.md).
 
+## Daily updates
+
+`.github/workflows/daily.yml` runs every day (and on demand from the Actions tab):
+
+1. `scripts/collect/edgar.py` reads the SEC EDGAR daily form index and keeps filings by tracked companies (Form D private raises, S-1/F-1, 8-K, 10-Q, merger filings). Form D filers whose names look like robotics go to `data/candidates/`. Needs the repository secret `SEC_USER_AGENT` (a name plus a contact email, as SEC requires); without it this step is skipped.
+2. `scripts/collect/news.py` reads robotics RSS feeds and the GDELT news index (one query per company, set in `data/source/collect_config.json`).
+3. Items are stored as JSON lines in `data/events/YYYY-MM.jsonl` (or `data/candidates/`), each with source, URL, publication time, collection time, collector version, linked companies and `reviewed: false`. Files are append-only and de-duplicated by URL, so the git history is a dated record of what was known when.
+4. `scripts/build_data.py` attaches recent items to each company and builds the "Latest" feed; `scripts/build_site.py` rebuilds the pages; the job commits the result.
+
+Share prices for listed companies (and listed parents) are embedded from TradingView (`data/source/tickers.json`); no price data is stored in the repository.
+
+Run locally: `SEC_USER_AGENT="Your Name you@example.com" python3 scripts/collect/run_all.py`.
+
 ## Forecasts
 
 `data/forecasts.json` (optional) fills the Forecasts view: next funding round, segment heat, M&A and exit odds, investor–company match. The schema is in [docs/SCHEMA.md](docs/SCHEMA.md); `data/forecasts.example.json` shows the format.

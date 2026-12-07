@@ -28,3 +28,21 @@ Stable IDs: companies `c-<slug>`, investors `i-<slug>`, corporate owners `k-<slu
 # Analytics events (only when enabled and consented)
 
 `view {view}` · `view_company {id, layer}` · `view_investor {id}` · `view_corporate {id}` · `filter_group {group, on}` · `filter_region {region}` · `search_hit {id}` · `watch_add {id}` · `watch_remove {id}` · `pro_interest {id}` · `pro_waitlist_click` · `crypto_lens {on}` · `consent_granted`.
+
+## Collected items (`data/events/*.jsonl`, `data/candidates/*.jsonl`)
+
+One JSON object per line.
+
+| field | meaning |
+|---|---|
+| `id` | first 16 hex of SHA-1 of the normalised URL |
+| `url`, `title`, `summary` | the item as published |
+| `source` | feed, domain or "SEC EDGAR" |
+| `published` | publication time (UTC ISO 8601), or filing date for SEC |
+| `fetched` | when the collector first stored it |
+| `collector` | collector name and version, e.g. `edgar/1`, `rss/1`, `gdelt/1` |
+| `companies` | tracked company ids named by the item (empty in candidates) |
+| `kind` | `funding`, `ma`, `ipo`, `stake`, `filing` or `news` (keyword rules; SEC form type for filings) |
+| `reviewed` | `false` until a person checks it |
+| `form`, `cik`, `filer` | SEC filings only |
+| `lang`, `country` | GDELT items only |

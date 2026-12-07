@@ -1,0 +1,31 @@
+name: daily-collect
+# Collects SEC filings and news every day, rebuilds data/atlas.json and the site, and commits the result.
+on:
+  schedule:
+    - cron: '17 11 * * *'   # 11:17 UTC daily, after EDGAR publishes the previous day's index
+  workflow_dispatch: {}       # "Run workflow" button in the Actions tab
+permissions:
+  contents: write
+concurrency:
+  group: daily-collect
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Collect and rebuild
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}   # e.g. "Physical AI Atlas contact@yourdomain.com"
+        run: python3 scripts/collect/run_all.py
+      - name: Commit
+        run: |
+          git config user.name "atlas-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data index.html assets dist
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "data: daily collection $(date -u +%F)"
+          git push

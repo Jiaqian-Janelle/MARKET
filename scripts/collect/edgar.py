@@ -1,0 +1,96 @@
+"""SEC EDGAR collector.
+
+Reads the official daily form index (one file per business day) and keeps:
+  - filings by tracked companies (Form D = private raise, S-1/F-1 = IPO, 8-K, 10-Q, 425 = merger ...)
+  - Form D filings by unknown issuers whose name looks like robotics -> candidates (possible new companies)
+
+SEC requires a User-Agent with a contact address: set the SEC_USER_AGENT secret, e.g.
+  "Physical AI Atlas atlas-data@yourdomain.com". Without it the collector is skipped.
+"""
+import datetime as dt, os, re, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from common import (CONF, EVENTS, CANDS, http_get, load_companies, norm, record, save, load_state, save_state,
+                    looks_relevant, now_utc)
+
+NAME = 'edgar/1'
+FORM_KIND = {'D': 'funding', 'D/A': 'funding', 'S-1': 'ipo', 'S-1/A': 'ipo', 'F-1': 'ipo', 'F-1/A': 'ipo',
+             'S-4': 'ma', '425': 'ma', 'SC 13D': 'stake', 'SC 13G': 'stake'}
+
+
+def parse_index(text):
+    rows, body = [], False
+    for line in text.splitlines():
+        if line.startswith('-----'):
+            body = True
+            continue
+        if not body or not line.strip():
+            continue
+        parts = line.rstrip().split()
+        if len(parts) < 5 or not parts[-1].startswith('edgar/'):
+            continue
+        fname, date, cik = parts[-1], parts[-2], parts[-3]
+        head = line.rstrip()[:-len(fname)].rstrip()[:-len(date)].rstrip()[:-len(cik)].rstrip()
+        # form type is the first column (12 chars wide); some types contain a space ("SC 13D")
+        form = head[:12].strip()
+        name = head[12:].strip()
+        if not name:  # very long form types push the name over
+            form, name = head.split(None, 1)
+        rows.append(dict(form=form, name=name, cik=cik, date=date, file=fname))
+    return rows
+
+
+def filing_url(r):
+    acc = r['file'].rsplit('/', 1)[-1].replace('.txt', '')
+    return f"https://www.sec.gov/Archives/edgar/data/{int(r['cik'])}/{acc.replace('-', '')}/{acc}-index.htm"
+
+
+def run(days_back=5):
+    ua = os.environ.get('SEC_USER_AGENT', '').strip()
+    if '@' not in ua:
+        print('edgar: SEC_USER_AGENT not set (needs a contact email) - skipped')
+        return 0, 0
+    st = load_state()
+    comps = load_companies()
+    by_norm = {}
+    for c in comps:
+        for n in c['names']:
+            by_norm.setdefault(norm(n), c['id'])
+    forms = set(CONF['edgar_forms'])
+    today = now_utc().date()
+    last = dt.datetime.strptime(st['edgar_last_date'], '%Y%m%d').date() if st.get('edgar_last_date') else today - dt.timedelta(days=days_back)
+    day = last + dt.timedelta(days=1)
+    events, cands, done = [], [], last
+    while day < today:  # today's index is published the next morning
+        q = (day.month - 1) // 3 + 1
+        url = f'https://www.sec.gov/Archives/edgar/daily-index/{day.year}/QTR{q}/form.{day:%Y%m%d}.idx'
+        raw = http_get(url, ua=ua, pause=2)
+        if raw is False:  # SEC unreachable: stop here and retry from this day next run
+            break
+        if raw:
+            rows = parse_index(raw.decode('latin-1'))
+            pub = f'{day:%Y-%m-%d}T00:00:00Z'
+            for r in rows:
+                if r['form'] not in forms:
+                    continue
+                cid = by_norm.get(norm(r['name']))
+                kind = FORM_KIND.get(r['form'], 'filing')
+                title = f"{r['name']} filed SEC Form {r['form']}"
+                extra = dict(form=r['form'], cik=r['cik'], filer=r['name'])
+                if cid:
+                    events.append(record(url=filing_url(r), title=title, source='SEC EDGAR', collector=NAME,
+                                         published=pub, companies=[cid], kind=kind, extra=extra))
+                elif r['form'] in ('D', 'S-1', 'F-1') and looks_relevant(r['name']):
+                    cands.append(record(url=filing_url(r), title=title, source='SEC EDGAR', collector=NAME,
+                                        published=pub, kind=kind, extra=extra))
+            print(f'edgar: {day} {len(rows)} filings scanned')
+        done = day
+        day += dt.timedelta(days=1)
+    n1, n2 = save(events, EVENTS), save(cands, CANDS)
+    st['edgar_last_date'] = f'{done:%Y%m%d}'
+    save_state(st)
+    print(f'edgar: +{n1} events, +{n2} candidates')
+    return n1, n2
+
+
+if __name__ == '__main__':
+    run()

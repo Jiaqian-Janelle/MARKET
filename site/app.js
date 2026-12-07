@@ -48,14 +48,15 @@ function boot(data) {
   A.investors.forEach(i => { i.type = 'investor'; byId[i.id] = i; });
   A.corporates.forEach(k => { k.type = 'corporate'; byId[k.id] = k; });
   A.edges.forEach(e => { (adj[e.s] = adj[e.s] || []).push(e); (adj[e.t] = adj[e.t] || []).push(e); });
-  renderHero(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
+  renderHero(); renderNews(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
+  route();  // show the right view first, so the graph is only fitted when it is visible
   initGraph();
-  window.addEventListener('hashchange', route); route();
+  window.addEventListener('hashchange', route);
   Analytics.banner();
 }
 
 // ---------- routing ----------
-const VIEWS = ['explore', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
+const VIEWS = ['explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
 function route() {
   let v = (location.hash || '#explore').slice(1);
   if (!VIEWS.includes(v)) v = 'explore';
@@ -75,8 +76,9 @@ function renderHero() {
     [m.investors, 'investors and funders'],
     [A.edges.length, 'relationships (' + leads + ' lead, ' + corp + ' corporate)'],
     [A.sources.length, 'linked sources'],
+    ...(m.events ? [[m.events, 'news items and filings collected']] : []),
   ].map(([v, k]) => `<div class="stat"><div class="v">${v}</div><div class="k">${esc(k)}</div></div>`).join('');
-  $('#asof').textContent = m.as_of;
+  $('#asof').textContent = m.as_of; $('#reviewed').textContent = m.reviewed || m.as_of;
   document.querySelectorAll('[data-repo]').forEach(a => a.href = CFG.repo);
 }
 
@@ -113,6 +115,8 @@ function showDetail(id, from) {
         <dt>Source check</dt><dd><span class="vchip v-${esc(n.verify)}">${esc(n.verify)}</span> ${esc((A.verify_labels || {})[n.verify] || '')}${n.audit_note ? `<div class="note">${esc(n.audit_note)}</div>` : ''}</dd>
         ${n.website ? `<dt>Website</dt><dd><a href="https://${esc(n.website)}" target="_blank" rel="noopener">${esc(n.website)}</a></dd>` : ''}
       </dl>`;
+    if (n.ticker) h += `<div class="block"><h4>Share price${n.ticker.parent ? ' · ' + esc(n.ticker.parent) : ''}</h4>${LIVE ? '<div class="tvq" data-tv="' + esc(n.ticker.tv) + '"></div>' : ''}<div class="note"><span class="mono">${esc(n.ticker.tv)}</span> · <a href="https://www.tradingview.com/symbols/${esc(n.ticker.tv.replace(':', '-'))}/" target="_blank" rel="noopener">Open chart ↗</a></div></div>`;
+    if ((n.news || []).length) h += `<div class="block"><h4>Recent coverage (${n.news.length})</h4><div class="feed mini">${n.news.map(r => feedItem(r, id)).join('')}</div><p class="note">Collected automatically; not individually reviewed.</p></div>`;
     if (funders.length) h += `<div class="block"><h4>Funded by (${funders.length})</h4><div class="taglist">${funders.sort((a, b) => (b.e.type === 'lead') - (a.e.type === 'lead')).map(x => chip(x.other, x.e.type === 'lead' ? 'lead' : '')).join('')}</div><p class="note">Highlighted = led a round.</p></div>`;
     if (corp.length) h += `<div class="block"><h4>Corporate links</h4>${corp.map(x => `<div>${esc(x.out ? (x.e.type === 'acquired' ? 'Acquired' : x.e.type === 'spinout' ? 'Spun out' : x.e.type === 'parent' ? 'Owns' : x.e.type === 'partner' ? 'Partner of' : 'Holds a stake in') : EDGE_LABEL[x.e.type])} ${chip(x.other)} <span class="note">${esc(x.e.note || '')}</span></div>`).join('')}</div>`;
     if (invested.length) h += `<div class="block"><h4>Invests in (${invested.length})</h4><div class="taglist">${invested.map(x => chip(x.other, x.e.type === 'lead' ? 'lead' : '')).join('')}</div></div>`;
@@ -144,6 +148,7 @@ function showDetail(id, from) {
   }
   h = `<div class="cta" style="justify-content:space-between"><button class="btn" data-watch="${esc(id)}">${watched ? '★ Watching' : '☆ Watch'}</button>${from === 'graph' ? '' : `<button class="btn" data-focus="${esc(id)}">Show in network</button>`}</div>` + h;
   box.innerHTML = h; box.scrollTop = 0;
+  box.querySelectorAll('[data-tv]').forEach(el => tvWidget(el, 'mini-symbol-overview', { symbol: el.dataset.tv, width: '100%', height: 170, locale: 'en', dateRange: '12M', colorTheme: 'dark', isTransparent: true, autosize: false }));
   Analytics.track(n.type === 'company' ? 'view_company' : n.type === 'investor' ? 'view_investor' : 'view_corporate', { id, layer: n.layer || '' });
 }
 document.addEventListener('click', e => {
@@ -257,7 +262,7 @@ function initGraph() {
   }
   function fit(target) {
     const pts = target ? target : nodes;
-    if (!pts.length) return;
+    if (!pts.length || !(W() > 0) || !(H() > 0) || pts.some(n => !isFinite(n.x))) return;  // hidden view: nothing to fit
     const xs = pts.map(n => n.x), ys = pts.map(n => n.y);
     const x0 = Math.min(...xs) - 40, x1 = Math.max(...xs) + 120, y0 = Math.min(...ys) - 40, y1 = Math.max(...ys) + 40;
     const k = Math.min(W() / (x1 - x0), H() / (y1 - y0), target ? 1.8 : 1.6);
@@ -316,6 +321,35 @@ function initGraph() {
 }
 
 // ---------- market map ----------
+// ---------- latest (daily collection) ----------
+const LIVE = !window.ATLAS_DATA;  // embeds only on the hosted site, not in the single-file preview
+const KIND = { funding: 'Funding', ma: 'M&A', ipo: 'IPO', stake: 'Stake', filing: 'Filing', news: 'News' };
+function tvWidget(el, kind, cfg) {
+  if (!LIVE) return;
+  const box = document.createElement('div'); box.className = 'tradingview-widget-container';
+  const inner = document.createElement('div'); inner.className = 'tradingview-widget-container__widget'; box.appendChild(inner);
+  const sc = document.createElement('script'); sc.src = 'https://s3.tradingview.com/external-embedding/embed-widget-' + kind + '.js'; sc.async = true;
+  sc.textContent = JSON.stringify(cfg); box.appendChild(sc); el.appendChild(box);
+}
+function feedItem(r, self) {
+  const cos = (r.c || []).filter(x => x !== self && byId[x]);
+  return `<div class="fi"><span class="mono fd">${esc(r.d)}</span><span class="kb k-${esc(r.k)}">${esc(KIND[r.k] || r.k)}</span><div class="ft"><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t || r.u)}</a><div class="note">${esc(r.s)}${cos.length ? ' · ' : ''}${cos.map(x => `<button class="linkish" data-open="${esc(x)}">${esc(byId[x].name)}</button>`).join(', ')}</div></div></div>`;
+}
+function renderNews() {
+  const F = A.feed || [];
+  const draw = () => {
+    const q = $('#n-q').value.trim().toLowerCase(), k = $('#n-kind').value;
+    const rows = F.filter(r => (!k || r.k === k) && (!q || (r.t + ' ' + r.s + ' ' + (r.c || []).map(x => byId[x] ? byId[x].name : '').join(' ')).toLowerCase().includes(q)));
+    $('#n-count').textContent = rows.length + ' items';
+    $('#n-list').innerHTML = rows.length ? rows.map(r => feedItem(r)).join('') : `<div class="empty"><b>${F.length ? 'Nothing matches these filters' : 'No items yet'}</b><span class="note">${F.length ? 'Clear the search or choose another type.' : 'The daily collection job fills this list after its first run.'}</span></div>`;
+  };
+  $('#n-q').addEventListener('input', draw); $('#n-kind').addEventListener('change', () => { draw(); Analytics.track('filter_news', { kind: $('#n-kind').value }); });
+  draw();
+  // ticker strip on the market map: one symbol per listed company / parent
+  const seen = new Set(), syms = [];
+  A.companies.forEach(c => { if (c.ticker && !seen.has(c.ticker.tv)) { seen.add(c.ticker.tv); syms.push({ proName: c.ticker.tv, title: c.ticker.parent || c.name.replace(/\s*\(.*?\)/, '') }); } });
+  if (LIVE && syms.length) tvWidget($('#quotes'), 'ticker-tape', { symbols: syms, showSymbolLogo: false, isTransparent: true, displayMode: 'regular', colorTheme: 'dark', locale: 'en' });
+}
 function renderMarket() {
   const order = A.layers.map(l => l.key);
   const L = Object.fromEntries(A.layers.map(l => [l.key, l]));
