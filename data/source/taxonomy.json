@@ -1,0 +1,58 @@
+{
+  "_doc": "Coverage of the Atlas: anything that builds, powers, funds or deploys intelligent agents and machines. Layers run upstream to downstream; 'capital' is a separate module across all layers. Regions are rolled out in phases (US first).",
+  "version": "2026-12-07",
+  "regions": [
+    {"key": "us", "name": "United States", "phase": 1},
+    {"key": "eu", "name": "Europe and UK", "phase": 2},
+    {"key": "cn", "name": "Greater China", "phase": 2},
+    {"key": "jkt", "name": "Japan, Korea, Taiwan", "phase": 2},
+    {"key": "il", "name": "Israel", "phase": 3},
+    {"key": "me", "name": "Middle East (capital source)", "phase": 3},
+    {"key": "row", "name": "Rest of world", "phase": 3}
+  ],
+  "layers": [
+    {"key": "materials", "name": "Materials and minerals", "industries": [
+      ["rare_earth_magnets", "Rare earths and permanent magnets"],
+      ["battery_minerals", "Battery minerals (lithium, nickel, cobalt, graphite)"],
+      ["copper_conductors", "Copper and conductors"],
+      ["semi_materials", "Semiconductor materials (wafers, gallium, germanium, gases, resists)"],
+      ["structural_materials", "Advanced structural materials (carbon fibre, engineering polymers, light alloys)"]]},
+    {"key": "energy", "name": "Energy and power", "industries": [
+      ["generation", "Generation (nuclear incl. SMR, gas turbines, solar, wind)"],
+      ["grid_equipment", "Grid and electrical equipment (transformers, switchgear, HV cable)"],
+      ["storage_batteries", "Energy storage and batteries"],
+      ["dc_power", "Data-centre power (utilities, IPPs, power electronics)"]]},
+    {"key": "semis", "name": "Semiconductors", "industries": [
+      ["equipment_eda", "Equipment and EDA"],
+      ["foundry_packaging", "Foundry and advanced packaging"],
+      ["memory", "Memory (HBM, DRAM, NAND)"],
+      ["logic_accel", "Logic and accelerators (GPU, ASIC, CPU, edge AI)"],
+      ["power_sensing_semis", "Power and sensing chips (SiC, GaN, image sensors, lidar)"]]},
+    {"key": "compute", "name": "Compute infrastructure", "industries": [
+      ["datacenters", "Data centres and colocation"],
+      ["networking_optics", "Networking and optics"],
+      ["servers_cooling", "Servers, cooling and power distribution"],
+      ["cloud_gpu", "Cloud and GPU cloud"]]},
+    {"key": "models", "name": "AI models, agents and software", "industries": [
+      ["frontier_labs", "Frontier model labs"],
+      ["open_models", "Open models and model platforms"],
+      ["world_models_sim", "World models and simulation"],
+      ["agents", "AI agents and agent platforms"],
+      ["physical_ai_tooling", "Data, tooling and evaluation for physical AI"]]},
+    {"key": "machines", "name": "Autonomous machines", "industries": [
+      ["components", "Components (actuators, reducers, motors, bearings, hands, sensors)"],
+      ["robot_models", "Robot foundation models"],
+      ["industrial_cobots", "Industrial arms and cobots"],
+      ["humanoids", "Humanoid robots"],
+      ["mobile_logistics", "Mobile robots and logistics automation"],
+      ["autonomous_driving", "Autonomous driving (robotaxi, trucking, ADAS)"],
+      ["defense_autonomy", "Defence autonomy and drones (UAS, counter-UAS, maritime, ground)"],
+      ["deployment_raas", "Deployment, integration and robots-as-a-service"]]}
+  ],
+  "capital": {"name": "Venture and investment markets", "parts": [
+    ["participants", "Investors: VC (seed to growth, deep-tech specialists), corporate VC, growth and crossover, sovereign and state funds, angels and accelerators, crypto funds, LPs"],
+    ["deals", "Deals: rounds and valuations, secondaries and tenders, venture debt, M&A, IPO / SPAC / direct listing, down rounds and shutdowns"],
+    ["funds", "Fund cycle: new funds raised, fund size, LP commitments, dry powder, reported fund performance"],
+    ["indicators", "Market indicators: deal volume by layer, region and stage; valuation step-ups; time between rounds; co-investment network; exits; public comparables; rates and cost of capital"],
+    ["policy", "Policy: export controls, subsidies and government programmes, sovereign investment"]]}
+}
