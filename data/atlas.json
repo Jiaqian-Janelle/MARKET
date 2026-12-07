@@ -413,10 +413,10 @@
 "name": "Power and sensing chips",
 "desc": "SiC, GaN, image sensors, lidar",
 "group": "semis",
-"count": 6,
+"count": 7,
 "us": 3,
 "stages": {
-"public": 5,
+"public": 6,
 "early": 1
 },
 "top_investors": [
@@ -764,12 +764,12 @@
 "name": "Components",
 "desc": "actuators, reducers, motors, bearings, hands, sensors",
 "group": "machines",
-"count": 19,
+"count": 18,
 "us": 2,
 "stages": {
 "undisc": 2,
 "seed": 1,
-"public": 11,
+"public": 10,
 "late": 5
 },
 "top_investors": [
@@ -928,11 +928,11 @@
 "name": "Mobile robots and logistics automation",
 "desc": "",
 "group": "machines",
-"count": 17,
+"count": 16,
 "us": 11,
 "stages": {
 "late": 9,
-"pipeline": 3,
+"pipeline": 2,
 "public": 4,
 "acq": 1
 },
@@ -968,11 +968,11 @@
 "name": "Autonomous driving",
 "desc": "robotaxi, trucking, ADAS",
 "group": "machines",
-"count": 17,
+"count": 18,
 "us": 7,
 "stages": {
 "big": 3,
-"public": 5,
+"public": 6,
 "late": 6,
 "pipeline": 3
 },
@@ -1008,10 +1008,11 @@
 "name": "Vertical robots",
 "desc": "construction, agriculture, medical, field, factory",
 "group": "machines",
-"count": 25,
+"count": 27,
 "us": 25,
 "stages": {
 "late": 13,
+"pipeline": 2,
 "early": 8,
 "acq": 1,
 "public": 2,
@@ -1035,12 +1036,12 @@
 2
 ],
 [
-"i-blackrock",
+"i-softbank-vision-fund",
 2
 ],
 [
-"i-jpmorgan-sig",
-1
+"i-hillhouse",
+2
 ]
 ]
 },
@@ -1049,14 +1050,14 @@
 "name": "Defence autonomy and drones",
 "desc": "UAS, counter-UAS, maritime, ground",
 "group": "machines",
-"count": 18,
+"count": 16,
 "us": 11,
 "stages": {
 "late": 7,
 "early": 1,
-"public": 7,
+"public": 6,
 "undisc": 1,
-"pipeline": 2
+"pipeline": 1
 },
 "top_investors": [
 [
@@ -2088,7 +2089,15 @@
 "Cypress Semiconductor"
 ],
 "education": [],
-"note": "Spent 18 years at Xilinx, last as EVP of global sales"
+"note": "Spent 18 years at Xilinx, last as EVP of global sales",
+"schools": [],
+"degree": null,
+"orgs": [
+"Groq",
+"Xilinx",
+"Altera",
+"Cypress Semiconductor"
+]
 }
 ],
 "news": [],
@@ -2172,7 +2181,14 @@
 "education": [
 "Computer Science and Economics, University of Michigan"
 ],
-"note": "First engineering hire at Perceptio, which Apple bought in 2015"
+"note": "First engineering hire at Perceptio, which Apple bought in 2015",
+"schools": [
+"University of Michigan"
+],
+"degree": null,
+"orgs": [
+"Perceptio"
+]
 },
 {
 "name": "Michael Balaban",
@@ -2182,7 +2198,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Twin brother of CEO Stephen Balaban"
+"note": "Twin brother of CEO Stephen Balaban",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2012,
@@ -2263,7 +2282,13 @@
 "MS Computer Science, Loyola University Chicago",
 "BS Biology, Loyola University Chicago"
 ],
-"note": "Started PSYONIC in 2015 as a UIUC graduate student"
+"note": "Started PSYONIC in 2015 as a UIUC graduate student",
+"schools": [
+"Loyola University Chicago",
+"UIUC"
+],
+"degree": "PhD",
+"orgs": []
 }
 ],
 "founded": 2015,
@@ -2412,7 +2437,10 @@
 "Restaurant payments fintech startup (sold 2023)"
 ],
 "education": [],
-"note": "Co-founded and sold a restaurant payments startup in 2023"
+"note": "Co-founded and sold a restaurant payments startup in 2023",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Mogen Cheng",
@@ -2425,7 +2453,10 @@
 "Restaurant payments fintech startup (sold 2023)"
 ],
 "education": [],
-"note": "Co-sold the restaurant payments startup with Josh Gao"
+"note": "Co-sold the restaurant payments startup with Josh Gao",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Jason Chong",
@@ -2438,7 +2469,10 @@
 "Own startup (sold to Coinbase)"
 ],
 "education": [],
-"note": "Previously sold a startup to Coinbase"
+"note": "Previously sold a startup to Coinbase",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2025,
@@ -2532,7 +2566,14 @@
 "education": [
 "PhD student, UC Berkeley"
 ],
-"note": "Worked on GELLO low-cost teleoperation at UC Berkeley"
+"note": "Worked on GELLO low-cost teleoperation at UC Berkeley",
+"schools": [
+"UC Berkeley"
+],
+"degree": "PhD",
+"orgs": [
+"UC Berkeley"
+]
 },
 {
 "name": "Fred Shentu",
@@ -2544,7 +2585,10 @@
 "GELLO project (UC Berkeley)"
 ],
 "education": [],
-"note": "Co-developed GELLO with Philipp Wu"
+"note": "Co-developed GELLO with Philipp Wu",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Nemo Jin",
@@ -2554,7 +2598,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Runs operations"
+"note": "Runs operations",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2024,
@@ -2648,7 +2695,13 @@
 "Meta (from June 2025)"
 ],
 "education": [],
-"note": "Left Scale in June 2025 for a top role at Meta"
+"note": "Left Scale in June 2025 for a top role at Meta",
+"schools": [],
+"degree": null,
+"orgs": [
+"Quora",
+"Meta"
+]
 },
 {
 "name": "Lucy Guo",
@@ -2661,7 +2714,12 @@
 "Quora"
 ],
 "education": [],
-"note": "Worked with Wang at Quora and left Scale in 2018"
+"note": "Worked with Wang at Quora and left Scale in 2018",
+"schools": [],
+"degree": null,
+"orgs": [
+"Quora"
+]
 }
 ],
 "founded": 2016,
@@ -2745,7 +2803,14 @@
 "education": [
 "Columbia Engineering (left)"
 ],
-"note": "Left Columbia by April 2025 to start Build AI"
+"note": "Left Columbia by April 2025 to start Build AI",
+"schools": [
+"Columbia"
+],
+"degree": null,
+"orgs": [
+"Omega Robotics"
+]
 },
 {
 "name": "Jonathan Jia",
@@ -2755,7 +2820,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Leads technology"
+"note": "Leads technology",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2025,
@@ -2833,7 +2901,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Had the original idea for Encord"
+"note": "Had the original idea for Encord",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Eric Landau",
@@ -2847,7 +2918,10 @@
 "education": [
 "Undergraduate physics (left a PhD on leave)"
 ],
-"note": "Worked in finance in London for almost a decade"
+"note": "Worked in finance in London for almost a decade",
+"schools": [],
+"degree": "PhD",
+"orgs": []
 }
 ],
 "founded": 2020,
@@ -2925,7 +2999,13 @@
 "Coinbase (first director of engineering)"
 ],
 "education": [],
-"note": "Led infrastructure at Cruise"
+"note": "Led infrastructure at Cruise",
+"schools": [],
+"degree": null,
+"orgs": [
+"Cruise",
+"Coinbase"
+]
 },
 {
 "name": "Roman Shtylman",
@@ -2939,7 +3019,13 @@
 "Coinbase"
 ],
 "education": [],
-"note": "Cruise and Coinbase veteran"
+"note": "Cruise and Coinbase veteran",
+"schools": [],
+"degree": null,
+"orgs": [
+"Cruise",
+"Coinbase"
+]
 }
 ],
 "founded": 2021,
@@ -3013,7 +3099,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Leads the Stockholm company"
+"note": "Leads the Stockholm company",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Emil Ernerfeldt",
@@ -3025,7 +3114,12 @@
 "egui (creator)"
 ],
 "education": [],
-"note": "Created egui, the largest open-source GUI framework in Rust"
+"note": "Created egui, the largest open-source GUI framework in Rust",
+"schools": [],
+"degree": null,
+"orgs": [
+"egui"
+]
 }
 ],
 "founded": 2022,
@@ -3096,7 +3190,10 @@
 "AR and AI apps"
 ],
 "education": [],
-"note": "Built augmented reality and AI apps before Roboflow"
+"note": "Built augmented reality and AI apps before Roboflow",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Brad Dwyer",
@@ -3108,7 +3205,10 @@
 "AR and AI apps"
 ],
 "education": [],
-"note": "Built augmented reality and AI apps before Roboflow"
+"note": "Built augmented reality and AI apps before Roboflow",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2019,
@@ -3178,7 +3278,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Pushed the 2025 Pollen Robotics deal to open-source AI robotics"
+"note": "Pushed the 2025 Pollen Robotics deal to open-source AI robotics",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Julien Chaumond",
@@ -3188,7 +3291,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founded Hugging Face in New York in 2016"
+"note": "Co-founded Hugging Face in New York in 2016",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Thomas Wolf",
@@ -3198,7 +3304,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founded Hugging Face in New York in 2016"
+"note": "Co-founded Hugging Face in New York in 2016",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2016,
@@ -3371,7 +3480,12 @@
 "education": [
 "NYU Tisch ITP"
 ],
-"note": "Chilean. Met his co-founders at NYU ITP"
+"note": "Chilean. Met his co-founders at NYU ITP",
+"schools": [
+"NYU"
+],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Anastasis Germanidis",
@@ -3385,7 +3499,12 @@
 "education": [
 "NYU Tisch ITP"
 ],
-"note": "Greek. Leads research and engineering"
+"note": "Greek. Leads research and engineering",
+"schools": [
+"NYU"
+],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Alejandro Matamala",
@@ -3399,7 +3518,12 @@
 "education": [
 "NYU Tisch ITP"
 ],
-"note": "Chilean. Leads design"
+"note": "Chilean. Leads design",
+"schools": [
+"NYU"
+],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2018,
@@ -3481,7 +3605,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Has led Decart since 2023"
+"note": "Has led Decart since 2023",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Moshe Shalev",
@@ -3491,7 +3618,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founded Decart in 2023"
+"note": "Co-founded Decart in 2023",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2023,
@@ -3569,7 +3699,13 @@
 "Cruise (VP product)"
 ],
 "education": [],
-"note": "Co-founded Voyage, acquired by Cruise"
+"note": "Co-founded Voyage, acquired by Cruise",
+"schools": [],
+"degree": null,
+"orgs": [
+"Voyage",
+"Cruise"
+]
 },
 {
 "name": "Jeff Hawke",
@@ -3581,7 +3717,12 @@
 "Wayve"
 ],
 "education": [],
-"note": "Former engineer at Wayve"
+"note": "Former engineer at Wayve",
+"schools": [],
+"degree": null,
+"orgs": [
+"Wayve"
+]
 }
 ],
 "founded": 2023,
@@ -3673,7 +3814,18 @@
 "Engineering, Kettering University",
 "MBA, Harvard Business School"
 ],
-"note": "Former COO of Y Combinator"
+"note": "Former COO of Y Combinator",
+"schools": [
+"Harvard",
+"Kettering University"
+],
+"degree": "Master's",
+"orgs": [
+"Y Combinator",
+"Google",
+"TalkBin",
+"General Motors and Bosch"
+]
 },
 {
 "name": "Peter Ludwig",
@@ -3687,7 +3839,14 @@
 "education": [
 "Engineering, University of Michigan"
 ],
-"note": "Former Google product manager"
+"note": "Former Google product manager",
+"schools": [
+"University of Michigan"
+],
+"degree": null,
+"orgs": [
+"Google"
+]
 }
 ],
 "founded": 2017,
@@ -3761,7 +3920,13 @@
 "Nabla (chairman)"
 ],
 "education": [],
-"note": "Turing Award winner who left Meta to start AMI Labs"
+"note": "Turing Award winner who left Meta to start AMI Labs",
+"schools": [],
+"degree": null,
+"orgs": [
+"Meta",
+"Nabla"
+]
 },
 {
 "name": "Alexandre LeBrun",
@@ -3775,7 +3940,13 @@
 "Meta FAIR"
 ],
 "education": [],
-"note": "Former CEO of digital-health startup Nabla"
+"note": "Former CEO of digital-health startup Nabla",
+"schools": [],
+"degree": null,
+"orgs": [
+"Nabla",
+"Meta"
+]
 }
 ],
 "news": [],
@@ -3859,7 +4030,13 @@
 "StartX (CEO)"
 ],
 "education": [],
-"note": "Founded Pixlee and led it to an acquisition"
+"note": "Founded Pixlee and led it to an acquisition",
+"schools": [],
+"degree": null,
+"orgs": [
+"Pixlee",
+"StartX"
+]
 },
 {
 "name": "Ding Zhao",
@@ -3873,7 +4050,12 @@
 "Google DeepMind (researcher)"
 ],
 "education": [],
-"note": "Directs the Safe AI Lab at CMU"
+"note": "Directs the Safe AI Lab at CMU",
+"schools": [],
+"degree": null,
+"orgs": [
+"Google DeepMind"
+]
 },
 {
 "name": "Simo Rachidi",
@@ -3886,7 +4068,12 @@
 "Salesforce Einstein (principal ML engineer)"
 ],
 "education": [],
-"note": "Former principal security and ML engineer at Salesforce Einstein"
+"note": "Former principal security and ML engineer at Salesforce Einstein",
+"schools": [],
+"degree": null,
+"orgs": [
+"Salesforce Einstein"
+]
 }
 ],
 "news": [
@@ -3979,7 +4166,15 @@
 "MA Statistics, Harvard",
 "BA Computer Science and Mathematics, Harvard"
 ],
-"note": "Rhodes Scholar and Inspect Evals contributor"
+"note": "Rhodes Scholar and Inspect Evals contributor",
+"schools": [
+"Harvard"
+],
+"degree": "Master's",
+"orgs": [
+"MATS",
+"Amazon"
+]
 }
 ],
 "founded": 2026,
@@ -4042,7 +4237,7 @@
 "std": "Services: testing, safety and certification",
 "group": "models",
 "old_layer": "eval",
-"tier": "listed",
+"tier": "growth",
 "region": "us",
 "founders": [
 {
@@ -4055,7 +4250,12 @@
 "Humanistic Robotics (landmine-clearing robots)"
 ],
 "education": [],
-"note": "FORT grew out of his earlier company Humanistic Robotics"
+"note": "FORT grew out of his earlier company Humanistic Robotics",
+"schools": [],
+"degree": null,
+"orgs": [
+"Humanistic Robotics"
+]
 }
 ],
 "founded": 2018,
@@ -4132,7 +4332,13 @@
 "Cadence Design Systems"
 ],
 "education": [],
-"note": "Background in chip-design verification"
+"note": "Background in chip-design verification",
+"schools": [],
+"degree": null,
+"orgs": [
+"Intel",
+"Cadence Design Systems"
+]
 },
 {
 "name": "Yoav Hollander",
@@ -4145,7 +4351,13 @@
 "Cadence Design Systems"
 ],
 "education": [],
-"note": "Background in chip-design verification"
+"note": "Background in chip-design verification",
+"schools": [],
+"degree": null,
+"orgs": [
+"Intel",
+"Cadence Design Systems"
+]
 },
 {
 "name": "Gil Amid",
@@ -4158,7 +4370,13 @@
 "Cadence Design Systems"
 ],
 "education": [],
-"note": "Background in chip-design verification"
+"note": "Background in chip-design verification",
+"schools": [],
+"degree": null,
+"orgs": [
+"Intel",
+"Cadence Design Systems"
+]
 }
 ],
 "news": [],
@@ -4241,7 +4459,12 @@
 "Google DeepMind (robotics research)"
 ],
 "education": [],
-"note": "Former Google DeepMind robotics researcher"
+"note": "Former Google DeepMind robotics researcher",
+"schools": [],
+"degree": null,
+"orgs": [
+"Google DeepMind"
+]
 },
 {
 "name": "Sergey Levine",
@@ -4253,7 +4476,12 @@
 "UC Berkeley (professor)"
 ],
 "education": [],
-"note": "UC Berkeley professor"
+"note": "UC Berkeley professor",
+"schools": [],
+"degree": null,
+"orgs": [
+"UC Berkeley"
+]
 },
 {
 "name": "Chelsea Finn",
@@ -4265,7 +4493,12 @@
 "Stanford (professor)"
 ],
 "education": [],
-"note": "Stanford professor"
+"note": "Stanford professor",
+"schools": [],
+"degree": null,
+"orgs": [
+"Stanford"
+]
 }
 ],
 "founded": 2024,
@@ -4358,7 +4591,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Self-supervised and adaptive robotics researcher"
+"note": "Self-supervised and adaptive robotics researcher",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Abhinav Gupta",
@@ -4368,7 +4604,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Self-supervised and adaptive robotics researcher"
+"note": "Self-supervised and adaptive robotics researcher",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2023,
@@ -4454,7 +4693,15 @@
 "education": [
 "PhD Robotics, MIT"
 ],
-"note": "Led Team CoSTAR in DARPA's Subterranean Challenge"
+"note": "Led Team CoSTAR in DARPA's Subterranean Challenge",
+"schools": [
+"MIT"
+],
+"degree": "PhD",
+"orgs": [
+"NASA JPL",
+"Qualcomm Research"
+]
 },
 {
 "name": "Shayegan Omidshafiei",
@@ -4469,7 +4716,14 @@
 "education": [
 "PhD Robotics, MIT"
 ],
-"note": "Former DeepMind deep RL researcher"
+"note": "Former DeepMind deep RL researcher",
+"schools": [
+"MIT"
+],
+"degree": "PhD",
+"orgs": [
+"Google DeepMind"
+]
 },
 {
 "name": "David Fan",
@@ -4484,7 +4738,14 @@
 "education": [
 "PhD Robotics, Georgia Tech"
 ],
-"note": "Chief technologist of Team CoSTAR"
+"note": "Chief technologist of Team CoSTAR",
+"schools": [
+"Georgia Tech"
+],
+"degree": "PhD",
+"orgs": [
+"NASA JPL"
+]
 }
 ],
 "founded": 2023,
@@ -4566,7 +4827,12 @@
 "education": [
 "Graduate studies, Carnegie Mellon University"
 ],
-"note": "Met his co-founder as a CMU graduate student"
+"note": "Met his co-founder as a CMU graduate student",
+"schools": [
+"Carnegie Mellon"
+],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Théophile Gervet",
@@ -4580,7 +4846,12 @@
 "education": [
 "Graduate studies, Carnegie Mellon University"
 ],
-"note": "Met his co-founder as a CMU graduate student"
+"note": "Met his co-founder as a CMU graduate student",
+"schools": [
+"Carnegie Mellon"
+],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2024,
@@ -4671,7 +4942,12 @@
 "Google DeepMind (senior research scientist)"
 ],
 "education": [],
-"note": "Helped create RT-2 and PaLM-E at DeepMind"
+"note": "Helped create RT-2 and PaLM-E at DeepMind",
+"schools": [],
+"degree": null,
+"orgs": [
+"Google DeepMind"
+]
 },
 {
 "name": "Andy Zeng",
@@ -4681,7 +4957,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Leads research"
+"note": "Leads research",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Andrew Barry",
@@ -4693,7 +4972,12 @@
 "Boston Dynamics (roboticist)"
 ],
 "education": [],
-"note": "Former Boston Dynamics roboticist"
+"note": "Former Boston Dynamics roboticist",
+"schools": [],
+"degree": null,
+"orgs": [
+"Boston Dynamics"
+]
 }
 ],
 "founded": 2024,
@@ -4782,7 +5066,12 @@
 "Rivian (founder and CEO)"
 ],
 "education": [],
-"note": "Rivian founder and CEO who spun Mind Robotics out of Rivian"
+"note": "Rivian founder and CEO who spun Mind Robotics out of Rivian",
+"schools": [],
+"degree": null,
+"orgs": [
+"Rivian"
+]
 }
 ],
 "founded": 2025,
@@ -4862,7 +5151,12 @@
 "Caper AI (co-founder, exited 2021)"
 ],
 "education": [],
-"note": "Built smart-cart maker Caper AI, sold for $350M in 2021"
+"note": "Built smart-cart maker Caper AI, sold for $350M in 2021",
+"schools": [],
+"degree": null,
+"orgs": [
+"Caper AI"
+]
 },
 {
 "name": "York Yang",
@@ -4874,7 +5168,12 @@
 "Caper AI (co-founder)"
 ],
 "education": [],
-"note": "Co-built Caper AI with Lindon Gao"
+"note": "Co-built Caper AI with Lindon Gao",
+"schools": [],
+"degree": null,
+"orgs": [
+"Caper AI"
+]
 }
 ],
 "founded": 2024,
@@ -4955,7 +5254,12 @@
 "Amazon (founder)"
 ],
 "education": [],
-"note": "First CEO role since leaving Amazon's top job in 2021"
+"note": "First CEO role since leaving Amazon's top job in 2021",
+"schools": [],
+"degree": null,
+"orgs": [
+"Amazon"
+]
 },
 {
 "name": "Vik Bajaj",
@@ -4967,7 +5271,12 @@
 "Google X"
 ],
 "education": [],
-"note": "Former Google X executive"
+"note": "Former Google X executive",
+"schools": [],
+"degree": null,
+"orgs": [
+"Google"
+]
 }
 ],
 "founded": 2025,
@@ -5036,7 +5345,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Says Formic spent about five years building its platform"
+"note": "Says Formic spent about five years building its platform",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -5107,7 +5419,12 @@
 "MongoDB (co-founder and CTO)"
 ],
 "education": [],
-"note": "Co-founded MongoDB and served as its CTO"
+"note": "Co-founded MongoDB and served as its CTO",
+"schools": [],
+"degree": null,
+"orgs": [
+"MongoDB"
+]
 }
 ],
 "founded": 2020,
@@ -5256,7 +5573,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Has led Vention since 2016"
+"note": "Has led Vention since 2016",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Max Windisch",
@@ -5266,7 +5586,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Leads technology"
+"note": "Leads technology",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2016,
@@ -5337,7 +5660,7 @@
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "machines",
 "old_layer": "humanoid",
-"tier": "listed",
+"tier": "growth",
 "region": "cn",
 "founders": [
 {
@@ -5348,7 +5671,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Leads AgiBot as CEO"
+"note": "Leads AgiBot as CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Peng Zhihui",
@@ -5362,7 +5688,14 @@
 "education": [
 "University of Electronic Science and Technology of China"
 ],
-"note": "Known online for DIY robots before leaving Huawei"
+"note": "Known online for DIY robots before leaving Huawei",
+"schools": [
+"UESTC"
+],
+"degree": null,
+"orgs": [
+"Huawei"
+]
 }
 ],
 "founded": 2023,
@@ -5444,7 +5777,14 @@
 "Hark (founder)"
 ],
 "education": [],
-"note": "Founded Archer Aviation and Vettery"
+"note": "Founded Archer Aviation and Vettery",
+"schools": [],
+"degree": null,
+"orgs": [
+"Archer Aviation",
+"Vettery",
+"Hark"
+]
 }
 ],
 "founded": 2022,
@@ -5710,7 +6050,12 @@
 "Human Centered Robotics Lab, UT Austin (origin of the company)"
 ],
 "education": [],
-"note": "Apptronik spun out of UT Austin's Human Centered Robotics Lab"
+"note": "Apptronik spun out of UT Austin's Human Centered Robotics Lab",
+"schools": [],
+"degree": null,
+"orgs": [
+"Human Centered Robotics Lab, UT Austin"
+]
 }
 ],
 "news": [
@@ -5814,7 +6159,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Norwegian roboticist who founded the company as Halodi Robotics"
+"note": "Norwegian roboticist who founded the company as Halodi Robotics",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2014,
@@ -6058,7 +6406,13 @@
 "Facebook"
 ],
 "education": [],
-"note": "Created the Oculus Rift"
+"note": "Created the Oculus Rift",
+"schools": [],
+"degree": null,
+"orgs": [
+"Oculus",
+"Meta"
+]
 },
 {
 "name": "Trae Stephens",
@@ -6072,7 +6426,13 @@
 "Palantir"
 ],
 "education": [],
-"note": "Former Palantir employee and Founders Fund partner"
+"note": "Former Palantir employee and Founders Fund partner",
+"schools": [],
+"degree": null,
+"orgs": [
+"Founders Fund",
+"Palantir"
+]
 },
 {
 "name": "Brian Schimpf",
@@ -6084,7 +6444,12 @@
 "Palantir (director)"
 ],
 "education": [],
-"note": "Former Palantir director"
+"note": "Former Palantir director",
+"schools": [],
+"degree": null,
+"orgs": [
+"Palantir"
+]
 }
 ],
 "founded": 2017,
@@ -6164,7 +6529,12 @@
 "US Navy SEALs (officer)"
 ],
 "education": [],
-"note": "Former Navy SEAL officer who got the idea in Afghanistan"
+"note": "Former Navy SEAL officer who got the idea in Afghanistan",
+"schools": [],
+"degree": null,
+"orgs": [
+"US Navy SEALs"
+]
 },
 {
 "name": "Ryan Tseng",
@@ -6174,7 +6544,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Became Chief Strategic Officer when Gary Steele took over as CEO"
+"note": "Became Chief Strategic Officer when Gary Steele took over as CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Andrew Reiter",
@@ -6184,7 +6557,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founded Shield AI in San Diego in 2015"
+"note": "Co-founded Shield AI in San Diego in 2015",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2015,
@@ -6254,7 +6630,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Leads the autonomous surface vessel maker"
+"note": "Leads the autonomous surface vessel maker",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -6331,7 +6710,12 @@
 "Romotive (founder)"
 ],
 "education": [],
-"note": "Founded iPhone-robot maker Romotive in 2011"
+"note": "Founded iPhone-robot maker Romotive in 2011",
+"schools": [],
+"degree": null,
+"orgs": [
+"Romotive"
+]
 },
 {
 "name": "Keenan Wyrobek",
@@ -6343,7 +6727,12 @@
 "Romotive"
 ],
 "education": [],
-"note": "Helped pivot the Romotive team to medical delivery drones"
+"note": "Helped pivot the Romotive team to medical delivery drones",
+"schools": [],
+"degree": null,
+"orgs": [
+"Romotive"
+]
 },
 {
 "name": "Ryan Oksenhorn",
@@ -6355,7 +6744,12 @@
 "Romotive"
 ],
 "education": [],
-"note": "Part of the Romotive team that started Zipline"
+"note": "Part of the Romotive team that started Zipline",
+"schools": [],
+"degree": null,
+"orgs": [
+"Romotive"
+]
 }
 ],
 "founded": 2014,
@@ -6445,7 +6839,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Founded the automated defense-parts factory builder in 2021"
+"note": "Founded the automated defense-parts factory builder in 2021",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2021,
@@ -6525,7 +6922,12 @@
 "Waymo (led autonomous trucking)"
 ],
 "education": [],
-"note": "Led autonomous trucking at Waymo"
+"note": "Led autonomous trucking at Waymo",
+"schools": [],
+"degree": null,
+"orgs": [
+"Waymo"
+]
 },
 {
 "name": "Kevin Peterson",
@@ -6537,7 +6939,12 @@
 "Waymo"
 ],
 "education": [],
-"note": "Part of the ex-Waymo founding team"
+"note": "Part of the ex-Waymo founding team",
+"schools": [],
+"degree": null,
+"orgs": [
+"Waymo"
+]
 },
 {
 "name": "Ajay Gummalla",
@@ -6549,7 +6956,12 @@
 "Waymo"
 ],
 "education": [],
-"note": "Part of the ex-Waymo founding team"
+"note": "Part of the ex-Waymo founding team",
+"schools": [],
+"degree": null,
+"orgs": [
+"Waymo"
+]
 }
 ],
 "founded": 2024,
@@ -6623,7 +7035,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Leads the AI welding company"
+"note": "Leads the AI welding company",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -6696,7 +7111,14 @@
 "education": [
 "PhD studies, Stanford"
 ],
-"note": "Started Dexterity after his Stanford PhD work"
+"note": "Started Dexterity after his Stanford PhD work",
+"schools": [
+"Stanford"
+],
+"degree": "PhD",
+"orgs": [
+"Stanford"
+]
 }
 ],
 "news": [
@@ -7316,7 +7738,13 @@
 "Meta (researcher)"
 ],
 "education": [],
-"note": "Former chief scientist at TwelveLabs"
+"note": "Former chief scientist at TwelveLabs",
+"schools": [],
+"degree": null,
+"orgs": [
+"TwelveLabs",
+"Meta"
+]
 },
 {
 "name": "Hyungmok Son",
@@ -7326,7 +7754,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Leads technology"
+"note": "Leads technology",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Jack Bang",
@@ -7336,7 +7767,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Runs operations across Seoul and Hanoi"
+"note": "Runs operations across Seoul and Hanoi",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2025,
@@ -7418,7 +7852,13 @@
 "Doctors Without Borders"
 ],
 "education": [],
-"note": "Spun General Intuition out of game-clip platform Medal"
+"note": "Spun General Intuition out of game-clip platform Medal",
+"schools": [],
+"degree": null,
+"orgs": [
+"Medal",
+"Doctors Without Borders"
+]
 },
 {
 "name": "Eloi Alonso",
@@ -7428,7 +7868,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder of the world-model lab"
+"note": "Co-founder of the world-model lab",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Vincent Micheli",
@@ -7438,7 +7881,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder of the world-model lab"
+"note": "Co-founder of the world-model lab",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2025,
@@ -7514,7 +7960,10 @@
 "ETH Zurich (spin-off)"
 ],
 "education": [],
-"note": "Leads the ETH Zurich spin-off"
+"note": "Leads the ETH Zurich spin-off",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Elvis Nava",
@@ -7526,7 +7975,10 @@
 "ETH Zurich (spin-off)"
 ],
 "education": [],
-"note": "Leads technology"
+"note": "Leads technology",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Stephan-Daniel Gravert",
@@ -7538,7 +7990,10 @@
 "ETH Zurich (spin-off)"
 ],
 "education": [],
-"note": "Leads product"
+"note": "Leads product",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2024,
@@ -7703,7 +8158,17 @@
 "BS, Beijing University of Technology",
 "PhD, Wright State University"
 ],
-"note": "Led Horizon Robotics' AIoT and robotics unit from 2020 before it was spun out as D-Robotics in 2024"
+"note": "Led Horizon Robotics' AIoT and robotics unit from 2020 before it was spun out as D-Robotics in 2024",
+"schools": [
+"Beijing University of Technology",
+"Wright State University"
+],
+"degree": "PhD",
+"orgs": [
+"Horizon Robotics",
+"Alibaba",
+"Wenyin Internet"
+]
 }
 ],
 "founded": 2024,
@@ -8128,7 +8593,15 @@
 "education": [
 "Harvard University (studying when he started the company)"
 ],
-"note": "Former US Navy officer"
+"note": "Former US Navy officer",
+"schools": [
+"Harvard"
+],
+"degree": null,
+"orgs": [
+"US Navy",
+"Nuclear propulsion lab"
+]
 },
 {
 "name": "Piotr Kulik",
@@ -8138,7 +8611,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Leads magnet technology"
+"note": "Leads magnet technology",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2023,
@@ -8628,7 +9104,15 @@
 "Robotics, Tsinghua University",
 "PhD Motion Control, University of Illinois Urbana-Champaign"
 ],
-"note": "Hesai CEO, reported as a presumed Sharpa co-founder"
+"note": "Hesai CEO, reported as a presumed Sharpa co-founder",
+"schools": [
+"Tsinghua",
+"UIUC"
+],
+"degree": "PhD",
+"orgs": [
+"Hesai Technology"
+]
 },
 {
 "name": "Xiang Shaoqing",
@@ -8645,7 +9129,16 @@
 "Tsinghua University",
 "Master's in electrical and mechanical engineering, Stanford"
 ],
-"note": "Hesai CTO"
+"note": "Hesai CTO",
+"schools": [
+"Stanford",
+"Tsinghua"
+],
+"degree": "Master's",
+"orgs": [
+"Hesai Technology",
+"Apple"
+]
 },
 {
 "name": "Sun Kai",
@@ -8660,7 +9153,14 @@
 "education": [
 "PhD Mechanical Engineering, Stanford"
 ],
-"note": "Hesai chief scientist"
+"note": "Hesai chief scientist",
+"schools": [
+"Stanford"
+],
+"degree": "PhD",
+"orgs": [
+"Hesai Technology"
+]
 }
 ],
 "news": [
@@ -8761,7 +9261,14 @@
 "education": [
 "Master's studies, Beihang University Robotics Institute"
 ],
-"note": "Started Inspire Robots in 2016 around micro servo electric cylinders, later used in dexterous robot hands"
+"note": "Started Inspire Robots in 2016 around micro servo electric cylinders, later used in dexterous robot hands",
+"schools": [
+"Beihang"
+],
+"degree": "Master's",
+"orgs": [
+"Earlier ODM custom-robot company"
+]
 }
 ],
 "founded": 2016,
@@ -9227,7 +9734,12 @@
 "Mabi AG (built its robotics division)"
 ],
 "education": [],
-"note": "Founded the company as Han's Robot Germany in 2019"
+"note": "Founded the company as Han's Robot Germany in 2019",
+"schools": [],
+"degree": null,
+"orgs": [
+"Mabi AG"
+]
 }
 ],
 "founded": 2019,
@@ -9298,7 +9810,10 @@
 "Ohio State University (tenured professor)"
 ],
 "education": [],
-"note": "Left a tenured Ohio State professorship to found LimX in 2022"
+"note": "Left a tenured Ohio State professorship to found LimX in 2022",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2022,
@@ -9398,7 +9913,12 @@
 "FrodoBots Lab"
 ],
 "education": [],
-"note": "Co-authored the BitRobot whitepaper"
+"note": "Co-authored the BitRobot whitepaper",
+"schools": [],
+"degree": null,
+"orgs": [
+"FrodoBots Lab"
+]
 }
 ],
 "news": [],
@@ -9460,7 +9980,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder of the peaq machine network"
+"note": "Co-founder of the peaq machine network",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -9558,7 +10081,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-CEO alongside Dmitri Dolgov"
+"note": "Co-CEO alongside Dmitri Dolgov",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2009,
@@ -9611,7 +10137,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "CEO of Zoox"
+"note": "CEO of Zoox",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2014,
@@ -9664,7 +10193,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO"
+"note": "Co-founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2017,
@@ -9722,7 +10254,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Founder and CEO"
+"note": "Founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2018,
@@ -9784,7 +10319,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and president of Nuro"
+"note": "Co-founder and president of Nuro",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2016,
@@ -9837,7 +10375,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO of Gatik"
+"note": "Co-founder and CEO of Gatik",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2017,
@@ -9887,7 +10428,7 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
-"tier": "listed",
+"tier": "growth",
 "region": "us",
 "founders": [
 {
@@ -9898,7 +10439,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO of PlusAI"
+"note": "Co-founder and CEO of PlusAI",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2016,
@@ -9951,7 +10495,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Chairman and CEO"
+"note": "Chairman and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2016,
@@ -10009,7 +10556,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Founder, chairman and CEO"
+"note": "Founder, chairman and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2017,
@@ -10113,7 +10663,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Founder and CEO"
+"note": "Founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2016,
@@ -10160,7 +10713,7 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
-"tier": "listed",
+"tier": "growth",
 "region": "cn",
 "founders": [],
 "founded": 2019,
@@ -10202,7 +10755,7 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
-"tier": "listed",
+"tier": "growth",
 "region": "cn",
 "founders": [],
 "founded": 2016,
@@ -10259,7 +10812,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Founder and CEO of Inceptio"
+"note": "Founder and CEO of Inceptio",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2018,
@@ -10316,7 +10872,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO of Skydio"
+"note": "Co-founder and CEO of Skydio",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2014,
@@ -10373,7 +10932,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "CEO of Epirus"
+"note": "CEO of Epirus",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2018,
@@ -10426,7 +10988,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Former teenage drone racer"
+"note": "Former teenage drone racer",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2023,
@@ -10483,7 +11048,13 @@
 "8VC"
 ],
 "education": [],
-"note": "Epirus co-founder and former 8VC partner"
+"note": "Epirus co-founder and former 8VC partner",
+"schools": [],
+"degree": null,
+"orgs": [
+"Epirus",
+"8VC"
+]
 },
 {
 "name": "Bo Marr",
@@ -10497,7 +11068,13 @@
 "Raytheon"
 ],
 "education": [],
-"note": "About ten years at Raytheon"
+"note": "About ten years at Raytheon",
+"schools": [],
+"degree": null,
+"orgs": [
+"Epirus",
+"Raytheon"
+]
 }
 ],
 "founded": 2022,
@@ -10550,7 +11127,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Serial defense tech entrepreneur"
+"note": "Serial defense tech entrepreneur",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Chad McCoy",
@@ -10560,7 +11140,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Career special operations veteran"
+"note": "Career special operations veteran",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Ian Muceus",
@@ -10570,7 +11153,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Holds over a dozen 3D printing patents"
+"note": "Holds over a dozen 3D printing patents",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -10622,7 +11208,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Chairman, president and CEO"
+"note": "Chairman, president and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1971,
@@ -10680,7 +11269,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "President and CEO"
+"note": "President and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1994,
@@ -10738,7 +11330,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Chairman and CEO"
+"note": "Chairman and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2016,
@@ -10804,7 +11399,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Founded DJI in 2006 as a student researching flight control for small unmanned aircraft"
+"note": "Founded DJI in 2006 as a student researching flight control for small unmanned aircraft",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2006,
@@ -10854,7 +11452,7 @@
 "std": "Defence autonomy and drones",
 "group": "machines",
 "old_layer": "compute",
-"tier": "listed",
+"tier": "growth",
 "region": "cn",
 "founders": [
 {
@@ -10868,7 +11466,12 @@
 "Autel Intelligent Technology (道通科技)"
 ],
 "education": [],
-"note": "Holds about 34% and also founded affiliate Autel Intelligent Technology"
+"note": "Holds about 34% and also founded affiliate Autel Intelligent Technology",
+"schools": [],
+"degree": null,
+"orgs": [
+"Autel Intelligent Technology"
+]
 },
 {
 "name": "Maxwell Lee",
@@ -10878,7 +11481,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Named as co-founder of Autel Robotics"
+"note": "Named as co-founder of Autel Robotics",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2014,
@@ -10931,7 +11537,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Chairman and legal representative. Wen Xi (文曦) is general manager"
+"note": "Chairman and legal representative. Wen Xi (文曦) is general manager",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -11045,7 +11654,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Founded JOUAV in 2010"
+"note": "Founded JOUAV in 2010",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2010,
@@ -11067,7 +11679,7 @@
 {
 "id": "c-xag",
 "name": "XAG (极飞科技)",
-"layer": "defense_autonomy",
+"layer": "vertical_robots",
 "hq": "Guangzhou, China",
 "us": false,
 "round": "Hong Kong IPO application refiled · Mar 2026 (Huatai International sole sponsor)",
@@ -11093,10 +11705,10 @@
 "tags": [],
 "verify": "V",
 "audit_note": "",
-"std": "Defence autonomy and drones",
+"std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
-"tier": "listed",
+"tier": "growth",
 "region": "cn",
 "founders": [
 {
@@ -11111,7 +11723,14 @@
 "education": [
 "Computer science, Xidian University"
 ],
-"note": "Controls 42.97% of voting rights"
+"note": "Controls 42.97% of voting rights",
+"schools": [
+"Xidian"
+],
+"degree": null,
+"orgs": [
+"Microsoft"
+]
 },
 {
 "name": "Gong Jiaqin (龚槚钦)",
@@ -11121,7 +11740,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Holds 3.38% directly"
+"note": "Holds 3.38% directly",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2012,
@@ -11138,7 +11760,7 @@
 {
 "id": "c-ehang",
 "name": "EHang (亿航智能)",
-"layer": "defense_autonomy",
+"layer": "autonomous_driving",
 "hq": "Guangzhou, China",
 "us": false,
 "round": "Q2 2026 results · Aug 2026 · 2026 revenue guidance of RMB 600M withdrawn",
@@ -11164,7 +11786,7 @@
 "tags": [],
 "verify": "V",
 "audit_note": "",
-"std": "Defence autonomy and drones",
+"std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
 "tier": "listed",
@@ -11178,7 +11800,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Founder, Chairman and CEO"
+"note": "Founder, Chairman and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -11237,7 +11862,10 @@
 "education": [
 "PhD"
 ],
-"note": "Chairman and CEO"
+"note": "Chairman and CEO",
+"schools": [],
+"degree": "PhD",
+"orgs": []
 }
 ],
 "founded": 2019,
@@ -11305,7 +11933,16 @@
 "BS and MS Computer Science, Shanghai Jiao Tong University",
 "PhD, Purdue University"
 ],
-"note": "Former JD Group VP and chief autonomous driving scientist for North America"
+"note": "Former JD Group VP and chief autonomous driving scientist for North America",
+"schools": [
+"Purdue",
+"Shanghai Jiao Tong"
+],
+"degree": "PhD",
+"orgs": [
+"JD.com",
+"Baidu"
+]
 },
 {
 "name": "Zhou Qing (周清)",
@@ -11315,7 +11952,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder quoted on the 2026 round"
+"note": "Co-founder quoted on the 2026 round",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2021,
@@ -11372,7 +12012,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Founder and CEO"
+"note": "Founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2018,
@@ -11437,7 +12080,13 @@
 "Google Brain"
 ],
 "education": [],
-"note": "Former Meta AI and Google Brain researcher"
+"note": "Former Meta AI and Google Brain researcher",
+"schools": [],
+"degree": null,
+"orgs": [
+"Meta",
+"Google"
+]
 }
 ],
 "founded": 2023,
@@ -11496,7 +12145,10 @@
 "Tsinghua University"
 ],
 "education": [],
-"note": "CEO since the company's Tsinghua spin-out"
+"note": "CEO since the company's Tsinghua spin-out",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2019,
@@ -11556,7 +12208,12 @@
 "SenseTime"
 ],
 "education": [],
-"note": "Former SenseTime vice president"
+"note": "Former SenseTime vice president",
+"schools": [],
+"degree": null,
+"orgs": [
+"SenseTime"
+]
 }
 ],
 "news": [],
@@ -11627,7 +12284,12 @@
 "High-Flyer"
 ],
 "education": [],
-"note": "Founded quant hedge fund High-Flyer, which funded DeepSeek until 2026"
+"note": "Founded quant hedge fund High-Flyer, which funded DeepSeek until 2026",
+"schools": [],
+"degree": null,
+"orgs": [
+"High-Flyer"
+]
 }
 ],
 "founded": 2023,
@@ -11686,7 +12348,12 @@
 "Microsoft"
 ],
 "education": [],
-"note": "Former Microsoft global vice president"
+"note": "Former Microsoft global vice president",
+"schools": [],
+"degree": null,
+"orgs": [
+"Microsoft"
+]
 }
 ],
 "founded": 2023,
@@ -11750,7 +12417,12 @@
 "Sogou"
 ],
 "education": [],
-"note": "Former Sogou CEO and the only remaining co-founder after July 2026"
+"note": "Former Sogou CEO and the only remaining co-founder after July 2026",
+"schools": [],
+"degree": null,
+"orgs": [
+"Sogou"
+]
 }
 ],
 "founded": 2023,
@@ -11811,7 +12483,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "CEO of ModelBest"
+"note": "CEO of ModelBest",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Liu Zhiyuan",
@@ -11823,7 +12498,10 @@
 "Tsinghua University NLP Lab"
 ],
 "education": [],
-"note": "Key figure from Tsinghua's NLP lab"
+"note": "Key figure from Tsinghua's NLP lab",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2022,
@@ -11923,7 +12601,12 @@
 "ByteDance"
 ],
 "education": [],
-"note": "Leads the ByteDance Seed team"
+"note": "Leads the ByteDance Seed team",
+"schools": [],
+"degree": null,
+"orgs": [
+"ByteDance"
+]
 }
 ],
 "news": [],
@@ -11987,7 +12670,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Barred from leaving China during the 2026 regulatory probe"
+"note": "Barred from leaving China during the 2026 regulatory probe",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Ji Yichao",
@@ -11997,7 +12683,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Zhang Tao",
@@ -12007,7 +12696,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2022,
@@ -12080,7 +12772,17 @@
 "education": [
 "Bachelor's, Southeast University"
 ],
-"note": "Former global commercialization lead for CapCut at ByteDance"
+"note": "Former global commercialization lead for CapCut at ByteDance",
+"schools": [
+"Southeast University"
+],
+"degree": "Bachelor's",
+"orgs": [
+"ByteDance",
+"Dingdong Maicai",
+"Didi",
+"Mobike"
+]
 }
 ],
 "founded": 2023,
@@ -12135,7 +12837,12 @@
 "Alibaba Qwen"
 ],
 "education": [],
-"note": "Former head of Alibaba's Qwen model team, left in March 2026"
+"note": "Former head of Alibaba's Qwen model team, left in March 2026",
+"schools": [],
+"degree": null,
+"orgs": [
+"Alibaba"
+]
 }
 ],
 "founded": 2026,
@@ -12194,7 +12901,10 @@
 "Tsinghua University Institute for AI"
 ],
 "education": [],
-"note": "Core team comes from Tsinghua's Institute for Artificial Intelligence"
+"note": "Core team comes from Tsinghua's Institute for Artificial Intelligence",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2023,
@@ -12249,7 +12959,12 @@
 "SenseTime"
 ],
 "education": [],
-"note": "Former SenseTime employee who founded Vast in 2023"
+"note": "Former SenseTime employee who founded Vast in 2023",
+"schools": [],
+"degree": null,
+"orgs": [
+"SenseTime"
+]
 }
 ],
 "founded": 2023,
@@ -12612,7 +13327,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "CEO of the two-year-old unicorn per Reuters"
+"note": "CEO of the two-year-old unicorn per Reuters",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -12676,7 +13394,12 @@
 "education": [
 "Waseda University"
 ],
-"note": "Spent about eight years at Waseda working on robot sensors and dexterous hands"
+"note": "Spent about eight years at Waseda working on robot sensors and dexterous hands",
+"schools": [
+"Waseda"
+],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2021,
@@ -12733,7 +13456,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO of JAKA"
+"note": "Co-founder and CEO of JAKA",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2014,
@@ -12786,7 +13512,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "CEO of Elite Robots"
+"note": "CEO of Elite Robots",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -12835,7 +13564,7 @@
 "std": "Mobile robots and logistics automation",
 "group": "machines",
 "old_layer": "compute",
-"tier": "listed",
+"tier": "growth",
 "region": "cn",
 "founders": [
 {
@@ -12848,7 +13577,12 @@
 "education": [
 "Electronic engineering, Hong Kong Polytechnic University"
 ],
-"note": "Studied workflows of 30+ Beijing warehouses before founding Hai in 2016"
+"note": "Studied workflows of 30+ Beijing warehouses before founding Hai in 2016",
+"schools": [
+"Hong Kong PolyU"
+],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Fang Bing (房冰)",
@@ -12858,7 +13592,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder"
+"note": "Co-founder",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Xu Shengdong (徐圣东)",
@@ -12868,7 +13605,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder"
+"note": "Co-founder",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2016,
@@ -12914,7 +13654,7 @@
 "std": "Mobile robots and logistics automation",
 "group": "machines",
 "old_layer": "compute",
-"tier": "listed",
+"tier": "growth",
 "region": "cn",
 "founders": [],
 "founded": 2014,
@@ -12976,7 +13716,14 @@
 "education": [
 "MS Control Science, Zhejiang University"
 ],
-"note": "Led Zhejiang University teams to RoboCup world titles in 2013 and 2014"
+"note": "Led Zhejiang University teams to RoboCup world titles in 2013 and 2014",
+"schools": [
+"Zhejiang University"
+],
+"degree": "Master's",
+"orgs": [
+"Xianzhi Robotics"
+]
 },
 {
 "name": "Ye Yangsheng (叶杨笙)",
@@ -12988,7 +13735,12 @@
 "education": [
 "Zhejiang University"
 ],
-"note": "Co-founder"
+"note": "Co-founder",
+"schools": [
+"Zhejiang University"
+],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2020,
@@ -13050,7 +13802,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "T1 robot won a humanoid robot soccer competition"
+"note": "T1 robot won a humanoid robot soccer competition",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2023,
@@ -13109,7 +13864,12 @@
 "Pure Rice Technology (纯米科技)"
 ],
 "education": [],
-"note": "Founder of Xiaomi-ecosystem kitchen appliance maker Chunmi"
+"note": "Founder of Xiaomi-ecosystem kitchen appliance maker Chunmi",
+"schools": [],
+"degree": null,
+"orgs": [
+"Pure Rice Technology"
+]
 },
 {
 "name": "Hu Debo (胡德波)",
@@ -13122,7 +13882,13 @@
 "ZTE"
 ],
 "education": [],
-"note": "Former Huawei and ZTE engineer"
+"note": "Former Huawei and ZTE engineer",
+"schools": [],
+"degree": null,
+"orgs": [
+"Huawei",
+"ZTE"
+]
 }
 ],
 "founded": 2023,
@@ -13175,7 +13941,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Says listing news could come as early as 2026"
+"note": "Says listing news could come as early as 2026",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Chen Chunyu (陈春玉)",
@@ -13187,7 +13956,10 @@
 "UBTech Robotics"
 ],
 "education": [],
-"note": "Over 10 years of robotics R&D including at UBTech"
+"note": "Over 10 years of robotics R&D including at UBTech",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Wu Changzheng (吴长征)",
@@ -13199,7 +13971,12 @@
 "Xiaomi"
 ],
 "education": [],
-"note": "Former head of robotics at Xiaomi"
+"note": "Former head of robotics at Xiaomi",
+"schools": [],
+"degree": null,
+"orgs": [
+"Xiaomi"
+]
 }
 ],
 "founded": 2023,
@@ -13264,7 +14041,14 @@
 "education": [
 "Computer science and electrical engineering, MIT"
 ],
-"note": "Founded the consultancy Leaf Labs"
+"note": "Founded the consultancy Leaf Labs",
+"schools": [
+"MIT"
+],
+"degree": null,
+"orgs": [
+"Leaf Labs"
+]
 },
 {
 "name": "Ariana Eisenstein",
@@ -13278,7 +14062,14 @@
 "education": [
 "SM, MIT"
 ],
-"note": "Worked at Leaf Labs before Pickle"
+"note": "Worked at Leaf Labs before Pickle",
+"schools": [
+"MIT"
+],
+"degree": "Master's",
+"orgs": [
+"Leaf Labs"
+]
 },
 {
 "name": "Dan Paluska",
@@ -13292,7 +14083,14 @@
 "education": [
 "SM, MIT"
 ],
-"note": "Consulted for Leaf Labs"
+"note": "Consulted for Leaf Labs",
+"schools": [
+"MIT"
+],
+"degree": "Master's",
+"orgs": [
+"Leaf Labs"
+]
 }
 ],
 "founded": 2018,
@@ -13349,7 +14147,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founded Coco in 2020"
+"note": "Co-founded Coco in 2020",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Brad Squicciarini",
@@ -13359,7 +14160,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founded Coco in 2020"
+"note": "Co-founded Coco in 2020",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2020,
@@ -13420,7 +14224,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Founder and CEO since 2019"
+"note": "Founder and CEO since 2019",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2019,
@@ -13477,7 +14284,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founded Diligent in 2017"
+"note": "Co-founded Diligent in 2017",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Vivian Chu",
@@ -13487,7 +14297,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founded Diligent in 2017"
+"note": "Co-founded Diligent in 2017",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2017,
@@ -13544,7 +14357,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO"
+"note": "Co-founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2015,
@@ -13612,7 +14428,12 @@
 "Synapse"
 ],
 "education": [],
-"note": "Founder of fintech Synapse, which went bankrupt"
+"note": "Founder of fintech Synapse, which went bankrupt",
+"schools": [],
+"degree": null,
+"orgs": [
+"Synapse"
+]
 },
 {
 "name": "Arjun Sethi",
@@ -13625,7 +14446,13 @@
 "Kraken"
 ],
 "education": [],
-"note": "Tribe Capital CEO and co-CEO of Kraken"
+"note": "Tribe Capital CEO and co-CEO of Kraken",
+"schools": [],
+"degree": null,
+"orgs": [
+"Tribe Capital",
+"Kraken"
+]
 },
 {
 "name": "Mike LeBlanc",
@@ -13639,7 +14466,13 @@
 "US Marine Corps"
 ],
 "education": [],
-"note": "Former Marine who co-founded Cobalt Robotics"
+"note": "Former Marine who co-founded Cobalt Robotics",
+"schools": [],
+"degree": null,
+"orgs": [
+"Cobalt Robotics",
+"US Marine Corps"
+]
 }
 ],
 "founded": 2024,
@@ -13704,7 +14537,13 @@
 "NASA"
 ],
 "education": [],
-"note": "Founder of Nauticus Robotics and 15 years at NASA"
+"note": "Founder of Nauticus Robotics and 15 years at NASA",
+"schools": [],
+"degree": null,
+"orgs": [
+"Nauticus Robotics",
+"NASA"
+]
 },
 {
 "name": "Jerry Pratt",
@@ -13717,7 +14556,12 @@
 "Figure AI"
 ],
 "education": [],
-"note": "Former CTO of Figure AI"
+"note": "Former CTO of Figure AI",
+"schools": [],
+"degree": null,
+"orgs": [
+"Figure AI"
+]
 },
 {
 "name": "Jide Akinyode",
@@ -13729,7 +14573,12 @@
 "Nauticus Robotics"
 ],
 "education": [],
-"note": "Former VP of engineering at Nauticus Robotics"
+"note": "Former VP of engineering at Nauticus Robotics",
+"schools": [],
+"degree": null,
+"orgs": [
+"Nauticus Robotics"
+]
 }
 ],
 "founded": 2024,
@@ -13828,7 +14677,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO"
+"note": "Co-founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2020,
@@ -13889,7 +14741,13 @@
 "Twice"
 ],
 "education": [],
-"note": "Former Google product manager"
+"note": "Former Google product manager",
+"schools": [],
+"degree": null,
+"orgs": [
+"Google",
+"Twice"
+]
 },
 {
 "name": "Andrew Liang",
@@ -13899,7 +14757,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founded Built Robotics in 2016"
+"note": "Co-founded Built Robotics in 2016",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2016,
@@ -13952,7 +14813,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Current CEO"
+"note": "Current CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -14021,7 +14885,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO"
+"note": "Co-founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -14084,7 +14951,12 @@
 "Amazon Robotics"
 ],
 "education": [],
-"note": "Former VP of robotics at Amazon"
+"note": "Former VP of robotics at Amazon",
+"schools": [],
+"degree": null,
+"orgs": [
+"Amazon"
+]
 }
 ],
 "founded": 2022,
@@ -14137,7 +15009,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Current CEO"
+"note": "Current CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -14193,7 +15068,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO"
+"note": "Co-founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2019,
@@ -14489,7 +15367,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Chairman of Zijin Mining"
+"note": "Chairman of Zijin Mining",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -14601,7 +15482,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "CEO per company profile"
+"note": "CEO per company profile",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2015,
@@ -14665,7 +15549,12 @@
 "BOE Technology"
 ],
 "education": [],
-"note": "Former BOE chairman who left in 2019 to chair ESWIN's parent"
+"note": "Former BOE chairman who left in 2019 to chair ESWIN's parent",
+"schools": [],
+"degree": null,
+"orgs": [
+"BOE Technology"
+]
 }
 ],
 "founded": 2016,
@@ -14813,7 +15702,7 @@
 "std": "Energy storage and batteries",
 "group": "energy",
 "old_layer": "compute",
-"tier": "listed",
+"tier": "growth",
 "region": "cn",
 "founders": [
 {
@@ -14824,7 +15713,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Founder and chairman"
+"note": "Founder and chairman",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Jason Wang",
@@ -14834,7 +15726,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO"
+"note": "Co-founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2019,
@@ -14891,7 +15786,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Controlling shareholder with about 29% effective control"
+"note": "Controlling shareholder with about 29% effective control",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Chen Liquan",
@@ -14903,7 +15801,10 @@
 "Chinese Academy of Sciences"
 ],
 "education": [],
-"note": "Academician of the Chinese Academy of Engineering"
+"note": "Academician of the Chinese Academy of Engineering",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Li Hong",
@@ -14915,7 +15816,10 @@
 "Institute of Physics, Chinese Academy of Sciences"
 ],
 "education": [],
-"note": "Researcher at the CAS Institute of Physics"
+"note": "Researcher at the CAS Institute of Physics",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2016,
@@ -14957,7 +15861,7 @@
 "std": "Energy storage and batteries",
 "group": "energy",
 "old_layer": "compute",
-"tier": "listed",
+"tier": "growth",
 "region": "cn",
 "founders": [
 {
@@ -14970,7 +15874,10 @@
 "Tsinghua University"
 ],
 "education": [],
-"note": "Tsinghua materials science professor and Chinese Academy of Sciences academician"
+"note": "Tsinghua materials science professor and Chinese Academy of Sciences academician",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2016,
@@ -15168,7 +16075,13 @@
 "Energy Singularity"
 ],
 "education": [],
-"note": "Former fusion CTO at ENN Group"
+"note": "Former fusion CTO at ENN Group",
+"schools": [],
+"degree": null,
+"orgs": [
+"ENN Group",
+"Energy Singularity"
+]
 }
 ],
 "founded": 2025,
@@ -15315,7 +16228,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Largest single shareholder with about 16.8%"
+"note": "Largest single shareholder with about 16.8%",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1993,
@@ -15424,7 +16340,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -15481,7 +16400,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -15540,7 +16462,12 @@
 "Tesla"
 ],
 "education": [],
-"note": "Former Tesla CTO"
+"note": "Former Tesla CTO",
+"schools": [],
+"degree": null,
+"orgs": [
+"Tesla"
+]
 }
 ],
 "founded": 2017,
@@ -15593,7 +16520,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -15695,7 +16625,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -15752,7 +16685,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -15809,7 +16745,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -15915,7 +16854,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -15972,7 +16914,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -16029,7 +16974,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -16086,7 +17034,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Leads the company founded by Bill Gates"
+"note": "Leads the company founded by Bill Gates",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -16138,7 +17089,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "J. Clay Sell",
@@ -16149,7 +17103,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -16205,7 +17162,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2016,
@@ -16258,7 +17218,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -16314,7 +17277,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -16370,7 +17336,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -16430,7 +17399,14 @@
 "education": [
 "MS, Stanford"
 ],
-"note": "Started as a drilling engineer at BHP"
+"note": "Started as a drilling engineer at BHP",
+"schools": [
+"Stanford"
+],
+"degree": "Master's",
+"orgs": [
+"BHP"
+]
 },
 {
 "name": "Jack Norbeck",
@@ -16442,7 +17418,12 @@
 "education": [
 "Stanford (geothermal reservoir engineering)"
 ],
-"note": ""
+"note": "",
+"schools": [
+"Stanford"
+],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2017,
@@ -16552,7 +17533,12 @@
 "Tesla"
 ],
 "education": [],
-"note": "Spent nearly two decades at Tesla leading powertrain and energy"
+"note": "Spent nearly two decades at Tesla leading powertrain and energy",
+"schools": [],
+"degree": null,
+"orgs": [
+"Tesla"
+]
 }
 ],
 "news": [],
@@ -16604,7 +17590,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -16709,7 +17698,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Justin Lopas",
@@ -16719,7 +17711,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2023,
@@ -16772,7 +17767,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -16830,7 +17828,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -16887,7 +17888,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "CEO of Anthropic"
+"note": "CEO of Anthropic",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -16942,7 +17946,13 @@
 "Tesla"
 ],
 "education": [],
-"note": "Founded xAI in 2023 and is CEO of both SpaceX and xAI"
+"note": "Founded xAI in 2023 and is CEO of both SpaceX and xAI",
+"schools": [],
+"degree": null,
+"orgs": [
+"SpaceX",
+"Tesla"
+]
 }
 ],
 "founded": 2023,
@@ -16998,7 +18008,12 @@
 "OpenAI"
 ],
 "education": [],
-"note": "OpenAI co-founder"
+"note": "OpenAI co-founder",
+"schools": [],
+"degree": null,
+"orgs": [
+"OpenAI"
+]
 },
 {
 "name": "Daniel Levy",
@@ -17010,7 +18025,12 @@
 "OpenAI"
 ],
 "education": [],
-"note": "Co-founded SSI in June 2024"
+"note": "Co-founded SSI in June 2024",
+"schools": [],
+"degree": null,
+"orgs": [
+"OpenAI"
+]
 },
 {
 "name": "Daniel Gross",
@@ -17021,7 +18041,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founded SSI in June 2024"
+"note": "Co-founded SSI in June 2024",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2024,
@@ -17076,7 +18099,12 @@
 "OpenAI"
 ],
 "education": [],
-"note": "Former OpenAI CTO"
+"note": "Former OpenAI CTO",
+"schools": [],
+"degree": null,
+"orgs": [
+"OpenAI"
+]
 }
 ],
 "founded": 2025,
@@ -17132,7 +18160,12 @@
 "Google DeepMind"
 ],
 "education": [],
-"note": "Former DeepMind researcher"
+"note": "Former DeepMind researcher",
+"schools": [],
+"degree": null,
+"orgs": [
+"Google DeepMind"
+]
 },
 {
 "name": "Ioannis Antonoglou",
@@ -17144,7 +18177,12 @@
 "Google DeepMind"
 ],
 "education": [],
-"note": "Former DeepMind researcher"
+"note": "Former DeepMind researcher",
+"schools": [],
+"degree": null,
+"orgs": [
+"Google DeepMind"
+]
 }
 ],
 "founded": 2024,
@@ -17199,7 +18237,12 @@
 "Ai2"
 ],
 "education": [],
-"note": "Interim CEO after Ali Farhadi left for Microsoft in March 2026"
+"note": "Interim CEO after Ali Farhadi left for Microsoft in March 2026",
+"schools": [],
+"degree": null,
+"orgs": [
+"Ai2"
+]
 }
 ],
 "news": [],
@@ -17251,7 +18294,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO"
+"note": "Co-founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -17309,7 +18355,12 @@
 "OpenAI"
 ],
 "education": [],
-"note": "Former OpenAI VP of research"
+"note": "Former OpenAI VP of research",
+"schools": [],
+"degree": null,
+"orgs": [
+"OpenAI"
+]
 },
 {
 "name": "Ekin Dogus Cubuk",
@@ -17321,7 +18372,12 @@
 "Google DeepMind"
 ],
 "education": [],
-"note": "Former Google DeepMind scientist"
+"note": "Former Google DeepMind scientist",
+"schools": [],
+"degree": null,
+"orgs": [
+"Google DeepMind"
+]
 }
 ],
 "founded": 2025,
@@ -17415,7 +18471,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder of Sierra"
+"note": "Co-founder of Sierra",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -17467,7 +18526,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Founded Cognition in 2024"
+"note": "Founded Cognition in 2024",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2024,
@@ -17524,7 +18586,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder"
+"note": "Co-founder",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Sualeh Asif",
@@ -17534,7 +18599,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder"
+"note": "Co-founder",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Aman Sanger",
@@ -17544,7 +18612,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder"
+"note": "Co-founder",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -17596,7 +18667,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder"
+"note": "Co-founder",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Gabe Pereyra",
@@ -17606,7 +18680,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder"
+"note": "Co-founder",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -17778,7 +18855,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "CEO of Genspark"
+"note": "CEO of Genspark",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -17831,7 +18911,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "CEO of Glean"
+"note": "CEO of Glean",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -17890,7 +18973,12 @@
 "XPeng Motors"
 ],
 "education": [],
-"note": "XPeng chairman and CEO who also leads the robotics business"
+"note": "XPeng chairman and CEO who also leads the robotics business",
+"schools": [],
+"degree": null,
+"orgs": [
+"XPeng Motors"
+]
 }
 ],
 "founded": 2016,
@@ -17951,7 +19039,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Founded UBTech in Shenzhen in 2012"
+"note": "Founded UBTech in Shenzhen in 2012",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2012,
@@ -18022,7 +19113,12 @@
 "education": [
 "PhD, Stanford University"
 ],
-"note": "Assistant professor at Peking University"
+"note": "Assistant professor at Peking University",
+"schools": [
+"Stanford"
+],
+"degree": "PhD",
+"orgs": []
 }
 ],
 "founded": 2023,
@@ -18083,7 +19179,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Founded Fourier in Shanghai in 2015"
+"note": "Founded Fourier in Shanghai in 2015",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2015,
@@ -18133,7 +19232,7 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
-"tier": "listed",
+"tier": "growth",
 "region": "cn",
 "founders": [
 {
@@ -18148,7 +19247,12 @@
 "education": [
 "PhD, Harbin Institute of Technology"
 ],
-"note": "Co-founded Leju with HIT classmates in 2016"
+"note": "Co-founded Leju with HIT classmates in 2016",
+"schools": [
+"Harbin Institute of Technology"
+],
+"degree": "PhD",
+"orgs": []
 },
 {
 "name": "Chang Lin",
@@ -18160,7 +19264,10 @@
 "education": [
 "PhD"
 ],
-"note": null
+"note": null,
+"schools": [],
+"degree": "PhD",
+"orgs": []
 },
 {
 "name": "An Ziwei",
@@ -18170,7 +19277,10 @@
 ],
 "prior": [],
 "education": [],
-"note": null
+"note": null,
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2016,
@@ -18236,7 +19346,13 @@
 "PhD, UC Berkeley",
 "BEng, Tsinghua University"
 ],
-"note": "Assistant professor at Tsinghua IIIS"
+"note": "Assistant professor at Tsinghua IIIS",
+"schools": [
+"Tsinghua",
+"UC Berkeley"
+],
+"degree": "PhD",
+"orgs": []
 }
 ],
 "founded": 2023,
@@ -18304,7 +19420,13 @@
 "PhD, University of Southern California",
 "BEng, Tsinghua University"
 ],
-"note": "Largest individual shareholder at about 26.8%"
+"note": "Largest individual shareholder at about 26.8%",
+"schools": [
+"Tsinghua",
+"USC"
+],
+"degree": "PhD",
+"orgs": []
 },
 {
 "name": "Zhao Xing",
@@ -18318,7 +19440,12 @@
 "education": [
 "PhD, MIT"
 ],
-"note": null
+"note": null,
+"schools": [
+"MIT"
+],
+"degree": "PhD",
+"orgs": []
 },
 {
 "name": "Xu Huazhe",
@@ -18333,7 +19460,12 @@
 "education": [
 "PhD, UC Berkeley"
 ],
-"note": "Heads the TEA Lab at Tsinghua"
+"note": "Heads the TEA Lab at Tsinghua",
+"schools": [
+"UC Berkeley"
+],
+"degree": "PhD",
+"orgs": []
 }
 ],
 "founded": 2023,
@@ -18398,7 +19530,12 @@
 "Dogotix robot-dog startup (acquired by XPeng 2020)"
 ],
 "education": [],
-"note": "Led XPeng's robotics unit that built its first humanoid PX5 before leaving in 2023 to found EngineAI in Shenzhen"
+"note": "Led XPeng's robotics unit that built its first humanoid PX5 before leaving in 2023 to found EngineAI in Shenzhen",
+"schools": [],
+"degree": null,
+"orgs": [
+"Pengxing Intelligence"
+]
 }
 ],
 "founded": 2023,
@@ -18463,7 +19600,12 @@
 "education": [
 "BEng Electronic Engineering, Tsinghua University"
 ],
-"note": "Born 1998 and left a Tsinghua PhD to found the company in September 2023"
+"note": "Born 1998 and left a Tsinghua PhD to found the company in September 2023",
+"schools": [
+"Tsinghua"
+],
+"degree": "Bachelor's",
+"orgs": []
 },
 {
 "name": "Zhang Shipu (张世璞)",
@@ -18473,7 +19615,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO per 36Kr, no further background given"
+"note": "Co-founder and CEO per 36Kr, no further background given",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2023,
@@ -18541,7 +19686,12 @@
 "Baidu Xiaodu robot team (lead)"
 ],
 "education": [],
-"note": "More than 17 years in AI and robotics R&D and left big tech in late 2022 to found Astribot in Shenzhen"
+"note": "More than 17 years in AI and robotics R&D and left big tech in late 2022 to found Astribot in Shenzhen",
+"schools": [],
+"degree": null,
+"orgs": [
+"Tencent"
+]
 }
 ],
 "founded": 2022,
@@ -18607,7 +19757,14 @@
 "OPPO"
 ],
 "education": [],
-"note": "Former chief scientist at XPeng and OPPO"
+"note": "Former chief scientist at XPeng and OPPO",
+"schools": [],
+"degree": null,
+"orgs": [
+"Microsoft",
+"XPeng",
+"OPPO"
+]
 }
 ],
 "founded": 2023,
@@ -18668,7 +19825,10 @@
 ],
 "prior": [],
 "education": [],
-"note": null
+"note": null,
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2023,
@@ -18729,7 +19889,10 @@
 ],
 "prior": [],
 "education": [],
-"note": null
+"note": null,
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2024,
@@ -18793,7 +19956,13 @@
 "education": [
 "PhD"
 ],
-"note": "Former autonomous-driving CTO of Huawei's auto unit"
+"note": "Former autonomous-driving CTO of Huawei's auto unit",
+"schools": [],
+"degree": "PhD",
+"orgs": [
+"Huawei",
+"DJI"
+]
 },
 {
 "name": "Li Zhenyu (李震宇)",
@@ -18805,7 +19974,12 @@
 "Baidu Intelligent Driving Group (president)"
 ],
 "education": [],
-"note": "Led Baidu Apollo and the Apollo Go robotaxi business"
+"note": "Led Baidu Apollo and the Apollo Go robotaxi business",
+"schools": [],
+"degree": null,
+"orgs": [
+"Baidu"
+]
 },
 {
 "name": "Ding Wenchao (丁文超)",
@@ -18821,7 +19995,12 @@
 "education": [
 "PhD"
 ],
-"note": "Joined Huawei through its Genius Youth program"
+"note": "Joined Huawei through its Genius Youth program",
+"schools": [],
+"degree": "PhD",
+"orgs": [
+"Huawei"
+]
 }
 ],
 "founded": 2025,
@@ -18887,7 +20066,16 @@
 "education": [
 "Engineering doctorate, Department of Automation, Tsinghua University"
 ],
-"note": "Former Horizon Robotics visual perception lead who founded the Beijing world-model company in 2023"
+"note": "Former Horizon Robotics visual perception lead who founded the Beijing world-model company in 2023",
+"schools": [
+"Tsinghua"
+],
+"degree": "PhD",
+"orgs": [
+"Horizon Robotics",
+"Jianzhi Robotics",
+"Microsoft"
+]
 }
 ],
 "founded": 2023,
@@ -18945,7 +20133,14 @@
 "education": [
 "University of Toronto"
 ],
-"note": "Former head of embodied AI at Midea"
+"note": "Former head of embodied AI at Midea",
+"schools": [
+"University of Toronto"
+],
+"degree": null,
+"orgs": [
+"Midea"
+]
 }
 ],
 "news": [],
@@ -18961,7 +20156,7 @@
 {
 "id": "c-robosense",
 "name": "RoboSense (速腾聚创)",
-"layer": "components",
+"layer": "power_sensing_semis",
 "hq": "China",
 "us": false,
 "round": "Listed",
@@ -18991,8 +20186,8 @@
 "tags": [],
 "verify": "B",
 "audit_note": "",
-"std": "Components",
-"group": "machines",
+"std": "Power and sensing chips",
+"group": "semis",
 "old_layer": "compute",
 "tier": "listed",
 "region": "cn",
@@ -19007,7 +20202,12 @@
 "RoboSense (COO, co-founder)"
 ],
 "education": [],
-"note": "Co-founded RoboSense in 2014 with his elder brother Qiu Chunxin, who is chairman and chief scientist"
+"note": "Co-founded RoboSense in 2014 with his elder brother Qiu Chunxin, who is chairman and chief scientist",
+"schools": [],
+"degree": null,
+"orgs": [
+"RoboSense"
+]
 }
 ],
 "founded": 2014,
@@ -19077,7 +20277,14 @@
 "education": [
 "Master's, University of Cambridge"
 ],
-"note": "Daughter of Changying Precision chairman Chen Qixing. The firm began as Changying's automation division and became independent as Tianji in 2021"
+"note": "Daughter of Changying Precision chairman Chen Qixing. The firm began as Changying's automation division and became independent as Tianji in 2021",
+"schools": [
+"Cambridge"
+],
+"degree": "Master's",
+"orgs": [
+"Changying Precision"
+]
 }
 ],
 "founded": 2015,
@@ -19127,7 +20334,7 @@
 "std": "Industrial arms and cobots",
 "group": "machines",
 "old_layer": "compute",
-"tier": "listed",
+"tier": "growth",
 "region": "cn",
 "founders": [
 {
@@ -19147,7 +20354,17 @@
 "Master's, Peking University",
 "PhD candidate, Harbin Institute of Technology"
 ],
-"note": "Only remaining co-founder. Han Fengtao (now Spirit AI founder) and Cao Hua sold out in 2024 and 2021"
+"note": "Only remaining co-founder. Han Fengtao (now Spirit AI founder) and Cao Hua sold out in 2024 and 2021",
+"schools": [
+"Harbin Institute of Technology",
+"Harbin University of Science and Technology",
+"Peking University"
+],
+"degree": "PhD",
+"orgs": [
+"Ericsson",
+"Beijing Peiteng Technology"
+]
 }
 ],
 "founded": 2014,
@@ -19214,7 +20431,14 @@
 "education": [
 "BS and MS Mechanical Engineering, Shandong University"
 ],
-"note": "Started Dobot in a Shenzhen apartment in July 2015 with Shandong University alumni"
+"note": "Started Dobot in a Shenzhen apartment in July 2015 with Shandong University alumni",
+"schools": [
+"Shandong University"
+],
+"degree": "Master's",
+"orgs": [
+"Medical device company"
+]
 }
 ],
 "founded": 2015,
@@ -19271,7 +20495,10 @@
 ],
 "prior": [],
 "education": [],
-"note": null
+"note": null,
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Li Hongbo",
@@ -19281,7 +20508,10 @@
 ],
 "prior": [],
 "education": [],
-"note": null
+"note": null,
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -19347,7 +20577,14 @@
 "education": [
 "Hong Kong University of Science and Technology"
 ],
-"note": "Founded Pudu in Shenzhen in 2016 after helping start tech outlet Leiphone"
+"note": "Founded Pudu in Shenzhen in 2016 after helping start tech outlet Leiphone",
+"schools": [
+"HKUST"
+],
+"degree": null,
+"orgs": [
+"Leiphone"
+]
 }
 ],
 "founded": 2016,
@@ -19364,7 +20601,7 @@
 {
 "id": "c-deep-robotics",
 "name": "Deep Robotics (云深处)",
-"layer": "mobile_logistics",
+"layer": "vertical_robots",
 "hq": "China",
 "us": false,
 "round": "IPO prospectus submitted · 2026 · after $71M+ Series C (Dec 2025)",
@@ -19394,10 +20631,10 @@
 "tags": [],
 "verify": "S",
 "audit_note": "",
-"std": "Mobile robots and logistics automation",
+"std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
-"tier": "listed",
+"tier": "growth",
 "region": "cn",
 "founders": [
 {
@@ -19412,7 +20649,12 @@
 "education": [
 "PhD Control Science and Engineering, Zhejiang University"
 ],
-"note": "Zhejiang University professor and controlling shareholder"
+"note": "Zhejiang University professor and controlling shareholder",
+"schools": [
+"Zhejiang University"
+],
+"degree": "PhD",
+"orgs": []
 },
 {
 "name": "Li Chao",
@@ -19424,7 +20666,12 @@
 "Hangzhou Nanjiang Robotics (algorithm engineer)"
 ],
 "education": [],
-"note": "Holds 5.2% and acts in concert with Zhu"
+"note": "Holds 5.2% and acts in concert with Zhu",
+"schools": [],
+"degree": null,
+"orgs": [
+"Hangzhou Nanjiang Robotics"
+]
 }
 ],
 "founded": 2017,
@@ -19493,7 +20740,13 @@
 "City Storage Systems (CloudKitchens)"
 ],
 "education": [],
-"note": "Co-founder of Uber"
+"note": "Co-founder of Uber",
+"schools": [],
+"degree": null,
+"orgs": [
+"Uber",
+"City Storage Systems"
+]
 }
 ],
 "founded": 2026,
@@ -19554,7 +20807,12 @@
 "MIT"
 ],
 "education": [],
-"note": "MIT professor and former TRI SVP of Large Behavior Models"
+"note": "MIT professor and former TRI SVP of Large Behavior Models",
+"schools": [],
+"degree": null,
+"orgs": [
+"MIT"
+]
 }
 ],
 "founded": 2026,
@@ -19609,7 +20867,10 @@
 "background": [],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO"
+"note": "Co-founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -19713,7 +20974,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-author of ALOHA robot learning research"
+"note": "Co-author of ALOHA robot learning research",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Cheng Chi",
@@ -19723,7 +20987,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-author of Diffusion Policy research"
+"note": "Co-author of Diffusion Policy research",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2023,
@@ -19788,7 +21055,13 @@
 "Justin.tv"
 ],
 "education": [],
-"note": "Founder and former CEO of Cruise"
+"note": "Founder and former CEO of Cruise",
+"schools": [],
+"degree": null,
+"orgs": [
+"Cruise",
+"Justin.tv"
+]
 },
 {
 "name": "Paril Jain",
@@ -19800,7 +21073,12 @@
 "Tesla"
 ],
 "education": [],
-"note": "Former Tesla AI tech lead"
+"note": "Former Tesla AI tech lead",
+"schools": [],
+"degree": null,
+"orgs": [
+"Tesla"
+]
 },
 {
 "name": "Luke Holoubek",
@@ -19812,7 +21090,12 @@
 "Cruise"
 ],
 "education": [],
-"note": "Former technical advisor to Cruise's CTO"
+"note": "Former technical advisor to Cruise's CTO",
+"schools": [],
+"degree": null,
+"orgs": [
+"Cruise"
+]
 }
 ],
 "founded": 2024,
@@ -19917,7 +21200,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder, CEO and chief engineer"
+"note": "Co-founder, CEO and chief engineer",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -20011,7 +21297,10 @@
 "background": [],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO"
+"note": "Co-founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -20073,7 +21362,12 @@
 "C&S Wholesale Grocers"
 ],
 "education": [],
-"note": "Founder of Symbotic"
+"note": "Founder of Symbotic",
+"schools": [],
+"degree": null,
+"orgs": [
+"C&S Wholesale Grocers"
+]
 }
 ],
 "founded": 2007,
@@ -20135,7 +21429,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "CEO"
+"note": "CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2014,
@@ -20196,7 +21493,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Founder and CEO"
+"note": "Founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2018,
@@ -20341,7 +21641,13 @@
 "PrimeSense"
 ],
 "education": [],
-"note": "Co-founder. Lyte's founding team came from Apple and PrimeSense"
+"note": "Co-founder. Lyte's founding team came from Apple and PrimeSense",
+"schools": [],
+"degree": null,
+"orgs": [
+"Apple",
+"PrimeSense"
+]
 }
 ],
 "founded": 2021,
@@ -20396,7 +21702,12 @@
 "Intuitive"
 ],
 "education": [],
-"note": "CEO of Intuitive"
+"note": "CEO of Intuitive",
+"schools": [],
+"degree": null,
+"orgs": [
+"Intuitive"
+]
 }
 ],
 "founded": 1995,
@@ -20496,7 +21807,10 @@
 "background": [],
 "prior": [],
 "education": [],
-"note": "CEO"
+"note": "CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2020,
@@ -20551,7 +21865,10 @@
 "background": [],
 "prior": [],
 "education": [],
-"note": "Founder and CEO"
+"note": "Founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2018,
@@ -20651,7 +21968,12 @@
 "Isilon Systems"
 ],
 "education": [],
-"note": "Co-founder of data storage company Isilon Systems"
+"note": "Co-founder of data storage company Isilon Systems",
+"schools": [],
+"degree": null,
+"orgs": [
+"Isilon Systems"
+]
 }
 ],
 "founded": 2018,
@@ -20706,7 +22028,10 @@
 "background": [],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO"
+"note": "Co-founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2022,
@@ -20807,7 +22132,12 @@
 "SpaceX"
 ],
 "education": [],
-"note": "Former SpaceX engineer"
+"note": "Former SpaceX engineer",
+"schools": [],
+"degree": null,
+"orgs": [
+"SpaceX"
+]
 },
 {
 "name": "Noah McGuinness",
@@ -20819,7 +22149,12 @@
 "SpaceX"
 ],
 "education": [],
-"note": "Former SpaceX engineer"
+"note": "Former SpaceX engineer",
+"schools": [],
+"degree": null,
+"orgs": [
+"SpaceX"
+]
 }
 ],
 "founded": 2024,
@@ -20994,7 +22329,10 @@
 "background": [],
 "prior": [],
 "education": [],
-"note": "Founder and CEO"
+"note": "Founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -21050,7 +22388,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Started Gecko from his college dorm room"
+"note": "Started Gecko from his college dorm room",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2013,
@@ -21161,7 +22502,12 @@
 "NVIDIA"
 ],
 "education": [],
-"note": "Former NVIDIA global VP and China general manager"
+"note": "Former NVIDIA global VP and China general manager",
+"schools": [],
+"degree": null,
+"orgs": [
+"NVIDIA"
+]
 }
 ],
 "founded": 2020,
@@ -21231,7 +22577,14 @@
 "education": [
 "Master's, Tsinghua University Institute of Microelectronics"
 ],
-"note": "Former global head of GPU SoC design at AMD"
+"note": "Former global head of GPU SoC design at AMD",
+"schools": [
+"Tsinghua"
+],
+"degree": "Master's",
+"orgs": [
+"AMD"
+]
 },
 {
 "name": "Peng Li",
@@ -21243,7 +22596,12 @@
 "AMD"
 ],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": [
+"AMD"
+]
 },
 {
 "name": "Yang Jian",
@@ -21255,7 +22613,12 @@
 "AMD"
 ],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": [
+"AMD"
+]
 }
 ],
 "founded": 2020,
@@ -21327,7 +22690,12 @@
 "SenseTime"
 ],
 "education": [],
-"note": "Former president of SenseTime"
+"note": "Former president of SenseTime",
+"schools": [],
+"degree": null,
+"orgs": [
+"SenseTime"
+]
 },
 {
 "name": "Jiao Guofang",
@@ -21339,7 +22707,12 @@
 "Huawei"
 ],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": [
+"Huawei"
+]
 },
 {
 "name": "Lingjie Xu",
@@ -21349,7 +22722,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Left the company in 2023"
+"note": "Left the company in 2023",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2019,
@@ -21423,7 +22799,14 @@
 "education": [
 "Electrical engineering, Tsinghua University"
 ],
-"note": "More than 20 years in Silicon Valley"
+"note": "More than 20 years in Silicon Valley",
+"schools": [
+"Tsinghua"
+],
+"degree": null,
+"orgs": [
+"AMD"
+]
 },
 {
 "name": "Zhang Yalin",
@@ -21435,7 +22818,12 @@
 "AMD"
 ],
 "education": [],
-"note": "Former core leader of AMD global chip R&D"
+"note": "Former core leader of AMD global chip R&D",
+"schools": [],
+"degree": null,
+"orgs": [
+"AMD"
+]
 }
 ],
 "founded": 2018,
@@ -21499,7 +22887,12 @@
 "Oracle"
 ],
 "education": [],
-"note": "Spent about 10 years at Oracle"
+"note": "Spent about 10 years at Oracle",
+"schools": [],
+"degree": null,
+"orgs": [
+"Oracle"
+]
 }
 ],
 "founded": 2015,
@@ -21554,7 +22947,7 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
-"tier": "listed",
+"tier": "growth",
 "region": "cn",
 "founders": [
 {
@@ -21565,7 +22958,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2021,
@@ -21626,7 +23022,12 @@
 "education": [
 "PhD computer science, University of Science and Technology of China"
 ],
-"note": "Co-founded the company with his brother Chen Yunji out of a CAS research project"
+"note": "Co-founded the company with his brother Chen Yunji out of a CAS research project",
+"schools": [
+"USTC"
+],
+"degree": "PhD",
+"orgs": []
 }
 ],
 "founded": 2016,
@@ -21692,7 +23093,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2014,
@@ -21804,7 +23208,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Spoke as NAURA president at the CEPEA forum in September 2026"
+"note": "Spoke as NAURA president at the CEPEA forum in September 2026",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2001,
@@ -21873,7 +23280,13 @@
 "Applied Materials"
 ],
 "education": [],
-"note": "Founded AMEC at age 60 after senior roles at Applied Materials and Lam"
+"note": "Founded AMEC at age 60 after senior roles at Applied Materials and Lam",
+"schools": [],
+"degree": null,
+"orgs": [
+"Lam Research",
+"Applied Materials"
+]
 }
 ],
 "founded": 2004,
@@ -21939,7 +23352,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2021,
@@ -21996,7 +23412,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2002,
@@ -22057,7 +23476,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Liang Mong Song",
@@ -22067,7 +23489,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2000,
@@ -22133,7 +23558,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1996,
@@ -22199,7 +23627,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1972,
@@ -22269,7 +23700,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2016,
@@ -22324,7 +23758,7 @@
 "std": "Memory",
 "group": "semis",
 "old_layer": "compute",
-"tier": "listed",
+"tier": "growth",
 "region": "cn",
 "founders": [
 {
@@ -22335,7 +23769,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2016,
@@ -22447,7 +23884,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1987,
@@ -22509,7 +23949,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2008,
@@ -22671,7 +24114,10 @@
 ],
 "prior": [],
 "education": [],
-"note": ""
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1996,
@@ -22729,7 +24175,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "President and CEO"
+"note": "President and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1967,
@@ -22787,7 +24236,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "President and CEO"
+"note": "President and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1980,
@@ -22845,7 +24297,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "President and CEO"
+"note": "President and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -22902,7 +24357,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "President and CEO"
+"note": "President and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1986,
@@ -22960,7 +24418,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "President and CEO"
+"note": "President and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1988,
@@ -23018,7 +24479,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "CEO"
+"note": "CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1968,
@@ -23076,7 +24540,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "President and CEO"
+"note": "President and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -23137,7 +24604,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Chairman and CEO"
+"note": "Chairman and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1978,
@@ -23195,7 +24665,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Chairman and CEO"
+"note": "Chairman and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1988,
@@ -23265,7 +24738,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Chair and CEO"
+"note": "Chair and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1969,
@@ -23323,7 +24799,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "CEO"
+"note": "CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -23384,7 +24863,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Chairman and CEO"
+"note": "Chairman and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1995,
@@ -23450,7 +24932,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "CEO"
+"note": "CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -23511,7 +24996,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Harvard dropout"
+"note": "Harvard dropout",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Robert Wachen",
@@ -23521,7 +25009,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Harvard dropout"
+"note": "Harvard dropout",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Chris Zhu",
@@ -23531,7 +25022,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Harvard dropout"
+"note": "Harvard dropout",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2022,
@@ -23584,7 +25078,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO"
+"note": "Co-founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2017,
@@ -23641,7 +25138,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO"
+"note": "Co-founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Sudeep Bhoja",
@@ -23651,7 +25151,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CTO"
+"note": "Co-founder and CTO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -23705,7 +25208,12 @@
 "Google"
 ],
 "education": [],
-"note": "Led AI software for Google TPUs"
+"note": "Led AI software for Google TPUs",
+"schools": [],
+"degree": null,
+"orgs": [
+"Google"
+]
 },
 {
 "name": "Mike Gunter",
@@ -23717,7 +25225,12 @@
 "Google"
 ],
 "education": [],
-"note": "Lead designer of TPU hardware"
+"note": "Lead designer of TPU hardware",
+"schools": [],
+"degree": null,
+"orgs": [
+"Google"
+]
 }
 ],
 "founded": 2023,
@@ -23774,7 +25287,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "CEO"
+"note": "CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -23826,7 +25342,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Chairman, president and CEO"
+"note": "Chairman, president and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1930,
@@ -23884,7 +25403,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Chairperson and CEO"
+"note": "Chairperson and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2004,
@@ -23942,7 +25464,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "CEO"
+"note": "CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2017,
@@ -24000,7 +25525,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "President and CEO"
+"note": "President and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2008,
@@ -24062,7 +25590,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "CEO"
+"note": "CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -24123,7 +25654,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO"
+"note": "Co-founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2015,
@@ -24180,7 +25714,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Founder and CEO"
+"note": "Founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -24272,7 +25809,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Founder, president and CEO"
+"note": "Founder, president and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 1993,
@@ -24330,7 +25870,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO"
+"note": "Co-founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2017,
@@ -24392,7 +25935,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "Co-founder and CEO"
+"note": "Co-founder and CEO",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2018,
@@ -24451,7 +25997,12 @@
 "Topsy"
 ],
 "education": [],
-"note": "Sold Topsy to Apple in 2013"
+"note": "Sold Topsy to Apple in 2013",
+"schools": [],
+"degree": null,
+"orgs": [
+"Topsy"
+]
 },
 {
 "name": "Ce Zhang",
@@ -24464,7 +26015,10 @@
 "University of Chicago"
 ],
 "education": [],
-"note": "Former ETH Zurich and University of Chicago professor"
+"note": "Former ETH Zurich and University of Chicago professor",
+"schools": [],
+"degree": null,
+"orgs": []
 },
 {
 "name": "Percy Liang",
@@ -24476,7 +26030,10 @@
 "Stanford University"
 ],
 "education": [],
-"note": "Stanford professor"
+"note": "Stanford professor",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "founded": 2022,
@@ -24529,7 +26086,10 @@
 ],
 "prior": [],
 "education": [],
-"note": "CEO, staying on after the acquisition"
+"note": "CEO, staying on after the acquisition",
+"schools": [],
+"degree": null,
+"orgs": []
 }
 ],
 "news": [],
@@ -26073,8 +27633,7 @@
 "leads": 2,
 "lead_rate": 0.67,
 "tiers": {
-"growth": 2,
-"listed": 1
+"growth": 3
 },
 "groups": {
 "models": 1,
@@ -27164,9 +28723,9 @@
 "leads": 1,
 "lead_rate": 0.09,
 "tiers": {
-"listed": 3,
+"growth": 7,
 "early": 2,
-"growth": 6
+"listed": 2
 },
 "groups": {
 "models": 2,
@@ -27179,6 +28738,7 @@
 },
 "median_val": 6000000000.0,
 "labels": [
+"Growth-stage",
 "Cross-stack"
 ]
 }
@@ -27196,7 +28756,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1,
+"growth": 1,
 "early": 1
 },
 "groups": {
@@ -27225,7 +28785,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "models": 1
@@ -28471,8 +30031,8 @@
 "leads": 1,
 "lead_rate": 0.08,
 "tiers": {
-"listed": 5,
-"growth": 7,
+"growth": 9,
+"listed": 3,
 "early": 1
 },
 "groups": {
@@ -28487,6 +30047,7 @@
 "median_val": 5000000000.0,
 "labels": [
 "Corporate strategic",
+"Growth-stage",
 "Cross-stack"
 ]
 }
@@ -28504,9 +30065,9 @@
 "leads": 1,
 "lead_rate": 0.11,
 "tiers": {
-"listed": 3,
-"growth": 4,
-"early": 2
+"growth": 6,
+"early": 2,
+"listed": 1
 },
 "groups": {
 "machines": 7,
@@ -28518,6 +30079,7 @@
 },
 "median_val": null,
 "labels": [
+"Growth-stage",
 "Autonomous machines specialist"
 ]
 }
@@ -28535,8 +30097,8 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 2,
-"growth": 1
+"growth": 2,
+"listed": 1
 },
 "groups": {
 "machines": 3
@@ -28547,7 +30109,7 @@
 "median_val": null,
 "labels": [
 "Corporate strategic",
-"Late and listed",
+"Growth-stage",
 "Autonomous machines specialist"
 ]
 }
@@ -28565,7 +30127,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -32219,7 +33781,7 @@
 "leads": 1,
 "lead_rate": 1.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -32246,7 +33808,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -32273,7 +33835,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -32300,7 +33862,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -32327,8 +33889,8 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 2,
-"growth": 1
+"listed": 1,
+"growth": 2
 },
 "groups": {
 "machines": 2,
@@ -32340,7 +33902,7 @@
 "median_val": null,
 "labels": [
 "Corporate strategic",
-"Late and listed"
+"Growth-stage"
 ]
 }
 },
@@ -32528,7 +34090,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -32555,7 +34117,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -32582,7 +34144,7 @@
 "leads": 1,
 "lead_rate": 1.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -33407,8 +34969,7 @@
 "leads": 1,
 "lead_rate": 0.5,
 "tiers": {
-"listed": 1,
-"growth": 1
+"growth": 2
 },
 "groups": {
 "machines": 2
@@ -33420,6 +34981,7 @@
 "median_val": null,
 "labels": [
 "Leads rounds",
+"Growth-stage",
 "Autonomous machines specialist"
 ]
 }
@@ -33437,7 +34999,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -33464,7 +35026,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -33491,7 +35053,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -33518,7 +35080,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -33545,7 +35107,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -34128,8 +35690,8 @@
 "leads": 1,
 "lead_rate": 0.12,
 "tiers": {
-"growth": 5,
-"listed": 2,
+"growth": 6,
+"listed": 1,
 "early": 1
 },
 "groups": {
@@ -34306,8 +35868,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"growth": 2,
-"listed": 1
+"growth": 3
 },
 "groups": {
 "models": 2,
@@ -34553,8 +36114,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"growth": 2,
-"listed": 1
+"growth": 3
 },
 "groups": {
 "models": 1,
@@ -34785,9 +36345,9 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"growth": 1,
+"growth": 2,
 "early": 1,
-"listed": 2
+"listed": 1
 },
 "groups": {
 "models": 1,
@@ -35114,8 +36674,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"growth": 1,
-"listed": 1,
+"growth": 2,
 "early": 1
 },
 "groups": {
@@ -35127,7 +36686,7 @@
 },
 "median_val": 3200000000.0,
 "labels": [
-"Generalist"
+"Growth-stage"
 ]
 }
 },
@@ -36151,9 +37710,9 @@
 "leads": 1,
 "lead_rate": 0.25,
 "tiers": {
-"listed": 2,
+"growth": 2,
 "early": 1,
-"growth": 1
+"listed": 1
 },
 "groups": {
 "machines": 3,
@@ -36182,8 +37741,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1,
-"growth": 1
+"growth": 2
 },
 "groups": {
 "machines": 2
@@ -36193,6 +37751,7 @@
 },
 "median_val": null,
 "labels": [
+"Growth-stage",
 "Autonomous machines specialist"
 ]
 }
@@ -36210,7 +37769,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -36237,7 +37796,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -38053,8 +39612,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1,
-"growth": 1
+"growth": 2
 },
 "groups": {
 "energy": 1,
@@ -38065,7 +39623,8 @@
 },
 "median_val": 3000000000.0,
 "labels": [
-"Corporate strategic"
+"Corporate strategic",
+"Growth-stage"
 ]
 }
 },
@@ -40188,7 +41747,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -40973,7 +42532,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -41000,7 +42559,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -41027,7 +42586,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -41054,7 +42613,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "machines": 1
@@ -43223,7 +44782,8 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 2
+"listed": 1,
+"growth": 1
 },
 "groups": {
 "semis": 2
@@ -43233,7 +44793,6 @@
 },
 "median_val": null,
 "labels": [
-"Late and listed",
 "Semiconductors specialist"
 ]
 }
@@ -43386,7 +44945,8 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 2
+"listed": 1,
+"growth": 1
 },
 "groups": {
 "semis": 2
@@ -43396,7 +44956,6 @@
 },
 "median_val": null,
 "labels": [
-"Late and listed",
 "Semiconductors specialist"
 ]
 }
@@ -43468,7 +45027,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "semis": 1
@@ -43495,7 +45054,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "semis": 1
@@ -43522,7 +45081,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "semis": 1
@@ -43549,7 +45108,7 @@
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"growth": 1
 },
 "groups": {
 "semis": 1

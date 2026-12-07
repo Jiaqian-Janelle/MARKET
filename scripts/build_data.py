@@ -272,7 +272,7 @@ for c in companies:
 LAYERS = [(k, re.sub(r'\s*\(.*?\)', '', n), (re.search(r'\((.*?)\)', n) or [None, ''])[1], g) for k, (n, g) in IND.items() if any(c['layer'] == k for c in companies)]
 
 # ---- tiers, regions, founders ----
-TIER = {'public': 'listed', 'pipeline': 'listed', 'big': 'listed', 'late': 'growth', 'seed': 'early', 'early': 'early'}
+TIER = {'public': 'listed', 'pipeline': 'growth', 'big': 'listed', 'late': 'growth', 'seed': 'early', 'early': 'early'}
 CN = re.compile(r'China|Beijing|Shanghai|Shenzhen|Hangzhou|Suzhou|Nanjing|Guangzhou|Hong Kong|Hefei|Wuhan|Chengdu|Xi.an|Dongguan|Ningbo|Changzhou|Tianjin|Changsha|Chongqing|Jinan|Qingdao|Xiamen|Wuxi|Foshan|Zhuhai')
 FOUNDERS = {}
 fe = pathlib.Path(__file__).resolve().parents[1] / 'data' / 'source' / 'founders.json'
@@ -283,7 +283,8 @@ for c in companies:
     c['region'] = 'us' if c['us'] else 'cn' if CN.search(c['hq'] or '') else 'other'
     f = FOUNDERS.get(c['id']) or FOUNDERS.get(c['name']) or EXP_FOUNDERS.get(c['name'])
     if f:
-        c['founders'] = f.get('founders', [])
+        import founder_norm as FN
+        c['founders'] = [FN.normalise(dict(x)) for x in f.get('founders', [])]
         if f.get('founded'): c['founded'] = f['founded']
         for src in f.get('sources', []):
             if list(src) not in c['sources']: c['sources'].append(list(src))

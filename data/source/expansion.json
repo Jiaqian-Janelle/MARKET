@@ -1221,7 +1221,7 @@
  },
  {
   "name": "XAG (极飞科技)",
-  "industry": "defense_autonomy",
+  "industry": "vertical_robots",
   "region": "cn",
   "hq": "Guangzhou, China",
   "founded": 2012,
@@ -1285,7 +1285,7 @@
  },
  {
   "name": "EHang (亿航智能)",
-  "industry": "defense_autonomy",
+  "industry": "autonomous_driving",
   "region": "cn",
   "hq": "Guangzhou, China",
   "founded": null,
@@ -7486,7 +7486,7 @@
  },
  {
   "name": "RoboSense (速腾聚创)",
-  "industry": "components",
+  "industry": "power_sensing_semis",
   "region": "cn",
   "hq": "China",
   "founded": null,
@@ -7682,7 +7682,7 @@
  },
  {
   "name": "Deep Robotics (云深处)",
-  "industry": "mobile_logistics",
+  "industry": "vertical_robots",
   "region": "cn",
   "hq": "China",
   "founded": null,
