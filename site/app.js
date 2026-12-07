@@ -508,7 +508,7 @@ function renderAnalysis() {
   if (F.length) {
     const bg = {}; F.forEach(f => (f.background || []).forEach(b => bg[b] = (bg[b] || 0) + 1));
     const prior = {}; F.forEach(f => (f.prior || []).slice(0, 2).forEach(p => { const k = p.replace(/\s*\(.*?\)/, '').trim(); prior[k] = (prior[k] || 0) + 1; }));
-    const edu = {}; F.forEach(f => (f.education || []).forEach(e => { const m = e.split(',').pop().trim(); if (m) edu[m] = (edu[m] || 0) + 1; }));
+    const edu = {}; F.forEach(f => (f.education || []).forEach(e => { const m = e.split(',').pop().replace(/\s*\(.*?\)/, '').trim(); if (m) edu[m] = (edu[m] || 0) + 1; }));
     const top = o => Object.entries(o).sort((a, b) => b[1] - a[1]);
     const share = k => (bg[k] || 0) / F.length;
     $('#a-fnd-t').textContent = `${F.length} founders across ${withF.length} startups. ${pct(share('academia'))} come from academia, ${pct(share('bigtech'))} from big tech and ${pct(share('repeat_founder'))} have founded a company before.`;

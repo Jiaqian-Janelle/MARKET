@@ -1,0 +1,1982 @@
+{
+ "c-sima-ai": {
+  "founders": [
+   {
+    "name": "Krishna Rangasayee",
+    "role": "Founder and CEO",
+    "background": [
+     "industry",
+     "startup"
+    ],
+    "prior": [
+     "Groq (COO)",
+     "Xilinx (EVP Global Sales, 18 years)",
+     "Altera",
+     "Cypress Semiconductor"
+    ],
+    "education": [],
+    "note": "Spent 18 years at Xilinx, last as EVP of global sales"
+   }
+  ],
+  "founded": null,
+  "sources": [
+   [
+    "SiMa.ai — CEO biography (2025)",
+    "https://sima.ai/wp-content/uploads/2025/10/CEO-Bio.pdf"
+   ],
+   [
+    "Analytics India Magazine — How SiMa.ai is disrupting the embedded edge market (2021)",
+    "https://analyticsindiamag.com/how-sima-ai-is-disrupting-the-embedded-edge-market/"
+   ]
+  ]
+ },
+ "c-lambda": {
+  "founders": [
+   {
+    "name": "Stephen Balaban",
+    "role": "Co-founder and CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [
+     "Perceptio (first engineering hire, acquired by Apple)"
+    ],
+    "education": [
+     "Computer Science and Economics, University of Michigan"
+    ],
+    "note": "First engineering hire at Perceptio, which Apple bought in 2015"
+   },
+   {
+    "name": "Michael Balaban",
+    "role": "Co-founder and CTO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Twin brother of CEO Stephen Balaban"
+   }
+  ],
+  "founded": 2012,
+  "sources": [
+   [
+    "Contrary Research — Lambda company profile",
+    "https://research.contrary.com/company/lambda"
+   ]
+  ]
+ },
+ "c-psyonic": {
+  "founders": [
+   {
+    "name": "Aadeel Akhtar",
+    "role": "Founder and CEO",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "University of Illinois Urbana-Champaign (graduate research)"
+    ],
+    "education": [
+     "PhD Neuroscience, University of Illinois Urbana-Champaign",
+     "MS Electrical and Computer Engineering, University of Illinois Urbana-Champaign",
+     "MS Computer Science, Loyola University Chicago",
+     "BS Biology, Loyola University Chicago"
+    ],
+    "note": "Started PSYONIC in 2015 as a UIUC graduate student"
+   }
+  ],
+  "founded": 2015,
+  "sources": [
+   [
+    "Wikipedia — Aadeel Akhtar",
+    "https://en.wikipedia.org/wiki/Aadeel_Akhtar"
+   ]
+  ]
+ },
+ "c-mecka-ai": {
+  "founders": [
+   {
+    "name": "Josh Gao",
+    "role": "Co-founder and CEO",
+    "background": [
+     "repeat_founder",
+     "startup"
+    ],
+    "prior": [
+     "Restaurant payments fintech startup (sold 2023)"
+    ],
+    "education": [],
+    "note": "Co-founded and sold a restaurant payments startup in 2023"
+   },
+   {
+    "name": "Mogen Cheng",
+    "role": "Co-founder",
+    "background": [
+     "repeat_founder",
+     "startup"
+    ],
+    "prior": [
+     "Restaurant payments fintech startup (sold 2023)"
+    ],
+    "education": [],
+    "note": "Co-sold the restaurant payments startup with Josh Gao"
+   },
+   {
+    "name": "Jason Chong",
+    "role": "Co-founder",
+    "background": [
+     "repeat_founder",
+     "startup"
+    ],
+    "prior": [
+     "Own startup (sold to Coinbase)"
+    ],
+    "education": [],
+    "note": "Previously sold a startup to Coinbase"
+   }
+  ],
+  "founded": 2025,
+  "sources": [
+   [
+    "Fortune — Mecka AI raises $60M Series A for robotics training data (2026-06-01)",
+    "https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training/"
+   ]
+  ]
+ },
+ "c-xdof": {
+  "founders": [
+   {
+    "name": "Philipp Wu",
+    "role": "Co-founder and CEO",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "UC Berkeley (PhD research, GELLO teleoperation)"
+    ],
+    "education": [
+     "PhD student, UC Berkeley"
+    ],
+    "note": "Worked on GELLO low-cost teleoperation at UC Berkeley"
+   },
+   {
+    "name": "Fred Shentu",
+    "role": "Co-founder and CTO",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "GELLO project (UC Berkeley)"
+    ],
+    "education": [],
+    "note": "Co-developed GELLO with Philipp Wu"
+   },
+   {
+    "name": "Nemo Jin",
+    "role": "Co-founder and COO",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Runs operations"
+   }
+  ],
+  "founded": 2024,
+  "sources": [
+   [
+    "TechCrunch — Some AI labs are already paying XDOF to collect robot data (2026-06-17)",
+    "https://techcrunch.com/2026/06/17/collecting-robot-training-data-is-dirty-unglamorous-work-some-ai-labs-are-already-paying-xdof-to-do-it/"
+   ],
+   [
+    "SiliconANGLE — Robotic teleoperation data startup XDOF launches with $70M (2026-06-17)",
+    "https://siliconangle.com/2026/06/17/robotic-teleoperation-data-startup-xdof-launches-70m-funding/"
+   ]
+  ]
+ },
+ "c-scale-ai-physical-ai": {
+  "founders": [
+   {
+    "name": "Alexandr Wang",
+    "role": "Co-founder (CEO until June 2025)",
+    "background": [
+     "startup",
+     "bigtech"
+    ],
+    "prior": [
+     "Quora",
+     "Meta (from June 2025)"
+    ],
+    "education": [],
+    "note": "Left Scale in June 2025 for a top role at Meta"
+   },
+   {
+    "name": "Lucy Guo",
+    "role": "Co-founder",
+    "background": [
+     "startup",
+     "bigtech"
+    ],
+    "prior": [
+     "Quora"
+    ],
+    "education": [],
+    "note": "Worked with Wang at Quora and left Scale in 2018"
+   }
+  ],
+  "founded": 2016,
+  "sources": [
+   [
+    "Wikipedia — Scale AI",
+    "https://en.wikipedia.org/wiki/Scale_AI"
+   ]
+  ]
+ },
+ "c-build-ai": {
+  "founders": [
+   {
+    "name": "Eddy Xu",
+    "role": "Founder",
+    "background": [
+     "repeat_founder",
+     "other"
+    ],
+    "prior": [
+     "Edtech startup (sold)",
+     "Omega Robotics (student robotics team)"
+    ],
+    "education": [
+     "Columbia Engineering (left)"
+    ],
+    "note": "Left Columbia by April 2025 to start Build AI"
+   },
+   {
+    "name": "Jonathan Jia",
+    "role": "Co-founder and CTO",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Leads technology"
+   }
+  ],
+  "founded": 2025,
+  "sources": [
+   [
+    "Mike Kalil — The teenager who built the world's largest human-labor dataset",
+    "https://mikekalil.com/blog/build-ai-ecocentric-100k-dataset/"
+   ]
+  ]
+ },
+ "c-encord": {
+  "founders": [
+   {
+    "name": "Ulrik Stig Hansen",
+    "role": "Co-founder and CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Had the original idea for Encord"
+   },
+   {
+    "name": "Eric Landau",
+    "role": "Co-founder and CTO",
+    "background": [
+     "finance"
+    ],
+    "prior": [
+     "Finance in London (about a decade)"
+    ],
+    "education": [
+     "Undergraduate physics (left a PhD on leave)"
+    ],
+    "note": "Worked in finance in London for almost a decade"
+   }
+  ],
+  "founded": 2020,
+  "sources": [
+   [
+    "UKTN — Encord founder Ulrik Stig Hansen interview (2022-04-08)",
+    "https://www.uktech.news/news/founder-interviews/encord-founder-ulrik-stig-hansen-20220408"
+   ],
+   [
+    "Verdict — CTO talk with Eric Landau of Encord",
+    "https://www.verdict.co.uk/cto-talk-eric-landau-of-encord/"
+   ]
+  ]
+ },
+ "c-foxglove": {
+  "founders": [
+   {
+    "name": "Adrian Macneil",
+    "role": "Co-founder and CEO",
+    "background": [
+     "industry",
+     "startup"
+    ],
+    "prior": [
+     "Cruise (led infrastructure)",
+     "Coinbase (first director of engineering)"
+    ],
+    "education": [],
+    "note": "Led infrastructure at Cruise"
+   },
+   {
+    "name": "Roman Shtylman",
+    "role": "Co-founder",
+    "background": [
+     "industry",
+     "startup"
+    ],
+    "prior": [
+     "Cruise",
+     "Coinbase"
+    ],
+    "education": [],
+    "note": "Cruise and Coinbase veteran"
+   }
+  ],
+  "founded": 2021,
+  "sources": [
+   [
+    "TechCrunch — Foxglove raises $16M to build dev infrastructure for robots (2022-10-11)",
+    "https://techcrunch.com/2022/10/11/foxglove-raises-16m-to-build-dev-infrastructure-for-robots/amp/"
+   ]
+  ]
+ },
+ "c-rerun": {
+  "founders": [
+   {
+    "name": "Nikolaus West",
+    "role": "Co-founder and CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Leads the Stockholm company"
+   },
+   {
+    "name": "Emil Ernerfeldt",
+    "role": "Co-founder and CTO",
+    "background": [
+     "other"
+    ],
+    "prior": [
+     "egui (creator)"
+    ],
+    "education": [],
+    "note": "Created egui, the largest open-source GUI framework in Rust"
+   }
+  ],
+  "founded": 2022,
+  "sources": [
+   [
+    "TechCrunch — Rerun's open-source AI platform revs up with $17M seed (2025-03-20)",
+    "https://techcrunch.com/2025/03/20/reruns-open-source-ai-platform-for-robots-drones-and-cars-revs-up-with-17m-seed/"
+   ]
+  ]
+ },
+ "c-roboflow": {
+  "founders": [
+   {
+    "name": "Joseph Nelson",
+    "role": "Co-founder and CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [
+     "AR and AI apps"
+    ],
+    "education": [],
+    "note": "Built augmented reality and AI apps before Roboflow"
+   },
+   {
+    "name": "Brad Dwyer",
+    "role": "Co-founder",
+    "background": [
+     "startup"
+    ],
+    "prior": [
+     "AR and AI apps"
+    ],
+    "education": [],
+    "note": "Built augmented reality and AI apps before Roboflow"
+   }
+  ],
+  "founded": 2019,
+  "sources": [
+   [
+    "Wikipedia — Roboflow",
+    "https://en.wikipedia.org/wiki/Roboflow"
+   ]
+  ]
+ },
+ "c-hugging-face-lerobot": {
+  "founders": [
+   {
+    "name": "Clément Delangue",
+    "role": "Co-founder and CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Pushed the 2025 Pollen Robotics deal to open-source AI robotics"
+   },
+   {
+    "name": "Julien Chaumond",
+    "role": "Co-founder and CTO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founded Hugging Face in New York in 2016"
+   },
+   {
+    "name": "Thomas Wolf",
+    "role": "Co-founder and CSO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founded Hugging Face in New York in 2016"
+   }
+  ],
+  "founded": 2016,
+  "sources": [
+   [
+    "Wikipedia — Hugging Face",
+    "https://en.wikipedia.org/wiki/Hugging_Face"
+   ]
+  ]
+ },
+ "c-runway": {
+  "founders": [
+   {
+    "name": "Cristóbal Valenzuela",
+    "role": "Co-founder and CEO",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "NYU ITP"
+    ],
+    "education": [
+     "NYU Tisch ITP"
+    ],
+    "note": "Chilean. Met his co-founders at NYU ITP"
+   },
+   {
+    "name": "Anastasis Germanidis",
+    "role": "Co-founder and CTO",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "NYU ITP"
+    ],
+    "education": [
+     "NYU Tisch ITP"
+    ],
+    "note": "Greek. Leads research and engineering"
+   },
+   {
+    "name": "Alejandro Matamala",
+    "role": "Co-founder and Chief Design Officer",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "NYU ITP"
+    ],
+    "education": [
+     "NYU Tisch ITP"
+    ],
+    "note": "Chilean. Leads design"
+   }
+  ],
+  "founded": 2018,
+  "sources": [
+   [
+    "Wikipedia — Runway (company)",
+    "https://en.wikipedia.org/wiki/Runway_(company)"
+   ],
+   [
+    "Sacra — Runway",
+    "https://www.sacra.com/c/runway"
+   ]
+  ]
+ },
+ "c-decart": {
+  "founders": [
+   {
+    "name": "Dean Leitersdorf",
+    "role": "Co-founder and CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Has led Decart since 2023"
+   },
+   {
+    "name": "Moshe Shalev",
+    "role": "Co-founder",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founded Decart in 2023"
+   }
+  ],
+  "founded": 2023,
+  "sources": [
+   [
+    "The Next Web — Decart raises $300M led by Radical Ventures (2026-05)",
+    "https://thenextweb.com/news/decart-300-million-radical-ventures-world-models"
+   ]
+  ]
+ },
+ "c-odyssey": {
+  "founders": [
+   {
+    "name": "Oliver Cameron",
+    "role": "Co-founder and CEO",
+    "background": [
+     "repeat_founder",
+     "industry"
+    ],
+    "prior": [
+     "Voyage (co-founder, acquired by Cruise)",
+     "Cruise (VP product)"
+    ],
+    "education": [],
+    "note": "Co-founded Voyage, acquired by Cruise"
+   },
+   {
+    "name": "Jeff Hawke",
+    "role": "Co-founder and CTO",
+    "background": [
+     "startup"
+    ],
+    "prior": [
+     "Wayve"
+    ],
+    "education": [],
+    "note": "Former engineer at Wayve"
+   }
+  ],
+  "founded": 2023,
+  "sources": [
+   [
+    "TechCrunch — World model maker Odyssey nabs $1.45B valuation (2026-06-17)",
+    "https://techcrunch.com/2026/06/17/world-model-maker-odyssey-nabs-1-45b-valuation-backed-by-amazon-and-other-big-names/"
+   ]
+  ]
+ },
+ "c-applied-intuition": {
+  "founders": [
+   {
+    "name": "Qasar Younis",
+    "role": "Co-founder and CEO",
+    "background": [
+     "repeat_founder",
+     "bigtech",
+     "industry"
+    ],
+    "prior": [
+     "Y Combinator (COO)",
+     "Google (Maps product lead)",
+     "TalkBin (acquired by Google)",
+     "General Motors and Bosch"
+    ],
+    "education": [
+     "Engineering, Kettering University",
+     "MBA, Harvard Business School"
+    ],
+    "note": "Former COO of Y Combinator"
+   },
+   {
+    "name": "Peter Ludwig",
+    "role": "Co-founder",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Google (product manager and software engineer)"
+    ],
+    "education": [
+     "Engineering, University of Michigan"
+    ],
+    "note": "Former Google product manager"
+   }
+  ],
+  "founded": 2017,
+  "sources": [
+   [
+    "Wikipedia — Applied Intuition",
+    "https://en.wikipedia.org/wiki/Applied_Intuition"
+   ],
+   [
+    "Sacra — Applied Intuition",
+    "https://sacra.com/c/applied-intuition/"
+   ]
+  ]
+ },
+ "c-ami-labs": {
+  "founders": [
+   {
+    "name": "Yann LeCun",
+    "role": "Co-founder and Chairman",
+    "background": [
+     "academia",
+     "bigtech"
+    ],
+    "prior": [
+     "Meta (FAIR)",
+     "Nabla (chairman)"
+    ],
+    "education": [],
+    "note": "Turing Award winner who left Meta to start AMI Labs"
+   },
+   {
+    "name": "Alexandre LeBrun",
+    "role": "CEO",
+    "background": [
+     "repeat_founder",
+     "bigtech"
+    ],
+    "prior": [
+     "Nabla (CEO)",
+     "Meta FAIR"
+    ],
+    "education": [],
+    "note": "Former CEO of digital-health startup Nabla"
+   }
+  ],
+  "founded": null,
+  "sources": [
+   [
+    "TechCrunch — Yann LeCun's AMI Labs raises $1.03B to build world models (2026-03-09)",
+    "https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/"
+   ]
+  ]
+ },
+ "c-safeworld": {
+  "founders": [
+   {
+    "name": "Kyle Wong",
+    "role": "Co-founder and CEO",
+    "background": [
+     "repeat_founder",
+     "academia"
+    ],
+    "prior": [
+     "Pixlee (founder, acquired)",
+     "StartX (CEO)"
+    ],
+    "education": [],
+    "note": "Founded Pixlee and led it to an acquisition"
+   },
+   {
+    "name": "Ding Zhao",
+    "role": "Co-founder",
+    "background": [
+     "academia",
+     "bigtech"
+    ],
+    "prior": [
+     "Carnegie Mellon University (Safe AI Lab director)",
+     "Google DeepMind (researcher)"
+    ],
+    "education": [],
+    "note": "Directs the Safe AI Lab at CMU"
+   },
+   {
+    "name": "Simo Rachidi",
+    "role": "Co-founder",
+    "background": [
+     "repeat_founder",
+     "bigtech"
+    ],
+    "prior": [
+     "Salesforce Einstein (principal ML engineer)"
+    ],
+    "education": [],
+    "note": "Former principal security and ML engineer at Salesforce Einstein"
+   }
+  ],
+  "founded": null,
+  "sources": [
+   [
+    "TechCrunch — Can SafeWorld convince people gen-AI robots won't hurt them (2026-10-05)",
+    "https://techcrunch.com/2026/10/05/can-safeworld-convince-people-that-gen-ai-robots-wont-hurt-them/"
+   ],
+   [
+    "Robotics and Automation News — SafeWorld emerges from stealth with $12.2M (2026-10-05)",
+    "https://roboticsandautomationnews.com/2026/10/05/safeworld-emerges-from-stealth-with-12-2-million-to-develop-robot-safety-simulation-technology/105530/"
+   ]
+  ]
+ },
+ "c-robocurve": {
+  "founders": [
+   {
+    "name": "Jay Chooi",
+    "role": "Founder and CEO",
+    "background": [
+     "academia",
+     "government",
+     "bigtech"
+    ],
+    "prior": [
+     "UK AI Security Institute (researcher)",
+     "MATS (research fellow)",
+     "AWS Bedrock"
+    ],
+    "education": [
+     "MA Statistics, Harvard",
+     "BA Computer Science and Mathematics, Harvard"
+    ],
+    "note": "Rhodes Scholar and Inspect Evals contributor"
+   }
+  ],
+  "founded": 2026,
+  "sources": [
+   [
+    "Y Combinator — Robocurve company page",
+    "https://www.ycombinator.com/companies/robocurve"
+   ]
+  ]
+ },
+ "c-fort-robotics": {
+  "founders": [
+   {
+    "name": "Samuel Reeves",
+    "role": "Founder and CEO",
+    "background": [
+     "repeat_founder"
+    ],
+    "prior": [
+     "Humanistic Robotics (landmine-clearing robots)"
+    ],
+    "education": [],
+    "note": "FORT grew out of his earlier company Humanistic Robotics"
+   }
+  ],
+  "founded": 2018,
+  "sources": [
+   [
+    "The Robot Report — FORT Robotics takes safety stack public via SPAC merger",
+    "https://www.therobotreport.com/fort-robotics-takes-safety-stack-public-via-spac-merger/"
+   ]
+  ]
+ },
+ "c-foretellix": {
+  "founders": [
+   {
+    "name": "Ziv Binyamini",
+    "role": "Co-founder and CEO",
+    "background": [
+     "industry"
+    ],
+    "prior": [
+     "Intel",
+     "Cadence Design Systems"
+    ],
+    "education": [],
+    "note": "Background in chip-design verification"
+   },
+   {
+    "name": "Yoav Hollander",
+    "role": "Co-founder",
+    "background": [
+     "industry"
+    ],
+    "prior": [
+     "Intel",
+     "Cadence Design Systems"
+    ],
+    "education": [],
+    "note": "Background in chip-design verification"
+   },
+   {
+    "name": "Gil Amid",
+    "role": "Co-founder",
+    "background": [
+     "industry"
+    ],
+    "prior": [
+     "Intel",
+     "Cadence Design Systems"
+    ],
+    "education": [],
+    "note": "Background in chip-design verification"
+   }
+  ],
+  "founded": null,
+  "sources": [
+   [
+    "TechCrunch — Foretellix raises $85M (2023-12-05)",
+    "https://techcrunch.com/2023/12/05/foretellix-raises-85m-to-build-and-test-scenarios-for-self-driving-systems"
+   ]
+  ]
+ },
+ "c-physical-intelligence": {
+  "founders": [
+   {
+    "name": "Karol Hausman",
+    "role": "Co-founder and CEO",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Google DeepMind (robotics research)"
+    ],
+    "education": [],
+    "note": "Former Google DeepMind robotics researcher"
+   },
+   {
+    "name": "Sergey Levine",
+    "role": "Co-founder",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "UC Berkeley (professor)"
+    ],
+    "education": [],
+    "note": "UC Berkeley professor"
+   },
+   {
+    "name": "Chelsea Finn",
+    "role": "Co-founder",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "Stanford (professor)"
+    ],
+    "education": [],
+    "note": "Stanford professor"
+   }
+  ],
+  "founded": 2024,
+  "sources": [
+   [
+    "The Robotics Media — Physical Intelligence $1B Series at $11B (2026)",
+    "https://theroboticsmedia.com/article/physical-intelligence-1-billion-series-11-billion-valuation-founders-fund"
+   ],
+   [
+    "Revenue Memo — Physical Intelligence funding",
+    "https://www.revenuememo.com/p/physical-intelligence-funding"
+   ]
+  ]
+ },
+ "c-skild-ai": {
+  "founders": [
+   {
+    "name": "Deepak Pathak",
+    "role": "Co-founder and CEO",
+    "background": [
+     "academia"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Self-supervised and adaptive robotics researcher"
+   },
+   {
+    "name": "Abhinav Gupta",
+    "role": "Co-founder and President",
+    "background": [
+     "academia"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Self-supervised and adaptive robotics researcher"
+   }
+  ],
+  "founded": 2023,
+  "sources": [
+   [
+    "Business Wire via StreetInsider — Skild AI raises $1.4B, valued over $14B (2026-01)",
+    "https://www.streetinsider.com/Business+Wire/Skild+AI+Raises+%241.4B%2C+Now+Valued+Over+%2414B/25848129.html"
+   ]
+  ]
+ },
+ "c-fieldai": {
+  "founders": [
+   {
+    "name": "Ali Agha",
+    "role": "Co-founder and CEO",
+    "background": [
+     "government",
+     "academia",
+     "bigtech"
+    ],
+    "prior": [
+     "NASA JPL (principal investigator, 7 years)",
+     "Qualcomm Research",
+     "DARPA SubT Team CoSTAR (lead)"
+    ],
+    "education": [
+     "PhD Robotics, MIT"
+    ],
+    "note": "Led Team CoSTAR in DARPA's Subterranean Challenge"
+   },
+   {
+    "name": "Shayegan Omidshafiei",
+    "role": "Co-founder, President and Chief Scientist",
+    "background": [
+     "bigtech",
+     "academia"
+    ],
+    "prior": [
+     "Google DeepMind (research scientist)"
+    ],
+    "education": [
+     "PhD Robotics, MIT"
+    ],
+    "note": "Former DeepMind deep RL researcher"
+   },
+   {
+    "name": "David Fan",
+    "role": "Co-founder and CTO",
+    "background": [
+     "government"
+    ],
+    "prior": [
+     "NASA JPL (aerial mobility)",
+     "DARPA SubT Team CoSTAR (chief technologist)"
+    ],
+    "education": [
+     "PhD Robotics, Georgia Tech"
+    ],
+    "note": "Chief technologist of Team CoSTAR"
+   }
+  ],
+  "founded": 2023,
+  "sources": [
+   [
+    "Contrary Research — FieldAI",
+    "https://research.contrary.com/company/fieldai"
+   ]
+  ]
+ },
+ "c-genesis-ai": {
+  "founders": [
+   {
+    "name": "Zhou Xian",
+    "role": "Co-founder and CEO",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "Carnegie Mellon University (graduate research)"
+    ],
+    "education": [
+     "Graduate studies, Carnegie Mellon University"
+    ],
+    "note": "Met his co-founder as a CMU graduate student"
+   },
+   {
+    "name": "Théophile Gervet",
+    "role": "Co-founder and President",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "Carnegie Mellon University (graduate research)"
+    ],
+    "education": [
+     "Graduate studies, Carnegie Mellon University"
+    ],
+    "note": "Met his co-founder as a CMU graduate student"
+   }
+  ],
+  "founded": 2024,
+  "sources": [
+   [
+    "TechCrunch — Genesis AI raises $500M (2026-11-17)",
+    "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/"
+   ]
+  ]
+ },
+ "c-generalist-ai": {
+  "founders": [
+   {
+    "name": "Pete Florence",
+    "role": "Co-founder and CEO",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Google DeepMind (senior research scientist)"
+    ],
+    "education": [],
+    "note": "Helped create RT-2 and PaLM-E at DeepMind"
+   },
+   {
+    "name": "Andy Zeng",
+    "role": "Co-founder and Chief Scientist",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Leads research"
+   },
+   {
+    "name": "Andrew Barry",
+    "role": "Co-founder and CTO",
+    "background": [
+     "industry"
+    ],
+    "prior": [
+     "Boston Dynamics (roboticist)"
+    ],
+    "education": [],
+    "note": "Former Boston Dynamics roboticist"
+   }
+  ],
+  "founded": 2024,
+  "sources": [
+   [
+    "SiliconANGLE — Generalist AI raises $400M at $2B valuation (2026-06-04)",
+    "https://siliconangle.com/2026/06/04/generalist-ai-raises-400m-2b-valuation-build-general-intelligence-real-world/"
+   ],
+   [
+    "Sacra — Generalist",
+    "https://sacra.com/c/generalist/"
+   ]
+  ]
+ },
+ "c-mind-robotics": {
+  "founders": [
+   {
+    "name": "RJ Scaringe",
+    "role": "Founder and Chairman",
+    "background": [
+     "repeat_founder",
+     "industry"
+    ],
+    "prior": [
+     "Rivian (founder and CEO)"
+    ],
+    "education": [],
+    "note": "Rivian founder and CEO who spun Mind Robotics out of Rivian"
+   }
+  ],
+  "founded": 2025,
+  "sources": [
+   [
+    "SiliconANGLE — Rivian spinout Mind Robotics lands $400M (2026-05-13)",
+    "https://siliconangle.com/2026/05/13/rivian-spinout-mind-robotics-lands-400m-push-ai-robots-onto-factory-floors/"
+   ],
+   [
+    "TechCrunch — Mind Robotics $500M Series A (2026-03-11)",
+    "https://techcrunch.com/2026/03/11/rivian-mind-robotics-series-a-500m-fund-raise-industrial-ai-powered-robots/"
+   ]
+  ]
+ },
+ "c-dyna-robotics": {
+  "founders": [
+   {
+    "name": "Lindon Gao",
+    "role": "Co-founder and CEO",
+    "background": [
+     "repeat_founder"
+    ],
+    "prior": [
+     "Caper AI (co-founder, exited 2021)"
+    ],
+    "education": [],
+    "note": "Built smart-cart maker Caper AI, sold for $350M in 2021"
+   },
+   {
+    "name": "York Yang",
+    "role": "Co-founder",
+    "background": [
+     "repeat_founder"
+    ],
+    "prior": [
+     "Caper AI (co-founder)"
+    ],
+    "education": [],
+    "note": "Co-built Caper AI with Lindon Gao"
+   }
+  ],
+  "founded": 2024,
+  "sources": [
+   [
+    "The Robot Report — Dyna Robotics closes $120M round",
+    "https://www.therobotreport.com/dyna-robotics-closes-120m-funding-round-to-scale-robotics-foundation-model/"
+   ],
+   [
+    "Sacra — Dyna Robotics",
+    "https://sacra.com/c/dyna-robotics"
+   ]
+  ]
+ },
+ "c-project-prometheus": {
+  "founders": [
+   {
+    "name": "Jeff Bezos",
+    "role": "Co-founder and co-CEO",
+    "background": [
+     "repeat_founder",
+     "bigtech"
+    ],
+    "prior": [
+     "Amazon (founder)"
+    ],
+    "education": [],
+    "note": "First CEO role since leaving Amazon's top job in 2021"
+   },
+   {
+    "name": "Vik Bajaj",
+    "role": "Co-founder and co-CEO",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Google X"
+    ],
+    "education": [],
+    "note": "Former Google X executive"
+   }
+  ],
+  "founded": 2025,
+  "sources": [
+   [
+    "Semafor — Jeff Bezos raises $12B for AI that builds things (2026-06-11)",
+    "https://www.semafor.com/article/06/11/2026/jeff-bezos-raises-12b-for-ai-that-builds-things"
+   ],
+   [
+    "Sacra — Project Prometheus",
+    "https://sacra.com/c/project-prometheus"
+   ]
+  ]
+ },
+ "c-formic": {
+  "founders": [
+   {
+    "name": "Saman Farid",
+    "role": "Founder and CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Says Formic spent about five years building its platform"
+   }
+  ],
+  "founded": null,
+  "sources": [
+   [
+    "The AI Insider — Formic raises $50M (2026-10-23)",
+    "https://theaiinsider.tech/2026/10/23/formic-raises-50m-to-expand-from-factory-automation-into-general-purpose-robotics/"
+   ]
+  ]
+ },
+ "c-viam": {
+  "founders": [
+   {
+    "name": "Eliot Horowitz",
+    "role": "Founder and CEO",
+    "background": [
+     "repeat_founder",
+     "startup"
+    ],
+    "prior": [
+     "MongoDB (co-founder and CTO)"
+    ],
+    "education": [],
+    "note": "Co-founded MongoDB and served as its CTO"
+   }
+  ],
+  "founded": 2020,
+  "sources": [
+   [
+    "Viam — Viam announces $30M Series C (2025-03)",
+    "https://www.viam.com/press-releases/viam-announces-30-million-series-c"
+   ]
+  ]
+ },
+ "c-vention": {
+  "founders": [
+   {
+    "name": "Etienne Lacroix",
+    "role": "Co-founder and CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Has led Vention since 2016"
+   },
+   {
+    "name": "Max Windisch",
+    "role": "Co-founder and CTO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Leads technology"
+   }
+  ],
+  "founded": 2016,
+  "sources": [
+   [
+    "BetaKit — Vention raises $110M USD Series D (2026-01)",
+    "https://betakit.com/montreal-industrial-ai-scaleup-vention-raises-110-million-usd-series-d/"
+   ]
+  ]
+ },
+ "c-agibot": {
+  "founders": [
+   {
+    "name": "Deng Taihua",
+    "role": "Co-founder and CEO",
+    "background": [
+     "industry"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Leads AgiBot as CEO"
+   },
+   {
+    "name": "Peng Zhihui",
+    "role": "Co-founder and CTO",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Huawei (Top Minds program, 2020 to 2022)"
+    ],
+    "education": [
+     "University of Electronic Science and Technology of China"
+    ],
+    "note": "Known online for DIY robots before leaving Huawei"
+   }
+  ],
+  "founded": 2023,
+  "sources": [
+   [
+    "Wikipedia — AgiBot",
+    "https://en.wikipedia.org/wiki/AgiBot"
+   ]
+  ]
+ },
+ "c-figure-ai": {
+  "founders": [
+   {
+    "name": "Brett Adcock",
+    "role": "Founder and CEO",
+    "background": [
+     "repeat_founder"
+    ],
+    "prior": [
+     "Archer Aviation (founder)",
+     "Vettery (founder)",
+     "Hark (founder)"
+    ],
+    "education": [],
+    "note": "Founded Archer Aviation and Vettery"
+   }
+  ],
+  "founded": 2022,
+  "sources": [
+   [
+    "Wikipedia — Figure AI",
+    "https://en.wikipedia.org/wiki/Figure_AI"
+   ],
+   [
+    "Sacra — Figure AI",
+    "https://sacra.com/c/figure-ai/"
+   ]
+  ]
+ },
+ "c-apptronik": {
+  "founders": [
+   {
+    "name": "Jeff Cardenas",
+    "role": "Co-founder and CEO",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "Human Centered Robotics Lab, UT Austin (origin of the company)"
+    ],
+    "education": [],
+    "note": "Apptronik spun out of UT Austin's Human Centered Robotics Lab"
+   }
+  ],
+  "founded": null,
+  "sources": [
+   [
+    "The Robot Report — Apptronik brings in another $520M (2026-02)",
+    "https://www.therobotreport.com/apptronik-brings-in-another-520m-to-ramp-up-apollo-production/"
+   ],
+   [
+    "GlobeNewswire — Apptronik closes over $935M Series A (2026-02-11)",
+    "https://www.globenewswire.com/news-release/2026/02/11/3236352/0/en/Apptronik-Closes-Over-935-Million-Series-A-with-New-520-Million-Extension-Round.html"
+   ]
+  ]
+ },
+ "c-1x-technologies": {
+  "founders": [
+   {
+    "name": "Bernt Øivind Børnich",
+    "role": "Founder and CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Norwegian roboticist who founded the company as Halodi Robotics"
+   }
+  ],
+  "founded": 2014,
+  "sources": [
+   [
+    "Wikipedia — 1X Technologies",
+    "https://en.wikipedia.org/wiki/1X_Technologies"
+   ]
+  ]
+ },
+ "c-anduril": {
+  "founders": [
+   {
+    "name": "Palmer Luckey",
+    "role": "Co-founder",
+    "background": [
+     "repeat_founder",
+     "bigtech"
+    ],
+    "prior": [
+     "Oculus (founder)",
+     "Facebook"
+    ],
+    "education": [],
+    "note": "Created the Oculus Rift"
+   },
+   {
+    "name": "Trae Stephens",
+    "role": "Co-founder and Chairman",
+    "background": [
+     "finance",
+     "bigtech"
+    ],
+    "prior": [
+     "Founders Fund (partner)",
+     "Palantir"
+    ],
+    "education": [],
+    "note": "Former Palantir employee and Founders Fund partner"
+   },
+   {
+    "name": "Brian Schimpf",
+    "role": "Co-founder and CEO",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Palantir (director)"
+    ],
+    "education": [],
+    "note": "Former Palantir director"
+   }
+  ],
+  "founded": 2017,
+  "sources": [
+   [
+    "Wikipedia — Anduril Industries",
+    "https://en.wikipedia.org/wiki/Anduril_Industries"
+   ]
+  ]
+ },
+ "c-shield-ai": {
+  "founders": [
+   {
+    "name": "Brandon Tseng",
+    "role": "Co-founder and President",
+    "background": [
+     "military"
+    ],
+    "prior": [
+     "US Navy SEALs (officer)"
+    ],
+    "education": [],
+    "note": "Former Navy SEAL officer who got the idea in Afghanistan"
+   },
+   {
+    "name": "Ryan Tseng",
+    "role": "Co-founder (CEO until March 2025)",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Became Chief Strategic Officer when Gary Steele took over as CEO"
+   },
+   {
+    "name": "Andrew Reiter",
+    "role": "Co-founder",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founded Shield AI in San Diego in 2015"
+   }
+  ],
+  "founded": 2015,
+  "sources": [
+   [
+    "Wikipedia — Shield AI",
+    "https://en.wikipedia.org/wiki/Shield_AI"
+   ]
+  ]
+ },
+ "c-saronic": {
+  "founders": [
+   {
+    "name": "Dino Mavrookas",
+    "role": "Co-founder and CEO",
+    "background": [
+     "military"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Leads the autonomous surface vessel maker"
+   }
+  ],
+  "founded": null,
+  "sources": [
+   [
+    "PR Newswire — Saronic closes $1.75B Series D at $9.25B valuation (2026-03)",
+    "https://www.prnewswire.com/apac/news-releases/saronic-closes-1-75b-series-d-at-9-25b-valuation-to-accelerate-a-new-era-of-maritime-autonomy-302729324.html"
+   ]
+  ]
+ },
+ "c-zipline": {
+  "founders": [
+   {
+    "name": "Keller Rinaudo Cliffton",
+    "role": "Co-founder and CEO",
+    "background": [
+     "repeat_founder"
+    ],
+    "prior": [
+     "Romotive (founder)"
+    ],
+    "education": [],
+    "note": "Founded iPhone-robot maker Romotive in 2011"
+   },
+   {
+    "name": "Keenan Wyrobek",
+    "role": "Co-founder",
+    "background": [
+     "startup"
+    ],
+    "prior": [
+     "Romotive"
+    ],
+    "education": [],
+    "note": "Helped pivot the Romotive team to medical delivery drones"
+   },
+   {
+    "name": "Ryan Oksenhorn",
+    "role": "Co-founder",
+    "background": [
+     "startup"
+    ],
+    "prior": [
+     "Romotive"
+    ],
+    "education": [],
+    "note": "Part of the Romotive team that started Zipline"
+   }
+  ],
+  "founded": 2014,
+  "sources": [
+   [
+    "Wikipedia — Zipline (drone delivery company)",
+    "https://en.wikipedia.org/wiki/Zipline_(drone_delivery_company)"
+   ]
+  ]
+ },
+ "c-hadrian": {
+  "founders": [
+   {
+    "name": "Chris Power",
+    "role": "Founder and CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Founded the automated defense-parts factory builder in 2021"
+   }
+  ],
+  "founded": 2021,
+  "sources": [
+   [
+    "The Next Web — Hadrian raises $1.37B Series D (2026-08)",
+    "https://thenextweb.com/news/hadrian-1-37bn-series-d-7-87bn-defence-factories"
+   ],
+   [
+    "Axios — Hadrian Series D for defense production (2026-08-06)",
+    "https://www.axios.com/2026/08/06/hadrian-series-d-defense-production"
+   ]
+  ]
+ },
+ "c-bedrock-robotics": {
+  "founders": [
+   {
+    "name": "Boris Sofman",
+    "role": "Co-founder and CEO",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Waymo (led autonomous trucking)"
+    ],
+    "education": [],
+    "note": "Led autonomous trucking at Waymo"
+   },
+   {
+    "name": "Kevin Peterson",
+    "role": "Co-founder",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Waymo"
+    ],
+    "education": [],
+    "note": "Part of the ex-Waymo founding team"
+   },
+   {
+    "name": "Ajay Gummalla",
+    "role": "Co-founder",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Waymo"
+    ],
+    "education": [],
+    "note": "Part of the ex-Waymo founding team"
+   }
+  ],
+  "founded": 2024,
+  "sources": [
+   [
+    "The Next Web — Bedrock Robotics $600M Series C at $4.1B (2026-10)",
+    "https://thenextweb.com/news/bedrock-robotics-600m-series-c-4-1bn-valuation"
+   ],
+   [
+    "Robotics 24/7 — Bedrock Robotics announces $600M Series C",
+    "https://www.robotics247.com/article/bedrock-robotics-announces-600m-series-c-to-scale-autonomous-construction-equipment-across-u.s-sites"
+   ]
+  ]
+ },
+ "c-path-robotics": {
+  "founders": [
+   {
+    "name": "Andy Lonsberry",
+    "role": "Co-founder and CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Leads the AI welding company"
+   }
+  ],
+  "founded": null,
+  "sources": [
+   [
+    "Unite.AI — Path Robotics raises $300M Series E at $2.45B (2026-11)",
+    "https://unite.ai/path-robotics-raises-300m-series-e-at-2-45b-to-expand-manufacturing-ai/"
+   ]
+  ]
+ },
+ "c-dexterity": {
+  "founders": [
+   {
+    "name": "Samir Menon",
+    "role": "Founder and CEO",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "Stanford (PhD research)"
+    ],
+    "education": [
+     "PhD studies, Stanford"
+    ],
+    "note": "Started Dexterity after his Stanford PhD work"
+   }
+  ],
+  "founded": null,
+  "sources": [
+   [
+    "TechCrunch — Dexterity closes latest round (2025-03-11)",
+    "https://techcrunch.com/2025/03/11/yet-another-ai-robotics-firm-lands-major-funding-as-dexterity-closes-latest-round/"
+   ]
+  ]
+ },
+ "c-config": {
+  "founders": [
+   {
+    "name": "Minjoon Seo",
+    "role": "Co-founder and CEO",
+    "background": [
+     "bigtech",
+     "startup"
+    ],
+    "prior": [
+     "TwelveLabs (chief scientist)",
+     "Meta (researcher)"
+    ],
+    "education": [],
+    "note": "Former chief scientist at TwelveLabs"
+   },
+   {
+    "name": "Hyungmok Son",
+    "role": "Co-founder and CTO",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Leads technology"
+   },
+   {
+    "name": "Jack Bang",
+    "role": "Co-founder and COO",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Runs operations across Seoul and Hanoi"
+   }
+  ],
+  "founded": 2025,
+  "sources": [
+   [
+    "TechCrunch — Korea's biggest manufacturers back Config (2026-05-11)",
+    "https://techcrunch.com/2026/05/11/koreas-biggest-manufacturers-back-config-the-tsmc-of-robot-data/"
+   ],
+   [
+    "Sacra — Config",
+    "https://sacra.com/c/config"
+   ]
+  ]
+ },
+ "c-general-intuition": {
+  "founders": [
+   {
+    "name": "Pim de Witte",
+    "role": "Co-founder and CEO",
+    "background": [
+     "repeat_founder",
+     "other"
+    ],
+    "prior": [
+     "Medal (co-founder)",
+     "Doctors Without Borders"
+    ],
+    "education": [],
+    "note": "Spun General Intuition out of game-clip platform Medal"
+   },
+   {
+    "name": "Eloi Alonso",
+    "role": "Co-founder",
+    "background": [
+     "academia"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founder of the world-model lab"
+   },
+   {
+    "name": "Vincent Micheli",
+    "role": "Co-founder",
+    "background": [
+     "academia"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founder of the world-model lab"
+   }
+  ],
+  "founded": 2025,
+  "sources": [
+   [
+    "TechCrunch — General Intuition's $2.3B bet on video games (2026-06-25)",
+    "https://techcrunch.com/2026/06/25/general-intuitions-2-3b-bet-that-video-games-can-train-ai-agents-for-the-real-world/"
+   ],
+   [
+    "The Robot Report — General Intuition raises $320M",
+    "https://www.therobotreport.com/general-intuition-raises-320m-uses-video-game-data-train-robots/"
+   ]
+  ]
+ },
+ "c-mimic": {
+  "founders": [
+   {
+    "name": "Stefan Weirich",
+    "role": "Co-founder and CEO",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "ETH Zurich (spin-off)"
+    ],
+    "education": [],
+    "note": "Leads the ETH Zurich spin-off"
+   },
+   {
+    "name": "Elvis Nava",
+    "role": "Co-founder and CTO",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "ETH Zurich (spin-off)"
+    ],
+    "education": [],
+    "note": "Leads technology"
+   },
+   {
+    "name": "Stephan-Daniel Gravert",
+    "role": "Co-founder and CPO",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "ETH Zurich (spin-off)"
+    ],
+    "education": [],
+    "note": "Leads product"
+   }
+  ],
+  "founded": 2024,
+  "sources": [
+   [
+    "SiliconANGLE — Mimic raises $16M for human-like robotic hands (2025-11-04)",
+    "https://siliconangle.com/2025/11/04/mimic-raises-16m-build-ai-models-human-like-robotic-hands/"
+   ],
+   [
+    "Venture Kick — USD 16 million for Mimic Robotics",
+    "https://www.venturekick.ch/USD-16-million-for-Mimic-Robotics-to-bring-physical-AI-to-industry"
+   ]
+  ]
+ },
+ "c-vulcan-elements": {
+  "founders": [
+   {
+    "name": "John Maslin",
+    "role": "Founder and CEO",
+    "background": [
+     "military",
+     "government"
+    ],
+    "prior": [
+     "US Navy (officer)",
+     "Nuclear propulsion lab (financial manager)"
+    ],
+    "education": [
+     "Harvard University (studying when he started the company)"
+    ],
+    "note": "Former US Navy officer"
+   },
+   {
+    "name": "Piotr Kulik",
+    "role": "Co-founder and CTO",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Leads magnet technology"
+   }
+  ],
+  "founded": 2023,
+  "sources": [
+   [
+    "Wikipedia — Vulcan Elements",
+    "https://en.wikipedia.org/wiki/Vulcan_Elements"
+   ],
+   [
+    "Defense News — Vulcan Elements wins Pentagon deals (2025-08-25)",
+    "https://www.defensenews.com/industry/2025/08/25/vulcan-elements-wins-pentagon-deals-as-65m-round-fuels-expansion/"
+   ]
+  ]
+ },
+ "c-sharpa": {
+  "founders": [
+   {
+    "name": "David Li",
+    "role": "Presumed co-founder",
+    "background": [
+     "repeat_founder",
+     "academia"
+    ],
+    "prior": [
+     "Hesai Technology (CEO)"
+    ],
+    "education": [
+     "Robotics, Tsinghua University",
+     "PhD Motion Control, University of Illinois Urbana-Champaign"
+    ],
+    "note": "Hesai CEO, reported as a presumed Sharpa co-founder"
+   },
+   {
+    "name": "Xiang Shaoqing",
+    "role": "Co-founder",
+    "background": [
+     "repeat_founder",
+     "bigtech"
+    ],
+    "prior": [
+     "Hesai Technology (CTO)",
+     "Apple (iPhone systems integration engineer)"
+    ],
+    "education": [
+     "Tsinghua University",
+     "Master's in electrical and mechanical engineering, Stanford"
+    ],
+    "note": "Hesai CTO"
+   },
+   {
+    "name": "Sun Kai",
+    "role": "Co-founder",
+    "background": [
+     "repeat_founder",
+     "academia"
+    ],
+    "prior": [
+     "Hesai Technology (chief scientist)"
+    ],
+    "education": [
+     "PhD Mechanical Engineering, Stanford"
+    ],
+    "note": "Hesai chief scientist"
+   }
+  ],
+  "founded": null,
+  "sources": [
+   [
+    "KrASIA — Singapore-based Sharpa surfaces as robotics venture linked to Hesai founders (citing LatePost)",
+    "https://kr-asia.com/singapore-based-sharpa-surfaces-as-robotics-venture-linked-to-hesai-founders"
+   ]
+  ]
+ },
+ "c-neura-robotics": {
+  "founders": [
+   {
+    "name": "David Reger",
+    "role": "Founder and CEO",
+    "background": [
+     "industry"
+    ],
+    "prior": [
+     "Mabi AG (built its robotics division)"
+    ],
+    "education": [],
+    "note": "Founded the company as Han's Robot Germany in 2019"
+   }
+  ],
+  "founded": 2019,
+  "sources": [
+   [
+    "Wikipedia — Neura Robotics",
+    "https://en.wikipedia.org/wiki/Neura_Robotics"
+   ]
+  ]
+ },
+ "c-limx-dynamics": {
+  "founders": [
+   {
+    "name": "Will Zhang",
+    "role": "Founder and CEO",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "Ohio State University (tenured professor)"
+    ],
+    "education": [],
+    "note": "Left a tenured Ohio State professorship to found LimX in 2022"
+   }
+  ],
+  "founded": 2022,
+  "sources": [
+   [
+    "The Next Web — LimX Dynamics $2.2B humanoid pre-IPO round (2026-07)",
+    "https://thenextweb.com/news/limx-dynamics-2-2-billion-humanoid-pre-ipo"
+   ],
+   [
+    "The Robot Report — LimX Dynamics raises $200M",
+    "https://www.therobotreport.com/limx-dynamics-raises-200m-for-humanoid-robot-expansion/"
+   ]
+  ]
+ },
+ "c-bitrobot-frodobots-lab": {
+  "founders": [
+   {
+    "name": "Michael Cho",
+    "role": "Co-founder",
+    "background": [
+     "startup"
+    ],
+    "prior": [
+     "FrodoBots Lab"
+    ],
+    "education": [],
+    "note": "Co-authored the BitRobot whitepaper"
+   }
+  ],
+  "founded": null,
+  "sources": [
+   [
+    "Chainwire — FrodoBots Lab raises $8M to launch BitRobot (2025-02-13)",
+    "https://chainwire.org/2025/02/13/frodobots-lab-raises-8m-to-launch-bitrobot-a-crypto-network-of-subnets-for-embodied-ai-research/"
+   ]
+  ]
+ },
+ "c-peaq": {
+  "founders": [
+   {
+    "name": "Till Wendler",
+    "role": "Co-founder",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founder of the peaq machine network"
+   }
+  ],
+  "founded": null,
+  "sources": [
+   [
+    "The Block — DePIN layer 1 peaq raises $15M pre-launch (2024-03)",
+    "https://www.theblock.co/amp/post/285001/depin-layer-1-peaq-raises-15-million-in-pre-launch-funding"
+   ]
+  ]
+ }
+}

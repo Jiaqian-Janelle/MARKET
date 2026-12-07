@@ -47,10 +47,14 @@ for n in AD.NEW:
 EXP_VERIFY, EXP_TICK, EXP_FOUNDERS, EXP_NAMES = {}, {}, {}, []
 _ex = ROOT / 'data' / 'source' / 'expansion.json'
 if _ex.exists():
-    _have = {re.sub(r'[^a-z0-9]', '', re.sub(r'\(.*?\)', '', r[0].lower())) for r in D['CO']}
+    _nk = lambda x: re.sub(r'[^a-z0-9]', '', re.sub(r'\(.*?\)', '', x.lower()))
+    _core = {_nk(n) for n in AD.CORE}
+    _have = {_nk(r[0]) for r in D['CO']}
     for r in json.loads(_ex.read_text()):
         key = re.sub(r'[^a-z0-9]', '', re.sub(r'\(.*?\)', '', r['name'].lower()))
-        if key in _have: continue
+        if key in _core: continue
+        if key in _have:  # in the full dataset but not the core edition: the fresh record replaces the old row
+            D['CO'] = [x for x in D['CO'] if _nk(x[0]) != key]
         _have.add(key)
         inv_s = ', '.join([x + ' (lead)' for x in r.get('leads', [])] + [x for x in r.get('investors', []) if x not in r.get('leads', [])]) or '—'
         D['CO'].append([r['name'], 'compute', r.get('hq') or '—', 1 if r.get('region') == 'us' else 0, r.get('round') or '—', r.get('valuation') or '—',
@@ -349,7 +353,7 @@ for r in EV:
         a['deals90'] += r['kind'] in ('funding', 'ma', 'ipo', 'shutdown')
         a['score'] += W.get(r['kind'], 1) * (0.5 ** (age / 30))  # half-life 30 days
 for c in companies:
-    c['val_usd'] = None if c['stage'] in ('public', 'big', 'gov') else usd(c.get('valuation'))
+    c['val_usd'] = None if c['stage'] in ('public', 'big', 'gov', 'acq', 'dead') or c['status'] in ('x', 'p') else usd(c.get('valuation'))
     c['round_ym'] = when(c.get('round'))
     a = act.get(c['id']); c['activity'] = dict(a, score=round(a['score'], 2)) if a else dict(n30=0, n90=0, deals90=0, score=0)
 CANDS = []
