@@ -117,7 +117,7 @@ function showDetail(id, from) {
         ${n.website ? `<dt>Website</dt><dd><a href="https://${esc(n.website)}" target="_blank" rel="noopener">${esc(n.website)}</a></dd>` : ''}
       </dl>`;
     if (n.ticker) h += `<div class="block"><h4>Share price${n.ticker.parent ? ' · ' + esc(n.ticker.parent) : ''}</h4>${LIVE ? '<div class="tvq" data-tv="' + esc(n.ticker.tv) + '"></div>' : ''}<div class="note"><span class="mono">${esc(n.ticker.tv)}</span> · <a href="https://www.tradingview.com/symbols/${esc(n.ticker.tv.replace(':', '-'))}/" target="_blank" rel="noopener">Open chart ↗</a></div></div>`;
-    if ((n.news || []).length) h += `<div class="block"><h4>Recent coverage (${n.news.length})</h4><div class="feed mini">${n.news.map(r => feedItem(r, id)).join('')}</div><p class="note">Collected automatically; not individually reviewed.</p></div>`;
+    if ((n.news || []).length) h += `<div class="block"><h4>Recent coverage (${n.news.length})</h4><div class="feed mini">${n.news.map(r => feedItem(r, id)).join('')}</div><p class="note">Collected automatically and not individually reviewed.</p></div>`;
     if (funders.length) h += `<div class="block"><h4>Funded by (${funders.length})</h4><div class="taglist">${funders.sort((a, b) => (b.e.type === 'lead') - (a.e.type === 'lead')).map(x => chip(x.other, x.e.type === 'lead' ? 'lead' : '')).join('')}</div><p class="note">Highlighted = led a round.</p></div>`;
     if (corp.length) h += `<div class="block"><h4>Corporate links</h4>${corp.map(x => `<div>${esc(x.out ? (x.e.type === 'acquired' ? 'Acquired' : x.e.type === 'spinout' ? 'Spun out' : x.e.type === 'parent' ? 'Owns' : x.e.type === 'partner' ? 'Partner of' : 'Holds a stake in') : EDGE_LABEL[x.e.type])} ${chip(x.other)} <span class="note">${esc(x.e.note || '')}</span></div>`).join('')}</div>`;
     if (invested.length) h += `<div class="block"><h4>Invests in (${invested.length})</h4><div class="taglist">${invested.map(x => chip(x.other, x.e.type === 'lead' ? 'lead' : '')).join('')}</div></div>`;
@@ -408,7 +408,7 @@ function renderTerminal() {
       }
     });
     box.innerHTML = h;
-    $('#t-map-key').innerHTML = `<span class="ramp">${SEQ.map(c => `<i style="background:${c}"></i>`).join('')}</span><span>${mode === 'activity' ? 'none → most signals in the last 90 days (news, filings, deals; recent weighted more)' : 'no dated round → round in the last 3 months'}</span><span class="note">Tile area: latest private valuation (square-root scaled). Listed and undisclosed companies take their segment's median.</span>`;
+    $('#t-map-key').innerHTML = `<span class="ramp">${SEQ.map(c => `<i style="background:${c}"></i>`).join('')}</span><span>${mode === 'activity' ? 'none → most signals in the last 90 days (news, filings and deals, with recent items weighted more)' : 'no dated round → round in the last 3 months'}</span><span class="note">Tile area: latest private valuation (square-root scaled). Listed and undisclosed companies take their segment's median.</span>`;
   }
   box.addEventListener('mousemove', e => {
     const b = e.target.closest('.tm-c'); if (!b) return tip(e, null);
@@ -467,7 +467,7 @@ function renderTerminal() {
   const F = window.ATLAS_FORECASTS;
   const sealed = F && F.sealed ? F.sealed.length : 0, revealed = F && F.revealed ? F.revealed.length : 0;
   $('#t-fc').innerHTML = `<div class="fc-stats"><div><div class="v mono">${sealed}</div><div class="k">forecasts sealed</div></div><div><div class="v mono">${revealed}</div><div class="k">revealed and scored</div></div><div><div class="v mono">—</div><div class="k">hit rate vs. base rate</div></div></div>
-    <p class="note">Each forecast (next round, exit, segment heat, investor match) is hashed and committed to the public repository before the outcome is known, then revealed and scored. Only results are published; the models stay private.</p>`;
+    <p class="note">Each forecast (next round, exit, segment heat, investor match) is hashed and committed to the public repository before the outcome is known, then revealed and scored. Only results are published, and the models stay private.</p>`;
 }
 
 function renderMarket() {
