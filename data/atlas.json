@@ -697,7 +697,7 @@
 "u": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
 "s": "The Robot Report",
 "d": "2026-12-02",
-"k": "ipo",
+"k": "news",
 "c": [
 "c-realsense"
 ]
@@ -952,7 +952,7 @@
 "u": "https://spectrum.ieee.org/video-friday-reachy-mini-raps",
 "s": "IEEE Spectrum Robotics",
 "d": "2026-10-09",
-"k": "funding",
+"k": "news",
 "c": [
 "c-kuka",
 "c-unitree-robotics"
@@ -1013,7 +1013,7 @@
 "u": "https://spectrum.ieee.org/physical-ai-robot-cybersecurity-vicone",
 "s": "IEEE Spectrum Robotics",
 "d": "2026-09-16",
-"k": "funding",
+"k": "news",
 "c": [
 "c-nvidia",
 "c-nvidia-gr00t-isaac",
@@ -1025,7 +1025,7 @@
 "u": "https://spectrum.ieee.org/humanoid-robot-safety",
 "s": "IEEE Spectrum Robotics",
 "d": "2026-09-15",
-"k": "ma",
+"k": "news",
 "c": [
 "c-agility-robotics"
 ]
@@ -3298,7 +3298,7 @@
 "u": "https://spectrum.ieee.org/humanoid-robot-safety",
 "s": "IEEE Spectrum Robotics",
 "d": "2026-09-15",
-"k": "ma",
+"k": "news",
 "c": [
 "c-agility-robotics"
 ]
@@ -4155,7 +4155,7 @@
 "u": "https://spectrum.ieee.org/physical-ai-robot-cybersecurity-vicone",
 "s": "IEEE Spectrum Robotics",
 "d": "2026-09-16",
-"k": "funding",
+"k": "news",
 "c": [
 "c-nvidia",
 "c-nvidia-gr00t-isaac",
@@ -4788,7 +4788,7 @@
 "u": "https://spectrum.ieee.org/video-friday-reachy-mini-raps",
 "s": "IEEE Spectrum Robotics",
 "d": "2026-10-09",
-"k": "funding",
+"k": "news",
 "c": [
 "c-kuka",
 "c-unitree-robotics"
@@ -4839,7 +4839,7 @@
 "u": "https://spectrum.ieee.org/physical-ai-robot-cybersecurity-vicone",
 "s": "IEEE Spectrum Robotics",
 "d": "2026-09-16",
-"k": "funding",
+"k": "news",
 "c": [
 "c-nvidia",
 "c-nvidia-gr00t-isaac",
@@ -5328,7 +5328,7 @@
 "u": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
 "s": "The Robot Report",
 "d": "2026-12-02",
-"k": "ipo",
+"k": "news",
 "c": [
 "c-realsense"
 ]
@@ -5679,7 +5679,7 @@
 "u": "https://spectrum.ieee.org/video-friday-reachy-mini-raps",
 "s": "IEEE Spectrum Robotics",
 "d": "2026-10-09",
-"k": "funding",
+"k": "news",
 "c": [
 "c-kuka",
 "c-unitree-robotics"

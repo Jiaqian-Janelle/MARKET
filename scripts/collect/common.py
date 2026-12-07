@@ -94,8 +94,8 @@ def match_companies(text, companies):
 
 def classify(text):
     low = ' ' + (text or '').lower() + ' '
-    for kind, key in (('funding', 'funding_words'), ('ma', 'ma_words'), ('ipo', 'ipo_words')):
-        if any(re.search(r'(?<![a-z])' + re.escape(w) + r'(?![a-z])', low) for w in CONF[key]):
+    for kind, key in (('shutdown', 'shutdown_words'), ('funding', 'funding_words'), ('ma', 'ma_words'), ('ipo', 'ipo_words')):
+        if any(re.search(r'(?<![a-z])' + re.escape(w) + r'(?![a-z])', low) for w in CONF.get(key, [])):
             return kind
     return 'news'
 
@@ -160,7 +160,7 @@ def save_state(s):
 def record(*, url, title, source, collector, published=None, companies=(), kind=None, summary='', extra=None, id_extra=''):
     r = dict(id=make_id(url, id_extra), url=url, title=(title or '').strip()[:300], source=source,
              published=published, fetched=iso(now_utc()), collector=collector,
-             companies=sorted(set(companies)), kind=kind or classify(title + ' ' + (summary or '')),
+             companies=sorted(set(companies)), kind=kind or classify(title),
              reviewed=False)
     if summary:
         r['summary'] = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', summary)).strip()[:400]

@@ -71,23 +71,28 @@
  "rss": [
   {
    "name": "The Robot Report",
-   "url": "https://www.therobotreport.com/feed/"
+   "url": "https://www.therobotreport.com/feed/",
+   "topical": true
   },
   {
    "name": "TechCrunch Robotics",
-   "url": "https://techcrunch.com/category/robotics/feed/"
+   "url": "https://techcrunch.com/category/robotics/feed/",
+   "topical": true
   },
   {
    "name": "IEEE Spectrum Robotics",
-   "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss"
+   "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss",
+   "topical": true
   },
   {
    "name": "Robotics 24/7",
-   "url": "https://www.robotics247.com/rss"
+   "url": "https://www.robotics247.com/rss",
+   "topical": true
   },
   {
    "name": "Crunchbase News",
-   "url": "https://news.crunchbase.com/feed/"
+   "url": "https://news.crunchbase.com/feed/",
+   "topical": false
   }
  ],
  "edgar_forms": [
@@ -374,5 +379,18 @@
     "逐际动力"
    ]
   }
- }
+ },
+ "shutdown_words": [
+  "liquidation",
+  "shuts down",
+  "shut down",
+  "shutting down",
+  "bankruptcy",
+  "insolvency",
+  "insolvent",
+  "winds down",
+  "wind down",
+  "ceases operations",
+  "layoffs"
+ ]
 }

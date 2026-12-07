@@ -73,7 +73,7 @@ def run_rss(comps):
                        published=to_iso(it['date']), companies=hits, summary=it['summary'])
             if hits:
                 ev.append(r)
-            elif r['kind'] in ('funding', 'ma', 'ipo') and looks_relevant(text):
+            elif r['kind'] in ('funding', 'ma', 'ipo', 'shutdown') and (f.get('topical') or looks_relevant(it['title'])):
                 cand.append(r)
         print(f"rss: {f['name']} {len(items)} items")
     return ev, cand
