@@ -1,0 +1,534 @@
+[
+ {
+  "name": "Positron",
+  "layer": "compute",
+  "hq": "Reno, NV",
+  "us": true,
+  "round": "$875M Series C · Sep 2026",
+  "valuation": "$5B",
+  "investors": "NEA, Atreides, Valor",
+  "desc": "Datacenter inference silicon (not robot-specific)",
+  "status": "c",
+  "stage": "late",
+  "website": "positron.ai",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Ouster",
+  "layer": "sensing",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "Bought Stereolabs; Q3 2026 revenue ~$59M (unverified)",
+  "valuation": "Public",
+  "investors": "—",
+  "desc": "Lidar maker repositioning as a physical AI perception company",
+  "status": "p",
+  "stage": "public",
+  "website": "ouster.com",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ],
+   [
+    "Ouster IR",
+    "https://investors.ouster.com"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Cortex AI",
+  "layer": "data",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "YC F25 (amount unverified)",
+  "valuation": "—",
+  "investors": "YC",
+  "desc": "Egocentric data plus a marketplace that pays workplaces to host capture",
+  "status": "u",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "Y Combinator — Cortex AI",
+    "https://ycombinator.com/companies/cortex-ai"
+   ]
+  ],
+  "current_check": "U"
+ },
+ {
+  "name": "Roboflow",
+  "layer": "devtools",
+  "hq": "Des Moines, IA",
+  "us": true,
+  "round": "$40M Series B · Nov 2024",
+  "valuation": "—",
+  "investors": "GV",
+  "desc": "Vision data and deployment",
+  "status": "c",
+  "stage": "early",
+  "website": "roboflow.com",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Veeda AI",
+  "layer": "sim",
+  "hq": "Toronto (Canada)",
+  "us": false,
+  "round": "$90M seed · Aug 2026",
+  "valuation": "—",
+  "investors": "Khosla, Radical",
+  "desc": "Ex-NVIDIA Toronto team (Sanja Fidler); world models for robot training",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "SiliconANGLE — Veeda AI $90M",
+    "https://siliconangle.com/2026/08/19/sanja-fidlers-world-model-startup-veeda-ai-raises-90m-in-seed-funding/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Duality AI",
+  "layer": "sim",
+  "hq": "San Mateo, CA",
+  "us": true,
+  "round": "~$15M raised in total",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "Defense-grade digital twins (DARPA, US Army)",
+  "status": "u",
+  "stage": "undisc",
+  "website": "duality.ai",
+  "sources": [
+   [
+    "WorkOS — Duality AI",
+    "https://workos.com/blog/duality-ai-building-reality-grade-digital-twins-for-ai-and-robotics"
+   ]
+  ],
+  "current_check": "U"
+ },
+ {
+  "name": "FieldAI",
+  "layer": "brain",
+  "hq": "Irvine, CA",
+  "us": true,
+  "round": "$314M · Aug 2025; ~$700M in talks · Oct 2026",
+  "valuation": "$2B → ~$10B (talks)",
+  "investors": "Bezos, Prysm, Temasek, NVentures, Khosla",
+  "desc": "Field foundation models for navigation; $135M+ revenue and contracts",
+  "status": "t",
+  "stage": "late",
+  "website": "fieldai.com",
+  "sources": [
+   [
+    "Contrary Research — FieldAI",
+    "https://research.contrary.com/company/fieldai"
+   ],
+   [
+    "TechCrunch — FieldAI raises $405M",
+    "https://techcrunch.com/2025/08/20/fieldai-raises-405m-to-build-universal-robot-brains"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Enigma",
+  "layer": "brain",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "$71M seed · Jul 2026",
+  "valuation": "—",
+  "investors": "Index, Ribbit",
+  "desc": "Robot foundation models plus a control interface",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "TechCrunch — Enigma raises $70M",
+    "https://techcrunch.com/2026/07/27/enigma-raises-70m-to-make-controlling-a-robot-as-easy-as-adjusting-the-volume/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Viam",
+  "layer": "mw",
+  "hq": "New York",
+  "us": true,
+  "round": "$30M Series C · Mar 2025",
+  "valuation": "—",
+  "investors": "Union Square Ventures",
+  "desc": "Software platform for robots and IoT; $117M raised",
+  "status": "c",
+  "stage": "late",
+  "website": "viam.com",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "AgiBot",
+  "layer": "humanoid",
+  "hq": "Shanghai, China",
+  "us": false,
+  "round": "Hong Kong IPO filed · Aug 2026 (target HK$40–50B); CNY 1–1.5B round in talks · Oct 2026 (~CNY 50B); holds ≥63% of STAR-listed Swancor",
+  "valuation": "HK$40–50B (IPO target)",
+  "investors": "Tencent, Hillhouse, BYD, LG Electronics and others",
+  "desc": "World's largest humanoid maker by shipments: 5,168 units in 2025 (Omdia, ~39%); 9,700 in H1 2026 (SAG: ~8,400, 44%); H1 2026 revenue ~CNY 2B. Yuanzheng A2, Lingxi X2, Genie G1/G2 robots plus the GO-1 model. For comparison only: the FCC Covered List blocks new foreign humanoid models in the US",
+  "status": "c",
+  "stage": "pipeline",
+  "website": "agibot.com",
+  "sources": [
+   [
+    "Humanoid Guide — AgiBot H1 2026 revenue",
+    "https://humanoid.guide/agibot-revenue-nears-2-billion-yuan-as-humanoid-shipments-rise/"
+   ],
+   [
+    "RobotBelt — AgiBot Hong Kong IPO",
+    "https://robotbelt.com/agibot-hong-kong-ipo-deng-taihua/"
+   ],
+   [
+    "TechRepublic — SAG humanoid shipments H1 2026 (2026-08-11)",
+    "https://techrepublic.com/article/news-humanoid-robot-shipments-chinese-vendors"
+   ],
+   [
+    "RobotFrontline — robotics funding tracker (AgiBot round talks, 2026-10-13)",
+    "https://robotfrontline.com/data/funding/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "The Bot Company",
+  "layer": "humanoid",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "$150M · Mar 2025; ~$250M in talks · Oct 2025",
+  "valuation": "$2B → $4B+ (talks)",
+  "investors": "Eclipse",
+  "desc": "Kyle Vogt's home chore robot; not yet launched",
+  "status": "t",
+  "stage": "early",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "K-Scale Labs",
+  "layer": "humanoid",
+  "hq": "Palo Alto, CA",
+  "us": true,
+  "round": "Shut down late 2025; IP open-sourced",
+  "valuation": "—",
+  "investors": "YC",
+  "desc": "Open-source K-Bot humanoid",
+  "status": "d",
+  "stage": "dead",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Bedrock Robotics",
+  "layer": "vertical",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "$80M seed + A · Jul 2025; $270M B · Feb 2026; $600M C · Oct 2026",
+  "valuation": "$4.1B",
+  "investors": "CapitalG, Emergence",
+  "desc": "Ex-Waymo team; autonomy for construction equipment",
+  "status": "c",
+  "stage": "late",
+  "website": "bedrockrobotics.com",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Carbon Robotics",
+  "layer": "vertical",
+  "hq": "Seattle, WA",
+  "us": true,
+  "round": "$177M+ raised in total",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "Laser weeding; over $100M revenue in its last fiscal year",
+  "status": "c",
+  "stage": "late",
+  "website": "carbonrobotics.com",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Amazon",
+  "layer": "bigtech",
+  "hq": "Seattle / San Francisco",
+  "us": true,
+  "round": "Bought Fauna and Rivr · 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "FAR team (ex-Covariant); 1M+ warehouse robots",
+  "status": "b",
+  "stage": "big",
+  "website": "amazon.science",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Axis Robotics",
+  "layer": "data",
+  "hq": "Unverified",
+  "us": true,
+  "round": "$12M seed · Jul 2026",
+  "valuation": "—",
+  "investors": "Hack VC",
+  "desc": "Simulation-first data engine that crowdsources human demos in the browser",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "The Block — Axis Robotics $12M",
+    "https://www.theblock.co/post/409724/axis-robotics-raised-12m-funding-to-build-the-compounding-data-engine-accelerating-physical-ai"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Alloy",
+  "layer": "devtools",
+  "hq": "Sydney / US",
+  "us": false,
+  "round": "$8M seed · Aug 2026",
+  "valuation": "$80M",
+  "investors": "Square Peg",
+  "desc": "AI-agent debugging for robot fleets",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Anvil Robotics",
+  "layer": "motion",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "$5.5M seed · Apr 2026",
+  "valuation": "—",
+  "investors": "Matter Venture Partners, Humba",
+  "desc": "Configurable robot hardware, software and manufacturing",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Foundry Robotics",
+  "layer": "vertical",
+  "hq": "Emeryville, CA",
+  "us": true,
+  "round": "$100M Series A · Oct 2026",
+  "valuation": "—",
+  "investors": "Marlinspike, Khosla, Wing",
+  "desc": "AI robotic assembly factories run as a manufacturing service",
+  "status": "c",
+  "stage": "early",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Ant Group (Robbyant)",
+  "layer": "bigtech",
+  "hq": "Hangzhou, China",
+  "us": false,
+  "round": "Robbyant raising CNY 1.5B · Aug 2026",
+  "valuation": "—",
+  "investors": "Alibaba (~33% of Ant)",
+  "desc": "AI infra and data centers: domestic GPU cluster (tens of thousands of cards), Ling-1T models; Robbyant open-sources LingBot models",
+  "status": "b",
+  "stage": "big",
+  "website": "antgroup.com",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "ACE Robotics",
+  "layer": "brain",
+  "hq": "Shanghai, China (unverified)",
+  "us": false,
+  "round": "Angel+ (undisclosed) · Jun 2026; angel led by Ant Group · Feb 2026",
+  "valuation": "—",
+  "investors": "Ant Group (lead), Qiming, Hony, Lenovo Capital, Geely Capital, Shenzhen Capital Group, Fosun RZ, Sense Capital",
+  "desc": "SenseTime spin-out led by co-founder Wang Xiaogang (chairman) and chief scientist Tao Dacheng. Kairos (开悟) world model: 3.0-4B open-sourced; Kairos 3.1 runs 8B at 125 ms on Jetson Thor. Commercial bundles for instant-retail fulfilment, hotel laundry and quadruped patrol",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "TechNode — ACE Robotics angel round led by Ant Group (2026-02-10)",
+    "https://technode.com/2026/02/10/sensetime-backed-robotics-startup-ace-robotics-closes-angel-round-led-by-ant-group/"
+   ],
+   [
+    "Gasgoo — ACE Robotics angel+ round (2026-06-15)",
+    "https://autonews.gasgoo.com/articles/news/seeds-ace-robotics-completes-angel-financing-round-2066503880714854401"
+   ],
+   [
+    "Tech Times — Kairos 3.1 and commercial launch (2026-07-20)",
+    "https://www.techtimes.com/articles/321019/20260720/robot-switches-grip-mid-fail-sensetime-spinoff-ace-robotics-goes-commercial.htm"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Maven Robotics",
+  "layer": "vertical",
+  "hq": "Santa Clara, CA",
+  "us": true,
+  "round": "$100M Series A · Sep 2026 (exited stealth); founded 2024",
+  "valuation": "—",
+  "investors": "RoboStrategy (lead), LocalGlobe, Vine Ventures, XTX Ventures, Shorooq, Presight",
+  "desc": "Wheeled dual-arm mobile manipulators for mixed-case palletizing and tote handling (30 kg payload, vacuum grippers); Fortune 250 CPG customer, up to 8 robots on 16-hour shifts, >99% uptime; AV-style data loop (edge-case logs → retrain → redeploy) plus glove-based human demonstrations. CEO Hamza Derbas (9 yrs Apple Special Projects Group); Series A funds 250 third-gen robots",
+  "status": "c",
+  "stage": "early",
+  "website": "mavenrobotics.ai",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "JL Mag Rare-Earth (金力永磁)",
+  "layer": "materials",
+  "hq": "Ganzhou, China",
+  "us": false,
+  "round": "Listed Shenzhen 300748 and HKEX 6680",
+  "valuation": "Public",
+  "investors": "—",
+  "desc": "One of the largest high-performance NdFeB magnet makers, supplying EV motors and robot actuators. China produces about 90% of NdFeB magnets. For comparison only",
+  "status": "p",
+  "stage": "public",
+  "website": "jlmag.com.cn",
+  "sources": [
+   [
+    "JL Mag — company site",
+    "https://www.jlmag.com.cn/"
+   ]
+  ],
+  "current_check": "B"
+ },
+ {
+  "name": "Sharpa",
+  "layer": "hands",
+  "hq": "Singapore",
+  "us": false,
+  "round": "Funding undisclosed; press calls it a unicorn (unverified)",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "SharpaWave hand: 22 active DoF, ~1,000 tactile sensors per fingertip, reportedly ~$50k; North humanoid; D01 robot, W02 hand and AE01 data glove (IROS 2026); hands in NVIDIA's GR00T humanoid reference design. Founders reportedly from Hesai (unconfirmed)",
+  "status": "u",
+  "stage": "undisc",
+  "website": "sharpa.com",
+  "sources": [
+   [
+    "KrASIA — Sharpa surfaces as robotics venture linked to Hesai founders (2026-01-30)",
+    "https://kr-asia.com/singapore-based-sharpa-surfaces-as-robotics-venture-linked-to-hesai-founders"
+   ],
+   [
+    "The AI Insider — Sharpa and NVIDIA collaborate on dexterous training (2026-03-16)",
+    "https://theaiinsider.tech/2026/03/16/ai-robotics-unicorn-sharpa-and-nvidia-collaborating-for-dexterous-robot-training"
+   ]
+  ],
+  "current_check": "U"
+ },
+ {
+  "name": "Universal Robots (Teradyne Robotics)",
+  "layer": "industrial",
+  "hq": "Odense, Denmark",
+  "us": false,
+  "round": "Teradyne Robotics Q2 2026 revenue $100M (+33%)",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "Leading cobot maker; with MiR mobile robots forms Teradyne Robotics (8% of Teradyne revenue). For comparison only",
+  "status": "x",
+  "stage": "acq",
+  "website": "universal-robots.com",
+  "sources": [
+   [
+    "The Robot Report — Teradyne Robotics revenue rises 33% in Q2 2026 (2026-07-30)",
+    "https://www.therobotreport.com/teradyne-robotics-revenue-rises-33-year-over-year-in-q2/"
+   ]
+  ],
+  "current_check": "S"
+ }
+]

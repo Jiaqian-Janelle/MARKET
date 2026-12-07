@@ -1,0 +1,538 @@
+[
+ {
+  "name": "Lambda",
+  "layer": "compute",
+  "hq": "San Jose, CA",
+  "us": true,
+  "round": "$3–4B pre-IPO round in talks",
+  "valuation": "$12B+ (unverified)",
+  "investors": "—",
+  "desc": "GPU training cloud",
+  "status": "t",
+  "stage": "late",
+  "website": "lambda.ai",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Scale AI (Physical AI)",
+  "layer": "data",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "Company-level funding (Meta, 2025)",
+  "valuation": "—",
+  "investors": "Meta",
+  "desc": "Robot data collection and labeling; 100k+ production hours delivered; UR partnership",
+  "status": "c",
+  "stage": "late",
+  "website": "scale.com",
+  "sources": [
+   [
+    "Scale AI — Expanding our data engine for physical AI",
+    "https://scale.com/blog/physical-ai"
+   ],
+   [
+    "TNW — UR and Scale AI launch UR AI Trainer",
+    "https://thenextweb.com/news/universal-robots-and-scale-ai-launch-the-ur-ai-trainer"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Ropedia",
+  "layer": "data",
+  "hq": "Singapore",
+  "us": false,
+  "round": "$22M · Jul 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "HOMIE head-worn capture rig, datasets and the W0 world model",
+  "status": "c",
+  "stage": "early",
+  "website": "ropedia.com",
+  "sources": [
+   [
+    "Pulse 2.0 — Ropedia $30M pre-A",
+    "https://pulse2.com/ropedia-raises-30-million-in-pre-a-funding/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "World Labs",
+  "layer": "sim",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "AMD acquiring for $8.2B all-stock · Oct 2026; earlier $1B · Feb 2026",
+  "valuation": "~$5B (pre-deal)",
+  "investors": "Autodesk, NVIDIA, AMD, a16z, Fidelity",
+  "desc": "Fei-Fei Li's company; persistent, exportable 3D worlds (Marble)",
+  "status": "x",
+  "stage": "acq",
+  "website": "worldlabs.ai",
+  "sources": [
+   [
+    "Tom's Hardware — AMD acquires World Labs",
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-acquires-ai-legend-fei-fei-lis-world-labs-for-usd8-2-billion-imagenet-pioneer-will-become-amd-chief-scientist-as-the-chipmaker-brings-her-lab-in-house"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "General Robotics",
+  "layer": "sim",
+  "hq": "Redmond, WA",
+  "us": true,
+  "round": "Amount unverified",
+  "valuation": "—",
+  "investors": "Khosla, NVIDIA, Accenture",
+  "desc": "GRID platform: auto-builds sim environments to train, evaluate and deploy skills",
+  "status": "u",
+  "stage": "undisc",
+  "website": "",
+  "sources": [
+   [
+    "GeekWire — General Robotics GRID",
+    "https://geekwire.com/2026/general-robotics-led-by-microsoft-vets-says-its-ai-has-cut-robot-setup-from-a-month-to-hours"
+   ]
+  ],
+  "current_check": "U"
+ },
+ {
+  "name": "Robocurve",
+  "layer": "eval",
+  "hq": "Unverified",
+  "us": true,
+  "round": "$10M seed · Sep 2026",
+  "valuation": "—",
+  "investors": "Initialized",
+  "desc": "Independent, open-source real-robot evaluations and audits",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Mind Robotics",
+  "layer": "brain",
+  "hq": "United States (Rivian spinout)",
+  "us": true,
+  "round": "$115M seed · Nov 2025; $500M Series A · Mar 2026; $400M Series B · May 2026",
+  "valuation": "$3.4B",
+  "investors": "Accel, a16z; Kleiner Perkins",
+  "desc": "Founded by RJ Scaringe; industrial AI models plus robots",
+  "status": "c",
+  "stage": "early",
+  "website": "",
+  "sources": [
+   [
+    "SiliconANGLE — Mind Robotics $400M",
+    "https://siliconangle.com/2026/05/13/rivian-spinout-mind-robotics-lands-400m-push-ai-robots-onto-factory-floors/"
+   ],
+   [
+    "TechCrunch — Mind Robotics Series A",
+    "https://techcrunch.com/2026/03/11/rivian-mind-robotics-series-a-500m-fund-raise-industrial-ai-powered-robots/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Covariant",
+  "layer": "brain",
+  "hq": "Emeryville, CA",
+  "us": true,
+  "round": "Amazon hired the team and licensed the model · Sep 2024",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "RFM-1 warehouse picking model",
+  "status": "x",
+  "stage": "acq",
+  "website": "covariant.ai",
+  "sources": [
+   [
+    "Sacra — Covariant",
+    "https://sacra.com/c/covariant/"
+   ],
+   [
+    "Amazon — Covariant agreement",
+    "https://aboutamazon.com/news/company-news/amazon-covariant-ai-robots"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Formant",
+  "layer": "mw",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "$21M · Oct 2023",
+  "valuation": "—",
+  "investors": "BMW i Ventures",
+  "desc": "Cloud fleet operations",
+  "status": "c",
+  "stage": "early",
+  "website": "formant.io",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Tesla Optimus",
+  "layer": "humanoid",
+  "hq": "Fremont / Austin",
+  "us": true,
+  "round": "Internal program; early production in Fremont",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "V3 ramping; external sales around end of 2027",
+  "status": "b",
+  "stage": "big",
+  "website": "tesla.com",
+  "sources": [
+   [
+    "Tesla AI & Robotics",
+    "https://www.tesla.com/AI"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Collaborative Robotics",
+  "layer": "humanoid",
+  "hq": "Santa Clara, CA",
+  "us": true,
+  "round": "$100M Series B · Apr 2024",
+  "valuation": "—",
+  "investors": "General Catalyst",
+  "desc": "Proxie mobile manipulator for healthcare and logistics",
+  "status": "c",
+  "stage": "early",
+  "website": "co.bot",
+  "sources": [
+   [
+    "The Robot Report — Proxie Gen 2",
+    "https://www.therobotreport.com/cobots-proxie-gen-2-robot-adds-autotasking-mobile-manipulation/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Anduril",
+  "layer": "vertical",
+  "hq": "Costa Mesa, CA",
+  "us": true,
+  "round": "$5B · May 2026; ~$1.3B employee tender at ~$90B · Oct 2026",
+  "valuation": "$61B → ~$90B (tender)",
+  "investors": "—",
+  "desc": "Defense autonomy systems",
+  "status": "c",
+  "stage": "late",
+  "website": "anduril.com",
+  "sources": [
+   [
+    "Contrary — Anduril $4.3B",
+    "https://research.contrary.com/report/anduril-doubles-revenue-to-4-3-billion"
+   ],
+   [
+    "TechCrunch — $5B at $61B",
+    "https://techcrunch.com/2026/05/13/anduril-raises-5b-doubles-valuation-to-61b/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Gravis Robotics",
+  "layer": "vertical",
+  "hq": "Unverified",
+  "us": false,
+  "round": "$200M Series A · Aug 2026",
+  "valuation": "$1B",
+  "investors": "—",
+  "desc": "Autonomy for construction machinery",
+  "status": "c",
+  "stage": "early",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Nuro",
+  "layer": "vertical",
+  "hq": "Mountain View, CA",
+  "us": true,
+  "round": "$203M Series E; Uber commitment ~$500M",
+  "valuation": "$6B",
+  "investors": "Uber",
+  "desc": "Pivoted to licensing its autonomy stack",
+  "status": "c",
+  "stage": "late",
+  "website": "nuro.ai",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "AMD",
+  "layer": "bigtech",
+  "hq": "Santa Clara, CA",
+  "us": true,
+  "round": "Buying World Labs ($8.2B) and Taalas · 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "Extending from chips into world models and inference",
+  "status": "b",
+  "stage": "big",
+  "website": "amd.com",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Proception",
+  "layer": "hands",
+  "hq": "Bay Area",
+  "us": true,
+  "round": "$11M seed · Jun 2026",
+  "valuation": "—",
+  "investors": "First Round, YC, BoxGroup",
+  "desc": "22-DoF dexterous hands plus a sensor data glove",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Sancho",
+  "layer": "vertical",
+  "hq": "Palo Alto, CA",
+  "us": true,
+  "round": "$7M seed · Jul 2026",
+  "valuation": "—",
+  "investors": "Fusion Fund, Catapult",
+  "desc": "Mobile robots for material handoffs between workcells",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "MicroAGI",
+  "layer": "brain",
+  "hq": "Munich (Germany)",
+  "us": false,
+  "round": "$55M seed · Jul 2026",
+  "valuation": "—",
+  "investors": "Hummingbird",
+  "desc": "Teaching factory robots; Germany's largest seed",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "TNW — MicroAGI $55M",
+    "https://thenextweb.com/news/microagi-55m-seed-robot-training-data-shift"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Trener Robotics",
+  "layer": "mw",
+  "hq": "San Francisco / Oslo",
+  "us": true,
+  "round": "$32M Series A · Feb 2026",
+  "valuation": "—",
+  "investors": "Engine Ventures, IAG Capital",
+  "desc": "Natural-language programming across robot brands",
+  "status": "c",
+  "stage": "early",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "A*STAR (National Robotics Programme)",
+  "layer": "research",
+  "hq": "Singapore",
+  "us": false,
+  "round": "Government agency · NRP since 2016",
+  "valuation": "—",
+  "investors": "Singapore government (RIE plan)",
+  "desc": "Singapore's science agency; hosts the National Robotics Programme; ARTC and SIMTech run industrial robotics; seeded Open-RMF interoperability middleware and SS 713 / TR 130 standards",
+  "status": "r",
+  "stage": "gov",
+  "website": "a-star.edu.sg",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "D-Robotics",
+  "layer": "compute",
+  "hq": "Shenzhen, China",
+  "us": false,
+  "round": "Series C $400M · Sep 2026 (lead Mirae Asset); ~$670M raised in 2026",
+  "valuation": "$1–2.5B (Dealroom range, unverified)",
+  "investors": "Mirae Asset (lead C), Hillhouse, Vertex Growth (Temasek), Prosperity7 (Aramco), Meituan, Didi, Cathay Capital, GL Ventures, Linear Capital, Hefei state VC",
+  "desc": "D-Robotics (地瓜机器人), Horizon Robotics' robotics spin-out (2024), CEO Wang Cong. Robot SoCs and dev kits rather than robots: Sunrise (旭日) chips, 8M+ shipped cumulatively; RDK S100 (Jun 2025) and S600 (Nov 2025) for embodied AI, used by 20+ robot makers incl. UBTECH, LimX, Leju, Spirit AI, X Square. For comparison only",
+  "status": "c",
+  "stage": "late",
+  "website": "d-robotics.cc",
+  "sources": [
+   [
+    "36Kr Japan — D-Robotics raises $400M Series C; 8M chips shipped (2026-09-28)",
+    "https://36kr.jp/502659/"
+   ],
+   [
+    "Caixin Global — D-Robotics raises $120M (2026-03-16)",
+    "https://www.caixinglobal.com/2026-03-16/d-robotics-raises-120-million-as-investor-appetite-for-embodied-ai-grows-102423516.html"
+   ],
+   [
+    "Dealroom — D-Robotics",
+    "https://dealroom.co/companies/d-robotics/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Horizon Robotics (地平线)",
+  "layer": "compute",
+  "hq": "Beijing, China",
+  "us": false,
+  "round": "Listed HKEX 9660 (Oct 2024) · H1 2026 results 31 Aug 2026",
+  "valuation": "Public",
+  "investors": "—",
+  "desc": "Leading Chinese ADAS / smart-driving chip and software company (Journey series SoCs, HSD urban NOA). H1 2026: revenue CNY 2.06B (+32.9%), gross margin 66.0%, R&D CNY 2.76B, adjusted net loss CNY 1.67B (reported profit CNY 3.78B from convertible-loan fair-value gains and a one-off gain on deconsolidating D-Robotics). Share: >50% of Chinese-brand ADAS, 31.9% of smart-driving chips, 22.8% of urban NOA platforms (H1 2026). Guides 2026 revenue >CNY 5B, ~5M chips in 2026 and >7M in 2027, breakeven 2028; Journey 7 for L3/L4 in 2027. Founder and CEO Yu Kai. Robotics exposure via spin-out D-Robotics (400+ customers, 100+ robot categories). For comparison only",
+  "status": "p",
+  "stage": "public",
+  "website": "horizon.auto",
+  "sources": [
+   [
+    "Quartr — Horizon Robotics (9660) H1 2026 earnings summary",
+    "https://quartr.com/events/horizon-robotics-9660-h1-2026_FYNWQ9sP"
+   ],
+   [
+    "The Standard — Horizon Robotics expects adjusted H1 net loss widening to 1.7b yuan (2026-07-21)",
+    "https://www.thestandard.com.hk/finance/article/337817/Horizon-Robotics-expects-adjusted-H1-net-loss-widening-to-17b-yuan"
+   ],
+   [
+    "Sina Finance — 地平线市占率首破50% (2026-08-31)",
+    "https://cj.sina.com.cn/articles/view/5115326071/130e5ae77020030ceo"
+   ],
+   [
+    "HKEXnews — Horizon Robotics 2026 interim results announcement (2026-08-31)",
+    "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101009.pdf"
+   ]
+  ],
+  "current_check": "V"
+ },
+ {
+  "name": "Nabtesco",
+  "layer": "motion",
+  "hq": "Tokyo, Japan",
+  "us": false,
+  "round": "Listed Tokyo 6268",
+  "valuation": "Public",
+  "investors": "—",
+  "desc": "Leading maker of RV (cycloidal) precision reducers used in the heavy joints of industrial robots. For comparison only",
+  "status": "p",
+  "stage": "public",
+  "website": "nabtesco.com",
+  "sources": [
+   [
+    "Nabtesco — precision reduction gears",
+    "https://www.nabtesco.com/en/"
+   ]
+  ],
+  "current_check": "B"
+ },
+ {
+  "name": "Foxconn (Hon Hai)",
+  "layer": "mfg",
+  "hq": "New Taipei, Taiwan",
+  "us": false,
+  "round": "TWSE: 2317 · PIPE investor in Agility Robotics de-SPAC (Nov 2026)",
+  "valuation": "Public",
+  "investors": "—",
+  "desc": "Largest electronics contract manufacturer; investor in Agility Robotics and a robot manufacturing partner. For comparison only",
+  "status": "p",
+  "stage": "public",
+  "website": "foxconn.com",
+  "sources": [
+   [
+    "Agility Robotics row in this Atlas (de-SPAC, Foxconn PIPE)",
+    "https://www.agilityrobotics.com/"
+   ]
+  ],
+  "current_check": "B"
+ },
+ {
+  "name": "BitRobot (FrodoBots Lab)",
+  "layer": "crypto",
+  "hq": "Singapore",
+  "us": false,
+  "round": "$6M seed · Feb 2025 ($8M raised in total)",
+  "valuation": "—",
+  "investors": "Protocol VC (lead), Big Brain Holdings, Fabric Ventures, Zee Prime Capital, Tioga Capital, Sfermion, Solana Ventures, Virtuals Protocol",
+  "desc": "Crypto-incentivised network of subnets for embodied-AI data collection and research on Solana, co-developed with Protocol Labs",
+  "status": "c",
+  "stage": "seed",
+  "website": "bitrobot.ai",
+  "sources": [
+   [
+    "Chainwire — FrodoBots Lab raises $8M to launch BitRobot (2025-02-13)",
+    "https://chainwire.org/2025/02/13/frodobots-lab-raises-8m-to-launch-bitrobot-a-crypto-network-of-subnets-for-embodied-ai-research/"
+   ]
+  ],
+  "current_check": "C"
+ }
+]

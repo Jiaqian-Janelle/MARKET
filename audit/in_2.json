@@ -1,0 +1,546 @@
+[
+ {
+  "name": "SiMa.ai",
+  "layer": "compute",
+  "hq": "San Jose, CA",
+  "us": true,
+  "round": "$150M Series C · Sep 2026",
+  "valuation": "$1.45B",
+  "investors": "Fidelity, Amplify",
+  "desc": "Edge AI chips; its 2028 chip targets humanoids and drones",
+  "status": "c",
+  "stage": "late",
+  "website": "sima.ai",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "GelSight",
+  "layer": "sensing",
+  "hq": "Waltham, MA",
+  "us": true,
+  "round": "US Air Force SBIR Phase II · Mar 2026",
+  "valuation": "—",
+  "investors": "Anzu Partners",
+  "desc": "Vision-based tactile sensors for fingertips",
+  "status": "c",
+  "stage": "early",
+  "website": "gelsight.com",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Build AI",
+  "layer": "data",
+  "hq": "United States",
+  "us": true,
+  "round": "$5M seed · Sep 2025",
+  "valuation": "—",
+  "investors": "Abstract, Pear VC, HF0",
+  "desc": "Large-scale egocentric data collection",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "Hugging Face — Egocentric-100K",
+    "https://huggingface.co/datasets/builddotai/Egocentric-100K"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Voxel51",
+  "layer": "devtools",
+  "hq": "Ann Arbor, MI",
+  "us": true,
+  "round": "Eyeing a $50M+ Series C; Voxel51 3.0 · Oct 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "Curation and evaluation of multimodal sensor data",
+  "status": "u",
+  "stage": "early",
+  "website": "voxel51.com",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "U"
+ },
+ {
+  "name": "Applied Intuition",
+  "layer": "sim",
+  "hq": "Mountain View, CA",
+  "us": true,
+  "round": "$600M Series F · Jun 2025; $1.5B+ round in talks · Nov 2026",
+  "valuation": "$15B → ~$30B (talks)",
+  "investors": "BlackRock, Kleiner; General Catalyst (talks)",
+  "desc": "Largest simulation and validation company, repositioning as physical AI",
+  "status": "t",
+  "stage": "late",
+  "website": "appliedintuition.com",
+  "sources": [
+   [
+    "Sacra — Applied Intuition",
+    "https://sacra.com/c/applied-intuition/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Parallel Domain",
+  "layer": "sim",
+  "hq": "Bay Area",
+  "us": true,
+  "round": "Series B · Nov 2022 (no new round)",
+  "valuation": "—",
+  "investors": "March Capital",
+  "desc": "Synthetic sensor data, mostly automotive",
+  "status": "c",
+  "stage": "early",
+  "website": "paralleldomain.com",
+  "sources": [
+   [
+    "TechCrunch — Parallel Domain generative API",
+    "https://techcrunch.com/2023/06/19/parallel-domains-api-lets-customers-use-generative-ai-to-build-synthetic-datasets/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Skild AI",
+  "layer": "brain",
+  "hq": "Pittsburgh, PA",
+  "us": true,
+  "round": "~$1.4B · Jan 2026",
+  "valuation": "$14B+",
+  "investors": "SoftBank, NVentures, Bezos, Lightspeed, Sequoia, Samsung",
+  "desc": "Cross-embodiment Skild Brain; ~$30M revenue in 2025",
+  "status": "c",
+  "stage": "late",
+  "website": "skild.ai",
+  "sources": [
+   [
+    "TNW — Skild AI $100M run-rate",
+    "https://thenextweb.com/news/skild-ai-100m-run-rate-eu-rules"
+   ],
+   [
+    "Robotics & Automation News — Skild $100M ARR",
+    "https://roboticsandautomationnews.com/2026/09/18/skild-ai-reaches-100-million-in-annual-recurring-revenue-after-10-months/104958/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Dream Labs",
+  "layer": "brain",
+  "hq": "Unverified",
+  "us": true,
+  "round": "$90M seed · Oct 2026",
+  "valuation": "—",
+  "investors": "B Capital, Kindred",
+  "desc": "Former NVIDIA GR00T researchers; Dream-1 model with an API",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "eesel — Dream Labs Dream-1 explained",
+    "https://www.eesel.ai/blog/dream-labs-dream-1"
+   ],
+   [
+    "Unite.AI — Dream Labs $90M seed",
+    "https://unite.ai/dream-labs-raises-90m-seed-to-bring-robot-ai-across-different-machines"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Formic",
+  "layer": "mw",
+  "hq": "Chicago, IL",
+  "us": true,
+  "round": "$50M Series B · Oct 2026",
+  "valuation": "—",
+  "investors": "Mercato Partners",
+  "desc": "Pay-per-hour robots for US manufacturers (RaaS); 97% renewal rate",
+  "status": "c",
+  "stage": "early",
+  "website": "formic.co",
+  "sources": [
+   [
+    "The AI Insider — Formic $50M",
+    "https://theaiinsider.tech/2026/10/23/formic-raises-50m-to-expand-from-factory-automation-into-general-purpose-robotics/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Vention",
+  "layer": "mw",
+  "hq": "Montreal (Canada)",
+  "us": false,
+  "round": "$110M Series D · Jan 2026",
+  "valuation": "—",
+  "investors": "Quebec government fund, NVentures",
+  "desc": "Modular automation hardware plus deployment software",
+  "status": "c",
+  "stage": "late",
+  "website": "vention.io",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Boston Dynamics",
+  "layer": "humanoid",
+  "hq": "Waltham, MA",
+  "us": true,
+  "round": "Wholly owned by Hyundai",
+  "valuation": "—",
+  "investors": "Hyundai",
+  "desc": "Production electric Atlas; target 30k a year by 2028",
+  "status": "b",
+  "stage": "big",
+  "website": "bostondynamics.com",
+  "sources": [
+   [
+    "The Register — Atlas production",
+    "https://www.theregister.com/2026/01/06/boston_dynamics_atlas_production/"
+   ],
+   [
+    "Boston Dynamics",
+    "https://bostondynamics.com"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Fauna Robotics",
+  "layer": "humanoid",
+  "hq": "United States",
+  "us": true,
+  "round": "Acquired by Amazon · Mar 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "Sprout humanoid ($50k)",
+  "status": "x",
+  "stage": "acq",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Hadrian",
+  "layer": "vertical",
+  "hq": "Los Angeles area",
+  "us": true,
+  "round": "$1.37B Series D · Aug 2026",
+  "valuation": "~$7.9B",
+  "investors": "JPMorgan SIG and others",
+  "desc": "Automated precision-manufacturing factories",
+  "status": "c",
+  "stage": "late",
+  "website": "hadrian.co",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Tutor Intelligence",
+  "layer": "vertical",
+  "hq": "Boston, MA",
+  "us": true,
+  "round": "$75M Series B · Nov 2026",
+  "valuation": "—",
+  "investors": "a16z",
+  "desc": "Robot work cells for factories and warehouses",
+  "status": "c",
+  "stage": "early",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "OpenAI",
+  "layer": "bigtech",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "Confirmed it will build a humanoid · Sep 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "Teleoperation data facility in SF (~100 contractors); GPT-6 Astra used as a high-level planner",
+  "status": "b",
+  "stage": "big",
+  "website": "openai.com",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Cytronic",
+  "layer": "vertical",
+  "hq": "California",
+  "us": true,
+  "round": "$13.5M seed · Jul 2026",
+  "valuation": "—",
+  "investors": "Slow Ventures",
+  "desc": "Robotic e-commerce fulfillment as a service",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Feather Robotics",
+  "layer": "humanoid",
+  "hq": "United States",
+  "us": true,
+  "round": "$7.6M pre-seed · Sep 2026",
+  "valuation": "—",
+  "investors": "Gradient Ventures",
+  "desc": "$30k open wheeled humanoid for developers",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Breaker",
+  "layer": "vertical",
+  "hq": "Austin / Sydney",
+  "us": true,
+  "round": "$6M seed · Feb 2026",
+  "valuation": "—",
+  "investors": "Bessemer",
+  "desc": "Voice-driven orchestration of autonomous swarms",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Shifters",
+  "layer": "vertical",
+  "hq": "Israel",
+  "us": false,
+  "round": "$10.2M seed · Jun 2026",
+  "valuation": "—",
+  "investors": "Ace Capital Partners",
+  "desc": "AI-native defense ground robots",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "ThakiCloud",
+  "layer": "compute",
+  "hq": "Seoul, South Korea",
+  "us": false,
+  "round": "Funding not disclosed · founded Feb 2025; NeoCloud OS launched Oct 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "NeoCloud OS turns GPU servers, storage and networks into metered cloud services (GPU scheduling, billing, SLAs) for telcos and AI-factory operators",
+  "status": "u",
+  "stage": "undisc",
+  "website": "thakicloud.com",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "U"
+ },
+ {
+  "name": "Aether AI",
+  "layer": "brain",
+  "hq": "San Diego, CA",
+  "us": true,
+  "round": "$20M seed · Jun 2026",
+  "valuation": "—",
+  "investors": "MPCi (lead), Inno Angel Fund, SWC Global, Unity Ventures",
+  "desc": "Causal world models as a 'causal brain' for robots: CRIS-0 pairs CausalWM (predicts how actions change task state) with a planning agent that checks stages, retries or replans. Founder Biwei Huang (UCSD; Causal-Learn); advisers include Judea Pearl and Bernhard Schölkopf",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "TNW — Aether AI $20M",
+    "https://thenextweb.com/news/aether-ai-causal-world-models-20m-seed-physical-ai"
+   ],
+   [
+    "Newsfile — Aether AI seed round",
+    "https://www.newsfilecorp.com/release/302286/Aether-AI-Raises-20-Million-Seed-Round-to-Build-Causal-World-Models-for-the-Next-Era-of-AI"
+   ],
+   [
+    "TechCrunch Brand Studio (sponsored) — CRIS-0",
+    "https://techcrunch.com/sponsor/aether-ai/aether-ai-builds-causal-intelligence-for-the-real-world/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Unitree Robotics",
+  "layer": "humanoid",
+  "hq": "Hangzhou, China",
+  "us": false,
+  "round": "IPO on Shanghai STAR Market · 19 Aug 2026 (offer CNY 150.80); ~$905M raised before listing (Crunchbase)",
+  "valuation": "CNY ~342B market value at first-day close (19 Aug 2026)",
+  "investors": "Public (Shanghai STAR Market)",
+  "desc": "Quadrupeds (Go2, B2) and humanoids (G1, H1, R1); low-cost hardware at scale; profitable. 2025 revenue CNY 1.70B (+332%). For comparison only",
+  "status": "p",
+  "stage": "public",
+  "website": "unitree.com",
+  "sources": [
+   [
+    "SCMP — Unitree surges on Shanghai debut (2026-08-19)",
+    "https://scmp.com/tech/tech-trends/article/3364499/unitree-robotics-surges-629-us66-billion-valuation-shanghai-share-debut"
+   ],
+   [
+    "Tencent News — Unitree STAR IPO registered in 104 days (2026-07-02)",
+    "https://news.qq.com/rain/a/20260702A08FHE00"
+   ],
+   [
+    "TMTPost — 宇树科技IPO，五个关键判断",
+    "https://www.tmtpost.com/8108156.html"
+   ],
+   [
+    "TechNode — Omdia: AgiBot leads 2025 humanoid shipments (2026-01-09)",
+    "https://technode.com/2026/01/09/chinas-agibot-leads-global-humanoid-robot-shipments-in-2025-omdia-says/"
+   ],
+   [
+    "TechRepublic — SAG humanoid shipments H1 2026",
+    "https://techrepublic.com/article/news-humanoid-robot-shipments-chinese-vendors"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Niron Magnetics",
+  "layer": "materials",
+  "hq": "Minnesota",
+  "us": true,
+  "round": "$150M loan from the Shakopee Mdewakanton Sioux Community · Aug 2026; conditional $150M Department of War commitment",
+  "valuation": "—",
+  "investors": "Shakopee Mdewakanton Sioux Community (investor since 2016), Honda",
+  "desc": "Rare-earth-free iron-nitride permanent magnets. Sartell, MN plant starts production in 2027; a second US plant of ~10,000 t/yr is planned, construction from 2028",
+  "status": "c",
+  "stage": "undisc",
+  "website": "nironmagnetics.com",
+  "sources": [
+   [
+    "Mining Weekly — Niron secures $150M loan for first plant (2026-08-19)",
+    "https://www.miningweekly.com/article/rare-earth-free-magnet-maker-niron-secures-150m-loan-for-first-plant-2026-08-19"
+   ],
+   [
+    "Niron Magnetics — conditional $150M Department of War commitment",
+    "https://nironmagnetics.com/niron-magnetics-receives-conditional-150-million-department-of-war-commitment/"
+   ],
+   [
+    "Niron Magnetics — investment from Honda Motor",
+    "https://nironmagnetics.com/niron-magnetics-secures-investment-from-honda-motor-co-ltd/"
+   ]
+  ],
+  "current_check": "S"
+ },
+ {
+  "name": "Orbbec (奥比中光)",
+  "layer": "sensing",
+  "hq": "Shenzhen, China",
+  "us": false,
+  "round": "STAR Market 688322",
+  "valuation": "Public",
+  "investors": "—",
+  "desc": "3D vision and depth sensors; a main depth-camera supplier to Chinese robot makers. For comparison only",
+  "status": "p",
+  "stage": "public",
+  "website": "orbbec.com",
+  "sources": [
+   [
+    "Orbbec — company site",
+    "https://www.orbbec.com/"
+   ]
+  ],
+  "current_check": "B"
+ },
+ {
+  "name": "KUKA",
+  "layer": "industrial",
+  "hq": "Augsburg, Germany",
+  "us": false,
+  "round": "Owned by Midea Group since 2017",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "Industrial robots and automation; Chinese-owned European incumbent. For comparison only",
+  "status": "x",
+  "stage": "acq",
+  "website": "kuka.com",
+  "sources": [
+   [
+    "KUKA — company site",
+    "https://www.kuka.com/"
+   ]
+  ],
+  "current_check": "B"
+ }
+]

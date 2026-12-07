@@ -1,0 +1,253 @@
+"""Build data/atlas.json (companies, investors, corporates, edges, layers) from the master Atlas data.
+
+Usage: python scripts/build_data.py [path/to/data_live.json]
+"""
+import json, re, sys, collections, pathlib
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+SRC = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 and not sys.argv[1].startswith('--') else ROOT / 'data' / 'source' / 'data_live.json'
+D = json.load(open(SRC))
+
+
+LAYERS = [
+ # (key, name, description, group)
+ ('compute', 'Compute & silicon', 'Robot and edge chips, training and inference clouds, memory', 'infra'),
+ ('data', 'Data collection & labeling', 'Teleoperation, egocentric capture, UMI, gloves, marketplaces', 'infra'),
+ ('devtools', 'Data & MLOps tooling', 'Logging, visualization, curation', 'infra'),
+ ('sim', 'Simulation & world models', 'Physics engines, generative world models, synthetic data', 'infra'),
+ ('eval', 'Evaluation, safety & certification', 'Sim-for-eval, red-teaming, safety controllers, certification', 'infra'),
+ ('materials', 'Materials', 'Rare-earth and rare-earth-free magnets, advanced materials', 'supply'),
+ ('motion', 'Motion components', 'Reducers, motors, screws, bearings, joint actuators', 'supply'),
+ ('sensing', 'Sensing', 'Depth cameras, lidar, force/torque and tactile sensors', 'supply'),
+ ('hands', 'Hands & end effectors', 'Dexterous hands, grippers, data gloves', 'supply'),
+ ('mfg', 'Contract manufacturing', 'Contract manufacturers building robots at scale', 'supply'),
+ ('brain', 'Robot foundation models', 'VLAs, generalist policies, world-action models', 'intel'),
+ ('mw', 'Middleware, robot OS & RaaS', 'Fleet ops, orchestration, deployment, robots-as-a-service', 'intel'),
+ ('industrial', 'Industrial arms & cobots', 'Industrial robot and cobot makers, research robot platforms', 'robots'),
+ ('humanoid', 'Humanoids & general-purpose robots', 'Humanoids and home robots', 'robots'),
+ ('vertical', 'Vertical-application robots', 'Defense, construction, logistics, agriculture, medical, manufacturing', 'robots'),
+ ('bigtech', 'Big-tech programs', 'Robotics programs inside the largest tech companies', 'eco'),
+ ('crypto', 'Crypto & decentralised robotics', 'DePIN networks, on-chain robot ownership, crypto-native capital', 'eco'),
+ ('research', 'Research institutes & public programs', 'Labs, agencies and national programs', 'eco'),
+]
+GROUPS = [('infra', 'Infrastructure'), ('supply', 'Hardware supply chain'), ('intel', 'Intelligence & software'), ('robots', 'Robots'), ('eco', 'Ecosystem')]
+sys.path.insert(0, str(ROOT / 'data' / 'source'))
+import additions as AD
+for c in D['CO']:
+    c[1] = AD.RECLASS.get(c[0], AD.LAYER_MAP.get(c[1], c[1]))
+    if c[0] in AD.EXTRA_INVESTORS:
+        c[6] = (c[6] + ', ' if c[6] and c[6] != '—' else '') + AD.EXTRA_INVESTORS[c[0]]
+for n in AD.NEW:
+    D['CO'].append(n['row'])
+    D['PROF'][n['row'][0]] = dict(sources=[list(x) for x in n['src']])
+    for x in n['src']:
+        D['SRC'].append(list(x))
+for nm, keys in AD.ATTACH.items():
+    if nm in D['PROF'] or True:
+        D['PROF'].setdefault(nm, {})['sources'] = [x for x in D['SRC'] if any(k in x[0] for k in keys)]
+FIX = {}
+fx = ROOT / 'data' / 'source' / 'audit_fixes.json'
+if fx.exists():
+    FIX = json.load(open(fx))
+    COLS = ['name', 'layer', 'hq', 'us', 'round', 'valuation', 'investors', 'desc', 'status', 'website', 'stage']
+    for c in D['CO']:
+        r = FIX.get(c[0])
+        if not r: continue
+        for k, v in (r.get('fixes') or {}).items():
+            if k in COLS and k not in ('name', 'layer') and v not in (None, ''):
+                c[COLS.index(k)] = v
+        if r.get('sources'):
+            D['PROF'].setdefault(c[0], {})['sources'] = [list(x) for x in r['sources']]
+            D['SRC'].extend([list(x) for x in r['sources'] if list(x) not in D['SRC']])
+for c in D['CO']:
+    for k, v in AD.POST_FIX.get(c[0], {}).items():
+        c[['name','layer','hq','us','round','valuation','investors','desc','status','website','stage'].index(k)] = v
+    if c[0] in AD.US_FIX: c[3] = AD.US_FIX[c[0]]
+missing = [n for n in AD.CORE if n not in {c[0] for c in D['CO']}]
+assert not missing, missing
+EDITION = 'core' if '--full' not in sys.argv else 'full'
+if EDITION == 'core':
+    D['CO'] = [c for c in D['CO'] if c[0] in set(AD.CORE)]
+bad = [c[0] for c in D['CO'] if c[1] not in {l[0] for l in LAYERS}]
+assert not bad, bad
+STATUS = {'c': 'Closed round', 't': 'In talks', 'u': 'Unverified', 'x': 'Acquired', 'p': 'Public',
+          'd': 'Shut down', 'b': 'Big-tech program', 'r': 'Research / public body'}
+STAGES = dict(D['STAGES'])
+
+def slug(s):
+    return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
+
+# ---------- investor name normalisation ----------
+ALIAS = {
+ 'nvidia': 'NVIDIA', 'nventures': 'NVIDIA', 'nvidia nventures': 'NVIDIA',
+ 'a16z': 'Andreessen Horowitz (a16z)', 'a16z csx': 'Andreessen Horowitz (a16z)', 'a16z speedrun': 'Andreessen Horowitz (a16z)',
+ 'andreessen horowitz': 'Andreessen Horowitz (a16z)',
+ 'yc': 'Y Combinator', 'y combinator': 'Y Combinator',
+ 'bezos': 'Bezos Expeditions', 'radical': 'Radical Ventures', 'lux': 'Lux Capital', 'thrive': 'Thrive Capital',
+ 'kleiner': 'Kleiner Perkins', 'kleiner perkins': 'Kleiner Perkins', 'index': 'Index Ventures',
+ 'usv': 'Union Square Ventures', 'union square ventures': 'Union Square Ventures',
+ 'samsung': 'Samsung', 'samsung next': 'Samsung', 'samsung ventures': 'Samsung',
+ 'amd ventures': 'AMD', 'amd': 'AMD', 'khosla': 'Khosla Ventures', 'spark': 'Spark Capital',
+ 'menlo': 'Menlo Ventures', 'premji': 'Premji Invest', 'eclipse': 'Eclipse Ventures',
+ 'toyota': 'Toyota (Woven Capital / Toyota Ventures)', 'toyota ventures': 'Toyota (Woven Capital / Toyota Ventures)',
+ 'woven capital': 'Toyota (Woven Capital / Toyota Ventures)',
+ 'amazon iif': 'Amazon', 'amazon': 'Amazon', 'kindred': 'Kindred Ventures', 'inovia': 'Inovia Capital',
+ 'initialized': 'Initialized Capital', 'first round': 'First Round Capital', 'xtx': 'XTX Ventures', 'xtx ventures': 'XTX Ventures',
+ 'vine': 'Vine Ventures', 'vine ventures': 'Vine Ventures', 'wing': 'Wing VC', 'wing vc': 'Wing VC',
+ 'wellington management': 'Wellington Management', 'qualcomm ventures': 'Qualcomm', 'google': 'Google',
+ 'm12': 'Microsoft (M12)', 'gv': 'GV', 'eqt ventures': 'EQT', 'abstract': 'Abstract Ventures', 'meta': 'Meta', 'eqt': 'EQT',
+ 'fidelity': 'Fidelity', 'temasek': 'Temasek', 'vertex growth': 'Temasek', 'sequoia': 'Sequoia Capital',
+ 'general catalyst': 'General Catalyst', 'lightspeed': 'Lightspeed', 'accel': 'Accel', 'ycombinator': 'Y Combinator',
+ 'alibaba': 'Alibaba', 'tencent': 'Tencent', 'hillhouse': 'Hillhouse', 'b capital': 'B Capital',
+ 'samsung venture investment': 'Samsung', 'nea': 'NEA', 'gradient ventures': 'Gradient Ventures',
+}
+SKIP = {'others', 'undisclosed', 'and others', '—', '', 'public', 'other', 'among others'}
+NOT_INVESTOR = re.compile(r'^(public \(|quebec and canadian governments; mila)', re.I)
+
+def split_top(s):
+    out, depth, cur = [], 0, ''
+    for ch in s:
+        if ch == '(': depth += 1
+        if ch == ')': depth = max(0, depth - 1)
+        if ch in ',;' and depth == 0:
+            out.append(cur); cur = ''
+        else:
+            cur += ch
+    out.append(cur)
+    return [x.strip() for x in out if x.strip()]
+
+def parse_investors(field):
+    res = []
+    if not field or field.strip() in ('—', '-'):
+        return res
+    for tok in split_top(field):
+        t = re.sub(r'^(and|plus|strategic|strategics?:)\s+', '', tok.strip(), flags=re.I)
+        kind = 'fund'
+        m = re.match(r'^angels?\s+(.*)$', t, re.I)
+        if m:
+            kind = 'angel'; t = m.group(1)
+        paren = ' '.join(re.findall(r'\((.*?)\)', t))
+        name = re.sub(r'\s*\(.*?\)', '', t).strip(' .')
+        name = re.sub(r'\s+and others$', '', name, flags=re.I).strip()
+        if name.lower() in SKIP or len(name) < 2:
+            continue
+        lead = bool(re.search(r'\blead', paren, re.I))
+        talks = bool(re.search(r'talks', paren, re.I))
+        key = name.lower()
+        canon = ALIAS.get(key, name)
+        if re.search(r'government|state|fund\b.*(state|soe)|national ai industry|public research', name, re.I):
+            kind = 'public'
+        res.append(dict(name=canon, lead=lead, talks=talks, kind=kind, note=paren))
+    return res
+
+# leads named only in the round text, e.g. "(Founders Fund lead" / "(lead Mirae Asset)"
+def leads_from_round(rnd):
+    names = set()
+    for m in re.finditer(r'\(([^()]*?)\s+lead\b', rnd or ''):
+        names.add(m.group(1).split(';')[-1].split(',')[-1].strip())
+    for m in re.finditer(r'\(lead\s+([^();,]+)', rnd or ''):
+        names.add(m.group(1).strip())
+    return {ALIAS.get(n.lower(), n) for n in names if n}
+
+# ---------- corporate relationships (curated from Atlas rows; dated in the row text) ----------
+CORP = [
+ # (child/target, parent/acquirer, type, note)
+ ('Taalas', 'AMD', 'acquired', 'AMD acquisition, Aug 2026'),
+ ('Hailo', 'Microchip', 'acquired', 'Microchip acquisition, Jul 2026'),
+ ('Weights & Biases', 'CoreWeave', 'acquired', 'Acquired by CoreWeave (~$1.7B), 2025'),
+ ('World Labs', 'AMD', 'acquired', 'AMD acquiring for $8.2B all-stock, Oct 2026 (pending)'),
+ ('PickNik', 'Qualcomm', 'acquired', 'Acquired by Qualcomm, Sep 2026'),
+ ('Fauna Robotics', 'Amazon', 'acquired', 'Acquired by Amazon, Mar 2026'),
+ ('Mentee Robotics', 'Mobileye', 'acquired', 'Acquired by Mobileye for $900M, Jan 2026'),
+ ('Covariant', 'Amazon', 'acquired', 'Amazon hired the team and licensed the model, Sep 2024'),
+ ('D-Robotics', 'Horizon Robotics (地平线)', 'spinout', 'Robotics spin-out of Horizon Robotics (2024)'),
+ ('Mind Robotics', 'Rivian', 'spinout', 'Rivian spin-out founded by RJ Scaringe'),
+ ('LawZero (Yoshua Bengio)', 'Mila (Quebec AI Institute)', 'spinout', 'Incubated at Mila'),
+ ('Gamma Robotics', 'TeleAI (China Telecom AI Institute)', 'spinout', "TeleAI's first spin-out, Oct 2026"),
+ ('Intrinsic', 'Google', 'parent', 'Moved from Alphabet Other Bets into Google, Feb 2026'),
+ ('Boston Dynamics', 'Hyundai', 'parent', 'Wholly owned by Hyundai'),
+ ('Tesla Optimus', 'Tesla', 'parent', 'Internal program'),
+ ('XPENG Robotics (IRON)', 'XPENG', 'parent', 'XPENG robotics unit; XPENG subsidiary put ~$200M into the Aug 2026 round'),
+ ('NVIDIA GR00T / Isaac', 'NVIDIA', 'parent', 'NVIDIA robotics platform'),
+ ('Hugging Face LeRobot', 'Hugging Face', 'parent', 'Hugging Face open-source robotics project'),
+ ('Ant Group (Robbyant)', 'Alibaba', 'stake', 'Alibaba holds ~33% of Ant Group'),
+ ('Scale AI (Physical AI)', 'Meta', 'stake', 'Meta investment in Scale AI, 2025'),
+]
+
+CORP += AD.EXTRA_CORP
+companies, inv_edges = [], []
+names = {c[0] for c in D['CO']}
+for c in D['CO']:
+    name, layer, hq, isus, rnd, val, invs, desc, status, web, stage = c
+    p = D['PROF'].get(name, {})
+    comp = dict(id='c-' + slug(name), name=name, layer=layer, hq=hq, us=bool(isus), round=rnd, valuation=val,
+                investors_raw=invs, desc=desc, status=status, status_label=STATUS.get(status, status),
+                website=web, stage=stage, stage_label=STAGES.get(stage, stage),
+                profile={k: p.get(k) for k in ('products', 'tech', 'share', 'price', 'model', 'traction', 'moat', 'weak', 'core', 'core_what', 'rank', 'basis') if p.get(k) not in (None, '')},
+                sources=p.get('sources', []), tags=AD.TAGS.get(name, []), verify=(FIX.get(name) or {}).get('verify') or AD.VERIFY.get(name, 'U' if status == 'u' else 'A'), audit_note=(FIX.get(name) or {}).get('notes', ''), std=AD.std_category(name, layer), group=dict((l[0], l[3]) for l in LAYERS)[layer])
+    companies.append(comp)
+    parsed = parse_investors(invs)
+    extra_leads = leads_from_round(rnd)
+    seen = set()
+    for it in parsed:
+        if NOT_INVESTOR.match(it['name']):
+            continue
+        lead = it['lead'] or it['name'] in extra_leads
+        if it['name'] in seen: continue
+        seen.add(it['name'])
+        inv_edges.append(dict(src=it['name'], dst=comp['id'], type='lead' if lead else 'invest', talks=it['talks'], kind=it['kind'], note=it['note']))
+    for ln in extra_leads - seen:
+        inv_edges.append(dict(src=ln, dst=comp['id'], type='lead', talks=False, kind='fund', note='named as lead in round text'))
+
+# investor nodes; investors that are also Atlas companies point to the company node
+cid = {c['name']: c['id'] for c in companies}
+inv = collections.OrderedDict()
+for e in inv_edges:
+    nm = e['src']
+    if nm in cid:
+        e['src_id'] = cid[nm]; continue
+    i = inv.setdefault(nm, dict(id='i-' + slug(nm), name=nm, kind=e['kind'], deals=0, leads=0, note=AD.INVESTOR_NOTES.get(nm, ('', ''))[0], note_src=AD.INVESTOR_NOTES.get(nm, ('', ''))[1]))
+    if e['kind'] == 'public': i['kind'] = 'public'
+    e['src_id'] = i['id']
+for e in inv_edges:
+    nm = e['src']
+    if nm in inv:
+        inv[nm]['deals'] += 1; inv[nm]['leads'] += e['type'] == 'lead'
+
+corps = collections.OrderedDict()
+corp_edges = []
+for child, parent, typ, note in CORP:
+    if child not in cid:
+        continue
+    if parent in cid:
+        pid = cid[parent]
+    else:
+        if parent in inv:
+            pid = inv[parent]['id']
+        else:
+            pid = corps.setdefault(parent, dict(id='k-' + slug(parent), name=parent))['id']
+    corp_edges.append(dict(src_id=pid, dst=cid[child], type=typ, note=note))
+
+edges = [dict(s=e['src_id'], t=e['dst'], type=e['type'], talks=e['talks'], note=e['note']) for e in inv_edges] + \
+        [dict(s=e['src_id'], t=e['dst'], type=e['type'], talks=False, note=e['note']) for e in corp_edges]
+
+# per-layer stats
+lay = []
+for k, n, d, g in LAYERS:
+    cs = [c for c in companies if c['layer'] == k]
+    st = collections.Counter(c['stage'] for c in cs)
+    invc = collections.Counter()
+    ids = {c['id'] for c in cs}
+    for e in edges:
+        if e['t'] in ids and e['type'] in ('invest', 'lead'): invc[e['s']] += 1
+    lay.append(dict(key=k, name=n, desc=d, group=g, count=len(cs), us=sum(c['us'] for c in cs), stages=st,
+                    top_investors=invc.most_common(6)))
+
+out = dict(verify_labels=AD.VERIFY_LABEL, groups=[dict(key=k, name=n) for k, n in GROUPS], meta=dict(title='Physical AI Atlas', as_of='2026-12-06', companies=len(companies), investors=len(inv),
+                     corporates=len(corps), edges=len(edges)),
+           layers=lay, stages=STAGES, status=STATUS, companies=companies,
+           investors=list(inv.values()), corporates=list(corps.values()), edges=edges,
+           sources=[list(x) for x in dict.fromkeys(tuple(x) for c in companies for x in c['sources'])])
+(ROOT / 'data').mkdir(exist_ok=True)
+json.dump(out, open(ROOT / 'data' / 'atlas.json', 'w'), ensure_ascii=False, indent=0)
+print(out['meta'])

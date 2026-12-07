@@ -1,0 +1,327 @@
+[
+ {
+  "name": "Lambda",
+  "verify": "V",
+  "fixes": {
+   "round": "Up to $4B pre-IPO round in talks · Oct 2026 (IPO targeted 2027)",
+   "valuation": "$14.5B pre-money (reported)",
+   "investors": "Coatue, Blackstone (reported leads); NVIDIA; TWG Global (Series E lead, Nov 2025)",
+   "website": "lambda.com"
+  },
+  "sources": [
+   ["TechCrunch — Lambda to raise $4B ahead of planned IPO (Oct 6, 2026)", "https://techcrunch.com/2026/10/06/ai-computing-startup-lambda-to-raise-4b-ahead-of-planned-ipo"],
+   ["Dealroom News — Lambda to raise $4B pre-IPO, $35B Anthropic deal (Oct 7, 2026)", "https://dealroom.co/news/160600-lambda-to-raise-4b-pre-ipo-leaning-on-35b-anthropic-deal/"],
+   ["Dealroom News — Lambda targets $3B pre-IPO round at $12B (Aug 25, 2026)", "https://dealroom.co/news/146789-lambda-targets-3b-pre-ipo-round-at-12b-valuation/"],
+   ["Lambda — Raises over $1.5B Series E from TWG Global, USIT (Nov 18, 2025)", "https://lambda.com/blog/lambda-raises-over-1.5b-from-twg-global-usit-to-build-superintelligence-cloud-infrastructure"]
+  ],
+  "notes": "Round grew from up to $3B at $12B+ (Aug 2026 reports) to up to $4B at $14.5B pre-money led by Coatue and Blackstone (Oct 2026); no close found. HQ not confirmed: the Series E release is datelined San Francisco, the entry says San Jose. lambda.ai now redirects to lambda.com."
+ },
+ {
+  "name": "Scale AI (Physical AI)",
+  "verify": "V",
+  "fixes": {
+   "round": "Meta minority investment · Jun 2025",
+   "valuation": "$29B+ (Jun 2025)"
+  },
+  "sources": [
+   ["Scale AI — Next phase of company evolution, Meta investment (Jun 12, 2025)", "https://scale.com/blog/scale-ai-announces-next-phase-of-company-evolution"],
+   ["Scale AI — Expanding our data engine for physical AI (Sep 24, 2025)", "https://scale.com/blog/physical-ai"],
+   ["TNW — Universal Robots and Scale AI launch UR AI Trainer (Mar 17, 2026)", "https://thenextweb.com/news/universal-robots-and-scale-ai-launch-the-ur-ai-trainer"]
+  ],
+  "notes": "Meta's June 2025 investment valued Scale at over $29B (amount and stake not stated by Scale). The 100k+ production hours and the UR AI Trainer partnership (GTC, Mar 2026) are confirmed."
+ },
+ {
+  "name": "Ropedia",
+  "verify": "S",
+  "fixes": {
+   "hq": "Singapore (office in Mountain View, CA)",
+   "round": "$22M pre-A · Jul 2026 ($30M across two pre-A rounds)"
+  },
+  "sources": [
+   ["Pulse 2.0 — Ropedia raises $30M in pre-A funding (Jul 23, 2026)", "https://pulse2.com/ropedia-raises-30-million-in-pre-a-funding/"],
+   ["GitHub — Ropedia W0 README (2026)", "https://raw.githubusercontent.com/Ropedia/ropedia-w0/main/README.md"]
+  ],
+  "notes": "Pulse 2.0 confirms a $22M pre-A after an $8M round in Mar 2026 ($30M total), HOMIE head-worn device and Singapore HQ; investors are not named. W0 world model confirmed by the company's GitHub."
+ },
+ {
+  "name": "World Labs",
+  "verify": "V",
+  "fixes": {
+   "round": "Acquired by AMD for ~$8.2B all-stock (announced Sep 2026, closed Nov 2026); earlier $1B · Feb 2026",
+   "valuation": "~$5B (reported, Jan 2026 talks)",
+   "investors": "Autodesk, NVIDIA, AMD, Emerson Collective, Fidelity, Sea, a16z"
+  },
+  "sources": [
+   ["AMD IR — AMD to acquire World Labs (Sep 28, 2026)", "https://ir.amd.com/news-events/press-releases/detail/1299/amd-acquire-world-labs-to-advance-the-future-of-ai-compute"],
+   ["HPCwire — AMD completes acquisition of World Labs (Nov 16, 2026)", "https://www.hpcwire.com/aiwire/2026/11/16/amd-completes-acquisition-of-world-labs/"],
+   ["World Labs — Funding 2026 (Feb 18, 2026)", "https://www.worldlabs.ai/blog/funding-2026"],
+   ["Reuters via Yahoo Finance — World Labs raises $1B (Feb 18, 2026)", "https://finance.yahoo.com/news/ai-pioneer-fei-fei-lis-202957884.html"]
+  ],
+  "notes": "AMD announced the ~$8.2B all-stock deal on Sep 28, 2026 (not Oct) and completed it Nov 16, 2026; Fei-Fei Li became AMD EVP and chief scientist. The ~$5B figure is Bloomberg's Jan 2026 report of talks, not a disclosed valuation; a16z kept from the existing entry but not named in the Feb 2026 round."
+ },
+ {
+  "name": "General Robotics",
+  "verify": "S",
+  "fixes": {
+   "round": "~$25M · Apr 2026 (PitchBook figure; ~$34M raised in total)",
+   "investors": "Construct Capital (lead), Khosla, NVIDIA, Accenture Ventures, Valo Ventures, E14 Fund",
+   "status": "c",
+   "stage": "early",
+   "website": "generalrobotics.company"
+  },
+  "sources": [
+   ["GeekWire — General Robotics says its AI cut robot setup from a month to hours (Sep 9, 2026)", "https://geekwire.com/2026/general-robotics-led-by-microsoft-vets-says-its-ai-has-cut-robot-setup-from-a-month-to-hours"],
+   ["SiliconANGLE — General Robotics GRID platform engineers itself (Sep 9, 2026)", "https://siliconangle.com/2026/09/09/general-robotics-grid-platform-engineers-itself-cutting-robot-setup-to-hours/"]
+  ],
+  "notes": "Redmond HQ, GRID platform and investors confirmed by GeekWire and SiliconANGLE. Amount comes only from GeekWire citing PitchBook ($25M April round, ~$34M total); the year of the April round is implied (2026) rather than stated."
+ },
+ {
+  "name": "Robocurve",
+  "verify": "S",
+  "fixes": {
+   "hq": "San Francisco",
+   "investors": "Initialized (lead), Notable Capital, Decasonic, Y Combinator, Halcyon Futures",
+   "website": "robocurve.org"
+  },
+  "sources": [
+   ["The AI Insider — Robocurve raises $10M seed (Sep 15, 2026)", "https://theaiinsider.tech/2026/09/15/robocurve-raises-10m-in-seed-funding-to-expand-independent-robotics-benchmarking/"],
+   ["Y Combinator — Robocurve company page (S26)", "https://www.ycombinator.com/companies/robocurve"]
+  ],
+  "notes": "$10M seed led by Initialized (Sep 2026) confirmed by one secondary source; San Francisco location, robocurve.org and YC S26 batch from YC's listing. Public Benefit Corporation doing open-source real-robot evals."
+ },
+ {
+  "name": "Mind Robotics",
+  "verify": "V",
+  "fixes": {
+   "round": "$115M seed · late 2025; $500M Series A · Mar 2026; $400M · May 2026",
+   "investors": "Eclipse (seed lead); Accel, a16z (Series A co-leads); Kleiner Perkins (May 2026 lead), Meritech, Redpoint, VW and Salesforce venture arms"
+  },
+  "sources": [
+   ["Reuters via MarketScreener — Mind Robotics valued at $3.4B (May 13, 2026)", "https://www.marketscreener.com/news/rivian-spinout-mind-robotics-valued-at-3-4-billion-in-new-funding-round-ce7f5bdcdd8bf423"],
+   ["SiliconANGLE — Mind Robotics lands $400M (May 13, 2026)", "https://siliconangle.com/2026/05/13/rivian-spinout-mind-robotics-lands-400m-push-ai-robots-onto-factory-floors/"],
+   ["TechCrunch — Mind Robotics $500M Series A (Mar 11, 2026)", "https://techcrunch.com/2026/03/11/rivian-mind-robotics-series-a-500m-fund-raise-industrial-ai-powered-robots/"],
+   ["TechCrunch via Yahoo — Mind Robotics raises another $400M (May 13, 2026)", "https://finance.yahoo.com/news/rivian-spinoff-mind-robotics-raises-163421993.html"]
+  ],
+  "notes": "$3.4B valuation (Reuters; up from ~$2B at Series A) and Kleiner Perkins lead confirmed; no source calls the May round a 'Series B'. Seed dated only 'late 2025'. HQ not confirmed by any opened page; no later round checked (search budget ran out)."
+ },
+ {
+  "name": "Covariant",
+  "verify": "V",
+  "fixes": {
+   "round": "Amazon licensed the models and hired the founders and ~25% of staff · Aug 2024"
+  },
+  "sources": [
+   ["Amazon — Covariant agreement (Aug 30, 2024)", "https://aboutamazon.com/news/company-news/amazon-covariant-ai-robots"],
+   ["Sacra — Covariant profile", "https://sacra.com/c/covariant/"]
+  ],
+  "notes": "Amazon took a non-exclusive license and hired Abbeel, Chen, Duan and about a quarter of staff (announced Aug 30, 2024, not Sep). Covariant itself kept operating, so 'acquired' status is a simplification. Emeryville HQ and RFM-1 confirmed by Sacra; no later news checked."
+ },
+ {
+  "name": "Formant",
+  "verify": "V",
+  "fixes": {
+   "investors": "BMW i Ventures (lead), Intel Capital, GS Futures, SignalFire"
+  },
+  "sources": [
+   ["The Robot Report — Formant brings in $21M (Oct 11, 2023)", "https://www.therobotreport.com/formant-brings-in-21m-to-expand-enterprise-focus/"],
+   ["SignalFire — Formant and the coming-of-age moment for robotics software (Oct 11, 2023)", "https://www.signalfire.com/blog/formant-robotics-investor"],
+   ["CB Insights — Formant profile", "https://www.cbinsights.com/company/formant-1"]
+  ],
+  "notes": "$21M round led by BMW i Ventures (Oct 2023) confirmed; CB Insights labels it Series B, lists San Francisco HQ, $45.25M total and status alive. No newer round found."
+ },
+ {
+  "name": "Tesla Optimus",
+  "verify": "V",
+  "fixes": {
+   "round": "Internal program; early production in Fremont since Oct 2026",
+   "desc": "Early production of 'production-quality' bots in Fremont; external deliveries targeted around end of 2027"
+  },
+  "sources": [
+   ["TechCrunch — Tesla starts Optimus production in California (Oct 21, 2026)", "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/"],
+   ["Humanoid.guide — Tesla confirms Optimus production, targets late 2027 sales (Oct 22, 2026)", "https://humanoid.guide/tesla-confirms-optimus-production-targets-late-2027-sales/"],
+   ["Tesla — AI & Robotics", "https://www.tesla.com/AI"]
+  ],
+  "notes": "Fremont early production and end-2027 external delivery target confirmed. 'V3 ramping' not confirmed by the opened pages, so it was removed from the description."
+ },
+ {
+  "name": "Collaborative Robotics",
+  "verify": "V",
+  "fixes": {
+   "investors": "General Catalyst (lead), Bison, Industry Ventures, Lux, Sequoia, Khosla"
+  },
+  "sources": [
+   ["Robotics 24/7 — Cobot raises $100M Series B (Apr 23, 2024)", "https://robotics247.com/article/cobot_raises_100_million_series_b_capital"],
+   ["The Robot Report — Cobot's Proxie Gen 2 adds autotasking (Jun 22, 2026)", "https://www.therobotreport.com/cobots-proxie-gen-2-robot-adds-autotasking-mobile-manipulation/"]
+  ],
+  "notes": "$100M Series B led by General Catalyst (Apr 2024), Santa Clara HQ and Proxie Gen 2 (hospitals, labs, logistics) confirmed. No later round found."
+ },
+ {
+  "name": "Anduril",
+  "verify": "V",
+  "fixes": {
+   "round": "$5B Series H · May 2026; ~$1.3B employee tender at ~$90B · Oct–Nov 2026",
+   "investors": "Thrive Capital, a16z (Series H leads)"
+  },
+  "sources": [
+   ["TechCrunch — Anduril raises $5B at $61B (May 13, 2026)", "https://techcrunch.com/2026/05/13/anduril-raises-5b-doubles-valuation-to-61b/"],
+   ["TNW — Anduril opens $1.3B employee tender at $90B (Oct 17, 2026)", "https://thenextweb.com/news/anduril-employee-tender-offer-90bn-valuation"],
+   ["OCBJ — Anduril tender would value company at $90B (Oct 15, 2026)", "https://www.ocbj.com/newsletter-feed/anduril-employee-tender-offer-would-value-co-at-90b-cnbc/"]
+  ],
+  "notes": "Series H ($5B at $61B, leads Thrive and a16z) and the tender (cap ~$1.3B, $94.80/share, open Oct 13 to Nov 9, 2026, confirmed by Anduril to CNBC) confirmed; Costa Mesa HQ per OCBJ. The Contrary report's $4.3B revenue is a projection for 2026, while Bloomberg puts 2025 revenue at $2.2B."
+ },
+ {
+  "name": "Gravis Robotics",
+  "verify": "V",
+  "fixes": {
+   "hq": "Zurich, Switzerland",
+   "investors": "SoftBank (lead)",
+   "website": "gravisrobotics.com"
+  },
+  "sources": [
+   ["Sifted — Gravis Robotics hits $1B valuation with $200M from SoftBank (Aug 2026)", "https://sifted.eu/articles/gravis-robotics-1bn-valuation-200m-softbank"],
+   ["TNW — Gravis Robotics raises $200M Series A led by SoftBank (Aug 17, 2026)", "https://thenextweb.com/news/gravis-robotics-200m-series-a-softbank-autonomous-construction"],
+   ["Construction Dive — Gravis Robotics raises $200M (Aug 18, 2026)", "https://constructiondive.com/news/gravis-robotics-raises-200M-zurich-softbank/828123"]
+  ],
+  "notes": "$200M Series A (Aug 2026) led by SoftBank, $1B post-money (Sifted), ETH Zurich spinout in Zurich with outposts in Austin and Oxford. Retrofit autonomy kits for excavators. Other Series A investors not named."
+ },
+ {
+  "name": "Nuro",
+  "verify": "V",
+  "fixes": {
+   "round": "$203M Series E · Aug 2025; Uber commitment ~$500M",
+   "investors": "Uber, NVIDIA, Baillie Gifford, Icehouse Ventures, Kindred Ventures"
+  },
+  "sources": [
+   ["Business Wire — Nuro closes $203M Series E (Aug 21, 2025)", "https://www.businesswire.com/news/home/20250821665495/en/Nuro-Closes-%24203-Million-Series-E-Financing-to-Advance-Its-AI-First-Self-Driving-Technology-and-Commercial-Partnerships"],
+   ["Dealroom News — Uber commits close to $500M to Nuro (Jun 3, 2026)", "https://dealroom.co/news/131131-uber-commits-close-to-500m-to-nuro-bundling-series-e-participation-with-/"]
+  ],
+  "notes": "$203M Series E at $6B, Mountain View HQ and licensing model confirmed; Uber's ~$500M commitment (incl. milestone funding, Lucid robotaxi program) per Reuters via Dealroom. No 2026 round found, but search coverage was limited."
+ },
+ {
+  "name": "AMD",
+  "verify": "V",
+  "fixes": {
+   "round": "Acquired World Labs (~$8.2B all-stock) and Taalas; both closed Nov 2026"
+  },
+  "sources": [
+   ["AMD IR — AMD to acquire World Labs (Sep 28, 2026)", "https://ir.amd.com/news-events/press-releases/detail/1299/amd-acquire-world-labs-to-advance-the-future-of-ai-compute"],
+   ["AMD IR — AMD acquires Taalas (Aug 6, 2026)", "https://ir.amd.com/news-events/press-releases/detail/1296"],
+   ["HPCwire — AMD completes acquisition of World Labs (Nov 16, 2026)", "https://www.hpcwire.com/aiwire/2026/11/16/amd-completes-acquisition-of-world-labs/"],
+   ["TechPowerUp — AMD completes acquisition of Taalas (Nov 17, 2026)", "https://www.techpowerup.com/354943/amd-completes-acquisition-of-taalas-to-advance-ai-inference"]
+  ],
+  "notes": "Both deals are now closed (World Labs Nov 16, Taalas Nov 17, 2026); Taalas price undisclosed. Santa Clara HQ from AMD datelines. Ticker not rechecked."
+ },
+ {
+  "name": "Proception",
+  "verify": "V",
+  "fixes": {
+   "website": "proception.ai"
+  },
+  "sources": [
+   ["Gunderson Dettmer — Proception raises $11M seed (Jun 29, 2026)", "https://www.gunder.com/en/news-insights/client-news/proception-raises-dollar11-million-seed-financing"],
+   ["TNW — Proception robot hand, Tesla settlement and seed round (Jun 29, 2026)", "https://thenextweb.com/news/proception-robot-hand-tesla-trade-secret-settlement-seed-round"]
+  ],
+  "notes": "$11M seed led by First Round with YC and BoxGroup (Jun 2026), 22-DoF hand and sensor glove confirmed. Bay Area HQ not confirmed by the opened pages. TNW notes the round followed settlement of a Tesla trade-secret suit."
+ },
+ {
+  "name": "Sancho",
+  "verify": "S",
+  "fixes": {
+   "investors": "Fusion Fund, Catapult Ventures (co-leads)"
+  },
+  "sources": [
+   ["Dealroom News — Sancho raises $7M to plug the human gaps in factory automation (Jul 16, 2026)", "https://dealroom.co/news/139381-sancho-raises-7m-to-plug-the-human-gaps-in-factory-automation/"]
+  ],
+  "notes": "$7M seed (Jul 2026), co-leads, Palo Alto HQ and the mobile-robot handoff 'physical API' (focus on cell therapy and biopharma) confirmed by one secondary source."
+ },
+ {
+  "name": "MicroAGI",
+  "verify": "S",
+  "fixes": {
+   "investors": "Hummingbird (lead), Northzone, LocalGlobe, Village Global, redalpine",
+   "desc": "Records workers with cameras and sensor gloves to adapt robot models to factory jobs; claims Germany's largest seed"
+  },
+  "sources": [
+   ["TNW — MicroAGI raises $55M seed (Jul 16, 2026)", "https://thenextweb.com/news/microagi-55m-seed-robot-training-data-shift"]
+  ],
+  "notes": "$55M seed led by Hummingbird and Munich HQ confirmed by TNW; the 'largest German seed' is the company's own claim."
+ },
+ {
+  "name": "Trener Robotics",
+  "verify": "V",
+  "fixes": {
+   "hq": "San Francisco / Trondheim",
+   "investors": "Engine Ventures, IAG Capital (co-leads); Cadence, Geodesic Capital (Nikon NFocus Fund)",
+   "website": "trener.ai"
+  },
+  "sources": [
+   ["Business Wire — Trener Robotics raises $32M Series A (Feb 10, 2026)", "https://www.businesswire.com/news/home/20260210315522/en/Trener-Robotics-raises-$32M-Series-A-to-bring-Physical-Intelligence-to-Industrial-Automation-Providing-a-Foundational-Intelligence-Layer-that-Enables-Software-Defined-Control-of-Robots"]
+  ],
+  "notes": "Company release confirms the $32M Series A (Feb 2026, >$38M total), co-leads and the Acteris robot-agnostic plain-language skills platform. Its dateline is San Francisco and Trondheim, not Oslo. Formerly T-Robotics."
+ },
+ {
+  "name": "A*STAR (National Robotics Programme)",
+  "verify": "C",
+  "fixes": {},
+  "sources": [
+   ["A*STAR — homepage (national programmes and research institutes)", "https://www.a-star.edu.sg/"],
+   ["National Robotics Programme — About", "https://www.nrp.gov.sg/about"],
+   ["National Robotics Programme — Standards", "https://www.nrp.gov.sg/standards"]
+  ],
+  "notes": "Government pages confirm NRP since 2016, that A*STAR lists NRP among its national programmes and runs ARTC and SIMTech, and that TR 93 was elevated to SS 713. TR 130 and A*STAR/NRP seeding Open-RMF are not confirmed: the Open-RMF site shows Singapore agency logos without stating roles."
+ },
+ {
+  "name": "D-Robotics",
+  "verify": "V",
+  "fixes": {
+   "desc": "D-Robotics (地瓜机器人), Horizon Robotics' robotics spin-out (2024), CEO Wang Cong. Robot SoCs and dev kits rather than robots: Sunrise (旭日) chips, 8M+ shipped cumulatively; RDK S100 (Jun 2025) and S600 (Nov 2025) for embodied AI; S600 adopted by 20+ companies and institutes incl. UBTECH, Spirit AI, X Square, TARS, PaXini. For comparison only"
+  },
+  "sources": [
+   ["36Kr Japan — D-Robotics raises $400M Series C; 8M chips shipped (Sep 28, 2026)", "https://36kr.jp/502659/"],
+   ["Caixin Global — D-Robotics raises $120M (Mar 16, 2026)", "https://www.caixinglobal.com/2026-03-16/d-robotics-raises-120-million-as-investor-appetite-for-embodied-ai-grows-102423516.html"],
+   ["Dealroom — D-Robotics profile", "https://dealroom.co/companies/d-robotics/"]
+  ],
+  "notes": "Series C ($400M, Mirae lead), ~$670M raised in 2026, investors and 8M+ chips confirmed. 36Kr names TARS and PaXini, not LimX or Leju, among S600 adopters. Dealroom shows a $1–2.5B range but also lists 2026 Series B rounds at $480M and $600M valuations. RDK launch dates not rechecked."
+ },
+ {
+  "name": "Horizon Robotics (地平线)",
+  "verify": "V",
+  "fixes": {},
+  "sources": [
+   ["HKEXnews — Horizon Robotics 2026 interim results announcement (Aug 31, 2026)", "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101009.pdf"],
+   ["Quartr — Horizon Robotics (9660) H1 2026 earnings summary", "https://quartr.com/events/horizon-robotics-9660-h1-2026_FYNWQ9sP"],
+   ["Sina Finance — 地平线市占率首破50% (Aug 31, 2026)", "https://cj.sina.com.cn/articles/view/5115326071/130e5ae77020030ceo"]
+  ],
+  "notes": "HKEX filing confirms all H1 2026 figures, the D-Robotics deconsolidation gain and the market-share numbers. Guidance (>CNY 5B 2026 revenue, 5M/7M chips, 2028 breakeven) comes from Quartr's call summary, not the filing; the filing dates Journey 7 tapeout to early Q2 2027. 400+ customers / 100+ robot categories per Sina."
+ },
+ {
+  "name": "Nabtesco",
+  "verify": "B",
+  "fixes": {},
+  "sources": [
+   ["Google Finance — Nabtesco Corp (TYO: 6268)", "https://www.google.com/finance/quote/6268:TYO"],
+   ["Nabtesco — corporate site (Precision Reduction Gears)", "https://www.nabtesco.com/en/"]
+  ],
+  "notes": "Tokyo listing 6268 and the precision reduction gear business confirmed. Tokyo HQ and RV/cycloidal leadership were not confirmed because Nabtesco's IR and company pages failed to load."
+ },
+ {
+  "name": "Foxconn (Hon Hai)",
+  "verify": "B",
+  "fixes": {},
+  "sources": [
+   ["Google Finance — Hon Hai Precision Industry (TPE: 2317)", "https://www.google.com/finance/quote/2317:TPE"],
+   ["Foxconn — Investor relations", "https://www.foxconn.com/en-us/investor-relations"],
+   ["Agility Robotics — Press (business combination with Churchill Capital Corp XI, Nov 2026)", "https://www.agilityrobotics.com/about/press"]
+  ],
+  "notes": "TWSE 2317 and New Taipei HQ confirmed. Agility completed its merger with Churchill Capital Corp XI on Nov 4, 2026 and began trading as AGLT on Nov 5, but Foxconn's role as PIPE investor or Agility investor could not be confirmed (search budget ran out)."
+ },
+ {
+  "name": "BitRobot (FrodoBots Lab)",
+  "verify": "C",
+  "fixes": {},
+  "sources": [
+   ["Chainwire — FrodoBots Lab raises $8M to launch BitRobot (Feb 13, 2025)", "https://chainwire.org/2025/02/13/frodobots-lab-raises-8m-to-launch-bitrobot-a-crypto-network-of-subnets-for-embodied-ai-research/"]
+  ],
+  "notes": "The company's own wire release confirms the $6M seed led by Protocol VC ($8M total), the listed investors, Singapore dateline and the Solana subnet design with Protocol Labs. No independent coverage or later round was checked."
+ }
+]

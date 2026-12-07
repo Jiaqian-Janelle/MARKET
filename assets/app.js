@@ -1,0 +1,403 @@
+/* Physical AI Atlas — app. Data: window.ATLAS_DATA (inlined build) or data/atlas.json (repo build). */
+(function () {
+'use strict';
+const CFG = Object.assign({ repo: 'https://github.com/Jiaqian-Janelle/MARKET', waitlistUrl: '', analytics: null }, window.ATLAS_CONFIG || {});
+
+// ---------- helpers ----------
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } }
+};
+function toast(msg) { const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 2600); }
+
+// ---------- privacy-first analytics (opt-in; no-op unless configured AND the visitor consents) ----------
+const Analytics = {
+  consent: store.get('atlas_consent', null),
+  track(name, props) {
+    if (!CFG.analytics || this.consent !== 'yes') return;
+    const ev = { name, props: props || {}, ts: Date.now(), path: location.hash || '#explore' };
+    try {
+      if (CFG.analytics.provider === 'plausible' && window.plausible) window.plausible(name, { props: ev.props });
+      else if (CFG.analytics.provider === 'umami' && window.umami) window.umami.track(name, ev.props);
+      else if (CFG.analytics.provider === 'endpoint' && CFG.analytics.url && navigator.sendBeacon) navigator.sendBeacon(CFG.analytics.url, JSON.stringify(ev));
+    } catch (e) { }
+  },
+  banner() {
+    if (!CFG.analytics || this.consent) return;
+    const b = document.createElement('div'); b.className = 'consent';
+    b.innerHTML = '<div><b>Help shape the Atlas?</b> We would like to count which companies, investors and filters people use, with no names, emails or cross-site tracking. <a href="#about">Details</a></div><div class="cta"><button class="btn primary" data-c="yes">Allow anonymous usage stats</button><button class="btn" data-c="no">No thanks</button></div>';
+    b.addEventListener('click', e => { const c = e.target.dataset.c; if (!c) return; this.consent = c; store.set('atlas_consent', c); b.remove(); if (c === 'yes') this.track('consent_granted'); });
+    document.body.appendChild(b);
+  }
+};
+
+let GROUP = {}, GROUP_NAME = {};
+const STAGE_ORDER = ['seed', 'early', 'late', 'pipeline', 'public', 'acq', 'big', 'gov', 'undisc', 'dead'];
+const STAGE_COL = { seed: '#F8DFA8', early: '#F2B84B', late: '#C9861C', pipeline: '#B7DDF8', public: '#5FB3F0', acq: '#2F6E9E', big: '#7F8B96', gov: '#B9B3A6', undisc: '#3A4752', dead: '#26313A' };
+const EDGE_LABEL = { invest: 'investor', lead: 'lead investor', acquired: 'acquired by', spinout: 'spun out of', parent: 'owned by', stake: 'stake held by', partner: 'partner' };
+
+let A, byId = {}, adj = {}, layerName = {};
+
+function boot(data) {
+  A = data;
+  A.layers.forEach(l => { layerName[l.key] = l.name; GROUP[l.key] = l.group; });
+  A.groups.forEach(g => GROUP_NAME[g.key] = g.name);
+  A.companies.forEach(c => { c.type = 'company'; byId[c.id] = c; });
+  A.investors.forEach(i => { i.type = 'investor'; byId[i.id] = i; });
+  A.corporates.forEach(k => { k.type = 'corporate'; byId[k.id] = k; });
+  A.edges.forEach(e => { (adj[e.s] = adj[e.s] || []).push(e); (adj[e.t] = adj[e.t] || []).push(e); });
+  renderHero(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
+  initGraph();
+  window.addEventListener('hashchange', route); route();
+  Analytics.banner();
+}
+
+// ---------- routing ----------
+const VIEWS = ['explore', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
+function route() {
+  let v = (location.hash || '#explore').slice(1);
+  if (!VIEWS.includes(v)) v = 'explore';
+  VIEWS.forEach(x => { const el = document.getElementById('v-' + x); if (el) el.hidden = x !== v; });
+  document.querySelectorAll('nav.tabs a').forEach(a => a.setAttribute('aria-current', a.dataset.v === v ? 'page' : 'false'));
+  if (v === 'explore' && G.svg) G.resize();
+  Analytics.track('view', { view: v });
+}
+
+// ---------- hero ----------
+function renderHero() {
+  const m = A.meta;
+  const leads = A.edges.filter(e => e.type === 'lead').length;
+  const corp = A.edges.filter(e => !['invest', 'lead'].includes(e.type)).length;
+  $('#stats').innerHTML = [
+    [m.companies, 'core companies across ' + A.layers.length + ' layers'],
+    [m.investors, 'investors and funders'],
+    [A.edges.length, 'relationships (' + leads + ' lead, ' + corp + ' corporate)'],
+    [A.sources.length, 'linked sources'],
+  ].map(([v, k]) => `<div class="stat"><div class="v">${v}</div><div class="k">${esc(k)}</div></div>`).join('');
+  $('#asof').textContent = m.as_of;
+  document.querySelectorAll('[data-repo]').forEach(a => a.href = CFG.repo);
+}
+
+// ---------- detail panel ----------
+function neighbours(id) {
+  return (adj[id] || []).map(e => ({ e, other: byId[e.s === id ? e.t : e.s], out: e.s === id }));
+}
+function chip(n, extra) {
+  if (!n) return '';
+  return `<button class="tag linkish ${extra || ''}" data-open="${esc(n.id)}">${n.type === 'company' ? `<i class="dot" style="background:var(--g-${GROUP[n.layer]})"></i>` : n.type === 'investor' ? '<i class="sq" style="background:var(--inv)"></i>' : '<i class="sq" style="border:1.5px solid var(--corp)"></i>'}${esc(n.name)}</button>`;
+}
+function showDetail(id, from) {
+  const n = byId[id]; if (!n) return;
+  const box = $('#detail');
+  let h = '';
+  const watch = store.get('atlas_watch', []);
+  const watched = watch.includes(id);
+  if (n.type === 'company') {
+    const nb = neighbours(id);
+    const funders = nb.filter(x => ['invest', 'lead'].includes(x.e.type) && !x.out);
+    const corp = nb.filter(x => !['invest', 'lead'].includes(x.e.type));
+    const invested = nb.filter(x => ['invest', 'lead'].includes(x.e.type) && x.out);
+    const p = n.profile || {};
+    h += `<div class="eyebrow">${esc(layerName[n.layer] || n.layer)} · ${esc(n.us ? 'United States' : 'Outside the US')}</div>
+      <h3>${esc(n.name)}</h3>
+      ${(n.tags || []).length ? `<div class="taglist">${n.tags.map(t => `<span class="tag">${t === 'crypto' ? 'Crypto-native' : 'Crypto-backed'}</span>`).join('')}</div>` : ''}
+      <p>${esc(n.desc)}</p>
+      <dl class="kv">
+        <dt>HQ</dt><dd>${esc(n.hq)}</dd>
+        <dt>Stage</dt><dd>${esc(n.stage_label)}${n.status_label && n.status_label !== n.stage_label ? ` · <span class="muted">${esc(n.status_label)}</span>` : ''}</dd>
+        <dt>Latest</dt><dd>${esc(n.round)}</dd>
+        <dt>Valuation</dt><dd>${esc(n.valuation || '—')}</dd>
+        ${n.std ? `<dt>Standard class</dt><dd>${esc(n.std)}</dd>` : ''}
+        <dt>Source check</dt><dd><span class="vchip v-${esc(n.verify)}">${esc(n.verify)}</span> ${esc((A.verify_labels || {})[n.verify] || '')}${n.audit_note ? `<div class="note">${esc(n.audit_note)}</div>` : ''}</dd>
+        ${n.website ? `<dt>Website</dt><dd><a href="https://${esc(n.website)}" target="_blank" rel="noopener">${esc(n.website)}</a></dd>` : ''}
+      </dl>`;
+    if (funders.length) h += `<div class="block"><h4>Funded by (${funders.length})</h4><div class="taglist">${funders.sort((a, b) => (b.e.type === 'lead') - (a.e.type === 'lead')).map(x => chip(x.other, x.e.type === 'lead' ? 'lead' : '')).join('')}</div><p class="note">Highlighted = led a round.</p></div>`;
+    if (corp.length) h += `<div class="block"><h4>Corporate links</h4>${corp.map(x => `<div>${esc(x.out ? (x.e.type === 'acquired' ? 'Acquired' : x.e.type === 'spinout' ? 'Spun out' : x.e.type === 'parent' ? 'Owns' : x.e.type === 'partner' ? 'Partner of' : 'Holds a stake in') : EDGE_LABEL[x.e.type])} ${chip(x.other)} <span class="note">${esc(x.e.note || '')}</span></div>`).join('')}</div>`;
+    if (invested.length) h += `<div class="block"><h4>Invests in (${invested.length})</h4><div class="taglist">${invested.map(x => chip(x.other, x.e.type === 'lead' ? 'lead' : '')).join('')}</div></div>`;
+    const deep = [['Products', p.products], ['Business model', p.model], ['Traction', p.traction], ['Market position', p.share], ['Pricing', p.price], ['Moat', p.moat], ['Weak points', p.weak], ['Hard problems', p.tech]].filter(x => x[1]);
+    if (deep.length) h += `<div class="block"><h4>Profile</h4><dl class="kv">${deep.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div>`;
+    if (n.sources && n.sources.length) h += `<div class="block"><h4>Sources</h4><ol class="srcs">${n.sources.map(s => `<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('')}</ol></div>`;
+    h += `<div class="pro"><div><b>Pro deep dive · coming</b></div><div class="note" style="color:inherit">Verified cap table and round history, customer and revenue evidence, technical teardown, and alerts when anything changes.</div><div class="cta"><button class="btn" data-want="${esc(id)}">I want this deep dive</button></div></div>`;
+  } else {
+    const nb = neighbours(id);
+    const port = nb.filter(x => x.out);
+    const isInv = n.type === 'investor';
+    const portIds = new Set(port.map(x => x.other.id));
+    const co = {};
+    port.forEach(x => neighbours(x.other.id).forEach(y => { if (y.other.id !== id && ['invest', 'lead'].includes(y.e.type) && !y.out) co[y.other.id] = (co[y.other.id] || 0) + 1; }));
+    const coTop = Object.entries(co).sort((a, b) => b[1] - a[1]).slice(0, 10);
+    const byLayer = {};
+    port.forEach(x => { const l = x.other.layer || 'other'; byLayer[l] = (byLayer[l] || 0) + 1; });
+    const stages = {};
+    port.forEach(x => { const s = x.other.stage_label || '—'; stages[s] = (stages[s] || 0) + 1; });
+    h += `<div class="eyebrow">${isInv ? esc(n.kind === 'angel' ? 'Angel investor' : n.kind === 'public' ? 'Public / state funder' : 'Investor') : 'Corporate'}</div>
+      <h3>${esc(n.name)}</h3>
+      ${n.note ? `<p>${esc(n.note)}${n.note_src ? ` <a href="${esc(n.note_src)}" target="_blank" rel="noopener">Source</a>` : ''}</p>` : ''}
+      <dl class="kv"><dt>${isInv ? 'Deals' : 'Links'}</dt><dd class="mono">${port.length}${isInv ? ` · ${port.filter(x => x.e.type === 'lead').length} led` : ''}</dd>
+      <dt>Layers</dt><dd>${Object.entries(byLayer).sort((a, b) => b[1] - a[1]).map(([l, c]) => `${esc(layerName[l] || l)} (${c})`).join(', ')}</dd>
+      ${isInv ? `<dt>Stages</dt><dd>${Object.entries(stages).map(([s, c]) => `${esc(s)} (${c})`).join(', ')}</dd>` : ''}</dl>
+      <div class="block"><h4>${isInv ? 'Portfolio in the Atlas' : 'Related companies'}</h4><div class="taglist">${port.map(x => chip(x.other, x.e.type === 'lead' ? 'lead' : '')).join('')}</div></div>`;
+    if (coTop.length) h += `<div class="block"><h4>Most frequent co-investors</h4><div class="taglist">${coTop.map(([cid, c]) => chip(byId[cid]) + `<span class="note mono">×${c}</span>`).join(' ')}</div></div>`;
+    if (isInv) h += `<div class="pro"><div><b>Pro investor intel · coming</b></div><div class="note" style="color:inherit">Full fund history, check sizes, partner coverage of robotics, and which of their companies are raising next.</div><div class="cta"><button class="btn" data-want="${esc(id)}">I want this investor profile</button></div></div>`;
+  }
+  h = `<div class="cta" style="justify-content:space-between"><button class="btn" data-watch="${esc(id)}">${watched ? '★ Watching' : '☆ Watch'}</button>${from === 'graph' ? '' : `<button class="btn" data-focus="${esc(id)}">Show in network</button>`}</div>` + h;
+  box.innerHTML = h; box.scrollTop = 0;
+  Analytics.track(n.type === 'company' ? 'view_company' : n.type === 'investor' ? 'view_investor' : 'view_corporate', { id, layer: n.layer || '' });
+}
+document.addEventListener('click', e => {
+  const o = e.target.closest('[data-open]');
+  if (o) { const id = o.dataset.open; if (location.hash !== '#explore' && location.hash !== '') { location.hash = '#explore'; } setTimeout(() => { G.focus(id); showDetail(id, 'graph'); }, 30); return; }
+  const f = e.target.closest('[data-focus]');
+  if (f) { location.hash = '#explore'; setTimeout(() => { G.focus(f.dataset.focus); showDetail(f.dataset.focus, 'graph'); }, 30); return; }
+  const w = e.target.closest('[data-watch]');
+  if (w) { const id = w.dataset.watch; let l = store.get('atlas_watch', []); const on = !l.includes(id); l = on ? [...l, id] : l.filter(x => x !== id); store.set('atlas_watch', l); w.textContent = on ? '★ Watching' : '☆ Watch'; Analytics.track(on ? 'watch_add' : 'watch_remove', { id }); return; }
+  const want = e.target.closest('[data-want]');
+  if (want) { Analytics.track('pro_interest', { id: want.dataset.want }); const l = store.get('atlas_want', []); if (!l.includes(want.dataset.want)) store.set('atlas_want', [...l, want.dataset.want]); want.textContent = 'Noted — thank you'; want.disabled = true; if (CFG.waitlistUrl) window.open(CFG.waitlistUrl, '_blank', 'noopener'); return; }
+});
+
+// ---------- network graph ----------
+const G = {};
+function initGraph() {
+  const box = $('#graph');
+  const W = () => box.clientWidth, H = () => box.clientHeight;
+  const svg = d3.select(box).append('svg').attr('role', 'img').attr('aria-label', 'Network of companies, investors and corporate owners');
+  const root = svg.append('g');
+  const gl = root.append('g'), gn = root.append('g'), gt = root.append('g');
+  const zoom = d3.zoom().scaleExtent([0.2, 6]).on('zoom', ev => root.attr('transform', ev.transform));
+  svg.call(zoom).on('dblclick.zoom', null);
+  G.svg = svg;
+
+  const state = { groups: { infra: true, supply: true, intel: true, robots: true, eco: true }, region: 'all', funding: true, corporate: true, minDeals: 2, sel: null, lonely: false };
+  G.state = state;
+
+  const deg = {}; A.edges.forEach(e => { deg[e.s] = (deg[e.s] || 0) + 1; deg[e.t] = (deg[e.t] || 0) + 1; });
+  const allNodes = [...A.companies, ...A.investors, ...A.corporates].map(n => ({ id: n.id, ref: n, deg: deg[n.id] || 0 }));
+  const nodeMap = {}; allNodes.forEach(n => nodeMap[n.id] = n);
+  let sim, nodes = [], links = [];
+
+  function visible() {
+    const keepCo = new Set(A.companies.filter(c => state.groups[GROUP[c.layer]] && (state.region === 'all' || (state.region === 'us') === c.us)).map(c => c.id));
+    const es = A.edges.filter(e => (['invest', 'lead'].includes(e.type) ? state.funding : state.corporate) && (keepCo.has(e.t) || keepCo.has(e.s)));
+    const inv = {}; es.forEach(e => { if (byId[e.s] && byId[e.s].type === 'investor' && keepCo.has(e.t)) inv[e.s] = (inv[e.s] || 0) + 1; });
+    const keep = new Set(keepCo);
+    A.investors.forEach(i => { if ((inv[i.id] || 0) >= state.minDeals) keep.add(i.id); });
+    es.forEach(e => { if (byId[e.s] && byId[e.s].type !== 'investor' && keepCo.has(e.t)) keep.add(e.s); });
+    const ve = es.filter(e => keep.has(e.s) && keep.has(e.t));
+    if (!state.lonely) { const touched = new Set(); ve.forEach(e => { touched.add(e.s); touched.add(e.t); }); [...keep].forEach(id => { if (!touched.has(id) && id !== state.sel) keep.delete(id); }); }
+    G.hidden = keepCo.size - [...keep].filter(id => keepCo.has(id)).length;
+    return { ids: keep, edges: ve };
+  }
+  const color = n => n.ref.type === 'company' ? `var(--g-${GROUP[n.ref.layer]})` : n.ref.type === 'investor' ? 'var(--inv)' : 'var(--surface)';
+  const radius = n => n.ref.type === 'company' ? 4.5 + Math.sqrt(n.deg) * 1.7 : n.ref.type === 'investor' ? 3 + Math.sqrt(n.ref.deals || 1) * 2.4 : 7;
+
+  function draw() {
+    const v = visible();
+    const old = {}; nodes.forEach(n => old[n.id] = n);
+    nodes = [...v.ids].map(id => Object.assign(nodeMap[id], old[id] ? { x: old[id].x, y: old[id].y } : {}));
+    links = v.edges.map(e => ({ source: nodeMap[e.s], target: nodeMap[e.t], type: e.type, e }));
+    if (sim) sim.stop();
+    sim = d3.forceSimulation(nodes)
+      .force('link', d3.forceLink(links).distance(l => ['invest', 'lead'].includes(l.type) ? 46 : 30).strength(0.35))
+      .force('charge', d3.forceManyBody().strength(n => n.ref.type === 'investor' ? -70 : -45))
+      .force('collide', d3.forceCollide(n => radius(n) + 2))
+      .force('x', d3.forceX(0).strength(0.04)).force('y', d3.forceY(0).strength(0.05))
+      .stop();
+    for (let i = 0; i < 260; i++) sim.tick();
+    const L = gl.selectAll('line').data(links, l => l.source.id + '>' + l.target.id);
+    L.exit().remove();
+    L.enter().append('line').merge(L)
+      .attr('x1', l => l.source.x).attr('y1', l => l.source.y).attr('x2', l => l.target.x).attr('y2', l => l.target.y)
+      .attr('stroke', l => l.type === 'lead' ? 'var(--edge-lead)' : ['invest'].includes(l.type) ? 'var(--edge)' : 'var(--corp)')
+      .attr('stroke-width', l => l.type === 'lead' ? 1.8 : 1).attr('stroke-dasharray', l => ['invest', 'lead'].includes(l.type) ? null : '4 3')
+      .attr('stroke-opacity', 0.8);
+    const N = gn.selectAll('path').data(nodes, n => n.id);
+    N.exit().remove();
+    const sym = n => n.ref.type === 'company' ? d3.symbol(d3.symbolCircle, Math.PI * radius(n) ** 2)() : d3.symbol(d3.symbolSquare, (radius(n) * 1.75) ** 2)();
+    N.enter().append('path').attr('tabindex', -1).style('cursor', 'pointer')
+      .on('click', (ev, n) => { ev.stopPropagation(); select(n.id); showDetail(n.id, 'graph'); })
+      .on('mouseenter', (ev, n) => hover(n, true)).on('mouseleave', (ev, n) => hover(n, false))
+      .merge(N)
+      .attr('d', sym).attr('transform', n => `translate(${n.x},${n.y})`)
+      .attr('fill', color).attr('stroke', n => n.ref.type === 'corporate' ? 'var(--corp)' : 'var(--surface)').attr('stroke-width', n => n.ref.type === 'corporate' ? 2 : 1.2);
+    labels();
+    applySel();
+    fit();
+    const hn = $('#g-hidden'); if (hn) hn.textContent = G.hidden ? G.hidden + ' companies with no recorded links are hidden' : '';
+  }
+  function labels(extra) {
+    const show = nodes.filter(n => (n.ref.type === 'company' && n.deg >= 5) || (n.ref.type === 'investor' && (n.ref.deals || 0) >= 4) || n.ref.type === 'corporate' || (extra && extra.has(n.id)));
+    const T = gt.selectAll('text').data(show, n => n.id);
+    T.exit().remove();
+    T.enter().append('text').attr('class', 'node-label').merge(T).attr('x', n => n.x + radius(n) + 3).attr('y', n => n.y + 3.5).text(n => n.ref.name.length > 26 ? n.ref.name.slice(0, 25) + '…' : n.ref.name);
+  }
+  function hover(n, on) {
+    if (state.sel) return;
+    if (on) labels(new Set([n.id])); else labels();
+  }
+  function select(id) { state.sel = id; applySel(); }
+  function applySel() {
+    const id = state.sel;
+    if (state.crypto && !id) {
+      const hot = new Set(A.companies.filter(c => (c.tags || []).length).map(c => c.id));
+      (A.investors).forEach(i => { if (i.note && /crypto|stablecoin|DAO/i.test(i.note)) hot.add(i.id); });
+      links.forEach(l => { if (hot.has(l.target.id) && byId[l.source.id] && byId[l.source.id].type === 'investor' && /crypto|stablecoin/i.test(byId[l.source.id].note || '')) hot.add(l.source.id); });
+      gn.selectAll('path').attr('opacity', n => hot.has(n.id) ? 1 : 0.1);
+      gl.selectAll('line').attr('opacity', l => hot.has(l.source.id) && hot.has(l.target.id) ? 1 : 0.05);
+      labels(hot); return;
+    }
+    if (!id || !nodeMap[id] || !nodes.includes(nodeMap[id])) {
+      gn.selectAll('path').attr('opacity', 1); gl.selectAll('line').attr('opacity', 1); labels(); return;
+    }
+    const nb = new Set([id]); links.forEach(l => { if (l.source.id === id) nb.add(l.target.id); if (l.target.id === id) nb.add(l.source.id); });
+    gn.selectAll('path').attr('opacity', n => nb.has(n.id) ? 1 : 0.12);
+    gl.selectAll('line').attr('opacity', l => (l.source.id === id || l.target.id === id) ? 1 : 0.05);
+    labels(nb);
+  }
+  function fit(target) {
+    const pts = target ? target : nodes;
+    if (!pts.length) return;
+    const xs = pts.map(n => n.x), ys = pts.map(n => n.y);
+    const x0 = Math.min(...xs) - 40, x1 = Math.max(...xs) + 120, y0 = Math.min(...ys) - 40, y1 = Math.max(...ys) + 40;
+    const k = Math.min(W() / (x1 - x0), H() / (y1 - y0), target ? 1.8 : 1.6);
+    const t = d3.zoomIdentity.translate(W() / 2 - k * (x0 + x1) / 2, H() / 2 - k * (y0 + y1) / 2).scale(k);
+    svg.transition().duration(450).call(zoom.transform, t);
+  }
+  svg.on('click', () => { state.sel = null; applySel(); });
+  G.resize = () => fit();
+  G.focus = id => {
+    const n = byId[id]; if (!n) return;
+    if (n.type === 'company') { state.groups[GROUP[n.layer]] = true; if (state.region !== 'all' && (state.region === 'us') !== n.us) state.region = 'all'; }
+    if (n.type === 'investor' && (n.deals || 0) < state.minDeals) state.minDeals = 1;
+    if (n.type === 'company' && (adj[id] || []).some(e => byId[e.s] && byId[e.s].type === 'investor' && (byId[e.s].deals || 0) < state.minDeals)) state.minDeals = 1;
+    state.sel = id; syncControls(); draw();
+    applySel();
+    const nb = nodes.filter(x => x.id === id || links.some(l => (l.source.id === id && l.target === x) || (l.target.id === id && l.source === x)));
+    fit(nb);
+  };
+
+  // controls
+  const ctl = $('#gctl');
+  ctl.innerHTML = Object.entries(GROUP_NAME).map(([g, nm]) => `<button class="chipbtn" data-g="${g}" aria-pressed="true"><i class="dot" style="background:var(--g-${g})"></i>${nm}</button>`).join('') +
+    `<select id="g-region" aria-label="Region"><option value="all">All regions</option><option value="us">US only</option><option value="non">Outside the US</option></select>
+     <select id="g-min" aria-label="Investors shown"><option value="1">All investors</option><option value="2" selected>Investors with 2+ deals</option><option value="3">Investors with 3+ deals</option><option value="99">Hide investors</option></select>
+     <button class="chipbtn" data-e="corporate" aria-pressed="true">M&amp;A and ownership</button>
+     <button class="chipbtn" data-l="1" aria-pressed="false">Unconnected companies</button>
+     <button class="chipbtn" data-x="1" aria-pressed="false">Crypto lens</button>
+     <input type="search" id="g-q" placeholder="Find a company or investor" aria-label="Find a company or investor" list="g-list"><datalist id="g-list"></datalist>`;
+  $('#g-list').innerHTML = [...A.companies, ...A.investors, ...A.corporates].map(n => `<option value="${esc(n.name)}">`).join('');
+  function syncControls() {
+    ctl.querySelectorAll('[data-g]').forEach(b => b.setAttribute('aria-pressed', state.groups[b.dataset.g]));
+    $('#g-region').value = state.region; $('#g-min').value = String(state.minDeals);
+    ctl.querySelector('[data-e="corporate"]').setAttribute('aria-pressed', state.corporate);
+    ctl.querySelector('[data-l]').setAttribute('aria-pressed', state.lonely);
+  }
+  ctl.addEventListener('click', e => {
+    const b = e.target.closest('[data-g]'); if (b) { state.groups[b.dataset.g] = !state.groups[b.dataset.g]; syncControls(); draw(); Analytics.track('filter_group', { group: b.dataset.g, on: state.groups[b.dataset.g] }); }
+    const c = e.target.closest('[data-e]'); if (c) { state.corporate = !state.corporate; syncControls(); draw(); }
+    const lo = e.target.closest('[data-l]'); if (lo) { state.lonely = !state.lonely; syncControls(); draw(); }
+    const cx = e.target.closest('[data-x]'); if (cx) { state.crypto = !state.crypto; cx.setAttribute('aria-pressed', state.crypto); applySel(); Analytics.track('crypto_lens', { on: state.crypto }); }
+  });
+  $('#g-region').addEventListener('change', e => { state.region = e.target.value; draw(); Analytics.track('filter_region', { region: state.region }); });
+  $('#g-min').addEventListener('change', e => { state.minDeals = +e.target.value; draw(); });
+  $('#g-q').addEventListener('change', e => {
+    const q = e.target.value.trim().toLowerCase(); if (!q) return;
+    const n = [...A.companies, ...A.investors, ...A.corporates].find(x => x.name.toLowerCase() === q) || [...A.companies, ...A.investors, ...A.corporates].find(x => x.name.toLowerCase().includes(q));
+    if (n) { G.focus(n.id); showDetail(n.id, 'graph'); Analytics.track('search_hit', { id: n.id }); } else toast('No match in the Atlas yet');
+  });
+  $('#zin').onclick = () => svg.transition().call(zoom.scaleBy, 1.4);
+  $('#zout').onclick = () => svg.transition().call(zoom.scaleBy, 1 / 1.4);
+  $('#zfit').onclick = () => { state.sel = null; applySel(); fit(); };
+  draw();
+  // start with the most connected company in focus
+  const top = A.companies.slice().sort((a, b) => (deg[b.id] || 0) - (deg[a.id] || 0))[0];
+  showDetail(top.id, 'graph');
+}
+
+// ---------- market map ----------
+function renderMarket() {
+  const order = A.layers.map(l => l.key);
+  const L = Object.fromEntries(A.layers.map(l => [l.key, l]));
+  let lastG = null;
+  $('#stagekey').innerHTML = STAGE_ORDER.map(s => `<span><i class="sq" style="background:${STAGE_COL[s]}"></i>${esc(A.stages[s] || s)}</span>`).join('');
+  $('#stack').innerHTML = order.filter(k => L[k]).map(k => {
+    const l = L[k];
+    const bar = STAGE_ORDER.filter(s => l.stages[s]).map(s => `<i style="width:${100 * l.stages[s] / l.count}%;background:${STAGE_COL[s]}" title="${esc(A.stages[s])}: ${l.stages[s]}"></i>`).join('');
+    const tops = l.top_investors.filter(([id, c]) => c > 1).slice(0, 4).map(([id, c]) => chip(byId[id]) + `<span class="note mono">×${c}</span>`).join(' ');
+    const gh = l.group !== lastG ? `<div class="grouphead"><span class="eyebrow">${esc(GROUP_NAME[l.group])}</span></div>` : ''; lastG = l.group;
+    return gh + `<div class="layer" style="--c:var(--g-${GROUP[k]})">
+      <div><div class="nm">${esc(l.name)}</div><div class="ds">${esc(l.desc)}</div></div>
+      <div><div class="bar" aria-label="Stage mix">${bar}</div><div class="layerstats"><span class="mono">${l.count} companies</span><span class="mono">${l.us} US · ${l.count - l.us} outside</span></div></div>
+      <div class="taglist">${tops || '<span class="note">No repeat investors yet</span>'}</div></div>`;
+  }).join('');
+}
+
+// ---------- tables ----------
+function renderCompanies() {
+  const lf = $('#c-layer'), sf = $('#c-stage');
+  lf.innerHTML = '<option value="">All layers</option>' + A.layers.map(l => `<option value="${l.key}">${esc(l.name)}</option>`).join('');
+  sf.innerHTML = '<option value="">All stages</option>' + STAGE_ORDER.filter(s => A.stages[s]).map(s => `<option value="${s}">${esc(A.stages[s])}</option>`).join('');
+  let sortKey = 'name';
+  function rows() {
+    const q = $('#c-q').value.trim().toLowerCase(), lv = lf.value, sv = sf.value, rv = $('#c-region').value;
+    let r = A.companies.filter(c => (!lv || c.layer === lv) && (!sv || c.stage === sv) && (!rv || (rv === 'us') === c.us) &&
+      (!q || (c.name + ' ' + c.desc + ' ' + c.investors_raw + ' ' + c.hq).toLowerCase().includes(q)));
+    const deg = id => (adj[id] || []).length;
+    r.sort(sortKey === 'links' ? (a, b) => deg(b.id) - deg(a.id) : sortKey === 'layer' ? (a, b) => a.layer.localeCompare(b.layer) : (a, b) => a.name.localeCompare(b.name));
+    $('#c-count').textContent = r.length + ' of ' + A.companies.length;
+    $('#c-rows').innerHTML = r.map(c => `<tr data-open="${esc(c.id)}"><td class="cname">${esc(c.name)}</td><td>${esc(layerName[c.layer] || c.layer)}</td><td>${esc(c.hq)}</td><td>${esc(c.round)}</td><td class="n">${esc(c.valuation || '—')}</td><td>${esc(c.stage_label)}</td><td class="n">${deg(c.id)}</td><td class="desc">${esc(c.desc)}</td></tr>`).join('');
+  }
+  ['#c-q', '#c-layer', '#c-stage', '#c-region'].forEach(s => $(s).addEventListener('input', rows));
+  document.querySelectorAll('#v-companies th button').forEach(b => b.addEventListener('click', () => { sortKey = b.dataset.k; rows(); }));
+  rows();
+}
+function renderInvestors() {
+  let kind = '';
+  function rows() {
+    const q = $('#i-q').value.trim().toLowerCase();
+    const r = A.investors.filter(i => (!kind || i.kind === kind) && (!q || i.name.toLowerCase().includes(q))).sort((a, b) => b.deals - a.deals || b.leads - a.leads || a.name.localeCompare(b.name));
+    $('#i-count').textContent = r.length + ' of ' + A.investors.length;
+    $('#i-rows').innerHTML = r.map(i => {
+      const port = (adj[i.id] || []).filter(e => e.s === i.id).map(e => byId[e.t]);
+      const layers = {}; port.forEach(c => layers[c.layer] = (layers[c.layer] || 0) + 1);
+      return `<tr data-open="${esc(i.id)}"><td class="cname">${esc(i.name)}</td><td>${esc(i.kind === 'angel' ? 'Angel' : i.kind === 'public' ? 'Public / state' : 'Fund or corporate')}</td><td class="n">${i.deals}</td><td class="n">${i.leads}</td><td>${Object.entries(layers).sort((a, b) => b[1] - a[1]).map(([l, c]) => esc(layerName[l] || l) + ' ' + c).join(', ')}</td><td class="desc">${port.slice(0, 6).map(c => esc(c.name)).join(', ')}${port.length > 6 ? '…' : ''}</td></tr>`;
+    }).join('');
+  }
+  $('#i-q').addEventListener('input', rows);
+  $('#i-kind').addEventListener('change', e => { kind = e.target.value; rows(); });
+  rows();
+}
+function renderForecasts() {
+  const F = window.ATLAS_FORECASTS || null;
+  const blocks = [
+    ['next_round', 'Next funding round', 'Which companies raise next, when, how much, and the likely lead.', ['company', 'p_raise_12m', 'expected_size_usd', 'likely_leads']],
+    ['segment_heat', 'Segment heat', 'Expected funding and company formation by layer over the next four quarters.', ['layer', 'quarter', 'funding_usd', 'new_companies']],
+    ['exit', 'M&A and exit odds', 'Probability of acquisition, listing or shutdown within 24 months, with likely acquirers.', ['company', 'p_acquired', 'p_ipo', 'p_shutdown', 'likely_acquirers']],
+    ['match', 'Investor–company match', 'Which investors are most likely to back each company, ranked.', ['company', 'investor', 'score', 'reason']],
+  ];
+  $('#fc-grid').innerHTML = blocks.map(([k, t, d, cols]) => {
+    const rows = F && F[k] ? F[k] : null;
+    const body = rows ? `<div class="tbl-wrap"><table><thead><tr>${cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${rows.slice(0, 12).map(r => `<tr>${cols.map(c => `<td>${esc(r[c])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
+      : `<div class="empty"><b>Awaiting model output</b><span class="note">Fields: ${cols.map(c => `<code>${esc(c)}</code>`).join(', ')}</span></div>`;
+    return `<div class="tier"><div class="eyebrow">Forecast</div><h3>${esc(t)}</h3><p class="muted">${esc(d)}</p>${body}</div>`;
+  }).join('');
+  $('#fc-meta').textContent = F && F.meta ? `Model ${F.meta.model || ''} · generated ${F.meta.generated || ''}` : 'No forecasts published yet. Each block fills in as soon as forecasts.json is supplied.';
+}
+function renderPro() {
+  $('#pro-cta').addEventListener('click', () => {
+    Analytics.track('pro_waitlist_click');
+    store.set('atlas_pro_interest', true);
+    if (CFG.waitlistUrl) window.open(CFG.waitlistUrl, '_blank', 'noopener');
+    else toast('Waitlist opens with the public launch. Star the repo to follow.');
+  });
+}
+function renderAbout() {
+  $('#src-list').innerHTML = A.sources.map(s => `<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('');
+  $('#an-state').textContent = CFG.analytics ? 'Analytics is configured on this deployment and runs only after you allow it.' : 'Analytics is switched off on this deployment: nothing about your visit is recorded.';
+}
+
+// ---------- start ----------
+if (window.ATLAS_DATA) boot(window.ATLAS_DATA);
+else fetch('data/atlas.json').then(r => r.json()).then(d => (CFG.forecastsUrl ? fetch(CFG.forecastsUrl).then(r => r.ok ? r.json() : null) : Promise.resolve(null)).catch(() => null).then(f => { if (f) window.ATLAS_FORECASTS = f; boot(d); })).catch(() => { document.body.insertAdjacentHTML('beforeend', '<p class="wrap">Could not load data/atlas.json. Run <code>python3 -m http.server</code> in the repo folder and open http://localhost:8000.</p>'); });
+})();

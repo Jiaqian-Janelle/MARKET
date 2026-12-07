@@ -1,0 +1,307 @@
+[
+ {
+  "name": "Taalas",
+  "verify": "U",
+  "fixes": {},
+  "sources": [
+   ["Taalas — company site (accessed Dec 2026)", "https://taalas.com"]
+  ],
+  "notes": "Company site confirms the business (turning AI models into custom silicon, 'Hardcore Models') but says nothing about AMD; the Aug 2026 AMD acquisition and Toronto HQ could not be confirmed (search budget exhausted; only source given is the internal Atlas artifact)."
+ },
+ {
+  "name": "Mecka AI",
+  "verify": "V",
+  "fixes": {
+   "hq": "New York / Toronto",
+   "round": "$8M seed · Aug 2025; $60M Series A (tranches Nov 2025 and Jun 2026, Framework Ventures lead); $60M Series B · Oct 2026 (Sequoia lead); ~$128M raised",
+   "valuation": "~$500M (reported by TechCrunch during Series B talks, Sep 2026; not confirmed for the closed round)",
+   "desc": "Captures human motion with its own sensors and iPhones; founded 2024 by Josh Gao, Mogen Cheng, Jason Chong, Duy Nguyen (fintech / crypto background, no robotics); ~$100M annual run rate (Jun 2026), targeting $300M by end-2026"
+  },
+  "sources": [
+   ["Dealroom — Mecka raises $60M Series B (Oct 2026)", "https://dealroom.co/news/160699-mecka-raises-60m-series-b-to-turn-human-motion-into-robot-training-data/"],
+   ["Fortune — Mecka AI $60M Series A (Jun 2026)", "https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training/"],
+   ["TechCrunch — Mecka nears $500M valuation in Sequoia-led deal (Sep 2026)", "https://techcrunch.com/2026/09/11/mecka-ai-nears-500m-valuation-in-sequoia-led-deal-amid-rush-for-robot-training-data/"],
+   ["Sequoia — Partnering with Mecka (Oct 2026)", "https://sequoiacap.com/article/partnering-with-mecka"]
+  ],
+  "notes": "Rounds, investors and founders confirmed; Dealroom gives $128M total incl. $8M seed and says the Series A was paid in Nov 2025 and Jun 2026 tranches. HQ conflicts: Fortune says New York, Dealroom 'New York and Toronto', Sacra Ottawa; Fortune calls $100M a projected run rate from signed contracts while Dealroom says above $100M as of Jun 2026."
+ },
+ {
+  "name": "PrismaX",
+  "verify": "S",
+  "fixes": {},
+  "sources": [
+   ["The Robot Report — PrismaX launches teleop platform for robotic arms (Aug 2025)", "https://www.therobotreport.com/prismax-launches-teleop-platform-for-robotic-arms/"]
+  ],
+  "notes": "Robot Report confirms San Francisco HQ, $11M raised on emerging from stealth in Jun 2025 and the remote teleoperation platform; it names no investors, so the a16z CSX lead is unconfirmed. No later round checked (search budget exhausted)."
+ },
+ {
+  "name": "Hugging Face LeRobot",
+  "verify": "C",
+  "fixes": {},
+  "sources": [
+   ["Hugging Face — LeRobot organisation page (accessed Dec 2026)", "https://huggingface.co/lerobot"]
+  ],
+  "notes": "Hugging Face's own LeRobot page confirms the open robot-learning library, ~196 datasets, a SmolVLA model and Reachy 2 support; the 2025 Pollen Robotics acquisition and HQ were not confirmed from an opened page (search budget exhausted)."
+ },
+ {
+  "name": "AMI Labs",
+  "verify": "S",
+  "fixes": {
+   "round": "$1.03B · Mar 2026",
+   "valuation": "$3.5B pre-money",
+   "investors": "Cathay Innovation, Greycroft, Hiro Capital, HV Capital, Bezos Expeditions (co-leads); Nvidia, Samsung, Temasek, Toyota Ventures, Bpifrance, others; angels incl. Eric Schmidt, Xavier Niel, Mark Cuban"
+  },
+  "sources": [
+   ["TechCrunch — Yann LeCun's AMI Labs raises $1.03B to build world models (Mar 2026)", "https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/"]
+  ],
+  "notes": "TechCrunch confirms $1.03B (~€890M), $3.5B pre-money, Paris HQ and the co-lead syndicate; it does not label the round a seed. No later event checked (search budget exhausted)."
+ },
+ {
+  "name": "Lightwheel",
+  "verify": "S",
+  "fixes": {
+   "round": "CNY 1B A++/A+++ · Mar 2026; Ant Group-led round (undisclosed) · May 2026; CNY 1B strategic · Jun 2026",
+   "investors": "New Hope Group, Dingbang Investment, Aux (Mar 2026); Ant Group (lead, May 2026); Zhongguancun Science City Fund, Sichuan and Shandong development sci-tech funds (Jun 2026)"
+  },
+  "sources": [
+   ["Sacra — Lightwheel (accessed Oct 2026)", "https://sacra.com/c/lightwheel"]
+  ],
+  "notes": "Only Sacra opened: it confirms the two CNY 1B rounds plus an Ant Group-led round, and says unicorn status was reported but no valuation is established. Sacra's HQ field reads 'Beijing, United States', so Beijing/Shanghai is not cleanly confirmed."
+ },
+ {
+  "name": "Genesis AI",
+  "verify": "V",
+  "fixes": {
+   "hq": "San Carlos, CA / Paris",
+   "round": "$105M seed · Jul 2025; $500M Series A · Nov 2026",
+   "valuation": "Undisclosed (talks in Jul 2026 reportedly at $3B pre-money)",
+   "investors": "Khosla, Premji Invest, Eclipse (Series A leads); seed: Eclipse, Khosla, Bpifrance, HSG, Eric Schmidt, Xavier Niel",
+   "status": "c",
+   "stage": "early"
+  },
+  "sources": [
+   ["TechCrunch — Genesis AI raises $500M (Nov 2026)", "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/"],
+   ["The Robot Report — Genesis AI introduces GENE foundation model (May 2026)", "https://www.therobotreport.com/genesis-ai-introduces-gene-foundation-model-more-dexterous-manipulation/"],
+   ["Genesis AI — GENE-26.5 blog", "https://www.genesis.ai/blog/gene-26-5-advancing-robotic-manipulation-to-human-level"]
+  ],
+  "notes": "The $500M round closed as a Series A on 17 Nov 2026 (Khosla, Premji, Eclipse); TechCrunch gives no valuation, so the $3B talks figure is unconfirmed for the final round. Robot Report gives San Carlos, CA as HQ; the Paris office was not confirmed on an opened page."
+ },
+ {
+  "name": "Project Prometheus",
+  "verify": "V",
+  "fixes": {
+   "hq": "San Francisco",
+   "round": "$6.2B · Nov 2025; $12B · Jun 2026",
+   "investors": "Jeff Bezos, JPMorgan, BlackRock, Goldman Sachs, DST Global, ARCH Venture Partners"
+  },
+  "sources": [
+   ["Semafor — Jeff Bezos raises $12B for AI that builds things (Jun 2026)", "https://www.semafor.com/article/06/11/2026/jeff-bezos-raises-12b-for-ai-that-builds-things"],
+   ["Sacra — Project Prometheus (accessed Oct 2026)", "https://sacra.com/c/project-prometheus"]
+  ],
+  "notes": "Semafor and Sacra both confirm the $12B round at ~$41B with Bezos and Vik Bajaj as co-CEOs; Sacra adds the $6.2B Nov 2025 launch financing and San Francisco HQ (offices in London, Zurich)."
+ },
+ {
+  "name": "OpenMind",
+  "verify": "U",
+  "fixes": {},
+  "sources": [],
+  "notes": "openmind.org now redirects to openmind.com, which describes 'Arc' models and robot fleet deployment but mentions no HQ, funding, OM1 or protocol; the $20M Aug 2025 Pantera-led round could not be confirmed (search budget exhausted). Website may now be openmind.com."
+ },
+ {
+  "name": "Galbot",
+  "verify": "V",
+  "fixes": {},
+  "sources": [
+   ["10jqka — 银河通用三年融资70亿估值200亿 (Mar 2026)", "https://stock.10jqka.com.cn/20260305/c675093674.shtml"],
+   ["Caixin Global — Galbot raises $362M, eyes Hong Kong IPO (Mar 2026)", "https://www.caixinglobal.com/2026-03-03/galbot-raises-362-million-in-fresh-funding-eyes-hong-kong-ipo-102418742.html"],
+   ["TechNode — Galbot raises RMB 2.5 billion (Mar 2026)", "https://technode.com/2026/03/02/humanoid-robot-maker-galbot-raises-rmb-2-5-billion/"],
+   ["TMTPost — 融资最多的机器人公司，一年卖出了150台 (Jun 2026)", "https://www.tmtpost.com/8020648.html"]
+  ],
+  "notes": "Round history, ~CNY 7B total, ~CNY 20B valuation, 100+ capsule stores in 20+ cities and Hong Kong IPO preparation all confirmed; TechNode lists China IC Industry Investment Fund rather than the National AI fund. TMTPost (Jun 2026) reports annual shipments under 150 units; no HKEX filing found on opened pages (search limited)."
+ },
+ {
+  "name": "Sunday Robotics",
+  "verify": "V",
+  "fixes": {
+   "investors": "Coatue (lead), Bain Capital Ventures, Fidelity, Tiger Global, Benchmark, Conviction, Xtal Ventures"
+  },
+  "sources": [
+   ["GlobeNewswire — Sunday raises $165M (Mar 2026)", "https://www.globenewswire.com/news-release/2026/03/12/3254877/0/en/p.html"],
+   ["TechCrunch — Sunday reaches $1.15B valuation (Mar 2026)", "https://techcrunch.com/2026/03/12/humanoid-robotics-maker-sunday-reaches-1-15b-valuation-to-build-household-robots/"],
+   ["Sacra — Sunday", "https://sacra.com/c/sunday/"]
+  ],
+  "notes": "$165M Series B at $1.15B led by Coatue on 12 Mar 2026 and Mountain View HQ confirmed by press release and TechCrunch; glove-based training confirmed by Sacra."
+ },
+ {
+  "name": "Sanctuary AI",
+  "verify": "S",
+  "fixes": {
+   "desc": "Shifted in Jun 2026 to deploying its AI on existing industrial robot arms rather than mainly Phoenix humanoids"
+  },
+  "sources": [
+   ["Business Wire — Sanctuary AI expands Physical AI strategy to industrial robotics (Jun 2026)", "https://www.businesswire.com/news/home/20260617330329/en/Sanctuary-AI-Expands-Physical-AI-Strategy-to-Industrial-Robotics-Demonstrating-Production-Ready-AI-Performance"],
+   ["Sacra — Sanctuary AI", "https://sacra.com/c/sanctuary-ai/"],
+   ["Sanctuary AI — company site", "https://sanctuary.ai"]
+  ],
+  "notes": "Vancouver HQ and the Jun 2026 shift to existing industrial robot hardware confirmed by the company release; ~$148.6M total disclosed funding is from Sacra only. The release says 'existing robotic hardware' and does not use the term work cells."
+ },
+ {
+  "name": "Path Robotics",
+  "verify": "V",
+  "fixes": {
+   "investors": "Georgian (lead); D. E. Shaw Ventures, NAVER Ventures, Addition, Drive Capital, IronArc, Tiger Global, Yamaha Motor Ventures"
+  },
+  "sources": [
+   ["Dealroom — Path Robotics raises $300M Series E at $2.45B (Nov 2026)", "https://dealroom.co/news/171321-path-robotics-raises-300m-series-e-quadrupling-valuation-to-2-45b/"],
+   ["Unite.AI — Path Robotics raises $300M Series E at $2.45B (Nov 2026)", "https://unite.ai/path-robotics-raises-300m-series-e-at-2-45b-to-expand-manufacturing-ai/"]
+  ],
+  "notes": "$300M Series E at $2.45B post-money, Georgian lead, 10 Nov 2026, Columbus OH, and customers HII and Lockheed Martin all confirmed by two sources."
+ },
+ {
+  "name": "Chef Robotics",
+  "verify": "V",
+  "fixes": {
+   "investors": "Avataar Ventures (lead); Construct Capital, Bloomberg Beta, Promus Ventures, MFV Partners, others"
+  },
+  "sources": [
+   ["The Robot Report — Chef Robotics brings in $43M (Mar 2025)", "https://www.therobotreport.com/chef-robotics-brings-in-43m-to-deploy-more-food-assembly-robots/"],
+   ["Robotics Tomorrow — Chef Robotics completes 100 million servings (Apr 2026)", "https://www.roboticstomorrow.com/news/2026/04/16/physical-ai-company-chef-robotics-completes-100-million-servings-in-production/26433/"],
+   ["TechCrunch — Chef Robotics escaped the robot cooking graveyard (Apr 2026)", "https://techcrunch.com/2026/04/17/chef-robotics-escaped-the-robot-cooking-graveyard-and-says-its-thriving-heres-why/"]
+  ],
+  "notes": "$43.1M Series A (31 Mar 2025; $20.6M equity + $22.5M equipment debt), San Francisco HQ and 100M servings (Apr 2026) confirmed; no newer round found on opened pages."
+ },
+ {
+  "name": "Meta",
+  "verify": "V",
+  "fixes": {},
+  "sources": [
+   ["TechCrunch — Meta buys robotics startup to bolster humanoid AI ambitions (May 2026)", "https://techcrunch.com/2026/05/01/meta-buys-robotics-startup-to-bolster-its-humanoid-ai-ambitions/"],
+   ["Engadget — Meta acquires Assured Robot Intelligence (May 2026)", "https://www.engadget.com/2162606/meta-acquires-assured-robot-intelligence-humanoid-ai/"]
+  ],
+  "notes": "Acquisition of Assured Robot Intelligence (May 2026, terms undisclosed) with the team joining Superintelligence Labs confirmed by two outlets."
+ },
+ {
+  "name": "Acumino",
+  "verify": "V",
+  "fixes": {
+   "hq": "Greece / Auckland (New Zealand)",
+   "investors": "Radar Ventures (lead); LDV Partners, Big Pi Ventures, MegaChips"
+  },
+  "sources": [
+   ["Orrick — Acumino raises $11.7M seed, joins Google DeepMind accelerator (Jul 2026)", "https://www.orrick.com/en/News/2026/07/Acumino-Raises-11-7-Million-Seed-Round-and-Joins-Google-DeepMinds-European-Robotics-Accelerator"],
+   ["A3 / Automate — Robotics raises: Acumino and others (Jun 2026)", "https://www.automate.org/ai/industry-insights/robotics-raises-acumino-innok-robotics-proception-striding-ai-tombot"],
+   ["University of Auckland — How Acumino spun out to raise $19M (Nov 2026)", "https://www.auckland.ac.nz/en/news/2026/11/24/how-acumino-spun-out-of-university-research-to-raise-19m.html"],
+   ["MassRobotics — Acumino raises $11.7M seed (Jun 2026)", "https://www.massrobotics.org/acumino-raises-11-7m-seed-to-scale-robotics-deployments/"]
+  ],
+  "notes": "$11.7M seed led by Radar Ventures confirmed; all sources describe Acumino as Greek, with engineering in Greece and at the University of Auckland (founder Minas Liarokapis), not Boston, so the us flag is probably wrong. Total raised ~$19M incl. a $7M 2024 pre-seed."
+ },
+ {
+  "name": "AgriPass",
+  "verify": "V",
+  "fixes": {
+   "hq": "Israel",
+   "investors": "Harbor Venture Consulting (lead), E44 Climate Ventures"
+  },
+  "sources": [
+   ["Robotics Tomorrow — AgriPass raises $7.5M seed (Mar 2026)", "https://www.roboticstomorrow.com/news/2026/03/05/agripass-raises-75m-seed-round-to-scale-human-inspired-ai-for-adaptive-and-selective-weed-control-across-the-us-and-europe/26214/"],
+   ["AgNavigator — Robotic weeding start-up AgriPass raises $7.5m seed (Mar 2026)", "https://www.agnavigator.com/Article/2026/03/05/weed-management-how-this-startup-is-helping-farmers-improve-yields/"],
+   ["Tech Funding News — AgriPass raises $7.5M (Mar 2026)", "https://techfundingnews.com/a-robot-that-thinks-like-a-farmer-agripass-raises-7-5m-bring-human-inspired-robotics-to-weed-control/"]
+  ],
+  "notes": "$7.5M seed led by Harbor Venture Consulting (5 Mar 2026) confirmed; company is Israeli (city not named), with commercial deployments in the US and EU, so the us flag is doubtful."
+ },
+ {
+  "name": "Surtr",
+  "verify": "V",
+  "fixes": {
+   "hq": "Los Angeles, CA",
+   "investors": "Allegis Capital, Eniac Ventures, Gaingels, Robinhood Ventures, Streamlined Ventures"
+  },
+  "sources": [
+   ["Dealroom — Surtr raises $4.8M seed (Jul 2026)", "https://dealroom.co/news/137504-surtr-raises-4-8m-seed-to-unify-counter-drone-systems-on-one-screen/"],
+   ["Tectonic — Surtr raises $5M for C-UAS integration (Jul 2026)", "https://www.tectonicdefense.com/exclusive-surtr-raises-5m-seed-for-c-uas-integration/"],
+   ["Y Combinator — Surtr Defense Systems", "https://ycombinator.com/companies/surtr-defense-systems"]
+  ],
+  "notes": "$4.8M round (Jul 2026), investors and counter-drone integration product confirmed; Dealroom calls it a seed while Tectonic's text calls it pre-seed. YC (Spring 2026) lists Los Angeles."
+ },
+ {
+  "name": "Eka Robotics",
+  "verify": "V",
+  "fixes": {
+   "investors": "a16z, F-Prime (leads); Obvious Ventures, E14 Fund, MFV Partners, Bison Ventures, Glasswing Ventures, Samsung Next"
+  },
+  "sources": [
+   ["TechCrunch — Eka is worth $1.45B (Oct 2026)", "https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/"],
+   ["Dealroom — Eka Robotics raises $150M Series A at $1.45B (Oct 2026)", "https://dealroom.co/news/164686-eka-robotics-raises-150m-series-a-at-1-45b-for-force-sensing-robot-hands/"],
+   ["Humanoids Daily — Eka $150M Series A (Oct 2026)", "https://www.humanoidsdaily.com/news/eka-robotics-150-million-series-a-vision-force-action"]
+  ],
+  "notes": "$150M Series A at $1.45B post-money led by a16z and F-Prime confirmed; founders are MIT's Pulkit Agrawal and ex-DeepMind Tuomas Haarnoja. HQ city not stated on any opened page."
+ },
+ {
+  "name": "SK hynix",
+  "verify": "S",
+  "fixes": {},
+  "sources": [
+   ["Guru3D — SK hynix posts record Q3 2026", "https://www.guru3d.com/story/sk-hynix-posts-record-quarter-and-expects-memory-shortage-through-2030/"],
+   ["Counterpoint — Global DRAM and HBM market share (Q2 2026)", "https://counterpointresearch.com/en/insights/global-dram-and-hbm-market-share"],
+   ["arXiv — Cost-Aware cHBM-Array Accelerator for LLM Decoding (Nov 2026)", "https://arxiv.org/abs/2611.40808"]
+  ],
+  "notes": "Q3 2026 revenue KRW 104.6T and 80% operating margin (Guru3D), HBM4 ramp, and 50% HBM share in Q2 2026 (Counterpoint) confirmed by separate secondary sources. The arXiv cHBM paper (30 Nov 2026) shows no affiliations, so SK hynix authorship is unconfirmed; exchange page not opened."
+ },
+ {
+  "name": "DreamTech (Neural4D)",
+  "verify": "U",
+  "fixes": {},
+  "sources": [],
+  "notes": "Could not check: fetches of the EqualOcean, Neural4D About, arXiv Direct3D-V3 and Newsfile pages were blocked (permission request timed out), and the search budget was exhausted."
+ },
+ {
+  "name": "Mila (Quebec AI Institute)",
+  "verify": "V",
+  "fixes": {},
+  "sources": [
+   ["Mila — Quebec government grants $36M to Mila (Feb 2026)", "https://mila.quebec/en/news/the-quebec-government-grants-36m-to-mila-to-strengthen-artificial-intelligence-research-and"],
+   ["Mila — Mila and Anthropic partnership (Jul 2026)", "https://mila.quebec/en/news/mila-and-anthropic-announce-partnership-to-advance-ai-research-and-deep-tech-innovation-in"],
+   ["Mila — Mila and Inovia launch the Venture Scientist Fund (Jan 2026)", "https://mila.quebec/en/news/mila-and-inovia-capital-are-partnering-to-launch-the-venture-scientist-fund-propelling-canadas"]
+  ],
+  "notes": "Grant ($36M, 27 Feb 2026), Anthropic partnership (14 Jul 2026, robotics a named priority), Inovia fund (US$100M target, ~55 startups) and leaders Larochelle and Pisano all confirmed on Mila's own pages, which serve as primary sources for an institute."
+ },
+ {
+  "name": "Harmonic Drive Systems",
+  "verify": "B",
+  "fixes": {},
+  "sources": [
+   ["Stock Analysis — Harmonic Drive Systems (TYO:6324) profile", "https://stockanalysis.com/quote/tyo/6324/company"],
+   ["Harmonic Drive Systems — company site", "https://www.hds.co.jp/english/"],
+   ["Investing.com — Harmonic Drive surges on humanoid order outlook (Nov 2025)", "https://www.investing.com/news/stock-market-news/this-japanese-stock-is-surging-on-positive-outlook-for-humanoid-robot-orders-4367329"]
+  ],
+  "notes": "Tokyo Stock Exchange listing (6324), Tokyo HQ and the strain-wave reducer business for industrial robots confirmed; Investing.com (Nov 2025) reports growing humanoid orders. The 'inventor' claim was not checked."
+ },
+ {
+  "name": "Inspire Robots (因时机器人)",
+  "verify": "V",
+  "fixes": {
+   "round": "Series C1 + C2, several hundred million CNY · Feb 2026",
+   "investors": "China Mobile Chain Leader Fund and Shenzhen Capital Group (C1 co-leads); Beijing AI Industry Investment Fund (C2 lead); Qiming, Spring Capital, Boyuan, Fortune Capital, TCL Ventures"
+  },
+  "sources": [
+   ["Eastmoney — 因时机器人完成数亿元C1轮及C2轮融资 (Feb 2026)", "https://finance.eastmoney.com/a/202602253653896634.html"],
+   ["36Kr Japan — Inspire Robots raises Series C, 10,000+ hands shipped in 2025 (Apr 2026)", "https://36kr.jp/487971/"],
+   ["Eastmoney — 因时机器人:灵巧手今年出货量目标为3万—5万台 (Apr 2026)", "https://finance.eastmoney.com/a/202604283723097841.html"]
+  ],
+  "notes": "C1/C2 rounds (reported 25 Feb 2026, not Apr) and 10,000+ hands shipped in 2025 confirmed; company targets 30,000–50,000 hands in 2026. HQ city not stated on any opened page."
+ },
+ {
+  "name": "Estun Automation (埃斯顿)",
+  "verify": "B",
+  "fixes": {
+   "round": "Listed Shenzhen 002747; Hong Kong 2715 since Mar 2026 (~HK$1.49B raised)"
+  },
+  "sources": [
+   ["etnet — Estun Automation (02715) IPO details", "https://futures.etnet.com.hk/www/eng/stocks/ci_ipo_detail.php?code=02715"],
+   ["The Standard — Estun to price HK listing at low end of range (Mar 2026)", "https://www.thestandard.com.hk/finance/article/325946/Chinas-Estun-Automation-to-price-HK-listing-at-low-end-of-range-targets-149-billion-raise"],
+   ["Wikipedia — Estun Automation", "https://en.wikipedia.org/wiki/Estun_Automation"],
+   ["IFR — Exciting times for robot suppliers (Sep 2026)", "https://ifr.org/post/exciting-times-for-robot-suppliers"]
+  ],
+  "notes": "Nanjing HQ and Shenzhen 002747 listing confirmed; Estun added a Hong Kong H-share listing (2715) on 9 Mar 2026 at HK$15.36. IFR confirms Chinese brands gaining share and exporting but does not name Estun."
+ }
+]

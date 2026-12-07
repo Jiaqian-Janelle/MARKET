@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Physical AI Atlas</title><meta name="description" content="Open map of robotics and physical-AI companies, the investors who fund them and the companies that acquire them.">
+<meta property="og:title" content="Physical AI Atlas"><meta property="og:description" content="Who builds, funds and buys physical AI: an open, sourced network of robotics companies and investors.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap"><link rel="stylesheet" href="assets/styles.css">
+<script src="assets/config.js"></script>
+</head><body>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="#explore" aria-label="Physical AI Atlas home">
+    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="6" cy="7" r="3.2" fill="var(--g-infra)"/><circle cx="20" cy="6" r="2.6" fill="var(--g-intel)"/><circle cx="13" cy="19" r="3.6" fill="var(--g-robots)"/><path d="M6 7 L13 19 L20 6" stroke="var(--fg)" stroke-width="1.3" fill="none"/></svg>
+    Physical AI Atlas
+  </a>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#explore" data-v="explore">Network</a>
+    <a href="#market" data-v="market">Market map</a>
+    <a href="#companies" data-v="companies">Companies</a>
+    <a href="#investors" data-v="investors">Investors</a>
+    <a href="#forecasts" data-v="forecasts">Forecasts</a>
+    <a href="#pro" data-v="pro">Pro</a>
+    <a href="#about" data-v="about">Method</a>
+  </nav>
+  <a class="gh" data-repo href="#" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 .25l2.3 4.7 5.2.75-3.75 3.65.9 5.15L8 12.07 3.35 14.5l.9-5.15L.5 5.7l5.2-.75z"/></svg>Star on GitHub</a>
+</div></header>
+
+<main><div class="wrap">
+
+<section class="view" id="v-explore" aria-label="Network">
+  <div class="hero">
+    <div class="eyebrow">Physical AI Atlas · open data · updated <span id="asof"></span></div>
+    <h1>Who builds, funds and buys <em>physical&nbsp;AI</em>.</h1>
+    <p class="lede">An open map of the robotics and physical-AI market, from magnets, reducers and sensors to chips, data, models, humanoids and industrial robots, wired to the investors who fund them and the companies that acquire them. Every entry links to its sources.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="explorer">
+    <div class="panel">
+      <div class="gctl" id="gctl"></div>
+      <div class="graphbox" id="graph">
+        <div class="hint">Drag to pan · scroll or pinch to zoom · click a node</div>
+        <div class="zoomctl"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zfit" aria-label="Fit to view">⤢</button></div>
+      </div>
+      <div class="legend"><span class="note" id="g-hidden"></span></div>
+      <div class="legend">
+        <span><i class="dot" style="background:var(--g-robots)"></i>Company (colour = segment, size = connections)</span>
+        <span><i class="sq" style="background:var(--inv)"></i>Investor (size = deals)</span>
+        <span><i class="sq" style="border:1.5px solid var(--corp)"></i>Corporate owner</span>
+        <span><i class="ln"></i>invested</span><span><i class="ln lead"></i>led a round</span><span><i class="ln corp"></i>acquired / spun out / owns</span>
+      </div>
+    </div>
+    <aside class="panel detail" id="detail" aria-live="polite"></aside>
+  </div>
+</section>
+
+<section class="view" id="v-market" aria-label="Market map" hidden>
+  <div class="prose"><h2>The market, from silicon to finished robots</h2>
+  <p class="muted">Each layer shows how many companies the Atlas tracks, how far along they are (stage mix), and which investors keep coming back. Read top to bottom: infrastructure, the hardware supply chain, intelligence and software, finished robots, and the ecosystem around them.</p></div>
+  <div class="stagekey" id="stagekey"></div>
+  <div class="stack" id="stack"></div>
+</section>
+
+<section class="view" id="v-companies" aria-label="Companies" hidden>
+  <div class="prose"><h2>Companies</h2><p class="muted">Search by name, investor, city or keyword. Click a row to see it in the network.</p></div>
+  <div class="filters">
+    <input type="search" id="c-q" placeholder="Search companies, investors, keywords" aria-label="Search companies">
+    <select id="c-layer" aria-label="Layer"></select>
+    <select id="c-stage" aria-label="Stage"></select>
+    <select id="c-region" aria-label="Region"><option value="">All regions</option><option value="us">US</option><option value="non">Outside the US</option></select>
+    <span class="count" id="c-count"></span>
+  </div>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th><button data-k="name">Company ↕</button></th><th><button data-k="layer">Layer ↕</button></th><th>HQ</th><th>Latest round / event</th><th>Valuation</th><th>Stage</th><th><button data-k="links">Links ↕</button></th><th>What it does</th></tr></thead>
+    <tbody id="c-rows"></tbody>
+  </table></div>
+</section>
+
+<section class="view" id="v-investors" aria-label="Investors" hidden>
+  <div class="prose"><h2>Investors</h2><p class="muted">Ranked by deals in the Atlas. "Led" counts rounds where the source names the investor as lead. Click a row for portfolio and co-investors.</p></div>
+  <div class="filters">
+    <input type="search" id="i-q" placeholder="Search investors" aria-label="Search investors">
+    <select id="i-kind" aria-label="Investor type"><option value="">All types</option><option value="fund">Funds and corporates</option><option value="angel">Angels</option><option value="public">Public / state funders</option></select>
+    <span class="count" id="i-count"></span>
+  </div>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Investor</th><th>Type</th><th>Deals</th><th>Led</th><th>Layers</th><th>Portfolio in the Atlas</th></tr></thead>
+    <tbody id="i-rows"></tbody>
+  </table></div>
+</section>
+
+<section class="view" id="v-forecasts" aria-label="Forecasts" hidden>
+  <div class="prose"><h2>Signals and forecasts</h2>
+  <p class="muted">Forecast models read the network and the funding history to estimate what happens next. Each block below is a fixed slot with a published schema, so forecasts can also be served through the API.</p>
+  <p class="note" id="fc-meta"></p></div>
+  <div class="tiers" id="fc-grid"></div>
+</section>
+
+<section class="view" id="v-pro" aria-label="Pro" hidden>
+  <div class="prose"><h2>Free today. Deeper when you need it.</h2>
+  <p class="muted">The map, the network and every source stay open. Pro adds the work that takes analysts weeks: verified round histories, investor intelligence and exports.</p></div>
+  <div class="tiers">
+    <div class="tier"><div class="eyebrow">Open</div><div class="price">Free</div>
+      <ul><li>Full network of companies, investors and acquirers</li><li>Market map by layer and stage</li><li>Company and investor pages with sources</li><li>Watchlist in your browser</li><li>Open data under CC BY 4.0</li></ul></div>
+    <div class="tier hl"><div class="eyebrow">Pro · coming</div><div class="price">Waitlist</div>
+      <ul><li>Deep company dossiers: cap table, every round, customers, revenue evidence, technical teardown</li><li>Investor intelligence: check sizes, partner coverage, who is raising next</li><li>CSV export and API</li><li>Weekly brief: new rounds, M&amp;A, listings and new companies</li><li>Alerts on your watchlist</li></ul>
+      <button class="btn primary" id="pro-cta">Join the Pro waitlist</button></div>
+    <div class="tier"><div class="eyebrow">Teams · coming</div><div class="price">Talk to us</div>
+      <ul><li>Custom market maps for a thesis or a deal</li><li>Private annotations shared across your team</li><li>Bulk data licence</li></ul></div>
+  </div>
+</section>
+
+<section class="view" id="v-about" aria-label="Method" hidden>
+  <div class="prose">
+    <h2>Method</h2>
+    <p><b>What is in the Atlas.</b> Companies building physical AI and robotics, in five groups and eighteen layers: infrastructure (compute, data, tooling, simulation, evaluation), the hardware supply chain (materials, motion components, sensing, hands, contract manufacturing), intelligence and software, robots (industrial arms, humanoids, vertical robots) and the ecosystem (big-tech programs, crypto and decentralised robotics, research bodies). US companies are the core of the software and robot layers; the supply-chain layers are global, because their leaders are in Japan, China and Germany.</p>
+    <p><b>Core edition.</b> The Atlas lists the leading companies of each layer only: 90 companies chosen for market position, funding and influence, each of which passed a source check. Smaller and early-stage companies sit in the full dataset in the repository.</p>
+    <p><b>Source check.</b> Every company was re-checked in December 2026 by opening its sources. V: confirmed by a primary source or two independent sources. S: one secondary source. C: the company's own statement only. B: basic listing facts only (exchange, ticker, business line). Each company page shows its level, the audit note and the pages that were opened.</p>
+    <p><b>How relationships are drawn.</b> An investor edge means the investor appears in a cited funding announcement. "Led" means a source names it as lead. Acquisition, spin-out, ownership and stake edges come from cited announcements; pending deals are marked in the note. Investor names are normalised (for example NVentures is merged into NVIDIA).</p>
+    <p><b>Status labels.</b> Closed round, in talks, unverified (only secondary or aggregator sources found), acquired, public, shut down, big-tech program, research or public body. Valuations are in US dollars unless a currency is given.</p>
+    <p><b>Gaps.</b> Many seed rounds list only some investors, and round sizes are often undisclosed. Absence of an edge means "not found in our sources", not "did not invest".</p>
+    <p><b>Privacy.</b> <span id="an-state"></span> When analytics is enabled, it records only anonymous events (which views, filters, companies and investors are opened, and Pro interest), never names, emails or cross-site identifiers, and only after you allow it. Your watchlist stays in your own browser.</p>
+    <p><b>Maintainer.</b> Compiled and maintained by <a href="https://jiaqian-janelle.github.io/" target="_blank" rel="noopener">Jiaqian Zhu</a>.</p>
+    <p><b>Contribute.</b> Spot an error or a missing company? Open a pull request or an issue on <a data-repo href="#" target="_blank" rel="noopener">GitHub</a>. Data is CC BY 4.0; code is MIT.</p>
+    <h3>Sources</h3>
+  </div>
+  <ol class="srcs" id="src-list"></ol>
+</section>
+
+</div></main>
+<footer><div class="wrap">Physical AI Atlas · maintained by <a href="https://jiaqian-janelle.github.io/" target="_blank" rel="noopener">Jiaqian Zhu</a> · open data (CC BY 4.0) · not investment advice · figures as reported by the linked sources.</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="assets/app.js"></script>
+</body></html>

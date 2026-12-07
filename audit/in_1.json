@@ -1,0 +1,574 @@
+[
+ {
+  "name": "Qualcomm",
+  "layer": "compute",
+  "hq": "San Diego, CA",
+  "us": true,
+  "round": "Bought Arduino (Oct 2025) and PickNik (Sep 2026)",
+  "valuation": "Public",
+  "investors": "—",
+  "desc": "Dragonwing robotics chips plus software stack; the main alternative to NVIDIA",
+  "status": "p",
+  "stage": "public",
+  "website": "qualcomm.com",
+  "sources": [
+   [
+    "TelecomLead — Qualcomm Q1 FY2026",
+    "https://telecomlead.com/telecom-chips/qualcomm-q1-fy2026-results-revenue-rises-5-as-automotive-and-iot-growth-offsets-smartphone-pressure-124412"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Psyonic",
+  "layer": "hands",
+  "hq": "San Diego, CA",
+  "us": true,
+  "round": "ABB partnership · Jun 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "Ability Hand prosthetic and robotic hand",
+  "status": "u",
+  "stage": "undisc",
+  "website": "psyonic.io",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "U"
+ },
+ {
+  "name": "Human Archive",
+  "layer": "data",
+  "hq": "Silicon Valley",
+  "us": true,
+  "round": "$8.2M · May 2026",
+  "valuation": "—",
+  "investors": "Wing VC, NVP, YC",
+  "desc": "Service workers in India wear capture rigs",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "TechCrunch — Human Archive",
+    "https://techcrunch.com/2026/05/26/human-archive-taps-into-indias-services-startups-to-collect-data-for-physical-ai/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Rerun",
+  "layer": "devtools",
+  "hq": "Stockholm (Sweden)",
+  "us": false,
+  "round": "$17M seed · Mar 2025",
+  "valuation": "—",
+  "investors": "Point Nine",
+  "desc": "Open-source multimodal data visualization, used by LeRobot",
+  "status": "c",
+  "stage": "seed",
+  "website": "rerun.io",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Odyssey",
+  "layer": "sim",
+  "hq": "Bay Area",
+  "us": true,
+  "round": "Seed $9M · Jul 2024 (GV lead); Series A $18M · Nov 2024 (EQT Ventures lead); strategic · Feb 2026 (NVentures, Samsung Next); Series B $310M · Jun 2026 (Natural Capital lead); ~$337M total",
+  "valuation": "$1.45B",
+  "investors": "Natural Capital (lead B), EQT Ventures (lead A), GV (lead seed), Air Street Capital, DCVC, Amazon, AMD Ventures, NVIDIA NVentures, Samsung Next, In-Q-Tel; angels Jeff Dean, Elad Gil, Garry Tan, Guillermo Rauch, Kyle Vogt",
+  "desc": "Interactive video world models optimized for AWS Trainium",
+  "status": "c",
+  "stage": "early",
+  "website": "odyssey.systems",
+  "sources": [
+   [
+    "TNW — Odyssey $310M",
+    "https://thenextweb.com/news/odyssey-ai-310-million-amazon-amd-nvidia"
+   ],
+   [
+    "TechCrunch — Odyssey $310M Series B at $1.45B (2026-06-17)",
+    "https://techcrunch.com/2026/06/17/world-model-maker-odyssey-nabs-1-45b-valuation-backed-by-amazon-and-other-big-names/"
+   ],
+   [
+    "TechCrunch — Odyssey $18M Series A (2024-11-13)",
+    "https://techcrunch.com/2024/11/13/this-generative-ai-startup-is-strapping-cameras-to-peoples-backs/"
+   ],
+   [
+    "Toflow — Odyssey funding history",
+    "https://toflow.ai/spotlight/odyssey"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Parallax Worlds",
+  "layer": "sim",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "$4M seed · Nov 2025",
+  "valuation": "—",
+  "investors": "Pear VC",
+  "desc": "Video-to-digital-twin stress testing before deployment",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "Automate — Parallax Worlds $4.9M",
+    "https://www.automate.org/news/parallax-worlds-raises-4-9m-to-stress-test-robots-before-they-hit-the-factory-floor"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Physical Intelligence",
+  "layer": "brain",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "Series C ~$1.05B at ~$11B · May 2026 (Founders Fund lead; Lightspeed, Thrive, Lux); $1B+ at ~$20B in talks (Avenir, Lux) · Oct 2026; ~$2.1B raised to date",
+  "valuation": "$5.6B → ~$11.5B (May 2026) → ~$20B (talks)",
+  "investors": "CapitalG, Avenir, Lux, Thrive, Bezos, Index, Sequoia, T. Rowe Price, Founders Fund, Lightspeed, NVIDIA, OpenAI",
+  "desc": "π0 / π0.5 / π*0.6 / π0.7; the academic baseline for open VLAs",
+  "status": "t",
+  "stage": "late",
+  "website": "pi.website",
+  "sources": [
+   [
+    "Sacra — Physical Intelligence",
+    "https://sacra.com/c/physical-intelligence/"
+   ],
+   [
+    "Physical Intelligence — π0.7",
+    "https://pi.website/pi07"
+   ],
+   [
+    "AI Weekly (citing Bloomberg) — PI lines up $1B at $20B (2026-10-27)",
+    "https://aiweekly.co/alerts/physical-intelligence-lines-up-1b-round-at-20b-nearly-doubling-may-valuation"
+   ],
+   [
+    "Physical Intelligence — blog / Pi API beta",
+    "https://www.pi.website/"
+   ],
+   [
+    "Revenue Memo — Physical Intelligence funding, every round (2026-10-14)",
+    "https://www.revenuememo.com/p/physical-intelligence-funding"
+   ],
+   [
+    "The Robotics Media — PI closes ~$1B at $11B+, Founders Fund lead",
+    "https://theroboticsmedia.com/article/physical-intelligence-1-billion-series-11-billion-valuation-founders-fund"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Dyna Robotics",
+  "layer": "brain",
+  "hq": "Palo Alto, CA",
+  "us": true,
+  "round": "$120M Series A · Sep 2025",
+  "valuation": "&gt;$600M",
+  "investors": "CRV, First Round, NVentures, Amazon IIF",
+  "desc": "DYNA-1 commercial model with RL reward modeling",
+  "status": "c",
+  "stage": "early",
+  "website": "dyna.co",
+  "sources": [
+   [
+    "Sacra — Dyna Robotics",
+    "https://sacra.com/c/dyna-robotics"
+   ],
+   [
+    "Robotics Tomorrow — DYNA-1 launch",
+    "https://roboticstomorrow.com/news/2025/04/30/dyna-robotics-unveils-dyna-1-the-first-commercial-ready-robot-foundation-model-offering-fully-autonomous-round-the-clock-dexterity/24675"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "RLWRLD",
+  "layer": "brain",
+  "hq": "South Korea",
+  "us": false,
+  "round": "$26M · Mar 2026",
+  "valuation": "—",
+  "investors": "Headline Asia, CJ, Lotte",
+  "desc": "Industrial robot foundation model",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "Robotics & Automation News — RLWRLD strategy",
+    "https://roboticsandautomationnews.com/2026/09/23/rlwrld-outlines-deployment-first-physical-ai-strategy-for-industrial-humanoids/105026/"
+   ],
+   [
+    "Korea Times — RLWRLD and CJ Logistics",
+    "https://koreatimes.co.kr/business/companies/20260921/rlwrld-cj-logistics-expand-partnership-to-build-smarter-warehouse-robots"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "PickNik",
+  "layer": "mw",
+  "hq": "Boulder, CO",
+  "us": true,
+  "round": "Acquired by Qualcomm · Sep 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "Maintainer of MoveIt",
+  "status": "x",
+  "stage": "acq",
+  "website": "picknik.ai",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "1X Technologies",
+  "layer": "humanoid",
+  "hq": "Palo Alto / Norway",
+  "us": true,
+  "round": "$100M Series B · 2024; new round (~$7B) unverified",
+  "valuation": "Unverified",
+  "investors": "EQT",
+  "desc": "NEO home humanoid at $20k; Hayward plant sized for 10k a year",
+  "status": "u",
+  "stage": "early",
+  "website": "1x.tech",
+  "sources": [
+   [
+    "1X",
+    "https://www.1x.tech"
+   ]
+  ],
+  "current_check": "U"
+ },
+ {
+  "name": "Reflex Robotics",
+  "layer": "humanoid",
+  "hq": "New York",
+  "us": true,
+  "round": "~$7M seed · 2024",
+  "valuation": "—",
+  "investors": "Khosla",
+  "desc": "Wheeled humanoid mixing teleoperation and autonomy",
+  "status": "u",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "U"
+ },
+ {
+  "name": "Zipline",
+  "layer": "vertical",
+  "hq": "South San Francisco",
+  "us": true,
+  "round": "$1.5B · Nov 2026",
+  "valuation": "$21.5B",
+  "investors": "Paradigm, WCM, Layer",
+  "desc": "Drone delivery; Walmart adding 300 sites",
+  "status": "c",
+  "stage": "late",
+  "website": "flyzipline.com",
+  "sources": [
+   [
+    "Dealroom — Zipline $1.5B",
+    "https://dealroom.co/news/169983-zipline-raises-1-5b-at-21-5b-valuation-to-scale-us-drone-delivery/"
+   ],
+   [
+    "Zipline 2M deliveries",
+    "https://www.zipline.com/blog/zipline-surpasses-2-million-deliveries-raises-more-than-600m-to-power-next-phase-of-growth-and-expands-operations-to-houston-and-phoenix"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Dexterity",
+  "layer": "vertical",
+  "hq": "Redwood City, CA",
+  "us": true,
+  "round": "$95M · Mar 2025",
+  "valuation": "$1.65B",
+  "investors": "Lightspeed, Sumitomo",
+  "desc": "Truck loading and unloading (Mech); FedEx, UPS",
+  "status": "c",
+  "stage": "late",
+  "website": "dexterity.ai",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "NVIDIA GR00T / Isaac",
+  "layer": "bigtech",
+  "hq": "Santa Clara, CA",
+  "us": true,
+  "round": "GR00T 2 · 9 Nov 2026; Newton 1.0 · Mar 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "Open world action model; Isaac Lab 3.0; Cosmos 3; Halos safety stack",
+  "status": "b",
+  "stage": "big",
+  "website": "developer.nvidia.com",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "General Intuition",
+  "layer": "sim",
+  "hq": "New York",
+  "us": true,
+  "round": "$133.7M seed · Oct 2025",
+  "valuation": "—",
+  "investors": "Khosla, General Catalyst",
+  "desc": "World models and agents trained on video-game clips",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "The Robot Report — General Intuition $320M",
+    "https://www.therobotreport.com/general-intuition-raises-320m-uses-video-game-data-train-robots/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Minerva Humanoids",
+  "layer": "humanoid",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "~$10M pre-seed · Oct 2026",
+  "valuation": "—",
+  "investors": "General Catalyst, Long Journey, Credo",
+  "desc": "VR-teleoperated humanoid for hazardous work",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Avatar Robotics",
+  "layer": "humanoid",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "$6.5M seed · Aug 2026",
+  "valuation": "—",
+  "investors": "AlleyCorp",
+  "desc": "Teleoperated semi-humanoids for logistics; teleop data trains autonomy",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Mimic",
+  "layer": "hands",
+  "hq": "Zurich (Switzerland)",
+  "us": false,
+  "round": "$16M seed · Nov 2025",
+  "valuation": "—",
+  "investors": "Elaia, Speedinvest (unverified)",
+  "desc": "Dexterous hands plus physical AI for factories",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Aevex",
+  "layer": "vertical",
+  "hq": "Solana Beach, CA",
+  "us": true,
+  "round": "NYSE IPO (AVEX) · Apr 2026, $320M raised",
+  "valuation": "~$2.57B at open",
+  "investors": "—",
+  "desc": "Defense drones; shares roughly doubled after listing",
+  "status": "p",
+  "stage": "public",
+  "website": "",
+  "sources": [
+   [
+    "Panabee — AEVEX Q3 2026",
+    "https://www.panabee.com/news/aevex-earnings-q3-2026"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Gamma Robotics",
+  "layer": "brain",
+  "hq": "Shanghai, China",
+  "us": false,
+  "round": "Strategic investment (undisclosed) · Oct 2026",
+  "valuation": "—",
+  "investors": "China Telecom (Shanghai) AI Industry PE Fund; Shanghai State-owned Capital Pioneer Fund; central SOE emerging-industries fund; Shanghai Huizi (Xuhui)",
+  "desc": "First market-oriented spin-out of China Telecom's AI institute (TeleAI); 'self-evolving' full-stack models for humanoid robots and a joint humanoid lab with TeleAI. Founder & CEO Bai Chenjia; TeleAI president Li Xuelong as scientific adviser. No product announced yet",
+  "status": "c",
+  "stage": "undisc",
+  "website": "",
+  "sources": [
+   [
+    "RobotHOT — TeleAI incubates Gamma Robotics",
+    "https://www.robothot.com/china-telecoms-teleai-incubates-embodied-ai-startup-gamma-robotics"
+   ],
+   [
+    "ToolNavs — Gamma Robotics founded in Shanghai",
+    "https://toolnavs.com/article/2780-gamma-robotics-founded-in-shanghai-china-telecom-turns-embodied-ai-into-a-standa"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "NAVER Cloud (with NAVER Labs)",
+  "layer": "bigtech",
+  "hq": "Seongnam, South Korea",
+  "us": false,
+  "round": "Corporate programme (NAVER Corp., KRX-listed)",
+  "valuation": "—",
+  "investors": "NAVER Corp.; partner NVIDIA",
+  "desc": "NAVER's cloud and AI arm: HyperCLOVA X models, sovereign-AI clouds and, with NVIDIA, a gigawatt-class 'AI factory' plan (Jun 2026). Physical AI: digital twins of industrial sites on Omniverse / Isaac Sim (MOU Oct 2025; semiconductors, shipbuilding, energy); NAVER Labs runs ~100 cloud-controlled robots at its 1784 HQ (ARC brain / eye / mind) and the DIVINE robot encoder. For comparison only",
+  "status": "b",
+  "stage": "big",
+  "website": "navercloudcorp.com",
+  "sources": [
+   [
+    "Seoul Economic Daily — Naver and Nvidia to build an 'Asian CoreWeave' (2026-06-08)",
+    "https://en.sedaily.com/technology/2026/06/08/naver-teams-up-with-nvidia-to-build-asian-coreweave"
+   ],
+   [
+    "Asia Economy — Naver Cloud and Nvidia physical AI platform MOU (2025-10-31)",
+    "https://view.asiae.co.kr/en/article/2025103114501105191"
+   ],
+   [
+    "Seoul Economic Daily — Naver Labs unveils DIVINE robot encoder (2026-06-23)",
+    "https://en.sedaily.com/news/2026/06/23/naver-unveils-lightweight-fast-robot-brain"
+   ],
+   [
+    "NAVER — Robotics (1784, ARC, AMBIDEX)",
+    "https://navercorp.com/en/tech/robotics"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Vulcan Elements",
+  "layer": "materials",
+  "hq": "Research Triangle, NC",
+  "us": true,
+  "round": "$65M Series A · Aug 2025; conditional $620M DoD loan and $50M Commerce Department equity · Nov 2025",
+  "valuation": "—",
+  "investors": "US Department of Commerce (equity stake); US Department of Defense (loan)",
+  "desc": "US NdFeB magnet maker for defense and commercial customers; with ReElement targets up to 10,000 t of magnet material over several years; supplying the US Army drone push (Sep 2026)",
+  "status": "c",
+  "stage": "early",
+  "website": "vulcanelements.com",
+  "sources": [
+   [
+    "Mining.com — Pentagon lends $700M to Vulcan and ReElement for magnets",
+    "https://www.mining.com/web/pentagon-lends-700-million-to-vulcan-reelement-for-magnets/"
+   ],
+   [
+    "Defense News — Vulcan Elements wins Pentagon deals as $65M round fuels expansion (2025-08-25)",
+    "https://www.defensenews.com/industry/2025/08/25/vulcan-elements-wins-pentagon-deals-as-65m-round-fuels-expansion/"
+   ],
+   [
+    "Axios — Vulcan supplying rare-earth magnets for Army drone push (2026-09-23)",
+    "https://axios.com/2026/09/23/vulcan-magnets-army-drones-skyfoundry"
+   ]
+  ],
+  "current_check": "S"
+ },
+ {
+  "name": "RealSense",
+  "layer": "sensing",
+  "hq": "Cupertino, CA",
+  "us": true,
+  "round": "$50M Series A · Jul 2025 (Intel spin-out); dormakaba minority investment · Nov 2025",
+  "valuation": "—",
+  "investors": "Intel Capital, MediaTek Innovation Fund, dormakaba",
+  "desc": "Depth cameras spun out of Intel; claims use in 60% of AMRs and humanoids worldwide (company claim). D585 Pro AI depth camera (2026), NVIDIA collaboration; RealSenseID biometrics spun off with up to $19M",
+  "status": "c",
+  "stage": "early",
+  "website": "realsenseai.com",
+  "sources": [
+   [
+    "Tom's Hardware — RealSense completes spin-out, $50M from Intel Capital and MediaTek (2025-07)",
+    "https://www.tomshardware.com/tech-industry/realsense-completes-spin-out-from-intel-gets-usd50-million-in-funding-from-intel-capital-and-mediatek"
+   ],
+   [
+    "Business Wire — RealSense spin-out, NVIDIA collaboration",
+    "https://www.businesswire.com/news/home/20251008178223/en/RealSense-Spins-Out-from-Intel-Secures-%2450-Million-and-Announces-Strategic-Collaboration-With-NVIDIA-to-Accelerate-Physical-AI-and-Robotics"
+   ]
+  ],
+  "current_check": "V"
+ },
+ {
+  "name": "Yaskawa Electric",
+  "layer": "industrial",
+  "hq": "Kitakyushu, Japan",
+  "us": false,
+  "round": "Listed Tokyo 6506",
+  "valuation": "Public",
+  "investors": "—",
+  "desc": "Motoman industrial robots, servo motors and drives. For comparison only",
+  "status": "p",
+  "stage": "public",
+  "website": "yaskawa-global.com",
+  "sources": [
+   [
+    "Yaskawa — company site",
+    "https://www.yaskawa-global.com/"
+   ]
+  ],
+  "current_check": "B"
+ }
+]

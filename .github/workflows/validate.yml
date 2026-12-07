@@ -1,0 +1,12 @@
+name: validate-data
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: python3 scripts/build_data.py
+      - run: python3 scripts/build_site.py
+      - run: git diff --exit-code -- data/atlas.json || (echo "data/atlas.json is out of date: run scripts/build_data.py" && exit 1)

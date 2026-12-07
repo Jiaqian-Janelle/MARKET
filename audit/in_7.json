@@ -1,0 +1,538 @@
+[
+ {
+  "name": "Together AI",
+  "layer": "compute",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "$800M · 2026",
+  "valuation": "$8.3B",
+  "investors": "—",
+  "desc": "Open-model inference and training cloud",
+  "status": "c",
+  "stage": "late",
+  "website": "together.ai",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Maxinsights",
+  "layer": "data",
+  "hq": "Santa Clara, CA",
+  "us": true,
+  "round": "$30M seed · Oct 2026",
+  "valuation": "—",
+  "investors": "Peak XV",
+  "desc": "Egocentric video plus tactile gloves, scored as it is collected",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "TNW — Maxinsights $30M",
+    "https://thenextweb.com/news/maxinsights-30m-seed-robot-training-data"
+   ],
+   [
+    "Robotics 24/7 — MaxLoop and MaxGlove",
+    "https://www.robotics247.com/article/maxinsights-launches-maxloop-and-maxglove-adding-live-quality-control-and-touch-data-to-physical-ai-data-stack"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Kinetic Blocks",
+  "layer": "data",
+  "hq": "Oslo (Norway)",
+  "us": false,
+  "round": "Marketplace beta · Sep 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "First graded marketplace for robot training data",
+  "status": "u",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "Humanoid Guide — Kinetic Blocks demand lags",
+    "https://humanoid.guide/kinetic-blocks-adds-interests-as-robot-data-demand-lags/"
+   ]
+  ],
+  "current_check": "U"
+ },
+ {
+  "name": "Runway",
+  "layer": "sim",
+  "hq": "New York",
+  "us": true,
+  "round": "$315M · Feb 2026",
+  "valuation": "~$5.3B",
+  "investors": "General Atlantic, NVIDIA, AMD",
+  "desc": "GWM-1 Robotics: world model for robot testing and training",
+  "status": "c",
+  "stage": "late",
+  "website": "runwayml.com",
+  "sources": [
+   [
+    "Sacra — Runway",
+    "https://www.sacra.com/c/runway"
+   ],
+   [
+    "Runway — Introducing GWM-1",
+    "https://runwayml.com/research/introducing-runway-gwm-1"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Hillbot",
+  "layer": "sim",
+  "hq": "San Diego, CA",
+  "us": true,
+  "round": "Seed (amount unverified)",
+  "valuation": "—",
+  "investors": "Vitalbridge, Cherubic",
+  "desc": "Hao Su's UCSD lab spinout; generative sim plus real-to-sim",
+  "status": "u",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "PitchBook — Hillbot",
+    "https://pitchbook.com/profiles/company/601892-11"
+   ]
+  ],
+  "current_check": "U"
+ },
+ {
+  "name": "FORT Robotics",
+  "layer": "eval",
+  "hq": "Philadelphia, PA",
+  "us": true,
+  "round": "SPAC with Newbury Street II, ~$201M gross, closing Q4 2026",
+  "valuation": "$556.6M deal value",
+  "investors": "Tiger Global, Mark Cuban Companies",
+  "desc": "Safety-rated wireless e-stop and machine-safety controllers",
+  "status": "c",
+  "stage": "pipeline",
+  "website": "fortrobotics.com",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Rhoda AI",
+  "layer": "brain",
+  "hq": "Unverified",
+  "us": true,
+  "round": "$450M Series A · Mar 2026",
+  "valuation": "—",
+  "investors": "Khosla, Temasek, Premji, Mayfield",
+  "desc": "Predicts future video, then converts it to actions (Direct Video Action)",
+  "status": "c",
+  "stage": "early",
+  "website": "",
+  "sources": [
+   [
+    "The Robot Report — Rhoda AI exits stealth",
+    "https://www.therobotreport.com/rhoda-ai-exits-stealth-with-450m-to-train-robots-from-video/"
+   ],
+   [
+    "SiliconANGLE — Rhoda AI $450M",
+    "https://siliconangle.com/2026/03/10/rhoda-ai-raises-450m-build-foundational-robotics-models-learn-internet-videos/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Flexion",
+  "layer": "brain",
+  "hq": "Zurich (Switzerland)",
+  "us": false,
+  "round": "$50M Series A · Nov 2025",
+  "valuation": "—",
+  "investors": "DST, NVentures, Prosus",
+  "desc": "Sim-trained humanoid autonomy stack, licensed per robot",
+  "status": "c",
+  "stage": "early",
+  "website": "",
+  "sources": [
+   [
+    "The Robot Report — Flexion $50M",
+    "https://www.therobotreport.com/flexion-raises-50m-build-ai-systems-power-humanoids/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Realtime Robotics",
+  "layer": "mw",
+  "hq": "Boston, MA",
+  "us": true,
+  "round": "$9.5M · 2023",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "Motion planning and collision avoidance",
+  "status": "c",
+  "stage": "early",
+  "website": "rtr.ai",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Agility Robotics",
+  "layer": "humanoid",
+  "hq": "Salem, OR",
+  "us": true,
+  "round": "De-SPAC, trading as AGLT since 5 Nov 2026; ~$465M raised; closed day one at $11.49 vs $10",
+  "valuation": "$2.5B pre-money",
+  "investors": "Foxconn (PIPE)",
+  "desc": "Digit; GXO, Schaeffler; 2025 revenue $1.8M",
+  "status": "p",
+  "stage": "public",
+  "website": "agilityrobotics.com",
+  "sources": [
+   [
+    "Agility Robotics",
+    "https://www.agilityrobotics.com"
+   ],
+   [
+    "Sacra — Agility Robotics",
+    "https://sacra.com/c/agility-robotics/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Foundation",
+  "layer": "humanoid",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "~$21M raised; seeking $500M (unverified)",
+  "valuation": "&gt;$3B (unverified)",
+  "investors": "—",
+  "desc": "Phantom MK1; $24M in military research contracts",
+  "status": "u",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "Sacra — Foundation",
+    "https://sacra.com/c/foundation"
+   ]
+  ],
+  "current_check": "U"
+ },
+ {
+  "name": "Shield AI",
+  "layer": "vertical",
+  "hq": "San Diego, CA",
+  "us": true,
+  "round": "$1.5B Series G + $500M preferred · Mar 2026; $2B Series H · Nov 2026",
+  "valuation": "$12.7B",
+  "investors": "Advent, JPMorgan",
+  "desc": "Autonomy for defense drones; buying Echodyne ($5.3B)",
+  "status": "c",
+  "stage": "late",
+  "website": "shield.ai",
+  "sources": [
+   [
+    "Fortune — Shield AI revenue",
+    "https://fortune.com/2026/03/26/shield-ai-revenue-series-g-funding-12-billion-valuation/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Machina Labs",
+  "layer": "vertical",
+  "hq": "Los Angeles",
+  "us": true,
+  "round": "$124M Series C · Feb 2026",
+  "valuation": "—",
+  "investors": "Woven Capital, Lockheed Ventures",
+  "desc": "Robotic sheet-metal forming; US Air Force, Toyota",
+  "status": "c",
+  "stage": "late",
+  "website": "machinalabs.ai",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Monarch Tractor",
+  "layer": "vertical",
+  "hq": "Livermore, CA",
+  "us": true,
+  "round": "Shut down · Apr 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "Electric autonomous tractor",
+  "status": "d",
+  "stage": "dead",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Apple",
+  "layer": "bigtech",
+  "hq": "Cupertino, CA",
+  "us": true,
+  "round": "Tabletop robot slipping to 2027–28",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "No public robot foundation model",
+  "status": "b",
+  "stage": "big",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "SkyfireAI",
+  "layer": "vertical",
+  "hq": "Unverified",
+  "us": true,
+  "round": "$11M seed · Apr 2026",
+  "valuation": "—",
+  "investors": "Mucker Capital",
+  "desc": "Multi-drone autonomy for public safety and defense",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Mara",
+  "layer": "vertical",
+  "hq": "Unverified",
+  "us": true,
+  "round": "$7M pre-seed · Aug 2026",
+  "valuation": "—",
+  "investors": "Khosla, a16z speedrun",
+  "desc": "Low-cost autonomous counter-drone interceptors",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "TARS Robotics",
+  "layer": "brain",
+  "hq": "China",
+  "us": false,
+  "round": "$513M seed · 2026",
+  "valuation": "$1.9B",
+  "investors": "—",
+  "desc": "Embodied-AI robot maker; one of the largest seeds ever",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "CnTechPost — TARS $455M Pre-A",
+    "https://cntechpost.com/2026/04/16/chinese-embodied-ai-startup-tars-raises-455-million-pre-a-funding-round/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Petal Surgical",
+  "layer": "vertical",
+  "hq": "Unverified",
+  "us": true,
+  "round": "$10M Series A · Oct 2025",
+  "valuation": "—",
+  "investors": "K50 Ventures, TSVC",
+  "desc": "Robotic, AI-guided histotripsy surgery",
+  "status": "c",
+  "stage": "early",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Singapore Embodied AI Challenge",
+  "layer": "research",
+  "hq": "Singapore",
+  "us": false,
+  "round": "S$88K prize pool · launched Oct 2026; finals 20 Mar 2027",
+  "valuation": "—",
+  "investors": "NRP, A*STAR, PINE Lab@NTU, Micron; Galbot, Lightwheel, Infineon",
+  "desc": "National contest on real semiconductor-equipment maintenance: open, disassemble, inspect, clean and reassemble a Micron chamber; ranked by steps completed in time",
+  "status": "r",
+  "stage": "gov",
+  "website": "a-star.edu.sg",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "TeleAI (China Telecom AI Institute)",
+  "layer": "research",
+  "hq": "Beijing / Shanghai, China",
+  "us": false,
+  "round": "Corporate research institute · funded by China Telecom",
+  "valuation": "—",
+  "investors": "China Telecom (state-owned)",
+  "desc": "China Telecom's AI institute, led by Li Xuelong (group CTO). TeleChat LLMs and an embodied-intelligence institute; pushes 'connected embodied intelligence' (robot experience shared via cloud and network). First spin-out: Gamma Robotics (Oct 2026). For comparison only",
+  "status": "r",
+  "stage": "gov",
+  "website": "",
+  "sources": [
+   [
+    "LetsDataScience — TeleAI incubates Gamma Robotics (2026-10-22)",
+    "https://letsdatascience.com/news/china-telecoms-teleai-incubates-gamma-robotics-for-humanoid-cbc4c175"
+   ],
+   [
+    "GSMA — Connected Embodied Intelligence (Nov 2026)",
+    "https://www.gsma.com/about-us/regions/greater-china/wp-content/uploads/2026/11/EN-Connected-Embodied-Intelligence-A-Key-Path-to-Real-World-Deployment.pdf"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "XPENG Robotics (IRON)",
+  "layer": "humanoid",
+  "hq": "Guangzhou, China",
+  "us": false,
+  "round": "First external round >$900M (≈CNY 6.05B) · Aug 2026: ~$600M outside investors, ~$200M XPENG subsidiary, ~$100M management",
+  "valuation": ">$6.3B post (≈CNY 42.35B)",
+  "investors": "IDG Capital (lead), Gaorong Ventures; strategic Tencent, Alibaba",
+  "desc": "XPENG's humanoid unit. IRON (unveiled Nov 2025): 76 DoF body, 21 DoF per hand, flexible lattice \"skin\", 3 in-house Turing chips (2,250 TOPS), on-device physical-AI model; >85% of supply chain shared with XPENG cars. First jobs: greeting, guiding and demos in XPENG stores and campuses. Mass production slipped from end-2026 (Aug guidance) to Jan 2027, public launch Feb 2027 (Tech Day, 25 Nov 2026); targets >1,000 units/month and 1M units by 2030. For comparison only",
+  "status": "c",
+  "stage": "late",
+  "website": "xpeng.com",
+  "sources": [
+   [
+    "Electrek — XPENG Robotics raises $900M+ at $6.3B+ (2026-08-24)",
+    "https://electrek.co/2026/08/24/xpeng-robotics-900m-iron-humanoid-robot-valuation/"
+   ],
+   [
+    "ifanr — 小鹏机器人估值超 430 亿元，IRON 年底量产 (2026-08)",
+    "https://www.ifanr.com/1676685.md"
+   ],
+   [
+    "新华财经 — 小鹏科技日：IRON 2027 年 1 月量产、2 月发布 (2026-11-25)",
+    "https://www.cnfin.com/yw-lb/detail/20261125/4500202_1.html"
+   ],
+   [
+    "同花顺 — 小鹏机器人首轮获 60.5 亿融资，估值 423.5 亿 (2026-08-26)",
+    "https://stock.10jqka.com.cn/20260826/c679300775.shtml"
+   ]
+  ],
+  "current_check": "V"
+ },
+ {
+  "name": "Schaeffler",
+  "layer": "motion",
+  "hq": "Herzogenaurach, Germany",
+  "us": false,
+  "round": "Listed Frankfurt · Humanoid actuator and deployment deal · May 2026",
+  "valuation": "Public",
+  "investors": "—",
+  "desc": "Bearing and drivetrain maker turning into a humanoid-actuator supplier: preferred actuator supplier to Humanoid (over half of its joint-actuator demand for wheeled platforms through 2031; a seven-digit actuator volume over five years) and investor in NEURA; deploying humanoids in its own plants from Dec 2026. For comparison only",
+  "status": "p",
+  "stage": "public",
+  "website": "schaeffler.com",
+  "sources": [
+   [
+    "Robotics Tomorrow — Humanoid signs landmark deal with Schaeffler (2026-05-13)",
+    "https://www.roboticstomorrow.com/news/2026/05/13/humanoid-secures-landmark-deal-with-schaeffler-to-deploy-thousands-of-humanoid-robots/26562/"
+   ]
+  ],
+  "current_check": "S"
+ },
+ {
+  "name": "FANUC",
+  "layer": "industrial",
+  "hq": "Yamanashi, Japan",
+  "us": false,
+  "round": "Tokyo 6954 · H1 FY2026 sales JPY 474B (+16%), net income +41%; FY forecast JPY 1.01T",
+  "valuation": "Public",
+  "investors": "—",
+  "desc": "Largest industrial-robot and CNC maker; names AI data centres, semiconductors and humanoid-robot components among China demand drivers. For comparison only",
+  "status": "p",
+  "stage": "public",
+  "website": "fanuc.co.jp",
+  "sources": [
+   [
+    "AJ Bell / Alliance News — Fanuc raises outlook after first-half profit jump (2026-10-23)",
+    "https://www.ajbell.co.uk/news/articles/fanuc-raises-outlook-record-highs-following-first-half-profit-jump"
+   ]
+  ],
+  "current_check": "S"
+ },
+ {
+  "name": "peaq",
+  "layer": "crypto",
+  "hq": "Unverified",
+  "us": false,
+  "round": "$15M pre-launch round (2024, per The Block); Doosan Robotics cobot on peaqOS Pro · Sep 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "DePIN network for machines: on-chain identity, wallet and verifiable performance records so robots can transact and earn; settles on Solana",
+  "status": "u",
+  "stage": "undisc",
+  "website": "peaq.xyz",
+  "sources": [
+   [
+    "Solana Compass — Doosan Robotics and peaq partner on physical AI (2026-09-17)",
+    "https://solanacompass.com/news/doosan-robotics-and-peaq-partner-on-physical-ai-bringing-industrial-cobots"
+   ],
+   [
+    "The Block — peaq raises $15M in pre-launch funding",
+    "https://www.theblock.co/amp/post/285001/depin-layer-1-peaq-raises-15-million-in-pre-launch-funding"
+   ]
+  ],
+  "current_check": "U"
+ }
+]

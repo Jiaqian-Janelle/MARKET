@@ -1,0 +1,562 @@
+[
+ {
+  "name": "NVIDIA",
+  "layer": "compute",
+  "hq": "Santa Clara, CA",
+  "us": true,
+  "round": "Jetson Thor dev kit $3,499 (Aug 2025); T2000/T3000 ship Q1 2027",
+  "valuation": "Public",
+  "investors": "—",
+  "desc": "Default robot compute and software stack; NVentures sits on most model-layer cap tables",
+  "status": "p",
+  "stage": "public",
+  "website": "nvidia.com",
+  "sources": [
+   [
+    "AOL/Yahoo — NVIDIA auto +69%",
+    "https://www.aol.com/nvidias-auto-business-surges-69-170844364.html"
+   ],
+   [
+    "NVIDIA Q4 FY2026 results",
+    "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2026"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Westmag",
+  "layer": "motion",
+  "hq": "South San Francisco",
+  "us": true,
+  "round": "$11M seed",
+  "valuation": "—",
+  "investors": "a16z",
+  "desc": "Onshoring actuator manufacturing in the US",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Midcentury",
+  "layer": "data",
+  "hq": "New York",
+  "us": true,
+  "round": "$15M seed · Sep 2026",
+  "valuation": "—",
+  "investors": "Undisclosed",
+  "desc": "Claims 2M+ hours of egocentric data plus cloud simulation",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "Ventureburn — Midcentury $15M seed",
+    "https://ventureburn.com/midcentury-raises-15m-seed-physical-ai/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Foxglove",
+  "layer": "devtools",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "$40M Series B · Nov 2025",
+  "valuation": "—",
+  "investors": "Bessemer",
+  "desc": "De facto standard for robot logging and visualization",
+  "status": "c",
+  "stage": "early",
+  "website": "foxglove.dev",
+  "sources": [
+   [
+    "The Robot Report — Foxglove $40M",
+    "https://www.therobotreport.com/foxglove-raises-40m-scale-data-platform-roboticists/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Decart",
+  "layer": "sim",
+  "hq": "San Francisco / Tel Aviv",
+  "us": true,
+  "round": "$300M · May 2026",
+  "valuation": "~$4B",
+  "investors": "Radical, NVIDIA, Adobe, Toyota Ventures",
+  "desc": "Real-time world models; generates robot training video and warehouse scenes",
+  "status": "c",
+  "stage": "late",
+  "website": "decart.ai",
+  "sources": [
+   [
+    "Contrary Research — Decart",
+    "https://research.contrary.com/company/decart"
+   ],
+   [
+    "TNW — Decart $300M",
+    "https://thenextweb.com/news/decart-300-million-radical-ventures-world-models"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Physicl",
+  "layer": "sim",
+  "hq": "Unverified",
+  "us": true,
+  "round": "$10M seed · Nov 2026",
+  "valuation": "—",
+  "investors": "Inovia",
+  "desc": "Synthetic 3D environment and asset generation",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "RuntimeWire — Physicl $10M",
+    "https://runtimewire.com/article/physicl-raises-10m-ecommerce-3d-robot-training-data"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Foretellix",
+  "layer": "eval",
+  "hq": "Tel Aviv (Israel)",
+  "us": false,
+  "round": "$85M Series C · 2023",
+  "valuation": "—",
+  "investors": "83North, Temasek, NVIDIA",
+  "desc": "Scenario-based verification platform, still mostly automotive",
+  "status": "c",
+  "stage": "late",
+  "website": "foretellix.com",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Walden Robotics",
+  "layer": "brain",
+  "hq": "United States (TRI spinout)",
+  "us": true,
+  "round": "$300M seed · Jul 2026",
+  "valuation": "$1.1B",
+  "investors": "Toyota, Deviation Capital, NVIDIA, Samsung, Boeing, Prologis, CoreWeave",
+  "desc": "Founded by Russ Tedrake; large behavior models, in production at a Toyota plant",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "TNW — Walden Robotics $300M",
+    "https://thenextweb.com/news/walden-robotics-300-million-toyota-humanoid"
+   ],
+   [
+    "Dealroom — Walden record seed",
+    "https://dealroom.co/news/139076-walden-robotics-launches-from-stealth-with-record-300m-seed-at-1-1b-valu/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Sereact",
+  "layer": "brain",
+  "hq": "Germany",
+  "us": false,
+  "round": "$110M · Apr 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "Cortex 2.0 robot brain; entering the US",
+  "status": "c",
+  "stage": "early",
+  "website": "sereact.ai",
+  "sources": [
+   [
+    "TNW — Sereact $110M Series B",
+    "https://thenextweb.com/news/sereact-raises-110-million-series-b"
+   ],
+   [
+    "SiliconANGLE — Sereact $110M",
+    "https://siliconangle.com/2026/04/27/sereact-raises-110m-scale-ai-robotic-brain-expand-us/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Intrinsic",
+  "layer": "mw",
+  "hq": "Mountain View, CA",
+  "us": true,
+  "round": "Moved from Alphabet Other Bets into Google · Feb 2026",
+  "valuation": "—",
+  "investors": "Google",
+  "desc": "Industrial robot software; steward of ROS 2",
+  "status": "b",
+  "stage": "big",
+  "website": "intrinsic.ai",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Apptronik",
+  "layer": "humanoid",
+  "hq": "Austin, TX",
+  "us": true,
+  "round": "$520M Series A extension · Feb 2026",
+  "valuation": "&gt;$5.5B",
+  "investors": "Google, Mercedes-Benz, B Capital, XMAQUINA",
+  "desc": "Apollo; Google DeepMind research partner",
+  "status": "c",
+  "stage": "early",
+  "website": "apptronik.com",
+  "sources": [
+   [
+    "Apptronik",
+    "https://apptronik.com"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Weave Robotics",
+  "layer": "humanoid",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "YC S24 seed",
+  "valuation": "—",
+  "investors": "YC",
+  "desc": "Isaac 1 home robot at $7,999; deliveries from fall 2026",
+  "status": "u",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "U"
+ },
+ {
+  "name": "Saronic",
+  "layer": "vertical",
+  "hq": "Austin, TX",
+  "us": true,
+  "round": "$1.75B Series D · Mar 2026",
+  "valuation": "$9.25B",
+  "investors": "Kleiner Perkins",
+  "desc": "Autonomous surface vessels",
+  "status": "c",
+  "stage": "late",
+  "website": "saronic.com",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Mytra",
+  "layer": "vertical",
+  "hq": "Bay Area",
+  "us": true,
+  "round": "$120M Series C · Jan 2026",
+  "valuation": "—",
+  "investors": "Avenir",
+  "desc": "3D warehouse storage system",
+  "status": "c",
+  "stage": "late",
+  "website": "mytra.ai",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Google DeepMind",
+  "layer": "bigtech",
+  "hq": "London / Mountain View",
+  "us": true,
+  "round": "Gemini Robotics 2 · 30 Jul 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "Whole-body VLA (on Apollo), ER 2 planner, On-Device 2; Genie 3; MuJoCo",
+  "status": "b",
+  "stage": "big",
+  "website": "deepmind.google",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Config",
+  "layer": "data",
+  "hq": "San Jose / Seoul",
+  "us": true,
+  "round": "$27M seed · May 2026",
+  "valuation": ">$200M",
+  "investors": "Samsung Ventures, Z Venture, Kakao Ventures",
+  "desc": "Data layer for robot foundation models (10k+ hours of physical data)",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "Sacra — Config",
+    "https://sacra.com/c/config"
+   ],
+   [
+    "TechCrunch — Config, 'TSMC of robot data'",
+    "https://techcrunch.com/2026/05/11/koreas-biggest-manufacturers-back-config-the-tsmc-of-robot-data/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Noosphere Labs",
+  "layer": "brain",
+  "hq": "Seattle area",
+  "us": true,
+  "round": "$10.25M seed · Aug 2026",
+  "valuation": "—",
+  "investors": "Trilogy Equity Partners, Madrona",
+  "desc": "Stealth physical-intelligence lab (ex-Meta AI director)",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "GeekWire — Noosphere Labs $10.25M",
+    "https://www.geekwire.com/2026/ex-meta-ai-research-director-raises-10-25m-from-trilogy-and-madrona-for-stealth-physical-ai-startup/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Aformic",
+  "layer": "vertical",
+  "hq": "Unverified",
+  "us": true,
+  "round": "$6.95M seed · Nov 2026",
+  "valuation": "—",
+  "investors": "Veteran Ventures Capital",
+  "desc": "Autonomous forklifts and AMRs for heavy loads",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "All3",
+  "layer": "vertical",
+  "hq": "London (UK)",
+  "us": false,
+  "round": "$25M seed · 2026",
+  "valuation": "—",
+  "investors": "RTP Global",
+  "desc": "Robotic construction",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Humanoid",
+  "layer": "humanoid",
+  "hq": "London (UK)",
+  "us": false,
+  "round": "$152M Series A · Jul 2026",
+  "valuation": "$1.35B",
+  "investors": "—",
+  "desc": "Wheeled industrial humanoids, built by Bosch",
+  "status": "c",
+  "stage": "early",
+  "website": "",
+  "sources": [
+   [
+    "TNW — Humanoid $152M",
+    "https://thenextweb.com/news/humanoid-152m-series-a-robotics-unicorn-bosch"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Hub Labs",
+  "layer": "data",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "YC Spring 2026 · seed (undisclosed)",
+  "valuation": "—",
+  "investors": "Y Combinator",
+  "desc": "On-demand egocentric data from camera-wearing skilled tradespeople worldwide; open HubEgo-100K dataset (10,124 h, CC BY 4.0, Nov 2026)",
+  "status": "c",
+  "stage": "seed",
+  "website": "ycombinator.com/companies/hub",
+  "sources": [
+   [
+    "Y Combinator — Hub",
+    "https://ycombinator.com/companies/hub"
+   ],
+   [
+    "YC Launch — Hub",
+    "https://www.ycombinator.com/launches/Qoe-hub-real-world-training-data-for-frontier-ai-labs-and-robotics"
+   ],
+   [
+    "ExplainX — HubEgo-100K",
+    "https://explainx.ai/blog/hubego-100k-skilled-labor-video-open-robot-training-2026"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "AgileX Robotics",
+  "layer": "industrial",
+  "hq": "Dongguan, China",
+  "us": false,
+  "round": "Series A (~CNY 100M) · Jul 2021; no later round found",
+  "valuation": "~$55M (Series A, Dealroom)",
+  "investors": "Sequoia China, 5Y Capital, Vertex Ventures China, HKX (Hong Kong X Tech Fund); angel Legend Star",
+  "desc": "AgileX (松灵机器人), founded 2016 by Wei Jidong (ex-DJI) at XbotPark, Songshan Lake, incubated by HKUST's Li Zexiang. Research-grade robot hardware: SCOUT / RANGER / BUNKER / HUNTER chassis, PiPER 6-DoF low-cost arm, NERO arm, Cobot Magic (Mobile-ALOHA-style bimanual platform), PIKA data-collection kit. Common in embodied-AI labs and dataset work. For comparison only",
+  "status": "c",
+  "stage": "early",
+  "website": "global.agilex.ai",
+  "sources": [
+   [
+    "AgileX Robotics — official site",
+    "https://global.agilex.ai/"
+   ],
+   [
+    "36Kr — 松灵机器人完成亿元级A轮融资 (2021-07)",
+    "https://www.36kr.com/p/1337343095412743"
+   ],
+   [
+    "Dealroom — AgileX Robotics",
+    "https://dealroom.co/companies/agilex-robotics/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "MP Materials",
+  "layer": "materials",
+  "hq": "Las Vegas, NV",
+  "us": true,
+  "round": "NYSE: MP · Q3 2026 revenue $148M (+176%); GM magnet deliveries start Q4 2026",
+  "valuation": "Public",
+  "investors": "US Department of Defense (2025 partnership)",
+  "desc": "The only scaled US rare-earth miner (Mountain Pass) and NdFeB magnet maker (Independence plant, Fort Worth). GM magnet qualification complete; long-term Apple supply agreement in development; a larger \"10X\" magnet plant planned. NdPr oxide output +41% year on year (Q3 2026)",
+  "status": "p",
+  "stage": "public",
+  "website": "mpmaterials.com",
+  "sources": [
+   [
+    "24/7 Wall St. — MP Materials Q3 2026 results (2026-11-05)",
+    "https://247wallst.com/cards/mp-materials-q3-2026-earnings-mp-01m6pw5rybxy1nbkfz55feqnyy"
+   ],
+   [
+    "MP Materials — Q2 2026 results",
+    "https://investors.mpmaterials.com/investor-news/news-details/2026/MP-Materials-Reports-Second-Quarter-2026-Results/default.aspx"
+   ]
+  ],
+  "current_check": "S"
+ },
+ {
+  "name": "Hesai Group",
+  "layer": "sensing",
+  "hq": "Shanghai, China",
+  "us": false,
+  "round": "NASDAQ: HSAI · Q3 2026 revenue CNY 1.07B (+34%)",
+  "valuation": "Public",
+  "investors": "—",
+  "desc": "Largest lidar maker by volume. Robotics-related businesses (robot lidar, 3D spatial data, robot joint modules) were over half of Q3 2026 revenue; 729,673 lidars and 23,405 robot actuation modules shipped in the quarter. For comparison only",
+  "status": "p",
+  "stage": "public",
+  "website": "hesaitech.com",
+  "sources": [
+   [
+    "KrASIA — Robotics over half of Hesai's Q3 2026 revenue (2026-11-17)",
+    "https://kr-asia.com/robotics-related-businesses-account-for-over-half-of-hesais-q3-2026-revenue"
+   ]
+  ],
+  "current_check": "S"
+ },
+ {
+  "name": "ABB Robotics",
+  "layer": "industrial",
+  "hq": "Zurich, Switzerland",
+  "us": false,
+  "round": "SoftBank Group acquiring for $5.4B (announced Oct 2025)",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "One of the two largest industrial-robot makers; becoming SoftBank's physical-AI hardware base. For comparison only",
+  "status": "x",
+  "stage": "acq",
+  "website": "abb.com/robotics",
+  "sources": [
+   [
+    "TechCrunch — SoftBank buys ABB's robotics unit (2025-10-08)",
+    "https://techcrunch.com/2025/10/08/softbank-bulks-up-its-robotics-portfolio-with-abb-groups-robotics-unit"
+   ]
+  ],
+  "current_check": "S"
+ },
+ {
+  "name": "XMAQUINA",
+  "layer": "crypto",
+  "hq": "Spain",
+  "us": false,
+  "round": ">$10M via on-chain Genesis Auction (from Jan 2025)",
+  "valuation": "—",
+  "investors": "Borderless Capital, Moonrock Capital, MH Ventures, CoinIX; ~2,000 contributors",
+  "desc": "DAO that takes minority stakes in robotics companies (holds Apptronik; approved an allocation in NEURA); token DEUS; launched an on-chain market for pre-IPO humanoid equity",
+  "status": "c",
+  "stage": "seed",
+  "website": "xmaquina.io",
+  "sources": [
+   [
+    "The AI Insider — Spain-based DAO XMAQUINA raises $10M (2026-01-15)",
+    "https://theaiinsider.tech/2026/01/15/spain-based-dao-xmaquina-raises-10m-for-early-stage-robotics-investments/"
+   ]
+  ],
+  "current_check": "S"
+ }
+]

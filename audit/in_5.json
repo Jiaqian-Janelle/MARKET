@@ -1,0 +1,534 @@
+[
+ {
+  "name": "Hailo",
+  "layer": "compute",
+  "hq": "Israel",
+  "us": false,
+  "round": "Microchip acquisition · Jul 2026",
+  "valuation": "Peak $1.2B",
+  "investors": "—",
+  "desc": "Edge AI chips; a sign of edge-chip startup consolidation",
+  "status": "x",
+  "stage": "acq",
+  "website": "hailo.ai",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "XDOF",
+  "layer": "data",
+  "hq": "Bay Area",
+  "us": true,
+  "round": "$70M · Jun 2026 (out of stealth)",
+  "valuation": "—",
+  "investors": "Thrive, a16z, Lux, Spark, WndrCo",
+  "desc": "Teleoperation data pipelines and rigs; ~20 customers including frontier labs",
+  "status": "c",
+  "stage": "early",
+  "website": "xdof.ai",
+  "sources": [
+   [
+    "Sacra — XDOF",
+    "https://sacra.com/c/xdof/"
+   ],
+   [
+    "TechCrunch — XDOF",
+    "https://techcrunch.com/2026/06/17/collecting-robot-training-data-is-dirty-unglamorous-work-some-ai-labs-are-already-paying-xdof-to-do-it/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Encord",
+  "layer": "data",
+  "hq": "London / San Francisco",
+  "us": false,
+  "round": "$60M Series C · Feb 2026",
+  "valuation": "—",
+  "investors": "Wellington Management",
+  "desc": "Data curation and annotation platform for physical AI",
+  "status": "c",
+  "stage": "late",
+  "website": "encord.com",
+  "sources": [
+   [
+    "Sacra — Encord",
+    "https://sacra.com/c/encord"
+   ],
+   [
+    "Encord — Series C",
+    "https://encord.com/blog/encord-announces-60-million-series-c"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Weights & Biases",
+  "layer": "devtools",
+  "hq": "San Francisco",
+  "us": true,
+  "round": "Acquired by CoreWeave (~$1.7B) · 2025",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "Experiment tracking, now bundled with a GPU cloud",
+  "status": "x",
+  "stage": "acq",
+  "website": "wandb.ai",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Antioch",
+  "layer": "sim",
+  "hq": "New York",
+  "us": true,
+  "round": "$8.5M seed · Apr 2026; $32M Series A · Sep 2026",
+  "valuation": "—",
+  "investors": "Greylock",
+  "desc": "Digital twins calibrated to a customer's own hardware for testing; ~$45M raised",
+  "status": "c",
+  "stage": "early",
+  "website": "",
+  "sources": [
+   [
+    "TNW — Antioch $32M",
+    "https://thenextweb.com/news/antioch-32m-series-a-greylock-physical-ai-simulation"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "SafeWorld",
+  "layer": "eval",
+  "hq": "Unverified (CMU roots)",
+  "us": true,
+  "round": "$12.2M seed · Oct 2026",
+  "valuation": "—",
+  "investors": "Shine, a16z speedrun",
+  "desc": "Safety scenario simulation with continuous regression testing",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Generalist AI",
+  "layer": "brain",
+  "hq": "San Mateo, CA",
+  "us": true,
+  "round": "$400M · Jun 2026",
+  "valuation": "~$2B",
+  "investors": "Radical, 8VC, USV, NVentures, Bezos",
+  "desc": "GEN-1, trained mostly on human wearable-captured data",
+  "status": "c",
+  "stage": "early",
+  "website": "generalistai.com",
+  "sources": [
+   [
+    "Sacra — Generalist",
+    "https://sacra.com/c/generalist/"
+   ],
+   [
+    "The Robot Report — GEN-1",
+    "https://www.therobotreport.com/generalist-introduces-gen-1-general-purpose-model-for-physical-ai/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Mbodi AI",
+  "layer": "brain",
+  "hq": "New York",
+  "us": true,
+  "round": "Small seed",
+  "valuation": "—",
+  "investors": "YC",
+  "desc": "Teaches industrial arms by language and demonstration",
+  "status": "u",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "Automate — Mbodi wins 2026 Startup Challenge",
+    "https://www.automate.org/ai/industry-insights/meet-mbodi-automates-2026-startup-challenge-winner"
+   ],
+   [
+    "The Robot Report — Mbodi AI",
+    "https://www.therobotreport.com/mbodi-ai-launches-y-combinator-developing-embodied-ai-industrial-robots/"
+   ]
+  ],
+  "current_check": "U"
+ },
+ {
+  "name": "InOrbit",
+  "layer": "mw",
+  "hq": "Silicon Valley",
+  "us": true,
+  "round": "Series A · Sep 2025 (undisclosed)",
+  "valuation": "—",
+  "investors": "L'ATTITUDE, Globant Ventures",
+  "desc": "Orchestration across robots from different vendors",
+  "status": "c",
+  "stage": "early",
+  "website": "inorbit.ai",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Figure AI",
+  "layer": "humanoid",
+  "hq": "San Jose, CA",
+  "us": true,
+  "round": "$1B+ Series C · Sep 2025; $100M employee tender · Jun 2026",
+  "valuation": "$39B",
+  "investors": "Parkway, Brookfield, NVIDIA, Intel",
+  "desc": "Figure 03 and the Helix model; BotQ builds one robot per hour; BMW",
+  "status": "c",
+  "stage": "late",
+  "website": "figure.ai",
+  "sources": [
+   [
+    "Sacra — Figure AI",
+    "https://sacra.com/c/figure-ai/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Persona AI",
+  "layer": "humanoid",
+  "hq": "Houston, TX",
+  "us": true,
+  "round": "$27M pre-seed · May 2025; Form D $65.4M of $142M · Sep 2026",
+  "valuation": "—",
+  "investors": "Daiwa House",
+  "desc": "Shipyard welding humanoid; HD Hyundai",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Mentee Robotics",
+  "layer": "humanoid",
+  "hq": "Israel",
+  "us": false,
+  "round": "Acquired by Mobileye for $900M · Jan 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "MenteeBot",
+  "status": "x",
+  "stage": "acq",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Icon",
+  "layer": "vertical",
+  "hq": "Austin, TX",
+  "us": true,
+  "round": "$200M Series D · Oct 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "3D-printed construction",
+  "status": "c",
+  "stage": "late",
+  "website": "iconbuild.com",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Serve Robotics",
+  "layer": "vertical",
+  "hq": "Redwood City, CA",
+  "us": true,
+  "round": "Nasdaq: SERV; bought Diligent · Jan 2026",
+  "valuation": "Public",
+  "investors": "—",
+  "desc": "~2,000 sidewalk delivery robots; Moxi hospital robots",
+  "status": "p",
+  "stage": "public",
+  "website": "serverobotics.com",
+  "sources": [
+   [
+    "24/7 Wall St — SERV Q3 2026",
+    "https://247wallst.com/cards/serve-robotics-q3-2026-earnings-serv-01m6ps7fbax28mwmzw6m4hq3tv"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Microsoft",
+  "layer": "bigtech",
+  "hq": "Redmond, WA",
+  "us": true,
+  "round": "Rho-alpha VLA · Jan 2026",
+  "valuation": "—",
+  "investors": "—",
+  "desc": "First robotics VLA, derived from Phi, with tactile input",
+  "status": "b",
+  "stage": "big",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Inner Logic",
+  "layer": "eval",
+  "hq": "Baltimore, MD",
+  "us": true,
+  "round": "$11.5M seed · Jul 2026",
+  "valuation": "—",
+  "investors": "General Catalyst, Bison Ventures",
+  "desc": "Virtual-patient simulation for surgical and autonomous devices",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Crewline AI",
+  "layer": "vertical",
+  "hq": "Unverified",
+  "us": true,
+  "round": "$7.1M seed · Apr 2026",
+  "valuation": "—",
+  "investors": "Initialized, Nebular",
+  "desc": "Retrofit autonomy for construction rollers",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Tangent Robotics",
+  "layer": "hands",
+  "hq": "New York",
+  "us": true,
+  "round": "$4.5M pre-seed · Sep 2026",
+  "valuation": "—",
+  "investors": "Fly Ventures",
+  "desc": "Tactile sensing, hands and fine-motor policies (Columbia spinout)",
+  "status": "c",
+  "stage": "seed",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Gritt",
+  "layer": "vertical",
+  "hq": "Unverified",
+  "us": true,
+  "round": "$26M Series A · Jul 2026",
+  "valuation": "—",
+  "investors": "Obvious Ventures, USV",
+  "desc": "Robot arms on skid steers to build solar farms",
+  "status": "c",
+  "stage": "early",
+  "website": "",
+  "sources": [
+   [
+    "US Physical AI Atlas",
+    "https://claude.ai/artifact/7obwuvPkSsKGTiYfEg5Fka"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Inria (Pinocchio · HUCEBOT)",
+  "layer": "research",
+  "hq": "Paris area, France",
+  "us": false,
+  "round": "Public research institute · state-funded",
+  "valuation": "—",
+  "investors": "French government; EU Horizon (euROBIN)",
+  "desc": "Pinocchio rigid-body dynamics with analytic derivatives (Willow team, with LAAS-CNRS), base of Crocoddyl and Simple simulator; HUCEBOT humanoid-control team; spin-off Bleu Robotics (2025)",
+  "status": "r",
+  "stage": "gov",
+  "website": "inria.fr",
+  "sources": [
+   [
+    "Pinocchio — GitHub",
+    "https://github.com/stack-of-tasks/pinocchio"
+   ],
+   [
+    "Inria HUCEBOT activity report 2025",
+    "https://www.loria.fr/wp-content/uploads/HUCEBOT-RA-2025.pdf"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "Knowin",
+  "layer": "humanoid",
+  "hq": "Shenzhen, China",
+  "us": false,
+  "round": "Angel+ (several hundred million CNY cumulative over 3 rounds) · Mar 2026; $69M round · Aug 2026 (Dealroom, unverified)",
+  "valuation": ">CNY 2B (~$280M) post-money · Mar 2026",
+  "investors": "CDH Capital (lead, Angel+), L2F Photon Entrepreneurs Fund, Source Code Capital; Matrix Partners China, Redpoint China Ventures, Walden International, SenseTime Guoxiang Capital (seed, per Dealroom)",
+  "desc": "KNOWIN AI (诺因智能). Household humanoid founded Jul 2025 by Li Yinchuan, ex-chief researcher at Huawei Noah's Ark Lab. Knowin-X1: wheeled, tri-fold body, two 7-joint arms, shown at WAIC Jul 2026 as a prototype. KnowinGLOW single model; 'AIGA' (AI-generated action) beyond VLA. For comparison only",
+  "status": "c",
+  "stage": "seed",
+  "website": "knowinai.com",
+  "sources": [
+   [
+    "TMTPost — KNOWIN Angel+ round (2026-03-06)",
+    "https://en.tmtpost.com/post/7902883"
+   ],
+   [
+    "humanoid.guide — Knowin-X1",
+    "https://humanoid.guide/product/knowin-x1/"
+   ],
+   [
+    "Dealroom — Knowin",
+    "https://dealroom.co/companies/knowin/"
+   ]
+  ],
+  "current_check": "A"
+ },
+ {
+  "name": "LawZero (Yoshua Bengio)",
+  "layer": "research",
+  "hq": "Montréal, Canada",
+  "us": false,
+  "round": "Up to CAD 300M from Canada and Germany · Sep 2026 (Berlin office planned)",
+  "valuation": "—",
+  "investors": "Governments of Canada and Germany; Gates Foundation, Coefficient Giving, Schmidt Sciences, Future of Life Institute, NVIDIA, Jaan Tallinn",
+  "desc": "Non-profit AI-safety lab founded Jun 2025 by Yoshua Bengio (Turing Award; Mila founder), incubated at Mila. Builds Scientist AI: a non-agentic model that reasons transparently and gives evidence-based outputs, intended as a guardrail on autonomous frontier agents. Board chair Maria Eitel. For comparison only",
+  "status": "r",
+  "stage": "gov",
+  "website": "lawzero.org",
+  "sources": [
+   [
+    "PR Newswire via Kyodo — LawZero receives up to $300M from Canada and Germany (2026-09-16)",
+    "https://kyodonewsprwire.jp/release/202609176095"
+   ],
+   [
+    "Yoshua Bengio — personal site",
+    "https://yoshuabengio.org/en"
+   ]
+  ],
+  "current_check": "C"
+ },
+ {
+  "name": "Leaderdrive (绿的谐波)",
+  "layer": "motion",
+  "hq": "Suzhou, China",
+  "us": false,
+  "round": "STAR Market 688017 · 2025 revenue CNY 571M (+47%), net profit CNY 124M",
+  "valuation": "Public",
+  "investors": "—",
+  "desc": "Largest Chinese harmonic-reducer maker, 30–40% of China's market (J.P. Morgan); customers include AgiBot and UBTech. For comparison only",
+  "status": "p",
+  "stage": "public",
+  "website": "leaderdrive.com",
+  "sources": [
+   [
+    "Humanoid Guide — Leaderdrive reducers surge as humanoid demand lifts shares",
+    "https://humanoid.guide/leaderdrive-harmonic-reducers-surge-as-humanoid-demand-lifts-shares/"
+   ]
+  ],
+  "current_check": "S"
+ },
+ {
+  "name": "Jabil",
+  "layer": "mfg",
+  "hq": "St. Petersburg, FL",
+  "us": true,
+  "round": "NYSE: JBL · Apptronik manufacturing partnership · Feb 2025",
+  "valuation": "Public",
+  "investors": "—",
+  "desc": "Contract manufacturer building Apptronik's Apollo humanoids and piloting them in its own factories",
+  "status": "p",
+  "stage": "public",
+  "website": "jabil.com",
+  "sources": [
+   [
+    "Business Wire — Apptronik and Jabil collaborate to scale Apollo production (2025-02-25)",
+    "https://www.businesswire.com/news/home/20250225753929/en/Apptronik-and-Jabil-Collaborate-to-Scale-Production-of-Apollo-Humanoid-Robots-and-Deploy-in-Manufacturing-Operations"
+   ]
+  ],
+  "current_check": "B"
+ },
+ {
+  "name": "NEURA Robotics",
+  "layer": "humanoid",
+  "hq": "Metzingen, Germany",
+  "us": false,
+  "round": "Series C up to $1.4B · Jun 2026 (Tether lead)",
+  "valuation": "~$7B (Bloomberg)",
+  "investors": "Tether (lead), Qualcomm, Amazon, NVIDIA, Bosch, Schaeffler, European Investment Bank, imec.xpand, Lingotto Horizon, InterAlpen Partners, XMAQUINA",
+  "desc": "German cognitive-robot and humanoid maker; Neuraverse platform and NEURA Gyms real-world training sites; order backlog above $1B (company). For comparison only",
+  "status": "c",
+  "stage": "late",
+  "website": "neura-robotics.com",
+  "sources": [
+   [
+    "The Next Web — NEURA raises up to $1.4B, Tether leads (2026-06-10)",
+    "https://thenextweb.com/news/neura-robotics-1-4b-series-c-physical-ai"
+   ]
+  ],
+  "current_check": "S"
+ }
+]

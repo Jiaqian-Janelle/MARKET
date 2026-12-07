@@ -1,0 +1,282 @@
+[
+ {
+  "name": "Qualcomm",
+  "verify": "V",
+  "fixes": {"round": "Agreed to buy Arduino (Oct 2025) and PickNik (Sep 2026, pending close)"},
+  "sources": [
+   ["Qualcomm — Qualcomm to acquire PickNik (2026-09-23)", "https://www.qualcomm.com/news/releases/2026/09/qualcomm-to-acquire-picknik-to-advance-the-future-of-open-roboti"],
+   ["Qualcomm — Qualcomm to acquire Arduino (2025-10-07)", "https://www.qualcomm.com/news/releases/2025/10/qualcomm-to-acquire-arduino-accelerating-developers--access-to-i"],
+   ["TelecomLead — Qualcomm Q1 FY2026 results, Dragonwing IQ10 robotics", "https://telecomlead.com/telecom-chips/qualcomm-q1-fy2026-results-revenue-rises-5-as-automotive-and-iot-growth-offsets-smartphone-pressure-124412"]
+  ],
+  "notes": "Qualcomm press releases confirm agreements to acquire Arduino (Oct 7, 2025) and PickNik (Sep 23, 2026); the PickNik deal was still subject to closing conditions in all opened sources, and Arduino closing was not confirmed on the pages opened. Dragonwing robotics push confirmed; 'main alternative to NVIDIA' is editorial."
+ },
+ {
+  "name": "Psyonic",
+  "verify": "V",
+  "fixes": {"desc": "Ability Hand prosthetic and robotic hand (touch feedback); ABB pairs it with GoFa cobots to use prosthetic-use data for robot dexterity"},
+  "sources": [
+   ["ABB — ABB Robotics and PSYONIC use human-generated data to advance robotic dexterity (2026-06-16)", "https://new.abb.com/news/it/detail/136690/prsrl-abb-robotics-and-psyonic-use-human-generated-data-to-advance-robotic-dexterity"],
+   ["The Robot Report — PSYONIC, ABB Robotics partner on human touch data (2026-06-16)", "https://www.therobotreport.com/psyonic-abb-robotics-partner-apply-human-touch-data-robot-dexterity/"]
+  ],
+  "notes": "ABB press release and The Robot Report confirm the ABB collaboration (Jun 16, 2026) and San Diego HQ. No funding information found in opened sources; valuation and investors remain undisclosed."
+ },
+ {
+  "name": "Human Archive",
+  "verify": "S",
+  "fixes": {"desc": "Pays gig workers, mainly in India, to wear camera caps and sensors capturing first-person video, motion, touch and force data; sells it to robotics and AI labs"},
+  "sources": [
+   ["TechCrunch — Human Archive taps India's services startups to collect physical AI data (2026-05-26)", "https://techcrunch.com/2026/05/26/human-archive-taps-into-indias-services-startups-to-collect-data-for-physical-ai/"]
+  ],
+  "notes": "TechCrunch confirms $8.2M (May 26, 2026) from Wing VC, NVP Capital, Y Combinator plus angels, and a Silicon Valley base; round type and lead not stated. No second source opened."
+ },
+ {
+  "name": "Rerun",
+  "verify": "V",
+  "fixes": {"investors": "Point Nine (lead), Sunflower Capital, Costanoa, Seedcamp"},
+  "sources": [
+   ["GlobeNewswire — Rerun raises $17M (2025-03-20)", "https://www.globenewswire.com/news-release/2025/03/20/3046617/0/en/Rerun-Raises-17M-to-Build-the-Data-Infrastructure-Powering-the-Physical-AI-Revolution.html"],
+   ["TechCrunch — Rerun revs up with $17M seed (2025-03-20)", "https://techcrunch.com/2025/03/20/reruns-open-source-ai-platform-for-robots-drones-and-cars-revs-up-with-17m-seed/"]
+  ],
+  "notes": "Press release and TechCrunch confirm $17M seed led by Point Nine (Mar 20, 2025), Stockholm HQ; release lists LeRobot among projects using Rerun. Web search budget ran out before a check for any 2026 round could be completed; none seen in earlier results."
+ },
+ {
+  "name": "Odyssey",
+  "verify": "V",
+  "fixes": {},
+  "sources": [
+   ["TechCrunch — Odyssey nabs $1.45B valuation (2026-06-17)", "https://techcrunch.com/2026/06/17/world-model-maker-odyssey-nabs-1-45b-valuation-backed-by-amazon-and-other-big-names/"],
+   ["TNW — Odyssey $310M from Amazon, AMD, NVIDIA backers", "https://thenextweb.com/news/odyssey-ai-310-million-amazon-amd-nvidia"]
+  ],
+  "notes": "TechCrunch and TNW confirm $310M Series B led by Natural Capital at $1.45B, $337M total, Amazon/AMD/GV/EQT/In-Q-Tel and angels, and the Trainium tie-in. Seed (GV lead), Feb 2026 strategic round, Air Street, DCVC and Samsung Next were not confirmed on opened pages; TNW says staff are in Palo Alto, London and Zurich with no formal HQ."
+ },
+ {
+  "name": "Parallax Worlds",
+  "verify": "S",
+  "fixes": {"investors": "Pear VC (lead), GS Futures, Kakao Ventures, Lightscape Partners; earlier Conviction (Embed), Unusual Ventures, Spacecadet"},
+  "sources": [
+   ["Automate (A3) — Parallax Worlds raises $4.9M to stress-test robots (2025-11-20)", "https://www.automate.org/news/parallax-worlds-raises-4-9m-to-stress-test-robots-before-they-hit-the-factory-floor"]
+  ],
+  "notes": "Confirms $4M seed led by Pear VC (Nov 20, 2025; $4.9M total with pre-seed), San Francisco HQ and video-to-digital-twin description. Single source, likely a reprinted company release."
+ },
+ {
+  "name": "Physical Intelligence",
+  "verify": "V",
+  "fixes": {},
+  "sources": [
+   ["AI Weekly (citing Bloomberg) — PI lines up $1B at $20B (2026-10-27)", "https://aiweekly.co/alerts/physical-intelligence-lines-up-1b-round-at-20b-nearly-doubling-may-valuation"],
+   ["The Robotics Media — PI closes ~$1B at $11B+, Founders Fund lead (2026-06-01)", "https://theroboticsmedia.com/article/physical-intelligence-1-billion-series-11-billion-valuation-founders-fund"],
+   ["Revenue Memo — Physical Intelligence funding, every round (2026-10-14)", "https://www.revenuememo.com/p/physical-intelligence-funding"]
+  ],
+  "notes": "May 2026 round (~$1B–1.05B, Founders Fund lead, Lightspeed new, Thrive and Lux) confirmed; valuation reported as 'north of $11B' / ~$11B–11.2B in filings / ~$11.5B (AI Weekly). $1B+ at ~$20B led by Avenir and Lux reported as talks on Oct 27, 2026; no close found."
+ },
+ {
+  "name": "Dyna Robotics",
+  "verify": "V",
+  "fixes": {
+   "round": "$120M Series A · Sep 2025; $300M at $3B in talks (DCVC expected lead) · Dec 2026",
+   "valuation": ">$600M → $3B (talks)",
+   "investors": "RoboStrategy, CRV, First Round (leads A), Salesforce Ventures, NVentures, Amazon IIF, Samsung Next, LG Tech Ventures; DCVC (talks)",
+   "status": "t"
+  },
+  "sources": [
+   ["The Robot Report — Dyna Robotics closes $120M round (2025-09-16)", "https://www.therobotreport.com/dyna-robotics-closes-120m-funding-round-to-scale-robotics-foundation-model/"],
+   ["Sacra — Dyna Robotics", "https://sacra.com/c/dyna-robotics"],
+   ["Dealroom (citing Business Insider) — Dyna in talks to raise $300M at $3B (2026-12-04)", "https://dealroom.co/news/178943-dyna-robotics-in-talks-to-raise-300m-at-3b-valuation/"]
+  ],
+  "notes": "Series A $120M (Sep 2025), Palo Alto HQ and >$600M post-money confirmed (Sacra). New: Business Insider via Dealroom reports talks for $300M at $3B with DCVC expected to lead (Dec 4, 2026), not closed."
+ },
+ {
+  "name": "RLWRLD",
+  "verify": "S",
+  "fixes": {
+   "round": "$26M seed 2 · Feb 2026 (~$41M total seed)",
+   "investors": "Headline Asia, Z Venture Capital, CJ Logistics, Kakao Investment, Lotte Ventures, Hanwha AM, Hashed (Seed 1 lead)"
+  },
+  "sources": [
+   ["The AI Insider — RLWRLD raises $26M Seed 2 (2026-02-26)", "https://theaiinsider.tech/2026/02/26/rlwrld-raises-26m-seed-2-bringing-total-funding-to-41m-to-scale-industrial-robotics-ai/"],
+   ["Korea Times — RLWRLD and CJ Logistics expand partnership (2026-09-21)", "https://koreatimes.co.kr/business/companies/20260921/rlwrld-cj-logistics-expand-partnership-to-build-smarter-warehouse-robots"],
+   ["Robotics & Automation News — RLWRLD deployment-first strategy (2026-09-23)", "https://roboticsandautomationnews.com/2026/09/23/rlwrld-outlines-deployment-first-physical-ai-strategy-for-industrial-humanoids/105026/"]
+  ],
+  "notes": "$26M Seed 2 announced Feb 26, 2026 (not Mar); lead not stated. CJ Logistics MOU (Sep 2026) confirmed. HQ city not stated in opened pages."
+ },
+ {
+  "name": "PickNik",
+  "verify": "V",
+  "fixes": {"round": "Acquisition by Qualcomm agreed · Sep 2026 (pending close; terms undisclosed)"},
+  "sources": [
+   ["Qualcomm — Qualcomm to acquire PickNik (2026-09-23)", "https://www.qualcomm.com/news/releases/2026/09/qualcomm-to-acquire-picknik-to-advance-the-future-of-open-roboti"],
+   ["The Robot Report — Qualcomm acquires PickNik, keeps MoveIt open source (2026-09-23)", "https://www.therobotreport.com/qualcomm-acquires-picknik-robotics-keep-moveit-open-source/"],
+   ["Dealroom — Qualcomm buys PickNik (2026-09-23)", "https://dealroom.co/news/155701-qualcomm-buys-robotics-software-firm-picknik-to-push-into-physical-ai/"]
+  ],
+  "notes": "Agreement announced Sep 23, 2026; Boulder HQ and MoveIt confirmed. No opened source confirms closing (Sidley Oct 2, 2026 note only says it represented Qualcomm), so status 'x' may be premature."
+ },
+ {
+  "name": "1X Technologies",
+  "verify": "S",
+  "fixes": {
+   "round": "$100M Series B · Jan 2024 (EQT lead); SoftBank in talks for majority stake at ~$6B · Aug 2026",
+   "valuation": "~$6B (SoftBank talks)",
+   "investors": "EQT Ventures, OpenAI Startup Fund, Samsung NEXT, Tiger Global; SoftBank (talks)",
+   "status": "t",
+   "hq": "Palo Alto, CA (manufacturing Hayward and Moss, Norway)"
+  },
+  "sources": [
+   ["Reuters via The Star — SoftBank in talks to buy stake in 1X at $6B (2026-08-27)", "https://www.thestar.com.my/tech/tech-news/2026/08/27/softbank-in-talks-to-buy-stake-in-1x-at-6-billion-valuation-the-information-reports"],
+   ["GlobeNewswire — 1X opens NEO Factory (2026-04-30)", "https://www.globenewswire.com/news-release/2026/04/30/3285118/0/en/1X-Opens-NEO-Factory.html"],
+   ["Sacra — 1X Technologies", "https://sacra.com/c/1x-technologies"],
+   ["Wikipedia — 1X Technologies", "https://en.wikipedia.org/wiki/1X_Technologies"]
+  ],
+  "notes": "Series B and NEO $20k / Hayward 10k-per-year plant confirmed. The '~$7B round' is not supported; The Information (via Reuters) reported SoftBank talks for a majority stake at ~$6B (Aug 2026), unconfirmed by Reuters and no close found. A 2025 raise (sought $1B at $10B; reportedly got less than half) was not confirmed by a primary source."
+ },
+ {
+  "name": "Reflex Robotics",
+  "verify": "S",
+  "fixes": {"investors": "Khosla (lead), Dropbox and Cruise co-founders"},
+  "sources": [
+   ["The Robot Report — RBR50 2025: Reflex wheeled mobile manipulator", "https://www.therobotreport.com/rbr50-company-2025/wheeled-mobile-manipulator-uses-teleoperation-to-multi-task/"],
+   ["Humanoid Guide — Reflex", "https://humanoid.guide/product/reflex/"]
+  ],
+  "notes": "$7M led by Khosla and teleoperated wheeled manipulator (GXO trials) confirmed; round date and New York HQ not confirmed in opened pages (only 'US'). Company site could not be opened."
+ },
+ {
+  "name": "Zipline",
+  "verify": "V",
+  "fixes": {
+   "investors": "Paradigm, WCM, Layer Global (leads); Valor, Fidelity, Uber, Tiger Global, J.P. Morgan, ARK, Salesforce Ventures",
+   "desc": "Drone delivery; Walmart deal to add 300 sites (21 active)"
+  },
+  "sources": [
+   ["TechCrunch — Zipline raises $1.5B at $21.5B (2026-11-05)", "https://techcrunch.com/?p=3185425"],
+   ["Dealroom — Zipline raises $1.5B at $21.5B valuation (2026-11-05)", "https://dealroom.co/news/169983-zipline-raises-1-5b-at-21-5b-valuation-to-scale-us-drone-delivery/"]
+  ],
+  "notes": "Two independent pages confirm $1.5B at $21.5B post-money (Nov 5, 2026) led by Paradigm, WCM and Layer Global, plus the 300-site Walmart expansion. HQ city not stated on these pages."
+ },
+ {
+  "name": "Dexterity",
+  "verify": "V",
+  "fixes": {},
+  "sources": [
+   ["TechCrunch — Dexterity closes latest round (2025-03-11)", "https://techcrunch.com/2025/03/11/yet-another-ai-robotics-firm-lands-major-funding-as-dexterity-closes-latest-round/"],
+   ["SiliconANGLE — Dexterity raises $95M (2025-03-11)", "https://siliconangle.com/2025/03/11/ai-powered-industrial-robotics-startup-dexterity-raises-95m/"]
+  ],
+  "notes": "$95M at $1.65B post-money (Mar 2025), Lightspeed and Sumitomo, Redwood City HQ, Mech, FedEx and UPS customers confirmed. No newer round seen, but the search budget ran out before a full 2026 check."
+ },
+ {
+  "name": "NVIDIA GR00T / Isaac",
+  "verify": "S",
+  "fixes": {},
+  "sources": [
+   ["The Robot Report — NVIDIA launches GR00T 2, Isaac Lab 3.0 at CoRL (2026-11-09)", "https://www.therobotreport.com/nvidia-launches-gr00t-2-isaac-lab-3-0-corl/"],
+   ["The AI Insider — NVIDIA introduces GR00T 2 at CoRL (2026-11-11)", "https://theaiinsider.tech/2026/11/11/nvidia-introduces-gr00t-2-robotics-model-new-simulation-tools-and-benchmarks-at-corl/"],
+   ["Dataconomy — NVIDIA launches Newton 1.0 (2026-03-17)", "https://dataconomy.com/2026/03/17/nvidia-launches-newton-1-0-physics-engine-for-industrial-robot-training/"]
+  ],
+  "notes": "GR00T 2 'open world action model' (Nov 9, 2026), Isaac Lab 3.0 and Newton 1.0 (Mar 2026) confirmed by secondary press. Cosmos 3 and Halos were not mentioned on the opened pages (GR00T 2 is 'built on Cosmos', no version)."
+ },
+ {
+  "name": "General Intuition",
+  "verify": "V",
+  "fixes": {
+   "round": "$320M Series A · Jun 2026; $134M seed · Oct 2025; $454M total",
+   "valuation": "$2.3B",
+   "investors": "Khosla, General Catalyst, Jeff Bezos, Eric Schmidt",
+   "stage": "early"
+  },
+  "sources": [
+   ["TechCrunch — General Intuition's $2.3B bet (2026-06-25)", "https://techcrunch.com/2026/06/25/general-intuitions-2-3b-bet-that-video-games-can-train-ai-agents-for-the-real-world/"],
+   ["The Robot Report — General Intuition raises $320M (2026-06-26)", "https://www.therobotreport.com/general-intuition-raises-320m-uses-video-game-data-train-robots/"]
+  ],
+  "notes": "Entry was outdated: $320M at $2.3B (Jun 2026) confirmed by two sources, New York base. Lead conflicts: TechCrunch says Khosla, The Robot Report says General Catalyst. Prior round reported as $134M (Oct 2025)."
+ },
+ {
+  "name": "Minerva Humanoids",
+  "verify": "V",
+  "fixes": {"investors": "General Catalyst (lead), Long Journey, Credo (co-leads), MVP Ventures, Hugging Face"},
+  "sources": [
+   ["GlobeNewswire via Generation NT — Minerva Humanoids emerges with $10M pre-seed (2026-10-06)", "https://www.generation-nt.com/communiques-presse/minerva-humanoids-emerges-from-stealth-with-10m-pre-seed-round-led-2082312"],
+   ["Humanoid Robotics Technology — Minerva secures $10M pre-seed (2026-10-06)", "https://humanoidroboticstechnology.com/industry-news/minerva-humanoids-secures-10m-pre-seed-funding-to-advance-humanoid-robotics-for-hazardous-work/"]
+  ],
+  "notes": "~$10M pre-seed (Oct 6, 2026) led by General Catalyst with Long Journey and Credo; San Francisco HQ (offices in Cambridge, MA and Sindelfingen); VR-teleoperated 'Roger' humanoid for hazardous work confirmed."
+ },
+ {
+  "name": "Avatar Robotics",
+  "verify": "V",
+  "fixes": {"investors": "AlleyCorp (lead), Headline, Henry Ford III; defy.vc (pre-seed lead)"},
+  "sources": [
+   ["The Robot Report — Avatar Robotics raises $6.5M seed (2026-08-07)", "https://www.therobotreport.com/avatar-robotics-raises-6-5-m-seed-round-address-industrial-labor-constraints/"],
+   ["The AI Insider — Avatar Robotics raises $6.5M seed (2026-08-05)", "https://theaiinsider.tech/2026/08/05/avatar-robotics-raises-6-5m-in-seed-funding-to-develop-industrial-humanoid-robots/"]
+  ],
+  "notes": "$6.5M seed led by AlleyCorp (Aug 2026), San Francisco HQ, teleoperated semi-humanoids whose data trains autonomy confirmed by two sources."
+ },
+ {
+  "name": "Mimic",
+  "verify": "V",
+  "fixes": {"investors": "Elaia (lead), Speedinvest, Founderful, 1st kind, 10X Founders, 2100 Ventures, Sequoia Scout Fund"},
+  "sources": [
+   ["Venture Kick — USD 16M for Mimic Robotics (2025-11-03)", "https://www.venturekick.ch/USD-16-million-for-Mimic-Robotics-to-bring-physical-AI-to-industry"],
+   ["SiliconANGLE — Mimic raises $16M for human-like robotic hands (2025-11-04)", "https://siliconangle.com/2025/11/04/mimic-raises-16m-build-ai-models-human-like-robotic-hands/"]
+  ],
+  "notes": "$16M seed (Nov 2025) with Elaia (lead per Venture Kick) and Speedinvest confirmed; Zurich HQ. No 2026 round seen in search results."
+ },
+ {
+  "name": "Aevex",
+  "verify": "V",
+  "fixes": {"desc": "Defense drones; shares roughly doubled within two days of listing (Apr 2026)"},
+  "sources": [
+   ["Business Wire — AEVEX Corp. announces pricing of IPO (2026-04-16)", "https://www.businesswire.com/news/home/20260416320184/en/AEVEX-Corp.-Announces-Pricing-of-Initial-Public-Offering/"],
+   ["Renaissance Capital — Aevex prices IPO at $20 (2026-04-17)", "https://www.renaissancecapital.com/IPO-Center/News/118365/defense-systems-developer-aevex-prices-ipo-at-20-within-the-range"],
+   ["DroneXL — Aevex stock doubles after IPO (2026-04-20)", "https://dronexl.co/2026/04/20/aevex-stock-doubles-military-drone-ipo-surge/"]
+  ],
+  "notes": "NYSE: AVEX, 16M shares at $20 ($320M), Solana Beach HQ confirmed. $2.57B opening valuation per Reuters via DroneXL (Renaissance: ~$2.2B fully diluted at pricing). Doubling was a two-day move to $40.25; Massive quote page shows a much lower current market cap (~$1.11B, basis unclear), so the 'doubled' claim should not be read as current."
+ },
+ {
+  "name": "Gamma Robotics",
+  "verify": "S",
+  "fixes": {"investors": "China Telecom (Shanghai) AI Industry PE Fund (backed by China Telecom, Shanghai State-owned Capital Pioneer Fund, a central SOE emerging-industries fund and Shanghai Huizi)"},
+  "sources": [
+   ["ToolNavs — Gamma Robotics founded in Shanghai (2026-10)", "https://toolnavs.com/article/2780-gamma-robotics-founded-in-shanghai-china-telecom-turns-embodied-ai-into-a-standa"],
+   ["RobotHOT — TeleAI incubates Gamma Robotics (2026-10-21)", "https://www.robothot.com/china-telecoms-teleai-incubates-embodied-ai-startup-gamma-robotics"]
+  ],
+  "notes": "Founding in Xuhui, Shanghai (Oct 21, 2026), TeleAI joint humanoid lab, CEO Bai Chenjia and adviser Li Xuelong confirmed by ToolNavs; RobotHOT names only China Telecom as investor. Per ToolNavs the other state funds are backers of the single PE fund, not direct investors. Amount undisclosed; both sources are minor outlets."
+ },
+ {
+  "name": "NAVER Cloud (with NAVER Labs)",
+  "verify": "V",
+  "fixes": {},
+  "sources": [
+   ["Seoul Economic Daily — Naver and Nvidia to build an 'Asian CoreWeave' (2026-06-08)", "https://en.sedaily.com/technology/2026/06/08/naver-teams-up-with-nvidia-to-build-asian-coreweave"],
+   ["Asia Economy — Naver Cloud and Nvidia physical AI MOU (2025-10-31)", "https://view.asiae.co.kr/en/article/2025103114501105191"],
+   ["NAVER — Robotics (1784, ARC)", "https://navercorp.com/en/tech/robotics"],
+   ["Seoul Economic Daily — Naver Labs unveils DIVINE robot encoder (2026-06-23)", "https://en.sedaily.com/news/2026/06/23/naver-unveils-lightweight-fast-robot-brain"]
+  ],
+  "notes": "Gigawatt AI factory plan (200MW start, Jun 2026), Oct 2025 Omniverse/Isaac Sim MOU (semiconductors, shipbuilding, energy), ~100 cloud-controlled robots at 1784 with ARC brain/eye/mind, and DIVINE (from Naver Labs Europe) all confirmed."
+ },
+ {
+  "name": "Vulcan Elements",
+  "verify": "V",
+  "fixes": {"investors": "Altimeter (lead A), One Investment Management; US Department of Commerce (equity stake); US Department of Defense (loan)"},
+  "sources": [
+   ["Defense News — Vulcan Elements wins Pentagon deals as $65M round fuels expansion (2025-08-25)", "https://www.defensenews.com/industry/2025/08/25/vulcan-elements-wins-pentagon-deals-as-65m-round-fuels-expansion/"],
+   ["Mining.com — Pentagon lends $700M to Vulcan and ReElement", "https://www.mining.com/web/pentagon-lends-700-million-to-vulcan-reelement-for-magnets/"],
+   ["Axios — Vulcan supplying magnets for Army drone push (2026-09-23)", "https://axios.com/2026/09/23/vulcan-magnets-army-drones-skyfoundry"]
+  ],
+  "notes": "$65M Series A led by Altimeter (Aug 2025), $620M OSC loan plus $50M Commerce equity, 10,000 t target with ReElement, and SkyFoundry magnet supply confirmed. HQ not named (manufacturing in NC, pilot plant in Durham); search budget ran out before checking for a 2026 round."
+ },
+ {
+  "name": "RealSense",
+  "verify": "V",
+  "fixes": {"desc": "Depth cameras spun out of Intel; claims use in 60% of AMRs and 80% of humanoids (company claim). D585 Pro AI depth camera, NVIDIA collaboration; RealSenseID spun off with up to $19M led by dormakaba (Nov 2026)"},
+  "sources": [
+   ["Tom's Hardware — RealSense completes spin-out, $50M from Intel Capital and MediaTek (2025-07-11)", "https://www.tomshardware.com/tech-industry/realsense-completes-spin-out-from-intel-gets-usd50-million-in-funding-from-intel-capital-and-mediatek"],
+   ["Business Wire — RealSense spin-out, NVIDIA collaboration (2025-10-08)", "https://www.businesswire.com/news/home/20251008178223/en/RealSense-Spins-Out-from-Intel-Secures-%2450-Million-and-Announces-Strategic-Collaboration-With-NVIDIA-to-Accelerate-Physical-AI-and-Robotics"],
+   ["RealSense — News (RealSenseID spin-off, 2026-11-18)", "https://www.realsenseai.com/news/"]
+  ],
+  "notes": "$50M Series A (Jul 2025) from Intel Capital and MediaTek, Cupertino HQ, NVIDIA collaboration and dormakaba minority stake (Nov 2025) confirmed. Company claim is 60% of AMRs and 80% of humanoids, not 60% of both; RealSenseID spin-off dated Nov 18, 2026."
+ },
+ {
+  "name": "Yaskawa Electric",
+  "verify": "U",
+  "fixes": {},
+  "sources": [],
+  "notes": "Could not check: yaskawa-global.com pages were blocked (permission request not answered) and the web search budget was used up. Listing (TSE 6506) and Kitakyushu HQ not confirmed this run."
+ }
+]

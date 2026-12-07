@@ -1,0 +1,264 @@
+[
+ {
+  "name": "Positron",
+  "verify": "V",
+  "fixes": {
+   "investors": "NEA, Atreides, Valor, Andra Capital, Jim Clark (co-leads); QIA, Cisco Investments"
+  },
+  "sources": [
+   ["QIA — QIA invests in Positron AI's $875M Series C (Sep 2026)", "https://www.qia.qa/en/Newsroom/Pages/QIA-Invests-in-Positron-AI%E2%80%99s-$875-Million-Series-C-Financing-to-Support-Next-Generation-AI-Inference-Infrastructure.aspx"],
+   ["Latham & Watkins — advises Positron AI on Series C (Sep 2026)", "https://www.lw.com/en/news/2026/09/latham-watkins-advises-positron-ai-on-series-c"],
+   ["Evertiq — Positron raises $875M (Sep 2026)", "https://evertiq.com/news/2026-09-11-positron-raises-875m-to-advance-next-gen-inference-silicon"],
+   ["Pulse 2.0 — Positron $875M Series C at $5B (Sep 2026)", "https://pulse2.com/positron-ai-raises-875-million-series-c-at-5-billion-valuation-to-scale-memory-first-ai-inference-chips/?noamp=mobile"]
+  ],
+  "notes": "$875M Series C (two tranches: $375M C + up to $500M C-1) at $5B post-money, Sep 10 2026, confirmed by investor and law-firm releases. HQ: QIA release datelined Reno, NV and Evertiq calls it Nevada-based; no explicit HQ statement found."
+ },
+ {
+  "name": "Ouster",
+  "verify": "V",
+  "fixes": {
+   "round": "Bought Stereolabs · Feb 2026; Q3 2026 revenue $59.3M (+50% YoY)"
+  },
+  "sources": [
+   ["SEC — Ouster 8-K Ex. 99.1, Q3 2026 results (Nov 2026)", "https://www.sec.gov/Archives/edgar/data/0001816581/000162828026069487/exhibit991-9302026.htm"],
+   ["Business Wire — Ouster acquires StereoLabs (Feb 2026)", "https://www.businesswire.com/news/home/20260209715094/en/Ouster-Acquires-StereoLabs-Creating-a-World-Leading-Physical-AI-Sensing"]
+  ],
+  "notes": "SEC exhibit confirms Q3 2026 revenue $59.3M (+50%), San Francisco HQ and 'sensing and perception for Physical AI' positioning. StereoLabs deal closed Feb 4 2026 (~$35M cash plus 1.8M shares). investors.ouster.com could not be opened (permission timeout)."
+ },
+ {
+  "name": "Cortex AI",
+  "verify": "C",
+  "fixes": {
+   "website": "cortexrobot.ai"
+  },
+  "sources": [
+   ["Y Combinator — Cortex AI company page", "https://ycombinator.com/companies/cortex-ai"]
+  ],
+  "notes": "YC page confirms YC F25, San Francisco, founder Lucas Ngoo (ex-Carousell CTO), egocentric data plus Cortex Marketplace. No funding amount found."
+ },
+ {
+  "name": "Roboflow",
+  "verify": "V",
+  "fixes": {
+   "investors": "GV (lead), Craft Ventures, YC, Valor, Frontline"
+  },
+  "sources": [
+   ["Roboflow blog — We raised $40M Series B (Nov 2024)", "https://roboflow.com/blog/series-b"],
+   ["Wikipedia — Roboflow", "https://en.wikipedia.org/wiki/Roboflow"]
+  ],
+  "notes": "$40M Series B led by GV, Nov 19 2024, confirmed by company post; Wikipedia gives Des Moines, IA HQ and $63.4M raised as of 2024. No later round found, but search budget ran out before a full post-2024 check."
+ },
+ {
+  "name": "Veeda AI",
+  "verify": "V",
+  "fixes": {},
+  "sources": [
+   ["SiliconANGLE — Veeda AI raises $90M seed (Aug 2026)", "https://siliconangle.com/2026/08/19/sanja-fidlers-world-model-startup-veeda-ai-raises-90m-in-seed-funding/"],
+   ["BetaKit — Sanja Fidler launches Veeda AI (Aug 2026)", "https://betakit.com/?p=408995"],
+   ["bne IntelliNews — Veeda AI raises $90mn (Aug 2026)", "https://www.intellinews.com/slovenian-led-veeda-ai-raises-90mn-to-build-virtual-worlds-for-robots-463446/"]
+  ],
+  "notes": "$90M seed co-led by Khosla and Radical, Aug 19 2026; founders Fidler, Zan Gojcic, Huan Ling; IntelliNews places it in Toronto. Valuation not disclosed."
+ },
+ {
+  "name": "Duality AI",
+  "verify": "S",
+  "fixes": {
+   "round": "$12M Series A · Dec 2021; ~$15M raised in total",
+   "investors": "Drive Capital, Lemnos Labs, HG Ventures, Alumni Ventures"
+  },
+  "sources": [
+   ["Business Wire — Duality awarded US Army XM30 counter-drone contract (Apr 2025)", "https://www.businesswire.com/news/home/20250410838504/en"],
+   ["Caplight — Duality company profile", "https://www.caplight.com/company/duality"],
+   ["SiliconANGLE — Duality launches FalconCloud (Nov 2023)", "https://siliconangle.com/?p=636584"]
+  ],
+  "notes": "San Mateo HQ and Army XM30 contract confirmed by Business Wire release; DARPA work (RACER, ASIMOV) cited there and in SiliconANGLE. Funding ($15.22M total, $12M Series A led by Drive Capital Dec 2021) only from Caplight."
+ },
+ {
+  "name": "FieldAI",
+  "verify": "S",
+  "fixes": {
+   "round": "$314M · Aug 2025; ~$700M at ~$10B · Oct 2026 (reported)"
+  },
+  "sources": [
+   ["TechCrunch — FieldAI raises $405M (Aug 2025)", "https://techcrunch.com/2025/08/20/fieldai-raises-405m-to-build-universal-robot-brains"],
+   ["SiliconANGLE — FieldAI reportedly raising $700M (Oct 2026)", "https://siliconangle.com/2026/10/02/robotics-ai-developer-fieldai-reportedly-raising-700m-in-funding/"],
+   ["OCBJ — FieldAI reportedly raising $700M at $10B (Oct 2026)", "https://www.ocbj.com/oc-homepage/fieldai-reportedly-raising-700m-at-10b-valuation/"],
+   ["Contrary Research — FieldAI", "https://research.contrary.com/company/fieldai"]
+  ],
+  "notes": "2025: $314M co-led by Bezos Expeditions, Prysm, Temasek ($405M total, ~$2B); Irvine HQ. Oct 2026 round rests on one Business Insider report: its headline (via DNYUZ/AI Weekly) says closed, while SiliconANGLE and OCBJ say only a nonbinding term sheet; no lead named and no company confirmation. $135M+ revenue and contracts is per SiliconANGLE citing BI."
+ },
+ {
+  "name": "Enigma",
+  "verify": "S",
+  "fixes": {
+   "investors": "Index, Ribbit (co-leads); Conviction (Sarah Guo)",
+   "website": "enigma.inc"
+  },
+  "sources": [
+   ["TechCrunch — Enigma raises $71M seed (Jul 2026)", "https://techcrunch.com/2026/07/27/enigma-raises-70m-to-make-controlling-a-robot-as-easy-as-adjusting-the-volume/"]
+  ],
+  "notes": "$71M seed led by Index and Ribbit, Jul 2026; founders Jonathan Jacobi and Gal Niv. San Francisco HQ not confirmed: article says robots are housed in hangars in Israel and California."
+ },
+ {
+  "name": "Viam",
+  "verify": "V",
+  "fixes": {
+   "investors": "Union Square Ventures (lead), Battery Ventures, Neurone"
+  },
+  "sources": [
+   ["Viam — Viam announces $30M Series C (Mar 2025)", "https://www.viam.com/press-releases/viam-announces-30-million-series-c"]
+  ],
+  "notes": "Company press release confirms $30M Series C led by USV, Mar 3 2025, $117M raised in total, New York HQ. No newer round seen in search results."
+ },
+ {
+  "name": "AgiBot",
+  "verify": "S",
+  "fixes": {
+   "round": "Hong Kong IPO process started · Jul 2026 (target HK$40–50B per investors); CNY 1–1.5B round near close · Oct 2026 (~CNY 50B); holds ≥63% of STAR-listed Swancor"
+  },
+  "sources": [
+   ["Caixin Global — AgiBot begins Hong Kong IPO process (Jul 2026)", "https://www.caixinglobal.com/2026-07-24/agibot-begins-hong-kong-ipo-process-as-chinas-embodied-ai-startups-race-to-list-102467856.html"],
+   ["Sina Finance — AgiBot starts HK listing, HK$40–50B target (Jul 2026)", "https://finance.sina.com.cn/roll/2026-07-25/doc-iniizerf4362397.shtml"],
+   ["TechNode — AgiBot nears new round at RMB 50B valuation (Oct 2026)", "https://technode.com/2026/10/14/robot-maker-agibot-nears-new-funding-round-at-rmb-50-billion-valuation/"],
+   ["Humanoid Guide — AgiBot H1 2026 revenue nears CNY 2B (Oct 2026)", "https://humanoid.guide/agibot-revenue-nears-2-billion-yuan-as-humanoid-shipments-rise/"]
+  ],
+  "notes": "Jul 24 2026 AgiBot confirmed starting the HK IPO process; Sina/Caijing (Jul 25) say no prospectus filed yet, while RobotBelt says a filing landed Aug 2 2026, so 'filed' is unresolved. TechNode/Caijing: new round would push IPO past end-2026. Shipments: 5,168 in 2025 (Omdia); H1 2026 9,700 (43.1%, Counterpoint via Humanoid Guide) vs ~8,400 (44%, SAG via TechRepublic); ≥63% stake in Swancor (Shangwei) per RobotBelt."
+ },
+ {
+  "name": "The Bot Company",
+  "verify": "S",
+  "fixes": {
+   "investors": "Greenoaks (Mar 2025 lead), Eclipse (talks lead), Spark Capital"
+  },
+  "sources": [
+   ["Bloomberg Law — Cruise founder's robot startup in talks for $4B value (Oct 2025)", "https://news.bloomberglaw.com/private-equity/cruise-founders-robot-startup-is-in-talks-for-4-billion-value"],
+   ["The Robot Report — The Bot Company brings in another $150M (Mar 2025)", "https://www.therobotreport.com/the-bot-company-led-by-kyle-vogt-brings-in-another-150m/"],
+   ["Sacra — The Bot Company", "https://sacra.com/c/the-bot-company/"]
+  ],
+  "notes": "$150M at $2B, Mar 2025, led by Greenoaks (not Eclipse); Oct 2025 talks for $250M at $4B+ led by Eclipse. Sacra (Oct 2026) cites ~$552M total and $4B+ post-money, implying the round may have closed, but no announcement found; product still not launched."
+ },
+ {
+  "name": "K-Scale Labs",
+  "verify": "V",
+  "fixes": {
+   "round": "Shut down Nov 2025; IP open-sourced"
+  },
+  "sources": [
+   ["Humanoids Daily — K-Scale CEO explains shutdown (Nov 2025)", "https://www.humanoidsdaily.com/feed/watch-k-scale-labs-ceo-explains-shutdown-i-bet-the-farm-on-the-k-bot-launch"],
+   ["Mike Kalil — K-Scale Labs shuts down (Nov 2025)", "https://mikekalil.com/blog/k-scale-labs-shuts-down/"],
+   ["Y Combinator — K-Scale Labs (status: inactive)", "https://ycombinator.com/companies/k-scale-labs"]
+  ],
+  "notes": "Shutdown announced early Nov 2025 with all K-Bot/Zeroth IP released under open licenses; YC lists it inactive (W24). YC page gives San Francisco; founder email says it started in a Palo Alto garage."
+ },
+ {
+  "name": "Bedrock Robotics",
+  "verify": "V",
+  "fixes": {
+   "investors": "CapitalG, Emergence (C co-leads); 8VC, Eclipse, NVIDIA, Bessemer, Temasek"
+  },
+  "sources": [
+   ["Robotics 24/7 — Bedrock announces $600M Series C (Oct 2026)", "https://www.robotics247.com/article/bedrock-robotics-announces-600m-series-c-to-scale-autonomous-construction-equipment-across-u.s-sites"],
+   ["The Next Web — Bedrock raises $600M at $4.1B (Oct 2026)", "https://thenextweb.com/news/bedrock-robotics-600m-series-c-4-1bn-valuation"]
+  ],
+  "notes": "$600M Series C at $4.1B post, Oct 26 2026, co-led by CapitalG and Emergence; $270M Feb 2026 at $1.75B; ~$1B total; San Francisco HQ. The $80M seed+A of Jul 2025 was not reconfirmed (search budget exhausted)."
+ },
+ {
+  "name": "Carbon Robotics",
+  "verify": "U",
+  "fixes": {},
+  "sources": [],
+  "notes": "Company site confirms laser-weeding business (200+ growers, 15 countries) but no HQ, funding or revenue; the $177M+ raised and >$100M revenue claims could not be confirmed (search budget exhausted)."
+ },
+ {
+  "name": "Amazon",
+  "verify": "C",
+  "fixes": {},
+  "sources": [
+   ["Amazon Science — homepage (Fauna Robotics job listing)", "https://amazon.science"]
+  ],
+  "notes": "Amazon Science lists Fauna Robotics as 'an Amazon company'. Rivr purchase, FAR/ex-Covariant team and 1M+ robots not confirmed in opened pages."
+ },
+ {
+  "name": "Axis Robotics",
+  "verify": "C",
+  "fixes": {
+   "investors": "Hack VC (lead), Nomad Capital, Pi Network Ventures, 10K Ventures",
+   "website": "axisrobotics.ai"
+  },
+  "sources": [
+   ["The Block — Axis Robotics raises $12M (sponsored release, Jul 2026)", "https://www.theblock.co/post/409724/axis-robotics-raised-12m-funding-to-build-the-compounding-data-engine-accelerating-physical-ai"]
+  ],
+  "notes": "Only source is a sponsored press release: $12M seed led by Hack VC, Jul 27 2026. HQ not stated anywhere opened."
+ },
+ {
+  "name": "Alloy",
+  "verify": "U",
+  "fixes": {},
+  "sources": [],
+  "notes": "Only source is the internal atlas; no independent source opened (search budget exhausted). $8M seed, $80M valuation and Square Peg unconfirmed."
+ },
+ {
+  "name": "Anvil Robotics",
+  "verify": "U",
+  "fixes": {},
+  "sources": [],
+  "notes": "Only source is the internal atlas; no independent source opened (search budget exhausted). $5.5M seed (Apr 2026) and investors unconfirmed."
+ },
+ {
+  "name": "Foundry Robotics",
+  "verify": "U",
+  "fixes": {},
+  "sources": [],
+  "notes": "Only source is the internal atlas; no independent source opened (search budget exhausted). $100M Series A (Oct 2026) and investors unconfirmed."
+ },
+ {
+  "name": "Ant Group (Robbyant)",
+  "verify": "U",
+  "fixes": {},
+  "sources": [],
+  "notes": "antgroup.com could not be opened (permission timeout) and no other source checked (search budget exhausted). Robbyant CNY 1.5B raise, GPU cluster and Alibaba stake unconfirmed."
+ },
+ {
+  "name": "ACE Robotics",
+  "verify": "S",
+  "fixes": {},
+  "sources": [
+   ["TechNode — ACE Robotics angel round led by Ant Group (Feb 2026)", "https://technode.com/2026/02/10/sensetime-backed-robotics-startup-ace-robotics-closes-angel-round-led-by-ant-group/"],
+   ["Tech Times — ACE Robotics goes commercial, Kairos 3.1 (Jul 2026)", "https://www.techtimes.com/articles/321019/20260720/robot-switches-grip-mid-fail-sensetime-spinoff-ace-robotics-goes-commercial.htm"]
+  ],
+  "notes": "TechNode confirms Ant-led angel (Qiming, Hony, Lenovo Capital, GVC, Lotus Capital, Sense Capital), Wang Xiaogang and Tao Dacheng, open-source Kairos 3.0; Tech Times confirms Kairos 3.1 8B at 125 ms on Jetson Thor and the retail/laundry/quadruped bundles. Gasgoo angel+ page failed to load, so the Jun 2026 round and Geely/Shenzhen Capital/Fosun RZ are unconfirmed; HQ not stated."
+ },
+ {
+  "name": "Maven Robotics",
+  "verify": "U",
+  "fixes": {},
+  "sources": [],
+  "notes": "Company site says only that it builds industrial robots in Silicon Valley; the $100M Series A, investors, specs, customer and CEO details could not be confirmed (search budget exhausted)."
+ },
+ {
+  "name": "JL Mag Rare-Earth (金力永磁)",
+  "verify": "U",
+  "fixes": {},
+  "sources": [],
+  "notes": "Company site could not be opened (permission timeout) and no exchange page checked; listing codes 300748 / 6680 not reconfirmed this pass."
+ },
+ {
+  "name": "Sharpa",
+  "verify": "S",
+  "fixes": {},
+  "sources": [
+   ["KrASIA — Sharpa surfaces as robotics venture linked to Hesai founders (Jan 2026)", "https://kr-asia.com/singapore-based-sharpa-surfaces-as-robotics-venture-linked-to-hesai-founders"],
+   ["The AI Insider — Sharpa and NVIDIA collaborate on dexterous training (Mar 2026)", "https://theaiinsider.tech/2026/03/16/ai-robotics-unicorn-sharpa-and-nvidia-collaborating-for-dexterous-robot-training"]
+  ],
+  "notes": "Confirmed: Singapore HQ (Shanghai office), SharpaWave ~$50k with ~1,000 tactile sensors per fingertip and 22 active DoF, North humanoid; Hesai founder link per LatePost only; funding undisclosed and 'unicorn' unsupported. NVIDIA GEAR Lab used Wave hands with GR00T, but a GR00T 'reference design' and D01/W02/AE01 at IROS 2026 not confirmed."
+ },
+ {
+  "name": "Universal Robots (Teradyne Robotics)",
+  "verify": "S",
+  "fixes": {},
+  "sources": [
+   ["The Robot Report — Teradyne Robotics revenue rises 33% in Q2 2026 (Jul 2026)", "https://www.therobotreport.com/teradyne-robotics-revenue-rises-33-year-over-year-in-q2/"]
+  ],
+  "notes": "Q2 2026 Teradyne Robotics revenue $100M (+33%), 8% of Teradyne revenue; UR and MiR in Odense. Q3 2026 results (likely out by late Oct 2026) not checked, so the round field may be outdated."
+ }
+]
