@@ -48,7 +48,7 @@ function boot(data) {
   A.investors.forEach(i => { i.type = 'investor'; byId[i.id] = i; });
   A.corporates.forEach(k => { k.type = 'corporate'; byId[k.id] = k; });
   A.edges.forEach(e => { (adj[e.s] = adj[e.s] || []).push(e); (adj[e.t] = adj[e.t] || []).push(e); });
-  renderHero(); renderNews(); renderTerminal(); renderAnalysis(); renderPredict(); renderTalent(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
+  renderHero(); renderNews(); renderTerminal(); renderAnalysis(); renderPredict(); renderTalent(); renderLearn(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
   route();  // show the right view first, so the graph is only fitted when it is visible
   initGraph();
   window.addEventListener('hashchange', route);
@@ -56,7 +56,7 @@ function boot(data) {
 }
 
 // ---------- routing ----------
-const VIEWS = ['terminal', 'analysis', 'predict', 'talent', 'explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
+const VIEWS = ['terminal', 'analysis', 'predict', 'talent', 'learn', 'explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
 function route() {
   let v = (location.hash || '#terminal').slice(1);
   if (!VIEWS.includes(v)) v = 'terminal';
@@ -689,6 +689,33 @@ function renderTalent() {
   }
   document.addEventListener('click', e => { const t = e.target.closest('[data-person]'); if (!t || e.target.closest('[data-open]')) return; card(t.dataset.person); if (innerWidth < 1000) $('#tl-card').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
   draw(); drawFlow();
+}
+
+// ---------- learn ----------
+function renderLearn() {
+  document.querySelectorAll('.toc a[data-sec]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); if (location.hash !== '#learn') location.hash = '#learn'; setTimeout(() => document.getElementById(a.dataset.sec).scrollIntoView({ behavior: 'smooth', block: 'start' }), 30); }));
+  // Altman Z
+  let zm = 'z';
+  const num = id => { const v = $('#' + id).value; return v === '' ? null : +v; };
+  function z() {
+    const ca = num('z-ca'), cl = num('z-cl'), ta = num('z-ta'), tl = num('z-tl'), re = num('z-re'), ebit = num('z-ebit'), mve = num('z-mve'), bve = num('z-bve'), sales = num('z-sales');
+    const need = zm === 'z' ? [ca, cl, ta, tl, re, ebit, mve, sales] : [ca, cl, ta, tl, re, ebit, bve];
+    if (need.some(v => v == null) || !ta || !tl) { $('#z-out').innerHTML = '<span class="note">Fill in all fields to see the score.</span>'; return; }
+    const x1 = (ca - cl) / ta, x2 = re / ta, x3 = ebit / ta;
+    let score, zone, parts;
+    if (zm === 'z') { const x4 = mve / tl, x5 = sales / ta; score = 1.2 * x1 + 1.4 * x2 + 3.3 * x3 + 0.6 * x4 + 1.0 * x5; zone = score > 2.99 ? 'Safe zone (above 2.99)' : score >= 1.81 ? 'Grey zone (1.81 to 2.99)' : 'Distress zone (below 1.81)'; parts = [['Working capital / assets', x1], ['Retained earnings / assets', x2], ['EBIT / assets', x3], ['Market equity / liabilities', x4], ['Sales / assets', x5]]; }
+    else { const x4 = bve / tl; score = 6.56 * x1 + 3.26 * x2 + 6.72 * x3 + 1.05 * x4; zone = score > 2.6 ? 'Safe zone (above 2.6)' : score >= 1.1 ? 'Grey zone (1.1 to 2.6)' : 'Distress zone (below 1.1)'; parts = [['Working capital / assets', x1], ['Retained earnings / assets', x2], ['EBIT / assets', x3], ['Book equity / liabilities', x4]]; }
+    $('#z-out').innerHTML = `<div class="zs mono">${score.toFixed(2)}</div><div><b>${esc(zone)}</b></div><dl class="kv">${parts.map(([k, v]) => `<dt>${esc(k)}</dt><dd class="mono">${v.toFixed(3)}</dd>`).join('')}</dl><p class="note">A screen for further work, not a verdict. Young, fast-growing companies often score low because retained earnings are negative.</p>`;
+  }
+  document.querySelectorAll('.zgrid input').forEach(i => i.addEventListener('input', z));
+  document.querySelectorAll('[data-zm]').forEach(b => b.addEventListener('click', () => { zm = b.dataset.zm; document.querySelectorAll('[data-zm]').forEach(x => x.setAttribute('aria-pressed', x === b)); $('#z-mve-l').hidden = zm !== 'z'; $('#z-sales-l').hidden = zm !== 'z'; $('#z-bve-l').hidden = zm === 'z'; z(); }));
+  // checklist
+  const DD = ['Read the audit report: opinion type, going-concern paragraph, critical or key audit matters', 'Note the auditor, its tenure and any recent change of auditor', 'Write one sentence on how the company makes money', 'Compare revenue growth with receivables growth (DSO trend)', 'Compare net income with operating cash flow over three years', 'Read the revenue-recognition policy and look for multiple-element arrangements', 'Reconcile non-GAAP figures to GAAP line by line', 'Check customer and supplier concentration', 'List related-party transactions and their terms', 'Check share count, options, warrants and dilution', 'For an IPO: use of proceeds, selling shareholders, lock-up expiry, share classes', 'For a Chinese issuer: VIE structure, auditor inspection access, government subsidies in income', 'For a private round: security terms behind the headline valuation', 'For a whitepaper: testable claim, evidence, author incentives, track record', 'Run the Altman Z-score and note the zone'];
+  const KEY = 'atlas_dd';
+  function drawDD() { const done = store.get(KEY, []); $('#dd-list').innerHTML = DD.map((t, i) => `<li><label><input type="checkbox" data-dd="${i}" ${done.includes(i) ? 'checked' : ''}> ${esc(t)}</label></li>`).join(''); }
+  $('#dd-list').addEventListener('change', e => { const i = +e.target.dataset.dd; let d = store.get(KEY, []); d = e.target.checked ? [...new Set([...d, i])] : d.filter(x => x !== i); store.set(KEY, d); });
+  $('#dd-reset').addEventListener('click', () => { store.set(KEY, []); drawDD(); });
+  drawDD();
 }
 
 function renderMarket() {

@@ -8,7 +8,7 @@ Usage: python scripts/build_site.py
 import json, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 S = ROOT / 'site'
-body = (S / 'body.html').read_text()
+body = (S / 'body.html').read_text().replace('<!--LEARN-->', (S / 'learn.html').read_text())
 css = (S / 'styles.css').read_text()
 js = (S / 'app.js').read_text()
 data = json.loads((ROOT / 'data' / 'atlas.json').read_text())

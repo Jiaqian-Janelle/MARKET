@@ -271,3 +271,29 @@ ol.mini{margin:0;padding-left:1.2em;font-size:13px;display:grid;gap:3px}
 @media (max-width:900px){.tiers3{grid-template-columns:1fr}}
 .nw{white-space:nowrap}
 #v-talent tbody tr{cursor:pointer} .plink{color:var(--fg);text-decoration:none;border-bottom:1px dotted var(--muted)}
+
+/* learn */
+.learn{display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px;align-items:start}
+.toc{position:sticky;top:76px;display:grid;gap:2px;font-size:13.5px}
+.toc a{color:var(--muted);text-decoration:none;padding:5px 8px;border-radius:6px}
+.toc a:hover{color:var(--fg);background:var(--sunk)}
+.guide{display:grid;gap:26px;max-width:860px;min-width:0}
+.guide h2{font-size:28px;margin-top:6px}
+.guide h3{font-size:20px;margin-bottom:10px}
+.guide section{display:grid;gap:12px;scroll-margin-top:80px;border-top:1px solid var(--line);padding-top:18px}
+.guide p,.guide li{color:var(--soft);font-size:15px;line-height:1.65}
+.guide b{color:var(--fg)}
+.lede2{font-size:17px!important}
+.steps,.tight{margin:0;padding-left:1.3em;display:grid;gap:8px}
+.phases,.flags{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
+.phases>div,.flags>div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px;display:grid;gap:6px;font-size:13.5px;color:var(--soft)}
+.zgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0}
+.zgrid label{display:grid;gap:4px;font-size:12.5px;color:var(--muted)}
+.zgrid input{font:inherit;font-size:14px;padding:7px 9px;border:1px solid var(--line2);border-radius:6px;background:var(--sunk);color:var(--fg);min-width:0}
+.zout{display:grid;gap:6px;margin-top:8px}
+.zs{font-size:34px;font-weight:600;color:var(--accent)}
+.check{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:13.5px;color:var(--soft)}
+.check label{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+.check input{margin-top:3px;accent-color:var(--accent)}
+@media (max-width:900px){.learn{grid-template-columns:minmax(0,1fr)}.toc{position:static;grid-template-columns:repeat(2,minmax(0,1fr))}.zgrid{grid-template-columns:minmax(0,1fr)}}
+.guide .p-head h2{font-size:13px;margin:0}
