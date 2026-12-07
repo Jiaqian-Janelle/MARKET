@@ -28,4 +28,5 @@ jobs:
           git add data index.html assets dist
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "data: daily collection $(date -u +%F)"
+          git pull --rebase -X theirs origin main || true
           git push
