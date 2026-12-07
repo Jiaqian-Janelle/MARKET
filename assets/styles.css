@@ -218,3 +218,7 @@ table.dense tbody tr{cursor:pointer} table.dense tbody tr:hover{background:var(-
 table.dense td.clip{max-width:150px}
 table.dense td.seg-c{max-width:170px;overflow:hidden;text-overflow:ellipsis}
 .mbar .bl{padding:1px 0 2px} .tbl-wrap td .dot{margin-right:6px}
+
+html{background:var(--bg)}
+.quotes{min-height:46px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;padding:0 6px}
+.quotes:empty{display:none}

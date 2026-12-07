@@ -7,7 +7,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: daily-collect
+  group: collect
   cancel-in-progress: false
 jobs:
   collect:

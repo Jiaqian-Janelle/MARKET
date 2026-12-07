@@ -1,0 +1,32 @@
+name: hourly-refresh
+# SEC latest filings and robotics news feeds every hour; the daily job adds GDELT and the full EDGAR index.
+on:
+  schedule:
+    - cron: '41 * * * *'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: collect
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Refresh
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: python3 scripts/collect/run_hourly.py
+      - name: Commit
+        run: |
+          git config user.name "atlas-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/events data/candidates data/atlas.json index.html assets dist
+          if git diff --cached --quiet; then echo "no new items"; exit 0; fi
+          git commit -m "data: hourly refresh $(date -u +'%F %H:%M')"
+          git pull --rebase -X theirs origin main || true
+          git push

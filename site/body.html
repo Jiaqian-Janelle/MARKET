@@ -24,7 +24,7 @@
   <div class="t-head">
     <div><div class="eyebrow">Physical AI market terminal · updated <span class="asof"></span></div>
     <h1 class="t-title">Where money, signals and momentum are moving in <em>physical&nbsp;AI</em></h1></div>
-    <p class="muted t-lede">Machines, models, chips, components and the capital behind them, refreshed daily from SEC filings, news feeds and exchange quotes.</p>
+    <p class="muted t-lede">Machines, models, chips, components and the capital behind them, refreshed hourly from SEC filings and news feeds, with live exchange quotes.</p>
   </div>
   <div class="kpis" id="t-kpis"></div>
   <div class="t-grid">
@@ -92,7 +92,7 @@
 
 <section class="view" id="v-news" aria-label="Latest" hidden>
   <div class="prose"><h2>Latest</h2>
-  <p class="muted">Collected automatically every day from SEC EDGAR filings, robotics news feeds and the GDELT global news index, and linked to the companies they name. Items are machine-collected and not individually reviewed; each links to its original source.</p></div>
+  <p class="muted">Collected automatically every hour from SEC EDGAR filings, robotics news feeds and the GDELT global news index, and linked to the companies they name. Items are machine-collected and not individually reviewed. Each links to its original source.</p></div>
   <div class="filters">
     <input type="search" id="n-q" placeholder="Search headlines and companies" aria-label="Search headlines">
     <select id="n-kind" aria-label="Type"><option value="">All types</option><option value="funding">Funding</option><option value="ma">M&amp;A</option><option value="ipo">IPO / listing</option><option value="shutdown">Shutdowns</option><option value="stake">Stakes</option><option value="filing">Filings</option><option value="news">Other news</option></select>
@@ -160,17 +160,17 @@
 <section class="view" id="v-about" aria-label="Method" hidden>
   <div class="prose">
     <h2>Method</h2>
-    <p><b>What is in the Atlas.</b> Companies building physical AI and robotics, in five groups and eighteen layers: infrastructure (compute, data, tooling, simulation, evaluation), the hardware supply chain (materials, motion components, sensing, hands, contract manufacturing), intelligence and software, robots (industrial arms, humanoids, vertical robots) and the ecosystem (big-tech programs, crypto and decentralised robotics, research bodies). US companies are the core of the software and robot layers; the supply-chain layers are global, because their leaders are in Japan, China and Germany.</p>
-    <p><b>Daily updates.</b> A scheduled job runs every day. It reads the SEC EDGAR daily filing index (Form D private raises, S-1/F-1 listings, 8-K, 10-Q, merger filings), robotics news feeds (The Robot Report, TechCrunch Robotics, IEEE Spectrum, Robotics 24/7, Crunchbase News) and the GDELT news index, links each item to the tracked companies it names, and stores it with its source, publication time and collection time. Items that look relevant but name no tracked company are kept as candidates for new entries. Company profiles, rounds and relationships are revised from this stream. "Updated" shows the last collection run; "reviewed" shows the last full source check.</p>
+    <p><b>What is in the Atlas.</b> Companies building physical AI and robotics, in five groups and eighteen layers: infrastructure (compute, data, tooling, simulation, evaluation), the hardware supply chain (materials, motion components, sensing, hands, contract manufacturing), intelligence and software, robots (industrial arms, humanoids, vertical robots) and the ecosystem (big-tech programs, crypto and decentralised robotics, research bodies). US companies are the core of the software and robot layers. The supply-chain layers are global, because their leaders are in Japan, China and Germany.</p>
+    <p><b>Update cycle.</b> Every hour, a scheduled job reads the SEC latest-filings feed and the robotics news feeds. Once a day it also reads the SEC EDGAR daily filing index (Form D private raises, S-1/F-1 listings, 8-K, 10-Q, merger filings), robotics news feeds (The Robot Report, TechCrunch Robotics, IEEE Spectrum, Robotics 24/7, Crunchbase News) and the GDELT news index, links each item to the tracked companies it names, and stores it with its source, publication time and collection time. Items that look relevant but name no tracked company are kept as candidates for new entries. Company profiles, rounds and relationships are revised from this stream. "Updated" shows the last collection run and "reviewed" shows the last full source check.</p>
     <p><b>Share prices.</b> Quotes and charts for listed companies (or their listed parents) are embedded from TradingView and are subject to its terms and exchange delays. The Atlas does not store or redistribute price data.</p>
     <p><b>Core edition.</b> The Atlas lists the leading companies of each layer only, chosen for market position, funding and influence, each of which passed a source check. Smaller and early-stage companies sit in the full dataset in the repository.</p>
     <p><b>Source check.</b> Every company was re-checked in December 2026 by opening its sources. V: confirmed by a primary source or two independent sources. S: one secondary source. C: the company's own statement only. B: basic listing facts only (exchange, ticker, business line). Each company page shows its level, the audit note and the pages that were opened.</p>
-    <p><b>How relationships are drawn.</b> An investor edge means the investor appears in a cited funding announcement. "Led" means a source names it as lead. Acquisition, spin-out, ownership and stake edges come from cited announcements; pending deals are marked in the note. Investor names are normalised (for example NVentures is merged into NVIDIA).</p>
+    <p><b>How relationships are drawn.</b> An investor edge means the investor appears in a cited funding announcement. "Led" means a source names it as lead. Acquisition, spin-out, ownership and stake edges come from cited announcements, and pending deals are marked in the note. Investor names are normalised (for example NVentures is merged into NVIDIA).</p>
     <p><b>Status labels.</b> Closed round, in talks, unverified (only secondary or aggregator sources found), acquired, public, shut down, big-tech program, research or public body. Valuations are in US dollars unless a currency is given.</p>
     <p><b>Gaps.</b> Many seed rounds list only some investors, and round sizes are often undisclosed. Absence of an edge means "not found in our sources", not "did not invest".</p>
     <p><b>Privacy.</b> <span id="an-state"></span> When analytics is enabled, it records only anonymous events (which views, filters, companies and investors are opened, and Pro interest), never names, emails or cross-site identifiers, and only after you allow it. Your watchlist stays in your own browser.</p>
     <p><b>Maintainer.</b> Compiled and maintained by <a href="https://jiaqian-janelle.github.io/" target="_blank" rel="noopener">Jiaqian Zhu</a>.</p>
-    <p><b>Contribute.</b> Spot an error or a missing company? Open a pull request or an issue on <a data-repo href="#" target="_blank" rel="noopener">GitHub</a>. Data is CC BY 4.0; code is MIT.</p>
+    <p><b>Contribute.</b> Spot an error or a missing company? Open a pull request or an issue on <a data-repo href="#" target="_blank" rel="noopener">GitHub</a>. Data is CC BY 4.0 and code is MIT.</p>
     <h3>Sources</h3>
   </div>
   <ol class="srcs" id="src-list"></ol>

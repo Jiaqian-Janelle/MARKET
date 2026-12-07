@@ -10,7 +10,7 @@ SEC requires a User-Agent with a contact address: set the SEC_USER_AGENT secret,
 import datetime as dt, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from common import (CONF, EVENTS, CANDS, http_get, load_companies, norm, record, save, load_state, save_state,
-                    looks_relevant, now_utc)
+                    looks_relevant, now_utc, iso)
 
 NAME = 'edgar/1'
 FORM_KIND = {'D': 'funding', 'D/A': 'funding', 'S-1': 'ipo', 'S-1/A': 'ipo', 'F-1': 'ipo', 'F-1/A': 'ipo',
@@ -100,3 +100,63 @@ def run(days_back=5):
 
 if __name__ == '__main__':
     run()
+
+
+# ---------- near-real-time: EDGAR "latest filings" feed (updated through the day) ----------
+CURRENT = 'https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type={form}&company=&dateb=&owner=include&start=0&count=100&output=atom'
+CURRENT_FORMS = ['D', 'S-1', 'F-1', '8-K', '425', 'SC 13D']
+
+
+def _utc(t):
+    try:
+        return iso(dt.datetime.fromisoformat((t or '').strip()))
+    except ValueError:
+        return None
+
+
+def parse_current(raw):
+    import xml.etree.ElementTree as ET
+    ns = '{http://www.w3.org/2005/Atom}'
+    out = []
+    for e in ET.fromstring(raw).iter(ns + 'entry'):
+        title = (e.findtext(ns + 'title') or '').strip()
+        link = e.find(ns + 'link')
+        href = link.get('href') if link is not None else ''
+        m = re.match(r'^(.+?) - (.+?) \((\d{10})\) \((\w+)\)', title)
+        if not m or not href:
+            continue
+        out.append(dict(form=m.group(1).strip(), name=m.group(2).strip(), cik=str(int(m.group(3))), role=m.group(4),
+                        updated=_utc(e.findtext(ns + 'updated')), url=href))
+    return out
+
+
+def run_current():
+    ua = os.environ.get('SEC_USER_AGENT', '').strip()
+    if '@' not in ua:
+        print('edgar-current: SEC_USER_AGENT not set - skipped')
+        return 0, 0
+    comps = load_companies()
+    by_norm = {}
+    for c in comps:
+        for n in c['names']:
+            by_norm.setdefault(norm(n), c['id'])
+    events, cands = [], []
+    for form in CURRENT_FORMS:
+        raw = http_get(CURRENT.format(form=form.replace(' ', '+')), ua=ua, pause=2, tries=2)
+        if not raw:
+            print(f'edgar-current: {form} unavailable')
+            continue
+        rows = [r for r in parse_current(raw) if r['role'] in ('Filer', 'Subject')]
+        for r in rows:
+            cid = by_norm.get(norm(r['name']))
+            kind = FORM_KIND.get(r['form'], 'filing')
+            rec = dict(url=r['url'], title=f"{r['name']} filed SEC Form {r['form']}", source='SEC EDGAR', collector='edgar-current/1',
+                       published=r['updated'], kind=kind, extra=dict(form=r['form'], cik=r['cik'], filer=r['name']))
+            if cid:
+                events.append(record(companies=[cid], **rec))
+            elif r['form'] in ('D', 'S-1', 'F-1') and looks_relevant(r['name']):
+                cands.append(record(**rec))
+        print(f'edgar-current: {form} {len(rows)} filings')
+    n1, n2 = save(events, EVENTS), save(cands, CANDS)
+    print(f'edgar-current: +{n1} events, +{n2} candidates')
+    return n1, n2

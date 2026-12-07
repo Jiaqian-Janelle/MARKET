@@ -305,11 +305,31 @@ for f in sorted((ROOT / 'data' / 'candidates').glob('*.jsonl')) if (ROOT / 'data
 CANDS.sort(key=lambda r: (r.get('published') or r['fetched'], r['id']), reverse=True)
 cand_out = [slim(r) for r in CANDS[:40]]
 
-out = dict(verify_labels=AD.VERIFY_LABEL, groups=[dict(key=k, name=n) for k, n in GROUPS], meta=dict(title='Physical AI Atlas', as_of=AS_OF, reviewed='2026-12-06', events=len(EV), companies=len(companies), investors=len(inv),
+# ---- house style: no semicolons in published text ----
+LISTY = {'round', 'investors_raw', 'valuation', 'basis', 'core_what'}
+def _prose(t):
+    t = re.sub(r';\s*([a-z])', lambda m: '. ' + m.group(1).upper(), t)
+    return re.sub(r';\s*', '. ', t)
+def nosemi(k, v):
+    if not isinstance(v, str) or ';' not in v: return v
+    return re.sub(r'\s*;\s*', ' · ', v) if k in LISTY else _prose(v)
+for c in companies:
+    for k in list(c):
+        c[k] = nosemi(k, c[k])
+    if isinstance(c.get('profile'), dict):
+        c['profile'] = {k: nosemi(k, v) for k, v in c['profile'].items()}
+    c['news'] = [dict(r, t=r['t'].replace(';', ',')) for r in c.get('news', [])]
+    c['sources'] = [[t.replace(';', ','), u] for t, u in c.get('sources', [])]
+feed = [dict(r, t=r['t'].replace(';', ',')) for r in feed]
+for i in inv.values():
+    i['note'] = _prose(i.get('note') or '') if ';' in (i.get('note') or '') else i.get('note', '')
+cand_out = [dict(r, t=r['t'].replace(';', ',')) for r in cand_out]
+
+out = dict(verify_labels=AD.VERIFY_LABEL, groups=[dict(key=k, name=n) for k, n in GROUPS], meta=dict(title='Physical AI Atlas', as_of=AS_OF, refreshed=max([r['fetched'] for r in EV], default=''), reviewed='2026-12-06', events=len(EV), companies=len(companies), investors=len(inv),
                      corporates=len(corps), edges=len(edges)),
            layers=lay, feed=feed, candidates=cand_out, stages=STAGES, status=STATUS, companies=companies,
            investors=list(inv.values()), corporates=list(corps.values()), edges=edges,
-           sources=[list(x) for x in dict.fromkeys(tuple(x) for c in companies for x in c['sources'])])
+           sources=[[t.replace(';', ','), u] for t, u in dict.fromkeys(tuple(x) for c in companies for x in c['sources'])])
 (ROOT / 'data').mkdir(exist_ok=True)
 json.dump(out, open(ROOT / 'data' / 'atlas.json', 'w'), ensure_ascii=False, indent=0)
 print(out['meta'])

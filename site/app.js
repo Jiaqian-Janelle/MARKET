@@ -79,7 +79,7 @@ function renderHero() {
     [A.sources.length, 'linked sources'],
     ...(m.events ? [[m.events, 'news items and filings collected']] : []),
   ].map(([v, k]) => `<div class="stat"><div class="v">${v}</div><div class="k">${esc(k)}</div></div>`).join('');
-  $('#asof').textContent = m.as_of; document.querySelectorAll('.asof').forEach(x => x.textContent = m.as_of); $('#reviewed').textContent = m.reviewed || m.as_of;
+  $('#asof').textContent = m.as_of; document.querySelectorAll('.asof').forEach(x => x.textContent = m.refreshed ? new Date(m.refreshed).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' }) : m.as_of); $('#reviewed').textContent = m.reviewed || m.as_of;
   document.querySelectorAll('[data-repo]').forEach(a => a.href = CFG.repo);
 }
 
