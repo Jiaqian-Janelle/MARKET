@@ -9,23 +9,31 @@
 },
 "groups": [
 {
-"key": "infra",
-"name": "Infrastructure"
+"key": "materials",
+"name": "Materials and minerals"
 },
 {
-"key": "supply",
-"name": "Hardware supply chain"
+"key": "energy",
+"name": "Energy and power"
 },
 {
-"key": "intel",
-"name": "Intelligence & software"
+"key": "semis",
+"name": "Semiconductors"
 },
 {
-"key": "robots",
-"name": "Robots"
+"key": "compute",
+"name": "Compute infrastructure"
 },
 {
-"key": "eco",
+"key": "models",
+"name": "AI models, agents and software"
+},
+{
+"key": "machines",
+"name": "Autonomous machines"
+},
+{
+"key": "ecosystem",
 "name": "Ecosystem"
 }
 ],
@@ -42,15 +50,54 @@
 },
 "layers": [
 {
-"key": "compute",
-"name": "Compute & silicon",
-"desc": "Robot and edge chips, training and inference clouds, memory",
-"group": "infra",
-"count": 6,
-"us": 4,
+"key": "rare_earth_magnets",
+"name": "Rare earths and permanent magnets",
+"desc": "",
+"group": "materials",
+"count": 3,
+"us": 3,
+"stages": {
+"public": 1,
+"early": 1,
+"undisc": 1
+},
+"top_investors": [
+[
+"i-us-department-of-defense",
+2
+],
+[
+"i-altimeter",
+1
+],
+[
+"i-one-investment-management",
+1
+],
+[
+"i-us-department-of-commerce",
+1
+],
+[
+"i-shakopee-mdewakanton-sioux-community",
+1
+],
+[
+"i-honda",
+1
+]
+]
+},
+{
+"key": "logic_accel",
+"name": "Logic and accelerators",
+"desc": "GPU, ASIC, CPU, edge AI",
+"group": "semis",
+"count": 5,
+"us": 3,
 "stages": {
 "public": 3,
-"late": 3
+"late": 2
 },
 "top_investors": [
 [
@@ -80,88 +127,65 @@
 ]
 },
 {
-"key": "data",
-"name": "Data collection & labeling",
-"desc": "Teleoperation, egocentric capture, UMI, gloves, marketplaces",
-"group": "infra",
-"count": 6,
-"us": 5,
+"key": "power_sensing_semis",
+"name": "Power and sensing chips",
+"desc": "SiC, GaN, image sensors, lidar",
+"group": "semis",
+"count": 4,
+"us": 2,
 "stages": {
-"early": 2,
-"late": 2,
-"seed": 2
+"public": 3,
+"early": 1
 },
 "top_investors": [
 [
-"i-samsung",
-2
-],
-[
-"i-sequoia-capital",
+"i-intel-capital",
 1
 ],
 [
-"i-framework-ventures",
+"i-mediatek-innovation-fund",
 1
 ],
 [
-"i-menlo-ventures",
-1
-],
-[
-"i-sv-angel",
-1
-],
-[
-"i-kindred-ventures",
+"i-dormakaba",
 1
 ]
 ]
 },
 {
-"key": "devtools",
-"name": "Data & MLOps tooling",
-"desc": "Logging, visualization, curation",
-"group": "infra",
-"count": 4,
-"us": 3,
+"key": "cloud_gpu",
+"name": "Cloud and GPU cloud",
+"desc": "",
+"group": "compute",
+"count": 1,
+"us": 1,
 "stages": {
-"early": 2,
-"seed": 1,
 "late": 1
 },
 "top_investors": [
 [
-"i-bessemer",
+"i-coatue",
 1
 ],
 [
-"i-eclipse-ventures",
+"i-blackstone",
 1
 ],
 [
-"i-amplify-partners",
+"c-nvidia",
 1
 ],
 [
-"i-point-nine",
-1
-],
-[
-"i-sunflower-capital",
-1
-],
-[
-"i-costanoa",
+"i-twg-global",
 1
 ]
 ]
 },
 {
-"key": "sim",
-"name": "Simulation & world models",
-"desc": "Physics engines, generative world models, synthetic data",
-"group": "infra",
+"key": "world_models_sim",
+"name": "World models and simulation",
+"desc": "",
+"group": "models",
 "count": 7,
 "us": 6,
 "stages": {
@@ -198,131 +222,56 @@
 ]
 },
 {
-"key": "eval",
-"name": "Evaluation, safety & certification",
-"desc": "Sim-for-eval, red-teaming, safety controllers, certification",
-"group": "infra",
-"count": 4,
-"us": 3,
+"key": "physical_ai_tooling",
+"name": "Data, tooling and evaluation for physical AI",
+"desc": "",
+"group": "models",
+"count": 14,
+"us": 11,
 "stages": {
-"seed": 2,
-"pipeline": 1,
-"late": 1
+"early": 4,
+"late": 4,
+"seed": 5,
+"pipeline": 1
 },
 "top_investors": [
 [
-"i-shine-capital",
-1
-],
-[
-"i-andreessen-horowitz-a16z",
-1
-],
-[
-"i-boxgroup",
-1
-],
-[
-"i-cmu-endowment",
-1
-],
-[
-"i-innovation-endeavors",
-1
+"i-y-combinator",
+3
 ],
 [
 "i-sv-angel",
-1
-]
-]
-},
-{
-"key": "materials",
-"name": "Materials",
-"desc": "Rare-earth and rare-earth-free magnets, advanced materials",
-"group": "supply",
-"count": 3,
-"us": 3,
-"stages": {
-"public": 1,
-"early": 1,
-"undisc": 1
-},
-"top_investors": [
-[
-"i-us-department-of-defense",
 2
 ],
 [
-"i-altimeter",
-1
+"c-nvidia",
+2
 ],
 [
-"i-one-investment-management",
-1
+"i-samsung",
+2
 ],
 [
-"i-us-department-of-commerce",
-1
+"i-andreessen-horowitz-a16z",
+2
 ],
 [
-"i-shakopee-mdewakanton-sioux-community",
-1
-],
-[
-"i-honda",
+"i-sequoia-capital",
 1
 ]
 ]
 },
 {
-"key": "motion",
-"name": "Motion components",
-"desc": "Reducers, motors, screws, bearings, joint actuators",
-"group": "supply",
-"count": 4,
-"us": 0,
-"stages": {
-"public": 4
-},
-"top_investors": []
-},
-{
-"key": "sensing",
-"name": "Sensing",
-"desc": "Depth cameras, lidar, force/torque and tactile sensors",
-"group": "supply",
-"count": 4,
-"us": 2,
-"stages": {
-"public": 3,
-"early": 1
-},
-"top_investors": [
-[
-"i-intel-capital",
-1
-],
-[
-"i-mediatek-innovation-fund",
-1
-],
-[
-"i-dormakaba",
-1
-]
-]
-},
-{
-"key": "hands",
-"name": "Hands & end effectors",
-"desc": "Dexterous hands, grippers, data gloves",
-"group": "supply",
-"count": 4,
+"key": "components",
+"name": "Components",
+"desc": "actuators, reducers, motors, bearings, hands, sensors",
+"group": "machines",
+"count": 8,
 "us": 1,
 "stages": {
 "undisc": 2,
 "seed": 1,
+"public": 4,
 "late": 1
 },
 "top_investors": [
@@ -353,22 +302,10 @@
 ]
 },
 {
-"key": "mfg",
-"name": "Contract manufacturing",
-"desc": "Contract manufacturers building robots at scale",
-"group": "supply",
-"count": 2,
-"us": 1,
-"stages": {
-"public": 2
-},
-"top_investors": []
-},
-{
-"key": "brain",
+"key": "robot_models",
 "name": "Robot foundation models",
-"desc": "VLAs, generalist policies, world-action models",
-"group": "intel",
+"desc": "",
+"group": "machines",
 "count": 8,
 "us": 8,
 "stages": {
@@ -403,62 +340,49 @@
 ]
 },
 {
-"key": "mw",
-"name": "Middleware, robot OS & RaaS",
-"desc": "Fleet ops, orchestration, deployment, robots-as-a-service",
-"group": "intel",
-"count": 4,
-"us": 3,
+"key": "industrial_cobots",
+"name": "Industrial arms and cobots",
+"desc": "",
+"group": "machines",
+"count": 7,
+"us": 1,
 "stages": {
-"early": 1,
 "late": 2,
-"big": 1
-},
-"top_investors": [
-[
-"i-mercato-partners",
-1
-],
-[
-"i-light-ray-ventures",
-1
-],
-[
-"i-lightscape-partners",
-1
-],
-[
-"i-citi",
-1
-],
-[
-"i-s2g-investments",
-1
-],
-[
-"i-union-square-ventures",
-1
-]
-]
-},
-{
-"key": "industrial",
-"name": "Industrial arms & cobots",
-"desc": "Industrial robot and cobot makers, research robot platforms",
-"group": "robots",
-"count": 5,
-"us": 0,
-"stages": {
 "public": 2,
 "acq": 3
 },
-"top_investors": []
+"top_investors": [
+[
+"i-investissement-qu-bec",
+1
+],
+[
+"c-nvidia",
+1
+],
+[
+"i-desjardins-capital",
+1
+],
+[
+"i-fidelity-canada",
+1
+],
+[
+"i-georgian",
+1
+],
+[
+"i-d-e-shaw-ventures",
+1
+]
+]
 },
 {
-"key": "humanoid",
-"name": "Humanoids & general-purpose robots",
-"desc": "Humanoids and home robots",
-"group": "robots",
+"key": "humanoids",
+"name": "Humanoid robots",
+"desc": "",
+"group": "machines",
 "count": 10,
 "us": 6,
 "stages": {
@@ -496,47 +420,172 @@
 ]
 },
 {
-"key": "vertical",
-"name": "Vertical-application robots",
-"desc": "Defense, construction, logistics, agriculture, medical, manufacturing",
-"group": "robots",
-"count": 8,
-"us": 8,
+"key": "mobile_logistics",
+"name": "Mobile robots and logistics automation",
+"desc": "",
+"group": "machines",
+"count": 2,
+"us": 2,
 "stages": {
-"late": 8
+"late": 2
+},
+"top_investors": [
+[
+"i-paradigm",
+1
+],
+[
+"i-wcm",
+1
+],
+[
+"i-layer-global",
+1
+],
+[
+"i-valor",
+1
+],
+[
+"i-fidelity",
+1
+],
+[
+"i-uber",
+1
+]
+]
+},
+{
+"key": "vertical_robots",
+"name": "Vertical robots",
+"desc": "construction, agriculture, medical, field, factory",
+"group": "machines",
+"count": 2,
+"us": 2,
+"stages": {
+"late": 2
+},
+"top_investors": [
+[
+"i-jpmorgan-sig",
+1
+],
+[
+"i-baillie-gifford",
+1
+],
+[
+"i-wcm",
+1
+],
+[
+"i-valor",
+1
+],
+[
+"i-137-ventures",
+1
+],
+[
+"i-founders-fund",
+1
+]
+]
+},
+{
+"key": "defense_autonomy",
+"name": "Defence autonomy and drones",
+"desc": "UAS, counter-UAS, maritime, ground",
+"group": "machines",
+"count": 3,
+"us": 3,
+"stages": {
+"late": 3
 },
 "top_investors": [
 [
 "i-andreessen-horowitz-a16z",
-3
+2
 ],
 [
 "i-advent",
 2
 ],
 [
-"i-bessemer",
-2
+"i-thrive-capital",
+1
 ],
 [
-"i-8vc",
-2
+"i-disruptive",
+1
 ],
 [
-"i-wcm",
-2
+"i-innovation-x",
+1
 ],
 [
-"i-valor",
-2
+"i-jpmorgan",
+1
 ]
 ]
 },
 {
-"key": "bigtech",
+"key": "deployment_raas",
+"name": "Deployment, integration and robots-as-a-service",
+"desc": "",
+"group": "machines",
+"count": 3,
+"us": 3,
+"stages": {
+"early": 1,
+"late": 1,
+"big": 1
+},
+"top_investors": [
+[
+"i-mercato-partners",
+1
+],
+[
+"i-light-ray-ventures",
+1
+],
+[
+"i-lightscape-partners",
+1
+],
+[
+"i-citi",
+1
+],
+[
+"i-s2g-investments",
+1
+],
+[
+"i-union-square-ventures",
+1
+]
+]
+},
+{
+"key": "contract_manufacturing",
+"name": "Contract manufacturing for robots and machines",
+"desc": "",
+"group": "machines",
+"count": 2,
+"us": 1,
+"stages": {
+"public": 2
+},
+"top_investors": []
+},
+{
+"key": "bigtech_programs",
 "name": "Big-tech programs",
-"desc": "Robotics programs inside the largest tech companies",
-"group": "eco",
+"desc": "",
+"group": "ecosystem",
 "count": 6,
 "us": 6,
 "stages": {
@@ -545,10 +594,10 @@
 "top_investors": []
 },
 {
-"key": "crypto",
-"name": "Crypto & decentralised robotics",
-"desc": "DePIN networks, on-chain robot ownership, crypto-native capital",
-"group": "eco",
+"key": "crypto_networks",
+"name": "Crypto and decentralised machine networks",
+"desc": "",
+"group": "ecosystem",
 "count": 3,
 "us": 0,
 "stages": {
@@ -583,10 +632,10 @@
 ]
 },
 {
-"key": "research",
-"name": "Research institutes & public programs",
-"desc": "Labs, agencies and national programs",
-"group": "eco",
+"key": "research_public",
+"name": "Research institutes and public programs",
+"desc": "",
+"group": "ecosystem",
 "count": 3,
 "us": 0,
 "stages": {
@@ -1200,7 +1249,7 @@
 {
 "id": "c-nvidia",
 "name": "NVIDIA",
-"layer": "compute",
+"layer": "logic_accel",
 "hq": "Santa Clara, CA",
 "us": true,
 "round": "Jetson Thor dev kit $3,499 (Aug 2025) · T2000/T3000 ship Q1 2027",
@@ -1244,7 +1293,10 @@
 "verify": "V",
 "audit_note": "Dev kit at $3,499 (Aug 2025, NVIDIA release) and T3000/T2000 slated for Q1 2027 (STH) confirmed. Santa Clara HQ per IR release. The old AOL source covers DRIVE Thor, not Jetson Thor, so it was dropped. NVentures cap-table claim not checked.",
 "std": "Compute and semiconductors (on-robot and AI infrastructure)",
-"group": "infra",
+"group": "semis",
+"old_layer": "compute",
+"tier": "listed",
+"region": "us",
 "news": [
 {
 "t": "How Silicon Valley is tethered to China  Robot Valley",
@@ -1348,7 +1400,7 @@
 {
 "id": "c-qualcomm",
 "name": "Qualcomm",
-"layer": "compute",
+"layer": "logic_accel",
 "hq": "San Diego, CA",
 "us": true,
 "round": "Agreed to buy Arduino (Oct 2025) and PickNik (Sep 2026, pending close)",
@@ -1392,7 +1444,10 @@
 "verify": "V",
 "audit_note": "Qualcomm press releases confirm agreements to acquire Arduino (Oct 7, 2025) and PickNik (Sep 23, 2026). The PickNik deal was still subject to closing conditions in all opened sources, and Arduino closing was not confirmed on the pages opened. Dragonwing robotics push confirmed. 'main alternative to NVIDIA' is editorial.",
 "std": "Compute and semiconductors (on-robot and AI infrastructure)",
-"group": "infra",
+"group": "semis",
+"old_layer": "compute",
+"tier": "listed",
+"region": "us",
 "news": [],
 "ticker": {
 "tv": "NASDAQ:QCOM",
@@ -1411,7 +1466,7 @@
 {
 "id": "c-sima-ai",
 "name": "SiMa.ai",
-"layer": "compute",
+"layer": "logic_accel",
 "hq": "San Jose, CA",
 "us": true,
 "round": "$150M Series C · Sep 2026",
@@ -1451,7 +1506,10 @@
 "verify": "V",
 "audit_note": "Press release and TNW confirm $150M Series C co-led by Fidelity and Amplify at $1.45B, San Jose HQ, and next-gen 1,000-TOPS hardware due H1 2028 for humanoids and drones. Investor list expanded from the release.",
 "std": "Compute and semiconductors (on-robot and AI infrastructure)",
-"group": "infra",
+"group": "semis",
+"old_layer": "compute",
+"tier": "growth",
+"region": "us",
 "news": [],
 "val_usd": 1450000000.0,
 "round_ym": "2026-09",
@@ -1465,7 +1523,7 @@
 {
 "id": "c-lambda",
 "name": "Lambda",
-"layer": "compute",
+"layer": "cloud_gpu",
 "hq": "San Jose, CA",
 "us": true,
 "round": "Up to $4B pre-IPO round in talks · Oct 2026 (IPO targeted 2027)",
@@ -1512,7 +1570,10 @@
 "verify": "V",
 "audit_note": "Round grew from up to $3B at $12B+ (Aug 2026 reports) to up to $4B at $14.5B pre-money led by Coatue and Blackstone (Oct 2026). No close found. HQ not confirmed: the Series E release is datelined San Francisco, the entry says San Jose. lambda.ai now redirects to lambda.com.",
 "std": "Compute and semiconductors (on-robot and AI infrastructure)",
-"group": "infra",
+"group": "compute",
+"old_layer": "compute",
+"tier": "growth",
+"region": "us",
 "news": [],
 "val_usd": 14500000000.0,
 "round_ym": "2026-10",
@@ -1526,7 +1587,7 @@
 {
 "id": "c-psyonic",
 "name": "Psyonic",
-"layer": "hands",
+"layer": "components",
 "hq": "San Diego, CA",
 "us": true,
 "round": "ABB partnership · Jun 2026",
@@ -1566,7 +1627,10 @@
 "verify": "V",
 "audit_note": "ABB press release and The Robot Report confirm the ABB collaboration (Jun 16, 2026) and San Diego HQ. No funding information found in opened sources. Valuation and investors remain undisclosed.",
 "std": "Robot BOM: end effectors (hands, grippers)",
-"group": "supply",
+"group": "machines",
+"old_layer": "hands",
+"tier": "other",
+"region": "us",
 "news": [],
 "val_usd": null,
 "round_ym": "2026-06",
@@ -1580,7 +1644,7 @@
 {
 "id": "c-ouster",
 "name": "Ouster",
-"layer": "sensing",
+"layer": "power_sensing_semis",
 "hq": "San Francisco",
 "us": true,
 "round": "Bought Stereolabs · Feb 2026 · Q3 2026 revenue $59.3M (+50% YoY)",
@@ -1620,7 +1684,10 @@
 "verify": "V",
 "audit_note": "SEC exhibit confirms Q3 2026 revenue $59.3M (+50%), San Francisco HQ and 'sensing and perception for Physical AI' positioning. StereoLabs deal closed Feb 4 2026 (~$35M cash plus 1.8M shares). investors.ouster.com could not be opened (permission timeout).",
 "std": "Robot BOM: sensors (vision, lidar, force/torque, tactile)",
-"group": "supply",
+"group": "semis",
+"old_layer": "sensing",
+"tier": "listed",
+"region": "us",
 "news": [],
 "ticker": {
 "tv": "NYSE:OUST",
@@ -1639,7 +1706,7 @@
 {
 "id": "c-mecka-ai",
 "name": "Mecka AI",
-"layer": "data",
+"layer": "physical_ai_tooling",
 "hq": "New York / Toronto",
 "us": true,
 "round": "$8M seed · Aug 2025 · $60M Series A (tranches Nov 2025 and Jun 2026, Framework Ventures lead) · $60M Series B · Oct 2026 (Sequoia lead) · ~$128M raised",
@@ -1689,7 +1756,10 @@
 "verify": "V",
 "audit_note": "Rounds, investors and founders confirmed. Dealroom gives $128M total incl. $8M seed and says the Series A was paid in Nov 2025 and Jun 2026 tranches. HQ conflicts: Fortune says New York, Dealroom 'New York and Toronto', Sacra Ottawa. Fortune calls $100M a projected run rate from signed contracts while Dealroom says above $100M as of Jun 2026.",
 "std": "Data: robot training data",
-"group": "infra",
+"group": "models",
+"old_layer": "data",
+"tier": "early",
+"region": "us",
 "news": [
 {
 "t": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
@@ -1715,7 +1785,7 @@
 {
 "id": "c-xdof",
 "name": "XDOF",
-"layer": "data",
+"layer": "physical_ai_tooling",
 "hq": "Bay Area",
 "us": true,
 "round": "$70M · Jun 2026 (out of stealth)",
@@ -1755,7 +1825,10 @@
 "verify": "V",
 "audit_note": "$70M out of stealth, the investor list and ~20 customers are confirmed. No lead was named. Sacra gives HQ as San Mateo and reports late-stage Series B talks led by 8VC at ~$1.2B (Sep 2026, not finalized and not confirmed elsewhere).",
 "std": "Data: robot training data",
-"group": "infra",
+"group": "models",
+"old_layer": "data",
+"tier": "early",
+"region": "us",
 "news": [
 {
 "t": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
@@ -1781,7 +1854,7 @@
 {
 "id": "c-scale-ai-physical-ai",
 "name": "Scale AI (Physical AI)",
-"layer": "data",
+"layer": "physical_ai_tooling",
 "hq": "San Francisco",
 "us": true,
 "round": "Meta minority investment · Jun 2025",
@@ -1825,7 +1898,10 @@
 "verify": "V",
 "audit_note": "Meta's June 2025 investment valued Scale at over $29B (amount and stake not stated by Scale). The 100k+ production hours and the UR AI Trainer partnership (GTC, Mar 2026) are confirmed.",
 "std": "Data: robot training data",
-"group": "infra",
+"group": "models",
+"old_layer": "data",
+"tier": "growth",
+"region": "us",
 "news": [],
 "val_usd": 29000000000.0,
 "round_ym": "2025-06",
@@ -1839,7 +1915,7 @@
 {
 "id": "c-build-ai",
 "name": "Build AI",
-"layer": "data",
+"layer": "physical_ai_tooling",
 "hq": "United States",
 "us": true,
 "round": "$15M total (incl. $5M seed · Sep 2025) · Dec 2025",
@@ -1883,7 +1959,10 @@
 "verify": "S",
 "audit_note": "$5M seed (Sep 2025, Abstract/Pear/HF0) confirmed by two sources. Humanoids Daily says total raised reached $15M by Dec 2025 (single source). HQ not stated in any opened page. No 2026 round found.",
 "std": "Data: robot training data",
-"group": "infra",
+"group": "models",
+"old_layer": "data",
+"tier": "early",
+"region": "us",
 "news": [],
 "val_usd": null,
 "round_ym": "2025-09",
@@ -1897,7 +1976,7 @@
 {
 "id": "c-encord",
 "name": "Encord",
-"layer": "data",
+"layer": "physical_ai_tooling",
 "hq": "London / San Francisco",
 "us": false,
 "round": "$60M Series C · Feb 2026",
@@ -1937,7 +2016,10 @@
 "verify": "V",
 "audit_note": "The $60M Series C led by Wellington, Feb 2026, is confirmed ($110M total raised). No valuation was disclosed. No later round was found. HQ is given loosely as San Francisco / London.",
 "std": "Data: robot training data",
-"group": "infra",
+"group": "models",
+"old_layer": "data",
+"tier": "growth",
+"region": "other",
 "news": [],
 "val_usd": null,
 "round_ym": "2026-02",
@@ -1951,7 +2033,7 @@
 {
 "id": "c-foxglove",
 "name": "Foxglove",
-"layer": "devtools",
+"layer": "physical_ai_tooling",
 "hq": "San Francisco",
 "us": true,
 "round": "$40M Series B · Nov 2025",
@@ -1991,7 +2073,10 @@
 "verify": "V",
 "audit_note": "San Francisco, $40M Series B led by Bessemer with Eclipse and Amplify confirmed. Total raised >$58M. No newer round found.",
 "std": "Software: data and MLOps tooling",
-"group": "infra",
+"group": "models",
+"old_layer": "devtools",
+"tier": "early",
+"region": "us",
 "news": [],
 "val_usd": null,
 "round_ym": "2025-11",
@@ -2005,7 +2090,7 @@
 {
 "id": "c-rerun",
 "name": "Rerun",
-"layer": "devtools",
+"layer": "physical_ai_tooling",
 "hq": "Stockholm (Sweden)",
 "us": false,
 "round": "$17M seed · Mar 2025",
@@ -2045,7 +2130,10 @@
 "verify": "V",
 "audit_note": "Press release and TechCrunch confirm $17M seed led by Point Nine (Mar 20, 2025), Stockholm HQ. Release lists LeRobot among projects using Rerun. Web search budget ran out before a check for any 2026 round could be completed. None seen in earlier results.",
 "std": "Software: data and MLOps tooling",
-"group": "infra",
+"group": "models",
+"old_layer": "devtools",
+"tier": "early",
+"region": "other",
 "news": [],
 "val_usd": null,
 "round_ym": "2025-03",
@@ -2059,7 +2147,7 @@
 {
 "id": "c-roboflow",
 "name": "Roboflow",
-"layer": "devtools",
+"layer": "physical_ai_tooling",
 "hq": "Des Moines, IA",
 "us": true,
 "round": "$40M Series B · Nov 2024",
@@ -2098,7 +2186,10 @@
 "verify": "V",
 "audit_note": "$40M Series B led by GV, Nov 19 2024, confirmed by company post. Wikipedia gives Des Moines, IA HQ and $63.4M raised as of 2024. No later round found, but search budget ran out before a full post-2024 check.",
 "std": "Software: data and MLOps tooling",
-"group": "infra",
+"group": "models",
+"old_layer": "devtools",
+"tier": "early",
+"region": "us",
 "news": [],
 "val_usd": null,
 "round_ym": "2024-11",
@@ -2112,7 +2203,7 @@
 {
 "id": "c-hugging-face-lerobot",
 "name": "Hugging Face LeRobot",
-"layer": "devtools",
+"layer": "physical_ai_tooling",
 "hq": "New York / Paris",
 "us": true,
 "round": "Open source · bought Pollen Robotics in 2025",
@@ -2148,7 +2239,10 @@
 "verify": "C",
 "audit_note": "Hugging Face's own LeRobot page confirms the open robot-learning library, ~196 datasets, a SmolVLA model and Reachy 2 support. The 2025 Pollen Robotics acquisition and HQ were not confirmed from an opened page (search budget exhausted).",
 "std": "Software: data and MLOps tooling",
-"group": "infra",
+"group": "models",
+"old_layer": "devtools",
+"tier": "growth",
+"region": "us",
 "news": [
 {
 "t": "There’s a lot of open-source robotics data all of a sudden",
@@ -2188,7 +2282,7 @@
 {
 "id": "c-world-labs",
 "name": "World Labs",
-"layer": "sim",
+"layer": "world_models_sim",
 "hq": "San Francisco",
 "us": true,
 "round": "Acquired by AMD for ~$8.2B all-stock (announced Sep 2026, closed Nov 2026) · earlier $1B · Feb 2026",
@@ -2236,7 +2330,10 @@
 "verify": "V",
 "audit_note": "AMD announced the ~$8.2B all-stock deal on Sep 28, 2026 (not Oct) and completed it Nov 16, 2026. Fei-Fei Li became AMD EVP and chief scientist. The ~$5B figure is Bloomberg's Jan 2026 report of talks, not a disclosed valuation. A16z kept from the existing entry but not named in the Feb 2026 round.",
 "std": "Software: simulation and world models",
-"group": "infra",
+"group": "models",
+"old_layer": "sim",
+"tier": "other",
+"region": "us",
 "news": [],
 "val_usd": 5000000000.0,
 "round_ym": "2026-09",
@@ -2250,7 +2347,7 @@
 {
 "id": "c-runway",
 "name": "Runway",
-"layer": "sim",
+"layer": "world_models_sim",
 "hq": "New York",
 "us": true,
 "round": "$315M Series E · Feb 2026",
@@ -2294,7 +2391,10 @@
 "verify": "V",
 "audit_note": "Series E $315M at $5.3B led by General Atlantic confirmed by TechCrunch and Sacra. GWM Robotics variant (policy eval, synthetic data) confirmed on Runway's page. No newer round found in Dec 2026 search.",
 "std": "Software: simulation and world models",
-"group": "infra",
+"group": "models",
+"old_layer": "sim",
+"tier": "growth",
+"region": "us",
 "news": [],
 "val_usd": 5300000000.0,
 "round_ym": "2026-02",
@@ -2308,7 +2408,7 @@
 {
 "id": "c-decart",
 "name": "Decart",
-"layer": "sim",
+"layer": "world_models_sim",
 "hq": "San Francisco / Tel Aviv",
 "us": true,
 "round": "$300M · May 2026",
@@ -2356,7 +2456,10 @@
 "verify": "V",
 "audit_note": "$300M (May 2026) led by Radical at ~$4B confirmed by several outlets. TNW said valuation undisclosed. Contrary lists Tel Aviv HQ with SF/NY offices and labels the round Series C. Anthropic acquisition talks reported Aug 2026 and abandoned Sep 2026 per Bloomberg via TNW.",
 "std": "Software: simulation and world models",
-"group": "infra",
+"group": "models",
+"old_layer": "sim",
+"tier": "growth",
+"region": "us",
 "news": [],
 "val_usd": 4000000000.0,
 "round_ym": "2026-05",
@@ -2370,7 +2473,7 @@
 {
 "id": "c-odyssey",
 "name": "Odyssey",
-"layer": "sim",
+"layer": "world_models_sim",
 "hq": "Bay Area",
 "us": true,
 "round": "Seed $9M · Jul 2024 (GV lead) · Series A $18M · Nov 2024 (EQT Ventures lead) · strategic · Feb 2026 (NVentures, Samsung Next) · Series B $310M · Jun 2026 (Natural Capital lead) · ~$337M total",
@@ -2410,7 +2513,10 @@
 "verify": "V",
 "audit_note": "TechCrunch and TNW confirm $310M Series B led by Natural Capital at $1.45B, $337M total, Amazon/AMD/GV/EQT/In-Q-Tel and angels, and the Trainium tie-in. Seed (GV lead), Feb 2026 strategic round, Air Street, DCVC and Samsung Next were not confirmed on opened pages. TNW says staff are in Palo Alto, London and Zurich with no formal HQ.",
 "std": "Software: simulation and world models",
-"group": "infra",
+"group": "models",
+"old_layer": "sim",
+"tier": "early",
+"region": "us",
 "news": [],
 "val_usd": 1450000000.0,
 "round_ym": "2024-07",
@@ -2424,7 +2530,7 @@
 {
 "id": "c-applied-intuition",
 "name": "Applied Intuition",
-"layer": "sim",
+"layer": "world_models_sim",
 "hq": "Mountain View, CA",
 "us": true,
 "round": "$600M Series F · Jun 2025 · $1.5B+ round in talks · Nov 2026",
@@ -2472,7 +2578,10 @@
 "verify": "V",
 "audit_note": "Series F ($600M incl. tender, BlackRock and Kleiner co-led, $15B) confirmed by company page. Nov 11, 2026 Bloomberg report of $1.5B+ at ~$30B led by General Catalyst relayed by two secondaries (one says $30B may be pre-money). No close found as of check. Web search budget ran out before a final check.",
 "std": "Software: simulation and world models",
-"group": "infra",
+"group": "models",
+"old_layer": "sim",
+"tier": "growth",
+"region": "us",
 "news": [],
 "val_usd": 15000000000.0,
 "round_ym": "2025-06",
@@ -2486,7 +2595,7 @@
 {
 "id": "c-ami-labs",
 "name": "AMI Labs",
-"layer": "sim",
+"layer": "world_models_sim",
 "hq": "Paris (France)",
 "us": false,
 "round": "$1.03B · Mar 2026",
@@ -2522,7 +2631,10 @@
 "verify": "S",
 "audit_note": "TechCrunch confirms $1.03B (~€890M), $3.5B pre-money, Paris HQ and the co-lead syndicate. It does not label the round a seed. No later event checked (search budget exhausted).",
 "std": "Software: simulation and world models",
-"group": "infra",
+"group": "models",
+"old_layer": "sim",
+"tier": "early",
+"region": "other",
 "news": [],
 "val_usd": 3500000000.0,
 "round_ym": "2026-03",
@@ -2536,7 +2648,7 @@
 {
 "id": "c-safeworld",
 "name": "SafeWorld",
-"layer": "eval",
+"layer": "physical_ai_tooling",
 "hq": "Palo Alto, CA (CMU roots)",
 "us": true,
 "round": "$12.2M seed · Oct 2026",
@@ -2579,7 +2691,10 @@
 "verify": "V",
 "audit_note": "The $12.2M seed (Oct 2026) co-led by Shine and a16z speedrun is confirmed. Co-founder Ding Zhao directs CMU's Safe AI Lab. The AI Insider gives the HQ as Palo Alto. The other pages do not state one.",
 "std": "Services: testing, safety and certification",
-"group": "infra",
+"group": "models",
+"old_layer": "eval",
+"tier": "early",
+"region": "us",
 "news": [
 {
 "t": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
@@ -2605,7 +2720,7 @@
 {
 "id": "c-robocurve",
 "name": "Robocurve",
-"layer": "eval",
+"layer": "physical_ai_tooling",
 "hq": "San Francisco",
 "us": true,
 "round": "$10M seed · Sep 2026",
@@ -2644,7 +2759,10 @@
 "verify": "S",
 "audit_note": "$10M seed led by Initialized (Sep 2026) confirmed by one secondary source. San Francisco location, robocurve.org and YC S26 batch from YC's listing. Public Benefit Corporation doing open-source real-robot evals.",
 "std": "Services: testing, safety and certification",
-"group": "infra",
+"group": "models",
+"old_layer": "eval",
+"tier": "early",
+"region": "us",
 "news": [],
 "val_usd": null,
 "round_ym": "2026-09",
@@ -2658,7 +2776,7 @@
 {
 "id": "c-fort-robotics",
 "name": "FORT Robotics",
-"layer": "eval",
+"layer": "physical_ai_tooling",
 "hq": "Philadelphia, PA",
 "us": true,
 "round": "SPAC with Newbury Street II, ~$201M gross (no redemptions) · S-4 filed Nov 2026 · closing Q4 2026–Q1 2027 · to list as FROB",
@@ -2698,7 +2816,10 @@
 "verify": "V",
 "audit_note": "Deal terms ($201M gross, $556.6M value) from The Robot Report. Nov 2026 SEC filing says S-4 not yet effective, closing now Q4 2026 or Q1 2027, Nasdaq ticker FROB, Tiger Global added $10M PIPE. Not closed as of the latest opened filing.",
 "std": "Services: testing, safety and certification",
-"group": "infra",
+"group": "models",
+"old_layer": "eval",
+"tier": "listed",
+"region": "us",
 "news": [],
 "val_usd": 556600000.0,
 "round_ym": "2026-11",
@@ -2712,7 +2833,7 @@
 {
 "id": "c-foretellix",
 "name": "Foretellix",
-"layer": "eval",
+"layer": "physical_ai_tooling",
 "hq": "Tel Aviv (Israel)",
 "us": false,
 "round": "$85M Series C · Dec 2023",
@@ -2752,7 +2873,10 @@
 "verify": "V",
 "audit_note": "Series C closed at $85M in Dec 2023 (first close $43M May 2023) led by 83North. Total funding $135M. No newer round found. Calcalist reports an ~18% layoff in Jan 2026. Tel Aviv HQ not stated on opened pages.",
 "std": "Services: testing, safety and certification",
-"group": "infra",
+"group": "models",
+"old_layer": "eval",
+"tier": "growth",
+"region": "other",
 "news": [],
 "val_usd": null,
 "round_ym": "2023-12",
@@ -2766,7 +2890,7 @@
 {
 "id": "c-physical-intelligence",
 "name": "Physical Intelligence",
-"layer": "brain",
+"layer": "robot_models",
 "hq": "San Francisco",
 "us": true,
 "round": "Series C ~$1.05B at ~$11B · May 2026 (Founders Fund lead · Lightspeed, Thrive, Lux) · $1B+ at ~$20B in talks (Avenir, Lux) · Oct 2026 · ~$2.1B raised to date",
@@ -2810,7 +2934,10 @@
 "verify": "V",
 "audit_note": "May 2026 round (~$1B–1.05B, Founders Fund lead, Lightspeed new, Thrive and Lux) confirmed. Valuation reported as 'north of $11B' / ~$11B–11.2B in filings / ~$11.5B (AI Weekly). $1B+ at ~$20B led by Avenir and Lux reported as talks on Oct 27, 2026. No close found.",
 "std": "Software: robot foundation models",
-"group": "intel",
+"group": "machines",
+"old_layer": "brain",
+"tier": "growth",
+"region": "us",
 "news": [
 {
 "t": "Video Friday: Albatross Falls, Spins, Self-Rights, and Sails Away",
@@ -2839,7 +2966,7 @@
 {
 "id": "c-skild-ai",
 "name": "Skild AI",
-"layer": "brain",
+"layer": "robot_models",
 "hq": "Pittsburgh, PA",
 "us": true,
 "round": "~$1.4B · Jan 2026",
@@ -2883,7 +3010,10 @@
 "verify": "V",
 "audit_note": "~$1.4B round at $14B+ led by SoftBank with NVentures, Bezos, Lightspeed, Sequoia, Samsung confirmed by press release. Dateline Pittsburgh. ~$30M 2025 revenue (TNW) and $100M ARR (Sep 2026) confirmed. No newer closed round found.",
 "std": "Software: robot foundation models",
-"group": "intel",
+"group": "machines",
+"old_layer": "brain",
+"tier": "growth",
+"region": "us",
 "news": [],
 "val_usd": 14000000000.0,
 "round_ym": "2026-01",
@@ -2897,7 +3027,7 @@
 {
 "id": "c-fieldai",
 "name": "FieldAI",
-"layer": "brain",
+"layer": "robot_models",
 "hq": "Irvine, CA",
 "us": true,
 "round": "$314M · Aug 2025 · ~$700M at ~$10B · Oct 2026 (reported)",
@@ -2945,7 +3075,10 @@
 "verify": "S",
 "audit_note": "2025: $314M co-led by Bezos Expeditions, Prysm, Temasek ($405M total, ~$2B). Irvine HQ. Oct 2026 round rests on one Business Insider report: its headline (via DNYUZ/AI Weekly) says closed, while SiliconANGLE and OCBJ say only a nonbinding term sheet. No lead named and no company confirmation. $135M+ revenue and contracts is per SiliconANGLE citing BI.",
 "std": "Software: robot foundation models",
-"group": "intel",
+"group": "machines",
+"old_layer": "brain",
+"tier": "growth",
+"region": "us",
 "news": [],
 "val_usd": 2000000000.0,
 "round_ym": "2025-08",
@@ -2959,7 +3092,7 @@
 {
 "id": "c-genesis-ai",
 "name": "Genesis AI",
-"layer": "brain",
+"layer": "robot_models",
 "hq": "San Carlos, CA / Paris",
 "us": true,
 "round": "$105M seed · Jul 2025 · $500M Series A · Nov 2026",
@@ -3003,7 +3136,10 @@
 "verify": "V",
 "audit_note": "The $500M round closed as a Series A on 17 Nov 2026 (Khosla, Premji, Eclipse). TechCrunch gives no valuation, so the $3B talks figure is unconfirmed for the final round. Robot Report gives San Carlos, CA as HQ. The Paris office was not confirmed on an opened page.",
 "std": "Software: robot foundation models",
-"group": "intel",
+"group": "machines",
+"old_layer": "brain",
+"tier": "early",
+"region": "us",
 "news": [
 {
 "t": "Genesis AI raises $500M to deploy glove-wearing robots",
@@ -3028,7 +3164,7 @@
 {
 "id": "c-generalist-ai",
 "name": "Generalist AI",
-"layer": "brain",
+"layer": "robot_models",
 "hq": "San Mateo, CA",
 "us": true,
 "round": "$400M · Jun 2026",
@@ -3072,7 +3208,10 @@
 "verify": "V",
 "audit_note": "The $400M round at $2B (Jun 4, 2026, led by Radical) and the San Mateo HQ are confirmed. GEN-1 pretraining uses data from low-cost wearables on humans (~500k hours of real-world data). No later round was found.",
 "std": "Software: robot foundation models",
-"group": "intel",
+"group": "machines",
+"old_layer": "brain",
+"tier": "early",
+"region": "us",
 "news": [],
 "val_usd": 2000000000.0,
 "round_ym": "2026-06",
@@ -3086,7 +3225,7 @@
 {
 "id": "c-mind-robotics",
 "name": "Mind Robotics",
-"layer": "brain",
+"layer": "robot_models",
 "hq": "United States (Rivian spinout)",
 "us": true,
 "round": "$115M seed · late 2025 · $500M Series A · Mar 2026 · $400M · May 2026",
@@ -3134,7 +3273,10 @@
 "verify": "V",
 "audit_note": "$3.4B valuation (Reuters. Up from ~$2B at Series A) and Kleiner Perkins lead confirmed. No source calls the May round a 'Series B'. Seed dated only 'late 2025'. HQ not confirmed by any opened page. No later round checked (search budget ran out).",
 "std": "Software: robot foundation models",
-"group": "intel",
+"group": "machines",
+"old_layer": "brain",
+"tier": "early",
+"region": "us",
 "news": [],
 "val_usd": 3400000000.0,
 "round_ym": "2026-03",
@@ -3148,7 +3290,7 @@
 {
 "id": "c-dyna-robotics",
 "name": "Dyna Robotics",
-"layer": "brain",
+"layer": "robot_models",
 "hq": "Palo Alto, CA",
 "us": true,
 "round": "$120M Series A · Sep 2025 · $300M at $3B in talks (DCVC expected lead) · Dec 2026",
@@ -3192,7 +3334,10 @@
 "verify": "V",
 "audit_note": "Series A $120M (Sep 2025), Palo Alto HQ and >$600M post-money confirmed (Sacra). New: Business Insider via Dealroom reports talks for $300M at $3B with DCVC expected to lead (Dec 4, 2026), not closed.",
 "std": "Software: robot foundation models",
-"group": "intel",
+"group": "machines",
+"old_layer": "brain",
+"tier": "early",
+"region": "us",
 "news": [],
 "val_usd": 600000000.0,
 "round_ym": "2025-09",
@@ -3206,7 +3351,7 @@
 {
 "id": "c-project-prometheus",
 "name": "Project Prometheus",
-"layer": "brain",
+"layer": "robot_models",
 "hq": "San Francisco",
 "us": true,
 "round": "$6.2B · Nov 2025 · $12B · Jun 2026",
@@ -3246,7 +3391,10 @@
 "verify": "V",
 "audit_note": "Semafor and Sacra both confirm the $12B round at ~$41B with Bezos and Vik Bajaj as co-CEOs. Sacra adds the $6.2B Nov 2025 launch financing and San Francisco HQ (offices in London, Zurich).",
 "std": "Software: robot foundation models",
-"group": "intel",
+"group": "machines",
+"old_layer": "brain",
+"tier": "growth",
+"region": "us",
 "news": [],
 "val_usd": 41000000000.0,
 "round_ym": "2025-11",
@@ -3260,7 +3408,7 @@
 {
 "id": "c-formic",
 "name": "Formic",
-"layer": "mw",
+"layer": "deployment_raas",
 "hq": "Chicago, IL",
 "us": true,
 "round": "$50M incl. Series B equity and debt · Oct 2026",
@@ -3295,7 +3443,10 @@
 "verify": "S",
 "audit_note": "One secondary source confirms $50M (Series B plus S2G debt) led by Mercato, Chicago HQ, RaaS model and 97% renewal rate. Not cross-checked against a company release.",
 "std": "Software: robot middleware, OS and fleet management",
-"group": "intel",
+"group": "machines",
+"old_layer": "mw",
+"tier": "early",
+"region": "us",
 "news": [],
 "val_usd": null,
 "round_ym": "2026-10",
@@ -3309,7 +3460,7 @@
 {
 "id": "c-viam",
 "name": "Viam",
-"layer": "mw",
+"layer": "deployment_raas",
 "hq": "New York",
 "us": true,
 "round": "$30M Series C · Mar 2025",
@@ -3344,7 +3495,10 @@
 "verify": "V",
 "audit_note": "Company press release confirms $30M Series C led by USV, Mar 3 2025, $117M raised in total, New York HQ. No newer round seen in search results.",
 "std": "Software: robot middleware, OS and fleet management",
-"group": "intel",
+"group": "machines",
+"old_layer": "mw",
+"tier": "growth",
+"region": "us",
 "news": [],
 "val_usd": null,
 "round_ym": "2025-03",
@@ -3358,7 +3512,7 @@
 {
 "id": "c-intrinsic",
 "name": "Intrinsic",
-"layer": "mw",
+"layer": "deployment_raas",
 "hq": "Mountain View, CA",
 "us": true,
 "round": "Moved from Alphabet Other Bets into Google · Feb 2026",
@@ -3398,7 +3552,10 @@
 "verify": "V",
 "audit_note": "Move from Other Bets into Google confirmed (Google blog, 25 Feb 2026). 'Steward of ROS 2' overstated: the OSRF stewards ROS. Intrinsic owns the commercial arm OSRC. Mountain View HQ not stated on opened pages.",
 "std": "Software: robot middleware, OS and fleet management",
-"group": "intel",
+"group": "machines",
+"old_layer": "mw",
+"tier": "listed",
+"region": "us",
 "news": [
 {
 "t": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
@@ -3430,7 +3587,7 @@
 {
 "id": "c-vention",
 "name": "Vention",
-"layer": "mw",
+"layer": "industrial_cobots",
 "hq": "Montreal (Canada)",
 "us": false,
 "round": "$110M Series D · Jan 2026",
@@ -3470,7 +3627,10 @@
 "verify": "V",
 "audit_note": "$110M Series D (Jan 27, 2026), Montreal HQ confirmed. BetaKit names Investissement Québec as lead. The press release names no lead. Valuation not disclosed.",
 "std": "Software: robot middleware, OS and fleet management",
-"group": "intel",
+"group": "machines",
+"old_layer": "mw",
+"tier": "growth",
+"region": "other",
 "news": [],
 "val_usd": null,
 "round_ym": "2026-01",
@@ -3484,7 +3644,7 @@
 {
 "id": "c-agibot",
 "name": "AgiBot",
-"layer": "humanoid",
+"layer": "humanoids",
 "hq": "Shanghai, China",
 "us": false,
 "round": "Hong Kong IPO process started · Jul 2026 (target HK$40–50B per investors) · CNY 1–1.5B round near close · Oct 2026 (~CNY 50B) · holds ≥63% of STAR-listed Swancor",
@@ -3532,7 +3692,10 @@
 "verify": "S",
 "audit_note": "Jul 24 2026 AgiBot confirmed starting the HK IPO process. Sina/Caijing (Jul 25) say no prospectus filed yet, while RobotBelt says a filing landed Aug 2 2026, so 'filed' is unresolved. TechNode/Caijing: new round would push IPO past end-2026. Shipments: 5,168 in 2025 (Omdia). H1 2026 9,700 (43.1%, Counterpoint via Humanoid Guide) vs ~8,400 (44%, SAG via TechRepublic). ≥63% stake in Swancor (Shangwei) per RobotBelt.",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
-"group": "robots",
+"group": "machines",
+"old_layer": "humanoid",
+"tier": "listed",
+"region": "cn",
 "news": [],
 "val_usd": null,
 "round_ym": "2026-07",
@@ -3546,7 +3709,7 @@
 {
 "id": "c-figure-ai",
 "name": "Figure AI",
-"layer": "humanoid",
+"layer": "humanoids",
 "hq": "San Jose, CA",
 "us": true,
 "round": "$1B+ Series C · Sep 2025 · $100M employee tender · Jun 2026",
@@ -3586,7 +3749,10 @@
 "verify": "V",
 "audit_note": "Confirmed: the Series C ($1B+ commitments, Parkway lead) at $39B post-money in Sep 2025, the San Jose HQ, and the $100M employee tender in Jun 2026. Not confirmed on the opened pages: the 'one robot per hour' BotQ claim (Sacra gives only 12k to 100k units/yr capacity) and BMW. Later news (Figure 04 design lock, Oct 2026) has no new round.",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
-"group": "robots",
+"group": "machines",
+"old_layer": "humanoid",
+"tier": "growth",
+"region": "us",
 "news": [],
 "val_usd": 39000000000.0,
 "round_ym": "2025-09",
@@ -3600,7 +3766,7 @@
 {
 "id": "c-tesla-optimus",
 "name": "Tesla Optimus",
-"layer": "humanoid",
+"layer": "humanoids",
 "hq": "Fremont / Austin",
 "us": true,
 "round": "Internal program · early production in Fremont since Oct 2026",
@@ -3644,7 +3810,10 @@
 "verify": "V",
 "audit_note": "Fremont early production and end-2027 external delivery target confirmed. 'V3 ramping' not confirmed by the opened pages, so it was removed from the description.",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
-"group": "robots",
+"group": "machines",
+"old_layer": "humanoid",
+"tier": "listed",
+"region": "us",
 "news": [
 {
 "t": "Tesla starts Optimus robot production in California as profit falls 43%",
@@ -3674,7 +3843,7 @@
 {
 "id": "c-agility-robotics",
 "name": "Agility Robotics",
-"layer": "humanoid",
+"layer": "humanoids",
 "hq": "Salem, OR",
 "us": true,
 "round": "De-SPAC with Churchill Capital XI, trading as AGLT since 5 Nov 2026 · ~$465M raised · closed day one at $11.49 vs $10",
@@ -3722,7 +3891,10 @@
 "verify": "V",
 "audit_note": "Closing 4 Nov, AGLT from 5 Nov, ~$465M gross ($164M trust, $201M Foxconn-led PIPE, $100M round), $11.49 first close and 2025 revenue $1.78M confirmed. $2.5B pre-money from Crypto Briefing. Other pages say '$2.5B SPAC merger' without pre/post.",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
-"group": "robots",
+"group": "machines",
+"old_layer": "humanoid",
+"tier": "listed",
+"region": "us",
 "news": [
 {
 "t": "Video Friday: Room-Scale Cable-Driven Home Robot Tidies Up",
@@ -3774,7 +3946,7 @@
 {
 "id": "c-apptronik",
 "name": "Apptronik",
-"layer": "humanoid",
+"layer": "humanoids",
 "hq": "Austin, TX",
 "us": true,
 "round": "$520M Series A extension · Feb 2026",
@@ -3820,7 +3992,10 @@
 "verify": "V",
 "audit_note": "$520M Series A-X (Feb 2026), Austin, Gemini Robotics partnership confirmed. Bloomberg gives >$5.5B, press release only says 3x the Series A price (TechCrunch headline says $5B+). XMAQUINA is not named among round investors (it claims a stake separately). No newer round found.",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
-"group": "robots",
+"group": "machines",
+"old_layer": "humanoid",
+"tier": "early",
+"region": "us",
 "news": [
 {
 "t": "Video Friday: NASA PROMISEs a New Moon Rover",
@@ -3861,7 +4036,7 @@
 {
 "id": "c-1x-technologies",
 "name": "1X Technologies",
-"layer": "humanoid",
+"layer": "humanoids",
 "hq": "Palo Alto, CA (manufacturing Hayward and Moss, Norway)",
 "us": true,
 "round": "$100M Series B · Jan 2024 (EQT lead) · SoftBank in talks for majority stake at ~$6B · Aug 2026",
@@ -3909,7 +4084,10 @@
 "verify": "S",
 "audit_note": "Series B and NEO $20k / Hayward 10k-per-year plant confirmed. The '~$7B round' is not supported. The Information (via Reuters) reported SoftBank talks for a majority stake at ~$6B (Aug 2026), unconfirmed by Reuters and no close found. A 2025 raise (sought $1B at $10B. Reportedly got less than half) was not confirmed by a primary source.",
 "std": "ISO 8373 / IFR: service robot (humanoid. Consumer and professional)",
-"group": "robots",
+"group": "machines",
+"old_layer": "humanoid",
+"tier": "early",
+"region": "us",
 "news": [],
 "val_usd": 6000000000.0,
 "round_ym": "2024-01",
@@ -3923,7 +4101,7 @@
 {
 "id": "c-boston-dynamics",
 "name": "Boston Dynamics",
-"layer": "humanoid",
+"layer": "humanoids",
 "hq": "Waltham, MA",
 "us": true,
 "round": "Majority-owned by Hyundai Motor Group",
@@ -3963,7 +4141,10 @@
 "verify": "V",
 "audit_note": "Production Atlas and Hyundai's 30,000-a-year target by 2028 confirmed. The Register calls Hyundai the majority shareholder, so 'wholly owned' was too strong. Waltham HQ not stated in opened pages.",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
-"group": "robots",
+"group": "machines",
+"old_layer": "humanoid",
+"tier": "listed",
+"region": "us",
 "news": [
 {
 "t": "Video Friday: The Robot You’ll Want to Hug",
@@ -4082,7 +4263,7 @@
 {
 "id": "c-anduril",
 "name": "Anduril",
-"layer": "vertical",
+"layer": "defense_autonomy",
 "hq": "Costa Mesa, CA",
 "us": true,
 "round": "$5B Series H · May 2026 · ~$1.3B employee tender at ~$90B · Oct–Nov 2026",
@@ -4126,7 +4307,10 @@
 "verify": "V",
 "audit_note": "Series H ($5B at $61B, leads Thrive and a16z) and the tender (cap ~$1.3B, $94.80/share, open Oct 13 to Nov 9, 2026, confirmed by Anduril to CNBC) confirmed. Costa Mesa HQ per OCBJ. The Contrary report's $4.3B revenue is a projection for 2026, while Bloomberg puts 2025 revenue at $2.2B.",
 "std": "Defense autonomy (outside IFR service-robot scope)",
-"group": "robots",
+"group": "machines",
+"old_layer": "vertical",
+"tier": "growth",
+"region": "us",
 "news": [],
 "val_usd": 61000000000.0,
 "round_ym": "2026-05",
@@ -4140,7 +4324,7 @@
 {
 "id": "c-shield-ai",
 "name": "Shield AI",
-"layer": "vertical",
+"layer": "defense_autonomy",
 "hq": "San Diego, CA",
 "us": true,
 "round": "$1.5B Series G + $500M preferred · Mar 2026 · $2.5B raise incl. $1B Series H · Nov 2026",
@@ -4184,7 +4368,10 @@
 "verify": "V",
 "audit_note": "Nov 2026: $2.5B raise = $1B Series H at $28.8B post + $1B Blackstone structured equity + $500M JPMorgan debt, not a $2B Series H. $12.7B was the Mar 2026 Series G valuation. Echodyne deal ($4.8B at close + $500M earn-out) pending, expected early 2027.",
 "std": "Defense autonomy (outside IFR service-robot scope)",
-"group": "robots",
+"group": "machines",
+"old_layer": "vertical",
+"tier": "growth",
+"region": "us",
 "news": [],
 "val_usd": 28800000000.0,
 "round_ym": "2026-03",
@@ -4198,7 +4385,7 @@
 {
 "id": "c-saronic",
 "name": "Saronic",
-"layer": "vertical",
+"layer": "defense_autonomy",
 "hq": "Austin, TX",
 "us": true,
 "round": "$1.75B Series D · Mar 2026",
@@ -4234,7 +4421,10 @@
 "verify": "V",
 "audit_note": "Austin HQ, $1.75B Series D at $9.25B led by Kleiner Perkins confirmed by company release. No newer priced round found (only third-party pre-IPO estimates).",
 "std": "Defense autonomy (outside IFR service-robot scope)",
-"group": "robots",
+"group": "machines",
+"old_layer": "vertical",
+"tier": "growth",
+"region": "us",
 "news": [],
 "val_usd": 9250000000.0,
 "round_ym": "2026-03",
@@ -4248,7 +4438,7 @@
 {
 "id": "c-zipline",
 "name": "Zipline",
-"layer": "vertical",
+"layer": "mobile_logistics",
 "hq": "South San Francisco",
 "us": true,
 "round": "$1.5B · Nov 2026",
@@ -4290,7 +4480,10 @@
 "verify": "V",
 "audit_note": "Two independent pages confirm $1.5B at $21.5B post-money (Nov 5, 2026) led by Paradigm, WCM and Layer Global, plus the 300-site Walmart expansion. HQ city not stated on these pages.",
 "std": "ISO 8373 / IFR: professional service robot (delivery drones)",
-"group": "robots",
+"group": "machines",
+"old_layer": "vertical",
+"tier": "growth",
+"region": "us",
 "news": [
 {
 "t": "Are Drone Ports the Next Annoying Tech Neighbor?",
@@ -4316,7 +4509,7 @@
 {
 "id": "c-hadrian",
 "name": "Hadrian",
-"layer": "vertical",
+"layer": "vertical_robots",
 "hq": "Los Angeles area",
 "us": true,
 "round": "$1.37B Series D · Aug 2026",
@@ -4356,7 +4549,10 @@
 "verify": "V",
 "audit_note": "$1.37B Series D at $7.87B (Aug 6, 2026) anchored by JPMorgan's Strategic Investment Group confirmed by two sources. Axios says a new Los Angeles HQ is planned. Exact current HQ city not stated.",
 "std": "Robotic manufacturing (factory operator)",
-"group": "robots",
+"group": "machines",
+"old_layer": "vertical",
+"tier": "growth",
+"region": "us",
 "news": [],
 "val_usd": 7900000000.0,
 "round_ym": "2026-08",
@@ -4370,7 +4566,7 @@
 {
 "id": "c-bedrock-robotics",
 "name": "Bedrock Robotics",
-"layer": "vertical",
+"layer": "vertical_robots",
 "hq": "San Francisco",
 "us": true,
 "round": "$80M seed + A · Jul 2025 · $270M B · Feb 2026 · $600M C · Oct 2026",
@@ -4410,7 +4606,10 @@
 "verify": "V",
 "audit_note": "$600M Series C at $4.1B post, Oct 26 2026, co-led by CapitalG and Emergence. $270M Feb 2026 at $1.75B. ~$1B total. San Francisco HQ. The $80M seed+A of Jul 2025 was not reconfirmed (search budget exhausted).",
 "std": "ISO 8373 / IFR: professional service robot",
-"group": "robots",
+"group": "machines",
+"old_layer": "vertical",
+"tier": "growth",
+"region": "us",
 "news": [],
 "val_usd": 4099999999.9999995,
 "round_ym": "2025-07",
@@ -4424,7 +4623,7 @@
 {
 "id": "c-path-robotics",
 "name": "Path Robotics",
-"layer": "vertical",
+"layer": "industrial_cobots",
 "hq": "Columbus, OH",
 "us": true,
 "round": "$300M Series E · Nov 2026",
@@ -4464,7 +4663,10 @@
 "verify": "V",
 "audit_note": "$300M Series E at $2.45B post-money, Georgian lead, 10 Nov 2026, Columbus OH, and customers HII and Lockheed Martin all confirmed by two sources.",
 "std": "ISO 8373 / IFR: industrial robot (welding)",
-"group": "robots",
+"group": "machines",
+"old_layer": "vertical",
+"tier": "growth",
+"region": "us",
 "news": [],
 "val_usd": 2450000000.0,
 "round_ym": "2026-11",
@@ -4478,7 +4680,7 @@
 {
 "id": "c-dexterity",
 "name": "Dexterity",
-"layer": "vertical",
+"layer": "mobile_logistics",
 "hq": "Redwood City, CA",
 "us": true,
 "round": "$95M · Mar 2025",
@@ -4518,7 +4720,10 @@
 "verify": "V",
 "audit_note": "$95M at $1.65B post-money (Mar 2025), Lightspeed and Sumitomo, Redwood City HQ, Mech, FedEx and UPS customers confirmed. No newer round seen, but the search budget ran out before a full 2026 check.",
 "std": "ISO 8373 / IFR: professional service robot",
-"group": "robots",
+"group": "machines",
+"old_layer": "vertical",
+"tier": "growth",
+"region": "us",
 "news": [
 {
 "t": "Why humanoids need more than position feedback",
@@ -4580,7 +4785,7 @@
 {
 "id": "c-google-deepmind",
 "name": "Google DeepMind",
-"layer": "bigtech",
+"layer": "bigtech_programs",
 "hq": "London / Mountain View",
 "us": true,
 "round": "Gemini Robotics 2 · 30 Jul 2026",
@@ -4616,7 +4821,10 @@
 "verify": "V",
 "audit_note": "Gemini Robotics 2 (whole-body VLA shown on Apptronik Apollo 2), ER 2 planner and On-Device 2 confirmed on DeepMind's own blog dated 30 Jul 2026. Genie 3 and MuJoCo not rechecked.",
 "std": "Corporate program",
-"group": "eco",
+"group": "ecosystem",
+"old_layer": "bigtech",
+"tier": "listed",
+"region": "us",
 "news": [
 {
 "t": "Video Friday: When Two Robots Become One",
@@ -4649,7 +4857,7 @@
 {
 "id": "c-nvidia-gr00t-isaac",
 "name": "NVIDIA GR00T / Isaac",
-"layer": "bigtech",
+"layer": "bigtech_programs",
 "hq": "Santa Clara, CA",
 "us": true,
 "round": "GR00T 2 · 9 Nov 2026 · Newton 1.0 · Mar 2026",
@@ -4693,7 +4901,10 @@
 "verify": "S",
 "audit_note": "GR00T 2 'open world action model' (Nov 9, 2026), Isaac Lab 3.0 and Newton 1.0 (Mar 2026) confirmed by secondary press. Cosmos 3 and Halos were not mentioned on the opened pages (GR00T 2 is 'built on Cosmos', no version).",
 "std": "Corporate program",
-"group": "eco",
+"group": "ecosystem",
+"old_layer": "bigtech",
+"tier": "listed",
+"region": "us",
 "news": [
 {
 "t": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
@@ -4737,7 +4948,7 @@
 {
 "id": "c-openai",
 "name": "OpenAI",
-"layer": "bigtech",
+"layer": "bigtech_programs",
 "hq": "San Francisco",
 "us": true,
 "round": "Confirmed it will build a humanoid (demo target 2027) · Sep 2026 · stand-alone robotics team folded into Research and Applied · Nov 2026",
@@ -4785,7 +4996,10 @@
 "verify": "V",
 "audit_note": "Humanoid confirmation (Altman, Aug–Sep 2026 interviews. Sources differ on exact dates) and Nov 13, 2026 reorganisation confirmed. The GPT-6 Astra 'high-level planner' use was by Stanford/Caltech researchers (HomeBody on a Unitree G1, The Decoder Sep 2026), not an OpenAI robot, so it was removed from the description.",
 "std": "Corporate program",
-"group": "eco",
+"group": "ecosystem",
+"old_layer": "bigtech",
+"tier": "listed",
+"region": "us",
 "news": [
 {
 "t": "Former OpenAI science lead launches Warp Science to automate wet labs with robots",
@@ -4810,7 +5024,7 @@
 {
 "id": "c-amazon",
 "name": "Amazon",
-"layer": "bigtech",
+"layer": "bigtech_programs",
 "hq": "Seattle / San Francisco",
 "us": true,
 "round": "Bought Fauna and Rivr · 2026",
@@ -4846,7 +5060,10 @@
 "verify": "C",
 "audit_note": "Amazon Science lists Fauna Robotics as 'an Amazon company'. Rivr purchase, FAR/ex-Covariant team and 1M+ robots not confirmed in opened pages.",
 "std": "Corporate program",
-"group": "eco",
+"group": "ecosystem",
+"old_layer": "bigtech",
+"tier": "listed",
+"region": "us",
 "news": [
 {
 "t": "Video Friday: NASA PROMISEs a New Moon Rover",
@@ -4927,7 +5144,7 @@
 {
 "id": "c-meta",
 "name": "Meta",
-"layer": "bigtech",
+"layer": "bigtech_programs",
 "hq": "Menlo Park, CA",
 "us": true,
 "round": "Bought Assured Robot Intelligence · May 2026",
@@ -4967,7 +5184,10 @@
 "verify": "V",
 "audit_note": "Acquisition of Assured Robot Intelligence (May 2026, terms undisclosed) with the team joining Superintelligence Labs confirmed by two outlets.",
 "std": "Corporate program",
-"group": "eco",
+"group": "ecosystem",
+"old_layer": "bigtech",
+"tier": "listed",
+"region": "us",
 "news": [
 {
 "t": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
@@ -4998,7 +5218,7 @@
 {
 "id": "c-microsoft",
 "name": "Microsoft",
-"layer": "bigtech",
+"layer": "bigtech_programs",
 "hq": "Redmond, WA",
 "us": true,
 "round": "Rho-alpha VLA · Jan 2026",
@@ -5038,7 +5258,10 @@
 "verify": "V",
 "audit_note": "Rho-alpha (Jan 2026) is confirmed as a VLA with tactile sensing. Microsoft calls it its first robotics model derived from the Phi series, not its first robotics model overall.",
 "std": "Corporate program",
-"group": "eco",
+"group": "ecosystem",
+"old_layer": "bigtech",
+"tier": "listed",
+"region": "us",
 "news": [],
 "ticker": {
 "tv": "NASDAQ:MSFT",
@@ -5057,7 +5280,7 @@
 {
 "id": "c-config",
 "name": "Config",
-"layer": "data",
+"layer": "physical_ai_tooling",
 "hq": "San Jose / Seoul",
 "us": true,
 "round": "$27M seed · May 2026",
@@ -5097,7 +5320,10 @@
 "verify": "V",
 "audit_note": "$27M seed led by Samsung Venture Investment, >$200M valuation, San Jose/Seoul confirmed. Data figure in entry (10k hours) is wrong: TechCrunch says 100k+ hours. Sacra cites a 200k+ hour catalog across 10k+ tasks.",
 "std": "Data: robot training data",
-"group": "infra",
+"group": "models",
+"old_layer": "data",
+"tier": "early",
+"region": "us",
 "news": [],
 "val_usd": 200000000.0,
 "round_ym": "2026-05",
@@ -5111,7 +5337,7 @@
 {
 "id": "c-general-intuition",
 "name": "General Intuition",
-"layer": "sim",
+"layer": "world_models_sim",
 "hq": "New York",
 "us": true,
 "round": "$320M Series A · Jun 2026 · $134M seed · Oct 2025 · $454M total",
@@ -5151,7 +5377,10 @@
 "verify": "V",
 "audit_note": "Entry was outdated: $320M at $2.3B (Jun 2026) confirmed by two sources, New York base. Lead conflicts: TechCrunch says Khosla, The Robot Report says General Catalyst. Prior round reported as $134M (Oct 2025).",
 "std": "Software: simulation and world models",
-"group": "infra",
+"group": "models",
+"old_layer": "sim",
+"tier": "early",
+"region": "us",
 "news": [],
 "val_usd": 2300000000.0,
 "round_ym": "2026-06",
@@ -5165,7 +5394,7 @@
 {
 "id": "c-mimic",
 "name": "Mimic",
-"layer": "hands",
+"layer": "components",
 "hq": "Zurich (Switzerland)",
 "us": false,
 "round": "$16M seed · Nov 2025",
@@ -5205,7 +5434,10 @@
 "verify": "V",
 "audit_note": "$16M seed (Nov 2025) with Elaia (lead per Venture Kick) and Speedinvest confirmed. Zurich HQ. No 2026 round seen in search results.",
 "std": "Robot BOM: end effectors (hands, grippers)",
-"group": "supply",
+"group": "machines",
+"old_layer": "hands",
+"tier": "early",
+"region": "other",
 "news": [
 {
 "t": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
@@ -5241,7 +5473,7 @@
 {
 "id": "c-inria-pinocchio-hucebot",
 "name": "Inria (Pinocchio · HUCEBOT)",
-"layer": "research",
+"layer": "research_public",
 "hq": "Paris area, France",
 "us": false,
 "round": "Public research institute · state-funded",
@@ -5281,7 +5513,10 @@
 "verify": "V",
 "audit_note": "Pinocchio's provenance and the projects built on it are confirmed. HUCEBOT is hosted in Nancy (LORIA / Inria Université de Lorraine) and leads a euROBIN work package. The report names Bleu Robotics (Station F) as a spin-off but its founding year was not confirmed.",
 "std": "Research institute or public program",
-"group": "eco",
+"group": "ecosystem",
+"old_layer": "research",
+"tier": "other",
+"region": "other",
 "news": [],
 "val_usd": null,
 "round_ym": null,
@@ -5295,7 +5530,7 @@
 {
 "id": "c-d-robotics",
 "name": "D-Robotics",
-"layer": "compute",
+"layer": "logic_accel",
 "hq": "Shenzhen, China",
 "us": false,
 "round": "Series C $400M · Sep 2026 (lead Mirae Asset) · ~$670M raised in 2026",
@@ -5339,7 +5574,10 @@
 "verify": "V",
 "audit_note": "Series C ($400M, Mirae lead), ~$670M raised in 2026, investors and 8M+ chips confirmed. 36Kr names TARS and PaXini, not LimX or Leju, among S600 adopters. Dealroom shows a $1–2.5B range but also lists 2026 Series B rounds at $480M and $600M valuations. RDK launch dates not rechecked.",
 "std": "Compute and semiconductors (on-robot and AI infrastructure)",
-"group": "infra",
+"group": "semis",
+"old_layer": "compute",
+"tier": "growth",
+"region": "cn",
 "news": [],
 "val_usd": null,
 "round_ym": "2026-09",
@@ -5353,7 +5591,7 @@
 {
 "id": "c-unitree-robotics",
 "name": "Unitree Robotics",
-"layer": "humanoid",
+"layer": "humanoids",
 "hq": "Hangzhou, China",
 "us": false,
 "round": "IPO on Shanghai STAR Market · 19 Aug 2026 (offer CNY 150.80) · ~$905M raised before listing (Crunchbase)",
@@ -5397,7 +5635,10 @@
 "verify": "V",
 "audit_note": "STAR listing on Aug 19, 2026 at CNY 150.80, first-day close CNY 845 (~CNY 342B market value), 2025 revenue CNY 1.70B (+332%) and profitability confirmed. The ~$905M pre-listing figure (Crunchbase) was not checked.",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
-"group": "robots",
+"group": "machines",
+"old_layer": "humanoid",
+"tier": "listed",
+"region": "cn",
 "news": [
 {
 "t": "Video Friday: The Robot You’ll Want to Hug",
@@ -5506,7 +5747,7 @@
 {
 "id": "c-mila-quebec-ai-institute",
 "name": "Mila (Quebec AI Institute)",
-"layer": "research",
+"layer": "research_public",
 "hq": "Montréal, Canada",
 "us": false,
 "round": "Quebec government grant CAD 36M · Feb 2026 · Anthropic partnership (models for researchers, robotics a named priority) · Jul 2026",
@@ -5537,7 +5778,10 @@
 "verify": "V",
 "audit_note": "Grant ($36M, 27 Feb 2026), Anthropic partnership (14 Jul 2026, robotics a named priority), Inovia fund (US$100M target, ~55 startups) and leaders Larochelle and Pisano all confirmed on Mila's own pages, which serve as primary sources for an institute.",
 "std": "Research institute or public program",
-"group": "eco",
+"group": "ecosystem",
+"old_layer": "research",
+"tier": "other",
+"region": "other",
 "news": [],
 "val_usd": null,
 "round_ym": "2026-02",
@@ -5551,7 +5795,7 @@
 {
 "id": "c-lawzero-yoshua-bengio",
 "name": "LawZero (Yoshua Bengio)",
-"layer": "research",
+"layer": "research_public",
 "hq": "Montréal, Canada",
 "us": false,
 "round": "Up to CAD 300M from Canada and Germany · Sep 2026 (Berlin office planned)",
@@ -5578,7 +5822,10 @@
 "verify": "V",
 "audit_note": "Confirmed: up to CAD 300M from Canada and Germany (Sep 2026) with a Berlin office planned, the Montréal HQ, the Jun 2025 launch with Mila incubation, Scientist AI, chair Maria Eitel and the listed philanthropic funders. Both pages are LawZero's own statements. No independent press was opened.",
 "std": "Research institute or public program",
-"group": "eco",
+"group": "ecosystem",
+"old_layer": "research",
+"tier": "other",
+"region": "other",
 "news": [],
 "val_usd": null,
 "round_ym": "2026-09",
@@ -5592,7 +5839,7 @@
 {
 "id": "c-horizon-robotics",
 "name": "Horizon Robotics (地平线)",
-"layer": "compute",
+"layer": "logic_accel",
 "hq": "Beijing, China",
 "us": false,
 "round": "Listed HKEX 9660 (Oct 2024) · H1 2026 results 31 Aug 2026",
@@ -5623,7 +5870,10 @@
 "verify": "V",
 "audit_note": "HKEX filing confirms all H1 2026 figures, the D-Robotics deconsolidation gain and the market-share numbers. Guidance (>CNY 5B 2026 revenue, 5M/7M chips, 2028 breakeven) comes from Quartr's call summary, not the filing. The filing dates Journey 7 tapeout to early Q2 2027. 400+ customers / 100+ robot categories per Sina.",
 "std": "Compute and semiconductors (on-robot and AI infrastructure)",
-"group": "infra",
+"group": "semis",
+"old_layer": "compute",
+"tier": "listed",
+"region": "cn",
 "news": [],
 "ticker": {
 "tv": "HKEX:9660",
@@ -5642,7 +5892,7 @@
 {
 "id": "c-mp-materials",
 "name": "MP Materials",
-"layer": "materials",
+"layer": "rare_earth_magnets",
 "hq": "Las Vegas, NV",
 "us": true,
 "round": "NYSE: MP · Q3 2026 revenue $148M (+176%) · GM magnet deliveries start Q4 2026",
@@ -5669,7 +5919,10 @@
 "verify": "V",
 "audit_note": "Q3 2026 revenue $147.7M (+176%), NdPr output +41%, GM qualification complete with deliveries from Q4 2026, 10X facility confirmed by IR release (Las Vegas dateline). The release refers to a long-term Apple agreement and calls DoD the Department of War.",
 "std": "Robot BOM: materials (magnets, rare earths)",
-"group": "supply",
+"group": "materials",
+"old_layer": "materials",
+"tier": "listed",
+"region": "us",
 "news": [],
 "ticker": {
 "tv": "NYSE:MP",
@@ -5688,7 +5941,7 @@
 {
 "id": "c-vulcan-elements",
 "name": "Vulcan Elements",
-"layer": "materials",
+"layer": "rare_earth_magnets",
 "hq": "Research Triangle, NC",
 "us": true,
 "round": "$65M Series A · Aug 2025 · conditional $620M DoD loan and $50M Commerce Department equity · Nov 2025",
@@ -5719,7 +5972,10 @@
 "verify": "V",
 "audit_note": "$65M Series A led by Altimeter (Aug 2025), $620M OSC loan plus $50M Commerce equity, 10,000 t target with ReElement, and SkyFoundry magnet supply confirmed. HQ not named (manufacturing in NC, pilot plant in Durham). Search budget ran out before checking for a 2026 round.",
 "std": "Robot BOM: materials (magnets, rare earths)",
-"group": "supply",
+"group": "materials",
+"old_layer": "materials",
+"tier": "early",
+"region": "us",
 "news": [],
 "val_usd": null,
 "round_ym": "2025-08",
@@ -5733,7 +5989,7 @@
 {
 "id": "c-niron-magnetics",
 "name": "Niron Magnetics",
-"layer": "materials",
+"layer": "rare_earth_magnets",
 "hq": "Minnesota",
 "us": true,
 "round": "$150M loan from the Shakopee Mdewakanton Sioux Community · Aug 2026 · conditional up-to-$150M Office of Strategic Capital (Department of War) loan · Aug 2026",
@@ -5764,7 +6020,10 @@
 "verify": "V",
 "audit_note": "SMSC $150M loan, conditional 20-year OSC loan, Sartell plant (1,500 t/yr, 2027) and 10,000 t/yr second plant from 2028 all confirmed. Honda amount undisclosed. Releases are datelined Minneapolis.",
 "std": "Robot BOM: materials (magnets, rare earths)",
-"group": "supply",
+"group": "materials",
+"old_layer": "materials",
+"tier": "other",
+"region": "us",
 "news": [],
 "val_usd": null,
 "round_ym": "2026-08",
@@ -5778,7 +6037,7 @@
 {
 "id": "c-harmonic-drive-systems",
 "name": "Harmonic Drive Systems",
-"layer": "motion",
+"layer": "components",
 "hq": "Tokyo, Japan",
 "us": false,
 "round": "Listed Tokyo 6324",
@@ -5809,7 +6068,10 @@
 "verify": "B",
 "audit_note": "Tokyo Stock Exchange listing (6324), Tokyo HQ and the strain-wave reducer business for industrial robots confirmed. Investing.com (Nov 2025) reports growing humanoid orders. The 'inventor' claim was not checked.",
 "std": "Robot BOM: actuation (reducers, motors, screws, bearings, joint modules)",
-"group": "supply",
+"group": "machines",
+"old_layer": "motion",
+"tier": "listed",
+"region": "other",
 "news": [],
 "ticker": {
 "tv": "TSE:6324",
@@ -5828,7 +6090,7 @@
 {
 "id": "c-leaderdrive",
 "name": "Leaderdrive (绿的谐波)",
-"layer": "motion",
+"layer": "components",
 "hq": "Suzhou, China",
 "us": false,
 "round": "STAR Market 688017 · 2025 revenue CNY 571M (+47%), net profit CNY 124M",
@@ -5855,7 +6117,10 @@
 "verify": "V",
 "audit_note": "Confirmed: 2025 revenue of CNY 571M (+47.3%), net profit of CNY 124M (+121%), the STAR Market 688017 listing and the Suzhou registered name. The 30-40% share (J.P. Morgan) and the AgiBot/UBTech customers come only from Humanoid Guide.",
 "std": "Robot BOM: actuation (reducers, motors, screws, bearings, joint modules)",
-"group": "supply",
+"group": "machines",
+"old_layer": "motion",
+"tier": "listed",
+"region": "cn",
 "news": [],
 "ticker": {
 "tv": "SSE:688017",
@@ -5874,7 +6139,7 @@
 {
 "id": "c-nabtesco",
 "name": "Nabtesco",
-"layer": "motion",
+"layer": "components",
 "hq": "Tokyo, Japan",
 "us": false,
 "round": "Listed Tokyo 6268",
@@ -5901,7 +6166,10 @@
 "verify": "B",
 "audit_note": "Tokyo listing 6268 and the precision reduction gear business confirmed. Tokyo HQ and RV/cycloidal leadership were not confirmed because Nabtesco's IR and company pages failed to load.",
 "std": "Robot BOM: actuation (reducers, motors, screws, bearings, joint modules)",
-"group": "supply",
+"group": "machines",
+"old_layer": "motion",
+"tier": "listed",
+"region": "other",
 "news": [],
 "ticker": {
 "tv": "TSE:6268",
@@ -5920,7 +6188,7 @@
 {
 "id": "c-schaeffler",
 "name": "Schaeffler",
-"layer": "motion",
+"layer": "components",
 "hq": "Herzogenaurach, Germany",
 "us": false,
 "round": "Listed Frankfurt · Humanoid actuator and deployment deal · May 2026",
@@ -5947,7 +6215,10 @@
 "verify": "V",
 "audit_note": "Humanoid deal (>50% of wheeled joint-actuator demand through 2031, seven-digit volume, deployments from Dec 2026 at Herzogenaurach and Schweinfurt) confirmed. Schaeffler invested in NEURA's Series C (Jun 2026). Listing not separately checked.",
 "std": "Robot BOM: actuation (reducers, motors, screws, bearings, joint modules)",
-"group": "supply",
+"group": "machines",
+"old_layer": "motion",
+"tier": "listed",
+"region": "other",
 "news": [],
 "ticker": {
 "tv": "XETR:SHA0",
@@ -5966,7 +6237,7 @@
 {
 "id": "c-hesai-group",
 "name": "Hesai Group",
-"layer": "sensing",
+"layer": "power_sensing_semis",
 "hq": "Shanghai, China",
 "us": false,
 "round": "NASDAQ: HSAI · Q3 2026 revenue CNY 1.07B (+34%)",
@@ -5993,7 +6264,10 @@
 "verify": "V",
 "audit_note": "Revenue RMB 1,068.3M (+34.3%), 729,673 lidars and 23,405 actuation modules confirmed by the company release. Robotics >50% of revenue per management (KrASIA). Shanghai dateline. Also listed in Hong Kong.",
 "std": "Robot BOM: sensors (vision, lidar, force/torque, tactile)",
-"group": "supply",
+"group": "semis",
+"old_layer": "sensing",
+"tier": "listed",
+"region": "cn",
 "news": [
 {
 "t": "Hesai Group filed SEC Form 6-K",
@@ -6023,7 +6297,7 @@
 {
 "id": "c-realsense",
 "name": "RealSense",
-"layer": "sensing",
+"layer": "power_sensing_semis",
 "hq": "Cupertino, CA",
 "us": true,
 "round": "$50M Series A · Jul 2025 (Intel spin-out) · dormakaba minority investment · Nov 2025",
@@ -6054,7 +6328,10 @@
 "verify": "V",
 "audit_note": "$50M Series A (Jul 2025) from Intel Capital and MediaTek, Cupertino HQ, NVIDIA collaboration and dormakaba minority stake (Nov 2025) confirmed. Company claim is 60% of AMRs and 80% of humanoids, not 60% of both. RealSenseID spin-off dated Nov 18, 2026.",
 "std": "Robot BOM: sensors (vision, lidar, force/torque, tactile)",
-"group": "supply",
+"group": "semis",
+"old_layer": "sensing",
+"tier": "early",
+"region": "us",
 "news": [
 {
 "t": "RealSense left one big company. Why is it joining another?",
@@ -6079,7 +6356,7 @@
 {
 "id": "c-orbbec",
 "name": "Orbbec (奥比中光)",
-"layer": "sensing",
+"layer": "power_sensing_semis",
 "hq": "Shenzhen, China",
 "us": false,
 "round": "STAR Market 688322",
@@ -6102,7 +6379,10 @@
 "verify": "B",
 "audit_note": "Company site confirms Shenzhen HQ, public since its 2022 IPO, and leadership in 3D vision for robotics. The STAR Market ticker 688322 was not confirmed in an opened page (search budget exhausted).",
 "std": "Robot BOM: sensors (vision, lidar, force/torque, tactile)",
-"group": "supply",
+"group": "semis",
+"old_layer": "sensing",
+"tier": "listed",
+"region": "cn",
 "news": [
 {
 "t": "How to choose the right perception for mobile robots",
@@ -6132,7 +6412,7 @@
 {
 "id": "c-sharpa",
 "name": "Sharpa",
-"layer": "hands",
+"layer": "components",
 "hq": "Singapore",
 "us": false,
 "round": "Funding undisclosed · press calls it a unicorn (unverified)",
@@ -6159,7 +6439,10 @@
 "verify": "S",
 "audit_note": "Confirmed: Singapore HQ (Shanghai office), SharpaWave ~$50k with ~1,000 tactile sensors per fingertip and 22 active DoF, North humanoid. Hesai founder link per LatePost only. Funding undisclosed and 'unicorn' unsupported. NVIDIA GEAR Lab used Wave hands with GR00T, but a GR00T 'reference design' and D01/W02/AE01 at IROS 2026 not confirmed.",
 "std": "Robot BOM: end effectors (hands, grippers)",
-"group": "supply",
+"group": "machines",
+"old_layer": "hands",
+"tier": "other",
+"region": "other",
 "news": [
 {
 "t": "Video Friday: When Two Robots Become One",
@@ -6201,7 +6484,7 @@
 {
 "id": "c-inspire-robots",
 "name": "Inspire Robots (因时机器人)",
-"layer": "hands",
+"layer": "components",
 "hq": "Beijing, China (unverified)",
 "us": false,
 "round": "Series C1 + C2, several hundred million CNY · Feb 2026",
@@ -6232,7 +6515,10 @@
 "verify": "V",
 "audit_note": "C1/C2 rounds (reported 25 Feb 2026, not Apr) and 10,000+ hands shipped in 2025 confirmed. Company targets 30,000–50,000 hands in 2026. HQ city not stated on any opened page.",
 "std": "Robot BOM: end effectors (hands, grippers)",
-"group": "supply",
+"group": "machines",
+"old_layer": "hands",
+"tier": "growth",
+"region": "cn",
 "news": [],
 "val_usd": null,
 "round_ym": "2026-02",
@@ -6246,7 +6532,7 @@
 {
 "id": "c-jabil",
 "name": "Jabil",
-"layer": "mfg",
+"layer": "contract_manufacturing",
 "hq": "St. Petersburg, FL",
 "us": true,
 "round": "NYSE: JBL · Apptronik manufacturing partnership · Feb 2025",
@@ -6273,7 +6559,10 @@
 "verify": "V",
 "audit_note": "NYSE: JBL and the St. Petersburg, FL HQ are confirmed. In the Feb 2025 release, Jabil is named the manufacturing partner for Apollo with factory pilots. A later Robot Report piece (Oct 2026) confirms the work with Apptronik continues.",
 "std": "Robot BOM: assembly and contract manufacturing",
-"group": "supply",
+"group": "machines",
+"old_layer": "mfg",
+"tier": "listed",
+"region": "us",
 "news": [],
 "ticker": {
 "tv": "NYSE:JBL",
@@ -6292,7 +6581,7 @@
 {
 "id": "c-foxconn-hon-hai",
 "name": "Foxconn (Hon Hai)",
-"layer": "mfg",
+"layer": "contract_manufacturing",
 "hq": "New Taipei, Taiwan",
 "us": false,
 "round": "TWSE: 2317 · PIPE investor in Agility Robotics de-SPAC (Nov 2026)",
@@ -6323,7 +6612,10 @@
 "verify": "B",
 "audit_note": "TWSE 2317 and New Taipei HQ confirmed. Agility completed its merger with Churchill Capital Corp XI on Nov 4, 2026 and began trading as AGLT on Nov 5, but Foxconn's role as PIPE investor or Agility investor could not be confirmed (search budget ran out).",
 "std": "Robot BOM: assembly and contract manufacturing",
-"group": "supply",
+"group": "machines",
+"old_layer": "mfg",
+"tier": "listed",
+"region": "other",
 "news": [],
 "ticker": {
 "tv": "TWSE:2317",
@@ -6342,7 +6634,7 @@
 {
 "id": "c-fanuc",
 "name": "FANUC",
-"layer": "industrial",
+"layer": "industrial_cobots",
 "hq": "Yamanashi, Japan",
 "us": false,
 "round": "Tokyo 6954 · H1 FY2026 sales JPY 474B (+16%), net income +41% · FY forecast JPY 1.01T",
@@ -6369,7 +6661,10 @@
 "verify": "V",
 "audit_note": "H1 sales JPY 473.7B (+16%), net income +41%, FY forecast JPY 1.01T confirmed by two sources. Net income given as JPY 114.7B (Alliance) vs JPY 112.6B attributable (Quartr). China demand drivers incl. humanoid components from Alliance News.",
 "std": "ISO 8373 / IFR: industrial robot",
-"group": "robots",
+"group": "machines",
+"old_layer": "industrial",
+"tier": "listed",
+"region": "other",
 "news": [],
 "ticker": {
 "tv": "TSE:6954",
@@ -6388,7 +6683,7 @@
 {
 "id": "c-abb-robotics",
 "name": "ABB Robotics",
-"layer": "industrial",
+"layer": "industrial_cobots",
 "hq": "Zurich, Switzerland",
 "us": false,
 "round": "SoftBank deal for $5.4B (announced Oct 2025) not closed · China blocked it for the China business (Nov 2026) · parties still negotiating",
@@ -6423,7 +6718,10 @@
 "verify": "V",
 "audit_note": "$5.375B deal confirmed. EU cleared it Mar 2026 but China prohibited the acquisition of the China business on 5 Nov 2026 and the deal had not closed as of early Dec 2026. Status 'x'/stage 'acq' overstate it (still an ABB division). Not changed pending your status convention.",
 "std": "ISO 8373 / IFR: industrial robot",
-"group": "robots",
+"group": "machines",
+"old_layer": "industrial",
+"tier": "other",
+"region": "other",
 "news": [],
 "ticker": {
 "tv": "SIX:ABBN",
@@ -6442,7 +6740,7 @@
 {
 "id": "c-kuka",
 "name": "KUKA",
-"layer": "industrial",
+"layer": "industrial_cobots",
 "hq": "Augsburg, Germany",
 "us": false,
 "round": "Wholly owned by Midea Group after squeeze-out · Nov 2022 (majority owner since 2017)",
@@ -6469,7 +6767,10 @@
 "verify": "V",
 "audit_note": "KUKA release and MarketScreener confirm the squeeze-out by Midea's Guangdong Midea Electric (95.31% held before, minorities paid EUR 80.77/share), completed Nov 2022. Augsburg address confirmed. The 2017 date for majority control was not checked in an opened page.",
 "std": "ISO 8373 / IFR: industrial robot",
-"group": "robots",
+"group": "machines",
+"old_layer": "industrial",
+"tier": "other",
+"region": "other",
 "news": [
 {
 "t": "Video Friday: Robot Decommissioning Takes a Fun Turn",
@@ -6500,7 +6801,7 @@
 {
 "id": "c-universal-robots-teradyne-robotics",
 "name": "Universal Robots (Teradyne Robotics)",
-"layer": "industrial",
+"layer": "industrial_cobots",
 "hq": "Odense, Denmark",
 "us": false,
 "round": "Teradyne Robotics Q2 2026 revenue $100M (+33%)",
@@ -6523,7 +6824,10 @@
 "verify": "S",
 "audit_note": "Q2 2026 Teradyne Robotics revenue $100M (+33%), 8% of Teradyne revenue. UR and MiR in Odense. Q3 2026 results (likely out by late Oct 2026) not checked, so the round field may be outdated.",
 "std": "ISO 8373 / IFR: industrial robot",
-"group": "robots",
+"group": "machines",
+"old_layer": "industrial",
+"tier": "other",
+"region": "other",
 "news": [
 {
 "t": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
@@ -6568,7 +6872,7 @@
 {
 "id": "c-estun-automation",
 "name": "Estun Automation (埃斯顿)",
-"layer": "industrial",
+"layer": "industrial_cobots",
 "hq": "Nanjing, China",
 "us": false,
 "round": "Listed Shenzhen 002747 · Hong Kong 2715 since Mar 2026 (~HK$1.49B raised)",
@@ -6603,7 +6907,10 @@
 "verify": "B",
 "audit_note": "Nanjing HQ and Shenzhen 002747 listing confirmed. Estun added a Hong Kong H-share listing (2715) on 9 Mar 2026 at HK$15.36. IFR confirms Chinese brands gaining share and exporting but does not name Estun.",
 "std": "ISO 8373 / IFR: industrial robot",
-"group": "robots",
+"group": "machines",
+"old_layer": "industrial",
+"tier": "listed",
+"region": "cn",
 "news": [],
 "ticker": {
 "tv": "SZSE:002747",
@@ -6622,7 +6929,7 @@
 {
 "id": "c-neura-robotics",
 "name": "NEURA Robotics",
-"layer": "humanoid",
+"layer": "humanoids",
 "hq": "Metzingen, Germany",
 "us": false,
 "round": "Series C up to $1.4B · Jun 2026 (Tether lead)",
@@ -6655,7 +6962,10 @@
 "verify": "V",
 "audit_note": "Confirmed: the Series C up to $1.4B (€1.2B) led by Tether, ~$7B valuation and Metzingen HQ. XMAQUINA does not appear on any opened page, so it was removed from investors. TNW gives backlog and pipeline as >$1B in June and >€864.8M in August, combining both figures. Aug 2026 acquisitions were added.",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
-"group": "robots",
+"group": "machines",
+"old_layer": "humanoid",
+"tier": "growth",
+"region": "other",
 "news": [],
 "val_usd": 7000000000.0,
 "round_ym": "2026-06",
@@ -6669,7 +6979,7 @@
 {
 "id": "c-limx-dynamics",
 "name": "LimX Dynamics (逐际动力)",
-"layer": "humanoid",
+"layer": "humanoids",
 "hq": "Shenzhen, China",
 "us": false,
 "round": "Pre-IPO ~$200M · Jul 2026 at CNY 15B (~$2.21B) · $200M Series B · Feb 2026 · ~$400M raised in six months · Hong Kong IPO in confidential review (TNW)",
@@ -6700,7 +7010,10 @@
 "verify": "V",
 "audit_note": "",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
-"group": "robots",
+"group": "machines",
+"old_layer": "humanoid",
+"tier": "growth",
+"region": "cn",
 "news": [
 {
 "t": "Video Friday: NASA PROMISEs a New Moon Rover",
@@ -6753,7 +7066,7 @@
 {
 "id": "c-bitrobot-frodobots-lab",
 "name": "BitRobot (FrodoBots Lab)",
-"layer": "crypto",
+"layer": "crypto_networks",
 "hq": "Singapore",
 "us": false,
 "round": "$6M seed · Feb 2025 ($8M raised in total)",
@@ -6778,7 +7091,10 @@
 "verify": "C",
 "audit_note": "The company's own wire release confirms the $6M seed led by Protocol VC ($8M total), the listed investors, Singapore dateline and the Solana subnet design with Protocol Labs. No independent coverage or later round was checked.",
 "std": "Crypto / decentralised physical infrastructure (DePIN)",
-"group": "eco",
+"group": "ecosystem",
+"old_layer": "crypto",
+"tier": "early",
+"region": "other",
 "news": [],
 "val_usd": null,
 "round_ym": "2025-02",
@@ -6792,7 +7108,7 @@
 {
 "id": "c-peaq",
 "name": "peaq",
-"layer": "crypto",
+"layer": "crypto_networks",
 "hq": "Unverified",
 "us": false,
 "round": "$15M pre-launch round · Mar 2024 · Doosan Robotics cobot on peaqOS Pro · Sep 2026",
@@ -6821,7 +7137,10 @@
 "verify": "S",
 "audit_note": "$15M round (Mar 2024, co-led by Generative Ventures and Borderless) and Doosan cobot on peaqOS Pro (17 Sep 2026) confirmed. Conflict kept: Solana Compass says settlements run on Solana, The Block describes peaq as its own layer-1. HQ not confirmed.",
 "std": "Crypto / decentralised physical infrastructure (DePIN)",
-"group": "eco",
+"group": "ecosystem",
+"old_layer": "crypto",
+"tier": "other",
+"region": "other",
 "news": [],
 "val_usd": null,
 "round_ym": "2024-03",
@@ -6835,7 +7154,7 @@
 {
 "id": "c-xmaquina",
 "name": "XMAQUINA",
-"layer": "crypto",
+"layer": "crypto_networks",
 "hq": "Spain",
 "us": false,
 "round": ">$10M via on-chain Genesis Auction (from Jan 2025)",
@@ -6864,7 +7183,10 @@
 "verify": "S",
 "audit_note": ">$10M via Genesis Auction from Jan 2025 and investors confirmed by AI Insider. KuCoin item is a report commissioned by XMAQUINA describing the RCM protocol (phased Q2-Q4 2026) and holdings, so portfolio claims are company statements.",
 "std": "Crypto / decentralised physical infrastructure (DePIN)",
-"group": "eco",
+"group": "ecosystem",
+"old_layer": "crypto",
+"tier": "early",
+"region": "other",
 "news": [],
 "val_usd": null,
 "round_ym": "2025-01",
@@ -6884,7 +7206,29 @@
 "deals": 4,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 4,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 3,
+"other": 1
+},
+"groups": {
+"semis": 1,
+"models": 2,
+"machines": 1
+},
+"regions": {
+"us": 4
+},
+"median_val": 5300000000.0,
+"labels": [
+"Growth-stage",
+"Cross-stack"
+]
+}
 },
 {
 "id": "i-amplify",
@@ -6893,7 +7237,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"semis": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 1450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-dell-technologies-capital",
@@ -6902,7 +7264,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"semis": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 1450000000.0,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-point72",
@@ -6911,7 +7291,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"semis": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 1450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-maverick",
@@ -6920,7 +7318,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"semis": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 1450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-stepstone",
@@ -6929,7 +7345,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"semis": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 1450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-j-p-morgan",
@@ -6938,7 +7372,26 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 2
+},
+"groups": {
+"semis": 1,
+"machines": 1
+},
+"regions": {
+"us": 2
+},
+"median_val": 21500000000.0,
+"labels": [
+"Growth-stage"
+]
+}
 },
 {
 "id": "i-alliancebernstein",
@@ -6947,7 +7400,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"semis": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 1450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-baron-capital",
@@ -6956,7 +7427,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"semis": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 1450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-coatue",
@@ -6965,7 +7454,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"compute": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 14500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-blackstone",
@@ -6974,7 +7481,27 @@
 "deals": 2,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 1,
+"lead_rate": 0.5,
+"tiers": {
+"growth": 2
+},
+"groups": {
+"compute": 1,
+"machines": 1
+},
+"regions": {
+"us": 2
+},
+"median_val": 28800000000.0,
+"labels": [
+"Leads rounds",
+"Growth-stage"
+]
+}
 },
 {
 "id": "i-twg-global",
@@ -6983,7 +7510,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"compute": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 14500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-sequoia-capital",
@@ -6992,7 +7537,27 @@
 "deals": 4,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 4,
+"leads": 1,
+"lead_rate": 0.25,
+"tiers": {
+"early": 1,
+"growth": 3
+},
+"groups": {
+"models": 2,
+"machines": 2
+},
+"regions": {
+"us": 4
+},
+"median_val": 5600000000.0,
+"labels": [
+"Growth-stage"
+]
+}
 },
 {
 "id": "i-framework-ventures",
@@ -7001,7 +7566,25 @@
 "deals": 1,
 "leads": 1,
 "note": "Crypto-native fund. Led Mecka AI's $60M Series A (Jun 2026).",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-menlo-ventures",
@@ -7010,7 +7593,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-sv-angel",
@@ -7019,7 +7620,26 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 2
+},
+"groups": {
+"models": 2
+},
+"regions": {
+"us": 2
+},
+"median_val": 500000000.0,
+"labels": [
+"Early-stage",
+"AI models, agents and software specialist"
+]
+}
 },
 {
 "id": "i-kindred-ventures",
@@ -7028,7 +7648,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-microsoft-m12",
@@ -7037,7 +7675,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 500000000.0,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-samsung",
@@ -7046,7 +7702,29 @@
 "deals": 7,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 7,
+"leads": 1,
+"lead_rate": 0.14,
+"tiers": {
+"early": 6,
+"growth": 1
+},
+"groups": {
+"models": 4,
+"machines": 3
+},
+"regions": {
+"us": 6,
+"other": 1
+},
+"median_val": 1450000000.0,
+"labels": [
+"Corporate strategic",
+"Early-stage"
+]
+}
 },
 {
 "id": "i-neo",
@@ -7055,7 +7733,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-tony-xu",
@@ -7064,7 +7760,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 500000000.0,
+"labels": [
+"Angel"
+]
+}
 },
 {
 "id": "i-thrive-capital",
@@ -7073,7 +7787,27 @@
 "deals": 3,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 3,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1,
+"growth": 2
+},
+"groups": {
+"models": 1,
+"machines": 2
+},
+"regions": {
+"us": 3
+},
+"median_val": 61000000000.0,
+"labels": [
+"Growth-stage"
+]
+}
 },
 {
 "id": "i-andreessen-horowitz-a16z",
@@ -7082,7 +7816,28 @@
 "deals": 7,
 "leads": 3,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 7,
+"leads": 3,
+"lead_rate": 0.43,
+"tiers": {
+"early": 3,
+"other": 1,
+"growth": 3
+},
+"groups": {
+"models": 3,
+"machines": 4
+},
+"regions": {
+"us": 7
+},
+"median_val": 7900000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-lux-capital",
@@ -7091,7 +7846,27 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1,
+"growth": 1
+},
+"groups": {
+"models": 1,
+"machines": 1
+},
+"regions": {
+"us": 2
+},
+"median_val": 5600000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-spark-capital",
@@ -7100,7 +7875,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-wndrco",
@@ -7109,7 +7902,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-abstract-ventures",
@@ -7118,7 +7929,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-pear-vc",
@@ -7127,7 +7956,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-hf0",
@@ -7136,7 +7983,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-incl-balaji-srinivasan",
@@ -7145,7 +8010,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Angel"
+]
+}
 },
 {
 "id": "i-guillermo-rauch",
@@ -7154,7 +8037,26 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 2
+},
+"groups": {
+"models": 2
+},
+"regions": {
+"us": 2
+},
+"median_val": 1450000000.0,
+"labels": [
+"Early-stage",
+"AI models, agents and software specialist"
+]
+}
 },
 {
 "id": "i-thomas-wolf",
@@ -7163,7 +8065,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-wellington-management",
@@ -7172,7 +8092,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-y-combinator",
@@ -7181,7 +8119,28 @@
 "deals": 3,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 3,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1,
+"early": 2
+},
+"groups": {
+"models": 3
+},
+"regions": {
+"other": 1,
+"us": 2
+},
+"median_val": null,
+"labels": [
+"Early-stage",
+"AI models, agents and software specialist"
+]
+}
 },
 {
 "id": "i-crv",
@@ -7190,7 +8149,28 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1,
+"early": 1
+},
+"groups": {
+"models": 1,
+"machines": 1
+},
+"regions": {
+"other": 1,
+"us": 1
+},
+"median_val": 600000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-n47",
@@ -7199,7 +8179,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-crane-venture-partners",
@@ -7208,7 +8206,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-bright-pixel",
@@ -7217,7 +8233,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-isomer-capital",
@@ -7226,7 +8260,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-bessemer",
@@ -7235,7 +8287,27 @@
 "deals": 3,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 3,
+"leads": 1,
+"lead_rate": 0.33,
+"tiers": {
+"early": 1,
+"growth": 2
+},
+"groups": {
+"models": 1,
+"machines": 2
+},
+"regions": {
+"us": 3
+},
+"median_val": 9250000000.0,
+"labels": [
+"Growth-stage"
+]
+}
 },
 {
 "id": "i-eclipse-ventures",
@@ -7244,7 +8316,29 @@
 "deals": 4,
 "leads": 2,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 4,
+"leads": 2,
+"lead_rate": 0.5,
+"tiers": {
+"early": 3,
+"growth": 1
+},
+"groups": {
+"models": 1,
+"machines": 3
+},
+"regions": {
+"us": 4
+},
+"median_val": 3400000000.0,
+"labels": [
+"Leads rounds",
+"Early-stage",
+"Autonomous machines specialist"
+]
+}
 },
 {
 "id": "i-amplify-partners",
@@ -7253,7 +8347,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-point-nine",
@@ -7262,7 +8374,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-sunflower-capital",
@@ -7271,7 +8401,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-costanoa",
@@ -7280,7 +8428,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-seedcamp",
@@ -7289,7 +8455,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-gv",
@@ -7298,7 +8482,28 @@
 "deals": 2,
 "leads": 2,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 2,
+"lead_rate": 1.0,
+"tiers": {
+"early": 2
+},
+"groups": {
+"models": 2
+},
+"regions": {
+"us": 2
+},
+"median_val": 1450000000.0,
+"labels": [
+"Corporate strategic",
+"Leads rounds",
+"Early-stage",
+"AI models, agents and software specialist"
+]
+}
 },
 {
 "id": "i-craft-ventures",
@@ -7307,7 +8512,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-valor",
@@ -7316,7 +8539,27 @@
 "deals": 4,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 4,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1,
+"growth": 3
+},
+"groups": {
+"models": 2,
+"machines": 2
+},
+"regions": {
+"us": 4
+},
+"median_val": 7900000000.0,
+"labels": [
+"Growth-stage"
+]
+}
 },
 {
 "id": "i-frontline",
@@ -7325,7 +8568,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-autodesk",
@@ -7334,7 +8595,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 5000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-amd",
@@ -7343,7 +8622,28 @@
 "deals": 3,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 3,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1,
+"growth": 1,
+"early": 1
+},
+"groups": {
+"models": 3
+},
+"regions": {
+"us": 3
+},
+"median_val": 5000000000.0,
+"labels": [
+"Corporate strategic",
+"AI models, agents and software specialist"
+]
+}
 },
 {
 "id": "i-emerson-collective",
@@ -7352,7 +8652,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 5000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-sea",
@@ -7361,7 +8679,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 5000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-general-atlantic",
@@ -7370,7 +8706,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 5300000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-adobe-ventures",
@@ -7379,7 +8733,26 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 2
+},
+"groups": {
+"models": 2
+},
+"regions": {
+"us": 2
+},
+"median_val": 5300000000.0,
+"labels": [
+"Growth-stage",
+"AI models, agents and software specialist"
+]
+}
 },
 {
 "id": "i-radical-ventures",
@@ -7388,7 +8761,27 @@
 "deals": 2,
 "leads": 2,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 2,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1,
+"early": 1
+},
+"groups": {
+"models": 1,
+"machines": 1
+},
+"regions": {
+"us": 2
+},
+"median_val": 4000000000.0,
+"labels": [
+"Leads rounds"
+]
+}
 },
 {
 "id": "i-toyota-woven-capital-toyota-ventures",
@@ -7397,7 +8790,29 @@
 "deals": 3,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 3,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 2,
+"early": 1
+},
+"groups": {
+"models": 3
+},
+"regions": {
+"us": 1,
+"other": 2
+},
+"median_val": 4000000000.0,
+"labels": [
+"Corporate strategic",
+"Growth-stage",
+"AI models, agents and software specialist"
+]
+}
 },
 {
 "id": "i-ebay-ventures",
@@ -7406,7 +8821,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 4000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-atreides",
@@ -7415,7 +8848,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 4000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-benchmark",
@@ -7424,7 +8875,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 4000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-zeev",
@@ -7433,7 +8902,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 4000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-natural-capital",
@@ -7442,7 +8929,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 1450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-eqt",
@@ -7451,7 +8956,27 @@
 "deals": 2,
 "leads": 2,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 2,
+"lead_rate": 1.0,
+"tiers": {
+"early": 2
+},
+"groups": {
+"models": 1,
+"machines": 1
+},
+"regions": {
+"us": 2
+},
+"median_val": 6000000000.0,
+"labels": [
+"Leads rounds",
+"Early-stage"
+]
+}
 },
 {
 "id": "i-air-street-capital",
@@ -7460,7 +8985,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 1450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-dcvc",
@@ -7469,7 +9012,26 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 2
+},
+"groups": {
+"models": 1,
+"machines": 1
+},
+"regions": {
+"us": 2
+},
+"median_val": 1450000000.0,
+"labels": [
+"Early-stage"
+]
+}
 },
 {
 "id": "i-in-q-tel",
@@ -7478,7 +9040,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 1450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-jeff-dean",
@@ -7487,7 +9067,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 1450000000.0,
+"labels": [
+"Angel"
+]
+}
 },
 {
 "id": "i-elad-gil",
@@ -7496,7 +9094,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 1450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-garry-tan",
@@ -7505,7 +9121,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 1450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-kyle-vogt",
@@ -7514,7 +9148,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 1450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-blackrock",
@@ -7523,7 +9175,26 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 2
+},
+"groups": {
+"models": 1,
+"machines": 1
+},
+"regions": {
+"us": 2
+},
+"median_val": 41000000000.0,
+"labels": [
+"Growth-stage"
+]
+}
 },
 {
 "id": "i-kleiner-perkins",
@@ -7532,7 +9203,28 @@
 "deals": 3,
 "leads": 2,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 3,
+"leads": 2,
+"lead_rate": 0.67,
+"tiers": {
+"growth": 2,
+"early": 1
+},
+"groups": {
+"models": 1,
+"machines": 2
+},
+"regions": {
+"us": 3
+},
+"median_val": 9250000000.0,
+"labels": [
+"Leads rounds",
+"Growth-stage"
+]
+}
 },
 {
 "id": "i-general-catalyst",
@@ -7541,7 +9233,27 @@
 "deals": 2,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 1,
+"lead_rate": 0.5,
+"tiers": {
+"growth": 1,
+"early": 1
+},
+"groups": {
+"models": 2
+},
+"regions": {
+"us": 2
+},
+"median_val": 15000000000.0,
+"labels": [
+"Leads rounds",
+"AI models, agents and software specialist"
+]
+}
 },
 {
 "id": "i-cathay-innovation",
@@ -7550,7 +9262,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": 3500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-greycroft",
@@ -7559,7 +9289,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": 3500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-hiro-capital",
@@ -7568,7 +9316,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": 3500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-hv-capital",
@@ -7577,7 +9343,27 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1,
+"other": 1
+},
+"groups": {
+"models": 1,
+"ecosystem": 1
+},
+"regions": {
+"other": 2
+},
+"median_val": 3500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-bezos-expeditions",
@@ -7586,7 +9372,29 @@
 "deals": 5,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 5,
+"leads": 1,
+"lead_rate": 0.2,
+"tiers": {
+"early": 2,
+"growth": 3
+},
+"groups": {
+"models": 1,
+"machines": 4
+},
+"regions": {
+"other": 1,
+"us": 4
+},
+"median_val": 3500000000.0,
+"labels": [
+"Growth-stage",
+"Autonomous machines specialist"
+]
+}
 },
 {
 "id": "i-temasek",
@@ -7595,7 +9403,31 @@
 "deals": 5,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 5,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1,
+"growth": 4
+},
+"groups": {
+"models": 2,
+"machines": 2,
+"semis": 1
+},
+"regions": {
+"other": 2,
+"us": 2,
+"cn": 1
+},
+"median_val": 3500000000.0,
+"labels": [
+"Growth-stage",
+"Cross-stack"
+]
+}
 },
 {
 "id": "i-bpifrance",
@@ -7604,7 +9436,27 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 2
+},
+"groups": {
+"models": 1,
+"machines": 1
+},
+"regions": {
+"other": 1,
+"us": 1
+},
+"median_val": 3500000000.0,
+"labels": [
+"Early-stage"
+]
+}
 },
 {
 "id": "i-incl-eric-schmidt",
@@ -7613,7 +9465,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": 3500000000.0,
+"labels": [
+"Angel"
+]
+}
 },
 {
 "id": "i-xavier-niel",
@@ -7622,7 +9492,27 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 2
+},
+"groups": {
+"models": 1,
+"machines": 1
+},
+"regions": {
+"other": 1,
+"us": 1
+},
+"median_val": 3500000000.0,
+"labels": [
+"Early-stage"
+]
+}
 },
 {
 "id": "i-mark-cuban",
@@ -7631,7 +9521,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": 3500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-shine-capital",
@@ -7640,7 +9548,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-boxgroup",
@@ -7649,7 +9575,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-cmu-endowment",
@@ -7658,7 +9602,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-innovation-endeavors",
@@ -7667,7 +9629,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-initialized-capital",
@@ -7676,7 +9656,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-notable-capital",
@@ -7685,7 +9683,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-decasonic",
@@ -7694,7 +9710,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-halcyon-futures",
@@ -7703,7 +9737,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-tiger-global",
@@ -7712,7 +9764,28 @@
 "deals": 4,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 4,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"listed": 1,
+"early": 1,
+"growth": 2
+},
+"groups": {
+"models": 1,
+"machines": 3
+},
+"regions": {
+"us": 4
+},
+"median_val": 6000000000.0,
+"labels": [
+"Autonomous machines specialist"
+]
+}
 },
 {
 "id": "i-prologis-ventures",
@@ -7721,7 +9794,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"listed": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 556600000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-mark-cuban-companies",
@@ -7730,7 +9821,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"listed": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 556600000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-83north",
@@ -7739,7 +9848,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-isuzu",
@@ -7748,7 +9875,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-capitalg",
@@ -7757,7 +9902,26 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 2
+},
+"groups": {
+"machines": 2
+},
+"regions": {
+"us": 2
+},
+"median_val": 5600000000.0,
+"labels": [
+"Growth-stage",
+"Autonomous machines specialist"
+]
+}
 },
 {
 "id": "i-avenir",
@@ -7766,7 +9930,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 5600000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-index-ventures",
@@ -7775,7 +9957,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 5600000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-t-rowe-price",
@@ -7784,7 +9984,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 5600000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-founders-fund",
@@ -7793,7 +10011,27 @@
 "deals": 2,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 1,
+"lead_rate": 0.5,
+"tiers": {
+"growth": 2
+},
+"groups": {
+"machines": 2
+},
+"regions": {
+"us": 2
+},
+"median_val": 7900000000.0,
+"labels": [
+"Leads rounds",
+"Growth-stage",
+"Autonomous machines specialist"
+]
+}
 },
 {
 "id": "i-lightspeed",
@@ -7802,7 +10040,26 @@
 "deals": 3,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 3,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 3
+},
+"groups": {
+"machines": 3
+},
+"regions": {
+"us": 3
+},
+"median_val": 5600000000.0,
+"labels": [
+"Growth-stage",
+"Autonomous machines specialist"
+]
+}
 },
 {
 "id": "i-softbank",
@@ -7811,7 +10068,26 @@
 "deals": 2,
 "leads": 0,
 "note": "Buying ABB Robotics for $5.4B (announced Oct 2025). Led Skild AI at >$14B (Jan 2026).",
-"note_src": "https://techcrunch.com/2025/10/08/softbank-bulks-up-its-robotics-portfolio-with-abb-groups-robotics-unit"
+"note_src": "https://techcrunch.com/2025/10/08/softbank-bulks-up-its-robotics-portfolio-with-abb-groups-robotics-unit",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1,
+"early": 1
+},
+"groups": {
+"machines": 2
+},
+"regions": {
+"us": 2
+},
+"median_val": 14000000000.0,
+"labels": [
+"Autonomous machines specialist"
+]
+}
 },
 {
 "id": "i-prysm",
@@ -7820,7 +10096,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 2000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-khosla-ventures",
@@ -7829,7 +10123,27 @@
 "deals": 3,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 3,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1,
+"early": 2
+},
+"groups": {
+"machines": 2,
+"models": 1
+},
+"regions": {
+"us": 3
+},
+"median_val": 2300000000.0,
+"labels": [
+"Early-stage"
+]
+}
 },
 {
 "id": "i-premji-invest",
@@ -7838,7 +10152,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 3000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-seed-eclipse",
@@ -7847,7 +10179,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 3000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-hsg",
@@ -7856,7 +10206,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 3000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-eric-schmidt",
@@ -7865,7 +10233,26 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 2
+},
+"groups": {
+"machines": 1,
+"models": 1
+},
+"regions": {
+"us": 2
+},
+"median_val": 3000000000.0,
+"labels": [
+"Early-stage"
+]
+}
 },
 {
 "id": "i-8vc",
@@ -7874,7 +10261,27 @@
 "deals": 3,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 3,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1,
+"growth": 2
+},
+"groups": {
+"machines": 3
+},
+"regions": {
+"us": 3
+},
+"median_val": 4099999999.9999995,
+"labels": [
+"Growth-stage",
+"Autonomous machines specialist"
+]
+}
 },
 {
 "id": "i-union-square-ventures",
@@ -7883,7 +10290,27 @@
 "deals": 2,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 1,
+"lead_rate": 0.5,
+"tiers": {
+"early": 1,
+"growth": 1
+},
+"groups": {
+"machines": 2
+},
+"regions": {
+"us": 2
+},
+"median_val": 2000000000.0,
+"labels": [
+"Leads rounds",
+"Autonomous machines specialist"
+]
+}
 },
 {
 "id": "i-hanabi-capital",
@@ -7892,7 +10319,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 2000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-accel",
@@ -7901,7 +10346,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 3400000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-meritech",
@@ -7910,7 +10373,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 3400000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-redpoint",
@@ -7919,7 +10400,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 3400000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-vw-and-salesforce-venture-arms",
@@ -7928,7 +10427,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 3400000000.0,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-robostrategy",
@@ -7937,7 +10454,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 600000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-first-round-capital",
@@ -7946,7 +10481,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 600000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-salesforce-ventures",
@@ -7955,7 +10508,27 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1,
+"growth": 1
+},
+"groups": {
+"machines": 2
+},
+"regions": {
+"us": 2
+},
+"median_val": 21500000000.0,
+"labels": [
+"Corporate strategic",
+"Autonomous machines specialist"
+]
+}
 },
 {
 "id": "i-lg-tech-ventures",
@@ -7964,7 +10537,27 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 2
+},
+"groups": {
+"machines": 1,
+"models": 1
+},
+"regions": {
+"us": 2
+},
+"median_val": 600000000.0,
+"labels": [
+"Corporate strategic",
+"Early-stage"
+]
+}
 },
 {
 "id": "i-dcvc-expected",
@@ -7973,7 +10566,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 600000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-jeff-bezos",
@@ -7982,7 +10593,27 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1,
+"early": 1
+},
+"groups": {
+"machines": 1,
+"models": 1
+},
+"regions": {
+"us": 2
+},
+"median_val": 41000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-jpmorgan",
@@ -7991,7 +10622,26 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 2
+},
+"groups": {
+"machines": 2
+},
+"regions": {
+"us": 2
+},
+"median_val": 41000000000.0,
+"labels": [
+"Growth-stage",
+"Autonomous machines specialist"
+]
+}
 },
 {
 "id": "i-goldman-sachs",
@@ -8000,7 +10650,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 41000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-dst-global",
@@ -8009,7 +10677,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 41000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-arch-venture-partners",
@@ -8018,7 +10704,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 41000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-mercato-partners",
@@ -8027,7 +10731,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-light-ray-ventures",
@@ -8036,7 +10758,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-lightscape-partners",
@@ -8045,7 +10785,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-citi",
@@ -8054,7 +10812,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-s2g-investments",
@@ -8063,7 +10839,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-battery-ventures",
@@ -8072,7 +10866,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-neurone",
@@ -8081,7 +10893,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-google",
@@ -8090,7 +10920,27 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"listed": 1,
+"early": 1
+},
+"groups": {
+"machines": 2
+},
+"regions": {
+"us": 2
+},
+"median_val": 5500000000.0,
+"labels": [
+"Corporate strategic",
+"Autonomous machines specialist"
+]
+}
 },
 {
 "id": "i-investissement-qu-bec",
@@ -8099,7 +10949,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-desjardins-capital",
@@ -8108,7 +10976,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-fidelity-canada",
@@ -8117,7 +11003,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-tencent",
@@ -8126,7 +11030,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"listed": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-hillhouse",
@@ -8135,7 +11057,27 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"listed": 1,
+"growth": 1
+},
+"groups": {
+"machines": 1,
+"semis": 1
+},
+"regions": {
+"cn": 2
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-byd",
@@ -8144,7 +11086,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"listed": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-lg-electronics",
@@ -8153,7 +11113,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"listed": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-parkway",
@@ -8162,7 +11140,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 39000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-brookfield",
@@ -8171,7 +11167,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 39000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-intel",
@@ -8180,7 +11194,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 39000000000.0,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-foxconn",
@@ -8189,7 +11221,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"listed": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-mercedes-benz",
@@ -8198,7 +11248,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 5500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-b-capital",
@@ -8207,7 +11275,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 5500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-peak6",
@@ -8216,7 +11302,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 5500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-at-t-ventures",
@@ -8225,7 +11329,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 5500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-john-deere",
@@ -8234,7 +11356,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 5500000000.0,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-qia",
@@ -8243,7 +11383,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 5500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-openai-startup-fund",
@@ -8252,7 +11410,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 6000000000.0,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-hyundai-motor-group",
@@ -8261,7 +11437,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"listed": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-disruptive",
@@ -8270,7 +11464,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 28800000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-innovation-x",
@@ -8279,7 +11491,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 28800000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-advent",
@@ -8288,7 +11518,26 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 2
+},
+"groups": {
+"machines": 2
+},
+"regions": {
+"us": 2
+},
+"median_val": 28800000000.0,
+"labels": [
+"Growth-stage",
+"Autonomous machines specialist"
+]
+}
 },
 {
 "id": "i-dfj-growth",
@@ -8297,7 +11546,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 9250000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-bam-elevate",
@@ -8306,7 +11573,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 9250000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-caffeinated",
@@ -8315,7 +11600,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 9250000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-franklin-templeton",
@@ -8324,7 +11627,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 9250000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-paradigm",
@@ -8333,7 +11654,25 @@
 "deals": 1,
 "leads": 0,
 "note": "Crypto-native VC co-founded by Matt Huang and Fred Ehrsam. Fund IV, $1.2B (8 Jul 2026), covers crypto, AI and robotics. Non-crypto bets include Zipline, SendCutSend and True Anomaly. Co-founded the Tempo stablecoin chain with Stripe.",
-"note_src": "https://www.theblock.co/post/407617/paradigm-raises-1-2-billion-fourth-fund-crypto-ai-robotics"
+"note_src": "https://www.theblock.co/post/407617/paradigm-raises-1-2-billion-fourth-fund-crypto-ai-robotics",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 21500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-wcm",
@@ -8342,7 +11681,26 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 2
+},
+"groups": {
+"machines": 2
+},
+"regions": {
+"us": 2
+},
+"median_val": 21500000000.0,
+"labels": [
+"Growth-stage",
+"Autonomous machines specialist"
+]
+}
 },
 {
 "id": "i-layer-global",
@@ -8351,7 +11709,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 21500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-uber",
@@ -8360,7 +11736,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 21500000000.0,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-ark",
@@ -8369,7 +11763,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 21500000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-jpmorgan-sig",
@@ -8378,7 +11790,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 7900000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-baillie-gifford",
@@ -8387,7 +11817,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 7900000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-137-ventures",
@@ -8396,7 +11844,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 7900000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-emergence",
@@ -8405,7 +11871,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 4099999999.9999995,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-georgian",
@@ -8414,7 +11898,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 2450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-d-e-shaw-ventures",
@@ -8423,7 +11925,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 2450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-naver-ventures",
@@ -8432,7 +11952,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 2450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-addition",
@@ -8441,7 +11979,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 2450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-drive-capital",
@@ -8450,7 +12006,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 2450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-ironarc",
@@ -8459,7 +12033,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 2450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-yamaha-motor-ventures",
@@ -8468,7 +12060,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 2450000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-sumitomo",
@@ -8477,7 +12087,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 1650000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-hyundai-zer01ne",
@@ -8486,7 +12114,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 200000000.0,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-skt-america",
@@ -8495,7 +12141,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 200000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-kakao-ventures",
@@ -8504,7 +12168,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 200000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-z-venture",
@@ -8513,7 +12195,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 200000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-kdb",
@@ -8522,7 +12222,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 200000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-mirae-asset",
@@ -8531,7 +12249,28 @@
 "deals": 2,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 1,
+"lead_rate": 0.5,
+"tiers": {
+"early": 1,
+"growth": 1
+},
+"groups": {
+"models": 1,
+"semis": 1
+},
+"regions": {
+"us": 1,
+"cn": 1
+},
+"median_val": 200000000.0,
+"labels": [
+"Leads rounds"
+]
+}
 },
 {
 "id": "i-elaia",
@@ -8540,7 +12279,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-speedinvest",
@@ -8549,7 +12306,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-founderful",
@@ -8558,7 +12333,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-1st-kind",
@@ -8567,7 +12360,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-10x-founders",
@@ -8576,7 +12387,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-2100-ventures",
@@ -8585,7 +12414,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-sequoia-scout-fund",
@@ -8594,7 +12441,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-french-government",
@@ -8603,7 +12468,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Public or state funder"
+]
+}
 },
 {
 "id": "i-eu-horizon",
@@ -8612,7 +12495,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-prosperity7",
@@ -8621,7 +12522,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"semis": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-meituan",
@@ -8630,7 +12549,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"semis": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-didi",
@@ -8639,7 +12576,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"semis": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-cathay-capital",
@@ -8648,7 +12603,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"semis": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-gl-ventures",
@@ -8657,7 +12630,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"semis": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-linear-capital",
@@ -8666,7 +12657,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"semis": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-hefei-state-vc",
@@ -8675,7 +12684,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"semis": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Public or state funder"
+]
+}
 },
 {
 "id": "i-quebec-and-canadian-governments",
@@ -8684,7 +12711,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Public or state funder"
+]
+}
 },
 {
 "id": "i-mila-inovia-venture-scientist-fund",
@@ -8693,7 +12738,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-governments-of-canada-and-germany",
@@ -8702,7 +12765,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Public or state funder"
+]
+}
 },
 {
 "id": "i-gates-foundation",
@@ -8711,7 +12792,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-coefficient-giving",
@@ -8720,7 +12819,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-schmidt-sciences",
@@ -8729,7 +12846,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-future-of-life-institute",
@@ -8738,7 +12873,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-jaan-tallinn",
@@ -8747,7 +12900,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-us-department-of-defense",
@@ -8756,7 +12927,26 @@
 "deals": 2,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"listed": 1,
+"early": 1
+},
+"groups": {
+"materials": 2
+},
+"regions": {
+"us": 2
+},
+"median_val": null,
+"labels": [
+"Materials and minerals specialist"
+]
+}
 },
 {
 "id": "i-altimeter",
@@ -8765,7 +12955,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"materials": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-one-investment-management",
@@ -8774,7 +12982,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"materials": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-us-department-of-commerce",
@@ -8783,7 +13009,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"materials": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-shakopee-mdewakanton-sioux-community",
@@ -8792,7 +13036,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"materials": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-honda",
@@ -8801,7 +13063,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"materials": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-intel-capital",
@@ -8810,7 +13090,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"semis": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-mediatek-innovation-fund",
@@ -8819,7 +13117,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"semis": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-dormakaba",
@@ -8828,7 +13144,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"semis": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-china-mobile-chain-leader-fund-and-shenzhen-capital-group",
@@ -8837,7 +13171,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-beijing-ai-industry-investment-fund",
@@ -8846,7 +13198,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-qiming",
@@ -8855,7 +13225,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-spring-capital",
@@ -8864,7 +13252,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-boyuan",
@@ -8873,7 +13279,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-fortune-capital",
@@ -8882,7 +13306,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-tcl-ventures",
@@ -8891,7 +13333,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-tether",
@@ -8900,7 +13360,25 @@
 "deals": 1,
 "leads": 1,
 "note": "Stablecoin issuer. Led NEURA Robotics' Series C of up to $1.4B (Jun 2026).",
-"note_src": "https://thenextweb.com/news/neura-robotics-1-4b-series-c-physical-ai"
+"note_src": "https://thenextweb.com/news/neura-robotics-1-4b-series-c-physical-ai",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": 7000000000.0,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-bosch",
@@ -8909,7 +13387,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": 7000000000.0,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-european-investment-bank",
@@ -8918,7 +13414,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": 7000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-imec-xpand",
@@ -8927,7 +13441,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": 7000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-lingotto-horizon",
@@ -8936,7 +13468,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": 7000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-interalpen-partners",
@@ -8945,7 +13495,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": 7000000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-idg-capital",
@@ -8954,7 +13522,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 2210000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-lens-technology",
@@ -8963,7 +13549,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 2210000000.0,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-stone-venture",
@@ -8972,7 +13576,25 @@
 "deals": 1,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 2210000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-ggg-group",
@@ -8981,7 +13603,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 2210000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-redstone-vc",
@@ -8990,7 +13630,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 2210000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-westsummit-capital",
@@ -8999,7 +13657,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 2210000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-hefei-binhu-industry-development-group",
@@ -9008,7 +13684,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 2210000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-nio-capital",
@@ -9017,7 +13711,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 2210000000.0,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-jd",
@@ -9026,7 +13738,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 2210000000.0,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-oriental-fortune-capital",
@@ -9035,7 +13765,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 2210000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-costone-capital",
@@ -9044,7 +13792,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 2210000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-shangqi-capital",
@@ -9053,7 +13819,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 2210000000.0,
+"labels": [
+"Corporate strategic"
+]
+}
 },
 {
 "id": "i-future-capital",
@@ -9062,7 +13846,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 2210000000.0,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-protocol-vc",
@@ -9071,7 +13873,25 @@
 "deals": 1,
 "leads": 1,
 "note": "Crypto VC. Led FrodoBots Lab's $6M seed for BitRobot (Feb 2025).",
-"note_src": "https://chainwire.org/2025/02/13/frodobots-lab-raises-8m-to-launch-bitrobot-a-crypto-network-of-subnets-for-embodied-ai-research/"
+"note_src": "https://chainwire.org/2025/02/13/frodobots-lab-raises-8m-to-launch-bitrobot-a-crypto-network-of-subnets-for-embodied-ai-research/",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-big-brain-holdings",
@@ -9080,7 +13900,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-fabric-ventures",
@@ -9089,7 +13927,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-zee-prime-capital",
@@ -9098,7 +13954,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-tioga-capital",
@@ -9107,7 +13981,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-sfermion",
@@ -9116,7 +14008,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-solana-ventures",
@@ -9125,7 +14035,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-virtuals-protocol",
@@ -9134,7 +14062,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-generative-ventures",
@@ -9143,7 +14089,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-borderless-capital",
@@ -9152,7 +14116,27 @@
 "deals": 2,
 "leads": 1,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 1,
+"lead_rate": 0.5,
+"tiers": {
+"other": 1,
+"early": 1
+},
+"groups": {
+"ecosystem": 2
+},
+"regions": {
+"other": 2
+},
+"median_val": null,
+"labels": [
+"Leads rounds",
+"Ecosystem specialist"
+]
+}
 },
 {
 "id": "i-spartan",
@@ -9161,7 +14145,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-animoca",
@@ -9170,7 +14172,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-moonrock-capital",
@@ -9179,7 +14199,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-mh-ventures",
@@ -9188,7 +14226,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-fundamental-labs",
@@ -9197,7 +14253,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-waterdrip-capital",
@@ -9206,7 +14280,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-coinix",
@@ -9215,7 +14307,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-advanced-blockchain",
@@ -9224,7 +14334,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-2",
@@ -9233,7 +14361,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 },
 {
 "id": "i-000-contributors",
@@ -9242,7 +14388,25 @@
 "deals": 1,
 "leads": 0,
 "note": "",
-"note_src": ""
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"other": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
 }
 ],
 "corporates": [

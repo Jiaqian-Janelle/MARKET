@@ -190,12 +190,38 @@
      "Autonomous driving (robotaxi, trucking, ADAS)"
     ],
     [
+     "vertical_robots",
+     "Vertical robots (construction, agriculture, medical, field, factory)"
+    ],
+    [
      "defense_autonomy",
      "Defence autonomy and drones (UAS, counter-UAS, maritime, ground)"
     ],
     [
      "deployment_raas",
      "Deployment, integration and robots-as-a-service"
+    ],
+    [
+     "contract_manufacturing",
+     "Contract manufacturing for robots and machines"
+    ]
+   ]
+  },
+  {
+   "key": "ecosystem",
+   "name": "Ecosystem",
+   "industries": [
+    [
+     "bigtech_programs",
+     "Big-tech programs"
+    ],
+    [
+     "crypto_networks",
+     "Crypto and decentralised machine networks"
+    ],
+    [
+     "research_public",
+     "Research institutes and public programs"
     ]
    ]
   }

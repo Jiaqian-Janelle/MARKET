@@ -33,6 +33,7 @@ LAYERS = [
 GROUPS = [('infra', 'Infrastructure'), ('supply', 'Hardware supply chain'), ('intel', 'Intelligence & software'), ('robots', 'Robots'), ('eco', 'Ecosystem')]
 sys.path.insert(0, str(ROOT / 'data' / 'source'))
 import additions as AD
+NEW_IND = {}
 for c in D['CO']:
     c[1] = AD.RECLASS.get(c[0], AD.LAYER_MAP.get(c[1], c[1]))
     if c[0] in AD.EXTRA_INVESTORS:
@@ -42,6 +43,25 @@ for n in AD.NEW:
     D['PROF'][n['row'][0]] = dict(sources=[list(x) for x in n['src']])
     for x in n['src']:
         D['SRC'].append(list(x))
+# ---- expansion records (data/source/expansion.json, from the Dec 2026 research pass) ----
+EXP_VERIFY, EXP_TICK, EXP_FOUNDERS, EXP_NAMES = {}, {}, {}, []
+_ex = ROOT / 'data' / 'source' / 'expansion.json'
+if _ex.exists():
+    _have = {re.sub(r'[^a-z0-9]', '', re.sub(r'\(.*?\)', '', r[0].lower())) for r in D['CO']}
+    for r in json.loads(_ex.read_text()):
+        key = re.sub(r'[^a-z0-9]', '', re.sub(r'\(.*?\)', '', r['name'].lower()))
+        if key in _have: continue
+        _have.add(key)
+        inv_s = ', '.join([x + ' (lead)' for x in r.get('leads', [])] + [x for x in r.get('investors', []) if x not in r.get('leads', [])]) or '—'
+        D['CO'].append([r['name'], 'compute', r.get('hq') or '—', 1 if r.get('region') == 'us' else 0, r.get('round') or '—', r.get('valuation') or '—',
+                        inv_s, r.get('desc') or '', r.get('status') or 'u', r.get('website') or '', r.get('stage') or 'undisc'])
+        D['PROF'][r['name']] = dict(sources=[list(x) for x in r.get('sources', [])])
+        D['SRC'].extend([list(x) for x in r.get('sources', [])])
+        NEW_IND[r['name']] = r['industry']
+        EXP_VERIFY[r['name']] = r.get('verify', 'S')
+        if r.get('ticker'): EXP_TICK[r['name']] = r['ticker']
+        if r.get('founders') or r.get('founded'): EXP_FOUNDERS[r['name']] = dict(founders=r.get('founders', []), founded=r.get('founded'))
+        EXP_NAMES.append(r['name'])
 for nm, keys in AD.ATTACH.items():
     if nm in D['PROF'] or True:
         D['PROF'].setdefault(nm, {})['sources'] = [x for x in D['SRC'] if any(k in x[0] for k in keys)]
@@ -67,7 +87,7 @@ missing = [n for n in AD.CORE if n not in {c[0] for c in D['CO']}]
 assert not missing, missing
 EDITION = 'core' if '--full' not in sys.argv else 'full'
 if EDITION == 'core':
-    D['CO'] = [c for c in D['CO'] if c[0] in set(AD.CORE)]
+    D['CO'] = [c for c in D['CO'] if c[0] in set(AD.CORE) | set(EXP_NAMES)]
 bad = [c[0] for c in D['CO'] if c[1] not in {l[0] for l in LAYERS}]
 assert not bad, bad
 STATUS = {'c': 'Closed round', 't': 'In talks', 'u': 'Unverified', 'x': 'Acquired', 'p': 'Public',
@@ -184,7 +204,7 @@ for c in D['CO']:
                 investors_raw=invs, desc=desc, status=status, status_label=STATUS.get(status, status),
                 website=web, stage=stage, stage_label=STAGES.get(stage, stage),
                 profile={k: p.get(k) for k in ('products', 'tech', 'share', 'price', 'model', 'traction', 'moat', 'weak', 'core', 'core_what', 'rank', 'basis') if p.get(k) not in (None, '')},
-                sources=p.get('sources', []), tags=AD.TAGS.get(name, []), verify=(FIX.get(name) or {}).get('verify') or AD.VERIFY.get(name, 'U' if status == 'u' else 'A'), audit_note=(FIX.get(name) or {}).get('notes', ''), std=AD.std_category(name, layer), group=dict((l[0], l[3]) for l in LAYERS)[layer])
+                sources=p.get('sources', []), tags=AD.TAGS.get(name, []), verify=(FIX.get(name) or {}).get('verify') or AD.VERIFY.get(name) or EXP_VERIFY.get(name) or ('U' if status == 'u' else 'A'), audit_note=(FIX.get(name) or {}).get('notes', ''), std=AD.std_category(name, layer), group=dict((l[0], l[3]) for l in LAYERS)[layer])
     companies.append(comp)
     parsed = parse_investors(invs)
     extra_leads = leads_from_round(rnd)
@@ -231,6 +251,39 @@ for child, parent, typ, note in CORP:
 edges = [dict(s=e['src_id'], t=e['dst'], type=e['type'], talks=e['talks'], note=e['note']) for e in inv_edges] + \
         [dict(s=e['src_id'], t=e['dst'], type=e['type'], talks=False, note=e['note']) for e in corp_edges]
 
+# ---- taxonomy: industries grouped into layers (data/source/taxonomy.json) ----
+import industry_map as IM
+TAX = json.loads((ROOT / 'data' / 'source' / 'taxonomy.json').read_text())
+IND = {}  # industry key -> (name, group)
+for L in TAX['layers']:
+    for k, n in L['industries']:
+        IND[k] = (n, L['key'])
+GROUPS = [(L['key'], L['name']) for L in TAX['layers']]
+for c in companies:
+    c['old_layer'] = c['layer']
+    c['layer'] = NEW_IND.get(c['name']) or IM.COMPANY.get(c['name']) or IM.DEFAULT[c['layer']]
+    assert c['layer'] in IND, (c['name'], c['layer'])
+    c['group'] = IND[c['layer']][1]
+    c['std'] = re.sub(r'\s*\(.*?\)', '', IND[c['layer']][0]) if c['name'] in NEW_IND else (c['std'] or IND[c['layer']][0])
+LAYERS = [(k, re.sub(r'\s*\(.*?\)', '', n), (re.search(r'\((.*?)\)', n) or [None, ''])[1], g) for k, (n, g) in IND.items() if any(c['layer'] == k for c in companies)]
+
+# ---- tiers, regions, founders ----
+TIER = {'public': 'listed', 'pipeline': 'listed', 'big': 'listed', 'late': 'growth', 'seed': 'early', 'early': 'early'}
+CN = re.compile(r'China|Beijing|Shanghai|Shenzhen|Hangzhou|Suzhou|Nanjing|Guangzhou|Hong Kong|Hefei|Wuhan|Chengdu|Xi.an|Dongguan|Ningbo|Changzhou|Tianjin|Changsha|Chongqing|Jinan|Qingdao|Xiamen|Wuxi|Foshan|Zhuhai')
+FOUNDERS = {}
+fe = pathlib.Path(__file__).resolve().parents[1] / 'data' / 'source' / 'founders.json'
+if fe.exists():
+    FOUNDERS = json.loads(fe.read_text())
+for c in companies:
+    c['tier'] = TIER.get(c['stage'], 'other')
+    c['region'] = 'us' if c['us'] else 'cn' if CN.search(c['hq'] or '') else 'other'
+    f = FOUNDERS.get(c['id']) or FOUNDERS.get(c['name']) or EXP_FOUNDERS.get(c['name'])
+    if f:
+        c['founders'] = f.get('founders', [])
+        if f.get('founded'): c['founded'] = f['founded']
+        for src in f.get('sources', []):
+            if list(src) not in c['sources']: c['sources'].append(list(src))
+
 # per-layer stats
 lay = []
 for k, n, d, g in LAYERS:
@@ -258,7 +311,7 @@ for r in EV:
         if x in cids and len(per[x]) < 8: per[x].append(slim(r))
 for c in companies:
     c['news'] = per.get(c['id'], [])
-    t = TICK.get(c['id'])
+    t = TICK.get(c['id']) or ({'tv': EXP_TICK[c['name']], 'checked': True} if c['name'] in EXP_TICK else None)
     if t and t.get('tv'): c['ticker'] = dict(tv=t['tv'], parent=t.get('parent', ''), checked=t.get('checked', False))
 feed = [slim(r) for r in EV if any(x in cids for x in r.get('companies', []))][:200]
 
@@ -304,6 +357,32 @@ for f in sorted((ROOT / 'data' / 'candidates').glob('*.jsonl')) if (ROOT / 'data
     CANDS += [json.loads(l) for l in f.read_text().splitlines() if l.strip()]
 CANDS.sort(key=lambda r: (r.get('published') or r['fetched'], r['id']), reverse=True)
 cand_out = [slim(r) for r in CANDS[:40]]
+
+# ---- investor profiles ----
+CVC = re.compile(r'NVIDIA|Amazon|Microsoft|Google|Alphabet|\bGV\b|Samsung|Intel|Qualcomm|\bLG\b|Sony|Toyota|Hyundai|Bosch|Siemens|\bABB\b|Schaeffler|Foxconn|Hon Hai|\bJD\b|Tencent|Alibaba|Meituan|Baidu|Xiaomi|Lens Technology|\bNIO\b|SAIC|Shangqi|Midea|Honda|Panasonic|Salesforce|\bMeta\b|OpenAI|Tesla|Uber|Lenovo|Dell|\bAMD\b|\bArm\b|Cisco|Tether|Mitsubishi|Jabil|Teradyne|Doosan|Naver|Ericsson|Nokia|Caterpillar|Deere|Boeing|Lockheed|Airbus|BYD|Geely|CATL|Huawei|ByteDance|Hikvision')
+cby = {c['id']: c for c in companies}
+GNAME = dict(GROUPS)
+for i in inv.values():
+    port = [(e, cby[e['t']]) for e in edges if e['s'] == i['id'] and e['type'] in ('invest', 'lead') and e['t'] in cby]
+    n = len(port)
+    if not n: continue
+    leads = sum(e['type'] == 'lead' for e, _ in port)
+    tiers = collections.Counter(c['tier'] for _, c in port)
+    groups = collections.Counter(c['group'] for _, c in port)
+    regs = collections.Counter(c['region'] for _, c in port)
+    vals = sorted(c['val_usd'] for _, c in port if c.get('val_usd'))
+    lab = []
+    if i.get('kind') == 'public': lab.append('Public or state funder')
+    elif i.get('kind') == 'angel': lab.append('Angel')
+    elif CVC.search(i['name']): lab.append('Corporate strategic')
+    if n >= 2 and leads / n >= 0.5: lab.append('Leads rounds')
+    top_t, tc = tiers.most_common(1)[0]
+    if n >= 2 and tc / n >= 0.6: lab.append({'early': 'Early-stage', 'growth': 'Growth-stage', 'listed': 'Late and listed', 'other': 'Mixed'}[top_t])
+    top_g, gc = groups.most_common(1)[0]
+    if n >= 2 and gc / n >= 0.7: lab.append(GNAME[top_g] + ' specialist')
+    elif len(groups) >= 3: lab.append('Cross-stack')
+    i['profile'] = dict(n=n, leads=leads, lead_rate=round(leads / n, 2), tiers=dict(tiers), groups=dict(groups), regions=dict(regs),
+                        median_val=vals[len(vals) // 2] if vals else None, labels=lab or ['Generalist'])
 
 # ---- house style: no semicolons in published text ----
 LISTY = {'round', 'investors_raw', 'valuation', 'basis', 'core_what'}

@@ -7,7 +7,7 @@
 </head><body>
 <header class="bar"><div class="wrap">
   <a class="brand" href="#terminal" aria-label="Physical AI Atlas home">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="6" cy="7" r="3.2" fill="var(--g-infra)"/><circle cx="20" cy="6" r="2.6" fill="var(--g-intel)"/><circle cx="13" cy="19" r="3.6" fill="var(--g-robots)"/><path d="M6 7 L13 19 L20 6" stroke="var(--fg)" stroke-width="1.3" fill="none"/></svg>
+    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="6" cy="7" r="3.2" fill="var(--g-semis)"/><circle cx="20" cy="6" r="2.6" fill="var(--g-models)"/><circle cx="13" cy="19" r="3.6" fill="var(--g-machines)"/><path d="M6 7 L13 19 L20 6" stroke="var(--fg)" stroke-width="1.3" fill="none"/></svg>
     Physical AI Atlas
   </a>
   <nav class="tabs" aria-label="Sections">
@@ -37,6 +37,7 @@
   <div class="t-grid">
     <div class="panel t-map">
       <div class="p-head"><h2>Market map</h2>
+        <div class="seg" role="group" aria-label="Show tier"><button data-tier="" aria-pressed="true">All</button><button data-tier="listed" aria-pressed="false">Listed</button><button data-tier="growth" aria-pressed="false">Growth</button><button data-tier="early" aria-pressed="false">Early</button></div>
         <div class="seg" role="group" aria-label="Colour tiles by">
           <button data-color="activity" aria-pressed="true">Activity · 90d</button><button data-color="recency" aria-pressed="false">Last round</button>
         </div></div>
@@ -79,6 +80,11 @@
     <div class="panel"><div class="p-head"><h2>Where the value sits</h2><span class="note">share of summed latest private valuations</span></div><p class="take" id="a-conc-t"></p><div id="a-conc"></div></div>
     <div class="panel"><div class="p-head"><h2>Segment rotation</h2><span class="note">last 30 days vs the 30-day average of the prior 60</span></div><p class="take" id="a-rot-t"></p><div id="a-rot"></div></div>
   </div>
+  <div class="panel"><div class="p-head"><h2>Three tiers, three playbooks</h2><span class="note">how the Atlas tracks listed, growth and early companies</span></div><div class="tiers3" id="a-tiers"></div></div>
+  <div class="t-grid two">
+    <div class="panel"><div class="p-head"><h2>Founder profiles</h2><span class="note">backgrounds of startup founders</span></div><p class="take" id="a-fnd-t"></p><div id="a-fnd"></div></div>
+    <div class="panel"><div class="p-head"><h2>Investor archetypes</h2><span class="note">derived from each investor's deals in the Atlas</span></div><p class="take" id="a-arch-t"></p><div id="a-arch"></div></div>
+  </div>
   <div class="panel"><div class="p-head"><h2>Valuation ranges by segment</h2><span class="note">latest private valuation per company, log scale · hover a dot</span></div><p class="take" id="a-val-t"></p><div class="tm-scroll"><div id="a-val"></div></div></div>
   <div class="t-grid two">
     <div class="panel"><div class="p-head"><h2>Investors in motion</h2><span class="note">portfolio activity in the last 90 days</span></div><p class="take" id="a-inv-t"></p><div class="tbl-wrap"><table class="dense"><thead><tr><th>Investor</th><th class="num">Active companies</th><th class="num">Activity</th><th>Most active holding</th></tr></thead><tbody id="a-inv"></tbody></table></div></div>
@@ -116,7 +122,7 @@
       </div>
       <div class="legend"><span class="note" id="g-hidden"></span></div>
       <div class="legend">
-        <span><i class="dot" style="background:var(--g-robots)"></i>Company (colour = segment, size = connections)</span>
+        <span><i class="dot" style="background:var(--g-machines)"></i>Company (colour = segment, size = connections)</span>
         <span><i class="sq" style="background:var(--inv)"></i>Investor (size = deals)</span>
         <span><i class="sq" style="border:1.5px solid var(--corp)"></i>Corporate owner</span>
         <span><i class="ln"></i>invested</span><span><i class="ln lead"></i>led a round</span><span><i class="ln corp"></i>acquired / spun out / owns</span>
@@ -150,11 +156,12 @@
     <input type="search" id="c-q" placeholder="Search companies, investors, keywords" aria-label="Search companies">
     <select id="c-layer" aria-label="Layer"></select>
     <select id="c-stage" aria-label="Stage"></select>
-    <select id="c-region" aria-label="Region"><option value="">All regions</option><option value="us">US</option><option value="non">Outside the US</option></select>
+    <select id="c-tier" aria-label="Tier"><option value="">All tiers</option><option value="listed">Listed and big tech</option><option value="growth">Private growth (Series C+)</option><option value="early">Early stage (seed to Series B)</option><option value="other">Acquired, research, undisclosed</option></select>
+    <select id="c-region" aria-label="Region"><option value="">All regions</option><option value="us">United States</option><option value="cn">China</option><option value="other">Other</option></select>
     <span class="count" id="c-count"></span>
   </div>
   <div class="tbl-wrap"><table>
-    <thead><tr><th><button data-k="name">Company ↕</button></th><th><button data-k="layer">Layer ↕</button></th><th>HQ</th><th>Latest round / event</th><th>Valuation</th><th>Stage</th><th><button data-k="links">Links ↕</button></th><th>What it does</th></tr></thead>
+    <thead><tr><th><button data-k="name">Company ↕</button></th><th><button data-k="layer">Industry ↕</button></th><th>Tier</th><th>HQ</th><th>Latest round / event</th><th>Valuation</th><th>Stage</th><th><button data-k="links">Links ↕</button></th><th>What it does</th></tr></thead>
     <tbody id="c-rows"></tbody>
   </table></div>
 </section>
@@ -196,10 +203,11 @@
 <section class="view" id="v-about" aria-label="Method" hidden>
   <div class="prose">
     <h2>Method</h2>
-    <p><b>What is in the Atlas.</b> Companies building physical AI and robotics, in five groups and eighteen layers: infrastructure (compute, data, tooling, simulation, evaluation), the hardware supply chain (materials, motion components, sensing, hands, contract manufacturing), intelligence and software, robots (industrial arms, humanoids, vertical robots) and the ecosystem (big-tech programs, crypto and decentralised robotics, research bodies). US companies are the core of the software and robot layers. The supply-chain layers are global, because their leaders are in Japan, China and Germany.</p>
+    <p><b>What is in the Atlas.</b> Companies that build, power, fund or deploy intelligent agents and machines, in seven groups: materials, energy and power, semiconductors, compute infrastructure, AI models and agents, autonomous machines (robots, humanoids, autonomous driving, defence autonomy and drones) and the ecosystem around them. Coverage starts with the United States and China and extends to other regions in phases.</p>
+    <p><b>Three tiers.</b> Listed companies and big-tech programs are tracked through exchange filings and quotes. Private growth companies (Series C and later) are tracked through rounds, valuations and listing preparation. Early-stage companies (seed to Series B) are tracked through their founders, lead investors, Form D filings and technical output. Founder profiles record prior employers, education and whether a founder has started a company before.</p>
     <p><b>Update cycle.</b> Every hour, a scheduled job reads the SEC latest-filings feed and the robotics news feeds. Once a day it also reads the SEC EDGAR daily filing index (Form D private raises, S-1/F-1 listings, 8-K, 10-Q, merger filings), robotics news feeds (The Robot Report, TechCrunch Robotics, IEEE Spectrum, Robotics 24/7, Crunchbase News) and the GDELT news index, links each item to the tracked companies it names, and stores it with its source, publication time and collection time. Items that look relevant but name no tracked company are kept as candidates for new entries. Company profiles, rounds and relationships are revised from this stream. "Updated" shows the last collection run and "reviewed" shows the last full source check.</p>
     <p><b>Share prices.</b> Quotes and charts for listed companies (or their listed parents) are embedded from TradingView and are subject to its terms and exchange delays. The Atlas does not store or redistribute price data.</p>
-    <p><b>Core edition.</b> The Atlas lists the leading companies of each layer only, chosen for market position, funding and influence, each of which passed a source check. Smaller and early-stage companies sit in the full dataset in the repository.</p>
+    <p><b>Selection.</b> The Atlas lists the leading companies of each industry: market leaders, the most-funded startups and recent unicorns, each checked against its sources. Smaller companies are added as they raise or appear in filings.</p>
     <p><b>Source check.</b> Every company was re-checked in December 2026 by opening its sources. V: confirmed by a primary source or two independent sources. S: one secondary source. C: the company's own statement only. B: basic listing facts only (exchange, ticker, business line). Each company page shows its level, the audit note and the pages that were opened.</p>
     <p><b>How relationships are drawn.</b> An investor edge means the investor appears in a cited funding announcement. "Led" means a source names it as lead. Acquisition, spin-out, ownership and stake edges come from cited announcements, and pending deals are marked in the note. Investor names are normalised (for example NVentures is merged into NVIDIA).</p>
     <p><b>Status labels.</b> Closed round, in talks, unverified (only secondary or aggregator sources found), acquired, public, shut down, big-tech program, research or public body. Valuations are in US dollars unless a currency is given.</p>
