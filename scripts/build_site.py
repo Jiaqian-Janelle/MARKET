@@ -12,7 +12,8 @@ body = (S / 'body.html').read_text()
 css = (S / 'styles.css').read_text()
 js = (S / 'app.js').read_text()
 data = json.loads((ROOT / 'data' / 'atlas.json').read_text())
-D3 = '<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>'
+D3 = ('<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>'
+      '<script src="https://cdn.jsdelivr.net/npm/d3-sankey@0.12.3/dist/d3-sankey.min.js"></script>')
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap">')
 TITLE = '<title>Physical AI Atlas</title>'

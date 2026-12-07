@@ -1041,6 +1041,16 @@
 ]
 }
 ],
+"candidates": [
+{
+"t": "Physicl raises $10M to make the digital world real enough for robots",
+"u": "https://techcrunch.com/2026/11/06/physicl-raises-10m-to-make-the-digital-world-real-enough-for-robots/",
+"s": "TechCrunch Robotics",
+"d": "2026-11-06",
+"k": "funding",
+"c": []
+}
+],
 "stages": {
 "seed": "Pre-seed / seed",
 "early": "Series A–B",
@@ -1202,6 +1212,14 @@
 "tv": "NASDAQ:NVDA",
 "parent": "",
 "checked": true
+},
+"val_usd": null,
+"round_ym": "2025-08",
+"activity": {
+"n30": 6,
+"n90": 11,
+"deals90": 0,
+"score": 6.33
 }
 },
 {
@@ -1257,6 +1275,14 @@
 "tv": "NASDAQ:QCOM",
 "parent": "",
 "checked": true
+},
+"val_usd": null,
+"round_ym": "2025-10",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
 }
 },
 {
@@ -1303,7 +1329,15 @@
 "audit_note": "Press release and TNW confirm $150M Series C co-led by Fidelity and Amplify at $1.45B, San Jose HQ, and next-gen 1,000-TOPS hardware due H1 2028 for humanoids and drones. Investor list expanded from the release.",
 "std": "Compute and semiconductors (on-robot and AI infrastructure)",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": 1450000000.0,
+"round_ym": "2026-09",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-lambda",
@@ -1356,7 +1390,15 @@
 "audit_note": "Round grew from up to $3B at $12B+ (Aug 2026 reports) to up to $4B at $14.5B pre-money led by Coatue and Blackstone (Oct 2026); no close found. HQ not confirmed: the Series E release is datelined San Francisco, the entry says San Jose. lambda.ai now redirects to lambda.com.",
 "std": "Compute and semiconductors (on-robot and AI infrastructure)",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": 14500000000.0,
+"round_ym": "2026-10",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-psyonic",
@@ -1402,7 +1444,15 @@
 "audit_note": "ABB press release and The Robot Report confirm the ABB collaboration (Jun 16, 2026) and San Diego HQ. No funding information found in opened sources; valuation and investors remain undisclosed.",
 "std": "Robot BOM: end effectors (hands, grippers)",
 "group": "supply",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2026-06",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-ouster",
@@ -1453,6 +1503,14 @@
 "tv": "NYSE:OUST",
 "parent": "",
 "checked": false
+},
+"val_usd": null,
+"round_ym": "2026-02",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
 }
 },
 {
@@ -1521,7 +1579,15 @@
 "c-xdof"
 ]
 }
-]
+],
+"val_usd": 500000000.0,
+"round_ym": "2025-08",
+"activity": {
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 1.93
+}
 },
 {
 "id": "c-xdof",
@@ -1579,7 +1645,15 @@
 "c-xdof"
 ]
 }
-]
+],
+"val_usd": null,
+"round_ym": "2026-06",
+"activity": {
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 1.93
+}
 },
 {
 "id": "c-scale-ai-physical-ai",
@@ -1629,7 +1703,15 @@
 "audit_note": "Meta's June 2025 investment valued Scale at over $29B (amount and stake not stated by Scale). The 100k+ production hours and the UR AI Trainer partnership (GTC, Mar 2026) are confirmed.",
 "std": "Data: robot training data",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": 29000000000.0,
+"round_ym": "2025-06",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-build-ai",
@@ -1679,7 +1761,15 @@
 "audit_note": "$5M seed (Sep 2025, Abstract/Pear/HF0) confirmed by two sources; Humanoids Daily says total raised reached $15M by Dec 2025 (single source). HQ not stated in any opened page; no 2026 round found.",
 "std": "Data: robot training data",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2025-09",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-encord",
@@ -1725,7 +1815,15 @@
 "audit_note": "The $60M Series C led by Wellington, Feb 2026, is confirmed ($110M total raised); no valuation was disclosed. No later round was found. HQ is given loosely as San Francisco / London.",
 "std": "Data: robot training data",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2026-02",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-foxglove",
@@ -1771,7 +1869,15 @@
 "audit_note": "San Francisco, $40M Series B led by Bessemer with Eclipse and Amplify confirmed; total raised >$58M. No newer round found.",
 "std": "Software: data and MLOps tooling",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2025-11",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-rerun",
@@ -1817,7 +1923,15 @@
 "audit_note": "Press release and TechCrunch confirm $17M seed led by Point Nine (Mar 20, 2025), Stockholm HQ; release lists LeRobot among projects using Rerun. Web search budget ran out before a check for any 2026 round could be completed; none seen in earlier results.",
 "std": "Software: data and MLOps tooling",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2025-03",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-roboflow",
@@ -1862,7 +1976,15 @@
 "audit_note": "$40M Series B led by GV, Nov 19 2024, confirmed by company post; Wikipedia gives Des Moines, IA HQ and $63.4M raised as of 2024. No later round found, but search budget ran out before a full post-2024 check.",
 "std": "Software: data and MLOps tooling",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2024-11",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-hugging-face-lerobot",
@@ -1930,7 +2052,15 @@
 "c-universal-robots-teradyne-robotics"
 ]
 }
-]
+],
+"val_usd": null,
+"round_ym": null,
+"activity": {
+"n30": 1,
+"n90": 2,
+"deals90": 0,
+"score": 1.06
+}
 },
 {
 "id": "c-world-labs",
@@ -1984,7 +2114,15 @@
 "audit_note": "AMD announced the ~$8.2B all-stock deal on Sep 28, 2026 (not Oct) and completed it Nov 16, 2026; Fei-Fei Li became AMD EVP and chief scientist. The ~$5B figure is Bloomberg's Jan 2026 report of talks, not a disclosed valuation; a16z kept from the existing entry but not named in the Feb 2026 round.",
 "std": "Software: simulation and world models",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": 5000000000.0,
+"round_ym": "2026-09",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-runway",
@@ -2034,7 +2172,15 @@
 "audit_note": "Series E $315M at $5.3B led by General Atlantic confirmed by TechCrunch and Sacra; GWM Robotics variant (policy eval, synthetic data) confirmed on Runway's page. No newer round found in Dec 2026 search.",
 "std": "Software: simulation and world models",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": 5300000000.0,
+"round_ym": "2026-02",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-decart",
@@ -2088,7 +2234,15 @@
 "audit_note": "$300M (May 2026) led by Radical at ~$4B confirmed by several outlets; TNW said valuation undisclosed. Contrary lists Tel Aviv HQ with SF/NY offices and labels the round Series C. Anthropic acquisition talks reported Aug 2026 and abandoned Sep 2026 per Bloomberg via TNW.",
 "std": "Software: simulation and world models",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": 4000000000.0,
+"round_ym": "2026-05",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-odyssey",
@@ -2134,7 +2288,15 @@
 "audit_note": "TechCrunch and TNW confirm $310M Series B led by Natural Capital at $1.45B, $337M total, Amazon/AMD/GV/EQT/In-Q-Tel and angels, and the Trainium tie-in. Seed (GV lead), Feb 2026 strategic round, Air Street, DCVC and Samsung Next were not confirmed on opened pages; TNW says staff are in Palo Alto, London and Zurich with no formal HQ.",
 "std": "Software: simulation and world models",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": 1450000000.0,
+"round_ym": "2024-07",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-applied-intuition",
@@ -2188,7 +2350,15 @@
 "audit_note": "Series F ($600M incl. tender, BlackRock and Kleiner co-led, $15B) confirmed by company page; Nov 11, 2026 Bloomberg report of $1.5B+ at ~$30B led by General Catalyst relayed by two secondaries (one says $30B may be pre-money). No close found as of check; web search budget ran out before a final check.",
 "std": "Software: simulation and world models",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": 15000000000.0,
+"round_ym": "2025-06",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-ami-labs",
@@ -2230,7 +2400,15 @@
 "audit_note": "TechCrunch confirms $1.03B (~€890M), $3.5B pre-money, Paris HQ and the co-lead syndicate; it does not label the round a seed. No later event checked (search budget exhausted).",
 "std": "Software: simulation and world models",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": 3500000000.0,
+"round_ym": "2026-03",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-safeworld",
@@ -2291,7 +2469,15 @@
 "c-safeworld"
 ]
 }
-]
+],
+"val_usd": null,
+"round_ym": "2026-10",
+"activity": {
+"n30": 1,
+"n90": 1,
+"deals90": 0,
+"score": 0.89
+}
 },
 {
 "id": "c-robocurve",
@@ -2336,7 +2522,15 @@
 "audit_note": "$10M seed led by Initialized (Sep 2026) confirmed by one secondary source; San Francisco location, robocurve.org and YC S26 batch from YC's listing. Public Benefit Corporation doing open-source real-robot evals.",
 "std": "Services: testing, safety and certification",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2026-09",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-fort-robotics",
@@ -2382,7 +2576,15 @@
 "audit_note": "Deal terms ($201M gross, $556.6M value) from The Robot Report; Nov 2026 SEC filing says S-4 not yet effective, closing now Q4 2026 or Q1 2027, Nasdaq ticker FROB, Tiger Global added $10M PIPE. Not closed as of the latest opened filing.",
 "std": "Services: testing, safety and certification",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": 556600000.0,
+"round_ym": "2026-11",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-foretellix",
@@ -2428,7 +2630,15 @@
 "audit_note": "Series C closed at $85M in Dec 2023 (first close $43M May 2023) led by 83North; total funding $135M. No newer round found; Calcalist reports an ~18% layoff in Jan 2026. Tel Aviv HQ not stated on opened pages.",
 "std": "Services: testing, safety and certification",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2023-12",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-physical-intelligence",
@@ -2493,7 +2703,15 @@
 "c-unitree-robotics"
 ]
 }
-]
+],
+"val_usd": 5600000000.0,
+"round_ym": "2026-05",
+"activity": {
+"n30": 0,
+"n90": 1,
+"deals90": 0,
+"score": 0.22
+}
 },
 {
 "id": "c-skild-ai",
@@ -2543,7 +2761,15 @@
 "audit_note": "~$1.4B round at $14B+ led by SoftBank with NVentures, Bezos, Lightspeed, Sequoia, Samsung confirmed by press release; dateline Pittsburgh. ~$30M 2025 revenue (TNW) and $100M ARR (Sep 2026) confirmed; no newer closed round found.",
 "std": "Software: robot foundation models",
 "group": "intel",
-"news": []
+"news": [],
+"val_usd": 14000000000.0,
+"round_ym": "2026-01",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-fieldai",
@@ -2597,7 +2823,15 @@
 "audit_note": "2025: $314M co-led by Bezos Expeditions, Prysm, Temasek ($405M total, ~$2B); Irvine HQ. Oct 2026 round rests on one Business Insider report: its headline (via DNYUZ/AI Weekly) says closed, while SiliconANGLE and OCBJ say only a nonbinding term sheet; no lead named and no company confirmation. $135M+ revenue and contracts is per SiliconANGLE citing BI.",
 "std": "Software: robot foundation models",
 "group": "intel",
-"news": []
+"news": [],
+"val_usd": 2000000000.0,
+"round_ym": "2025-08",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-genesis-ai",
@@ -2658,7 +2892,15 @@
 "c-genesis-ai"
 ]
 }
-]
+],
+"val_usd": 3000000000.0,
+"round_ym": "2025-07",
+"activity": {
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 1.89
+}
 },
 {
 "id": "c-generalist-ai",
@@ -2708,7 +2950,15 @@
 "audit_note": "The $400M round at $2B (Jun 4, 2026, led by Radical) and the San Mateo HQ are confirmed. GEN-1 pretraining uses data from low-cost wearables on humans (~500k hours of real-world data). No later round was found.",
 "std": "Software: robot foundation models",
 "group": "intel",
-"news": []
+"news": [],
+"val_usd": 2000000000.0,
+"round_ym": "2026-06",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-mind-robotics",
@@ -2762,7 +3012,15 @@
 "audit_note": "$3.4B valuation (Reuters; up from ~$2B at Series A) and Kleiner Perkins lead confirmed; no source calls the May round a 'Series B'. Seed dated only 'late 2025'. HQ not confirmed by any opened page; no later round checked (search budget ran out).",
 "std": "Software: robot foundation models",
 "group": "intel",
-"news": []
+"news": [],
+"val_usd": 3400000000.0,
+"round_ym": "2026-03",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-dyna-robotics",
@@ -2812,7 +3070,15 @@
 "audit_note": "Series A $120M (Sep 2025), Palo Alto HQ and >$600M post-money confirmed (Sacra). New: Business Insider via Dealroom reports talks for $300M at $3B with DCVC expected to lead (Dec 4, 2026), not closed.",
 "std": "Software: robot foundation models",
 "group": "intel",
-"news": []
+"news": [],
+"val_usd": 600000000.0,
+"round_ym": "2025-09",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-project-prometheus",
@@ -2858,7 +3124,15 @@
 "audit_note": "Semafor and Sacra both confirm the $12B round at ~$41B with Bezos and Vik Bajaj as co-CEOs; Sacra adds the $6.2B Nov 2025 launch financing and San Francisco HQ (offices in London, Zurich).",
 "std": "Software: robot foundation models",
 "group": "intel",
-"news": []
+"news": [],
+"val_usd": 41000000000.0,
+"round_ym": "2025-11",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-formic",
@@ -2899,7 +3173,15 @@
 "audit_note": "One secondary source confirms $50M (Series B plus S2G debt) led by Mercato, Chicago HQ, RaaS model and 97% renewal rate. Not cross-checked against a company release.",
 "std": "Software: robot middleware, OS and fleet management",
 "group": "intel",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2026-10",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-viam",
@@ -2940,7 +3222,15 @@
 "audit_note": "Company press release confirms $30M Series C led by USV, Mar 3 2025, $117M raised in total, New York HQ. No newer round seen in search results.",
 "std": "Software: robot middleware, OS and fleet management",
 "group": "intel",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2025-03",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-intrinsic",
@@ -3004,6 +3294,14 @@
 "tv": "NASDAQ:GOOGL",
 "parent": "Alphabet",
 "checked": true
+},
+"val_usd": null,
+"round_ym": "2026-02",
+"activity": {
+"n30": 1,
+"n90": 1,
+"deals90": 0,
+"score": 0.52
 }
 },
 {
@@ -3050,7 +3348,15 @@
 "audit_note": "$110M Series D (Jan 27, 2026), Montreal HQ confirmed; BetaKit names Investissement Québec as lead; the press release names no lead. Valuation not disclosed.",
 "std": "Software: robot middleware, OS and fleet management",
 "group": "intel",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2026-01",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-agibot",
@@ -3104,7 +3410,15 @@
 "audit_note": "Jul 24 2026 AgiBot confirmed starting the HK IPO process; Sina/Caijing (Jul 25) say no prospectus filed yet, while RobotBelt says a filing landed Aug 2 2026, so 'filed' is unresolved. TechNode/Caijing: new round would push IPO past end-2026. Shipments: 5,168 in 2025 (Omdia); H1 2026 9,700 (43.1%, Counterpoint via Humanoid Guide) vs ~8,400 (44%, SAG via TechRepublic); ≥63% stake in Swancor (Shangwei) per RobotBelt.",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "robots",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2026-07",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-figure-ai",
@@ -3150,7 +3464,15 @@
 "audit_note": "Confirmed: the Series C ($1B+ commitments, Parkway lead) at $39B post-money in Sep 2025, the San Jose HQ, and the $100M employee tender in Jun 2026. Not confirmed on the opened pages: the 'one robot per hour' BotQ claim (Sacra gives only 12k to 100k units/yr capacity) and BMW. Later news (Figure 04 design lock, Oct 2026) has no new round.",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "robots",
-"news": []
+"news": [],
+"val_usd": 39000000000.0,
+"round_ym": "2025-09",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-tesla-optimus",
@@ -3216,6 +3538,14 @@
 "tv": "NASDAQ:TSLA",
 "parent": "Tesla",
 "checked": true
+},
+"val_usd": null,
+"round_ym": "2026-10",
+"activity": {
+"n30": 0,
+"n90": 1,
+"deals90": 0,
+"score": 0.34
 }
 },
 {
@@ -3308,6 +3638,14 @@
 "tv": "NASDAQ:AGLT",
 "parent": "",
 "checked": true
+},
+"val_usd": null,
+"round_ym": "2026-11",
+"activity": {
+"n30": 0,
+"n90": 3,
+"deals90": 0,
+"score": 0.96
 }
 },
 {
@@ -3387,7 +3725,15 @@
 "c-sharpa"
 ]
 }
-]
+],
+"val_usd": 5500000000.0,
+"round_ym": "2026-02",
+"activity": {
+"n30": 1,
+"n90": 2,
+"deals90": 0,
+"score": 0.88
+}
 },
 {
 "id": "c-1x-technologies",
@@ -3441,7 +3787,15 @@
 "audit_note": "Series B and NEO $20k / Hayward 10k-per-year plant confirmed. The '~$7B round' is not supported; The Information (via Reuters) reported SoftBank talks for a majority stake at ~$6B (Aug 2026), unconfirmed by Reuters and no close found. A 2025 raise (sought $1B at $10B; reportedly got less than half) was not confirmed by a primary source.",
 "std": "ISO 8373 / IFR: service robot (humanoid; consumer and professional)",
 "group": "robots",
-"news": []
+"news": [],
+"val_usd": 6000000000.0,
+"round_ym": "2024-01",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-boston-dynamics",
@@ -3592,6 +3946,14 @@
 "tv": "KRX:005380",
 "parent": "Hyundai Motor",
 "checked": false
+},
+"val_usd": null,
+"round_ym": null,
+"activity": {
+"n30": 4,
+"n90": 8,
+"deals90": 0,
+"score": 3.86
 }
 },
 {
@@ -3642,7 +4004,15 @@
 "audit_note": "Series H ($5B at $61B, leads Thrive and a16z) and the tender (cap ~$1.3B, $94.80/share, open Oct 13 to Nov 9, 2026, confirmed by Anduril to CNBC) confirmed; Costa Mesa HQ per OCBJ. The Contrary report's $4.3B revenue is a projection for 2026, while Bloomberg puts 2025 revenue at $2.2B.",
 "std": "Defense autonomy (outside IFR service-robot scope)",
 "group": "robots",
-"news": []
+"news": [],
+"val_usd": 61000000000.0,
+"round_ym": "2026-05",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-shield-ai",
@@ -3692,7 +4062,15 @@
 "audit_note": "Nov 2026: $2.5B raise = $1B Series H at $28.8B post + $1B Blackstone structured equity + $500M JPMorgan debt, not a $2B Series H; $12.7B was the Mar 2026 Series G valuation. Echodyne deal ($4.8B at close + $500M earn-out) pending, expected early 2027.",
 "std": "Defense autonomy (outside IFR service-robot scope)",
 "group": "robots",
-"news": []
+"news": [],
+"val_usd": 28800000000.0,
+"round_ym": "2026-03",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-saronic",
@@ -3734,7 +4112,15 @@
 "audit_note": "Austin HQ, $1.75B Series D at $9.25B led by Kleiner Perkins confirmed by company release. No newer priced round found (only third-party pre-IPO estimates).",
 "std": "Defense autonomy (outside IFR service-robot scope)",
 "group": "robots",
-"news": []
+"news": [],
+"val_usd": 9250000000.0,
+"round_ym": "2026-03",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-zipline",
@@ -3794,7 +4180,15 @@
 "c-zipline"
 ]
 }
-]
+],
+"val_usd": 21500000000.0,
+"round_ym": "2026-11",
+"activity": {
+"n30": 0,
+"n90": 1,
+"deals90": 0,
+"score": 0.47
+}
 },
 {
 "id": "c-hadrian",
@@ -3840,7 +4234,15 @@
 "audit_note": "$1.37B Series D at $7.87B (Aug 6, 2026) anchored by JPMorgan's Strategic Investment Group confirmed by two sources. Axios says a new Los Angeles HQ is planned; exact current HQ city not stated.",
 "std": "Robotic manufacturing (factory operator)",
 "group": "robots",
-"news": []
+"news": [],
+"val_usd": 7900000000.0,
+"round_ym": "2026-08",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-bedrock-robotics",
@@ -3886,7 +4288,15 @@
 "audit_note": "$600M Series C at $4.1B post, Oct 26 2026, co-led by CapitalG and Emergence; $270M Feb 2026 at $1.75B; ~$1B total; San Francisco HQ. The $80M seed+A of Jul 2025 was not reconfirmed (search budget exhausted).",
 "std": "ISO 8373 / IFR: professional service robot",
 "group": "robots",
-"news": []
+"news": [],
+"val_usd": 4099999999.9999995,
+"round_ym": "2025-07",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-path-robotics",
@@ -3932,7 +4342,15 @@
 "audit_note": "$300M Series E at $2.45B post-money, Georgian lead, 10 Nov 2026, Columbus OH, and customers HII and Lockheed Martin all confirmed by two sources.",
 "std": "ISO 8373 / IFR: industrial robot (welding)",
 "group": "robots",
-"news": []
+"news": [],
+"val_usd": 2450000000.0,
+"round_ym": "2026-11",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-dexterity",
@@ -4026,7 +4444,15 @@
 "c-unitree-robotics"
 ]
 }
-]
+],
+"val_usd": 1650000000.0,
+"round_ym": "2025-03",
+"activity": {
+"n30": 2,
+"n90": 4,
+"deals90": 0,
+"score": 2.07
+}
 },
 {
 "id": "c-google-deepmind",
@@ -4087,6 +4513,14 @@
 "tv": "NASDAQ:GOOGL",
 "parent": "Alphabet",
 "checked": true
+},
+"val_usd": null,
+"round_ym": "2026-07",
+"activity": {
+"n30": 0,
+"n90": 1,
+"deals90": 0,
+"score": 0.3
 }
 },
 {
@@ -4167,6 +4601,14 @@
 "tv": "NASDAQ:NVDA",
 "parent": "NVIDIA",
 "checked": true
+},
+"val_usd": null,
+"round_ym": "2026-11",
+"activity": {
+"n30": 1,
+"n90": 2,
+"deals90": 0,
+"score": 0.67
 }
 },
 {
@@ -4232,7 +4674,15 @@
 "c-openai"
 ]
 }
-]
+],
+"val_usd": null,
+"round_ym": "2026-09",
+"activity": {
+"n30": 0,
+"n90": 1,
+"deals90": 0,
+"score": 0.35
+}
 },
 {
 "id": "c-amazon",
@@ -4341,6 +4791,14 @@
 "tv": "NASDAQ:AMZN",
 "parent": "",
 "checked": true
+},
+"val_usd": null,
+"round_ym": null,
+"activity": {
+"n30": 2,
+"n90": 5,
+"deals90": 0,
+"score": 2.08
 }
 },
 {
@@ -4404,6 +4862,14 @@
 "tv": "NASDAQ:META",
 "parent": "",
 "checked": true
+},
+"val_usd": null,
+"round_ym": "2026-05",
+"activity": {
+"n30": 1,
+"n90": 1,
+"deals90": 0,
+"score": 0.62
 }
 },
 {
@@ -4455,6 +4921,14 @@
 "tv": "NASDAQ:MSFT",
 "parent": "",
 "checked": true
+},
+"val_usd": null,
+"round_ym": "2026-01",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
 }
 },
 {
@@ -4501,7 +4975,15 @@
 "audit_note": "$27M seed led by Samsung Venture Investment, >$200M valuation, San Jose/Seoul confirmed. Data figure in entry (10k hours) is wrong: TechCrunch says 100k+ hours; Sacra cites a 200k+ hour catalog across 10k+ tasks.",
 "std": "Data: robot training data",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": 200000000.0,
+"round_ym": "2026-05",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-general-intuition",
@@ -4547,7 +5029,15 @@
 "audit_note": "Entry was outdated: $320M at $2.3B (Jun 2026) confirmed by two sources, New York base. Lead conflicts: TechCrunch says Khosla, The Robot Report says General Catalyst. Prior round reported as $134M (Oct 2025).",
 "std": "Software: simulation and world models",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": 2300000000.0,
+"round_ym": "2026-06",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-mimic",
@@ -4615,7 +5105,15 @@
 "c-mimic"
 ]
 }
-]
+],
+"val_usd": null,
+"round_ym": "2025-11",
+"activity": {
+"n30": 1,
+"n90": 2,
+"deals90": 0,
+"score": 0.93
+}
 },
 {
 "id": "c-inria-pinocchio-hucebot",
@@ -4661,7 +5159,15 @@
 "audit_note": "Pinocchio's provenance and the projects built on it are confirmed. HUCEBOT is hosted in Nancy (LORIA / Inria Université de Lorraine) and leads a euROBIN work package. The report names Bleu Robotics (Station F) as a spin-off but its founding year was not confirmed.",
 "std": "Research institute or public program",
 "group": "eco",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": null,
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-d-robotics",
@@ -4711,7 +5217,15 @@
 "audit_note": "Series C ($400M, Mirae lead), ~$670M raised in 2026, investors and 8M+ chips confirmed. 36Kr names TARS and PaXini, not LimX or Leju, among S600 adopters. Dealroom shows a $1–2.5B range but also lists 2026 Series B rounds at $480M and $600M valuations. RDK launch dates not rechecked.",
 "std": "Compute and semiconductors (on-robot and AI infrastructure)",
 "group": "infra",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2026-09",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-unitree-robotics",
@@ -4856,7 +5370,15 @@
 "c-unitree-robotics"
 ]
 }
-]
+],
+"val_usd": null,
+"round_ym": "2026-08",
+"activity": {
+"n30": 1,
+"n90": 8,
+"deals90": 0,
+"score": 2.44
+}
 },
 {
 "id": "c-mila-quebec-ai-institute",
@@ -4893,7 +5415,15 @@
 "audit_note": "Grant ($36M, 27 Feb 2026), Anthropic partnership (14 Jul 2026, robotics a named priority), Inovia fund (US$100M target, ~55 startups) and leaders Larochelle and Pisano all confirmed on Mila's own pages, which serve as primary sources for an institute.",
 "std": "Research institute or public program",
 "group": "eco",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2026-02",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-lawzero-yoshua-bengio",
@@ -4926,7 +5456,15 @@
 "audit_note": "Confirmed: up to CAD 300M from Canada and Germany (Sep 2026) with a Berlin office planned, the Montréal HQ, the Jun 2025 launch with Mila incubation, Scientist AI, chair Maria Eitel and the listed philanthropic funders. Both pages are LawZero's own statements; no independent press was opened.",
 "std": "Research institute or public program",
 "group": "eco",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2026-09",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-horizon-robotics",
@@ -4968,6 +5506,14 @@
 "tv": "HKEX:9660",
 "parent": "",
 "checked": true
+},
+"val_usd": null,
+"round_ym": "2024-10",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
 }
 },
 {
@@ -5006,6 +5552,14 @@
 "tv": "NYSE:MP",
 "parent": "",
 "checked": true
+},
+"val_usd": null,
+"round_ym": null,
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
 }
 },
 {
@@ -5043,7 +5597,15 @@
 "audit_note": "$65M Series A led by Altimeter (Aug 2025), $620M OSC loan plus $50M Commerce equity, 10,000 t target with ReElement, and SkyFoundry magnet supply confirmed. HQ not named (manufacturing in NC, pilot plant in Durham); search budget ran out before checking for a 2026 round.",
 "std": "Robot BOM: materials (magnets, rare earths)",
 "group": "supply",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2025-08",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-niron-magnetics",
@@ -5080,7 +5642,15 @@
 "audit_note": "SMSC $150M loan, conditional 20-year OSC loan, Sartell plant (1,500 t/yr, 2027) and 10,000 t/yr second plant from 2028 all confirmed. Honda amount undisclosed; releases are datelined Minneapolis.",
 "std": "Robot BOM: materials (magnets, rare earths)",
 "group": "supply",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2026-08",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-harmonic-drive-systems",
@@ -5122,6 +5692,14 @@
 "tv": "TSE:6324",
 "parent": "",
 "checked": true
+},
+"val_usd": null,
+"round_ym": null,
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
 }
 },
 {
@@ -5160,6 +5738,14 @@
 "tv": "SSE:688017",
 "parent": "",
 "checked": true
+},
+"val_usd": null,
+"round_ym": null,
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
 }
 },
 {
@@ -5198,6 +5784,14 @@
 "tv": "TSE:6268",
 "parent": "",
 "checked": true
+},
+"val_usd": null,
+"round_ym": null,
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
 }
 },
 {
@@ -5236,6 +5830,14 @@
 "tv": "XETR:SHA0",
 "parent": "",
 "checked": false
+},
+"val_usd": null,
+"round_ym": "2026-05",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
 }
 },
 {
@@ -5285,6 +5887,14 @@
 "tv": "NASDAQ:HSAI",
 "parent": "",
 "checked": true
+},
+"val_usd": null,
+"round_ym": null,
+"activity": {
+"n30": 1,
+"n90": 1,
+"deals90": 0,
+"score": 1.4
 }
 },
 {
@@ -5333,7 +5943,15 @@
 "c-realsense"
 ]
 }
-]
+],
+"val_usd": null,
+"round_ym": "2025-07",
+"activity": {
+"n30": 1,
+"n90": 1,
+"deals90": 0,
+"score": 0.89
+}
 },
 {
 "id": "c-orbbec",
@@ -5378,6 +5996,14 @@
 "tv": "SSE:688322",
 "parent": "",
 "checked": false
+},
+"val_usd": null,
+"round_ym": null,
+"activity": {
+"n30": 1,
+"n90": 1,
+"deals90": 0,
+"score": 0.95
 }
 },
 {
@@ -5439,7 +6065,15 @@
 "c-unitree-robotics"
 ]
 }
-]
+],
+"val_usd": null,
+"round_ym": null,
+"activity": {
+"n30": 0,
+"n90": 2,
+"deals90": 0,
+"score": 0.52
+}
 },
 {
 "id": "c-inspire-robots",
@@ -5476,7 +6110,15 @@
 "audit_note": "C1/C2 rounds (reported 25 Feb 2026, not Apr) and 10,000+ hands shipped in 2025 confirmed; company targets 30,000–50,000 hands in 2026. HQ city not stated on any opened page.",
 "std": "Robot BOM: end effectors (hands, grippers)",
 "group": "supply",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2026-02",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-jabil",
@@ -5514,6 +6156,14 @@
 "tv": "NYSE:JBL",
 "parent": "",
 "checked": true
+},
+"val_usd": null,
+"round_ym": "2025-02",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
 }
 },
 {
@@ -5556,6 +6206,14 @@
 "tv": "TWSE:2317",
 "parent": "",
 "checked": true
+},
+"val_usd": null,
+"round_ym": "2026-11",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
 }
 },
 {
@@ -5594,6 +6252,14 @@
 "tv": "TSE:6954",
 "parent": "",
 "checked": true
+},
+"val_usd": null,
+"round_ym": null,
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
 }
 },
 {
@@ -5640,6 +6306,14 @@
 "tv": "SIX:ABBN",
 "parent": "ABB",
 "checked": true
+},
+"val_usd": null,
+"round_ym": "2025-10",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
 }
 },
 {
@@ -5690,6 +6364,14 @@
 "tv": "SZSE:000333",
 "parent": "Midea Group",
 "checked": false
+},
+"val_usd": null,
+"round_ym": "2022-11",
+"activity": {
+"n30": 0,
+"n90": 1,
+"deals90": 0,
+"score": 0.26
 }
 },
 {
@@ -5750,6 +6432,14 @@
 "tv": "NASDAQ:TER",
 "parent": "Teradyne",
 "checked": true
+},
+"val_usd": null,
+"round_ym": null,
+"activity": {
+"n30": 1,
+"n90": 2,
+"deals90": 0,
+"score": 1.12
 }
 },
 {
@@ -5796,6 +6486,14 @@
 "tv": "SZSE:002747",
 "parent": "",
 "checked": false
+},
+"val_usd": null,
+"round_ym": "2026-03",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
 }
 },
 {
@@ -5835,7 +6533,15 @@
 "audit_note": "Confirmed: the Series C up to $1.4B (€1.2B) led by Tether, ~$7B valuation and Metzingen HQ. XMAQUINA does not appear on any opened page, so it was removed from investors. TNW gives backlog and pipeline as >$1B in June and >€864.8M in August, combining both figures. Aug 2026 acquisitions were added.",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "robots",
-"news": []
+"news": [],
+"val_usd": 7000000000.0,
+"round_ym": "2026-06",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-limx-dynamics",
@@ -5911,7 +6617,15 @@
 "c-universal-robots-teradyne-robotics"
 ]
 }
-]
+],
+"val_usd": 2210000000.0,
+"round_ym": "2026-07",
+"activity": {
+"n30": 1,
+"n90": 3,
+"deals90": 0,
+"score": 1.18
+}
 },
 {
 "id": "c-bitrobot-frodobots-lab",
@@ -5942,7 +6656,15 @@
 "audit_note": "The company's own wire release confirms the $6M seed led by Protocol VC ($8M total), the listed investors, Singapore dateline and the Solana subnet design with Protocol Labs. No independent coverage or later round was checked.",
 "std": "Crypto / decentralised physical infrastructure (DePIN)",
 "group": "eco",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2025-02",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-peaq",
@@ -5977,7 +6699,15 @@
 "audit_note": "$15M round (Mar 2024, co-led by Generative Ventures and Borderless) and Doosan cobot on peaqOS Pro (17 Sep 2026) confirmed. Conflict kept: Solana Compass says settlements run on Solana, The Block describes peaq as its own layer-1. HQ not confirmed.",
 "std": "Crypto / decentralised physical infrastructure (DePIN)",
 "group": "eco",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2024-03",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 },
 {
 "id": "c-xmaquina",
@@ -6012,7 +6742,15 @@
 "audit_note": ">$10M via Genesis Auction from Jan 2025 and investors confirmed by AI Insider; KuCoin item is a report commissioned by XMAQUINA describing the RCM protocol (phased Q2-Q4 2026) and holdings, so portfolio claims are company statements.",
 "std": "Crypto / decentralised physical infrastructure (DePIN)",
 "group": "eco",
-"news": []
+"news": [],
+"val_usd": null,
+"round_ym": "2025-01",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 }
 ],
 "investors": [

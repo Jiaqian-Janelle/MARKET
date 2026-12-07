@@ -48,7 +48,7 @@ function boot(data) {
   A.investors.forEach(i => { i.type = 'investor'; byId[i.id] = i; });
   A.corporates.forEach(k => { k.type = 'corporate'; byId[k.id] = k; });
   A.edges.forEach(e => { (adj[e.s] = adj[e.s] || []).push(e); (adj[e.t] = adj[e.t] || []).push(e); });
-  renderHero(); renderNews(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
+  renderHero(); renderNews(); renderTerminal(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
   route();  // show the right view first, so the graph is only fitted when it is visible
   initGraph();
   window.addEventListener('hashchange', route);
@@ -56,13 +56,14 @@ function boot(data) {
 }
 
 // ---------- routing ----------
-const VIEWS = ['explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
+const VIEWS = ['terminal', 'explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
 function route() {
-  let v = (location.hash || '#explore').slice(1);
-  if (!VIEWS.includes(v)) v = 'explore';
+  let v = (location.hash || '#terminal').slice(1);
+  if (!VIEWS.includes(v)) v = 'terminal';
   VIEWS.forEach(x => { const el = document.getElementById('v-' + x); if (el) el.hidden = x !== v; });
   document.querySelectorAll('nav.tabs a').forEach(a => a.setAttribute('aria-current', a.dataset.v === v ? 'page' : 'false'));
   if (v === 'explore' && G.svg) G.resize();
+  if (v === 'terminal' && G.termRedraw) G.termRedraw();
   Analytics.track('view', { view: v });
 }
 
@@ -78,7 +79,7 @@ function renderHero() {
     [A.sources.length, 'linked sources'],
     ...(m.events ? [[m.events, 'news items and filings collected']] : []),
   ].map(([v, k]) => `<div class="stat"><div class="v">${v}</div><div class="k">${esc(k)}</div></div>`).join('');
-  $('#asof').textContent = m.as_of; $('#reviewed').textContent = m.reviewed || m.as_of;
+  $('#asof').textContent = m.as_of; document.querySelectorAll('.asof').forEach(x => x.textContent = m.as_of); $('#reviewed').textContent = m.reviewed || m.as_of;
   document.querySelectorAll('[data-repo]').forEach(a => a.href = CFG.repo);
 }
 
@@ -153,7 +154,7 @@ function showDetail(id, from) {
 }
 document.addEventListener('click', e => {
   const o = e.target.closest('[data-open]');
-  if (o) { const id = o.dataset.open; if (location.hash !== '#explore' && location.hash !== '') { location.hash = '#explore'; } setTimeout(() => { G.focus(id); showDetail(id, 'graph'); }, 30); return; }
+  if (o) { const id = o.dataset.open; if (location.hash !== '#explore') { location.hash = '#explore'; } setTimeout(() => { G.focus(id); showDetail(id, 'graph'); }, 30); return; }
   const f = e.target.closest('[data-focus]');
   if (f) { location.hash = '#explore'; setTimeout(() => { G.focus(f.dataset.focus); showDetail(f.dataset.focus, 'graph'); }, 30); return; }
   const w = e.target.closest('[data-watch]');
@@ -350,6 +351,125 @@ function renderNews() {
   A.companies.forEach(c => { if (c.ticker && !seen.has(c.ticker.tv)) { seen.add(c.ticker.tv); syms.push({ proName: c.ticker.tv, title: c.ticker.parent || c.name.replace(/\s*\(.*?\)/, '') }); } });
   if (LIVE && syms.length) tvWidget($('#quotes'), 'ticker-tape', { symbols: syms, showSymbolLogo: false, isTransparent: true, displayMode: 'regular', colorTheme: 'dark', locale: 'en' });
 }
+// ---------- terminal ----------
+const fmtUSD = v => v == null ? '—' : v >= 1e12 ? '$' + (v / 1e12).toFixed(1) + 'T' : v >= 1e9 ? '$' + (v / 1e9).toFixed(v >= 1e10 ? 0 : 1) + 'B' : '$' + Math.round(v / 1e6) + 'M';
+const SEQ = ['#1A232C', '#0f4a96', '#1757ac', '#1b64be', '#2370cd', '#338ced', '#519ced', '#84b9f3', '#b6d5f8'];  // one-hue ramp; first step = near zero
+const seqInk = i => i >= 7 ? '#0E1216' : '#E9EEF2';
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const ymLabel = ym => ym ? MONTHS[+ym.slice(5) - 1] + ' ' + ym.slice(0, 4) : '—';
+const monthsAgo = ym => { if (!ym) return null; const [y, m] = ym.split('-').map(Number); const [Y, M] = A.meta.as_of.split('-').map(Number); return (Y - y) * 12 + (M - m); };
+const CVC = /NVIDIA|Amazon|Microsoft|Google|Alphabet|GV\b|Samsung|Intel|Qualcomm|\bLG\b|Sony|Toyota|Hyundai|Bosch|Siemens|ABB|Schaeffler|Foxconn|Hon Hai|\bJD\b|Tencent|Alibaba|Meituan|Baidu|Xiaomi|Lens Technology|NIO|SAIC|Shangqi|Midea|Honda|Panasonic|Salesforce|Meta\b|OpenAI|Tesla|Uber|Lenovo|Dell|AMD|\bArm\b|Cisco|Tether|Mitsubishi|Jabil|Teradyne|Doosan|Naver|SoftBank Corp|Ericsson|Nokia|Caterpillar|Deere|Boeing|Lockheed|Airbus/;
+function invType(i) { return i.kind === 'public' ? 'Public & state' : i.kind === 'angel' ? 'Angels' : CVC.test(i.name) ? 'Corporate VC' : 'VC & growth funds'; }
+function stageBucket(s) { return ({ seed: 'Seed', early: 'Series A–B', late: 'Growth', pipeline: 'Listed / IPO', public: 'Listed / IPO', acq: 'Acquired', big: 'Big-tech' })[s] || 'Other'; }
+function tip(e, html) { const t = $('#t-tip'); if (!html) { t.hidden = true; return; } t.innerHTML = html; t.hidden = false; const r = t.getBoundingClientRect(); let x = e.clientX + 14, y = e.clientY + 14; if (x + r.width > innerWidth - 8) x = e.clientX - r.width - 14; if (y + r.height > innerHeight - 8) y = e.clientY - r.height - 14; t.style.left = x + 'px'; t.style.top = y + 'px'; }
+
+function renderTerminal() {
+  const C = A.companies, m = A.meta;
+  const feed = A.feed || [];
+  const age = d => (new Date(m.as_of) - new Date(d)) / 864e5;
+  const s30 = feed.filter(r => age(r.d) <= 30).length;
+  const d90 = feed.filter(r => age(r.d) <= 90 && ['funding', 'ma', 'ipo'].includes(r.k)).length;
+  const sh90 = feed.filter(r => age(r.d) <= 90 && r.k === 'shutdown').length;
+  const privVal = C.reduce((a, c) => a + (c.val_usd || 0), 0);
+  $('#t-kpis').innerHTML = [
+    [C.length, 'companies tracked'], [A.investors.length, 'investors and funders'], [fmtUSD(privVal), 'latest private valuations, summed'],
+    [s30, 'signals, last 30 days'], [d90, 'deal signals, 90 days'], [sh90, 'shutdowns, 90 days'], [(A.candidates || []).length, 'new-company candidates'],
+  ].map(([v, k]) => `<div class="kpi"><div class="v mono">${esc(v)}</div><div class="k">${esc(k)}</div></div>`).join('');
+
+  // ---- treemap: group > layer > company ----
+  const byLayerVals = {};
+  C.forEach(c => { if (c.val_usd) (byLayerVals[c.layer] = byLayerVals[c.layer] || []).push(c.val_usd); });
+  const all = C.filter(c => c.val_usd).map(c => c.val_usd).sort((a, b) => a - b), gmed = all[Math.floor(all.length / 2)] || 1e9;
+  const med = l => { const v = (byLayerVals[l] || []).slice().sort((a, b) => a - b); return v.length ? v[Math.floor(v.length / 2)] : gmed; };
+  const size = c => Math.sqrt(c.val_usd || med(c.layer));
+  const tree = { name: 'root', children: A.groups.map(g => ({ name: g.name, key: g.key, children: A.layers.filter(l => l.group === g.key).map(l => ({ name: l.name, key: l.key, children: C.filter(c => c.layer === l.key).map(c => ({ c })) })).filter(l => l.children.length) })).filter(g => g.children.length) };
+  const maxScore = Math.max(1, ...C.map(c => c.activity.score));
+  let mode = 'activity';
+  const shade = c => {
+    if (mode === 'activity') { const sc = c.activity.score; if (!sc) return 0; return 1 + Math.min(7, Math.floor(Math.sqrt(sc / maxScore) * 7.999)); }
+    const mo = monthsAgo(c.round_ym); if (mo == null) return 0; return Math.max(1, 8 - Math.min(7, Math.floor(mo / 3)));  // 0–2 months = brightest
+  };
+  const box = $('#t-map');
+  function drawMap() {
+    const W = Math.max(box.parentElement.clientWidth, 720), H = W < 900 ? 560 : 600;
+    box.style.width = W + 'px'; box.style.height = H + 'px';
+    const root = d3.hierarchy(tree).sum(d => d.c ? size(d.c) : 0).sort((a, b) => b.value - a.value);
+    d3.treemap().size([W, H]).paddingOuter(3).paddingTop(d => d.depth === 1 ? 20 : d.depth === 2 ? 16 : 0).paddingInner(2).round(true)(root);
+    let h = '';
+    root.descendants().forEach(n => {
+      const w = n.x1 - n.x0, hh = n.y1 - n.y0;
+      if (n.depth === 1) h += `<div class="tm-g" style="left:${n.x0}px;top:${n.y0}px;width:${w}px;height:${hh}px"><span style="--gc:var(--g-${n.data.key})">${esc(n.data.name)}</span></div>`;
+      else if (n.depth === 2) h += `<div class="tm-l" style="left:${n.x0}px;top:${n.y0}px;width:${w}px;height:${hh}px"><span>${w > 60 ? esc(n.data.name) : ''}</span></div>`;
+      else if (n.depth === 3) {
+        const c = n.data.c, i = shade(c), big = w > 64 && hh > 34, sm = w > 34 && hh > 16;
+        const nm = c.name.replace(/\s*\(.*?\)/, '');
+        const sub = mode === 'activity' ? (c.activity.n90 ? c.activity.n90 + ' signals' : '') : ymLabel(c.round_ym);
+        h += `<button class="tm-c" data-open="${esc(c.id)}" data-id="${esc(c.id)}" style="left:${n.x0}px;top:${n.y0}px;width:${w}px;height:${hh}px;background:${SEQ[i]};color:${seqInk(i)}">${sm ? `<b>${esc(nm)}</b>` : ''}${big ? `<small>${esc(c.val_usd ? fmtUSD(c.val_usd) : c.stage === 'public' ? 'Listed' : '')}${sub ? ' · ' + esc(sub) : ''}</small>` : ''}</button>`;
+      }
+    });
+    box.innerHTML = h;
+    $('#t-map-key').innerHTML = `<span class="ramp">${SEQ.map(c => `<i style="background:${c}"></i>`).join('')}</span><span>${mode === 'activity' ? 'none → most signals in the last 90 days (news, filings, deals; recent weighted more)' : 'no dated round → round in the last 3 months'}</span><span class="note">Tile area: latest private valuation (square-root scaled). Listed and undisclosed companies take their segment's median.</span>`;
+  }
+  box.addEventListener('mousemove', e => {
+    const b = e.target.closest('.tm-c'); if (!b) return tip(e, null);
+    const c = byId[b.dataset.id], lead = (adj[c.id] || []).filter(x => x.type === 'lead' && x.t === c.id).map(x => byId[x.s] && byId[x.s].name).filter(Boolean);
+    tip(e, `<b>${esc(c.name)}</b><div class="note">${esc(layerName[c.layer])} · ${esc(c.hq)}</div><dl><dt>Valuation</dt><dd>${esc(c.valuation || '—')}</dd><dt>Latest</dt><dd>${esc(c.round)}</dd>${lead.length ? `<dt>Lead</dt><dd>${esc(lead.slice(0, 3).join(', '))}</dd>` : ''}<dt>Signals</dt><dd>${c.activity.n30} in 30d · ${c.activity.n90} in 90d</dd></dl><div class="note">Click to open in the network</div>`);
+  });
+  box.addEventListener('mouseleave', e => tip(e, null));
+  document.querySelectorAll('[data-color]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.color; document.querySelectorAll('[data-color]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawMap(); Analytics.track('terminal_color', { mode }); }));
+  drawMap(); let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (!$('#v-terminal').hidden) { drawMap(); drawFlow(); } }, 150); });
+  G.termRedraw = () => { drawMap(); drawFlow(); };
+
+  // ---- signals timeline ----
+  $('#t-signals').innerHTML = feed.slice(0, 12).map(r => { const cos = (r.c || []).filter(x => byId[x]); return `<li class="k-${esc(r.k)}"><div class="tl-meta"><span class="kb k-${esc(r.k)}">${esc(KIND[r.k] || r.k)}</span><span class="mono">${esc(r.d)}</span>${cos.length ? ' · ' + cos.slice(0, 2).map(x => `<button class="linkish" data-open="${esc(x)}">${esc(byId[x].name.replace(/\s*\(.*?\)/, ''))}</button>`).join(', ') : ''}</div><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a></li>`; }).join('') || '<li class="note">No signals collected yet.</li>';
+
+  // ---- deal flow ----
+  const leadsOf = id => (adj[id] || []).filter(x => x.type === 'lead' && x.t === id).map(x => byId[x.s]).filter(Boolean);
+  const deals = C.filter(c => c.round_ym && !['public', 'big', 'gov'].includes(c.stage)).sort((a, b) => b.round_ym.localeCompare(a.round_ym)).slice(0, 14);
+  $('#t-deals').innerHTML = deals.map(c => `<tr data-open="${esc(c.id)}" tabindex="0"><td class="mono">${esc(ymLabel(c.round_ym))}</td><td title="${esc(layerName[c.layer])}"><i class="dot" style="background:var(--g-${GROUP[c.layer]})"></i><b>${esc(c.name.replace(/\s*\(.*?\)/, ''))}</b></td><td class="clip">${esc(c.round.split(' · ')[0].split(';')[0])}</td><td class="num mono">${esc(fmtUSD(c.val_usd))}</td><td class="clip">${esc(leadsOf(c.id).slice(0, 2).map(x => x.name).join(', ') || '—')}</td></tr>`).join('');
+
+  // ---- capital flow (sankey) ----
+  function drawFlow() {
+    const el = $('#t-flow'); if (!d3.sankey) { el.innerHTML = '<p class="note">Flow chart unavailable.</p>'; return; }
+    const W = Math.max(320, el.clientWidth), H = 340;
+    const nodes = [], idx = {}; const node = (k, label, col) => { if (!(k in idx)) { idx[k] = nodes.length; nodes.push({ k, label, col }); } return idx[k]; };
+    const agg = {};
+    A.edges.filter(e => e.type === 'invest' || e.type === 'lead').forEach(e => {
+      const i = byId[e.s], c = byId[e.t]; if (!i || !c || c.type !== 'company') return;
+      const t = invType(i), g = GROUP[c.layer], st = stageBucket(c.stage);
+      const a = 'T:' + t, b = 'G:' + g, z = 'S:' + st;
+      agg[a + '|' + b] = (agg[a + '|' + b] || 0) + 1; agg[b + '|' + z] = (agg[b + '|' + z] || 0) + 1;
+    });
+    const links = Object.entries(agg).map(([k, v]) => { const [a, b] = k.split('|'); return { a, b, value: v }; });
+    links.forEach(l => { [l.a, l.b].forEach(k => node(k, k.slice(2), k[0] === 'G' ? `var(--g-${k.slice(2)})` : 'var(--muted)')); });
+    nodes.forEach(n => { if (n.k[0] === 'G') n.label = GROUP_NAME[n.k.slice(2)] || n.label; });
+    const graph = d3.sankey().nodeWidth(10).nodePadding(10).nodeSort(null).extent([[1, 6], [W - 1, H - 6]])({ nodes: nodes.map(n => ({ ...n })), links: links.map(l => ({ source: idx[l.a], target: idx[l.b], value: l.value })) });
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Sankey of investment links from investor type to segment to company stage');
+    svg.append('g').selectAll('path').data(graph.links).join('path').attr('d', d3.sankeyLinkHorizontal()).attr('fill', 'none')
+      .attr('stroke', d => d.source.k[0] === 'G' ? `var(--g-${d.source.k.slice(2)})` : d.target.k[0] === 'G' ? `var(--g-${d.target.k.slice(2)})` : 'var(--muted)')
+      .attr('stroke-opacity', .32).attr('stroke-width', d => Math.max(1, d.width))
+      .on('mousemove', (e, d) => tip(e, `<b>${esc(d.source.label)} → ${esc(d.target.label)}</b><div class="note">${d.value} investment links</div>`)).on('mouseleave', e => tip(e, null))
+      .on('mouseenter', function () { d3.select(this).attr('stroke-opacity', .6); }).on('mouseout', function () { d3.select(this).attr('stroke-opacity', .32); });
+    const nd = svg.append('g').selectAll('g').data(graph.nodes).join('g');
+    nd.append('rect').attr('x', d => d.x0).attr('y', d => d.y0).attr('width', d => d.x1 - d.x0).attr('height', d => Math.max(1, d.y1 - d.y0)).attr('rx', 2).attr('fill', d => d.col);
+    nd.append('text').attr('x', d => d.x0 < W / 2 ? d.x1 + 6 : d.x0 - 6).attr('y', d => (d.y0 + d.y1) / 2).attr('dy', '.35em').attr('text-anchor', d => d.x0 < W / 2 ? 'start' : 'end')
+      .attr('class', 'sk-l').text(d => `${d.label} · ${d.value}`);
+    el.innerHTML = ''; el.appendChild(svg.node());
+  }
+  drawFlow();
+
+  // ---- segment momentum ----
+  const seg = A.layers.map(l => { const cs = C.filter(c => c.layer === l.key); return { l, n: cs.length, sc: cs.reduce((a, c) => a + c.activity.score, 0), deals: cs.reduce((a, c) => a + c.activity.deals90, 0) }; }).filter(x => x.n).sort((a, b) => b.sc - a.sc);
+  const mx = Math.max(1, ...seg.map(x => x.sc));
+  $('#t-bars').innerHTML = seg.map(x => `<div class="mbar"><span class="bl"><i class="dot" style="background:var(--g-${x.l.group})"></i>${esc(x.l.name)}</span><span class="bt"><i style="width:${(x.sc / mx * 100).toFixed(1)}%"></i></span><span class="bv mono">${x.sc.toFixed(1)}</span></div>`).join('');
+
+  // ---- forecast track record ----
+  const F = window.ATLAS_FORECASTS;
+  const sealed = F && F.sealed ? F.sealed.length : 0, revealed = F && F.revealed ? F.revealed.length : 0;
+  $('#t-fc').innerHTML = `<div class="fc-stats"><div><div class="v mono">${sealed}</div><div class="k">forecasts sealed</div></div><div><div class="v mono">${revealed}</div><div class="k">revealed and scored</div></div><div><div class="v mono">—</div><div class="k">hit rate vs. base rate</div></div></div>
+    <p class="note">Each forecast (next round, exit, segment heat, investor match) is hashed and committed to the public repository before the outcome is known, then revealed and scored. Only results are published; the models stay private.</p>`;
+}
+
 function renderMarket() {
   const order = A.layers.map(l => l.key);
   const L = Object.fromEntries(A.layers.map(l => [l.key, l]));

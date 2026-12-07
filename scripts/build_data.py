@@ -260,13 +260,54 @@ for c in companies:
     c['news'] = per.get(c['id'], [])
     t = TICK.get(c['id'])
     if t and t.get('tv'): c['ticker'] = dict(tv=t['tv'], parent=t.get('parent', ''), checked=t.get('checked', False))
-feed = [slim(r) for r in EV if any(x in cids for x in r.get('companies', []))][:150]
+feed = [slim(r) for r in EV if any(x in cids for x in r.get('companies', []))][:200]
+
+# ---- numeric fields for the terminal view ----
+import datetime as _dt
+MON = {m: i for i, m in enumerate(['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'], 1)}
+def usd(txt):
+    """First US-dollar amount in a field ('$15B -> ~$30B (talks)' -> 15e9). The first figure is the closed one."""
+    m = re.search(r'(?<![A-Za-z])\$\s?([\d.,]+)\s?(T|B|M|K|bn|billion|million)?', txt or '')
+    if not m: return None
+    v = float(m.group(1).replace(',', ''))
+    mul = {'T': 1e12, 'B': 1e9, 'bn': 1e9, 'billion': 1e9, 'M': 1e6, 'million': 1e6, 'K': 1e3}.get(m.group(2) or '', 1)
+    return v * mul if v * mul >= 1e5 else None
+def when(txt):
+    t = txt or ''
+    m = re.search(r'(20\d\d)-(\d\d)', t)
+    if m: return f'{m.group(1)}-{m.group(2)}'
+    m = re.search(r'\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(20\d\d)', t)
+    if m: return f'{m.group(2)}-{MON[m.group(1).lower()]:02d}'
+    return None
+ASOF_D = _dt.date.fromisoformat(STATE.get('last_run', '2026-12-06')) if 'STATE' in dir() else _dt.date(2026, 12, 6)
+
 STATE = json.loads((ROOT / 'data' / 'collect_state.json').read_text()) if (ROOT / 'data' / 'collect_state.json').exists() else {}
 AS_OF = STATE.get('last_run', '2026-12-06')
+ASOF_D = _dt.date.fromisoformat(AS_OF)
+W = dict(funding=3, ma=3, ipo=3, shutdown=3, stake=2, filing=1.5, news=1)
+act = collections.defaultdict(lambda: dict(n30=0, n90=0, deals90=0, score=0.0))
+for r in EV:
+    d = (r.get('published') or r['fetched'])[:10]
+    try: age = (ASOF_D - _dt.date.fromisoformat(d)).days
+    except ValueError: continue
+    if age > 90 or age < -2: continue
+    for x in r.get('companies', []):
+        a = act[x]; a['n90'] += 1; a['n30'] += age <= 30
+        a['deals90'] += r['kind'] in ('funding', 'ma', 'ipo', 'shutdown')
+        a['score'] += W.get(r['kind'], 1) * (0.5 ** (age / 30))  # half-life 30 days
+for c in companies:
+    c['val_usd'] = None if c['stage'] in ('public', 'big', 'gov') else usd(c.get('valuation'))
+    c['round_ym'] = when(c.get('round'))
+    a = act.get(c['id']); c['activity'] = dict(a, score=round(a['score'], 2)) if a else dict(n30=0, n90=0, deals90=0, score=0)
+CANDS = []
+for f in sorted((ROOT / 'data' / 'candidates').glob('*.jsonl')) if (ROOT / 'data' / 'candidates').exists() else []:
+    CANDS += [json.loads(l) for l in f.read_text().splitlines() if l.strip()]
+CANDS.sort(key=lambda r: (r.get('published') or r['fetched'], r['id']), reverse=True)
+cand_out = [slim(r) for r in CANDS[:40]]
 
 out = dict(verify_labels=AD.VERIFY_LABEL, groups=[dict(key=k, name=n) for k, n in GROUPS], meta=dict(title='Physical AI Atlas', as_of=AS_OF, reviewed='2026-12-06', events=len(EV), companies=len(companies), investors=len(inv),
                      corporates=len(corps), edges=len(edges)),
-           layers=lay, feed=feed, stages=STAGES, status=STATUS, companies=companies,
+           layers=lay, feed=feed, candidates=cand_out, stages=STAGES, status=STATUS, companies=companies,
            investors=list(inv.values()), corporates=list(corps.values()), edges=edges,
            sources=[list(x) for x in dict.fromkeys(tuple(x) for c in companies for x in c['sources'])])
 (ROOT / 'data').mkdir(exist_ok=True)

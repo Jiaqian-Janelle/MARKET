@@ -6,11 +6,12 @@
 <script src="assets/config.js"></script>
 </head><body>
 <header class="bar"><div class="wrap">
-  <a class="brand" href="#explore" aria-label="Physical AI Atlas home">
+  <a class="brand" href="#terminal" aria-label="Physical AI Atlas home">
     <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="6" cy="7" r="3.2" fill="var(--g-infra)"/><circle cx="20" cy="6" r="2.6" fill="var(--g-intel)"/><circle cx="13" cy="19" r="3.6" fill="var(--g-robots)"/><path d="M6 7 L13 19 L20 6" stroke="var(--fg)" stroke-width="1.3" fill="none"/></svg>
     Physical AI Atlas
   </a>
   <nav class="tabs" aria-label="Sections">
+    <a href="#terminal" data-v="terminal">Terminal</a>
     <a href="#explore" data-v="explore">Network</a>
     <a href="#news" data-v="news">Latest</a>
     <a href="#market" data-v="market">Market map</a>
@@ -25,7 +26,52 @@
 
 <main><div class="wrap">
 
-<section class="view" id="v-explore" aria-label="Network">
+<section class="view term" id="v-terminal" aria-label="Terminal">
+  <div class="quotes" id="quotes"></div>
+  <div class="t-head">
+    <div><div class="eyebrow">Physical AI market terminal · updated <span class="asof"></span></div>
+    <h1 class="t-title">Where money, signals and momentum are moving in <em>physical&nbsp;AI</em></h1></div>
+    <p class="muted t-lede">Machines, models, chips, components and the capital behind them, refreshed daily from SEC filings, news feeds and exchange quotes.</p>
+  </div>
+  <div class="kpis" id="t-kpis"></div>
+  <div class="t-grid">
+    <div class="panel t-map">
+      <div class="p-head"><h2>Market map</h2>
+        <div class="seg" role="group" aria-label="Colour tiles by">
+          <button data-color="activity" aria-pressed="true">Activity · 90d</button><button data-color="recency" aria-pressed="false">Last round</button>
+        </div></div>
+      <div class="tm-scroll"><div class="treemap" id="t-map" role="img" aria-label="Treemap of companies grouped by segment"></div></div>
+      <div class="p-foot" id="t-map-key"></div>
+    </div>
+    <div class="panel t-sig">
+      <div class="p-head"><h2>Signals</h2><a class="more" href="#news">All signals →</a></div>
+      <ol class="timeline" id="t-signals"></ol>
+    </div>
+  </div>
+  <div class="t-grid two">
+    <div class="panel">
+      <div class="p-head"><h2>Deal flow</h2><span class="note">latest round per company, newest first</span></div>
+      <div class="tbl-wrap"><table class="dense"><thead><tr><th>Date</th><th>Company</th><th>Round</th><th class="num">Valuation</th><th>Lead</th></tr></thead><tbody id="t-deals"></tbody></table></div>
+    </div>
+    <div class="panel">
+      <div class="p-head"><h2>Capital flow</h2><span class="note">investor type → segment → company stage · deal links</span></div>
+      <div class="sankey" id="t-flow"></div>
+    </div>
+  </div>
+  <div class="t-grid two">
+    <div class="panel">
+      <div class="p-head"><h2>Segment momentum</h2><span class="note">activity score, 90 days (30-day half-life)</span></div>
+      <div class="bars" id="t-bars"></div>
+    </div>
+    <div class="panel">
+      <div class="p-head"><h2>Forecast track record</h2><span class="note">sealed before the outcome, revealed after</span></div>
+      <div id="t-fc"></div>
+    </div>
+  </div>
+  <div class="tip" id="t-tip" hidden></div>
+</section>
+
+<section class="view" id="v-explore" aria-label="Network" hidden>
   <div class="hero">
     <div class="eyebrow">Physical AI Atlas · open data · updated <span id="asof"></span> · reviewed <span id="reviewed"></span></div>
     <h1>Who builds, funds and buys <em>physical&nbsp;AI</em>.</h1>
@@ -65,7 +111,6 @@
 <section class="view" id="v-market" aria-label="Market map" hidden>
   <div class="prose"><h2>The market, from silicon to finished robots</h2>
   <p class="muted">Each layer shows how many companies the Atlas tracks, how far along they are (stage mix), and which investors keep coming back. Read top to bottom: infrastructure, the hardware supply chain, intelligence and software, finished robots, and the ecosystem around them.</p></div>
-  <div class="quotes" id="quotes"></div>
   <div class="stagekey" id="stagekey"></div>
   <div class="stack" id="stack"></div>
 </section>
@@ -141,6 +186,6 @@
 </div></main>
 <footer><div class="wrap">Physical AI Atlas · maintained by <a href="https://jiaqian-janelle.github.io/" target="_blank" rel="noopener">Jiaqian Zhu</a> · open data (CC BY 4.0) · not investment advice · figures as reported by the linked sources.</div></footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script><script src="https://cdn.jsdelivr.net/npm/d3-sankey@0.12.3/dist/d3-sankey.min.js"></script>
 <script src="assets/app.js"></script>
 </body></html>
