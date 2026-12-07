@@ -31,9 +31,9 @@
 ],
 "meta": {
 "title": "Physical AI Atlas",
-"as_of": "2026-12-06",
+"as_of": "2026-12-07",
 "reviewed": "2026-12-06",
-"events": 0,
+"events": 39,
 "companies": 91,
 "investors": 263,
 "corporates": 6,
@@ -619,7 +619,428 @@
 ]
 }
 ],
-"feed": [],
+"feed": [
+{
+"t": "How Silicon Valley is tethered to China  Robot Valley",
+"u": "https://www.latimes.com/business/story/2026-12-07/how-silicon-valley-is-tethered-to-chinas-robot-valley",
+"s": "latimes.com",
+"d": "2026-12-07",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
+"t": "Prediction : 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
+"u": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/",
+"s": "fool.com",
+"d": "2026-12-06",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
+"t": "How to choose the right perception for mobile robots",
+"u": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+"s": "The Robot Report",
+"d": "2026-12-05",
+"k": "news",
+"c": [
+"c-orbbec"
+]
+},
+{
+"t": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+"u": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+"s": "The Robot Report",
+"d": "2026-12-04",
+"k": "news",
+"c": [
+"c-universal-robots-teradyne-robotics"
+]
+},
+{
+"t": "Video Friday: The Robot You’ll Want to Hug",
+"u": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-04",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-unitree-robotics"
+]
+},
+{
+"t": "Hesai Group filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1861737/000110465926134559/0001104659-26-134559-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-04",
+"k": "filing",
+"c": [
+"c-hesai-group"
+]
+},
+{
+"t": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+"u": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+"s": "The Robot Report",
+"d": "2026-12-02",
+"k": "news",
+"c": [
+"c-nvidia",
+"c-safeworld"
+]
+},
+{
+"t": "RealSense left one big company. Why is it joining another?",
+"u": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
+"s": "The Robot Report",
+"d": "2026-12-02",
+"k": "ipo",
+"c": [
+"c-realsense"
+]
+},
+{
+"t": "There’s a lot of open-source robotics data all of a sudden",
+"u": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+"s": "TechCrunch Robotics",
+"d": "2026-12-01",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+"u": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
+"s": "The Robot Report",
+"d": "2026-11-30",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
+"t": "Why humanoids need more than position feedback",
+"u": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
+"s": "The Robot Report",
+"d": "2026-11-30",
+"k": "news",
+"c": [
+"c-dexterity"
+]
+},
+{
+"t": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
+"u": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-25",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-mimic"
+]
+},
+{
+"t": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
+"u": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-20",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-dexterity"
+]
+},
+{
+"t": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
+"u": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
+"s": "TechCrunch Robotics",
+"d": "2026-11-18",
+"k": "funding",
+"c": [
+"c-mecka-ai",
+"c-xdof"
+]
+},
+{
+"t": "Genesis AI raises $500M to deploy glove-wearing robots",
+"u": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/",
+"s": "TechCrunch Robotics",
+"d": "2026-11-17",
+"k": "funding",
+"c": [
+"c-genesis-ai"
+]
+},
+{
+"t": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
+"u": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-16",
+"k": "news",
+"c": [
+"c-meta",
+"c-nvidia"
+]
+},
+{
+"t": "Video Friday: NASA PROMISEs a New Moon Rover",
+"u": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-13",
+"k": "news",
+"c": [
+"c-amazon",
+"c-apptronik",
+"c-boston-dynamics",
+"c-limx-dynamics"
+]
+},
+{
+"t": "Ring, known for its doorbell cameras, launches a home security drone and an enterprise security robot",
+"u": "https://techcrunch.com/2026/11/10/ring-known-for-its-doorbell-cameras-launches-a-home-security-drone-and-an-enterprise-security-robot/",
+"s": "TechCrunch Robotics",
+"d": "2026-11-10",
+"k": "news",
+"c": [
+"c-amazon"
+]
+},
+{
+"t": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
+"u": "https://spectrum.ieee.org/agentic-robotics",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-09",
+"k": "news",
+"c": [
+"c-intrinsic",
+"c-nvidia",
+"c-nvidia-gr00t-isaac"
+]
+},
+{
+"t": "Video Friday: Room-Scale Cable-Driven Home Robot Tidies Up",
+"u": "https://spectrum.ieee.org/video-friday-home-cable-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-06",
+"k": "news",
+"c": [
+"c-agility-robotics"
+]
+},
+{
+"t": "Are Drone Ports the Next Annoying Tech Neighbor?",
+"u": "https://spectrum.ieee.org/drone-delivery-noise",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-04",
+"k": "news",
+"c": [
+"c-amazon",
+"c-zipline"
+]
+},
+{
+"t": "Video Friday: Spot Plays to Show Its Whole-Body Manipulation",
+"u": "https://spectrum.ieee.org/video-friday-whole-body-manipulation",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-30",
+"k": "news",
+"c": [
+"c-limx-dynamics"
+]
+},
+{
+"t": "Your Robot’s Safety Functions Already Work. What If the Input Lies?",
+"u": "https://spectrum.ieee.org/ai-robot-safety-cybersecurity-vicone",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-27",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
+"t": "Video Friday: Quadruped Robot Solves Giant Rubik’s Cube by Itself",
+"u": "https://spectrum.ieee.org/video-friday-rubiks-cube-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-23",
+"k": "news",
+"c": [
+"c-unitree-robotics"
+]
+},
+{
+"t": "Former OpenAI science lead launches Warp Science to automate wet labs with robots",
+"u": "https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/",
+"s": "TechCrunch Robotics",
+"d": "2026-10-22",
+"k": "news",
+"c": [
+"c-openai"
+]
+},
+{
+"t": "Tesla starts Optimus robot production in California as profit falls 43%",
+"u": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
+"s": "TechCrunch Robotics",
+"d": "2026-10-21",
+"k": "news",
+"c": [
+"c-tesla-optimus"
+]
+},
+{
+"t": "Ex-Nvidia-turned-VC Amulya Vishwanath: ‘Physical AI is in its LEGO era’",
+"u": "https://techcrunch.com/2026/10/20/ex-nvidia-turned-vc-amulya-vishwanath-physical-ai-is-in-its-lego-era/",
+"s": "TechCrunch Robotics",
+"d": "2026-10-20",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
+"t": "The Robot I Didn’t Expect to Build",
+"u": "https://spectrum.ieee.org/agility-robotics-digit-5-redesign",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-19",
+"k": "news",
+"c": [
+"c-agility-robotics",
+"c-amazon",
+"c-dexterity"
+]
+},
+{
+"t": "Video Friday: When Two Robots Become One",
+"u": "https://spectrum.ieee.org/video-friday-reconfigurable-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-16",
+"k": "news",
+"c": [
+"c-apptronik",
+"c-boston-dynamics",
+"c-google-deepmind",
+"c-sharpa"
+]
+},
+{
+"t": "An Nvidia insider-turned-VC on why robotics hasn’t hit its ChatGPT moment, yet",
+"u": "https://techcrunch.com/video/a-nvidia-insider-turned-vc-on-why-robotics-hasnt-hit-its-chatgpt-moment-yet/",
+"s": "TechCrunch Robotics",
+"d": "2026-10-16",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
+"t": "Physical AI is more than robots, says the Nvidia veteran now investing in it",
+"u": "https://techcrunch.com/podcast/physical-ai-is-more-than-robots-says-the-nvidia-veteran-now-investing-in-it/",
+"s": "TechCrunch Robotics",
+"d": "2026-10-16",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
+"t": "Video Friday: Robot Decommissioning Takes a Fun Turn",
+"u": "https://spectrum.ieee.org/video-friday-reachy-mini-raps",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-09",
+"k": "funding",
+"c": [
+"c-kuka",
+"c-unitree-robotics"
+]
+},
+{
+"t": "Video Friday: Albatross Falls, Spins, Self-Rights, and Sails Away",
+"u": "https://spectrum.ieee.org/video-friday-bioinspired-robotics",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-02",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-dexterity",
+"c-physical-intelligence",
+"c-sharpa",
+"c-unitree-robotics"
+]
+},
+{
+"t": "Atlas Robot’s New Hand May Outperform Humanlike Designs",
+"u": "https://spectrum.ieee.org/robust-robot-hand",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-01",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-unitree-robotics"
+]
+},
+{
+"t": "Video Friday: Life’s Better With a Little Robot Goose",
+"u": "https://spectrum.ieee.org/video-friday-goose-household-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-25",
+"k": "news",
+"c": [
+"c-amazon",
+"c-boston-dynamics",
+"c-hugging-face-lerobot",
+"c-limx-dynamics",
+"c-unitree-robotics",
+"c-universal-robots-teradyne-robotics"
+]
+},
+{
+"t": "Barbara Mazzolai Wants to Build a New Field of Robotics",
+"u": "https://spectrum.ieee.org/sustainability-robotics-barbara-mazzolai",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-22",
+"k": "news",
+"c": [
+"c-mimic"
+]
+},
+{
+"t": "Rethinking Robot Safety in the Age of AI",
+"u": "https://spectrum.ieee.org/physical-ai-robot-cybersecurity-vicone",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-16",
+"k": "funding",
+"c": [
+"c-nvidia",
+"c-nvidia-gr00t-isaac",
+"c-unitree-robotics"
+]
+},
+{
+"t": "Digit 5 May Be the First Humanoid Robot Worker That’s Truly Safe",
+"u": "https://spectrum.ieee.org/humanoid-robot-safety",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-15",
+"k": "ma",
+"c": [
+"c-agility-robotics"
+]
+},
+{
+"t": "Video Friday: Humanoid Robot Takes On Monkey Bars",
+"u": "https://spectrum.ieee.org/video-friday-disaster-response-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-11",
+"k": "news",
+"c": [
+"c-unitree-robotics"
+]
+}
+],
 "stages": {
 "seed": "Pre-seed / seed",
 "early": "Series A–B",
@@ -691,7 +1112,92 @@
 "audit_note": "Dev kit at $3,499 (Aug 2025, NVIDIA release) and T3000/T2000 slated for Q1 2027 (STH) confirmed; Santa Clara HQ per IR release. The old AOL source covers DRIVE Thor, not Jetson Thor, so it was dropped; NVentures cap-table claim not checked.",
 "std": "Compute and semiconductors (on-robot and AI infrastructure)",
 "group": "infra",
-"news": [],
+"news": [
+{
+"t": "How Silicon Valley is tethered to China  Robot Valley",
+"u": "https://www.latimes.com/business/story/2026-12-07/how-silicon-valley-is-tethered-to-chinas-robot-valley",
+"s": "latimes.com",
+"d": "2026-12-07",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
+"t": "Prediction : 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
+"u": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/",
+"s": "fool.com",
+"d": "2026-12-06",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
+"t": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+"u": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+"s": "The Robot Report",
+"d": "2026-12-02",
+"k": "news",
+"c": [
+"c-nvidia",
+"c-safeworld"
+]
+},
+{
+"t": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+"u": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
+"s": "The Robot Report",
+"d": "2026-11-30",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
+"t": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
+"u": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-16",
+"k": "news",
+"c": [
+"c-meta",
+"c-nvidia"
+]
+},
+{
+"t": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
+"u": "https://spectrum.ieee.org/agentic-robotics",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-09",
+"k": "news",
+"c": [
+"c-intrinsic",
+"c-nvidia",
+"c-nvidia-gr00t-isaac"
+]
+},
+{
+"t": "Your Robot’s Safety Functions Already Work. What If the Input Lies?",
+"u": "https://spectrum.ieee.org/ai-robot-safety-cybersecurity-vicone",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-27",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
+"t": "Ex-Nvidia-turned-VC Amulya Vishwanath: ‘Physical AI is in its LEGO era’",
+"u": "https://techcrunch.com/2026/10/20/ex-nvidia-turned-vc-amulya-vishwanath-physical-ai-is-in-its-lego-era/",
+"s": "TechCrunch Robotics",
+"d": "2026-10-20",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:NVDA",
 "parent": "",
@@ -1003,7 +1509,19 @@
 "audit_note": "Rounds, investors and founders confirmed; Dealroom gives $128M total incl. $8M seed and says the Series A was paid in Nov 2025 and Jun 2026 tranches. HQ conflicts: Fortune says New York, Dealroom 'New York and Toronto', Sacra Ottawa; Fortune calls $100M a projected run rate from signed contracts while Dealroom says above $100M as of Jun 2026.",
 "std": "Data: robot training data",
 "group": "infra",
-"news": []
+"news": [
+{
+"t": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
+"u": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
+"s": "TechCrunch Robotics",
+"d": "2026-11-18",
+"k": "funding",
+"c": [
+"c-mecka-ai",
+"c-xdof"
+]
+}
+]
 },
 {
 "id": "c-xdof",
@@ -1049,7 +1567,19 @@
 "audit_note": "$70M out of stealth, the investor list and ~20 customers are confirmed; no lead was named. Sacra gives HQ as San Mateo and reports late-stage Series B talks led by 8VC at ~$1.2B (Sep 2026, not finalized and not confirmed elsewhere).",
 "std": "Data: robot training data",
 "group": "infra",
-"news": []
+"news": [
+{
+"t": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
+"u": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
+"s": "TechCrunch Robotics",
+"d": "2026-11-18",
+"k": "funding",
+"c": [
+"c-mecka-ai",
+"c-xdof"
+]
+}
+]
 },
 {
 "id": "c-scale-ai-physical-ai",
@@ -1374,7 +1904,33 @@
 "audit_note": "Hugging Face's own LeRobot page confirms the open robot-learning library, ~196 datasets, a SmolVLA model and Reachy 2 support; the 2025 Pollen Robotics acquisition and HQ were not confirmed from an opened page (search budget exhausted).",
 "std": "Software: data and MLOps tooling",
 "group": "infra",
-"news": []
+"news": [
+{
+"t": "There’s a lot of open-source robotics data all of a sudden",
+"u": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+"s": "TechCrunch Robotics",
+"d": "2026-12-01",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Video Friday: Life’s Better With a Little Robot Goose",
+"u": "https://spectrum.ieee.org/video-friday-goose-household-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-25",
+"k": "news",
+"c": [
+"c-amazon",
+"c-boston-dynamics",
+"c-hugging-face-lerobot",
+"c-limx-dynamics",
+"c-unitree-robotics",
+"c-universal-robots-teradyne-robotics"
+]
+}
+]
 },
 {
 "id": "c-world-labs",
@@ -1723,7 +2279,19 @@
 "audit_note": "The $12.2M seed (Oct 2026) co-led by Shine and a16z speedrun is confirmed. Co-founder Ding Zhao directs CMU's Safe AI Lab. The AI Insider gives the HQ as Palo Alto; the other pages do not state one.",
 "std": "Services: testing, safety and certification",
 "group": "infra",
-"news": []
+"news": [
+{
+"t": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+"u": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+"s": "The Robot Report",
+"d": "2026-12-02",
+"k": "news",
+"c": [
+"c-nvidia",
+"c-safeworld"
+]
+}
+]
 },
 {
 "id": "c-robocurve",
@@ -1910,7 +2478,22 @@
 "audit_note": "May 2026 round (~$1B–1.05B, Founders Fund lead, Lightspeed new, Thrive and Lux) confirmed; valuation reported as 'north of $11B' / ~$11B–11.2B in filings / ~$11.5B (AI Weekly). $1B+ at ~$20B led by Avenir and Lux reported as talks on Oct 27, 2026; no close found.",
 "std": "Software: robot foundation models",
 "group": "intel",
-"news": []
+"news": [
+{
+"t": "Video Friday: Albatross Falls, Spins, Self-Rights, and Sails Away",
+"u": "https://spectrum.ieee.org/video-friday-bioinspired-robotics",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-02",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-dexterity",
+"c-physical-intelligence",
+"c-sharpa",
+"c-unitree-robotics"
+]
+}
+]
 },
 {
 "id": "c-skild-ai",
@@ -2064,7 +2647,18 @@
 "audit_note": "The $500M round closed as a Series A on 17 Nov 2026 (Khosla, Premji, Eclipse); TechCrunch gives no valuation, so the $3B talks figure is unconfirmed for the final round. Robot Report gives San Carlos, CA as HQ; the Paris office was not confirmed on an opened page.",
 "std": "Software: robot foundation models",
 "group": "intel",
-"news": []
+"news": [
+{
+"t": "Genesis AI raises $500M to deploy glove-wearing robots",
+"u": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/",
+"s": "TechCrunch Robotics",
+"d": "2026-11-17",
+"k": "funding",
+"c": [
+"c-genesis-ai"
+]
+}
+]
 },
 {
 "id": "c-generalist-ai",
@@ -2392,7 +2986,20 @@
 "audit_note": "Move from Other Bets into Google confirmed (Google blog, 25 Feb 2026). 'Steward of ROS 2' overstated: the OSRF stewards ROS; Intrinsic owns the commercial arm OSRC. Mountain View HQ not stated on opened pages.",
 "std": "Software: robot middleware, OS and fleet management",
 "group": "intel",
-"news": [],
+"news": [
+{
+"t": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
+"u": "https://spectrum.ieee.org/agentic-robotics",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-09",
+"k": "news",
+"c": [
+"c-intrinsic",
+"c-nvidia",
+"c-nvidia-gr00t-isaac"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:GOOGL",
 "parent": "Alphabet",
@@ -2593,7 +3200,18 @@
 "audit_note": "Fremont early production and end-2027 external delivery target confirmed. 'V3 ramping' not confirmed by the opened pages, so it was removed from the description.",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "robots",
-"news": [],
+"news": [
+{
+"t": "Tesla starts Optimus robot production in California as profit falls 43%",
+"u": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
+"s": "TechCrunch Robotics",
+"d": "2026-10-21",
+"k": "news",
+"c": [
+"c-tesla-optimus"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:TSLA",
 "parent": "Tesla",
@@ -2652,7 +3270,40 @@
 "audit_note": "Closing 4 Nov, AGLT from 5 Nov, ~$465M gross ($164M trust, $201M Foxconn-led PIPE, $100M round), $11.49 first close and 2025 revenue $1.78M confirmed. $2.5B pre-money from Crypto Briefing; other pages say '$2.5B SPAC merger' without pre/post.",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "robots",
-"news": [],
+"news": [
+{
+"t": "Video Friday: Room-Scale Cable-Driven Home Robot Tidies Up",
+"u": "https://spectrum.ieee.org/video-friday-home-cable-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-06",
+"k": "news",
+"c": [
+"c-agility-robotics"
+]
+},
+{
+"t": "The Robot I Didn’t Expect to Build",
+"u": "https://spectrum.ieee.org/agility-robotics-digit-5-redesign",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-19",
+"k": "news",
+"c": [
+"c-agility-robotics",
+"c-amazon",
+"c-dexterity"
+]
+},
+{
+"t": "Digit 5 May Be the First Humanoid Robot Worker That’s Truly Safe",
+"u": "https://spectrum.ieee.org/humanoid-robot-safety",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-15",
+"k": "ma",
+"c": [
+"c-agility-robotics"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:AGLT",
 "parent": "",
@@ -2709,7 +3360,34 @@
 "audit_note": "$520M Series A-X (Feb 2026), Austin, Gemini Robotics partnership confirmed; Bloomberg gives >$5.5B, press release only says 3x the Series A price (TechCrunch headline says $5B+). XMAQUINA is not named among round investors (it claims a stake separately). No newer round found.",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "robots",
-"news": []
+"news": [
+{
+"t": "Video Friday: NASA PROMISEs a New Moon Rover",
+"u": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-13",
+"k": "news",
+"c": [
+"c-amazon",
+"c-apptronik",
+"c-boston-dynamics",
+"c-limx-dynamics"
+]
+},
+{
+"t": "Video Friday: When Two Robots Become One",
+"u": "https://spectrum.ieee.org/video-friday-reconfigurable-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-16",
+"k": "news",
+"c": [
+"c-apptronik",
+"c-boston-dynamics",
+"c-google-deepmind",
+"c-sharpa"
+]
+}
+]
 },
 {
 "id": "c-1x-technologies",
@@ -2809,7 +3487,107 @@
 "audit_note": "Production Atlas and Hyundai's 30,000-a-year target by 2028 confirmed; The Register calls Hyundai the majority shareholder, so 'wholly owned' was too strong. Waltham HQ not stated in opened pages.",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "robots",
-"news": [],
+"news": [
+{
+"t": "Video Friday: The Robot You’ll Want to Hug",
+"u": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-04",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-unitree-robotics"
+]
+},
+{
+"t": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
+"u": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-25",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-mimic"
+]
+},
+{
+"t": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
+"u": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-20",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-dexterity"
+]
+},
+{
+"t": "Video Friday: NASA PROMISEs a New Moon Rover",
+"u": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-13",
+"k": "news",
+"c": [
+"c-amazon",
+"c-apptronik",
+"c-boston-dynamics",
+"c-limx-dynamics"
+]
+},
+{
+"t": "Video Friday: When Two Robots Become One",
+"u": "https://spectrum.ieee.org/video-friday-reconfigurable-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-16",
+"k": "news",
+"c": [
+"c-apptronik",
+"c-boston-dynamics",
+"c-google-deepmind",
+"c-sharpa"
+]
+},
+{
+"t": "Video Friday: Albatross Falls, Spins, Self-Rights, and Sails Away",
+"u": "https://spectrum.ieee.org/video-friday-bioinspired-robotics",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-02",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-dexterity",
+"c-physical-intelligence",
+"c-sharpa",
+"c-unitree-robotics"
+]
+},
+{
+"t": "Atlas Robot’s New Hand May Outperform Humanlike Designs",
+"u": "https://spectrum.ieee.org/robust-robot-hand",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-01",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-unitree-robotics"
+]
+},
+{
+"t": "Video Friday: Life’s Better With a Little Robot Goose",
+"u": "https://spectrum.ieee.org/video-friday-goose-household-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-25",
+"k": "news",
+"c": [
+"c-amazon",
+"c-boston-dynamics",
+"c-hugging-face-lerobot",
+"c-limx-dynamics",
+"c-unitree-robotics",
+"c-universal-robots-teradyne-robotics"
+]
+}
+],
 "ticker": {
 "tv": "KRX:005380",
 "parent": "Hyundai Motor",
@@ -3004,7 +3782,19 @@
 "audit_note": "Two independent pages confirm $1.5B at $21.5B post-money (Nov 5, 2026) led by Paradigm, WCM and Layer Global, plus the 300-site Walmart expansion. HQ city not stated on these pages.",
 "std": "ISO 8373 / IFR: professional service robot (delivery drones)",
 "group": "robots",
-"news": []
+"news": [
+{
+"t": "Are Drone Ports the Next Annoying Tech Neighbor?",
+"u": "https://spectrum.ieee.org/drone-delivery-noise",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-04",
+"k": "news",
+"c": [
+"c-amazon",
+"c-zipline"
+]
+}
+]
 },
 {
 "id": "c-hadrian",
@@ -3188,7 +3978,55 @@
 "audit_note": "$95M at $1.65B post-money (Mar 2025), Lightspeed and Sumitomo, Redwood City HQ, Mech, FedEx and UPS customers confirmed. No newer round seen, but the search budget ran out before a full 2026 check.",
 "std": "ISO 8373 / IFR: professional service robot",
 "group": "robots",
-"news": []
+"news": [
+{
+"t": "Why humanoids need more than position feedback",
+"u": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
+"s": "The Robot Report",
+"d": "2026-11-30",
+"k": "news",
+"c": [
+"c-dexterity"
+]
+},
+{
+"t": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
+"u": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-20",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-dexterity"
+]
+},
+{
+"t": "The Robot I Didn’t Expect to Build",
+"u": "https://spectrum.ieee.org/agility-robotics-digit-5-redesign",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-19",
+"k": "news",
+"c": [
+"c-agility-robotics",
+"c-amazon",
+"c-dexterity"
+]
+},
+{
+"t": "Video Friday: Albatross Falls, Spins, Self-Rights, and Sails Away",
+"u": "https://spectrum.ieee.org/video-friday-bioinspired-robotics",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-02",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-dexterity",
+"c-physical-intelligence",
+"c-sharpa",
+"c-unitree-robotics"
+]
+}
+]
 },
 {
 "id": "c-google-deepmind",
@@ -3230,7 +4068,21 @@
 "audit_note": "Gemini Robotics 2 (whole-body VLA shown on Apptronik Apollo 2), ER 2 planner and On-Device 2 confirmed on DeepMind's own blog dated 30 Jul 2026. Genie 3 and MuJoCo not rechecked.",
 "std": "Corporate program",
 "group": "eco",
-"news": [],
+"news": [
+{
+"t": "Video Friday: When Two Robots Become One",
+"u": "https://spectrum.ieee.org/video-friday-reconfigurable-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-16",
+"k": "news",
+"c": [
+"c-apptronik",
+"c-boston-dynamics",
+"c-google-deepmind",
+"c-sharpa"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:GOOGL",
 "parent": "Alphabet",
@@ -3285,7 +4137,32 @@
 "audit_note": "GR00T 2 'open world action model' (Nov 9, 2026), Isaac Lab 3.0 and Newton 1.0 (Mar 2026) confirmed by secondary press. Cosmos 3 and Halos were not mentioned on the opened pages (GR00T 2 is 'built on Cosmos', no version).",
 "std": "Corporate program",
 "group": "eco",
-"news": [],
+"news": [
+{
+"t": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
+"u": "https://spectrum.ieee.org/agentic-robotics",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-09",
+"k": "news",
+"c": [
+"c-intrinsic",
+"c-nvidia",
+"c-nvidia-gr00t-isaac"
+]
+},
+{
+"t": "Rethinking Robot Safety in the Age of AI",
+"u": "https://spectrum.ieee.org/physical-ai-robot-cybersecurity-vicone",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-16",
+"k": "funding",
+"c": [
+"c-nvidia",
+"c-nvidia-gr00t-isaac",
+"c-unitree-robotics"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:NVDA",
 "parent": "NVIDIA",
@@ -3344,7 +4221,18 @@
 "audit_note": "Humanoid confirmation (Altman, Aug–Sep 2026 interviews; sources differ on exact dates) and Nov 13, 2026 reorganisation confirmed. The GPT-6 Astra 'high-level planner' use was by Stanford/Caltech researchers (HomeBody on a Unitree G1, The Decoder Sep 2026), not an OpenAI robot, so it was removed from the description.",
 "std": "Corporate program",
 "group": "eco",
-"news": []
+"news": [
+{
+"t": "Former OpenAI science lead launches Warp Science to automate wet labs with robots",
+"u": "https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/",
+"s": "TechCrunch Robotics",
+"d": "2026-10-22",
+"k": "news",
+"c": [
+"c-openai"
+]
+}
+]
 },
 {
 "id": "c-amazon",
@@ -3386,7 +4274,69 @@
 "audit_note": "Amazon Science lists Fauna Robotics as 'an Amazon company'. Rivr purchase, FAR/ex-Covariant team and 1M+ robots not confirmed in opened pages.",
 "std": "Corporate program",
 "group": "eco",
-"news": [],
+"news": [
+{
+"t": "Video Friday: NASA PROMISEs a New Moon Rover",
+"u": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-13",
+"k": "news",
+"c": [
+"c-amazon",
+"c-apptronik",
+"c-boston-dynamics",
+"c-limx-dynamics"
+]
+},
+{
+"t": "Ring, known for its doorbell cameras, launches a home security drone and an enterprise security robot",
+"u": "https://techcrunch.com/2026/11/10/ring-known-for-its-doorbell-cameras-launches-a-home-security-drone-and-an-enterprise-security-robot/",
+"s": "TechCrunch Robotics",
+"d": "2026-11-10",
+"k": "news",
+"c": [
+"c-amazon"
+]
+},
+{
+"t": "Are Drone Ports the Next Annoying Tech Neighbor?",
+"u": "https://spectrum.ieee.org/drone-delivery-noise",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-04",
+"k": "news",
+"c": [
+"c-amazon",
+"c-zipline"
+]
+},
+{
+"t": "The Robot I Didn’t Expect to Build",
+"u": "https://spectrum.ieee.org/agility-robotics-digit-5-redesign",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-19",
+"k": "news",
+"c": [
+"c-agility-robotics",
+"c-amazon",
+"c-dexterity"
+]
+},
+{
+"t": "Video Friday: Life’s Better With a Little Robot Goose",
+"u": "https://spectrum.ieee.org/video-friday-goose-household-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-25",
+"k": "news",
+"c": [
+"c-amazon",
+"c-boston-dynamics",
+"c-hugging-face-lerobot",
+"c-limx-dynamics",
+"c-unitree-robotics",
+"c-universal-robots-teradyne-robotics"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:AMZN",
 "parent": "",
@@ -3437,7 +4387,19 @@
 "audit_note": "Acquisition of Assured Robot Intelligence (May 2026, terms undisclosed) with the team joining Superintelligence Labs confirmed by two outlets.",
 "std": "Corporate program",
 "group": "eco",
-"news": [],
+"news": [
+{
+"t": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
+"u": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-16",
+"k": "news",
+"c": [
+"c-meta",
+"c-nvidia"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:META",
 "parent": "",
@@ -3631,7 +4593,29 @@
 "audit_note": "$16M seed (Nov 2025) with Elaia (lead per Venture Kick) and Speedinvest confirmed; Zurich HQ. No 2026 round seen in search results.",
 "std": "Robot BOM: end effectors (hands, grippers)",
 "group": "supply",
-"news": []
+"news": [
+{
+"t": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
+"u": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-25",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-mimic"
+]
+},
+{
+"t": "Barbara Mazzolai Wants to Build a New Field of Robotics",
+"u": "https://spectrum.ieee.org/sustainability-robotics-barbara-mazzolai",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-22",
+"k": "news",
+"c": [
+"c-mimic"
+]
+}
+]
 },
 {
 "id": "c-inria-pinocchio-hucebot",
@@ -3777,7 +4761,102 @@
 "audit_note": "STAR listing on Aug 19, 2026 at CNY 150.80, first-day close CNY 845 (~CNY 342B market value), 2025 revenue CNY 1.70B (+332%) and profitability confirmed. The ~$905M pre-listing figure (Crunchbase) was not checked.",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "robots",
-"news": []
+"news": [
+{
+"t": "Video Friday: The Robot You’ll Want to Hug",
+"u": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-04",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-unitree-robotics"
+]
+},
+{
+"t": "Video Friday: Quadruped Robot Solves Giant Rubik’s Cube by Itself",
+"u": "https://spectrum.ieee.org/video-friday-rubiks-cube-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-23",
+"k": "news",
+"c": [
+"c-unitree-robotics"
+]
+},
+{
+"t": "Video Friday: Robot Decommissioning Takes a Fun Turn",
+"u": "https://spectrum.ieee.org/video-friday-reachy-mini-raps",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-09",
+"k": "funding",
+"c": [
+"c-kuka",
+"c-unitree-robotics"
+]
+},
+{
+"t": "Video Friday: Albatross Falls, Spins, Self-Rights, and Sails Away",
+"u": "https://spectrum.ieee.org/video-friday-bioinspired-robotics",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-02",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-dexterity",
+"c-physical-intelligence",
+"c-sharpa",
+"c-unitree-robotics"
+]
+},
+{
+"t": "Atlas Robot’s New Hand May Outperform Humanlike Designs",
+"u": "https://spectrum.ieee.org/robust-robot-hand",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-01",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-unitree-robotics"
+]
+},
+{
+"t": "Video Friday: Life’s Better With a Little Robot Goose",
+"u": "https://spectrum.ieee.org/video-friday-goose-household-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-25",
+"k": "news",
+"c": [
+"c-amazon",
+"c-boston-dynamics",
+"c-hugging-face-lerobot",
+"c-limx-dynamics",
+"c-unitree-robotics",
+"c-universal-robots-teradyne-robotics"
+]
+},
+{
+"t": "Rethinking Robot Safety in the Age of AI",
+"u": "https://spectrum.ieee.org/physical-ai-robot-cybersecurity-vicone",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-16",
+"k": "funding",
+"c": [
+"c-nvidia",
+"c-nvidia-gr00t-isaac",
+"c-unitree-robotics"
+]
+},
+{
+"t": "Video Friday: Humanoid Robot Takes On Monkey Bars",
+"u": "https://spectrum.ieee.org/video-friday-disaster-response-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-11",
+"k": "news",
+"c": [
+"c-unitree-robotics"
+]
+}
+]
 },
 {
 "id": "c-mila-quebec-ai-institute",
@@ -4190,7 +5269,18 @@
 "audit_note": "Revenue RMB 1,068.3M (+34.3%), 729,673 lidars and 23,405 actuation modules confirmed by the company release; robotics >50% of revenue per management (KrASIA). Shanghai dateline; also listed in Hong Kong.",
 "std": "Robot BOM: sensors (vision, lidar, force/torque, tactile)",
 "group": "supply",
-"news": [],
+"news": [
+{
+"t": "Hesai Group filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1861737/000110465926134559/0001104659-26-134559-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-04",
+"k": "filing",
+"c": [
+"c-hesai-group"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:HSAI",
 "parent": "",
@@ -4232,7 +5322,18 @@
 "audit_note": "$50M Series A (Jul 2025) from Intel Capital and MediaTek, Cupertino HQ, NVIDIA collaboration and dormakaba minority stake (Nov 2025) confirmed. Company claim is 60% of AMRs and 80% of humanoids, not 60% of both; RealSenseID spin-off dated Nov 18, 2026.",
 "std": "Robot BOM: sensors (vision, lidar, force/torque, tactile)",
 "group": "supply",
-"news": []
+"news": [
+{
+"t": "RealSense left one big company. Why is it joining another?",
+"u": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
+"s": "The Robot Report",
+"d": "2026-12-02",
+"k": "ipo",
+"c": [
+"c-realsense"
+]
+}
+]
 },
 {
 "id": "c-orbbec",
@@ -4261,7 +5362,18 @@
 "audit_note": "Company site confirms Shenzhen HQ, public since its 2022 IPO, and leadership in 3D vision for robotics. The STAR Market ticker 688322 was not confirmed in an opened page (search budget exhausted).",
 "std": "Robot BOM: sensors (vision, lidar, force/torque, tactile)",
 "group": "supply",
-"news": [],
+"news": [
+{
+"t": "How to choose the right perception for mobile robots",
+"u": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+"s": "The Robot Report",
+"d": "2026-12-05",
+"k": "news",
+"c": [
+"c-orbbec"
+]
+}
+],
 "ticker": {
 "tv": "SSE:688322",
 "parent": "",
@@ -4299,7 +5411,35 @@
 "audit_note": "Confirmed: Singapore HQ (Shanghai office), SharpaWave ~$50k with ~1,000 tactile sensors per fingertip and 22 active DoF, North humanoid; Hesai founder link per LatePost only; funding undisclosed and 'unicorn' unsupported. NVIDIA GEAR Lab used Wave hands with GR00T, but a GR00T 'reference design' and D01/W02/AE01 at IROS 2026 not confirmed.",
 "std": "Robot BOM: end effectors (hands, grippers)",
 "group": "supply",
-"news": []
+"news": [
+{
+"t": "Video Friday: When Two Robots Become One",
+"u": "https://spectrum.ieee.org/video-friday-reconfigurable-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-16",
+"k": "news",
+"c": [
+"c-apptronik",
+"c-boston-dynamics",
+"c-google-deepmind",
+"c-sharpa"
+]
+},
+{
+"t": "Video Friday: Albatross Falls, Spins, Self-Rights, and Sails Away",
+"u": "https://spectrum.ieee.org/video-friday-bioinspired-robotics",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-02",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-dexterity",
+"c-physical-intelligence",
+"c-sharpa",
+"c-unitree-robotics"
+]
+}
+]
 },
 {
 "id": "c-inspire-robots",
@@ -4533,7 +5673,19 @@
 "audit_note": "KUKA release and MarketScreener confirm the squeeze-out by Midea's Guangdong Midea Electric (95.31% held before, minorities paid EUR 80.77/share), completed Nov 2022; Augsburg address confirmed. The 2017 date for majority control was not checked in an opened page.",
 "std": "ISO 8373 / IFR: industrial robot",
 "group": "robots",
-"news": [],
+"news": [
+{
+"t": "Video Friday: Robot Decommissioning Takes a Fun Turn",
+"u": "https://spectrum.ieee.org/video-friday-reachy-mini-raps",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-09",
+"k": "funding",
+"c": [
+"c-kuka",
+"c-unitree-robotics"
+]
+}
+],
 "ticker": {
 "tv": "SZSE:000333",
 "parent": "Midea Group",
@@ -4567,7 +5719,33 @@
 "audit_note": "Q2 2026 Teradyne Robotics revenue $100M (+33%), 8% of Teradyne revenue; UR and MiR in Odense. Q3 2026 results (likely out by late Oct 2026) not checked, so the round field may be outdated.",
 "std": "ISO 8373 / IFR: industrial robot",
 "group": "robots",
-"news": [],
+"news": [
+{
+"t": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+"u": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+"s": "The Robot Report",
+"d": "2026-12-04",
+"k": "news",
+"c": [
+"c-universal-robots-teradyne-robotics"
+]
+},
+{
+"t": "Video Friday: Life’s Better With a Little Robot Goose",
+"u": "https://spectrum.ieee.org/video-friday-goose-household-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-25",
+"k": "news",
+"c": [
+"c-amazon",
+"c-boston-dynamics",
+"c-hugging-face-lerobot",
+"c-limx-dynamics",
+"c-unitree-robotics",
+"c-universal-robots-teradyne-robotics"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:TER",
 "parent": "Teradyne",
@@ -4694,7 +5872,46 @@
 "audit_note": "",
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "robots",
-"news": []
+"news": [
+{
+"t": "Video Friday: NASA PROMISEs a New Moon Rover",
+"u": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-13",
+"k": "news",
+"c": [
+"c-amazon",
+"c-apptronik",
+"c-boston-dynamics",
+"c-limx-dynamics"
+]
+},
+{
+"t": "Video Friday: Spot Plays to Show Its Whole-Body Manipulation",
+"u": "https://spectrum.ieee.org/video-friday-whole-body-manipulation",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-30",
+"k": "news",
+"c": [
+"c-limx-dynamics"
+]
+},
+{
+"t": "Video Friday: Life’s Better With a Little Robot Goose",
+"u": "https://spectrum.ieee.org/video-friday-goose-household-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-25",
+"k": "news",
+"c": [
+"c-amazon",
+"c-boston-dynamics",
+"c-hugging-face-lerobot",
+"c-limx-dynamics",
+"c-unitree-robotics",
+"c-universal-robots-teradyne-robotics"
+]
+}
+]
 },
 {
 "id": "c-bitrobot-frodobots-lab",
