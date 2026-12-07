@@ -325,9 +325,14 @@ for i in inv.values():
     i['note'] = _prose(i.get('note') or '') if ';' in (i.get('note') or '') else i.get('note', '')
 cand_out = [dict(r, t=r['t'].replace(';', ',')) for r in cand_out]
 
+QS = json.loads((ROOT / 'data' / 'source' / 'questions.json').read_text())['questions']
+for q in QS:
+    for k in ('title', 'criteria', 'context'):
+        q[k] = _prose(q[k]) if ';' in q[k] else q[k]
+
 out = dict(verify_labels=AD.VERIFY_LABEL, groups=[dict(key=k, name=n) for k, n in GROUPS], meta=dict(title='Physical AI Atlas', as_of=AS_OF, refreshed=max([r['fetched'] for r in EV], default=''), reviewed='2026-12-06', events=len(EV), companies=len(companies), investors=len(inv),
                      corporates=len(corps), edges=len(edges)),
-           layers=lay, feed=feed, candidates=cand_out, stages=STAGES, status=STATUS, companies=companies,
+           layers=lay, feed=feed, candidates=cand_out, questions=QS, stages=STAGES, status=STATUS, companies=companies,
            investors=list(inv.values()), corporates=list(corps.values()), edges=edges,
            sources=[[t.replace(';', ','), u] for t, u in dict.fromkeys(tuple(x) for c in companies for x in c['sources'])])
 (ROOT / 'data').mkdir(exist_ok=True)

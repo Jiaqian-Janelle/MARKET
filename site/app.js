@@ -48,7 +48,7 @@ function boot(data) {
   A.investors.forEach(i => { i.type = 'investor'; byId[i.id] = i; });
   A.corporates.forEach(k => { k.type = 'corporate'; byId[k.id] = k; });
   A.edges.forEach(e => { (adj[e.s] = adj[e.s] || []).push(e); (adj[e.t] = adj[e.t] || []).push(e); });
-  renderHero(); renderNews(); renderTerminal(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
+  renderHero(); renderNews(); renderTerminal(); renderAnalysis(); renderPredict(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
   route();  // show the right view first, so the graph is only fitted when it is visible
   initGraph();
   window.addEventListener('hashchange', route);
@@ -56,7 +56,7 @@ function boot(data) {
 }
 
 // ---------- routing ----------
-const VIEWS = ['terminal', 'explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
+const VIEWS = ['terminal', 'analysis', 'predict', 'explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
 function route() {
   let v = (location.hash || '#terminal').slice(1);
   if (!VIEWS.includes(v)) v = 'terminal';
@@ -64,6 +64,7 @@ function route() {
   document.querySelectorAll('nav.tabs a').forEach(a => a.setAttribute('aria-current', a.dataset.v === v ? 'page' : 'false'));
   if (v === 'explore' && G.svg) G.resize();
   if (v === 'terminal' && G.termRedraw) G.termRedraw();
+  if (v === 'analysis' && G.anaRedraw) G.anaRedraw();
   Analytics.track('view', { view: v });
 }
 
@@ -468,6 +469,119 @@ function renderTerminal() {
   const sealed = F && F.sealed ? F.sealed.length : 0, revealed = F && F.revealed ? F.revealed.length : 0;
   $('#t-fc').innerHTML = `<div class="fc-stats"><div><div class="v mono">${sealed}</div><div class="k">forecasts sealed</div></div><div><div class="v mono">${revealed}</div><div class="k">revealed and scored</div></div><div><div class="v mono">—</div><div class="k">hit rate vs. base rate</div></div></div>
     <p class="note">Each forecast (next round, exit, segment heat, investor match) is hashed and committed to the public repository before the outcome is known, then revealed and scored. Only results are published, and the models stay private.</p>`;
+}
+
+// ---------- analysis ----------
+const pct = x => (x * 100).toFixed(x < 0.1 ? 1 : 0) + '%';
+const short = n => n.replace(/\s*\(.*?\)/, '');
+function renderAnalysis() {
+  const C = A.companies;
+  // 1. concentration
+  const valued = C.filter(c => c.val_usd).sort((a, b) => b.val_usd - a.val_usd);
+  const tot = valued.reduce((a, c) => a + c.val_usd, 0) || 1;
+  const top5 = valued.slice(0, 5), top5s = top5.reduce((a, c) => a + c.val_usd, 0) / tot;
+  const byG = {}; valued.forEach(c => { const g = GROUP[c.layer]; byG[g] = (byG[g] || 0) + c.val_usd; });
+  $('#a-conc-t').textContent = `The five most valuable private companies (${top5.map(c => short(c.name)).join(', ')}) hold ${pct(top5s)} of the ${fmtUSD(tot)} in latest private valuations across ${valued.length} companies with a disclosed figure.`;
+  $('#a-conc').innerHTML = `<div class="bars">${A.groups.filter(g => byG[g.key]).sort((a, b) => byG[b.key] - byG[a.key]).map(g => `<div class="mbar"><span class="bl"><i class="dot" style="background:var(--g-${g.key})"></i>${esc(g.name)}</span><span class="bt"><i style="width:${(byG[g.key] / tot * 100).toFixed(1)}%;background:var(--g-${g.key})"></i></span><span class="bv mono">${pct(byG[g.key] / tot)}</span></div>`).join('')}</div>
+    <div class="note" style="margin-top:10px">Largest: ${valued.slice(0, 8).map(c => `<button class="linkish" data-open="${esc(c.id)}">${esc(short(c.name))}</button> ${fmtUSD(c.val_usd)}`).join(' · ')}</div>`;
+  // 2. rotation
+  const rot = A.layers.map(l => { const cs = C.filter(c => c.layer === l.key); const n30 = cs.reduce((a, c) => a + c.activity.n30, 0), n90 = cs.reduce((a, c) => a + c.activity.n90, 0); const base = (n90 - n30) / 2; return { l, n30, base, d: n30 - base }; }).filter(x => x.n30 || x.base).sort((a, b) => b.d - a.d);
+  const totalSig = rot.reduce((a, x) => a + x.n30 + x.base * 2, 0);
+  const up = rot.filter(x => x.d > 0.5), down = rot.filter(x => x.d < -0.5);
+  $('#a-rot-t').textContent = totalSig < 60 ? `Early read: collection started on ${A.meta.as_of}, so this compares a small number of signals and will firm up over the coming weeks. ${up.length ? 'Gaining attention: ' + up.slice(0, 3).map(x => x.l.name).join(', ') + '.' : ''}` : `${up.length ? 'Gaining attention: ' + up.slice(0, 3).map(x => x.l.name).join(', ') + '. ' : ''}${down.length ? 'Cooling: ' + down.slice(-3).map(x => x.l.name).join(', ') + '.' : ''}`;
+  const mxd = Math.max(1, ...rot.map(x => Math.abs(x.d)));
+  $('#a-rot').innerHTML = `<div class="div-bars">${rot.map(x => `<div class="dbar"><span class="bl"><i class="dot" style="background:var(--g-${x.l.group})"></i>${esc(x.l.name)}</span><span class="dt"><i class="${x.d >= 0 ? 'pos' : 'neg'}" style="width:${(Math.abs(x.d) / mxd * 50).toFixed(1)}%"></i></span><span class="bv mono">${x.n30} vs ${x.base.toFixed(1)}</span></div>`).join('')}</div>`;
+  // 3. valuation ranges
+  function drawVal() {
+    const rows = A.layers.map(l => ({ l, cs: C.filter(c => c.layer === l.key && c.val_usd).sort((a, b) => a.val_usd - b.val_usd) })).filter(r => r.cs.length);
+    const el = $('#a-val'), W = Math.max(640, el.parentElement.clientWidth), rh = 26, H = rows.length * rh + 34, L = 210, R = 20;
+    const x = d3.scaleLog().domain([1e7, 1e11]).range([L, W - R]).clamp(true);
+    let h = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Valuation ranges by segment">`;
+    [1e7, 1e8, 1e9, 1e10, 1e11].forEach(t => h += `<line x1="${x(t)}" x2="${x(t)}" y1="6" y2="${H - 22}" class="gl"/><text x="${x(t)}" y="${H - 6}" class="ax" text-anchor="middle">${fmtUSD(t)}</text>`);
+    rows.forEach((r, i) => {
+      const y = 16 + i * rh, med = r.cs[Math.floor(r.cs.length / 2)].val_usd;
+      h += `<text x="0" y="${y + 4}" class="sk-l">${esc(r.l.name)}</text>`;
+      if (r.cs.length > 1) h += `<line x1="${x(r.cs[0].val_usd)}" x2="${x(r.cs[r.cs.length - 1].val_usd)}" y1="${y}" y2="${y}" stroke="var(--line2)" stroke-width="2"/>`;
+      h += `<line x1="${x(med)}" x2="${x(med)}" y1="${y - 7}" y2="${y + 7}" stroke="var(--soft)" stroke-width="2"/>`;
+      r.cs.forEach(c => h += `<circle cx="${x(c.val_usd)}" cy="${y}" r="5" fill="var(--g-${GROUP[c.layer]})" stroke="var(--surface)" stroke-width="2" data-id="${esc(c.id)}" data-open="${esc(c.id)}" style="cursor:pointer"/>`);
+    });
+    el.innerHTML = h + '</svg>';
+    const big = rows.map(r => ({ r, med: r.cs[Math.floor(r.cs.length / 2)].val_usd })).sort((a, b) => b.med - a.med);
+    $('#a-val-t').textContent = big.length ? `Highest median: ${big[0].r.l.name} at ${fmtUSD(big[0].med)}. Lowest: ${big[big.length - 1].r.l.name} at ${fmtUSD(big[big.length - 1].med)}. The vertical tick marks each segment's median.` : '';
+  }
+  $('#a-val').addEventListener('mousemove', e => { const d = e.target.closest('circle[data-id]'); if (!d) return tip(e, null); const c = byId[d.dataset.id]; tip(e, `<b>${esc(c.name)}</b><div class="note">${esc(layerName[c.layer])}</div><dl><dt>Valuation</dt><dd>${esc(c.valuation)}</dd><dt>Latest</dt><dd>${esc(c.round)}</dd></dl>`); });
+  $('#a-val').addEventListener('mouseleave', e => tip(e, null));
+  drawVal(); G.anaRedraw = drawVal;
+  // 4. investors in motion
+  const invRows = A.investors.map(i => { const port = (adj[i.id] || []).filter(e => e.s === i.id && ['invest', 'lead'].includes(e.type)).map(e => byId[e.t]).filter(c => c && c.type === 'company'); const act = port.filter(c => c.activity.n90); const sc = port.reduce((a, c) => a + c.activity.score, 0); const top = act.sort((a, b) => b.activity.score - a.activity.score)[0]; return { i, n: act.length, sc, top }; }).filter(x => x.n).sort((a, b) => b.sc - a.sc).slice(0, 10);
+  $('#a-inv-t').textContent = invRows.length ? `${invRows[0].i.name} has the most activity across its holdings, led by ${short(invRows[0].top.name)}.` : 'No portfolio activity collected yet.';
+  $('#a-inv').innerHTML = invRows.map(x => `<tr data-open="${esc(x.i.id)}"><td><b>${esc(x.i.name)}</b></td><td class="num mono">${x.n}</td><td class="num mono">${x.sc.toFixed(1)}</td><td>${esc(short(x.top.name))}</td></tr>`).join('');
+  // 5. co-investment pairs
+  const pairs = {};
+  C.forEach(c => { const inv = [...new Set((adj[c.id] || []).filter(e => e.t === c.id && ['invest', 'lead'].includes(e.type)).map(e => e.s))].sort(); for (let a = 0; a < inv.length; a++) for (let b = a + 1; b < inv.length; b++) { const k = inv[a] + '|' + inv[b]; (pairs[k] = pairs[k] || []).push(c); } });
+  const pr = Object.entries(pairs).filter(([, v]) => v.length >= 2).sort((a, b) => b[1].length - a[1].length).slice(0, 10);
+  $('#a-pairs-t').textContent = pr.length ? `${byId[pr[0][0].split('|')[0]].name} and ${byId[pr[0][0].split('|')[1]].name} appear together most often, in ${pr[0][1].length} companies.` : '';
+  $('#a-pairs').innerHTML = pr.map(([k, v]) => { const [a, b] = k.split('|'); return `<tr><td><button class="linkish" data-open="${esc(a)}">${esc(byId[a].name)}</button> + <button class="linkish" data-open="${esc(b)}">${esc(byId[b].name)}</button></td><td class="num mono">${v.length}</td><td class="wrap-td ex">${esc(v.slice(0, 3).map(c => short(c.name)).join(', '))}</td></tr>`; }).join('');
+  // 6. open situations
+  const open = C.filter(c => c.status === 't' || c.stage === 'pipeline').map(c => ({ c, st: c.stage === 'pipeline' ? 'Listing in progress' : c.stage === 'acq' ? 'Deal pending' : 'Round in talks' }));
+  $('#a-open').innerHTML = open.map(o => `<tr data-open="${esc(o.c.id)}"><td><b>${esc(short(o.c.name))}</b></td><td>${esc(o.st)}</td><td class="wrap-td">${esc(o.c.round)}</td></tr>`).join('');
+}
+
+// ---------- predict (local until accounts launch) ----------
+function renderPredict() {
+  const Q = A.questions || [], KEY = 'atlas_forecasts';
+  const today = A.meta.as_of;
+  const mine = () => store.get(KEY, {});
+  const isClosed = q => (new Date().toISOString().slice(0, 10)) > q.closes;
+  const cats = [...new Set(Q.map(q => q.category))];
+  $('#p-cat').innerHTML = '<option value="">All categories</option>' + cats.map(c => `<option>${esc(c)}</option>`).join('');
+  const fmtD = d => { const [y, m, dd] = d.split('-'); return `${+dd} ${MONTHS[+m - 1]} ${y}`; };
+  function stats() {
+    const m = mine(), made = Q.filter(q => m[q.id]), res = made.filter(q => q.outcome != null);
+    const brier = res.length ? res.reduce((a, q) => a + (m[q.id].p / 100 - q.outcome) ** 2, 0) / res.length : null;
+    $('#p-stats').innerHTML = [[`${made.length} / ${Q.length}`, 'questions forecast'], [res.length, 'resolved'], [brier == null ? '—' : brier.toFixed(3), 'your Brier score (lower is better)'], ['0.250', 'always saying 50%'], ['—', 'crowd average (with accounts)'], ['—', 'Atlas model (sealed, revealed at resolution)']]
+      .map(([v, k]) => `<div class="kpi"><div class="v mono">${esc(v)}</div><div class="k">${esc(k)}</div></div>`).join('');
+  }
+  function card(q) {
+    const f = mine()[q.id], closed = isClosed(q), res = q.outcome != null;
+    const p = f ? f.p : 50;
+    const score = res && f ? ((f.p / 100 - q.outcome) ** 2).toFixed(3) : null;
+    return `<article class="q panel" data-q="${esc(q.id)}">
+      <div class="q-top"><span class="kb">${esc(q.category)}</span><span class="note">${res ? 'Resolved ' + (q.outcome ? 'Yes' : 'No') : closed ? 'Closed for forecasts' : 'Forecasts close ' + fmtD(q.closes)} · resolves by ${fmtD(q.resolves)}</span></div>
+      <h3>${esc(q.title)}</h3>
+      <p class="muted q-ctx">${esc(q.context)}</p>
+      <details><summary>Resolution rule</summary><p class="note">${esc(q.criteria)}</p></details>
+      <div class="q-cos">${(q.companies || []).filter(x => byId[x]).map(x => chip(byId[x])).join('')}</div>
+      <div class="q-in">
+        <label class="sr" for="r-${esc(q.id)}">Probability of Yes</label>
+        <input type="range" min="1" max="99" step="1" value="${p}" id="r-${esc(q.id)}" ${closed || res ? 'disabled' : ''} aria-valuetext="${p}% chance of Yes">
+        <output class="mono" for="r-${esc(q.id)}">${p}%</output>
+        <button class="btn primary" data-save="${esc(q.id)}" ${closed || res ? 'disabled' : ''}>${f ? 'Update' : 'Submit'}</button>
+      </div>
+      <div class="note q-status">${f ? `Your forecast: <b class="mono">${f.p}%</b> · saved ${new Date(f.t).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}${f.h && f.h.length > 1 ? ` · ${f.h.length - 1} update${f.h.length > 2 ? 's' : ''}` : ''}` : 'No forecast yet.'}${score ? ` · score <b class="mono">${score}</b>` : ''}</div>
+    </article>`;
+  }
+  function draw() {
+    const cat = $('#p-cat').value, st = $('#p-state').value, m = mine();
+    const rows = Q.filter(q => (!cat || q.category === cat) && (!st || (st === 'todo' ? !m[q.id] : st === 'done' ? !!m[q.id] : q.outcome != null)));
+    $('#p-count').textContent = rows.length + ' questions';
+    $('#p-list').innerHTML = rows.map(card).join('') || '<div class="empty"><b>No questions match</b></div>';
+    stats();
+  }
+  $('#p-list').addEventListener('input', e => { if (e.target.type === 'range') { const o = e.target.parentElement.querySelector('output'); o.textContent = e.target.value + '%'; e.target.setAttribute('aria-valuetext', e.target.value + '% chance of Yes'); } });
+  $('#p-list').addEventListener('click', e => {
+    const b = e.target.closest('[data-save]'); if (!b) return;
+    const id = b.dataset.save, v = +$('#r-' + CSS.escape(id)).value, m = mine();
+    const prev = m[id]; m[id] = { p: v, t: Date.now(), h: [...((prev && prev.h) || []), { p: v, t: Date.now() }] };
+    store.set(KEY, m); Analytics.track('forecast_submit', { q: id, p: v, update: !!prev });
+    draw(); toast('Forecast saved in this browser');
+  });
+  ['#p-cat', '#p-state'].forEach(s => $(s).addEventListener('change', draw));
+  $('#p-export').addEventListener('click', () => {
+    const txt = JSON.stringify({ exported: new Date().toISOString(), forecasts: mine() }, null, 1);
+    if (navigator.clipboard) navigator.clipboard.writeText(txt).then(() => toast('Copied your forecasts'), () => toast('Copy was blocked by the browser'));
+  });
+  draw();
 }
 
 function renderMarket() {

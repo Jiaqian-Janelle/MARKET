@@ -5,12 +5,12 @@
   </a>
   <nav class="tabs" aria-label="Sections">
     <a href="#terminal" data-v="terminal">Terminal</a>
+    <a href="#analysis" data-v="analysis">Analysis</a>
+    <a href="#predict" data-v="predict">Predict</a>
     <a href="#explore" data-v="explore">Network</a>
     <a href="#news" data-v="news">Latest</a>
-    <a href="#market" data-v="market">Market map</a>
     <a href="#companies" data-v="companies">Companies</a>
     <a href="#investors" data-v="investors">Investors</a>
-    <a href="#forecasts" data-v="forecasts">Forecasts</a>
     <a href="#pro" data-v="pro">Pro</a>
     <a href="#about" data-v="about">Method</a>
   </nav>
@@ -62,6 +62,35 @@
     </div>
   </div>
   <div class="tip" id="t-tip" hidden></div>
+</section>
+
+<section class="view" id="v-analysis" aria-label="Analysis" hidden>
+  <div class="prose"><div class="eyebrow">Market analysis · computed from the Atlas · updated <span class="asof"></span></div>
+  <h2>What the data says</h2>
+  <p class="muted">Each panel is recomputed whenever new filings, news or rounds arrive. Figures cover the companies and investors the Atlas tracks, not the whole market.</p></div>
+  <div class="t-grid two">
+    <div class="panel"><div class="p-head"><h2>Where the value sits</h2><span class="note">share of summed latest private valuations</span></div><p class="take" id="a-conc-t"></p><div id="a-conc"></div></div>
+    <div class="panel"><div class="p-head"><h2>Segment rotation</h2><span class="note">last 30 days vs the 30-day average of the prior 60</span></div><p class="take" id="a-rot-t"></p><div id="a-rot"></div></div>
+  </div>
+  <div class="panel"><div class="p-head"><h2>Valuation ranges by segment</h2><span class="note">latest private valuation per company, log scale · hover a dot</span></div><p class="take" id="a-val-t"></p><div class="tm-scroll"><div id="a-val"></div></div></div>
+  <div class="t-grid two">
+    <div class="panel"><div class="p-head"><h2>Investors in motion</h2><span class="note">portfolio activity in the last 90 days</span></div><p class="take" id="a-inv-t"></p><div class="tbl-wrap"><table class="dense"><thead><tr><th>Investor</th><th class="num">Active companies</th><th class="num">Activity</th><th>Most active holding</th></tr></thead><tbody id="a-inv"></tbody></table></div></div>
+    <div class="panel"><div class="p-head"><h2>Who invests together</h2><span class="note">investor pairs in the same companies</span></div><p class="take" id="a-pairs-t"></p><div class="tbl-wrap"><table class="dense"><thead><tr><th>Pair</th><th class="num">Shared</th><th>Examples</th></tr></thead><tbody id="a-pairs"></tbody></table></div></div>
+  </div>
+  <div class="t-grid two">
+    <div class="panel"><div class="p-head"><h2>Open situations</h2><span class="note">rounds in talks, pending deals and listings in progress</span></div><div class="tbl-wrap"><table class="dense"><thead><tr><th>Company</th><th>Status</th><th>Detail</th></tr></thead><tbody id="a-open"></tbody></table></div></div>
+    <div class="panel"><div class="p-head"><h2>Market note</h2><span class="note">weekly</span></div><div id="a-note"><p class="muted">The first weekly note is published after a full week of hourly collection. It covers where money moved, which investors changed their stated focus, and the risk signals worth watching.</p></div></div>
+  </div>
+</section>
+
+<section class="view" id="v-predict" aria-label="Predict" hidden>
+  <div class="prose"><div class="eyebrow">Forecasting · open questions on companies, deals and listings</div>
+  <h2>Make the call. See how you score.</h2>
+  <p class="muted">Give each question a probability. When it resolves, your forecast is scored with the Brier score, the standard measure used by forecasting platforms: 0 is perfect, 0.25 is what always saying 50% earns, and lower is better. You can change a forecast until the question closes.</p>
+  <p class="note">For now your forecasts are stored only in this browser. Accounts, the crowd average and the leaderboard arrive with the next release.</p></div>
+  <div class="kpis small" id="p-stats"></div>
+  <div class="filters"><select id="p-cat" aria-label="Category"></select><select id="p-state" aria-label="State"><option value="">All questions</option><option value="todo">Not yet forecast</option><option value="done">Forecast made</option><option value="resolved">Resolved</option></select><span class="count" id="p-count"></span><button class="btn" id="p-export">Copy my forecasts</button></div>
+  <div class="qgrid" id="p-list"></div>
 </section>
 
 <section class="view" id="v-explore" aria-label="Network" hidden>
