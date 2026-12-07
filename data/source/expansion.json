@@ -4870,6 +4870,1411 @@
   "verify": "S"
  },
  {
+  "name": "Atoms",
+  "industry": "deployment_raas",
+  "region": "us",
+  "hq": "Los Angeles, CA",
+  "founded": 2026,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$1.7B equity round plus bank debt · Jul 2026 (Andreessen Horowitz lead)",
+  "round_date": "2026-07",
+  "valuation": "Not disclosed (Dealroom lists $6.8B for the Jul 2026 round)",
+  "valuation_usd": null,
+  "leads": [
+   "Andreessen Horowitz"
+  ],
+  "investors": [
+   "Andreessen Horowitz",
+   "Uber",
+   "Bain Capital",
+   "Fifth Wall Ventures",
+   "SV Angel",
+   "K5 Global",
+   "Abstract Ventures"
+  ],
+  "desc": "Travis Kalanick's physical AI holding company that builds specialised machines for restaurants, food production, mining and transport. Its units include CloudKitchens, Lab37's Bowl Builder kitchen automation and Pronto, an autonomous mine haulage business acquired in 2026.",
+  "website": "atoms.co",
+  "founders": [
+   {
+    "name": "Travis Kalanick",
+    "role": "CEO",
+    "background": [
+     "repeat_founder",
+     "startup"
+    ],
+    "prior": [
+     "Uber",
+     "City Storage Systems (CloudKitchens)"
+    ],
+    "education": [],
+    "note": "Co-founder of Uber"
+   }
+  ],
+  "sources": [
+   [
+    "SiliconANGLE — Travis Kalanick's industrial automation startup Atoms raises $1.7B in funding (2026-07-23)",
+    "https://siliconangle.com/?p=794099"
+   ],
+   [
+    "Crunchbase News — The Week's 10 Biggest Funding Rounds: Physical AI startup Atoms leads (2026-07-24)",
+    "https://news.crunchbase.com/venture/biggest-funding-rounds-physical-ai-fintech-defense-atoms/"
+   ],
+   [
+    "Dealroom — Atoms company profile (accessed 2026-12-07)",
+    "https://dealroom.co/companies/atoms/"
+   ],
+   [
+    "Crunchbase News — Sector Snapshot: 2026 construction robotics funding soars (2026-11-05)",
+    "https://news.crunchbase.com/venture/sector-snapshot-2026-construction-robotics-funding-soars-bedrock/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Walden Robotics",
+  "industry": "robot_models",
+  "region": "us",
+  "hq": "Cambridge, MA",
+  "founded": 2026,
+  "listed": false,
+  "ticker": null,
+  "stage": "seed",
+  "status": "c",
+  "round": "$300M seed · Jul 2026 (Toyota and Deviation Capital lead)",
+  "round_date": "2026-07",
+  "valuation": "$1.1B post (Jul 2026)",
+  "valuation_usd": 1100000000,
+  "leads": [
+   "Toyota Motor Corp",
+   "Toyota Invention Partners",
+   "Toyota Ventures",
+   "Deviation Capital"
+  ],
+  "investors": [
+   "Toyota Ventures",
+   "Deviation Capital",
+   "NVIDIA",
+   "Boeing",
+   "Samsung Ventures",
+   "Prologis Ventures",
+   "CoreWeave Ventures",
+   "Menlo Ventures",
+   "Calibrate Ventures",
+   "Shine Capital",
+   "AE Ventures",
+   "NextView Ventures"
+  ],
+  "desc": "Spinout of Toyota Research Institute that builds general-purpose robots run by Large Behavior Models for manufacturing and logistics. Its robots have worked at a Toyota plant in North America since February 2026.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Russ Tedrake",
+    "role": "CEO",
+    "background": [
+     "academia",
+     "industry"
+    ],
+    "prior": [
+     "Toyota Research Institute",
+     "MIT"
+    ],
+    "education": [],
+    "note": "MIT professor and former TRI SVP of Large Behavior Models"
+   }
+  ],
+  "sources": [
+   [
+    "Business Wire — Walden Robotics launches with $300 million to put general-purpose robots to work today (2026-07-15)",
+    "https://www.businesswire.com/news/home/20260715089377/en/"
+   ],
+   [
+    "Tech Funding News — From Toyota lab to $1.1B unicorn in 6 months (2026-07-16)",
+    "https://techfundingnews.com/from-toyota-lab-to-1-1b-unicorn-in-6-months-walden-robotics-raises-300m-seed/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Rhoda AI",
+  "industry": "robot_models",
+  "region": "us",
+  "hq": "Palo Alto, CA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$450M Series A · Mar 2026 (Premji Invest lead)",
+  "round_date": "2026-03",
+  "valuation": "$1.7B (Mar 2026)",
+  "valuation_usd": 1700000000,
+  "leads": [
+   "Premji Invest"
+  ],
+  "investors": [
+   "Premji Invest",
+   "Khosla Ventures",
+   "Temasek",
+   "John Doerr",
+   "Leitmotif"
+  ],
+  "desc": "Builds robot foundation models pretrained on hundreds of millions of internet videos (\"Direct Video Action\") and plans its own humanoid-style hardware. It emerged from stealth in March 2026 with tests at an automotive firm.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Jagdeep Singh",
+    "role": "CEO",
+    "background": [],
+    "prior": [],
+    "education": [],
+    "note": "Co-founder and CEO"
+   }
+  ],
+  "sources": [
+   [
+    "SiliconANGLE — Rhoda AI raises $450M to build foundational robotics models that learn from internet videos (2026-03-10)",
+    "https://siliconangle.com/2026/03/10/rhoda-ai-raises-450m-build-foundational-robotics-models-learn-internet-videos/"
+   ],
+   [
+    "PYMNTS — Rhoda AI raises $450 million to automate manufacturing and logistics (2026-03-10)",
+    "https://www.pymnts.com/?p=3549008"
+   ],
+   [
+    "Crunchbase News — The Week's 10 Biggest Funding Rounds: AI, robotics and e-commerce (2026-03-13)",
+    "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-robotics-ecommerce-quince/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Eka Robotics",
+  "industry": "robot_models",
+  "region": "us",
+  "hq": "Cambridge, MA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$150M Series A · Oct 2026 (Andreessen Horowitz and F-Prime lead)",
+  "round_date": "2026-10",
+  "valuation": "$1.45B (Oct 2026)",
+  "valuation_usd": 1450000000,
+  "leads": [
+   "Andreessen Horowitz",
+   "F-Prime"
+  ],
+  "investors": [
+   "Andreessen Horowitz",
+   "F-Prime"
+  ],
+  "desc": "Develops a vision-force-action model that combines vision, physics reasoning and tactile feedback for manufacturing and logistics robots. It joined the Crunchbase unicorn board in October 2026.",
+  "website": null,
+  "founders": [],
+  "sources": [
+   [
+    "Crunchbase News — The Crunchbase Unicorn Board tops 1,900 companies in October (2026-11-10)",
+    "https://news.crunchbase.com/venture/october-2026-unicorn-board-gains-34-tops-1900-ai-defense/"
+   ],
+   [
+    "The Robot Report — Investments & funding category listing: Eka Robotics raises $150M (accessed 2026-12-07)",
+    "https://www.therobotreport.com/category/financial/investments-funding/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Sunday",
+  "industry": "humanoids",
+  "region": "us",
+  "hq": "Mountain View, CA",
+  "founded": 2023,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$165M Series B · Mar 2026 (Coatue lead)",
+  "round_date": "2026-03",
+  "valuation": "$1.15B post (Mar 2026)",
+  "valuation_usd": 1150000000,
+  "leads": [
+   "Coatue"
+  ],
+  "investors": [
+   "Coatue",
+   "Benchmark",
+   "Conviction",
+   "Bain Capital Ventures",
+   "Fidelity",
+   "Tiger Global",
+   "Xtal Ventures"
+  ],
+  "desc": "Builds Memo, a wheeled autonomous home robot for household chores, trained on data from its Skill Capture Glove. It has raised $200M in total and planned first beta deliveries in 2026.",
+  "website": "sunday.ai",
+  "founders": [
+   {
+    "name": "Tony Zhao",
+    "role": "CEO",
+    "background": [
+     "academia"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-author of ALOHA robot learning research"
+   },
+   {
+    "name": "Cheng Chi",
+    "role": "Co-founder",
+    "background": [
+     "academia"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-author of Diffusion Policy research"
+   }
+  ],
+  "sources": [
+   [
+    "GlobeNewswire — Sunday raises $165M to launch first autonomous robots by Thanksgiving (2026-03-12)",
+    "https://www.globenewswire.com/news-release/2026/03/12/3254877/0/en/p.html"
+   ],
+   [
+    "SiliconANGLE — Sunday raises $165M at $1.15B valuation to launch Memo household robot (2026-03-12)",
+    "https://siliconangle.com/2026/03/12/sunday-raises-165m-1-15b-valuation-launch-memo-household-robot/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "The Bot Company",
+  "industry": "humanoids",
+  "region": "us",
+  "hq": "San Francisco, CA",
+  "founded": 2024,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "~$250M round · late 2025 (Eclipse lead, reported by Bloomberg)",
+  "round_date": "2025-10",
+  "valuation": ">$4B (Oct 2025, reported)",
+  "valuation_usd": 4000000000,
+  "leads": [
+   "Eclipse"
+  ],
+  "investors": [
+   "Eclipse",
+   "Greenoaks",
+   "Spark Capital",
+   "Quiet Capital",
+   "Nat Friedman",
+   "Daniel Gross",
+   "Patrick Collison",
+   "John Collison",
+   "Elad Gil",
+   "Fifty Years"
+  ],
+  "desc": "Kyle Vogt's startup building a wheeled, non-humanoid home robot for household chores. It has raised about $552M in three rounds and had not shown a public prototype as of 2026.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Kyle Vogt",
+    "role": "CEO",
+    "background": [
+     "repeat_founder",
+     "startup"
+    ],
+    "prior": [
+     "Cruise",
+     "Justin.tv"
+    ],
+    "education": [],
+    "note": "Founder and former CEO of Cruise"
+   },
+   {
+    "name": "Paril Jain",
+    "role": "CTO",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Tesla"
+    ],
+    "education": [],
+    "note": "Former Tesla AI tech lead"
+   },
+   {
+    "name": "Luke Holoubek",
+    "role": "Co-founder",
+    "background": [
+     "startup"
+    ],
+    "prior": [
+     "Cruise"
+    ],
+    "education": [],
+    "note": "Former technical advisor to Cruise's CTO"
+   }
+  ],
+  "sources": [
+   [
+    "Bloomberg Law — Cruise founder's robot startup is in talks for $4 billion value (2025-10-28)",
+    "https://news.bloomberglaw.com/private-equity/cruise-founders-robot-startup-is-in-talks-for-4-billion-value"
+   ],
+   [
+    "The Robot Report — The Bot Company led by Kyle Vogt brings in another $150M (2025-03-24)",
+    "https://www.therobotreport.com/the-bot-company-led-by-kyle-vogt-brings-in-another-150m/"
+   ],
+   [
+    "Sacra — The Bot Company profile (accessed 2026-12-07)",
+    "https://sacra.com/c/the-bot-company/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Weave Robotics",
+  "industry": "humanoids",
+  "region": "us",
+  "hq": "San Francisco, CA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "undisc",
+  "status": "u",
+  "round": "Launched Isaac 1 home robot · Jul 2026",
+  "round_date": "2026-07",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Builds Isaac 1, a wheeled home humanoid launched in July 2026 at $7,999 or $449 per month.",
+  "website": null,
+  "founders": [],
+  "sources": [
+   [
+    "The Robot Report — Top 10 robotics stories of July 2026 (2026-08-01)",
+    "https://www.therobotreport.com/top-10-robotics-stories-july-2026/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Standard Bots",
+  "industry": "industrial_cobots",
+  "region": "us",
+  "hq": "Glen Cove, NY",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$200M Series C · Jun 2026 (RoboStrategy lead)",
+  "round_date": "2026-06",
+  "valuation": "$1B post (Jun 2026)",
+  "valuation_usd": 1000000000,
+  "leads": [
+   "RoboStrategy"
+  ],
+  "investors": [
+   "RoboStrategy",
+   "General Catalyst",
+   "Amazon Industrial Innovation Fund",
+   "Samsung Next",
+   "BoxGroup",
+   "GiantLeap Capital"
+  ],
+  "desc": "Designs and assembles AI-native industrial robot arms in New York, from the 7 kg Spark to the 30 kg Thor. Its robots are deployed at hundreds of US companies and it is expanding its Glen Cove plant to 70,000 sq ft.",
+  "website": "standardbots.com",
+  "founders": [
+   {
+    "name": "Evan Beard",
+    "role": "CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founder, CEO and chief engineer"
+   }
+  ],
+  "sources": [
+   [
+    "Standard Bots — Standard Bots raises $200M Series C at $1B valuation (2026-06-09)",
+    "https://standardbots.com/articles/standard-bots-raises-200m-series-c-at-1b-valuation-as-americas-largest-manufacturer-of-ai-native-industrial-robots"
+   ],
+   [
+    "The Robot Report — Standard Bots raises $200M to expand U.S. manufacturing footprint (2026-06-09)",
+    "https://www.therobotreport.com/standard-bots-raises-200m-expand-u-s-manufacturing-footprint/"
+   ],
+   [
+    "Sacra — Standard Bots profile (accessed 2026-12-07)",
+    "https://sacra.com/c/standard-bots"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Tutor Intelligence",
+  "industry": "industrial_cobots",
+  "region": "us",
+  "hq": "Watertown, MA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$75M Series B · late 2026 (Andreessen Horowitz lead)",
+  "round_date": null,
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Andreessen Horowitz"
+  ],
+  "investors": [
+   "Andreessen Horowitz"
+  ],
+  "desc": "Builds general-purpose robots and foundation models for warehouses and factories, including Cassie for palletizing and case picking and Sonny for e-commerce fulfillment.",
+  "website": "tutorintelligence.com",
+  "founders": [],
+  "sources": [
+   [
+    "Tutor Intelligence — company homepage, Series B banner (accessed 2026-12-07)",
+    "https://www.tutorintelligence.com/"
+   ],
+   [
+    "The Robot Report — Investments & funding listing: Tutor Intelligence raises Series B (accessed 2026-12-07)",
+    "https://www.therobotreport.com/category/financial/investments-funding/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "MicroFactory",
+  "industry": "industrial_cobots",
+  "region": "us",
+  "hq": "San Francisco, CA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "seed",
+  "status": "c",
+  "round": "$1.5M pre-seed · Sep 2025",
+  "round_date": "2025-09",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Clement Delangue",
+   "Naval Ravikant"
+  ],
+  "desc": "Makes a roughly $5,000 tabletop robot with interchangeable tools for repetitive manual work such as electronics assembly.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Igor Kulakov",
+    "role": "CEO",
+    "background": [],
+    "prior": [],
+    "education": [],
+    "note": "Co-founder and CEO"
+   }
+  ],
+  "sources": [
+   [
+    "Crunchbase News — 5 interesting startup deals you may have missed in September (2025-09-26)",
+    "https://news.crunchbase.com/venture/interesting-deals-september-2025-healthcare-robotics/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Symbotic",
+  "industry": "mobile_logistics",
+  "region": "us",
+  "hq": "Wilmington, MA",
+  "founded": 2007,
+  "listed": true,
+  "ticker": "NASDAQ:SYM",
+  "stage": "public",
+  "status": "p",
+  "round": "FY2026 results · Nov 2026 (revenue $2.8B, +25%)",
+  "round_date": "2026-11",
+  "valuation": "Public",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Walmart",
+   "SoftBank"
+  ],
+  "desc": "Builds AI-driven warehouse automation systems with autonomous bots for retailers and distributors. Fiscal 2026 revenue was $2.8B with net income of $133M, and it acquired Fox Robotics in February 2026.",
+  "website": "symbotic.com",
+  "founders": [
+   {
+    "name": "Rick Cohen",
+    "role": "Chairman and CEO",
+    "background": [
+     "industry"
+    ],
+    "prior": [
+     "C&S Wholesale Grocers"
+    ],
+    "education": [],
+    "note": "Founder of Symbotic"
+   }
+  ],
+  "sources": [
+   [
+    "GlobeNewswire via Finviz — Symbotic reports fourth quarter and fiscal year 2026 results (2026-11-23)",
+    "https://finviz.com/news/426405/symbotic-reports-fourth-quarter-and-fiscal-year-2026-results"
+   ],
+   [
+    "Crunchbase News — Startup venture funding surges in 2026 (2026-06-22)",
+    "https://news.crunchbase.com/robotics/startup-venture-funding-surges-2026-data/"
+   ],
+   [
+    "The Robot Report — 2026 outlook report (2026-01)",
+    "https://www.therobotreport.com/wp-content/uploads/2026/01/TheRobotReport2026_outlook.pdf"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Locus Robotics",
+  "industry": "mobile_logistics",
+  "region": "us",
+  "hq": "Wilmington, MA",
+  "founded": 2014,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$41.6M Series G from existing investors · Sep 2026",
+  "round_date": "2026-09",
+  "valuation": "~$2B (Nov 2022 Series F)",
+  "valuation_usd": 2000000000,
+  "leads": [],
+  "investors": [
+   "Goldman Sachs Asset Management",
+   "G2 Venture Partners"
+  ],
+  "desc": "Builds autonomous mobile robots for warehouse order picking. Its fleet has passed 7 billion picks and DHL has committed to deploying 5,000 Locus robots.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Rick Faulk",
+    "role": "CEO",
+    "background": [
+     "industry"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "CEO"
+   }
+  ],
+  "sources": [
+   [
+    "Dealroom News — Locus Robotics adds $41.6M to Series G from existing backers (2026-09-03)",
+    "https://dealroom.co/news/148722-locus-robotics-adds-41-6m-to-series-g-from-existing-backers/"
+   ],
+   [
+    "Supply Chain 24/7 — Locus Robotics raises $41.6 million in Series G funding (2026-09)",
+    "https://www.supplychain247.com/article/locus-robotics-41-million-series-g-funding/forrester_research"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Nimble",
+  "industry": "mobile_logistics",
+  "region": "us",
+  "hq": "San Francisco, CA",
+  "founded": 2018,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$106M Series C · Oct 2024 (FedEx lead, Cedar Pine co-lead)",
+  "round_date": "2024-10",
+  "valuation": "$1B (Oct 2024)",
+  "valuation_usd": 1000000000,
+  "leads": [
+   "FedEx",
+   "Cedar Pine"
+  ],
+  "investors": [
+   "FedEx",
+   "Cedar Pine"
+  ],
+  "desc": "Builds general-purpose warehouse robots and runs autonomous fulfillment centers with its own cloud logistics software. FedEx signed a commercial agreement to scale FedEx Fulfillment on Nimble's system.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Simon Kalouche",
+    "role": "CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Founder and CEO"
+   }
+  ],
+  "sources": [
+   [
+    "Business Wire — Nimble closes $106 million Series C funding round (2024-10-23)",
+    "https://www.businesswire.com/news/home/20241023998446/en/Nimble-Closes-106-Million-Series-C-Funding-Round-Scales-Fully-Autonomous-Fulfillment-with-FedEx"
+   ],
+   [
+    "Pulse 2.0 — Nimble raises $106 million Series C at $1 billion valuation (2024-10-25)",
+    "https://pulse2.com/nimble-ai-based-robotics-company-raises-106-million-series-c-at-1-billion-valuation/?noamp=mobile"
+   ],
+   [
+    "Dealroom — Robotics unicorns (accessed 2026-12-07)",
+    "https://dealroom.co/unicorns/robotics/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Mytra",
+  "industry": "mobile_logistics",
+  "region": "us",
+  "hq": "Brisbane, CA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$120M Series C · Jan 2026 (Avenir lead)",
+  "round_date": "2026-01",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Avenir"
+  ],
+  "investors": [
+   "Avenir"
+  ],
+  "desc": "Develops robotic storage and retrieval systems for warehouse operations. It had raised close to $200M by January 2026.",
+  "website": null,
+  "founders": [],
+  "sources": [
+   [
+    "Crunchbase News — The Week's 10 Biggest Funding Rounds: a busy time for robotics, defense tech and AI (2026-01-16)",
+    "https://news.crunchbase.com/venture/biggest-funding-rounds-robotics-defense-tech-ai/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Fox Robotics",
+  "industry": "mobile_logistics",
+  "region": "us",
+  "hq": "Austin, TX",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "acq",
+  "status": "x",
+  "round": "Acquired by Symbotic · Feb 2026",
+  "round_date": "2026-02",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Austin maker of autonomous forklifts for trailer loading and unloading. Symbotic acquired it in February 2026.",
+  "website": null,
+  "founders": [],
+  "sources": [
+   [
+    "Crunchbase News — Startup venture funding surges in 2026 (2026-06-22)",
+    "https://news.crunchbase.com/robotics/startup-venture-funding-surges-2026-data/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Lyte",
+  "industry": "components",
+  "region": "us",
+  "hq": "Sunnyvale, CA",
+  "founded": 2021,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$165M Series C · Sep 2026 (Maverick Silicon lead)",
+  "round_date": "2026-09",
+  "valuation": "$1.6B post (Sep 2026)",
+  "valuation_usd": 1600000000,
+  "leads": [
+   "Maverick Silicon"
+  ],
+  "investors": [
+   "Maverick Silicon",
+   "Fidelity",
+   "Atreides Management",
+   "Key1 Capital",
+   "Ora Global"
+  ],
+  "desc": "Builds the LyteVision perception platform for robots, which fuses 4D coherent vision, imaging and inertial sensing on custom silicon. It left stealth in January 2026 and ships to inspection, logistics and manufacturing robot makers. Total raised is $272M.",
+  "website": "lyte.ai",
+  "founders": [
+   {
+    "name": "Alexander Shpunt",
+    "role": "CEO",
+    "background": [
+     "bigtech",
+     "startup"
+    ],
+    "prior": [
+     "Apple",
+     "PrimeSense"
+    ],
+    "education": [],
+    "note": "Co-founder. Lyte's founding team came from Apple and PrimeSense"
+   }
+  ],
+  "sources": [
+   [
+    "Lyte — Lyte raises $165M Series C (2026-09-02)",
+    "https://lyte.ai/news/series-c"
+   ],
+   [
+    "The Robot Report — Investments & funding listing: Lyte raises $165M to help robots better sense their surroundings (accessed 2026-12-07)",
+    "https://www.therobotreport.com/category/financial/investments-funding/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Intuitive Surgical",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "Sunnyvale, CA",
+  "founded": 1995,
+  "listed": true,
+  "ticker": "NASDAQ:ISRG",
+  "stage": "public",
+  "status": "p",
+  "round": "Q3 2026 results · Oct 2026 (revenue $3.05B, +22%)",
+  "round_date": "2026-10",
+  "valuation": "Public",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Market leader in robotic-assisted surgery with the da Vinci and Ion systems. It had 12,094 da Vinci systems installed at 30 September 2026 and da Vinci procedures grew about 14% in Q3 2026.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Dave Rosa",
+    "role": "CEO",
+    "background": [
+     "industry"
+    ],
+    "prior": [
+     "Intuitive"
+    ],
+    "education": [],
+    "note": "CEO of Intuitive"
+   }
+  ],
+  "sources": [
+   [
+    "GlobeNewswire via Finviz — Intuitive announces third quarter earnings (2026-10-20)",
+    "https://finviz.com/news/404822/intuitive-announces-third-quarter-earnings"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Remedy Robotics",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "San Francisco, CA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$62M Series B · Nov 2026 (DCVC lead)",
+  "round_date": "2026-11",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "DCVC"
+  ],
+  "investors": [
+   "DCVC",
+   "UC Investments",
+   "Skip Capital",
+   "Hostplus"
+  ],
+  "desc": "Develops the N1 AI-enabled robotic system for endovascular procedures that can run on site, remotely or autonomously. It plans a pivotal trial with the University of California for neurovascular intervention.",
+  "website": null,
+  "founders": [],
+  "sources": [
+   [
+    "MedTech Dive — Remedy Robotics raises $62M, Capstan's mitral replacement robot progresses (2026-11-18)",
+    "https://www.medtechdive.com/news/remedy-robotics-raises-62m-capstans-mitral-replacement-robot-progresses/875061/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Capstan Medical",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "Santa Cruz, CA",
+  "founded": 2020,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$110M Series C · Dec 2024 (Eclipse lead)",
+  "round_date": "2024-12",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Eclipse"
+  ],
+  "investors": [
+   "Eclipse",
+   "Intuitive Ventures",
+   "Yu Galaxy",
+   "Gideon Strategic Partners"
+  ],
+  "desc": "Develops heart valve implants and a catheter-based robotic delivery system. Its Compass robot performed the first US robot-assisted transcatheter mitral valve replacement in November 2026 in an FDA early feasibility study.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Maggie Nixon",
+    "role": "CEO",
+    "background": [],
+    "prior": [],
+    "education": [],
+    "note": "CEO"
+   }
+  ],
+  "sources": [
+   [
+    "HIT Consultant — Capstan Medical raises $110M to advance minimally invasive heart valve treatment (2024-12-11)",
+    "https://hitconsultant.net/2024/12/11/capstan-medical-raises-110m-to-advance-minimally-invasive-heart-valve-treatment"
+   ],
+   [
+    "MedTech Dive — Remedy Robotics raises $62M, Capstan's mitral replacement robot progresses (2026-11-18)",
+    "https://www.medtechdive.com/news/remedy-robotics-raises-62m-capstans-mitral-replacement-robot-progresses/875061/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Noah Medical",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "California",
+  "founded": 2018,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$150M Series B · Apr 2023 (SoftBank Vision Fund and Prosperity7 co-lead)",
+  "round_date": "2023-04",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "SoftBank Vision Fund",
+   "Prosperity7 Ventures"
+  ],
+  "investors": [
+   "SoftBank Vision Fund",
+   "Prosperity7 Ventures",
+   "Hillhouse",
+   "Sequoia China",
+   "UpHonest Capital",
+   "AME Cloud Ventures",
+   "1955 Capital",
+   "Lyfe Capital"
+  ],
+  "desc": "Makes the Galaxy System for robotic bronchoscopy with single-use bronchoscopes to diagnose lung nodules. The system has US FDA clearance.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Jian Zhang",
+    "role": "CEO",
+    "background": [],
+    "prior": [],
+    "education": [],
+    "note": "Founder and CEO"
+   }
+  ],
+  "sources": [
+   [
+    "The Robot Report — Noah Medical brings in $150M for Galaxy system (2023-04-19)",
+    "https://www.therobotreport.com/noah-medical-brings-in-150m-for-galaxy-system/"
+   ],
+   [
+    "Crunchbase News — Noah Medical lung robot funding (2023-04-19)",
+    "https://news.crunchbase.com/health-wellness-biotech/noah-medical-lung-robot-funding/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Aescape",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "New York, NY",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$83M · Mar 2025",
+  "round_date": "2025-03",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Builds fully autonomous AI-driven massage robots and raised $83M in March 2025 to expand them.",
+  "website": null,
+  "founders": [],
+  "sources": [
+   [
+    "Crunchbase News — The non-humanoid robot startups are rising too (2025-10-31)",
+    "https://news.crunchbase.com/venture/ai-non-humanoid-robot-startup-funding-data/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Carbon Robotics",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "Seattle, WA",
+  "founded": 2018,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$20M Series D-2 extension · Oct 2025 (Giant Ventures lead)",
+  "round_date": "2025-10",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Giant Ventures"
+  ],
+  "investors": [
+   "Giant Ventures",
+   "NVIDIA",
+   "Voyager Capital"
+  ],
+  "desc": "Makes the LaserWeeder, which kills weeds with lasers and computer vision, and an autonomous tractor kit. Its machines operate in the US and 14 other countries and it has raised $177M.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Paul Mikesell",
+    "role": "CEO",
+    "background": [
+     "repeat_founder",
+     "startup"
+    ],
+    "prior": [
+     "Isilon Systems"
+    ],
+    "education": [],
+    "note": "Co-founder of data storage company Isilon Systems"
+   }
+  ],
+  "sources": [
+   [
+    "GeekWire — Carbon Robotics raises $20M as LaserWeeder maker plans secretive new AI robot for farms (2025-10-23)",
+    "https://www.geekwire.com/2025/carbon-robotics-raises-20m-as-laserweeder-maker-plans-secretive-new-ai-robot-for-farms/"
+   ],
+   [
+    "The Robot Report — Carbon Robotics tag page (accessed 2026-12-07)",
+    "https://www.therobotreport.com/tag/carbon-robotics/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Bonsai Robotics",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "Bay Area, CA",
+  "founded": 2022,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$15M Series A · Jan 2025 (Bison Ventures lead)",
+  "round_date": "2025-01",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Bison Ventures"
+  ],
+  "investors": [
+   "Bison Ventures",
+   "Cibus Capital",
+   "Acre Venture Partners",
+   "Congruent Ventures",
+   "Fall Line Capital",
+   "E14 Fund",
+   "Serra Ventures"
+  ],
+  "desc": "Builds Visionsteer, vision-based autonomy and data software for orchard equipment. It had over 40 units deployed in US and Australian tree nut orchards by January 2025.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Tyler Niday",
+    "role": "CEO",
+    "background": [],
+    "prior": [],
+    "education": [],
+    "note": "Co-founder and CEO"
+   }
+  ],
+  "sources": [
+   [
+    "The Packer — Bonsai Robotics secures $15M to advance AI solutions for ag (2025-01-29)",
+    "https://www.thepacker.com/news/packer-tech/bonsai-robotics-secures-15m-advance-ai-solutions-ag"
+   ],
+   [
+    "TechCrunch — Eyeing vision-based autonomy for farm equipment, Bonsai Robotics raises $10.5M (2023-10-02)",
+    "https://techcrunch.com/?p=2608434"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "ICON",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "Austin, TX",
+  "founded": 2017,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$200M Series D · Oct 2026 (Baillie Gifford and BlackRock lead)",
+  "round_date": "2026-10",
+  "valuation": "~$1.4B (Dealroom estimate)",
+  "valuation_usd": null,
+  "leads": [
+   "Baillie Gifford",
+   "BlackRock"
+  ],
+  "investors": [
+   "Baillie Gifford",
+   "BlackRock"
+  ],
+  "desc": "Builds homes with large-scale robotic 3D printing. It raised a $65M Series C in March 2026 and a $200M Series D in October 2026.",
+  "website": null,
+  "founders": [],
+  "sources": [
+   [
+    "Crunchbase News — Sector Snapshot: 2026 construction robotics funding soars (2026-11-05)",
+    "https://news.crunchbase.com/venture/sector-snapshot-2026-construction-robotics-funding-soars-bedrock/"
+   ],
+   [
+    "Dealroom — Robotics unicorns (accessed 2026-12-07)",
+    "https://dealroom.co/unicorns/robotics/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Terrafirma",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "Austin, TX",
+  "founded": 2024,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$115M Series A · Jul 2026 (Kleiner Perkins lead)",
+  "round_date": "2026-07",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Kleiner Perkins"
+  ],
+  "investors": [
+   "Kleiner Perkins",
+   "Bain Capital Ventures",
+   "Glade Brook Capital Partners",
+   "BANNER VC",
+   "Saga Ventures",
+   "Trust Ventures",
+   "Definition",
+   "PEAK6",
+   "Magnetar Capital",
+   "Ravelin Capital"
+  ],
+  "desc": "Builds a robotic construction platform for earthworks that retrofits excavators, dozers and loaders for semi-autonomous operation from a remote command center.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Noah Schochet",
+    "role": "CEO",
+    "background": [
+     "industry"
+    ],
+    "prior": [
+     "SpaceX"
+    ],
+    "education": [],
+    "note": "Former SpaceX engineer"
+   },
+   {
+    "name": "Noah McGuinness",
+    "role": "CTO",
+    "background": [
+     "industry"
+    ],
+    "prior": [
+     "SpaceX"
+    ],
+    "education": [],
+    "note": "Former SpaceX engineer"
+   }
+  ],
+  "sources": [
+   [
+    "The Robot Report — Terrafirma raises $115M to build robotic infrastructure construction (2026-07-16)",
+    "https://www.therobotreport.com/terrafirma-raises-115m-build-robotic-infrastructure-construction/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Gritt",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "Belmont, CA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$26M Series A · Jul 2026 (Obvious Ventures lead)",
+  "round_date": "2026-07",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Obvious Ventures"
+  ],
+  "investors": [
+   "Obvious Ventures"
+  ],
+  "desc": "Builds software that turns existing forklifts and skid steers into autonomous machines for construction sites. It also disclosed an earlier $6.4M pre-seed.",
+  "website": null,
+  "founders": [],
+  "sources": [
+   [
+    "Crunchbase News — Sector Snapshot: 2026 construction robotics funding soars (2026-11-05)",
+    "https://news.crunchbase.com/venture/sector-snapshot-2026-construction-robotics-funding-soars-bedrock/"
+   ],
+   [
+    "Automate.org — Robotics raises: Atoms, Gritt, Humanoid, Perceptual Robotics, Ropedia (2026-07)",
+    "https://www.automate.org/robotics/industry-insights/robotics-raises-atoms-gritt-humanoid-perceptual-robotics-ropedia"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Origin",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "San Francisco, CA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "seed",
+  "status": "c",
+  "round": "$20M seed · Oct 2026 (Accel and Zacua Ventures lead)",
+  "round_date": "2026-10",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Accel",
+   "Zacua Ventures"
+  ],
+  "investors": [
+   "Accel",
+   "Zacua Ventures"
+  ],
+  "desc": "Early-stage startup developing a general-purpose construction robot.",
+  "website": null,
+  "founders": [],
+  "sources": [
+   [
+    "Crunchbase News — Sector Snapshot: 2026 construction robotics funding soars (2026-11-05)",
+    "https://news.crunchbase.com/venture/sector-snapshot-2026-construction-robotics-funding-soars-bedrock/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Reframe Systems",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "Andover, MA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$40M venture round · Aug 2026 (Energy Impact Partners lead)",
+  "round_date": "2026-08",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Energy Impact Partners"
+  ],
+  "investors": [
+   "Energy Impact Partners"
+  ],
+  "desc": "Uses AI, robotics and automation to build homes.",
+  "website": null,
+  "founders": [],
+  "sources": [
+   [
+    "Crunchbase News — Sector Snapshot: 2026 construction robotics funding soars (2026-11-05)",
+    "https://news.crunchbase.com/venture/sector-snapshot-2026-construction-robotics-funding-soars-bedrock/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Dusty Robotics",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "Bay Area, CA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$45M Series B · May 2022 (Scale Venture Partners lead)",
+  "round_date": "2022-05",
+  "valuation": "~$250M (May 2022)",
+  "valuation_usd": 250000000,
+  "leads": [
+   "Scale Venture Partners"
+  ],
+  "investors": [
+   "Scale Venture Partners"
+  ],
+  "desc": "Makes the FieldPrinter, a mobile robot that prints construction layouts onto job-site floors. Customers include DPR and Swinerton, and it laid out 25 million sq ft in Q1 2022.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Tessa Lau",
+    "role": "CEO",
+    "background": [],
+    "prior": [],
+    "education": [],
+    "note": "Founder and CEO"
+   }
+  ],
+  "sources": [
+   [
+    "TechCrunch — Dusty's construction robots raise another $45M (2022-05-16)",
+    "https://techcrunch.com/?p=2319099"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Gecko Robotics",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "Pittsburgh, PA",
+  "founded": 2013,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$125M Series D · Jun 2025 (Cox Enterprises lead)",
+  "round_date": "2025-06",
+  "valuation": "$1.25B (Jun 2025)",
+  "valuation_usd": 1250000000,
+  "leads": [
+   "Cox Enterprises"
+  ],
+  "investors": [
+   "Cox Enterprises",
+   "Founders Fund",
+   "Y Combinator",
+   "USIT",
+   "XN"
+  ],
+  "desc": "Builds robots that climb, fly and swim to inspect infrastructure such as Navy ships and power plants, with its Cantilever AI platform. Customers include the US Navy, L3Harris and ADNOC, and it has raised $347M.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Jake Loosararian",
+    "role": "CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Started Gecko from his college dorm room"
+   }
+  ],
+  "sources": [
+   [
+    "The Robot Report — Gecko Robotics reaches unicorn status with latest funding (2025-06-12)",
+    "https://www.therobotreport.com/gecko-robotics-reaches-unicorn-status-with-latest-funding/"
+   ],
+   [
+    "CNBC via NBC Connecticut — Gecko Robotics raises $125 million in deal valuing startup over $1 billion (2025-06-12)",
+    "https://www.nbcconnecticut.com/news/business/money-report/gecko-robotics-raises-125-million-in-deal-valuing-critical-infrastructure-startup-over-1-billion/3585242/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "BrightAI",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "Silicon Valley, CA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$97M · Nov 2026 (Smith Point Capital lead)",
+  "round_date": "2026-11",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Smith Point Capital"
+  ],
+  "investors": [
+   "Smith Point Capital"
+  ],
+  "desc": "Physical AI platform that combines sensors, drones and robots to monitor infrastructure in power, water and energy.",
+  "website": null,
+  "founders": [],
+  "sources": [
+   [
+    "Crunchbase News — The Week's 10 Biggest Funding Rounds: $400M for neurotech leads (2026-11-20)",
+    "https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
   "name": "Moore Threads (摩尔线程)",
   "industry": "logic_accel",
   "region": "cn",
