@@ -153,3 +153,4 @@ footer{border-top:1px solid var(--line);padding-block:20px;font-size:12.5px;colo
 .quotes{min-height:0;margin:4px 0 10px}
 .tvq{min-height:170px}
 @media (max-width:560px){.fi{grid-template-columns:1fr;gap:3px}.fi .kb{justify-self:start}}
+.kb.k-shutdown{color:#F07A6A}

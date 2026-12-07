@@ -323,7 +323,7 @@ function initGraph() {
 // ---------- market map ----------
 // ---------- latest (daily collection) ----------
 const LIVE = !window.ATLAS_DATA;  // embeds only on the hosted site, not in the single-file preview
-const KIND = { funding: 'Funding', ma: 'M&A', ipo: 'IPO', stake: 'Stake', filing: 'Filing', news: 'News' };
+const KIND = { funding: 'Funding', ma: 'M&A', ipo: 'IPO', shutdown: 'Shutdown', stake: 'Stake', filing: 'Filing', news: 'News' };
 function tvWidget(el, kind, cfg) {
   if (!LIVE) return;
   const box = document.createElement('div'); box.className = 'tradingview-widget-container';

@@ -156,6 +156,7 @@ footer{border-top:1px solid var(--line);padding-block:20px;font-size:12.5px;colo
 .quotes{min-height:0;margin:4px 0 10px}
 .tvq{min-height:170px}
 @media (max-width:560px){.fi{grid-template-columns:1fr;gap:3px}.fi .kb{justify-self:start}}
+.kb.k-shutdown{color:#F07A6A}
 </style>
 <header class="bar"><div class="wrap">
   <a class="brand" href="#explore" aria-label="Physical AI Atlas home">
@@ -208,7 +209,7 @@ footer{border-top:1px solid var(--line);padding-block:20px;font-size:12.5px;colo
   <p class="muted">Collected automatically every day from SEC EDGAR filings, robotics news feeds and the GDELT global news index, and linked to the companies they name. Items are machine-collected and not individually reviewed; each links to its original source.</p></div>
   <div class="filters">
     <input type="search" id="n-q" placeholder="Search headlines and companies" aria-label="Search headlines">
-    <select id="n-kind" aria-label="Type"><option value="">All types</option><option value="funding">Funding</option><option value="ma">M&amp;A</option><option value="ipo">IPO / listing</option><option value="stake">Stakes</option><option value="filing">Filings</option><option value="news">Other news</option></select>
+    <select id="n-kind" aria-label="Type"><option value="">All types</option><option value="funding">Funding</option><option value="ma">M&amp;A</option><option value="ipo">IPO / listing</option><option value="shutdown">Shutdowns</option><option value="stake">Stakes</option><option value="filing">Filings</option><option value="news">Other news</option></select>
     <span class="count" id="n-count"></span>
   </div>
   <div class="feed" id="n-list"></div>
@@ -621,7 +622,7 @@ function initGraph() {
 // ---------- market map ----------
 // ---------- latest (daily collection) ----------
 const LIVE = !window.ATLAS_DATA;  // embeds only on the hosted site, not in the single-file preview
-const KIND = { funding: 'Funding', ma: 'M&A', ipo: 'IPO', stake: 'Stake', filing: 'Filing', news: 'News' };
+const KIND = { funding: 'Funding', ma: 'M&A', ipo: 'IPO', shutdown: 'Shutdown', stake: 'Stake', filing: 'Filing', news: 'News' };
 function tvWidget(el, kind, cfg) {
   if (!LIVE) return;
   const box = document.createElement('div'); box.className = 'tradingview-widget-container';
