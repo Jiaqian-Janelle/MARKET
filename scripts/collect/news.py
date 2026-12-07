@@ -79,12 +79,28 @@ def run_rss(comps):
     return ev, cand
 
 
+GD = dict(fails=0, start=None, off=False)
+GD_BUDGET_S, GD_MAX_FAILS = 15 * 60, 4   # stop GDELT after 15 minutes or 4 failures in a row
+
+
 def gdelt(query, timespan='2d', n=50):
+    if GD['start'] is None:
+        GD['start'] = time.time()
+    if GD['off'] or time.time() - GD['start'] > GD_BUDGET_S:
+        if not GD['off']:
+            print('gdelt: time budget used up, stopping for today')
+        GD['off'] = True
+        return []
     qs = urllib.parse.urlencode(dict(query=query, mode='ArtList', format='json', maxrecords=n, timespan=timespan, sort='DateDesc'))
-    raw = http_get(GDELT + qs, pause=10)
+    raw = http_get(GDELT + qs, timeout=20, tries=1)
     time.sleep(5.5)  # GDELT asks for at most one request every 5 seconds
     if not raw:
+        GD['fails'] += 1
+        if GD['fails'] >= GD_MAX_FAILS:
+            print('gdelt: unreachable or rate-limited, stopping for today')
+            GD['off'] = True
         return []
+    GD['fails'] = 0
     try:
         return json.loads(raw).get('articles', [])
     except json.JSONDecodeError:  # GDELT answers query errors in plain text
