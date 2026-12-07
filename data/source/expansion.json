@@ -1000,6 +1000,2850 @@
   "verify": "C"
  },
  {
+  "name": "DJI (大疆创新)",
+  "industry": "defense_autonomy",
+  "region": "cn",
+  "hq": "Shenzhen, China",
+  "founded": 2006,
+  "listed": false,
+  "ticker": null,
+  "stage": "undisc",
+  "status": "u",
+  "round": "No disclosed round since 2018 · appealing FCC Covered List listing in US court (2026)",
+  "round_date": null,
+  "valuation": "$15B (2018, last public valuation)",
+  "valuation_usd": 15000000000,
+  "leads": [],
+  "investors": [],
+  "desc": "World's largest drone maker, covering consumer, enterprise, agricultural and now heavy-lift delivery drones plus handheld cameras. It holds over 70% of the global consumer drone market and reportedly passed RMB 80B in 2025 sales revenue. In Dec 2025 the FCC added it to the Covered List, blocking new US model approvals.",
+  "website": "dji.com",
+  "founders": [
+   {
+    "name": "Frank Wang Tao (汪滔)",
+    "role": "Founder and CEO",
+    "background": [
+     "academia"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Founded DJI in 2006 as a student researching flight control for small unmanned aircraft"
+   }
+  ],
+  "sources": [
+   [
+    "CKGSB Knowledge — Facing uncertainty: DJI's future amid US regulations (2026-01-26)",
+    "https://english.ckgsb.edu.cn/knowledge/article/facing-uncertainty-djis-future-amid-us-regulations/"
+   ],
+   [
+    "Reuters via Yahoo — US bars imports of new models of DJI, all other foreign drones (2025-12-23)",
+    "https://www.yahoo.com/news/articles/us-adds-dji-other-foreign-193044641.html"
+   ],
+   [
+    "36Kr (Business Data School) — DJI founder Wang Tao learned to admit defeat (2026-04-22)",
+    "https://eu.36kr.com/en/p/3776555707894018"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Autel Robotics (道通智能)",
+  "industry": "defense_autonomy",
+  "region": "cn",
+  "hq": "Shenzhen, China",
+  "founded": 2014,
+  "listed": false,
+  "ticker": null,
+  "stage": "pipeline",
+  "status": "t",
+  "round": "STAR Market IPO tutoring registered with CSRC Shenzhen · Jul 2026 (Shenwan Hongyuan sponsor)",
+  "round_date": "2026-07",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Makes the EVO consumer and enterprise drone lines and the Dragonfish fixed-wing VTOL drones. It was spun off from Autel Intelligent Technology (SSE:688208) before that company's 2020 IPO. It was added to the US FCC Covered List with DJI in Dec 2025.",
+  "website": "autelrobotics.com",
+  "founders": [
+   {
+    "name": "Li Hongjing (李红京)",
+    "role": "Co-founder and controlling shareholder",
+    "background": [
+     "repeat_founder",
+     "industry"
+    ],
+    "prior": [
+     "Autel Intelligent Technology (道通科技)"
+    ],
+    "education": [],
+    "note": "Holds about 34% and also founded affiliate Autel Intelligent Technology"
+   },
+   {
+    "name": "Maxwell Lee",
+    "role": "Co-founder",
+    "background": [
+     "industry"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Named as co-founder of Autel Robotics"
+   }
+  ],
+  "sources": [
+   [
+    "Eastmoney (Beijing News) — 湖南富豪的资本棋局:两家公司冲刺上市 (2026-07-24)",
+    "https://finance.eastmoney.com/a/202607243820356416.html"
+   ],
+   [
+    "Wikipedia — Autel Robotics",
+    "https://en.wikipedia.org/wiki/Autel_Robotics"
+   ],
+   [
+    "Reuters via Yahoo — US bars imports of new models of DJI, all other foreign drones (2025-12-23)",
+    "https://www.yahoo.com/news/articles/us-adds-dji-other-foreign-193044641.html"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Aerospace CH UAV (航天彩虹)",
+  "industry": "defense_autonomy",
+  "region": "cn",
+  "hq": "Taizhou, Zhejiang / Beijing, China",
+  "founded": null,
+  "listed": true,
+  "ticker": "SZSE:002389",
+  "stage": "public",
+  "status": "p",
+  "round": "H1 2026 results · Aug 2026 · revenue RMB 891M (+9.9%)",
+  "round_date": "2026-08",
+  "valuation": "Public",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Makes the Rainbow (CH) family of medium and large military UAVs, including the CH-3, CH-4, CH-5 and CH-9, plus UAV-launched missiles and loitering munitions. Most products are exported. H1 2026 revenue was RMB 891M and net profit RMB 75M, mostly from fair-value gains.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Hu Meixiao (胡梅晓)",
+    "role": "Chairman",
+    "background": [
+     "industry"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Chairman and legal representative. Wen Xi (文曦) is general manager"
+   }
+  ],
+  "sources": [
+   [
+    "SZSE filing — 航天彩虹 2026 半年度报告 (2026-08-28)",
+    "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-28/aba43f9a-021c-4a43-a2e3-de9bb0fa63a7.PDF"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "AVIC Chengdu UAS (中无人机)",
+  "industry": "defense_autonomy",
+  "region": "cn",
+  "hq": "Chengdu, Sichuan, China",
+  "founded": null,
+  "listed": true,
+  "ticker": "SSE:688297",
+  "stage": "public",
+  "status": "p",
+  "round": "H1 2026 results · Aug 2026 · revenue RMB 1.63B (+272%) · Wing Loong-X export approval (Nov 2026)",
+  "round_date": "2026-11",
+  "valuation": "Public",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Makes the Wing Loong (翼龙) family of medium and large military UAVs, which the company says is deployed in more than ten countries. H1 2026 revenue rose 272% to RMB 1.63B while gross margin fell to about 10.7%. Wing Loong-X has received export approval.",
+  "website": null,
+  "founders": [],
+  "sources": [
+   [
+    "Sina Finance — 中无人机营收狂飙272%,毛利率却跌至10% (2026-08-26)",
+    "https://cj.sina.com.cn/articles/view/7734357053/1cd00ec3d001026fhi"
+   ],
+   [
+    "Tonghuashun — 中无人机获4家机构调研:翼龙-X已完成军贸出口鉴定并取得出口批复 (2026-11-06)",
+    "https://stock.10jqka.com.cn/20261106/c681564335.shtml"
+   ],
+   [
+    "Gelonghui — 中无人机(688297):交付放量业绩高增 (2026-09-15)",
+    "https://m.gelonghui.com/news/5312672"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "JOUAV (纵横股份)",
+  "industry": "defense_autonomy",
+  "region": "cn",
+  "hq": "Chengdu, Sichuan, China",
+  "founded": 2010,
+  "listed": true,
+  "ticker": "SSE:688070",
+  "stage": "public",
+  "status": "p",
+  "round": "Q3 2026 results · Nov 2026 · 9M revenue RMB 323M (flat)",
+  "round_date": "2026-11",
+  "valuation": "Public",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Makes industrial vertical takeoff and landing fixed-wing drones, autopilots and low-altitude governance systems for surveying, inspection and local government. It listed on the STAR Market in Feb 2021 as China's first drone-focused listed company. Revenue for the first nine months of 2026 was RMB 323M with a net loss of RMB 18M.",
+  "website": "jouav.com",
+  "founders": [
+   {
+    "name": "Ren Bin (任斌)",
+    "role": "Founder, Chairman and CEO",
+    "background": [
+     "industry"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Founded JOUAV in 2010"
+   }
+  ],
+  "sources": [
+   [
+    "Stockstar — 纵横股份:11月10日召开业绩说明会 (2026-11-10)",
+    "https://wap.stockstar.com/detail/RB2026111000039431"
+   ],
+   [
+    "36Kr PitchHub — 纵横股份 company profile",
+    "https://pitchhub.36kr.com/project/1817550336165764"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "XAG (极飞科技)",
+  "industry": "defense_autonomy",
+  "region": "cn",
+  "hq": "Guangzhou, China",
+  "founded": 2012,
+  "listed": false,
+  "ticker": null,
+  "stage": "pipeline",
+  "status": "t",
+  "round": "Hong Kong IPO application refiled · Mar 2026 (Huatai International sole sponsor)",
+  "round_date": "2026-03",
+  "valuation": "RMB 7.3B (Hurun Global Unicorn Index 2025)",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "SoftBank Vision Fund",
+   "Baidu Capital",
+   "Hillhouse",
+   "Innovation Works",
+   "Yuexiu Industry Fund",
+   "Mingtai Capital",
+   "Chengwei Capital"
+  ],
+  "desc": "Builds agricultural drones and farm robots. It ranked second globally in agricultural drones in 2024 with 17.1% share behind DJI. Revenue reached RMB 1.17B in 2025 with net profit of RMB 124M, and agricultural drones made up 87.6% of sales.",
+  "website": "xa.com",
+  "founders": [
+   {
+    "name": "Peng Bin (彭斌)",
+    "role": "Founder, Chairman and President",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Microsoft China"
+    ],
+    "education": [
+     "Computer science, Xidian University"
+    ],
+    "note": "Controls 42.97% of voting rights"
+   },
+   {
+    "name": "Gong Jiaqin (龚槚钦)",
+    "role": "Co-founder",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Holds 3.38% directly"
+   }
+  ],
+  "sources": [
+   [
+    "Jiemian — 卖农业无人机年入11亿,大疆最强对手极飞科技冲港股IPO (2026-03)",
+    "https://m.jiemian.com/article/14617403.html"
+   ],
+   [
+    "Sina Finance — 极飞科技递表港交所 (2026-03-27)",
+    "https://finance.sina.cn/stock/jdts/2026-03-27/detail-inhsmamt9575097.d.html?vt=4"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "EHang (亿航智能)",
+  "industry": "defense_autonomy",
+  "region": "cn",
+  "hq": "Guangzhou, China",
+  "founded": null,
+  "listed": true,
+  "ticker": "NASDAQ:EH",
+  "stage": "public",
+  "status": "p",
+  "round": "Q2 2026 results · Aug 2026 · 2026 revenue guidance of RMB 600M withdrawn",
+  "round_date": "2026-08",
+  "valuation": "Public",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Makes the EH216-S pilotless passenger eVTOL and the VT35 long-range eVTOL, plus formation display drones. It delivered 36 eVTOLs in Q2 2026 on revenue of RMB 77.9M. It withdrew 2026 guidance, citing slower passenger commercial approvals by Chinese regulators.",
+  "website": "ehang.com",
+  "founders": [
+   {
+    "name": "Huazhi Hu",
+    "role": "Founder, Chairman and CEO",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Founder, Chairman and CEO"
+   }
+  ],
+  "sources": [
+   [
+    "SEC 6-K — EHang Reports Second Quarter 2026 Unaudited Financial Results (2026-08-25)",
+    "https://www.sec.gov/Archives/edgar/data/0001759783/000119312526364154/d415442dex991.htm"
+   ],
+   [
+    "Finviz (GlobeNewswire) — EHang Reports Second Quarter 2026 Unaudited Financial Results (2026-08-25)",
+    "https://finviz.com/news/385059/ehang-reports-second-quarter-2026-unaudited-financial-results"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "QCraft (轻舟智航)",
+  "industry": "autonomous_driving",
+  "region": "cn",
+  "hq": "China (founded in Silicon Valley)",
+  "founded": 2019,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$100M Series D · Mar 2026",
+  "round_date": "2026-03",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Ningbo Ninghai Xingtaihe Fund",
+   "Wonderland Capital",
+   "Liangxi Science and Innovation Fund (Broad Vision Funds)"
+  ],
+  "desc": "Supplies the QPilot driver-assistance and urban NOA stack to Chinese carmakers and runs autonomous logistics vehicles. QPilot is in more than 1 million vehicles across nearly 30 production models from close to 10 OEMs.",
+  "website": "qcraft.ai",
+  "founders": [
+   {
+    "name": "James Yu",
+    "role": "Co-founder, Chairman and CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [
+     "PhD"
+    ],
+    "note": "Chairman and CEO"
+   }
+  ],
+  "sources": [
+   [
+    "Business Wire — QCraft Closes $100 Million New Series D Financing (2026-03-22)",
+    "https://businesswire.com/news/home/20260322358063/en/QCraft-Closes-%24100-Million-New-Series-D-Financing-to-Advance-Physical-AI-for-Autonomous-Driving-and-Mobility"
+   ]
+  ],
+  "verify": "C"
+ },
+ {
+  "name": "Zelos (九识智能)",
+  "industry": "autonomous_driving",
+  "region": "cn",
+  "hq": "China",
+  "founded": 2021,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$300M+ round · Feb 2026 · after merging Cainiao's unmanned vehicle unit (Jan 2026)",
+  "round_date": "2026-02",
+  "valuation": "RMB 10B+ (~$1.4B) post (Feb 2026)",
+  "valuation_usd": 1400000000,
+  "leads": [],
+  "investors": [
+   "CDH Bofu",
+   "Bluelake Capital",
+   "Baidu Ventures",
+   "Wuxi Venture Capital"
+  ],
+  "desc": "Builds Level 4 autonomous urban delivery vans (RoboVans) for parcel and logistics carriers. Its fleet passed 20,000 vehicles in 300+ cities after taking over Cainiao's unmanned vehicle business in Jan 2026. It signed a 7,000-unit order with China Post in Oct 2025.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Kong Qi (孔旗)",
+    "role": "Co-founder and CEO",
+    "background": [
+     "bigtech",
+     "academia"
+    ],
+    "prior": [
+     "JD.com",
+     "Baidu"
+    ],
+    "education": [
+     "BS and MS Computer Science, Shanghai Jiao Tong University",
+     "PhD, Purdue University"
+    ],
+    "note": "Former JD Group VP and chief autonomous driving scientist for North America"
+   },
+   {
+    "name": "Zhou Qing (周清)",
+    "role": "Co-founder",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founder quoted on the 2026 round"
+   }
+  ],
+  "sources": [
+   [
+    "36Kr — 九识智能再获3亿美元融资,估值超百亿 (2026-02-24)",
+    "https://www.36kr.com/p/3697210914549632"
+   ],
+   [
+    "KrASIA — Zelos achieves RMB 10 billion valuation after new fundraise and Cainiao fleet merger (2026-02-25)",
+    "https://kr-asia.com/zelos-achieves-rmb-10-billion-valuation-after-new-fundraise-and-cainiao-fleet-merger"
+   ],
+   [
+    "China.com — 九识智能CEO孔旗:资本涌入无人物流车 (2025-09-03)",
+    "https://m.tech.china.com/hea/articles/20250903/202509031725116.html"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Neolix (新石器)",
+  "industry": "autonomous_driving",
+  "region": "cn",
+  "hq": "Beijing, China",
+  "founded": 2018,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "~$400M Series E · Oct 2026 (Boyu Capital and a national-level fund lead)",
+  "round_date": "2026-10",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Boyu Capital"
+  ],
+  "investors": [
+   "Boyu Capital",
+   "Alibaba AEF NextGen",
+   "Monolith Management",
+   "GGV Capital",
+   "Vertex Growth",
+   "StoneVenture",
+   "CITIC Capital",
+   "CDH",
+   "Legend Capital",
+   "Gaorong Ventures",
+   "Yunqi Partners",
+   "Beijing AI Fund"
+  ],
+  "desc": "Builds Level 4 autonomous delivery vans (RoboVans) for logistics and retail. The company says it has over 30,000 vehicles in more than 300 cities across nearly 20 countries. Total funding raised exceeds RMB 10B.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Yu Enyuan",
+    "role": "Founder and CEO",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Founder and CEO"
+   }
+  ],
+  "sources": [
+   [
+    "EqualOcean — Neolix Raises Nearly US$400 Million in Series E (2026-10-22)",
+    "https://equalocean.com/news/2026102222319-neolix-raises-nearly-us-400-million-series-e-expand-autonomous-delivery-network"
+   ],
+   [
+    "The Robot Report — Neolix raises $600M to continue scaling autonomous RoboVan fleet (2025-10-24)",
+    "https://www.therobotreport.com/neolix-raises-600m-to-continue-scaling-autonomous-robovan-fleet/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Moonshot AI (月之暗面)",
+  "industry": "frontier_labs",
+  "region": "cn",
+  "hq": "Beijing, China",
+  "founded": 2023,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$3.5B round · Jul 2026 (after Kimi K3 launch)",
+  "round_date": "2026-07",
+  "valuation": "$35B (Jul 2026)",
+  "valuation_usd": 35000000000,
+  "leads": [],
+  "investors": [
+   "Meituan Long-Z",
+   "Alibaba",
+   "Tencent",
+   "HongShan",
+   "China Mobile",
+   "Tsinghua Capital",
+   "CPE Yuanfeng",
+   "ZhenFund",
+   "IDG Capital",
+   "5Y Capital"
+  ],
+  "desc": "Builds the Kimi open-weight model family and Kimi assistant for consumers and API developers. Reported $300M annual recurring revenue as of June 2026 and is said to be weighing a Hong Kong IPO.",
+  "website": "moonshot.cn",
+  "founders": [
+   {
+    "name": "Yang Zhilin",
+    "role": "CEO",
+    "background": [
+     "bigtech",
+     "academia"
+    ],
+    "prior": [
+     "Meta AI",
+     "Google Brain"
+    ],
+    "education": [],
+    "note": "Former Meta AI and Google Brain researcher"
+   }
+  ],
+  "sources": [
+   [
+    "TechCrunch — China's Moonshot AI raises $2B at $20B valuation as demand for open source AI skyrockets (2026-05-07)",
+    "https://techcrunch.com/2026/05/07/chinas-moonshot-ai-raises-2b-at-20b-valuation-as-demand-for-open-source-ai-skyrockets"
+   ],
+   [
+    "TechNode — Kimi reaches $30 billion valuation after sixfold increase in half a year (2026-06-08)",
+    "https://technode.com/2026/06/08/kimi-reaches-30-billion-valuation-after-sixfold-increase-in-half-a-year/"
+   ],
+   [
+    "Ground News (Bloomberg) — Moonshot AI passes funding goal to hit $35 billion value (2026-07-29)",
+    "https://ground.news/article/chinas-moonshot-ai-passes-funding-goal-to-hit-35-billion-value_3f0603"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Zhipu AI (Z.ai · 智谱)",
+  "industry": "frontier_labs",
+  "region": "cn",
+  "hq": "Beijing, China",
+  "founded": 2019,
+  "listed": true,
+  "ticker": "HKEX:2513",
+  "stage": "public",
+  "status": "p",
+  "round": "HK$4.17B Hong Kong IPO at HK$116.20 · Jan 2026",
+  "round_date": "2026-01",
+  "valuation": "Public",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Shanghai state funds"
+  ],
+  "desc": "Tsinghua University spin-out that develops the GLM model family and AutoGLM agents for enterprises, devices and developers. Reported over 12,000 enterprise customers and 45 million developers as of September 2025.",
+  "website": "z.ai",
+  "founders": [
+   {
+    "name": "Zhang Peng",
+    "role": "CEO",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "Tsinghua University"
+    ],
+    "education": [],
+    "note": "CEO since the company's Tsinghua spin-out"
+   }
+  ],
+  "sources": [
+   [
+    "PR Newswire — China's AGI Pioneer and Leader Z.ai Listed on Hong Kong Stock Exchange (2026-01-08)",
+    "https://tools.prnewswire.com/en-us/live/20813/release/20260108EN59068"
+   ],
+   [
+    "Caixin Global — China's Zhipu AI jumps in Hong Kong debut (2026-01-08)",
+    "https://www.caixinglobal.com/2026-01-08/chinas-zhipu-ai-jumps-in-hong-kong-debut-102401610.html"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "MiniMax (稀宇科技)",
+  "industry": "frontier_labs",
+  "region": "cn",
+  "hq": "Shanghai, China",
+  "founded": null,
+  "listed": true,
+  "ticker": "HKEX:0100",
+  "stage": "public",
+  "status": "p",
+  "round": "HK$5.54B Hong Kong IPO at HK$165 · Jan 2026 (14 cornerstones incl. ADIA, Alibaba)",
+  "round_date": "2026-01",
+  "valuation": "Public",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "MiHoYo",
+   "Tencent",
+   "Alibaba",
+   "HongShan",
+   "Hillhouse Capital",
+   "IDG Capital",
+   "ZhenFund",
+   "ADIA",
+   "Aspex",
+   "Mirae Asset",
+   "E Fund"
+  ],
+  "desc": "Develops multimodal foundation models and consumer apps across text, speech and video for users in over 200 countries. More than 70% of revenue came from overseas and revenue rose 170% in the first three quarters of 2025.",
+  "website": "minimax.io",
+  "founders": [
+   {
+    "name": "Yan Junjie",
+    "role": "CEO",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "SenseTime"
+    ],
+    "education": [],
+    "note": "Former SenseTime vice president"
+   }
+  ],
+  "sources": [
+   [
+    "TechNode — MiHoYo-backed AI firm MiniMax jumps on Hong Kong debut, market value tops $11.5 billion (2026-01-09)",
+    "https://technode.com/2026/01/09/mihoyo-backed-ai-firm-minimax-jumps-on-hong-kong-debut-market-value-tops-11-5-billion/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "DeepSeek (深度求索)",
+  "industry": "open_models",
+  "region": "cn",
+  "hq": "Hangzhou, China",
+  "founded": 2023,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "CNY 50B+ (~$7.4B) first external round · Jun 2026 (founder Liang Wenfeng put in CNY 20B)",
+  "round_date": "2026-06",
+  "valuation": "$50B+ (Jun 2026)",
+  "valuation_usd": 50000000000,
+  "leads": [],
+  "investors": [
+   "High-Flyer",
+   "Tencent",
+   "CATL",
+   "JD.com",
+   "NetEase",
+   "IDG Capital",
+   "National AI Industry Investment Fund"
+  ],
+  "desc": "Open-weight model lab spun out of quant fund High-Flyer. Released V4-Pro (1.6T total parameters, 1M-token context) and V4-Flash in April 2026.",
+  "website": "deepseek.com",
+  "founders": [
+   {
+    "name": "Liang Wenfeng",
+    "role": "CEO",
+    "background": [
+     "finance"
+    ],
+    "prior": [
+     "High-Flyer"
+    ],
+    "education": [],
+    "note": "Founded quant hedge fund High-Flyer, which funded DeepSeek until 2026"
+   }
+  ],
+  "sources": [
+   [
+    "TrendForce — DeepSeek completes first funding round, raises over CNY 50 billion at valuation above CNY 330 billion (2026-06-17)",
+    "https://www.trendforce.com/news/2026/06/17/news-deepseek-completes-first-funding-round-raises-over-cny-50-billion-at-valuation-above-cny-330-billion/"
+   ],
+   [
+    "The Next Web — DeepSeek closes $7bn-plus round with an unusual structure (2026-06-16)",
+    "https://thenextweb.com/news/deepseek-closes-7bn-plus-round-with-an-unusual-structure"
+   ],
+   [
+    "Caixin Global — DeepSeek launches new AI model as funding rumors spread (2026-04-27)",
+    "https://www.caixinglobal.com/2026-04-27/deepseek-launches-new-ai-model-as-funding-rumors-spread-102438294.html"
+   ],
+   [
+    "Al Jazeera — China's DeepSeek unveils latest models a year after upending global tech (2026-04-24)",
+    "https://www.aljazeera.com/amp/economy/2026/4/24/chinas-deepseek-unveils-latest-model-a-year-after-upending-global-tech"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "StepFun (阶跃星辰)",
+  "industry": "frontier_labs",
+  "region": "cn",
+  "hq": "Shanghai, China",
+  "founded": 2023,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "CNY 5B+ (~$717M) Series B+ · Jan 2026",
+  "round_date": "2026-01",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Tencent",
+   "Qiming Venture Partners",
+   "5Y Capital",
+   "Shanghai State-owned Capital Investment",
+   "China Life",
+   "Pudong Venture Capital",
+   "Huaqin Technology",
+   "Xiamen C&D"
+  ],
+  "desc": "Builds the Step foundation models and audio, multimodal and GUI-agent models for phone makers and carmakers. Reported models on more than 42 million devices, including Geely's Galaxy M9 AgentOS cockpit.",
+  "website": "stepfun.com",
+  "founders": [
+   {
+    "name": "Jiang Daxin",
+    "role": "CEO",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Microsoft"
+    ],
+    "education": [],
+    "note": "Former Microsoft global vice president"
+   }
+  ],
+  "sources": [
+   [
+    "The Paper — 阶跃星辰完成超50亿元B+轮融资,印奇出任董事长 (2026-01-26)",
+    "https://m.thepaper.cn/newsDetail_forward_32463044"
+   ],
+   [
+    "Caixin Global — StepFun raises $717 million, outpacing newly listed AI rivals (2026-01-26)",
+    "https://www.caixinglobal.com/2026-01-26/stepfun-raises-717-million-outpacing-newly-listed-ai-rivals-102408206.html"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Baichuan AI (百川智能)",
+  "industry": "frontier_labs",
+  "region": "cn",
+  "hq": "Beijing, China",
+  "founded": 2023,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "CNY 5B Series A · mid-2024 (IPO targeted for 2027)",
+  "round_date": null,
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Alibaba",
+   "Tencent",
+   "Xiaomi",
+   "Beijing AI Industry Investment Fund",
+   "Shenzhen Capital Group"
+  ],
+  "desc": "Large-model developer that has pivoted to healthcare AI with the goal of an AI doctor. Held CNY 3B in cash in January 2026 and headcount fell below 200 by mid-2026.",
+  "website": "baichuan-ai.com",
+  "founders": [
+   {
+    "name": "Wang Xiaochuan",
+    "role": "CEO",
+    "background": [
+     "bigtech",
+     "repeat_founder"
+    ],
+    "prior": [
+     "Sogou"
+    ],
+    "education": [],
+    "note": "Former Sogou CEO and the only remaining co-founder after July 2026"
+   }
+  ],
+  "sources": [
+   [
+    "TMTPost — Sole Survivor: Inside Wang Xiaochuan's Lone Gamble on Healthcare AI (2026-07-28)",
+    "https://www.tmtpost.com/8082100.html"
+   ],
+   [
+    "TMTPost — Baichuan founder on cash and 2027 IPO (2026-01-14)",
+    "https://en.tmtpost.com/news/7842808"
+   ],
+   [
+    "KrASIA — Baichuan plans IPO by 2027 (2026-01-19)",
+    "https://kr-asia.com/pulses/159322"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "ModelBest (面壁智能)",
+  "industry": "open_models",
+  "region": "cn",
+  "hq": "Beijing, China",
+  "founded": 2022,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "New round · Jul 2026 (over CNY 5B raised in H1 2026)",
+  "round_date": "2026-07",
+  "valuation": "CNY 20B+ (Jul 2026)",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Zhihu",
+   "Zhipu AI",
+   "Huawei Hubble",
+   "Loongson Capital",
+   "Beijing State-owned Capital",
+   "CICC Porsche Fund"
+  ],
+  "desc": "Tsinghua NLP Lab spin-out that builds MiniCPM on-device models for phones, cars and robots. Supplies the on-device model for China versions of Samsung Galaxy AI and powers cockpits in Geely and Changan Mazda cars.",
+  "website": "modelbest.cn",
+  "founders": [
+   {
+    "name": "Li Dahai",
+    "role": "CEO",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "CEO of ModelBest"
+   },
+   {
+    "name": "Liu Zhiyuan",
+    "role": "Key person",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "Tsinghua University NLP Lab"
+    ],
+    "education": [],
+    "note": "Key figure from Tsinghua's NLP lab"
+   }
+  ],
+  "sources": [
+   [
+    "36Kr Japan — ModelBest valuation tops CNY 20 billion, supplies Samsung (2026-07-24)",
+    "https://36kr.jp/499402/"
+   ],
+   [
+    "SMM News — ModelBest secures fresh funding to accelerate on-device AI deployment (2025-12-25)",
+    "https://news.metal.com/en/newscontent/103690673-modelbest-secures-fresh-funding-to-accelerate-on-device-ai-deployment"
+   ],
+   [
+    "Wikipedia — ModelBest",
+    "https://en.wikipedia.org/wiki/ModelBest"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Alibaba Qwen (通义千问)",
+  "industry": "open_models",
+  "region": "cn",
+  "hq": "Hangzhou, China",
+  "founded": null,
+  "listed": true,
+  "ticker": "NYSE:BABA",
+  "stage": "big",
+  "status": "b",
+  "round": "Qwen passes 3B cumulative downloads · Aug 2026",
+  "round_date": "2026-08",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Alibaba's open-weight model family, with more than 460 open models and over 300,000 derivatives. Hugging Face recorded about 2.0 billion Qwen downloads in the first seven months of 2026.",
+  "website": "qwen.ai",
+  "founders": [],
+  "sources": [
+   [
+    "eWeek — Alibaba's Qwen Passes 3 Billion Downloads, Ahead of Meta and Google (2026-08-18)",
+    "https://www.eweek.com/news/alibaba-qwen-3-billion-downloads-apac-china/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "ByteDance Seed (字节跳动 Seed)",
+  "industry": "frontier_labs",
+  "region": "cn",
+  "hq": "Beijing, China",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "big",
+  "status": "b",
+  "round": "Big-tech program · 2026 priorities set Jun 2026 (world models, coding, Seedance, Doubao)",
+  "round_date": "2026-06",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "ByteDance's foundation model team behind the Doubao models and Seedance video generation. Doubao's daily active users reportedly passed 200 million after the 2026 Lunar New Year.",
+  "website": "seed.bytedance.com",
+  "founders": [
+   {
+    "name": "Wu Yonghui",
+    "role": "Head of Seed",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "ByteDance"
+    ],
+    "education": [],
+    "note": "Leads the ByteDance Seed team"
+   }
+  ],
+  "sources": [
+   [
+    "KrASIA — ByteDance sets four AI priorities for 2026 (2026-06-09)",
+    "https://kr-asia.com/bytedance-sets-four-ai-priorities-for-2026"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Manus (Butterfly Effect)",
+  "industry": "agents",
+  "region": "cn",
+  "hq": "Singapore",
+  "founded": 2022,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$2B buyback from Meta by former investors · Aug 2026 (Tencent becomes largest shareholder)",
+  "round_date": "2026-08",
+  "valuation": "$2B (Aug 2026 buyback)",
+  "valuation_usd": 2000000000,
+  "leads": [
+   "Tencent"
+  ],
+  "investors": [
+   "Tencent",
+   "ZhenFund",
+   "HongShan",
+   "Benchmark"
+  ],
+  "desc": "Builds general-purpose AI agents that browse, research and produce reports. China ordered Meta's $2B acquisition unwound in April 2026, and annual recurring revenue reached about $400M by June 2026.",
+  "website": "manus.im",
+  "founders": [
+   {
+    "name": "Xiao Hong",
+    "role": "Co-founder",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Barred from leaving China during the 2026 regulatory probe"
+   },
+   {
+    "name": "Ji Yichao",
+    "role": "Co-founder",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": ""
+   },
+   {
+    "name": "Zhang Tao",
+    "role": "Co-founder",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": ""
+   }
+  ],
+  "sources": [
+   [
+    "Caixin Global — Manus cuts ties with Meta as Tencent emerges as top backer (2026-08-12)",
+    "https://www.caixinglobal.com/2026-08-12/manus-cuts-ties-with-meta-as-tencent-emerges-as-top-backer-102473415.html"
+   ],
+   [
+    "Caixin Global — China orders reversal of Meta's $2 billion Manus deal (2026-04-27)",
+    "https://www.caixinglobal.com/2026-04-27/china-orders-reversal-of-metas-2-billion-manus-deal-102438437.html"
+   ],
+   [
+    "The Next Web — Meta, Manus data split as China-ordered unwind proceeds (2026-06-11)",
+    "https://thenextweb.com/news/meta-manus-data-split-china-unwind-acquisition"
+   ],
+   [
+    "eWeek — Manus Separates From Meta as $2 Billion AI Deal Falls Apart (2026-08-13)",
+    "https://eweek.com/news/meta-manus-ai-deal-china-unwind-apac/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Evoken (演语科技 · Lovart / LiblibAI)",
+  "industry": "agents",
+  "region": "cn",
+  "hq": "Beijing, China",
+  "founded": 2023,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "~$200M new round · Nov 2026 (Hong Kong IPO explored)",
+  "round_date": "2026-11",
+  "valuation": "$3.2B post (Nov 2026)",
+  "valuation_usd": 3200000000,
+  "leads": [],
+  "investors": [
+   "Tencent",
+   "Granite Asia",
+   "Shunwei Capital",
+   "HongShan",
+   "Ant Group",
+   "CMC Capital",
+   "Gaorong Capital",
+   "Source Code Capital"
+  ],
+  "desc": "Runs the Lovart AI design agent, the LiblibAI image community and the LibTV video platform for creators and studios. Group ARR reached about $300M in May 2026 and Lovart passed $80M ARR within five months of launch.",
+  "website": "lovart.ai",
+  "founders": [
+   {
+    "name": "Chen Mian",
+    "role": "CEO",
+    "background": [
+     "bigtech",
+     "startup"
+    ],
+    "prior": [
+     "ByteDance (CapCut)",
+     "Dingdong Maicai",
+     "Didi",
+     "Mobike"
+    ],
+    "education": [
+     "Bachelor's, Southeast University"
+    ],
+    "note": "Former global commercialization lead for CapCut at ByteDance"
+   }
+  ],
+  "sources": [
+   [
+    "Tencent News — 三年改名八次后,字节前员工创办的演语科技估值涨到20亿美金 (2026-06-25)",
+    "https://news.qq.com/rain/a/20260625A07M8I00"
+   ],
+   [
+    "36Kr Japan — Lovart developer raises about $300M, valuation tops $2B (2026-07-23)",
+    "https://36kr.jp/499141/"
+   ],
+   [
+    "Bloomberg Law — China's AI Agent Unicorn Lovart Is Said to Explore Hong Kong IPO (2026-08-05)",
+    "https://news.bloomberglaw.com/private-equity/chinas-ai-agent-unicorn-lovart-is-said-to-explore-hong-kong-ipo"
+   ],
+   [
+    "KuCoin News — AI creative platform Evoken secures $200 million, valuation rises to $3.2 billion (2026-11-27)",
+    "https://www.kucoin.com/news/flash/ai-creative-platform-evoken-secures-200m-in-new-funding-valuation-rises-to-3-2b"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Pragmatik Labs",
+  "industry": "agents",
+  "region": "cn",
+  "hq": "Shanghai, China",
+  "founded": 2026,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "Tens of millions of USD · Nov 2026",
+  "round_date": "2026-11",
+  "valuation": "$5B (Nov 2026)",
+  "valuation_usd": 5000000000,
+  "leads": [],
+  "investors": [
+   "Gaorong Ventures",
+   "HongShan",
+   "Tencent",
+   "HyT Capital",
+   "CDH Investments",
+   "Geely"
+  ],
+  "desc": "Builds AI agents for digital and physical environments. Valuation rose from $2B in its August 2026 first round to $5B in November.",
+  "website": null,
+  "founders": [
+   {
+    "name": "Lin Junyang",
+    "role": "Founder",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Alibaba Qwen"
+    ],
+    "education": [],
+    "note": "Former head of Alibaba's Qwen model team, left in March 2026"
+   }
+  ],
+  "sources": [
+   [
+    "TechNode — Ex-Qwen chief's Pragmatik Labs raises funding at $5 billion valuation (2026-11-20)",
+    "https://technode.com/2026/11/20/ex-qwen-chiefs-pragmatik-labs-raises-funding-at-5-billion-valuation/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "ShengShu Technology (生数科技)",
+  "industry": "world_models_sim",
+  "region": "cn",
+  "hq": "Beijing, China",
+  "founded": 2023,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$500M Series C · Jul 2026",
+  "round_date": "2026-07",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Alibaba Cloud",
+   "China Internet Investment Fund",
+   "TAL Education",
+   "Luminous Ventures",
+   "Baidu Ventures"
+  ],
+  "desc": "Tsinghua-linked developer of the Vidu video generation models and the Motus world and action models for robots. Vidu is used in short dramas, advertising, animation and e-commerce.",
+  "website": "shengshu.com",
+  "founders": [
+   {
+    "name": "Zhu Jun",
+    "role": "Founder",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "Tsinghua University Institute for AI"
+    ],
+    "education": [],
+    "note": "Core team comes from Tsinghua's Institute for Artificial Intelligence"
+   }
+  ],
+  "sources": [
+   [
+    "Dealroom — ShengShu raises record $500M Series C for China's world model push (2026-07-06)",
+    "https://dealroom.co/news/137042-shengshu-raises-record-500m-series-c-for-chinas-world-model-push/"
+   ],
+   [
+    "Yicai Global — Chinese AI startup ShengShu bags $293 million in fundraiser led by Alibaba Cloud (2026-04-10)",
+    "https://www2.yicaiglobal.com/news/chinese-ai-startup-shengshu-bags-usd293-million-in-latest-fundraiser-led-by-alibaba-cloud"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Vast (VAST · Tripo)",
+  "industry": "world_models_sim",
+  "region": "cn",
+  "hq": "Beijing, China",
+  "founded": 2023,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "~$200M round · Jun 2026 (Ince Capital and China Life-backed fund lead)",
+  "round_date": "2026-06",
+  "valuation": "$1B+ (Jun 2026)",
+  "valuation_usd": 1000000000,
+  "leads": [
+   "Ince Capital",
+   "China Life-backed fund"
+  ],
+  "investors": [
+   "Ince Capital",
+   "Genesis Capital",
+   "Eminence Ventures",
+   "Primavera Venture Partners"
+  ],
+  "desc": "Builds Tripo, a text- and image-to-3D model generator for game and content studios, and plans a world model called Project Eden. Reports about 20 million users, mostly in the US.",
+  "website": "tripo3d.ai",
+  "founders": [
+   {
+    "name": "Simon Song",
+    "role": "CEO",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "SenseTime"
+    ],
+    "education": [],
+    "note": "Former SenseTime employee who founded Vast in 2023"
+   }
+  ],
+  "sources": [
+   [
+    "The Star — Gen-Z gamer builds China's latest AI unicorn (2026-06-02)",
+    "https://www.thestar.com.my/business/business-news/2026/06/02/gen-z-gamer-builds-chinas-latest-ai-unicorn"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Sanhua Intelligent Controls (三花智控)",
+  "industry": "components",
+  "region": "cn",
+  "hq": "Zhejiang, China",
+  "founded": 1994,
+  "listed": true,
+  "ticker": "SZSE:002050 · HKEX:2050",
+  "stage": "public",
+  "status": "p",
+  "round": "HK secondary listing · Jun 2025 (HK$22.53 per share)",
+  "round_date": "2025-06",
+  "valuation": "Public",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Thermal-management and refrigeration parts maker that is building electromechanical actuators for humanoid robots. It reached batch delivery and line ramp-up of core robot products by August 2026, and it denied a rumoured 5 billion yuan Tesla robot order.",
+  "website": null,
+  "founders": [],
+  "sources": [
+   [
+    "SMM / Gasgoo — China's Sanhua Intelligent Controls goes public on HKEX (2025-06-24)",
+    "https://news.metal.com/newscontent/103392585/Chinas-Sanhua-Intelligent-Controls-goes-public-on-HKEX"
+   ],
+   [
+    "China Daily HK — Sanhua IPO offer (2025-06-13)",
+    "https://www.chinadailyhk.com/article/613849"
+   ],
+   [
+    "36Kr Europe — The 5,000-unit order for Tesla's robots has been finalized, and the factory audit is imminent (2026-09-18)",
+    "https://eu.36kr.com/en/p/3987206969546624"
+   ],
+   [
+    "humanoid.guide — Who actually builds the joints? The humanoid actuator supplier landscape (2026)",
+    "https://humanoid.guide/humanoid-actuator-supplier-landscape/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Tuopu Group (拓普集团)",
+  "industry": "components",
+  "region": "cn",
+  "hq": "Ningbo, Zhejiang, China",
+  "founded": null,
+  "listed": true,
+  "ticker": "SSE:601689",
+  "stage": "public",
+  "status": "p",
+  "round": "H1 2026 results · Aug 2026 (robot actuator revenue 14.05M yuan, up 83.43%)",
+  "round_date": "2026-08",
+  "valuation": "Public",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Auto chassis and thermal parts supplier to Tesla that makes linear actuators, rotary actuators and dexterous-hand motors for humanoids. All three robot products entered small-batch delivery in H1 2026, when group revenue was 14.2 billion yuan.",
+  "website": "tuopu.com",
+  "founders": [],
+  "sources": [
+   [
+    "10jqka — 拓普集团上半年营收逆势增长9.78% (2026-08-28)",
+    "https://stock.10jqka.com.cn/20260828/c679364916.shtml"
+   ],
+   [
+    "36Kr Europe — The 5,000-unit order for Tesla's robots has been finalized, and the factory audit is imminent (2026-09-18)",
+    "https://eu.36kr.com/en/p/3987206969546624"
+   ],
+   [
+    "humanoid.guide — Who actually builds the joints? The humanoid actuator supplier landscape (2026)",
+    "https://humanoid.guide/humanoid-actuator-supplier-landscape/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Zhaowei Machinery & Electronics (兆威机电)",
+  "industry": "components",
+  "region": "cn",
+  "hq": "Shenzhen, China",
+  "founded": 2001,
+  "listed": true,
+  "ticker": "SZSE:003021 · HKEX:2692",
+  "stage": "public",
+  "status": "p",
+  "round": "HK H-share listing · Mar 2026 (HK$1.9B raised at HK$73.68)",
+  "round_date": "2026-03",
+  "valuation": "Public",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Maker of precision micro-drive and transmission systems for vehicles, consumer electronics, medical devices and robots. Its ZW Hand dexterous hand has 17 to 20 degrees of freedom. The March 2026 HK listing completed its A+H dual listing.",
+  "website": null,
+  "founders": [],
+  "sources": [
+   [
+    "Law.asia — Firms advise on micro-drive maker Zhaowei's HKD1.9bn HKEX IPO (2026-03)",
+    "https://law.asia/zhaowei-machinery-electronics-hkex-ipo/"
+   ],
+   [
+    "The Standard — Zhaowei Machinery Electronics retail tranche oversubscribed (2026-03-02)",
+    "https://www.thestandard.com.hk/finance/article/325630/Zhaowei-Machinery-Electronics-retail-tranche-56-times-oversubscribed"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Shuanghuan Driveline (双环传动)",
+  "industry": "components",
+  "region": "cn",
+  "hq": "Zhejiang, China",
+  "founded": null,
+  "listed": true,
+  "ticker": "SZSE:002472",
+  "stage": "public",
+  "status": "p",
+  "round": "Huaxin Securities initiates Buy · Oct 2026",
+  "round_date": "2026-10",
+  "valuation": "Public",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Leading gear maker for new-energy vehicles that also builds RV reducers for industrial robots and new transmission products for humanoid and legged robots. Gears made up 80.3% of H1 2026 revenue.",
+  "website": null,
+  "founders": [],
+  "sources": [
+   [
+    "10jqka — 机器人业务勾勒第二成长曲线,华鑫证券首予双环传动买入评级 (2026-10-08)",
+    "https://stock.10jqka.com.cn/20261008/c680472701.shtml"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Wuzhou Xinchun (五洲新春)",
+  "industry": "components",
+  "region": "cn",
+  "hq": "Xinchang, Zhejiang, China",
+  "founded": null,
+  "listed": true,
+  "ticker": "SSE:603667",
+  "stage": "public",
+  "status": "p",
+  "round": "1.5B yuan Xinchang robot parts plant · 2026",
+  "round_date": null,
+  "valuation": "Public",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Bearing and precision-parts maker building a 1.5 billion yuan plant for 2.1 million sets a year of humanoid planetary roller screws. It supplies roller-screw parts to transmission makers such as Xinjian Transmission. Reports say it passed a Tesla Optimus supplier audit in late 2025.",
+  "website": null,
+  "founders": [],
+  "sources": [
+   [
+    "Gelonghui — 五洲新春:新三大件成型 (2026)",
+    "https://m.gelonghui.com/p/5401207"
+   ],
+   [
+    "36Kr Europe — The 5,000-unit order for Tesla's robots has been finalized, and the factory audit is imminent (2026-09-18)",
+    "https://eu.36kr.com/en/p/3987206969546624"
+   ],
+   [
+    "humanoid.guide — Who actually builds the joints? The humanoid actuator supplier landscape (2026)",
+    "https://humanoid.guide/humanoid-actuator-supplier-landscape/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Moons' Electric (鸣志电器)",
+  "industry": "components",
+  "region": "cn",
+  "hq": "Shanghai, China",
+  "founded": null,
+  "listed": true,
+  "ticker": "SSE:603728",
+  "stage": "public",
+  "status": "p",
+  "round": "H1 2026 report · Aug 2026 (revenue 1.57B yuan, up 19.2%)",
+  "round_date": "2026-08",
+  "valuation": "Public",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Motion-control maker offering frameless motors, coreless micro servos, encoders, micro screws and joint modules for humanoid hands and joints. Motion-control revenue from robot applications rose about 58% in H1 2026.",
+  "website": null,
+  "founders": [],
+  "sources": [
+   [
+    "Stockstar — 鸣志电器2026年半年度报告全文 (2026-08-25)",
+    "https://wap.stockstar.com/detail/SN2026082500045399"
+   ],
+   [
+    "36Kr Europe — The 5,000-unit order for Tesla's robots has been finalized, and the factory audit is imminent (2026-09-18)",
+    "https://eu.36kr.com/en/p/3987206969546624"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Linkerbot (灵心巧手)",
+  "industry": "components",
+  "region": "cn",
+  "hq": "Beijing, China",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "Series B+ · Apr 2026 · targets $6B in next round",
+  "round_date": "2026-04",
+  "valuation": "$3B (Apr 2026)",
+  "valuation_usd": 3000000000,
+  "leads": [],
+  "investors": [
+   "Ant Group",
+   "HongShan",
+   "Zhongguancun Science Park Fund",
+   "Bank of China Asset Management",
+   "Fosun Capital"
+  ],
+  "desc": "Maker of high-degree-of-freedom dexterous robot hands, including the 370 g O6, plus the LinkerSkillNet data platform. It claims over 80% global share in high-DoF hands and makes nearly 5,000 units across five factories in Beijing and Shenzhen.",
+  "website": "linkerbot.cn",
+  "founders": [
+   {
+    "name": "Alex Zhou",
+    "role": "CEO",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "CEO of the two-year-old unicorn per Reuters"
+   }
+  ],
+  "sources": [
+   [
+    "Reuters via VnExpress — China robot-hand-building unicorn Linkerbot targets $6B valuation (2026-05-04)",
+    "https://e.vnexpress.net/news/world/china-robot-hand-building-unicorn-linkerbot-targets-6b-valuation-5069601.html"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "PaXini (帕西尼感知科技)",
+  "industry": "components",
+  "region": "cn",
+  "hq": "Shenzhen, China",
+  "founded": 2021,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "Series B++ · Sep 2026 (several hundred million yuan · cumulative funding over 4B yuan)",
+  "round_date": "2026-09",
+  "valuation": "Over 10B yuan (Mar 2026)",
+  "valuation_usd": 1400000000,
+  "leads": [
+   "Guangxin Fund",
+   "Sichuan Science and Technology Innovation Investment Group",
+   "CITIC Capital"
+  ],
+  "investors": [
+   "JD.com",
+   "BYD",
+   "Samsung",
+   "Meta affiliate",
+   "Huangpu River Capital",
+   "Kaitai Capital",
+   "CIM International",
+   "CITIC Capital",
+   "SAIC",
+   "BAIC",
+   "TCL"
+  ],
+  "desc": "Builds tactile sensors, a 6D tactile chip and tactile dexterous hands for robots, and sells touch data from its own data factories. It cut tactile sensor cost to 199 yuan. It raised over 1 billion yuan in a Series B in March 2026 at a valuation above 10 billion yuan.",
+  "website": "paxini.com",
+  "founders": [
+   {
+    "name": "Xu Jincheng (许晋诚)",
+    "role": "Founder & CEO",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "Waseda University Kanno Lab"
+    ],
+    "education": [
+     "Waseda University"
+    ],
+    "note": "Spent about eight years at Waseda working on robot sensors and dexterous hands"
+   }
+  ],
+  "sources": [
+   [
+    "Caixin Global — Robot sensor startup PaXini raises $145 million, tops $1.4 billion valuation (2026-03-07)",
+    "https://www.caixinglobal.com/2026-03-07/robot-sensor-startup-paxini-raises-145-million-tops-14-billion-valuation-102420414.html"
+   ],
+   [
+    "Gelonghui — 帕西尼再获B++轮融资 累计超40亿 (2026-09)",
+    "https://m.gelonghui.com/p/6698802"
+   ],
+   [
+    "TMTPost — 独家对话帕西尼许晋诚 (2026-04-24)",
+    "https://www.tmtpost.com/7966743.html"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "JAKA Robotics (节卡机器人)",
+  "industry": "industrial_cobots",
+  "region": "cn",
+  "hq": "Shanghai, China",
+  "founded": 2014,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "Undisclosed equity round · Mar 2026 (Lingang Digital Tech Fund lead)",
+  "round_date": "2026-03",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Lingang Digital Technology Fund"
+  ],
+  "investors": [
+   "Temasek",
+   "SoftBank Vision Fund 2",
+   "Prosperity7 Ventures",
+   "TrueLight Capital",
+   "Lingang Digital Technology Fund",
+   "Guangyu Technology (Hon Hai related)",
+   "Xingyu Co."
+  ],
+  "desc": "Collaborative robot maker with JAKA S arms, the K1 and Lumi general-purpose robots and the JAKA EVO embodied-AI platform. It is used in auto, 3C, semiconductor and new-energy plants. It raised a $150M Series D in 2022.",
+  "website": "jaka.com",
+  "founders": [
+   {
+    "name": "Li Mingyang (李明洋)",
+    "role": "CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founder and CEO of JAKA"
+   }
+  ],
+  "sources": [
+   [
+    "10jqka — 节卡机器人获新一轮股权融资 临港数科基金领投 (2026-03-30)",
+    "https://news.10jqka.com.cn/20260330/c675637024.shtml"
+   ],
+   [
+    "The Robot Report — JAKA Robotics raises $150M for collaborative robots (2022-07-21)",
+    "https://www.therobotreport.com/jaka-robotics-raises-150m-for-collaborative-robots/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Elite Robots (艾利特机器人)",
+  "industry": "industrial_cobots",
+  "region": "cn",
+  "hq": "Suzhou, Jiangsu, China",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "600M yuan Series D+ · Mar 2026",
+  "round_date": "2026-03",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Lavender Hill Capital Partners",
+   "Dachen Caizhi",
+   "Yuanhe Holdings",
+   "Yuanfeng Capital",
+   "Zhengzhou Embodied Intelligence Industry Fund"
+  ],
+  "desc": "Collaborative robot maker based in Suzhou Industrial Park. Its robots are deployed with AI-infrastructure, consumer-electronics and EV customers. The D+ round brought in several AIDC supply-chain corporate funds.",
+  "website": "eliterobots.com",
+  "founders": [
+   {
+    "name": "Cao Yunan (曹宇男)",
+    "role": "CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "CEO of Elite Robots"
+   }
+  ],
+  "sources": [
+   [
+    "PEdaily — 艾利特机器人完成6亿元D+轮融资 (2026-03-25)",
+    "https://news.pedaily.cn/202603/562059.shtml"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Hai Robotics (海柔创新)",
+  "industry": "mobile_logistics",
+  "region": "cn",
+  "hq": "Shenzhen, China",
+  "founded": 2016,
+  "listed": false,
+  "ticker": null,
+  "stage": "pipeline",
+  "status": "c",
+  "round": "Second HK IPO filing · Sep 2026 (Goldman Sachs, CITIC sponsors)",
+  "round_date": "2026-09",
+  "valuation": "10.9B yuan post (Jan 2026 Pre-IPO+)",
+  "valuation_usd": 1500000000,
+  "leads": [],
+  "investors": [
+   "5Y Capital",
+   "Source Code Capital",
+   "Sequoia China",
+   "Capital Today",
+   "General Atlantic"
+  ],
+  "desc": "World's largest maker of autonomous case-handling (ACR) warehouse robots, with 32.8% global share in 2025. Revenue was 2.02 billion yuan in 2025 and 1.12 billion yuan in H1 2026, up 70%. Losses since 2023 total about 3.5 billion yuan.",
+  "website": "hairobotics.com",
+  "founders": [
+   {
+    "name": "Chen Yuqi (陈宇奇)",
+    "role": "Founder & CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [
+     "Electronic engineering, Hong Kong Polytechnic University"
+    ],
+    "note": "Studied workflows of 30+ Beijing warehouses before founding Hai in 2016"
+   },
+   {
+    "name": "Fang Bing (房冰)",
+    "role": "Co-founder",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founder"
+   },
+   {
+    "name": "Xu Shengdong (徐圣东)",
+    "role": "Co-founder",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founder"
+   }
+  ],
+  "sources": [
+   [
+    "iFeng — 一年营收超20亿元,海柔创新冲刺箱式仓储机器人第一股 (2026-11-06)",
+    "https://finance.ifeng.com/c/8xq3cqYuzKM"
+   ],
+   [
+    "Gelonghui — 海柔创新更新招股书:2026上半年收入飙增70.2% (2026-09-13)",
+    "https://m.gelonghui.com/news/5310808"
+   ],
+   [
+    "The Bamboo Works — Despite years of losses, Hai Robotics has some strong selling points (2026-02)",
+    "https://thebambooworks.com/despite-years-of-losses-hai-robotics-has-some-strong-selling-points/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Quicktron Robotics (快仓智能)",
+  "industry": "mobile_logistics",
+  "region": "cn",
+  "hq": "China",
+  "founded": 2014,
+  "listed": false,
+  "ticker": null,
+  "stage": "pipeline",
+  "status": "u",
+  "round": "Confidential HK IPO filing · Sep 2025 (at least $100M sought)",
+  "round_date": "2025-09",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Alibaba",
+   "Cainiao",
+   "Saudi Aramco-linked fund"
+  ],
+  "desc": "Maker of autonomous warehouse robots and robot forklifts. Clients include Huawei and Maersk, and it built a Wuxi warehouse for Cainiao. It raised more than $100M in a Series D in 2024.",
+  "website": "quicktron.com",
+  "founders": [],
+  "sources": [
+   [
+    "The Standard — Alibaba-backed Quicktron Robotics kick-starts HK listing (2025-09-02)",
+    "https://thestandard.com.hk/finance/article/310546/alibaba-backed-quicktron-robotics-kick-starts-hk-listing"
+   ],
+   [
+    "KrASIA — Quicktron files for Hong Kong IPO (2025-09-03)",
+    "https://kr-asia.com/pulses/157076"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "SEER Robotics (仙工智能)",
+  "industry": "mobile_logistics",
+  "region": "cn",
+  "hq": "Shanghai, China",
+  "founded": 2020,
+  "listed": true,
+  "ticker": "HKEX:6106",
+  "stage": "public",
+  "status": "p",
+  "round": "HK IPO · Jun 2026 (Hillhouse HHLRA, GF Fund cornerstones)",
+  "round_date": "2026-06",
+  "valuation": "Public",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "GLP Hidden Hill",
+   "Ecovacs",
+   "IDG Capital",
+   "SAIF Partners",
+   "Hongtai Capital",
+   "Hillhouse HHLRA"
+  ],
+  "desc": "Maker of robot controllers and software that act as the brain of mobile and logistics robots. It is the global number one in robot controllers by volume with 24.8% share. Revenue was 442 million yuan in 2025 and 264 million yuan in H1 2026, up 67.5%.",
+  "website": "seer-group.com",
+  "founders": [
+   {
+    "name": "Zhao Yue (赵越)",
+    "role": "Founder, Chairman & CEO",
+    "background": [
+     "repeat_founder",
+     "academia"
+    ],
+    "prior": [
+     "Xianzhi Robotics (仙知机器人)"
+    ],
+    "education": [
+     "MS Control Science, Zhejiang University"
+    ],
+    "note": "Led Zhejiang University teams to RoboCup world titles in 2013 and 2014"
+   },
+   {
+    "name": "Ye Yangsheng (叶杨笙)",
+    "role": "Co-founder, head of product R&D",
+    "background": [
+     "academia"
+    ],
+    "prior": [],
+    "education": [
+     "Zhejiang University"
+    ],
+    "note": "Co-founder"
+   }
+  ],
+  "sources": [
+   [
+    "EqualOcean — SEER Robotics' overseas revenue nearly triples (2026-08-18)",
+    "https://equalocean.com/news/2026081822120"
+   ],
+   [
+    "36Kr — 浙大系创业者冲港股IPO,仙工智能招股书五大看点 (2026-06-17)",
+    "https://www.36kr.com/p/3857011810112521"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Booster Robotics (加速进化)",
+  "industry": "humanoids",
+  "region": "cn",
+  "hq": "Beijing, China",
+  "founded": 2023,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "Nearly 1B yuan round · Apr 2026 (Beijing High-Tech Industry Fund, Jingguosheng Fund, Huakong Fund lead)",
+  "round_date": "2026-04",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Beijing High-Tech Industry Fund",
+   "Jingguosheng Fund",
+   "Huakong Fund"
+  ],
+  "investors": [
+   "IDG Capital",
+   "Shenzhen Capital Group",
+   "Source Code Capital",
+   "Innoangel Fund",
+   "Legend Star",
+   "Jinding Capital",
+   "Beijing Robot Industry Development Fund"
+  ],
+  "desc": "Maker of small and mid-size humanoids (T1 and K1) used for research, education and robot soccer. K1 has shipped over 1,000 units to about 400 customers in 20+ countries. Q1 2026 shipments rose 500% year on year.",
+  "website": "booster.tech",
+  "founders": [
+   {
+    "name": "Cheng Hao (程昊)",
+    "role": "Founder & CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "T1 robot won a humanoid robot soccer competition"
+   }
+  ],
+  "sources": [
+   [
+    "Huxiu — 加速进化官宣近10亿元融资 (2026-04-17)",
+    "https://www.huxiu.com/article/4851450.html"
+   ],
+   [
+    "Caixin Global — China's Booster Robotics lands new funding as it hits a winning streak (2025-07-25)",
+    "https://www.caixinglobal.com/2025-07-25/chinas-booster-robotics-lands-new-funding-as-it-hits-a-winning-streak-102344904.html"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Kepler Robotics (开普勒机器人)",
+  "industry": "humanoids",
+  "region": "cn",
+  "hq": "Shanghai, China",
+  "founded": 2023,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "Pre-A+ · Jun 2025 (Shanghai Jijuntou lead)",
+  "round_date": "2025-06",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Shanghai Jijuntou (Pudong Venture Capital and Zhangjiang Tech Investment)"
+  ],
+  "investors": [
+   "Pudong Venture Capital",
+   "Zhangjiang Technology Investment"
+  ],
+  "desc": "Zhangjiang-based maker of the K2 Hornet industrial humanoid with 52 degrees of freedom and a 30 kg dual-arm payload. It is in small-batch production and training in auto plants for inspection, handling and welding. It also sells a force-tactile VTLA data-collection system.",
+  "website": "gotokepler.com",
+  "founders": [
+   {
+    "name": "Yang Hua (杨华)",
+    "role": "Founder",
+    "background": [
+     "repeat_founder"
+    ],
+    "prior": [
+     "Pure Rice Technology (纯米科技)"
+    ],
+    "education": [],
+    "note": "Founder of Xiaomi-ecosystem kitchen appliance maker Chunmi"
+   },
+   {
+    "name": "Hu Debo (胡德波)",
+    "role": "Co-founder & CEO",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Huawei",
+     "ZTE"
+    ],
+    "education": [],
+    "note": "Former Huawei and ZTE engineer"
+   }
+  ],
+  "sources": [
+   [
+    "PEdaily — 开普勒机器人完成Pre-A+轮融资 (2025-06-30)",
+    "https://news.pedaily.cn/202506/551640.shtml"
+   ],
+   [
+    "EqualOcean — Inside Kepler: focusing on the industrial implementation of embodied AI (2026-05-13)",
+    "https://equalocean.com/news/2026051321887-inside-kepler-focusing-industrial-implementation-embodied-ai"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "MagicLab (魔法原子)",
+  "industry": "humanoids",
+  "region": "cn",
+  "hq": "Suzhou, Jiangsu, China",
+  "founded": 2023,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "500M yuan Series A · Mar 2026",
+  "round_date": "2026-03",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Dreame (追创创投)",
+   "Tuopu Group",
+   "Aishida",
+   "Jinyu Maowu",
+   "Huaying Capital",
+   "Xinlian Capital",
+   "Yipu Fund"
+  ],
+  "desc": "Dreame-incubated maker of general-purpose humanoid and quadruped robots for industrial, commercial and home use. Its robots performed at the 2026 CMG Spring Festival Gala. It set up a 10 billion yuan supply-chain fund with Wuxi Liangxi District and aims to list as early as 2026.",
+  "website": "magiclab.top",
+  "founders": [
+   {
+    "name": "Gu Shitao (顾诗韬)",
+    "role": "Co-founder",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Says listing news could come as early as 2026"
+   },
+   {
+    "name": "Chen Chunyu (陈春玉)",
+    "role": "Co-founder & CTO",
+    "background": [
+     "industry"
+    ],
+    "prior": [
+     "UBTech Robotics"
+    ],
+    "education": [],
+    "note": "Over 10 years of robotics R&D including at UBTech"
+   },
+   {
+    "name": "Wu Changzheng (吴长征)",
+    "role": "Co-founder (left Feb 2026)",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Xiaomi"
+    ],
+    "education": [],
+    "note": "Former head of robotics at Xiaomi"
+   }
+  ],
+  "sources": [
+   [
+    "Jiemian — 管理团队调整不到一周,魔法原子完成新一轮5亿元融资 (2026-03-10)",
+    "https://m.jiemian.com/article/14090359.html"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Pickle Robot",
+  "industry": "mobile_logistics",
+  "region": "us",
+  "hq": "Cambridge, MA",
+  "founded": 2018,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$50M Series B · Nov 2024",
+  "round_date": "2024-11",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Teradyne Robotics Ventures",
+   "Toyota Ventures",
+   "Ranpak",
+   "Third Kind Venture Capital",
+   "One Madison Group",
+   "Hyperplane",
+   "Catapult Ventures"
+  ],
+  "desc": "Builds AI-driven robots that unload trucks and shipping containers at distribution centres. Bloomberg reported in late 2025 that UPS will spend $120M on 400 Pickle robots, with deployment from late 2026. Pickle has raised about $100M in total.",
+  "website": "picklerobot.com",
+  "founders": [
+   {
+    "name": "AJ Meyer",
+    "role": "CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [
+     "Leaf Labs"
+    ],
+    "education": [
+     "Computer science and electrical engineering, MIT"
+    ],
+    "note": "Founded the consultancy Leaf Labs"
+   },
+   {
+    "name": "Ariana Eisenstein",
+    "role": "Co-founder",
+    "background": [
+     "startup"
+    ],
+    "prior": [
+     "Leaf Labs"
+    ],
+    "education": [
+     "SM, MIT"
+    ],
+    "note": "Worked at Leaf Labs before Pickle"
+   },
+   {
+    "name": "Dan Paluska",
+    "role": "Co-founder",
+    "background": [
+     "startup"
+    ],
+    "prior": [
+     "Leaf Labs"
+    ],
+    "education": [
+     "SM, MIT"
+    ],
+    "note": "Consulted for Leaf Labs"
+   }
+  ],
+  "sources": [
+   [
+    "The Robot Report — Pickle Robot gets orders for over 30 unloading systems plus $50M in funding (2024-11-21)",
+    "https://www.therobotreport.com/pickle-robot-gets-orders-over-30-unloading-systems-plus-50m-funding/"
+   ],
+   [
+    "TechCrunch — Pickle Robot adds Tesla veteran as first CFO (2025-12-18)",
+    "https://techcrunch.com/2025/12/18/pickle-robot-adds-tesla-veteran-as-first-cfo/"
+   ],
+   [
+    "MIT News — Robots that spare warehouse workers the heavy lifting (2025-12-05)",
+    "https://news.mit.edu/2025/robots-spare-warehouse-workers-heavy-lifting-1205"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Coco Robotics",
+  "industry": "mobile_logistics",
+  "region": "us",
+  "hq": "Los Angeles, CA",
+  "founded": 2020,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$80M Series B · Jun 2025",
+  "round_date": "2025-06",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Sam Altman",
+   "Max Altman",
+   "Pelion Venture Partners",
+   "Offline Ventures",
+   "SNR.vc",
+   "Outlander VC",
+   "Deepwater Asset Management",
+   "Saltwater (Ryan Graves)"
+  ],
+  "desc": "Operates sidewalk delivery robots for restaurants and delivery platforms such as DoorDash and Uber Eats. Its robots had made more than 500,000 deliveries by mid 2025, and it has a research collaboration with OpenAI.",
+  "website": "cocodelivery.com",
+  "founders": [
+   {
+    "name": "Zach Rash",
+    "role": "CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founded Coco in 2020"
+   },
+   {
+    "name": "Brad Squicciarini",
+    "role": "Co-founder",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founded Coco in 2020"
+   }
+  ],
+  "sources": [
+   [
+    "TechCrunch — Sam Altman-backed Coco Robotics raises $80M (2025-06-11)",
+    "https://techcrunch.com/2025/06/11/sam-altman-backed-coco-robotics-raises-80m/"
+   ],
+   [
+    "Sacra — Coco Robotics company profile (accessed 2026-12-07)",
+    "https://sacra.com/c/coco-robotics"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Chef Robotics",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "San Francisco, CA",
+  "founded": 2019,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$43.1M Series A ($20.6M equity plus $22.5M equipment debt) · Mar 2025 (Avataar Ventures lead)",
+  "round_date": "2025-03",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Avataar Ventures"
+  ],
+  "investors": [
+   "Avataar Ventures",
+   "Construct Capital",
+   "Bloomberg Beta",
+   "Promus Ventures",
+   "MFV Partners",
+   "Interwoven",
+   "HCVC",
+   "MaC Venture Capital",
+   "BOLD Capital Partners",
+   "Siddhi Capital"
+  ],
+  "desc": "Builds AI-enabled robot arms that assemble meals on food production lines. Its robots had produced more than 44 million servings by early 2025 for customers such as Amy's Kitchen and Sunbasket. Total capital raised is $65.6M.",
+  "website": "chefrobotics.ai",
+  "founders": [
+   {
+    "name": "Rajat Bhageria",
+    "role": "CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Founder and CEO since 2019"
+   }
+  ],
+  "sources": [
+   [
+    "The Robot Report — Chef Robotics brings in $43M to deploy more food assembly robots (2025-03-31)",
+    "https://www.therobotreport.com/chef-robotics-brings-in-43m-to-deploy-more-food-assembly-robots/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Diligent Robotics",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "United States",
+  "founded": 2017,
+  "listed": false,
+  "ticker": null,
+  "stage": "acq",
+  "status": "x",
+  "round": "Acquired by Serve Robotics · Jan 2026 (Diligent common stock valued at $29M)",
+  "round_date": "2026-01",
+  "valuation": "$29M (common stock value in deal)",
+  "valuation_usd": 29000000,
+  "leads": [
+   "Serve Robotics"
+  ],
+  "investors": [
+   "Serve Robotics"
+  ],
+  "desc": "Makes Moxi, a hospital robot that delivers lab samples and supplies for clinical staff. It raised more than $75M in venture capital before Serve Robotics agreed to buy it in January 2026.",
+  "website": "diligentrobots.com",
+  "founders": [
+   {
+    "name": "Andrea Thomaz",
+    "role": "CEO",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founded Diligent in 2017"
+   },
+   {
+    "name": "Vivian Chu",
+    "role": "Co-founder",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founded Diligent in 2017"
+   }
+  ],
+  "sources": [
+   [
+    "TechCrunch — Why Serve Robotics is acquiring a hospital assistant robot company (2026-01-20)",
+    "https://techcrunch.com/2026/01/20/why-serve-robotics-is-acquiring-a-hospital-assistant-robot-company"
+   ],
+   [
+    "24/7 Wall St. — Serve Robotics Q3 2026 earnings (2026-11-05)",
+    "https://247wallst.com/cards/serve-robotics-q3-2026-earnings-serv-01m6ps7fbax28mwmzw6m4hq3tv"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Simbe",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "South San Francisco, CA",
+  "founded": 2015,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$50M Series C · Oct 2024 (Goldman Sachs Alternatives Growth Equity lead)",
+  "round_date": "2024-10",
+  "valuation": "Undisclosed (CEO said 3x the Jul 2023 round)",
+  "valuation_usd": null,
+  "leads": [
+   "Goldman Sachs Alternatives"
+  ],
+  "investors": [
+   "Goldman Sachs Alternatives",
+   "Eclipse",
+   "Valo Ventures"
+  ],
+  "desc": "Makes Tally, an autonomous shelf-scanning robot, and computer vision software that track inventory and pricing in grocery and wholesale stores. It works with 29 retail brands including BJ's Wholesale Club, Albertsons and Schnucks, which runs Tally in every store. Total raised exceeds $100M.",
+  "website": "simbe.ai",
+  "founders": [
+   {
+    "name": "Brad Bogolea",
+    "role": "CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founder and CEO"
+   }
+  ],
+  "sources": [
+   [
+    "The Robot Report — Simbe raises $50M Series C, expands retail and wholesale inventory robotics (2024-10-24)",
+    "https://www.therobotreport.com/simbe-raises-50m-series-c-expands-retail-wholesale-inventory-robotics/"
+   ],
+   [
+    "Fortune — Goldman Sachs-backed Simbe raises $50M Series C (2024-10-24)",
+    "https://fortune.com/2024/10/24/goldman-sachs-simbe-series-c-robot-business/"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Foundation",
+  "industry": "humanoids",
+  "region": "us",
+  "hq": "San Francisco, CA",
+  "founded": 2024,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "t",
+  "round": "Raising at a reported $3B valuation since Jan 2026 (not confirmed closed) · $11M pre-seed Aug 2024 (Tribe Capital lead)",
+  "round_date": "2024-08",
+  "valuation": "Seeking $3B (reported, not closed)",
+  "valuation_usd": null,
+  "leads": [
+   "Tribe Capital"
+  ],
+  "investors": [
+   "Tribe Capital"
+  ],
+  "desc": "Develops the Phantom humanoid robot for industrial and defence uses, leased at $100,000 per MK-1 unit. Its subsidiary Boardwalk Robotics holds about $3.2M in federal contracts. CNBC reported in November 2026 that the company missed its 30 October payroll.",
+  "website": "foundation.bot",
+  "founders": [
+   {
+    "name": "Sankaet Pathak",
+    "role": "CEO",
+    "background": [
+     "repeat_founder",
+     "startup"
+    ],
+    "prior": [
+     "Synapse"
+    ],
+    "education": [],
+    "note": "Founder of fintech Synapse, which went bankrupt"
+   },
+   {
+    "name": "Arjun Sethi",
+    "role": "Co-founder",
+    "background": [
+     "finance"
+    ],
+    "prior": [
+     "Tribe Capital",
+     "Kraken"
+    ],
+    "education": [],
+    "note": "Tribe Capital CEO and co-CEO of Kraken"
+   },
+   {
+    "name": "Mike LeBlanc",
+    "role": "Co-founder",
+    "background": [
+     "military",
+     "repeat_founder"
+    ],
+    "prior": [
+     "Cobalt Robotics",
+     "US Marine Corps"
+    ],
+    "education": [],
+    "note": "Former Marine who co-founded Cobalt Robotics"
+   }
+  ],
+  "sources": [
+   [
+    "The San Francisco Standard — Humanoid war robots SoMa startup (2026-11-14)",
+    "https://sfstandard.com/2026/11/14/humanoid-war-robots-soma-startup/"
+   ],
+   [
+    "Humanoids Daily — Foundation missed payroll while CEO held $4.6M company loan (2026-11-15)",
+    "https://www.humanoidsdaily.com/news/foundation-missed-payroll-pathak-4-6-million-loan"
+   ],
+   [
+    "Sacra — Foundation company profile (accessed 2026-12-07)",
+    "https://sacra.com/c/foundation"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Persona AI",
+  "industry": "humanoids",
+  "region": "us",
+  "hq": "Houston, TX",
+  "founded": 2024,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$65.4M sold toward a $142M offering (SEC Form D) · Aug 2026",
+  "round_date": "2026-08",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Unity Growth",
+   "Tides Ventures",
+   "Mirae Asset Group",
+   "Invicta Growth",
+   "Embedded Ventures",
+   "Tola Capital",
+   "K2 Global",
+   "Fathom Fund"
+  ],
+  "desc": "Builds humanoid robots for shipbuilding and heavy manufacturing, offered as robots-as-a-service. It has an agreement with HD Hyundai to deploy humanoids in its shipyards. A September 2026 Form D reported $65.4M sold from 46 investors toward a $142M offering.",
+  "website": "personainc.ai",
+  "founders": [
+   {
+    "name": "Nic Radford",
+    "role": "CEO",
+    "background": [
+     "repeat_founder",
+     "government"
+    ],
+    "prior": [
+     "Nauticus Robotics",
+     "NASA"
+    ],
+    "education": [],
+    "note": "Founder of Nauticus Robotics and 15 years at NASA"
+   },
+   {
+    "name": "Jerry Pratt",
+    "role": "CTO",
+    "background": [
+     "startup",
+     "academia"
+    ],
+    "prior": [
+     "Figure AI"
+    ],
+    "education": [],
+    "note": "Former CTO of Figure AI"
+   },
+   {
+    "name": "Jide Akinyode",
+    "role": "COO",
+    "background": [
+     "startup"
+    ],
+    "prior": [
+     "Nauticus Robotics"
+    ],
+    "education": [],
+    "note": "Former VP of engineering at Nauticus Robotics"
+   }
+  ],
+  "sources": [
+   [
+    "The Robot Report — Persona AI raises $27M to develop purpose-built humanoid robots for shipyards (2025-05-17)",
+    "https://www.therobotreport.com/persona-ai-raises-27m-develops-purpose-built-humanoid-robots-shipyards/"
+   ],
+   [
+    "VCBeast — Persona AI Form D (2026-09-14 filing)",
+    "https://vcbeast.com/deals/persona-ai-form-d-2026-08-28"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Reflex Robotics",
+  "industry": "humanoids",
+  "region": "us",
+  "hq": "United States",
+  "founded": 2022,
+  "listed": false,
+  "ticker": null,
+  "stage": "seed",
+  "status": "c",
+  "round": "$7M seed (Khosla Ventures lead)",
+  "round_date": null,
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Khosla Ventures"
+  ],
+  "investors": [
+   "Khosla Ventures"
+  ],
+  "desc": "Builds a wheeled humanoid with two arms on a mobile base for warehouse material handling, with a 50 lb payload. It ran early trials with GXO Logistics.",
+  "website": "reflexrobotics.com",
+  "founders": [],
+  "sources": [
+   [
+    "The Robot Report — RBR50 2025: Wheeled mobile manipulator uses teleoperation to multi-task (2025)",
+    "https://www.therobotreport.com/rbr50-company-2025/wheeled-mobile-manipulator-uses-teleoperation-to-multi-task/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "GrayMatter Robotics",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "Gardena, CA",
+  "founded": 2020,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$45M Series B · Jun 2024 (Wellington Management lead)",
+  "round_date": "2024-06",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Wellington Management"
+  ],
+  "investors": [
+   "Wellington Management",
+   "Calibrate Ventures",
+   "B Capital"
+  ],
+  "desc": "Builds AI-powered robot cells that sand, polish and spray parts in factories. Customers include Riddell and Patrick Industries. Total raised is $70.4M.",
+  "website": "graymatter-robotics.com",
+  "founders": [
+   {
+    "name": "Ariyan Kabir",
+    "role": "CEO",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founder and CEO"
+   }
+  ],
+  "sources": [
+   [
+    "Los Angeles Business Journal — GrayMatter Robotics raises $45M (2024-06-24)",
+    "https://labusinessjournal.com/featured/graymatter-robotics-raises-45m/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Built Robotics",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "San Francisco, CA",
+  "founded": 2016,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$64M Series C · Apr 2022 (Tiger Global lead)",
+  "round_date": "2022-04",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Tiger Global"
+  ],
+  "investors": [
+   "Tiger Global",
+   "NEA",
+   "Founders Fund",
+   "Fifth Wall",
+   "Building Ventures",
+   "Next47"
+  ],
+  "desc": "Makes autonomy kits for heavy construction equipment and the RPD 35, an autonomous pile driver for utility-scale solar farms. It has raised about $112M.",
+  "website": "builtrobotics.com",
+  "founders": [
+   {
+    "name": "Noah Ready-Campbell",
+    "role": "CEO",
+    "background": [
+     "bigtech",
+     "repeat_founder"
+    ],
+    "prior": [
+     "Google",
+     "Twice"
+    ],
+    "education": [],
+    "note": "Former Google product manager"
+   },
+   {
+    "name": "Andrew Liang",
+    "role": "Co-founder",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founded Built Robotics in 2016"
+   }
+  ],
+  "sources": [
+   [
+    "The Robot Report — Built Robotics digs up $64M for construction vehicle autonomy kits (2022-04-07)",
+    "https://www.therobotreport.com/built-robotics-digs-up-64m-for-construction-vehicle-autonomy-kits/"
+   ],
+   [
+    "Wikiwand — Built Robotics (accessed 2026-12-07)",
+    "https://www.wikiwand.com/en/articles/Built_Robotics"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "PROCEPT BioRobotics",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "San Jose, CA",
+  "founded": null,
+  "listed": true,
+  "ticker": "NASDAQ:PRCT",
+  "stage": "public",
+  "status": "p",
+  "round": "Q3 2026 revenue $98.3M (+18% YoY) · Nov 2026",
+  "round_date": "2026-11",
+  "valuation": "Public",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Makes the AQUABEAM and HYDROS robotic systems for Aquablation therapy in urology. Its US installed base reached 858 systems in Q3 2026 and it guides 2026 revenue of $390M to $410M.",
+  "website": "procept-biorobotics.com",
+  "founders": [
+   {
+    "name": "Larry Wood",
+    "role": "CEO",
+    "background": [
+     "industry"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Current CEO"
+   }
+  ],
+  "sources": [
+   [
+    "SEC 8-K — PROCEPT BioRobotics reports third quarter 2026 financial results (2026-11-04)",
+    "https://www.sec.gov/Archives/edgar/data/0001588978/000158897826000036/prct_q32026earningsrelease.htm"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Serve Robotics",
+  "industry": "mobile_logistics",
+  "region": "us",
+  "hq": "United States",
+  "founded": null,
+  "listed": true,
+  "ticker": "NASDAQ:SERV",
+  "stage": "public",
+  "status": "p",
+  "round": "Q3 2026 revenue $2.8M (+313% YoY) · Nov 2026 · acquired Diligent Robotics Jan 2026",
+  "round_date": "2026-11",
+  "valuation": "Public",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Operates autonomous sidewalk delivery robots for food delivery and, through Diligent, hospital robots. Its fleet grew to more than 2,000 robots in 2025 and it had 917 daily active robots in Q3 2026. It raised 2026 revenue guidance to $12M.",
+  "website": "serverobotics.com",
+  "founders": [
+   {
+    "name": "Ali Kashani",
+    "role": "CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founder and CEO"
+   }
+  ],
+  "sources": [
+   [
+    "24/7 Wall St. — Serve Robotics Q3 2026: Revenue triples, guidance raised to $12 million (2026-11-05)",
+    "https://247wallst.com/cards/serve-robotics-q3-2026-earnings-serv-01m6ps7fbax28mwmzw6m4hq3tv"
+   ],
+   [
+    "TechCrunch — Why Serve Robotics is acquiring a hospital assistant robot company (2026-01-20)",
+    "https://techcrunch.com/2026/01/20/why-serve-robotics-is-acquiring-a-hospital-assistant-robot-company"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Collaborative Robotics",
+  "industry": "mobile_logistics",
+  "region": "us",
+  "hq": "Santa Clara, CA",
+  "founded": 2022,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$100M Series B · Apr 2024 (General Catalyst lead)",
+  "round_date": "2024-04",
+  "valuation": "Over $500M (Apr 2024, Reuters)",
+  "valuation_usd": 500000000,
+  "leads": [
+   "General Catalyst"
+  ],
+  "investors": [
+   "General Catalyst",
+   "Sequoia Capital",
+   "Khosla Ventures",
+   "Mayo Clinic",
+   "Lux Capital",
+   "Bison Ventures",
+   "Industry Ventures",
+   "Neo",
+   "1984 Ventures",
+   "MVP Ventures",
+   "Calibrate Ventures"
+  ],
+  "desc": "Builds mobile collaborative robots that move carts and materials in hospitals and logistics sites. It has raised more than $140M since 2022.",
+  "website": "co.bot",
+  "founders": [
+   {
+    "name": "Brad Porter",
+    "role": "CEO",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Amazon Robotics"
+    ],
+    "education": [],
+    "note": "Former VP of robotics at Amazon"
+   }
+  ],
+  "sources": [
+   [
+    "Crunchbase News — Collaborative Robotics raises $100M led by General Catalyst (2024-04)",
+    "https://news.crunchbase.com/robotics/startup-collaborative-raise-general-catalyst/"
+   ],
+   [
+    "Robotics 24/7 — Cobot raises $100 million Series B capital (2024-04-23)",
+    "https://www.robotics247.com/article/cobot_raises_100_million_series_b_capital"
+   ],
+   [
+    "Reuters via AOL — Collaborative Robotics raises $100 million amid robots funding boom (2024-04)",
+    "https://www.aol.com/news/collaborative-robotics-raises-100-million-142109633.html"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
+  "name": "Bright Machines",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "San Francisco, CA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$106M Series C plus $20M J.P. Morgan debt · Jun 2024",
+  "round_date": "2024-06",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Nvidia",
+   "Microsoft",
+   "Eclipse Ventures",
+   "Jabil",
+   "BlackRock",
+   "J.P. Morgan"
+  ],
+  "desc": "Builds automated assembly equipment and software for electronics manufacturing, with AI server hardware as a main use case.",
+  "website": "brightmachines.com",
+  "founders": [
+   {
+    "name": "Lior Susan",
+    "role": "CEO",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Current CEO"
+   }
+  ],
+  "sources": [
+   [
+    "Reuters via Yahoo Finance — AI-focused manufacturing startup raises $106 million, from Nvidia and others (2024-06-25)",
+    "https://ca.finance.yahoo.com/news/ai-focused-manufacturing-startup-raises-130425700.html"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Machina Labs",
+  "industry": "vertical_robots",
+  "region": "us",
+  "hq": "Los Angeles, CA",
+  "founded": 2019,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$124M Series C · Feb 2026",
+  "round_date": "2026-02",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Woven Capital",
+   "Lockheed Martin Ventures",
+   "Balerion Space Ventures",
+   "Strategic Development Fund"
+  ],
+  "desc": "Uses AI-driven robot cells (RoboCraftsman) to form sheet metal and build structures for defence, aerospace and automotive customers. It plans a 200,000 sq ft US factory with up to 50 cells and has contracts with the US Air Force.",
+  "website": "machinalabs.ai",
+  "founders": [
+   {
+    "name": "Edward Mehr",
+    "role": "CEO",
+    "background": [
+     "startup"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founder and CEO"
+   }
+  ],
+  "sources": [
+   [
+    "The Robot Report — Machina Labs raises $124M to launch large-scale intelligent US factory (2026-02-05)",
+    "https://www.therobotreport.com/machina-labs-raises-124m-to-launch-large-scale-intelligent-u-s-factory/"
+   ],
+   [
+    "Business Wire — Machina Labs raises $124 million to scale manufacturing infrastructure (2026-02-04)",
+    "https://www.businesswire.com/news/home/20260204756837/en"
+   ]
+  ],
+  "verify": "V"
+ },
+ {
   "name": "China Northern Rare Earth (北方稀土)",
   "industry": "rare_earth_magnets",
   "region": "cn",
@@ -6770,23 +9614,26 @@
   "ticker": null,
   "stage": "big",
   "status": "b",
-  "round": "Big-tech program (wholly owned by Huawei)",
-  "round_date": null,
+  "round": "Ascend 950PR launched Q1 2026 · 950DT due Q4 2026 (roadmap update at Huawei Connect, Sep 2026)",
+  "round_date": "2026-09",
   "valuation": "—",
   "valuation_usd": null,
   "leads": [],
   "investors": [],
-  "desc": "Huawei's chip arm designs the Ascend AI accelerators (910B, 910C) made on SMIC 7nm-class processes and the CloudMatrix 384 rack system. Huawei was expected to sell more than 800,000 Ascend 910B and 910C chips in 2025.",
+  "desc": "Huawei's chip arm designs the Ascend AI accelerators and the Atlas SuperPoD rack systems. At Huawei Connect in September 2026 it pulled the Ascend 960DT forward to Q1 2027 and said its production capacity cannot meet domestic demand.",
   "website": "hisilicon.com",
   "founders": [],
   "sources": [
+   [
+    "Tom's Hardware — Huawei details AI accelerator roadmap, pulls in next-generation Ascend NPUs by quarters (2026-09-18)",
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/huawei-details-ai-accelerator-roadmap-pulls-in-next-generation-ascend-npus-by-quarters-fp4-performance-of-the-ascend-960pr-doubles-expectations"
+   ],
    [
     "Wikipedia — HiSilicon (accessed 2026-12-07)",
     "https://en.wikipedia.org/wiki/HiSilicon"
    ]
   ],
-  "verify": "B",
-  "wiki_only": true
+  "verify": "S"
  },
  {
   "name": "NAURA Technology Group (北方华创)",
@@ -6798,34 +9645,41 @@
   "ticker": "SZSE:002371",
   "stage": "public",
   "status": "p",
-  "round": "Became largest shareholder of Kingsemi (9.49% for ¥1.69B) · Mar 2025",
-  "round_date": "2025-03",
+  "round": "Q1–Q3 2026 results: revenue ¥31.47B (+15.3%), net profit ¥5.39B (+5.1%) · Oct 2026",
+  "round_date": "2026-10",
   "valuation": "Public",
   "valuation_usd": null,
   "leads": [],
   "investors": [],
-  "desc": "China's largest maker of wafer fab equipment, covering plasma etch, PVD, CVD, diffusion, cleaning and annealing tools. Revenue was ¥22.08B in 2023.",
+  "desc": "China's largest maker of wafer fab equipment, covering plasma etch, PVD, CVD, diffusion, cleaning and annealing tools. Revenue for the first nine months of 2026 was ¥31.47B, with Q3 revenue of ¥11.31B.",
   "website": "naura.com",
   "founders": [
    {
-    "name": "Tao Haihong",
-    "role": "CEO",
+    "name": "Dong Boyu (董博宇)",
+    "role": "President",
     "background": [
      "industry"
     ],
     "prior": [],
     "education": [],
-    "note": ""
+    "note": "Spoke as NAURA president at the CEPEA forum in September 2026"
    }
   ],
   "sources": [
+   [
+    "CLS — 北方华创:第三季度净利润同比增长5% 环比增长16% (2026-10-29)",
+    "https://m.cls.cn/detail/2519399"
+   ],
+   [
+    "Eastmoney / STAR Market Daily — 北方华创总裁董博宇:AI已引入公司研发体系 (2026-09-01)",
+    "https://finance.eastmoney.com/a/202609013861328910.html"
+   ],
    [
     "Wikipedia — NAURA Technology (accessed 2026-12-07)",
     "https://en.wikipedia.org/wiki/Naura_Technology"
    ]
   ],
-  "verify": "B",
-  "wiki_only": true
+  "verify": "S"
  },
  {
   "name": "AMEC (中微公司)",
@@ -6837,13 +9691,13 @@
   "ticker": "SSE:688012",
   "stage": "public",
   "status": "p",
-  "round": "Listed on STAR Market · Jul 2019",
-  "round_date": "2019-07",
+  "round": "Q1–Q3 2026 results: revenue ¥10.33B (+28.1%), net profit ¥4.13B (+241%) · Oct 2026",
+  "round_date": "2026-10",
   "valuation": "Public",
   "valuation_usd": null,
   "leads": [],
   "investors": [],
-  "desc": "Makes plasma etch and deposition tools for logic and memory fabs. Its Primo Nanova etchers cover nodes down to 5nm and it is one of five etch suppliers for TSMC 7nm lines. Revenue was ¥6.26B in 2023.",
+  "desc": "Makes plasma etch and deposition tools for logic and memory fabs. Revenue for the first nine months of 2026 passed ¥10B for the first time, at ¥10.33B.",
   "website": "amec-inc.com",
   "founders": [
    {
@@ -6862,12 +9716,19 @@
   ],
   "sources": [
    [
+    "Science and Technology Daily — 中微公司前三季度营收首破百亿 (2026-10-30)",
+    "https://www.stdaily.com/web/gdxw/2026-10/30/content_605679.html"
+   ],
+   [
+    "10jqka — 中微公司前三季度营收达103.26亿元 归母净利润同比增长241.31% (2026-10-31)",
+    "https://stock.10jqka.com.cn/20261031/c681320675.shtml"
+   ],
+   [
     "Wikipedia — Advanced Micro-Fabrication Equipment (accessed 2026-12-07)",
     "https://en.wikipedia.org/wiki/Advanced_Micro-Fabrication_Equipment"
    ]
   ],
-  "verify": "B",
-  "wiki_only": true
+  "verify": "V"
  },
  {
   "name": "SiCarrier (新凯来)",
@@ -6879,15 +9740,15 @@
   "ticker": null,
   "stage": "undisc",
   "status": "u",
-  "round": "Undisclosed (backed by Shenzhen Major Industry Investment Group)",
-  "round_date": null,
+  "round": "Added PMI photomask and mEBI multi-e-beam inspection tools to its catalogue at the Bay Area semiconductor expo · Oct 2026 (funding undisclosed)",
+  "round_date": "2026-10",
   "valuation": "—",
   "valuation_usd": null,
   "leads": [],
   "investors": [
    "Shenzhen Major Industry Investment Group"
   ],
-  "desc": "Shenzhen government-backed chip tool maker that works closely with Huawei. It unveiled dozens of etch, deposition, metrology and inspection tools at Semicon China in March 2025 and was added to the US Entity List in December 2024.",
+  "desc": "Shenzhen government-backed chip tool maker that works closely with Huawei. At the October 2026 Bay Area semiconductor expo in Shenzhen it showed etch, diffusion, thin-film, optical inspection and metrology tools, about 16 product lines named after mountains. It was added to the US Entity List in December 2024.",
   "website": "sicarrier.com",
   "founders": [
    {
@@ -6903,12 +9764,19 @@
   ],
   "sources": [
    [
+    "Jiemian — 2026湾芯展参展企业数量同比增长66%至上千家,新凯来公开两款新设备 (2026-10-14)",
+    "https://m.jiemian.com/article/15189207.html"
+   ],
+   [
+    "10jqka — 新凯来全年唯一参展,带来两款新设备 (2026-10-14)",
+    "https://news.10jqka.com.cn/20261014/c680673401.shtml"
+   ],
+   [
     "Wikipedia — SiCarrier (accessed 2026-12-07)",
     "https://en.wikipedia.org/wiki/SiCarrier"
    ]
   ],
-  "verify": "B",
-  "wiki_only": true
+  "verify": "V"
  },
  {
   "name": "SMEE (上海微电子)",
@@ -6920,8 +9788,8 @@
   "ticker": null,
   "stage": "undisc",
   "status": "u",
-  "round": "Undisclosed (state-backed, SASAC about 32%)",
-  "round_date": null,
+  "round": "Showed SSC800 KrF and SSB800 i-line scanner models at the China International Import Expo · Nov 2026 (state-backed, funding undisclosed)",
+  "round_date": "2026-11",
   "valuation": "—",
   "valuation_usd": null,
   "leads": [],
@@ -6929,7 +9797,7 @@
    "SASAC",
    "China Everbright Limited"
   ],
-  "desc": "China's main lithography tool maker, selling 90nm-class ArF scanners plus i-line and KrF tools and developing a 28nm-class system. It was added to the US Entity List in December 2022.",
+  "desc": "China's main lithography tool maker. At the November 2026 Import Expo it showed its SSC800 KrF scanner for 110nm and above and SSB800 i-line scanner for 280nm and above, which it says are in volume production with over 90% domestic key parts. It was added to the US Entity List in December 2022.",
   "website": "smee.com.cn",
   "founders": [
    {
@@ -6945,12 +9813,15 @@
   ],
   "sources": [
    [
+    "unwire.hk — SMEE SSC800 and SSB800 lithography at CIIE (2026-11-11)",
+    "https://unwire.hk/2026/11/11/smee-ssc800-ssb800-ciie-lithography/fun-tech/"
+   ],
+   [
     "Wikipedia — Shanghai Micro Electronics Equipment (accessed 2026-12-07)",
     "https://en.wikipedia.org/wiki/Shanghai_Micro_Electronics_Equipment"
    ]
   ],
-  "verify": "B",
-  "wiki_only": true
+  "verify": "S"
  },
  {
   "name": "SMIC (中芯国际)",
@@ -6962,13 +9833,13 @@
   "ticker": "SSE:688981 · HKEX:981",
   "stage": "public",
   "status": "p",
-  "round": "Listed (A and H shares)",
-  "round_date": null,
+  "round": "Q3 2026 results: revenue $3.19B (+33.9%), net profit $428.4M, gross margin 29.9% · Nov 2026",
+  "round_date": "2026-11",
   "valuation": "Public",
   "valuation_usd": null,
   "leads": [],
   "investors": [],
-  "desc": "China's largest contract chipmaker. It runs 7nm-class processes used for Huawei Kirin and Ascend chips. Revenue was $8.0B in 2024.",
+  "desc": "China's largest contract chipmaker. Q3 2026 revenue was a record $3.19B with fabs about 97% utilised, and co-CEO Zhao Haijun expects 2026 revenue above $12B.",
   "website": "smics.com",
   "founders": [
    {
@@ -6994,16 +9865,19 @@
   ],
   "sources": [
    [
-    "Wikipedia — Semiconductor Manufacturing International Corporation (accessed 2026-12-07)",
-    "https://en.wikipedia.org/wiki/Semiconductor_Manufacturing_International_Corporation"
+    "TechNode Global — SMIC Q3 profit rises on AI demand (2026-11-13)",
+    "https://technode.global/2026/11/13/smic-q3-profit-ai-demand-revenue/"
    ],
    [
-    "Wikipedia — HiSilicon (accessed 2026-12-07)",
-    "https://en.wikipedia.org/wiki/HiSilicon"
+    "investingLive — SMIC co-CEO sees 2026 revenue topping $12 billion (2026-11-13)",
+    "https://investinglive.com/stocks/smic-co-ceo-sees-2026-revenue-topping-12-billion-as-ai-demand-stretches-chip-upcycle/"
+   ],
+   [
+    "Wikipedia — Semiconductor Manufacturing International Corporation (accessed 2026-12-07)",
+    "https://en.wikipedia.org/wiki/Semiconductor_Manufacturing_International_Corporation"
    ]
   ],
-  "verify": "B",
-  "wiki_only": true
+  "verify": "V"
  },
  {
   "name": "Hua Hong Semiconductor (华虹半导体)",
@@ -7012,26 +9886,44 @@
   "hq": "Shanghai, China",
   "founded": 1996,
   "listed": true,
-  "ticker": "HKEX:1347",
+  "ticker": "HKEX:1347 · SSE:688347",
   "stage": "public",
   "status": "p",
-  "round": "Listed",
-  "round_date": null,
+  "round": "Q3 2026 results: revenue $987.1M (+19.9%), net profit $123.4M (+147%) · Nov 2026",
+  "round_date": "2026-11",
   "valuation": "Public",
   "valuation_usd": null,
   "leads": [],
   "investors": [],
-  "desc": "Pure-play foundry focused on specialty processes, with 28/22nm as its most advanced node through subsidiary Shanghai Huali. HuahongGrace revenue was $1.63B in 2021.",
+  "desc": "Pure-play foundry focused on specialty processes. Q3 2026 revenue was $987.1M including Shanghai Huali Microelectronics, whose acquisition completed in the quarter.",
   "website": "huahong.com.cn",
-  "founders": [],
+  "founders": [
+   {
+    "name": "Bai Peng (白鹏)",
+    "role": "President and Executive Chairman",
+    "background": [
+     "industry"
+    ],
+    "prior": [],
+    "education": [],
+    "note": ""
+   }
+  ],
   "sources": [
+   [
+    "TechNode Global — Hua Hong Grace Q3 profit rises 147 percent (2026-11-09)",
+    "https://technode.global/2026/11/09/hua-hong-grace-q3-profit-rises-147-percent/"
+   ],
+   [
+    "Longbridge — Hua Hong Semiconductor (01347.HK, 688347.SH) Q3 2026 earnings call (2026-11-05)",
+    "https://longbridge.com/en/lives/353974"
+   ],
    [
     "Wikipedia — Hua Hong Semiconductor (accessed 2026-12-07)",
     "https://en.wikipedia.org/wiki/Hua_Hong_Semiconductor"
    ]
   ],
-  "verify": "B",
-  "wiki_only": true
+  "verify": "S"
  },
  {
   "name": "JCET Group (长电科技)",
@@ -7043,20 +9935,20 @@
   "ticker": "SSE:600584",
   "stage": "public",
   "status": "p",
-  "round": "China Resources Microelectronics took 22.5% control stake · Mar 2024",
-  "round_date": "2024-03",
+  "round": "Q1–Q3 2026 results: revenue ¥30.95B (+8.0%), net profit ¥1.62B (+69.6%) · Oct 2026",
+  "round_date": "2026-10",
   "valuation": "Public",
   "valuation_usd": null,
   "leads": [],
   "investors": [
    "China Resources Microelectronics"
   ],
-  "desc": "China's largest and the world's third-largest outsourced chip packaging and test (OSAT) company. It bought Singapore's STATS ChipPAC for $1.8B in 2015. Revenue was ¥29.66B in 2023.",
+  "desc": "China's largest outsourced chip packaging and test (OSAT) company. Revenue for the first nine months of 2026 was ¥30.95B, and computing electronics became its largest business in H1 2026.",
   "website": "jcetglobal.com",
   "founders": [
    {
-    "name": "Li Zheng",
-    "role": "CEO",
+    "name": "Zheng Li (郑力)",
+    "role": "Director and CEO",
     "background": [
      "industry"
     ],
@@ -7067,12 +9959,19 @@
   ],
   "sources": [
    [
+    "10jqka — 扣非净利润同比增99.17% 封测龙头长电科技三季报成色足 (2026-10-23)",
+    "https://stock.10jqka.com.cn/20261023/c681000347.shtml"
+   ],
+   [
+    "10jqka — 长电科技上半年净利增近80%,运算电子跃升为第一大业务 (2026-08-22)",
+    "https://stock.10jqka.com.cn/20260822/c679192403.shtml"
+   ],
+   [
     "Wikipedia — JCET (company) (accessed 2026-12-07)",
     "https://en.wikipedia.org/wiki/JCET_(company)"
    ]
   ],
-  "verify": "B",
-  "wiki_only": true
+  "verify": "V"
  },
  {
   "name": "CXMT (长鑫科技)",
@@ -7084,23 +9983,25 @@
   "ticker": "SSE:688825",
   "stage": "public",
   "status": "p",
-  "round": "STAR Market IPO · Jul 2026 (priced at ¥8.66, opened ¥49.50)",
-  "round_date": "2026-07",
-  "valuation": "Public",
+  "round": "Q3 2026 results: revenue ¥118.7B (+613%), net profit ¥54.4B · Oct 2026 (STAR IPO at ¥8.66 raised about ¥57.9B · Jul 2026)",
+  "round_date": "2026-10",
+  "valuation": "About ¥579B implied at IPO price (Jul 2026)",
   "valuation_usd": null,
   "leads": [],
   "investors": [
    "China Integrated Circuit Industry Investment Fund II",
    "Hefei Jixin",
-   "Anhui Investment",
-   "Qinghui Jidian"
+   "National Council for Social Security Fund",
+   "China Life",
+   "Xiaomi",
+   "Alibaba Cloud"
   ],
-  "desc": "China's leading DRAM maker, selling DDR4, DDR5, LPDDR4X and LPDDR5X and building HBM capacity in Shanghai. Hefei government-linked investors own about 36.8%.",
+  "desc": "China's largest DRAM maker and fourth globally by shipments and sales by its own account, selling DDR5 and LPDDR5X. Q3 2026 revenue was ¥118.7B with an 89.5% gross margin.",
   "website": "cxmt.com",
   "founders": [
    {
-    "name": "Zhu Yiming",
-    "role": "Founder and Chairman",
+    "name": "Zhu Yiming (朱一明)",
+    "role": "Chairman",
     "background": [
      "industry"
     ],
@@ -7111,12 +10012,23 @@
   ],
   "sources": [
    [
+    "Eastmoney / STAR Market Daily — 长鑫科技Q3营收同比增长6倍 归母净利扭亏 (2026-10-30)",
+    "https://finance.eastmoney.com/a/202610303916923282.html"
+   ],
+   [
+    "Eastmoney — 长鑫科技发行价定了!募资金额或将超中芯国际 (2026-07-14)",
+    "https://finance.eastmoney.com/a/202607143806130846.html"
+   ],
+   [
+    "The Paper — 长鑫科技董事长朱一明:上市是新的起点 (2026-07-15)",
+    "https://m.thepaper.cn/newsDetail_forward_33590641"
+   ],
+   [
     "Wikipedia — ChangXin Memory Technologies (accessed 2026-12-07)",
     "https://en.wikipedia.org/wiki/ChangXin_Memory_Technologies"
    ]
   ],
-  "verify": "B",
-  "wiki_only": true
+  "verify": "V"
  },
  {
   "name": "YMTC (长江存储)",
@@ -7128,17 +10040,20 @@
   "ticker": null,
   "stage": "pipeline",
   "status": "t",
-  "round": "STAR Market IPO application accepted · Aug 2026 (parent CCSH seeks ¥33B)",
-  "round_date": "2026-08",
+  "round": "STAR IPO (parent seeks ¥33B) in inquiry stage, reported paused · Nov 2026",
+  "round_date": "2026-11",
   "valuation": "—",
   "valuation_usd": null,
   "leads": [],
   "investors": [
+   "Hubei Changsheng",
+   "Wuhan Xinfei Technology",
    "China Integrated Circuit Industry Investment Fund",
-   "Hubei Provincial Government",
-   "Tsinghua Unigroup (former parent)"
+   "China Integrated Circuit Industry Investment Fund II",
+   "Guanggu Industrial Investment",
+   "Hubei Guoxin Fund"
   ],
-  "desc": "China's leading 3D NAND flash maker, using its Xtacking architecture to ship 232-layer and later fifth-generation chips. It was added to the US Entity List in December 2022.",
+  "desc": "China's leading 3D NAND flash maker, using its Xtacking architecture. Parent Changcun Holdings filed for a STAR Market IPO in August 2026 with Q1 2026 revenue of ¥47.04B, and Reuters reported in November 2026 that the IPO was paused.",
   "website": "ymtc.com",
   "founders": [
    {
@@ -7154,12 +10069,19 @@
   ],
   "sources": [
    [
+    "Phoenix Finance — 截至2026年10月长江存储IPO全景解析 (2026-10)",
+    "https://finance.ifeng.com/c/8xCPQ1pxIJj"
+   ],
+   [
+    "TechNews — YMTC puts its IPO plans on hold as market conditions weaken (2026-11-05)",
+    "https://finance.technews.tw/2026/11/05/ymtc-puts-its-ipo-plans-on-hold-as-market-conditions-weaken/"
+   ],
+   [
     "Wikipedia — Yangtze Memory Technologies (accessed 2026-12-07)",
     "https://en.wikipedia.org/wiki/Yangtze_Memory_Technologies"
    ]
   ],
-  "verify": "B",
-  "wiki_only": true
+  "verify": "V"
  },
  {
   "name": "OmniVision (Will Semiconductor · 韦尔股份)",
@@ -7171,23 +10093,26 @@
   "ticker": "SSE:603501",
   "stage": "public",
   "status": "p",
-  "round": "Listed (parent Will Semiconductor acquired OmniVision for $2.178B · 2019)",
-  "round_date": "2019-05",
+  "round": "Q1–Q3 2026 results: revenue ¥22.15B (+1.7%), net profit ¥2.30B (−28.4%) · Oct 2026",
+  "round_date": "2026-10",
   "valuation": "Public",
   "valuation_usd": null,
   "leads": [],
   "investors": [],
-  "desc": "Makes CMOS image sensors for phones, cars, security and medical devices, including cameras used in Tesla vehicles. OmniVision revenue was $1.379B per Wikipedia.",
+  "desc": "Makes CMOS image sensors for phones, cars, security and medical devices. The parent now trades as OmniVision Group (豪威集团), and nine-month 2026 revenue was ¥22.15B with Q3 net profit up about 50% on Q2.",
   "website": "ovt.com",
   "founders": [],
   "sources": [
+   [
+    "CLS — 豪威集团第三季度净利润环比增长50% (2026-10-28)",
+    "https://m.cls.cn/detail/2518103"
+   ],
    [
     "Wikipedia — OmniVision Technologies (accessed 2026-12-07)",
     "https://en.wikipedia.org/wiki/OmniVision_Technologies"
    ]
   ],
-  "verify": "B",
-  "wiki_only": true
+  "verify": "S"
  },
  {
   "name": "Zhongji Innolight (中际旭创)",
@@ -7196,16 +10121,16 @@
   "hq": "Longkou, China",
   "founded": 1987,
   "listed": true,
-  "ticker": "SZSE:300308",
+  "ticker": "SZSE:300308 · HKEX:3308",
   "stage": "public",
   "status": "p",
-  "round": "Listed",
-  "round_date": null,
+  "round": "Q3 2026 results: revenue ¥27.77B (+172%), net profit ¥8.59B (+174%) · Oct 2026",
+  "round_date": "2026-10",
   "valuation": "Public",
   "valuation_usd": null,
   "leads": [],
   "investors": [],
-  "desc": "Makes high-speed optical transceiver modules that link GPUs inside AI data centre clusters. Revenue was ¥10.72B in 2023. It was reported in October 2025 to be considering a Hong Kong secondary listing.",
+  "desc": "Makes high-speed optical transceiver modules that link GPUs inside AI data centre clusters. It listed H shares in Hong Kong on 30 July 2026 at HK$980 in the year's largest Hong Kong IPO, and nine-month 2026 revenue was ¥69.55B.",
   "website": "innolight.com",
   "founders": [
    {
@@ -7221,12 +10146,19 @@
   ],
   "sources": [
    [
+    "Phoenix Finance — 中际旭创第三季营收278亿:净利86亿 (2026-10-29)",
+    "https://finance.ifeng.com/c/8xcyvWhXO0b"
+   ],
+   [
+    "10jqka — 中际旭创登陆港交所 光模块龙头完成A+H布局 (2026-07-30)",
+    "https://stock.10jqka.com.cn/20260730/c678559764.shtml"
+   ],
+   [
     "Wikipedia — Zhongji Innolight (accessed 2026-12-07)",
     "https://en.wikipedia.org/wiki/Zhongji_Innolight"
    ]
   ],
-  "verify": "B",
-  "wiki_only": true
+  "verify": "V"
  },
  {
   "name": "Eoptolink (新易盛)",
@@ -7238,13 +10170,13 @@
   "ticker": "SZSE:300502",
   "stage": "public",
   "status": "p",
-  "round": "Listed",
-  "round_date": null,
+  "round": "Q1–Q3 2026 results: revenue ¥31.85B (+93%), net profit ¥11.37B (+80%) · Oct 2026",
+  "round_date": "2026-10",
   "valuation": "Public",
   "valuation_usd": null,
   "leads": [],
   "investors": [],
-  "desc": "Makes optical transceiver modules for data centres and telecom networks. Revenue was ¥3.10B in 2023.",
+  "desc": "Makes optical transceiver modules for AI data centres and telecom networks. Q3 2026 revenue was ¥10.94B, up 80% year on year.",
   "website": "eoptolink.com",
   "founders": [
    {
@@ -7260,12 +10192,15 @@
   ],
   "sources": [
    [
+    "Eastmoney — 易中天前三季度营收超千亿:净赚357亿元 (2026-10-30)",
+    "https://finance.eastmoney.com/a/202610303916087191.html"
+   ],
+   [
     "Wikipedia — Eoptolink (accessed 2026-12-07)",
     "https://en.wikipedia.org/wiki/Eoptolink"
    ]
   ],
-  "verify": "B",
-  "wiki_only": true
+  "verify": "S"
  },
  {
   "name": "Inspur Electronic Information (浪潮信息)",
@@ -7277,23 +10212,26 @@
   "ticker": "SZSE:000977",
   "stage": "public",
   "status": "p",
-  "round": "Listed",
-  "round_date": null,
+  "round": "Q1–Q3 2026 results: revenue ¥129.33B (+7.2%), net profit ¥3.93B (+165%) · Oct 2026",
+  "round_date": "2026-10",
   "valuation": "Public",
   "valuation_usd": null,
   "leads": [],
   "investors": [],
-  "desc": "Server arm of Inspur Group, building servers and computing systems. Inspur was added to the US Entity List in March 2023.",
+  "desc": "Server arm of Inspur Group and a major Chinese server maker. Nine-month 2026 revenue was ¥129.33B, with Q3 revenue of ¥44.95B. Inspur was added to the US Entity List in March 2023.",
   "website": "inspur.com",
   "founders": [],
   "sources": [
+   [
+    "National Business Daily — 浪潮信息2026年三季报 (2026-10-28)",
+    "https://www.mrjjxw.com/articles/2026-10-28/4625856.html"
+   ],
    [
     "Wikipedia — Inspur (accessed 2026-12-07)",
     "https://en.wikipedia.org/wiki/Inspur"
    ]
   ],
-  "verify": "B",
-  "wiki_only": true
+  "verify": "S"
  },
  {
   "name": "Sugon (中科曙光)",
@@ -7336,18 +10274,18 @@
   "ticker": "NASDAQ:VNET",
   "stage": "public",
   "status": "p",
-  "round": "Listed",
-  "round_date": null,
+  "round": "Q3 2026 results: revenue RMB2.96B / $442.0M (+14.8%), adjusted EBITDA RMB923.1M · Nov 2026",
+  "round_date": "2026-11",
   "valuation": "Public",
   "valuation_usd": null,
   "leads": [],
   "investors": [],
-  "desc": "Carrier-neutral data centre and internet services provider that hosts capacity for Alibaba and other Chinese tech companies.",
+  "desc": "Carrier-neutral data centre operator in China focused on wholesale capacity for cloud and AI customers. Wholesale capacity in service reached 1,127MW at end-September 2026, up 44%, and it guides 2026 revenue of RMB11.5–11.8B.",
   "website": "vnet.com",
   "founders": [
    {
-    "name": "Sheng Chen",
-    "role": "Founder",
+    "name": "Josh Sheng Chen",
+    "role": "Founder and Executive Chairperson",
     "background": [
      "startup"
     ],
@@ -7358,12 +10296,15 @@
   ],
   "sources": [
    [
+    "VNET (PR Newswire via Webull) — VNET Reports Unaudited Third Quarter 2026 Financial Results (2026-11-23)",
+    "https://www.webull.com/news/15972267605422080"
+   ],
+   [
     "Wikipedia — 21Vianet (accessed 2026-12-07)",
     "https://en.wikipedia.org/wiki/21Vianet"
    ]
   ],
-  "verify": "B",
-  "wiki_only": true
+  "verify": "V"
  },
  {
   "name": "Applied Materials",

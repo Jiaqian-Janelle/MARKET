@@ -1978,5 +1978,423 @@
     "https://www.theblock.co/amp/post/285001/depin-layer-1-peaq-raises-15-million-in-pre-launch-funding"
    ]
   ]
+ },
+ "c-d-robotics": {
+  "founders": [
+   {
+    "name": "Wang Cong (王丛)",
+    "role": "CEO",
+    "background": [
+     "bigtech",
+     "startup"
+    ],
+    "prior": [
+     "Horizon Robotics",
+     "Alibaba",
+     "Wenyin Internet (文因互联, co-founder)"
+    ],
+    "education": [
+     "BS, Beijing University of Technology",
+     "PhD, Wright State University"
+    ],
+    "note": "Led Horizon Robotics' AIoT and robotics unit from 2020 before it was spun out as D-Robotics in 2024"
+   }
+  ],
+  "founded": 2024,
+  "sources": [
+   [
+    "36Kr (via Pedaily) — 地瓜机器人爆发:18亿,中东豪门投了 (2026-04-08)",
+    "https://www.36kr.com/p/3757524077216519"
+   ]
+  ]
+ },
+ "c-inspire-robots": {
+  "founders": [
+   {
+    "name": "Cai Yingpeng (蔡颖鹏)",
+    "role": "Founder and CEO",
+    "background": [
+     "repeat_founder",
+     "academia"
+    ],
+    "prior": [
+     "Earlier ODM custom-robot company (founded 2012)"
+    ],
+    "education": [
+     "Master's studies, Beihang University Robotics Institute"
+    ],
+    "note": "Started Inspire Robots in 2016 around micro servo electric cylinders, later used in dexterous robot hands"
+   }
+  ],
+  "founded": 2016,
+  "sources": [
+   [
+    "36Kr (via 中国企业家) — 让马斯克焦头烂额的“手”,这家中国公司已在九年前进行布局 (2025-12-17)",
+    "https://eu.36kr.com/zh/p/3598876297183237"
+   ],
+   [
+    "The Wire China — Who's who: Cai Yinpeng",
+    "https://www.thewirechina.com/whos_who/cai-yinpeng-蔡颖鹏"
+   ]
+  ]
+ },
+ "c-engineai": {
+  "founders": [
+   {
+    "name": "Zhao Tongyang (赵同阳)",
+    "role": "Founder and CEO",
+    "background": [
+     "repeat_founder",
+     "industry"
+    ],
+    "prior": [
+     "Pengxing Intelligence (鹏行智能, XPeng robotics unit)",
+     "Dogotix robot-dog startup (acquired by XPeng 2020)"
+    ],
+    "education": [],
+    "note": "Led XPeng's robotics unit that built its first humanoid PX5 before leaving in 2023 to found EngineAI in Shenzhen"
+   }
+  ],
+  "founded": 2023,
+  "sources": [
+   [
+    "Sina Finance (GPLP科技说) — 十年三战“机器人” 赵同阳离开小鹏再造众擎 (2026-06-24)",
+    "https://t.cj.sina.com.cn/articles/view/3914987272/e959f70802702wtuk"
+   ]
+  ]
+ },
+ "c-noetix-robotics": {
+  "founders": [
+   {
+    "name": "Jiang Zheyuan (姜哲源)",
+    "role": "Founder and chairman",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "Tsinghua Institute for Interdisciplinary Information Sciences (PhD dropout)"
+    ],
+    "education": [
+     "BEng Electronic Engineering, Tsinghua University"
+    ],
+    "note": "Born 1998 and left a Tsinghua PhD to found the company in September 2023"
+   },
+   {
+    "name": "Zhang Shipu (张世璞)",
+    "role": "Co-founder and CEO",
+    "background": [
+     "other"
+    ],
+    "prior": [],
+    "education": [],
+    "note": "Co-founder and CEO per 36Kr, no further background given"
+   }
+  ],
+  "founded": 2023,
+  "sources": [
+   [
+    "36Kr (华尔街科技眼) — 松延动力机器人卖爆,创始人姜哲源:商业化才能活下去 (2025-05-14)",
+    "https://www.36kr.com/p/3292167370417668"
+   ]
+  ]
+ },
+ "c-astribot": {
+  "founders": [
+   {
+    "name": "Lai Jie (来杰)",
+    "role": "Founder and CEO",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Tencent Robotics X (first employee, architect)",
+     "Baidu Xiaodu robot team (lead)"
+    ],
+    "education": [],
+    "note": "More than 17 years in AI and robotics R&D and left big tech in late 2022 to found Astribot in Shenzhen"
+   }
+  ],
+  "founded": 2022,
+  "sources": [
+   [
+    "36Kr — 深圳具身公司星尘智能完成超10亿B轮融资,估值破百亿 (2026-06-03)",
+    "https://www.36kr.com/p/3836068296209537"
+   ],
+   [
+    "ifanr — 对话星尘智能来杰 (2026-11-05)",
+    "https://www.ifanr.com/1687805"
+   ]
+  ]
+ },
+ "c-tars-robotics": {
+  "founders": [
+   {
+    "name": "Chen Yilun (陈亦伦)",
+    "role": "Founder and CEO",
+    "background": [
+     "bigtech",
+     "academia"
+    ],
+    "prior": [
+     "Huawei Auto BU (autonomous driving CTO)",
+     "Tsinghua Institute for AI Industry Research (chief robotics scientist)",
+     "DJI (chief machine-vision engineer)"
+    ],
+    "education": [
+     "PhD"
+    ],
+    "note": "Former autonomous-driving CTO of Huawei's auto unit"
+   },
+   {
+    "name": "Li Zhenyu (李震宇)",
+    "role": "Founder and chairman",
+    "background": [
+     "bigtech"
+    ],
+    "prior": [
+     "Baidu Intelligent Driving Group (president)"
+    ],
+    "education": [],
+    "note": "Led Baidu Apollo and the Apollo Go robotaxi business"
+   },
+   {
+    "name": "Ding Wenchao (丁文超)",
+    "role": "Chief scientist",
+    "background": [
+     "bigtech",
+     "academia"
+    ],
+    "prior": [
+     "Huawei (end-to-end driving decision network)",
+     "Fudan University robotics institute"
+    ],
+    "education": [
+     "PhD"
+    ],
+    "note": "Joined Huawei through its Genius Youth program"
+   }
+  ],
+  "founded": 2025,
+  "sources": [
+   [
+    "Jiemian — 它石智航融资1.2亿美元,创下今年最大天使轮纪录 (2025)",
+    "https://m.jiemian.com/article/12523148.html"
+   ]
+  ]
+ },
+ "c-gigaai": {
+  "founders": [
+   {
+    "name": "Huang Guan (黄冠)",
+    "role": "Founder and CEO",
+    "background": [
+     "bigtech",
+     "startup",
+     "academia"
+    ],
+    "prior": [
+     "Horizon Robotics (head of visual perception)",
+     "Jianzhi Robotics (partner, VP algorithms)",
+     "Microsoft Research Asia",
+     "Samsung China Research Institute"
+    ],
+    "education": [
+     "Engineering doctorate, Department of Automation, Tsinghua University"
+    ],
+    "note": "Former Horizon Robotics visual perception lead who founded the Beijing world-model company in 2023"
+   }
+  ],
+  "founded": 2023,
+  "sources": [
+   [
+    "Sina Finance (瑞财网) — 地平线前高管创业,极佳视界完成10亿元Pre-B轮融资 (2026-03-05)",
+    "https://cj.sina.com.cn/articles/view/2587691232/9a3d08e002001mc92"
+   ]
+  ]
+ },
+ "c-tianji-robotics": {
+  "founders": [
+   {
+    "name": "Chen Xi (陈曦)",
+    "role": "Head of company (runs operations since 2019)",
+    "background": [
+     "industry"
+    ],
+    "prior": [
+     "Changying Precision (长盈精密, parent group)"
+    ],
+    "education": [
+     "Master's, University of Cambridge"
+    ],
+    "note": "Daughter of Changying Precision chairman Chen Qixing. The firm began as Changying's automation division and became independent as Tianji in 2021"
+   }
+  ],
+  "founded": 2015,
+  "sources": [
+   [
+    "Gelonghui — 天机智能:10亿融资、百亿估值,具身智能赛道“硬通货” (2026-05-25)",
+    "https://m.gelonghui.com/p/4967023"
+   ],
+   [
+    "East Money (北京商报) — 天机智能完成10亿元融资 (2026-05-25)",
+    "https://finance.eastmoney.com/a/202605253748100830.html"
+   ]
+  ]
+ },
+ "c-pudu-robotics": {
+  "founders": [
+   {
+    "name": "Zhang Tao (张涛)",
+    "role": "Founder and CEO",
+    "background": [
+     "repeat_founder",
+     "startup"
+    ],
+    "prior": [
+     "Leiphone (雷锋网, co-founder)",
+     "Home service robot startup"
+    ],
+    "education": [
+     "Hong Kong University of Science and Technology"
+    ],
+    "note": "Founded Pudu in Shenzhen in 2016 after helping start tech outlet Leiphone"
+   }
+  ],
+  "founded": 2016,
+  "sources": [
+   [
+    "21st Century Business Herald — 港创科·新势力⑥|普渡机器人张涛 (2024-11-01)",
+    "https://www.sfccn.com/2024/11-1/2OMDE0NzNfMTk2MzY2OQ.html"
+   ]
+  ]
+ },
+ "RoboSense (速腾聚创)": {
+  "founders": [
+   {
+    "name": "Qiu Chunchao (邱纯潮)",
+    "role": "CEO",
+    "background": [
+     "repeat_founder"
+    ],
+    "prior": [
+     "RoboSense (COO, co-founder)"
+    ],
+    "education": [],
+    "note": "Co-founded RoboSense in 2014 with his elder brother Qiu Chunxin, who is chairman and chief scientist"
+   }
+  ],
+  "founded": 2014,
+  "sources": [
+   [
+    "Caiwen News — 速腾聚创科技披露董事会名单及委员会职能 (2026-09-28)",
+    "https://www.caiwennews.com/article/1630226.shtml"
+   ],
+   [
+    "36Kr — 潮汕两兄弟,即将收获一个IPO,估值百亿 (2023-07-04)",
+    "https://www.36kr.com/p/2329458045363076"
+   ]
+  ]
+ },
+ "Rokae (珞石机器人)": {
+  "founders": [
+   {
+    "name": "Tuo Hua (庹华)",
+    "role": "Founder, chairman and general manager",
+    "background": [
+     "industry",
+     "bigtech"
+    ],
+    "prior": [
+     "Ericsson",
+     "Beijing Peiteng Technology (配天技术)",
+     "Research institute of China National Machinery Industry Corp"
+    ],
+    "education": [
+     "BS, Harbin University of Science and Technology",
+     "Master's, Peking University",
+     "PhD candidate, Harbin Institute of Technology"
+    ],
+    "note": "Only remaining co-founder. Han Fengtao (now Spirit AI founder) and Cao Hua sold out in 2024 and 2021"
+   }
+  ],
+  "founded": 2014,
+  "sources": [
+   [
+    "36Kr — 上市前夜 | 哈工大在读博士以百亿市值冲港股IPO,创始三人只剩一人 (2026-07-06)",
+    "https://www.36kr.com/p/3883708118921480"
+   ],
+   [
+    "36Kr — 融资15亿,北大80后要IPO:年入5亿 (2026-04-10)",
+    "https://www.36kr.com/p/3759602138481412"
+   ]
+  ]
+ },
+ "Dobot (越疆)": {
+  "founders": [
+   {
+    "name": "Liu Peichao (刘培超)",
+    "role": "Founder and chairman",
+    "background": [
+     "industry",
+     "academia"
+    ],
+    "prior": [
+     "Medical device company (R&D)",
+     "CAS Suzhou Institute of Biomedical Engineering"
+    ],
+    "education": [
+     "BS and MS Mechanical Engineering, Shandong University"
+    ],
+    "note": "Started Dobot in a Shenzhen apartment in July 2015 with Shandong University alumni"
+   }
+  ],
+  "founded": 2015,
+  "sources": [
+   [
+    "ifeng Finance — 10万台做到全球第一,却3年亏2.8亿:越疆科技在赌什么? (2026-10-24)",
+    "https://finance.ifeng.com/c/8xVM6rnK5Es"
+   ],
+   [
+    "etnet — 越疆 (02432) company profile",
+    "https://content.etnet.com.hk/content/iq/compinfo/tc/quote_ci_brief.php?code=2432"
+   ]
+  ]
+ },
+ "Deep Robotics (云深处)": {
+  "founders": [
+   {
+    "name": "Zhu Qiuguo (朱秋国)",
+    "role": "Founder, chairman and general manager",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "Zhejiang University College of Control Science and Engineering (professor)"
+    ],
+    "education": [
+     "PhD Control Science and Engineering, Zhejiang University"
+    ],
+    "note": "Zhejiang University professor and controlling shareholder"
+   },
+   {
+    "name": "Li Chao",
+    "role": "Co-founder",
+    "background": [
+     "startup"
+    ],
+    "prior": [
+     "Hangzhou Nanjiang Robotics (algorithm engineer)"
+    ],
+    "education": [],
+    "note": "Holds 5.2% and acts in concert with Zhu"
+   }
+  ],
+  "founded": 2017,
+  "sources": [
+   [
+    "ifeng Finance (瑞财经) — 云深处IPO:浙大教授朱秋国兼职创业,四位核心技术人员来自南江机器人 (2026-07-24)",
+    "https://finance.ifeng.com/c/8v1lG6iBiMg"
+   ]
+  ]
  }
 }
