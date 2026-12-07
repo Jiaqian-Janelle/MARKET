@@ -138,6 +138,13 @@ NEW = [
            'German cognitive-robot and humanoid maker; Neuraverse platform and NEURA Gyms real-world training sites; order backlog above $1B (company). For comparison only',
            'c', 'neura-robotics.com', 'late'],
       src=[('The Next Web — NEURA raises up to $1.4B, Tether leads (2026-06-10)', 'https://thenextweb.com/news/neura-robotics-1-4b-series-c-physical-ai')]),
+ dict(row=['LimX Dynamics (逐际动力)', 'humanoid', 'Shenzhen, China', 0, 'Pre-IPO ~$200M · Jul 2026 at CNY 15B (~$2.21B); $200M Series B · Feb 2026; ~$400M raised in six months; Hong Kong IPO in confidential review (TNW)', '~$2.21B (CNY 15B, Jul 2026)',
+           'IDG Capital (lead), Lens Technology (lead), Stone Venture (lead), GGG Group, Redstone VC, WestSummit Capital, Hefei Binhu Industry Development Group, NIO Capital, JD, Oriental Fortune Capital, CoStone Capital, Shangqi Capital, Future Capital',
+           'Humanoid and legged-robot maker founded 2022 by Will Zhang (former Ohio State professor): Oli general-purpose humanoid, Luna interactive humanoid, TRON 1 / TRON 2 legged platforms, COSA agentic robot OS, open-source FluxVLA engine. More than half of orders come from outside China; Middle East deployment push',
+           'c', 'limxdynamics.com', 'late'],
+      src=[('LimX Dynamics — closes US$200M Pre-IPO round (2026-07-14)', 'https://www.limxdynamics.com/ja/news/BK000064'),
+           ('The Next Web — LimX raises $200M at $2.2B as the humanoid IPO race heats up (2026-07-14)', 'https://thenextweb.com/news/limx-dynamics-2-2-billion-humanoid-pre-ipo'),
+           ('The Robot Report — LimX Dynamics raises $200M for humanoid expansion (2026-02-04)', 'https://www.therobotreport.com/limx-dynamics-raises-200m-for-humanoid-robot-expansion/')]),
  # ---------------- crypto and decentralised robotics ----------------
  dict(row=['BitRobot (FrodoBots Lab)', 'crypto', 'Singapore', 0, '$6M seed · Feb 2025 ($8M raised in total)', '—',
            'Protocol VC (lead), Big Brain Holdings, Fabric Ventures, Zee Prime Capital, Tioga Capital, Sfermion, Solana Ventures, Virtuals Protocol',
@@ -193,7 +200,7 @@ VERIFY = {
     'Harmonic Drive Systems': 'B', 'Leaderdrive (绿的谐波)': 'S', 'Nabtesco': 'B', 'Schaeffler': 'S',
     'Hesai Group': 'S', 'RealSense': 'V', 'Orbbec (奥比中光)': 'B', 'Sharpa': 'U', 'Inspire Robots (因时机器人)': 'S',
     'Jabil': 'B', 'Foxconn (Hon Hai)': 'B', 'FANUC': 'S', 'ABB Robotics': 'S', 'Yaskawa Electric': 'B', 'KUKA': 'B',
-    'Universal Robots (Teradyne Robotics)': 'S', 'Estun Automation (埃斯顿)': 'B', 'NEURA Robotics': 'S',
+    'Universal Robots (Teradyne Robotics)': 'S', 'Estun Automation (埃斯顿)': 'B', 'NEURA Robotics': 'S', 'LimX Dynamics (逐际动力)': 'V',
     'BitRobot (FrodoBots Lab)': 'C', 'peaq': 'U', 'XMAQUINA': 'S',
     'Mila (Quebec AI Institute)': 'V', 'LawZero (Yoshua Bengio)': 'C', 'Horizon Robotics (地平线)': 'V', 'XPENG Robotics (IRON)': 'V',
 }
@@ -261,7 +268,7 @@ CORE = [
  'Intrinsic', 'Viam', 'Formic', 'Vention',
  # robots
  'FANUC', 'ABB Robotics', 'KUKA', 'Universal Robots (Teradyne Robotics)', 'Estun Automation (埃斯顿)',
- 'Figure AI', 'Tesla Optimus', 'Agility Robotics', 'Apptronik', '1X Technologies', 'Unitree Robotics', 'AgiBot', 'NEURA Robotics', 'Boston Dynamics',
+ 'Figure AI', 'Tesla Optimus', 'Agility Robotics', 'Apptronik', '1X Technologies', 'Unitree Robotics', 'AgiBot', 'NEURA Robotics', 'LimX Dynamics (逐际动力)', 'Boston Dynamics',
  'Anduril', 'Shield AI', 'Saronic', 'Zipline', 'Hadrian', 'Bedrock Robotics', 'Path Robotics', 'Dexterity',
  # ecosystem
  'Google DeepMind', 'NVIDIA GR00T / Isaac', 'Amazon', 'Meta', 'OpenAI', 'Microsoft',

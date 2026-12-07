@@ -34,10 +34,10 @@
 "as_of": "2026-12-06",
 "reviewed": "2026-12-06",
 "events": 0,
-"companies": 90,
-"investors": 250,
+"companies": 91,
+"investors": 263,
 "corporates": 6,
-"edges": 376
+"edges": 389
 },
 "layers": [
 {
@@ -458,11 +458,11 @@
 "name": "Humanoids & general-purpose robots",
 "desc": "Humanoids and home robots",
 "group": "robots",
-"count": 9,
+"count": 10,
 "us": 6,
 "stages": {
 "pipeline": 1,
-"late": 2,
+"late": 3,
 "big": 2,
 "public": 2,
 "early": 2
@@ -4660,6 +4660,43 @@
 "news": []
 },
 {
+"id": "c-limx-dynamics",
+"name": "LimX Dynamics (逐际动力)",
+"layer": "humanoid",
+"hq": "Shenzhen, China",
+"us": false,
+"round": "Pre-IPO ~$200M · Jul 2026 at CNY 15B (~$2.21B); $200M Series B · Feb 2026; ~$400M raised in six months; Hong Kong IPO in confidential review (TNW)",
+"valuation": "~$2.21B (CNY 15B, Jul 2026)",
+"investors_raw": "IDG Capital (lead), Lens Technology (lead), Stone Venture (lead), GGG Group, Redstone VC, WestSummit Capital, Hefei Binhu Industry Development Group, NIO Capital, JD, Oriental Fortune Capital, CoStone Capital, Shangqi Capital, Future Capital",
+"desc": "Humanoid and legged-robot maker founded 2022 by Will Zhang (former Ohio State professor): Oli general-purpose humanoid, Luna interactive humanoid, TRON 1 / TRON 2 legged platforms, COSA agentic robot OS, open-source FluxVLA engine. More than half of orders come from outside China; Middle East deployment push",
+"status": "c",
+"status_label": "Closed round",
+"website": "limxdynamics.com",
+"stage": "late",
+"stage_label": "Series C+ / growth",
+"profile": {},
+"sources": [
+[
+"LimX Dynamics — closes US$200M Pre-IPO round (2026-07-14)",
+"https://www.limxdynamics.com/ja/news/BK000064"
+],
+[
+"The Next Web — LimX raises $200M at $2.2B as the humanoid IPO race heats up (2026-07-14)",
+"https://thenextweb.com/news/limx-dynamics-2-2-billion-humanoid-pre-ipo"
+],
+[
+"The Robot Report — LimX Dynamics raises $200M for humanoid expansion (2026-02-04)",
+"https://www.therobotreport.com/limx-dynamics-raises-200m-for-humanoid-robot-expansion/"
+]
+],
+"tags": [],
+"verify": "V",
+"audit_note": "",
+"std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
+"group": "robots",
+"news": []
+},
+{
 "id": "c-bitrobot-frodobots-lab",
 "name": "BitRobot (FrodoBots Lab)",
 "layer": "crypto",
@@ -6826,6 +6863,123 @@
 {
 "id": "i-interalpen-partners",
 "name": "InterAlpen Partners",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": ""
+},
+{
+"id": "i-idg-capital",
+"name": "IDG Capital",
+"kind": "fund",
+"deals": 1,
+"leads": 1,
+"note": "",
+"note_src": ""
+},
+{
+"id": "i-lens-technology",
+"name": "Lens Technology",
+"kind": "fund",
+"deals": 1,
+"leads": 1,
+"note": "",
+"note_src": ""
+},
+{
+"id": "i-stone-venture",
+"name": "Stone Venture",
+"kind": "fund",
+"deals": 1,
+"leads": 1,
+"note": "",
+"note_src": ""
+},
+{
+"id": "i-ggg-group",
+"name": "GGG Group",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": ""
+},
+{
+"id": "i-redstone-vc",
+"name": "Redstone VC",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": ""
+},
+{
+"id": "i-westsummit-capital",
+"name": "WestSummit Capital",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": ""
+},
+{
+"id": "i-hefei-binhu-industry-development-group",
+"name": "Hefei Binhu Industry Development Group",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": ""
+},
+{
+"id": "i-nio-capital",
+"name": "NIO Capital",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": ""
+},
+{
+"id": "i-jd",
+"name": "JD",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": ""
+},
+{
+"id": "i-oriental-fortune-capital",
+"name": "Oriental Fortune Capital",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": ""
+},
+{
+"id": "i-costone-capital",
+"name": "CoStone Capital",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": ""
+},
+{
+"id": "i-shangqi-capital",
+"name": "Shangqi Capital",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": ""
+},
+{
+"id": "i-future-capital",
+"name": "Future Capital",
 "kind": "fund",
 "deals": 1,
 "leads": 0,
@@ -9414,6 +9568,97 @@
 "note": ""
 },
 {
+"s": "i-idg-capital",
+"t": "c-limx-dynamics",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-lens-technology",
+"t": "c-limx-dynamics",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-stone-venture",
+"t": "c-limx-dynamics",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-ggg-group",
+"t": "c-limx-dynamics",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-redstone-vc",
+"t": "c-limx-dynamics",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-westsummit-capital",
+"t": "c-limx-dynamics",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-hefei-binhu-industry-development-group",
+"t": "c-limx-dynamics",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-nio-capital",
+"t": "c-limx-dynamics",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-jd",
+"t": "c-limx-dynamics",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-oriental-fortune-capital",
+"t": "c-limx-dynamics",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-costone-capital",
+"t": "c-limx-dynamics",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-shangqi-capital",
+"t": "c-limx-dynamics",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-future-capital",
+"t": "c-limx-dynamics",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
 "s": "i-protocol-vc",
 "t": "c-bitrobot-frodobots-lab",
 "type": "lead",
@@ -10545,6 +10790,18 @@
 [
 "The Next Web — NEURA buys its second company in eleven days (2026-08-25)",
 "https://thenextweb.com/news/neura-robotics-acquires-adlatus-cleaning-robots"
+],
+[
+"LimX Dynamics — closes US$200M Pre-IPO round (2026-07-14)",
+"https://www.limxdynamics.com/ja/news/BK000064"
+],
+[
+"The Next Web — LimX raises $200M at $2.2B as the humanoid IPO race heats up (2026-07-14)",
+"https://thenextweb.com/news/limx-dynamics-2-2-billion-humanoid-pre-ipo"
+],
+[
+"The Robot Report — LimX Dynamics raises $200M for humanoid expansion (2026-02-04)",
+"https://www.therobotreport.com/limx-dynamics-raises-200m-for-humanoid-robot-expansion/"
 ],
 [
 "Chainwire — FrodoBots Lab raises $8M to launch BitRobot (Feb 13, 2025)",
