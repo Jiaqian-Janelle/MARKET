@@ -99,7 +99,7 @@ function renderHero() {
   const leads = A.edges.filter(e => e.type === 'lead').length;
   const corp = A.edges.filter(e => !['invest', 'lead'].includes(e.type)).length;
   $('#stats').innerHTML = [
-    [m.companies, 'core companies across ' + A.layers.length + ' layers'],
+    [m.companies, 'companies across ' + A.groups.length + ' segments and ' + new Set(A.companies.map(c => c.region)).size + ' regions'],
     [m.investors, 'investors and funders'],
     [A.edges.length, 'relationships (' + leads + ' lead, ' + corp + ' corporate)'],
     [A.sources.length, 'linked sources'],
@@ -277,7 +277,12 @@ function initGraph() {
     return { ids: keep, edges: ve };
   }
   const color = n => n.ref.type === 'company' ? `var(--g-${GROUP[n.ref.layer]})` : n.ref.type === 'investor' ? 'var(--inv)' : 'var(--surface)';
-  const radius = n => n.ref.type === 'company' ? 4.5 + Math.sqrt(n.deg) * 1.7 : n.ref.type === 'investor' ? 3 + Math.sqrt(n.ref.deals || 1) * 2.4 : 7;
+  const radius = n => n.ref.type === 'company' ? 5.5 + Math.sqrt(n.deg) * 2.1 : n.ref.type === 'investor' ? 3.5 + Math.sqrt(n.ref.deals || 1) * 2.6 : 8;
+  // each segment gets its own region on a ring, investors float between the segments they fund
+  const GK = A.groups.map(g => g.key), RING = 560;
+  const anchor = {}; GK.forEach((g, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / GK.length; anchor[g] = [Math.cos(a) * RING, Math.sin(a) * RING * 0.72]; });
+  const ax = n => n.ref.type === 'company' ? anchor[GROUP[n.ref.layer]][0] : 0, ay = n => n.ref.type === 'company' ? anchor[GROUP[n.ref.layer]][1] : 0;
+  const gz = root.insert('g', ':first-child').attr('class', 'g-zones');
 
   function draw() {
     const v = visible();
@@ -286,12 +291,18 @@ function initGraph() {
     links = v.edges.map(e => ({ source: nodeMap[e.s], target: nodeMap[e.t], type: e.type, e }));
     if (sim) sim.stop();
     sim = d3.forceSimulation(nodes)
-      .force('link', d3.forceLink(links).distance(l => ['invest', 'lead'].includes(l.type) ? 46 : 30).strength(0.35))
-      .force('charge', d3.forceManyBody().strength(n => n.ref.type === 'investor' ? -70 : -45))
-      .force('collide', d3.forceCollide(n => radius(n) + 2))
-      .force('x', d3.forceX(0).strength(0.04)).force('y', d3.forceY(0).strength(0.05))
+      .force('link', d3.forceLink(links).distance(l => ['invest', 'lead'].includes(l.type) ? 70 : 40).strength(0.12))
+      .force('charge', d3.forceManyBody().strength(n => n.ref.type === 'investor' ? -90 : -60).distanceMax(320))
+      .force('collide', d3.forceCollide(n => radius(n) + 3))
+      .force('x', d3.forceX(ax).strength(n => n.ref.type === 'company' ? 0.24 : 0.015)).force('y', d3.forceY(ay).strength(n => n.ref.type === 'company' ? 0.24 : 0.015))
       .stop();
-    for (let i = 0; i < 260; i++) sim.tick();
+    nodes.forEach(n => { if (!isFinite(n.x)) { n.x = ax(n) + (Math.random() - .5) * 80; n.y = ay(n) + (Math.random() - .5) * 80; } });
+    for (let i = 0; i < 420; i++) sim.tick();
+    // segment zone labels at the centre of each visible cluster
+    const zc = GK.filter(g => state.groups[g]).map(g => { const m = nodes.filter(n => n.ref.type === 'company' && GROUP[n.ref.layer] === g); if (!m.length) return null; const [cx, cy] = [d3.mean(m, n => n.x), d3.mean(m, n => n.y)], len = Math.hypot(cx, cy) || 1, far = d3.max(m, n => Math.hypot(n.x - cx, n.y - cy)) + 34; return { g, x: cx + cx / len * far, y: cy + cy / len * far + 5, n: m.length }; }).filter(Boolean);
+    G.zones = zc;
+    const Z = gz.selectAll('text').data(zc, d => d.g); Z.exit().remove();
+    Z.enter().append('text').attr('class', 'zone-label').merge(Z).attr('x', d => d.x).attr('y', d => d.y).attr('text-anchor', d => d.x < -150 ? 'end' : d.x > 150 ? 'start' : 'middle').attr('fill', d => `var(--g-${d.g})`).text(d => GROUP_NAME[d.g] + ' · ' + d.n);
     const L = gl.selectAll('line').data(links, l => l.source.id + '>' + l.target.id);
     L.exit().remove();
     L.enter().append('line').merge(L)
@@ -314,7 +325,9 @@ function initGraph() {
     const hn = $('#g-hidden'); if (hn) hn.textContent = G.hidden ? G.hidden + ' companies with no recorded links are hidden' : '';
   }
   function labels(extra) {
-    const show = nodes.filter(n => (n.ref.type === 'company' && n.deg >= 5) || (n.ref.type === 'investor' && (n.ref.deals || 0) >= 4) || n.ref.type === 'corporate' || (extra && extra.has(n.id)));
+    const topCo = new Set(nodes.filter(n => n.ref.type === 'company').sort((a, b) => b.deg - a.deg).slice(0, 45).map(n => n.id));
+    const topInv = new Set(nodes.filter(n => n.ref.type === 'investor').sort((a, b) => (b.ref.deals || 0) - (a.ref.deals || 0)).slice(0, 14).map(n => n.id));
+    const show = nodes.filter(n => topCo.has(n.id) || topInv.has(n.id) || n.ref.type === 'corporate' || (extra && extra.has(n.id)));
     const T = gt.selectAll('text').data(show, n => n.id);
     T.exit().remove();
     T.enter().append('text').attr('class', 'node-label').merge(T).attr('x', n => n.x + radius(n) + 3).attr('y', n => n.y + 3.5).text(n => n.ref.name.length > 26 ? n.ref.name.slice(0, 25) + '…' : n.ref.name);
@@ -345,8 +358,9 @@ function initGraph() {
   function fit(target) {
     const pts = target ? target : nodes;
     if (!pts.length || !(W() > 0) || !(H() > 0) || pts.some(n => !isFinite(n.x))) return;  // hidden view: nothing to fit
-    const xs = pts.map(n => n.x), ys = pts.map(n => n.y);
-    const x0 = Math.min(...xs) - 40, x1 = Math.max(...xs) + 120, y0 = Math.min(...ys) - 40, y1 = Math.max(...ys) + 40;
+    const zs = target ? [] : (G.zones || []);
+    const zw = z => (GROUP_NAME[z.g].length + 6) * 8.6, xs = [...pts.map(n => n.x), ...zs.map(z => z.x < -150 ? z.x - zw(z) : z.x > 150 ? z.x : z.x - zw(z) / 2), ...zs.map(z => z.x < -150 ? z.x : z.x > 150 ? z.x + zw(z) : z.x + zw(z) / 2)], ys = [...pts.map(n => n.y), ...zs.map(z => z.y - 12)];
+    const x0 = Math.min(...xs) - 30, x1 = Math.max(...xs) + 30, y0 = Math.min(...ys) - 60, y1 = Math.max(...ys) + 40;
     const k = Math.min(W() / (x1 - x0), H() / (y1 - y0), target ? 1.8 : 1.6);
     const t = d3.zoomIdentity.translate(W() / 2 - k * (x0 + x1) / 2, H() / 2 - k * (y0 + y1) / 2).scale(k);
     svg.transition().duration(450).call(zoom.transform, t);

@@ -388,3 +388,15 @@ table.audit .st{display:inline-block;margin-top:2px}
 table.audit .mono{white-space:nowrap}
 .flaglist{margin:4px 0 0;padding-left:1.1em;font-size:13px;color:var(--soft)}
 #ad-pick{font:inherit;font-size:13px;padding:6px 8px;border:1px solid var(--line2);border-radius:6px;background:var(--sunk);color:var(--fg);max-width:100%;margin-bottom:8px}
+
+/* network polish */
+.node-label{font-size:11.5px;font-weight:500}
+.zone-label{font-size:15px;font-weight:600;letter-spacing:.02em;paint-order:stroke;stroke:#0B0F13;stroke-width:4px;pointer-events:none;opacity:.95}
+.graphbox{height:min(78vh,820px)}
+header.bar .wrap{flex-wrap:nowrap}
+@media (max-width:1480px){.gh .gh-t{display:none}.gh{padding:7px 10px}}
+
+#v-explore .hero{padding-block:22px 10px;gap:10px}
+#v-explore .hero h1{font-size:clamp(30px,3.6vw,48px);max-width:none}
+#v-explore .hero .lede{font-size:16px;max-width:90ch}
+#v-explore .stat .v{font-size:24px}
