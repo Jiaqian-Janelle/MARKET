@@ -37,14 +37,19 @@ if _base.exists():
         recs.append(r)
 _by = {nk(r['name']): i for i, r in enumerate(recs)}
 for f in sorted(glob.glob('research/out/out_*.json')):
-    if 'founders_' in f or 'update_' in f:
-        continue
+    if any(x in f for x in ('founders_', 'update_', 'key_people_', 'people_links_', 'profiles_')):
+        continue  # outputs of other passes, merged by their own scripts
     try:
         rows = json.load(open(f))
     except Exception as e:
         problems[f].append(f'unreadable: {e}')
         continue
+    if not isinstance(rows, list):
+        problems[f].append('not a list of companies, skipped')
+        continue
     for r in rows:
+        if not isinstance(r, dict):
+            continue
         r = clean(r)
         k = nk(r.get('name'))
         if not k:
