@@ -1,28 +1,37 @@
 {
- "as_of": "2026-12-08T01:12:16Z",
+ "as_of": "2026-12-08T01:13:58Z",
  "companies": {
   "c-aerovironment": {
    "cik": 1368622,
-   "fetched": "2026-12-08T01:11:53Z",
+   "fetched": "2026-12-08T01:13:30Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926078906/0001104659-26-078906-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1368622&type=10-K&dateb=&owner=include&count=40",
    "flags": [
     [
      "Days sales outstanding up more than 20%",
      "l-fin"
+    ],
+    [
+     "Beneish M-score above -1.78: earnings deserve a closer look",
+     "l-red"
     ]
    ],
    "metrics": {
     "accn": "0001104659-26-078906",
+    "accruals": -0.0546,
     "cfo": -78404000,
     "currency": "USD",
     "dso": 58.3763,
     "dso_prev": 45.3531,
     "fy_end": "2026-04-30",
-    "net_income": null,
+    "gross_margin": 0.2533,
+    "m_score": -0.7109,
+    "net_income": -265122000,
     "op_margin": -0.1573,
     "rev_growth": 1.4089,
-    "revenue": 1976845000
+    "revenue": 1976845000,
+    "z2": 4.815,
+    "z2_zone": "safe"
    },
    "quarter": {
     "currency": "USD",
@@ -35,7 +44,7 @@
   },
   "c-albemarle": {
    "cik": 915913,
-   "fetched": "2026-12-08T01:11:56Z",
+   "fetched": "2026-12-08T01:13:34Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000018/0000915913-26-000018-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=915913&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -66,7 +75,7 @@
   },
   "c-alibaba-qwen": {
    "cik": 1577552,
-   "fetched": "2026-12-08T01:11:55Z",
+   "fetched": "2026-12-08T01:13:32Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526231755/0001193125-26-231755-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1577552&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -91,7 +100,7 @@
   },
   "c-amazon": {
    "cik": 1018724,
-   "fetched": "2026-12-08T01:11:48Z",
+   "fetched": "2026-12-08T01:13:23Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -123,7 +132,7 @@
   },
   "c-amd": {
    "cik": 2488,
-   "fetched": "2026-12-08T01:12:09Z",
+   "fetched": "2026-12-08T01:13:48Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2488&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -137,6 +146,7 @@
     "dso_prev": 87.651,
     "fy_end": "2025-12-27",
     "gross_margin": 0.4952,
+    "m_score": -2.718,
     "net_income": 4335000000,
     "op_margin": 0.1066,
     "rev_growth": 0.3434,
@@ -155,7 +165,7 @@
   },
   "c-amkor-technology": {
    "cik": 1047127,
-   "fetched": "2026-12-08T01:12:07Z",
+   "fetched": "2026-12-08T01:13:47Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/0001047127-26-000014-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1047127&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -192,7 +202,7 @@
   },
   "c-applied-materials": {
    "cik": 6951,
-   "fetched": "2026-12-08T01:12:05Z",
+   "fetched": "2026-12-08T01:13:43Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=6951&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -206,6 +216,7 @@
     "dso_prev": 70.2977,
     "fy_end": "2025-10-26",
     "gross_margin": 0.4867,
+    "m_score": -2.5682,
     "net_income": 6998000000,
     "op_margin": 0.2922,
     "rev_growth": 0.0439,
@@ -224,7 +235,7 @@
   },
   "c-arista-networks": {
    "cik": 1596532,
-   "fetched": "2026-12-08T01:12:10Z",
+   "fetched": "2026-12-08T01:13:51Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/0001596532-26-000013-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1596532&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -242,6 +253,7 @@
     "dso": 76.4758,
     "dso_prev": 59.4426,
     "fy_end": "2025-12-31",
+    "gross_margin": 0.6406,
     "net_income": 3511400000,
     "op_margin": 0.4282,
     "rev_growth": 0.286,
@@ -260,7 +272,7 @@
   },
   "c-arm-holdings": {
    "cik": 1973239,
-   "fetched": "2026-12-08T01:12:13Z",
+   "fetched": "2026-12-08T01:13:55Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/0001973239-26-000097-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1973239&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -293,7 +305,7 @@
   },
   "c-asml": {
    "cik": 937966,
-   "fetched": "2026-12-08T01:12:13Z",
+   "fetched": "2026-12-08T01:13:54Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/0001628280-26-011378-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=937966&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -321,7 +333,7 @@
   },
   "c-astera-labs": {
    "cik": 1736297,
-   "fetched": "2026-12-08T01:12:11Z",
+   "fetched": "2026-12-08T01:13:51Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000010/0001736297-26-000010-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1736297&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -353,7 +365,7 @@
   },
   "c-aurora-innovation": {
    "cik": 1828108,
-   "fetched": "2026-12-08T01:11:51Z",
+   "fetched": "2026-12-08T01:13:28Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1828108/000182810826000016/0001828108-26-000016-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1828108&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -381,19 +393,20 @@
   },
   "c-bloom-energy": {
    "cik": 1664703,
-   "fetched": "2026-12-08T01:12:03Z",
+   "fetched": "2026-12-08T01:13:40Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/0001628280-26-006516-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1664703&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
    "metrics": {
     "accn": "0001628280-26-006516",
+    "accruals": -0.057,
     "cfo": 113949000,
     "currency": "USD",
     "dso": 67.7981,
     "dso_prev": 85.044,
     "fy_end": "2025-12-31",
     "gross_margin": 0.2823,
-    "net_income": null,
+    "net_income": -87140000,
     "op_margin": 0.0364,
     "rev_growth": 0.3887,
     "revenue": 2001614000,
@@ -411,22 +424,27 @@
   },
   "c-broadcom": {
    "cik": 1730168,
-   "fetched": "2026-12-08T01:12:09Z",
+   "fetched": "2026-12-08T01:13:49Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730168&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
    "metrics": {
     "accn": "0001730168-25-000121",
+    "accruals": -0.0262,
+    "cash_conversion": 1.1907,
     "cfo": 27537000000,
     "currency": "USD",
     "dso": 40.8209,
     "dso_prev": 31.253,
     "fy_end": "2025-11-02",
     "gross_margin": 0.6777,
-    "net_income": null,
+    "m_score": -2.1401,
+    "net_income": 23126000000,
     "op_margin": 0.3989,
     "rev_growth": 0.2387,
-    "revenue": 63887000000
+    "revenue": 63887000000,
+    "z2": 2.6382,
+    "z2_zone": "safe"
    },
    "quarter": {
     "currency": "USD",
@@ -439,7 +457,7 @@
   },
   "c-cadence-design-systems": {
    "cik": 813672,
-   "fetched": "2026-12-08T01:12:07Z",
+   "fetched": "2026-12-08T01:13:46Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/0000813672-26-000016-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=813672&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -475,7 +493,7 @@
   },
   "c-coherent": {
    "cik": 820318,
-   "fetched": "2026-12-08T01:12:11Z",
+   "fetched": "2026-12-08T01:13:52Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/0000820318-26-000020-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=820318&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -510,7 +528,7 @@
   },
   "c-constellation-energy": {
    "cik": 1868275,
-   "fetched": "2026-12-08T01:11:59Z",
+   "fetched": "2026-12-08T01:13:35Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000032/0001868275-26-000032-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1868275&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -541,7 +559,7 @@
   },
   "c-coreweave": {
    "cik": 1769628,
-   "fetched": "2026-12-08T01:12:12Z",
+   "fetched": "2026-12-08T01:13:53Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/0001769628-26-000104-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -581,7 +599,7 @@
   },
   "c-credo-technology": {
    "cik": 1807794,
-   "fetched": "2026-12-08T01:12:11Z",
+   "fetched": "2026-12-08T01:13:52Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/0001628280-26-043303-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1807794&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -619,7 +637,7 @@
   },
   "c-ehang": {
    "cik": 1759783,
-   "fetched": "2026-12-08T01:11:54Z",
+   "fetched": "2026-12-08T01:13:31Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1759783/000119312526226608/0001193125-26-226608-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1759783&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -654,7 +672,7 @@
   },
   "c-elbit-systems": {
    "cik": 1027664,
-   "fetched": "2026-12-08T01:12:15Z",
+   "fetched": "2026-12-08T01:13:56Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/0001027664-26-000005-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1027664&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -664,9 +682,14 @@
     "cash_conversion": 1.4567,
     "cfo": 778378000,
     "currency": "USD",
+    "dso": 153.2092,
+    "dso_prev": 157.3189,
     "fy_end": "2025-12-31",
+    "gross_margin": 0.2438,
     "net_income": 534339000,
-    "revenue": null,
+    "op_margin": 0.0846,
+    "rev_growth": 0.1627,
+    "revenue": 7938627000,
     "z2": 2.5871,
     "z2_zone": "grey"
    },
@@ -676,7 +699,7 @@
   },
   "c-entegris": {
    "cik": 1101302,
-   "fetched": "2026-12-08T01:11:58Z",
+   "fetched": "2026-12-08T01:13:35Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/0001101302-26-000012-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1101302&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -691,7 +714,9 @@
     "net_income": 235600000,
     "op_margin": 0.1426,
     "rev_growth": -0.0138,
-    "revenue": 3196600000
+    "revenue": 3196600000,
+    "z2": 2.8224,
+    "z2_zone": "safe"
    },
    "quarter": {
     "currency": "USD",
@@ -704,7 +729,7 @@
   },
   "c-fluence-energy": {
    "cik": 1868941,
-   "fetched": "2026-12-08T01:12:02Z",
+   "fetched": "2026-12-08T01:13:39Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000057/0001868941-26-000057-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1868941&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -732,19 +757,22 @@
   },
   "c-freeport-mcmoran": {
    "cik": 831259,
-   "fetched": "2026-12-08T01:11:57Z",
+   "fetched": "2026-12-08T01:13:34Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/0000831259-26-000012-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=831259&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
    "metrics": {
     "accn": "0000831259-26-000012",
+    "accruals": -0.0258,
+    "cash_conversion": 1.3512,
     "cfo": 5610000000,
     "currency": "USD",
     "dso": 14.1589,
     "dso_prev": 8.3821,
     "fy_end": "2025-12-31",
     "gross_margin": 0.2608,
-    "net_income": null,
+    "m_score": -1.842,
+    "net_income": 4152000000,
     "op_margin": 0.2588,
     "rev_growth": 0.0007,
     "revenue": 25186000000,
@@ -762,7 +790,7 @@
   },
   "c-ge-vernova": {
    "cik": 1996810,
-   "fetched": "2026-12-08T01:12:00Z",
+   "fetched": "2026-12-08T01:13:36Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/0001996810-26-000015-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1996810&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -799,7 +827,7 @@
   },
   "c-google-deepmind": {
    "cik": 1652044,
-   "fetched": "2026-12-08T01:11:47Z",
+   "fetched": "2026-12-08T01:13:21Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/0001652044-26-000018-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -809,24 +837,29 @@
     "cash_conversion": 1.2462,
     "cfo": 164713000000,
     "currency": "USD",
+    "dso": 56.9795,
+    "dso_prev": 54.5803,
     "fy_end": "2025-12-31",
+    "gross_margin": 0.5965,
     "net_income": 132170000000,
-    "revenue": null,
+    "op_margin": 0.3203,
+    "rev_growth": 0.1509,
+    "revenue": 402836000000,
     "z2": 6.7918,
     "z2_zone": "safe"
    },
    "quarter": {
     "currency": "USD",
-    "end": "2025-03-31",
-    "revenue": 90234000000,
-    "yoy": 0.12037646357665222
+    "end": "2026-09-30",
+    "revenue": 127577000000,
+    "yoy": 0.246526488577961
    },
    "source": "SEC EDGAR XBRL companyfacts",
    "ticker": "NASDAQ:GOOGL"
   },
   "c-hesai-group": {
    "cik": 1861737,
-   "fetched": "2026-12-08T01:11:50Z",
+   "fetched": "2026-12-08T01:13:25Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1861737/000110465926048025/0001104659-26-048025-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1861737&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -858,7 +891,7 @@
   },
   "c-innoviz-technologies": {
    "cik": 1835654,
-   "fetched": "2026-12-08T01:12:16Z",
+   "fetched": "2026-12-08T01:13:58Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1835654/000117891326000724/0001178913-26-000724-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835654&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -889,7 +922,7 @@
   },
   "c-intel-intel-foundry": {
    "cik": 50863,
-   "fetched": "2026-12-08T01:12:07Z",
+   "fetched": "2026-12-08T01:13:46Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/0000050863-26-000011-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=50863&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -920,7 +953,7 @@
   },
   "c-intrinsic": {
    "cik": 1652044,
-   "fetched": "2026-12-08T01:11:47Z",
+   "fetched": "2026-12-08T01:13:21Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/0001652044-26-000018-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -930,24 +963,29 @@
     "cash_conversion": 1.2462,
     "cfo": 164713000000,
     "currency": "USD",
+    "dso": 56.9795,
+    "dso_prev": 54.5803,
     "fy_end": "2025-12-31",
+    "gross_margin": 0.5965,
     "net_income": 132170000000,
-    "revenue": null,
+    "op_margin": 0.3203,
+    "rev_growth": 0.1509,
+    "revenue": 402836000000,
     "z2": 6.7918,
     "z2_zone": "safe"
    },
    "quarter": {
     "currency": "USD",
-    "end": "2025-03-31",
-    "revenue": 90234000000,
-    "yoy": 0.12037646357665222
+    "end": "2026-09-30",
+    "revenue": 127577000000,
+    "yoy": 0.246526488577961
    },
    "source": "SEC EDGAR XBRL companyfacts",
    "ticker": "NASDAQ:GOOGL"
   },
   "c-intuitive-surgical": {
    "cik": 1035267,
-   "fetched": "2026-12-08T01:12:04Z",
+   "fetched": "2026-12-08T01:13:42Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/0001035267-26-000010-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1035267&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -960,6 +998,8 @@
     "dso": 55.3881,
     "dso_prev": 53.5519,
     "fy_end": "2025-12-31",
+    "gross_margin": 0.66,
+    "m_score": -2.4361,
     "net_income": 2856000000,
     "op_margin": 0.2927,
     "rev_growth": 0.2051,
@@ -978,7 +1018,7 @@
   },
   "c-jabil": {
    "cik": 898293,
-   "fetched": "2026-12-08T01:11:51Z",
+   "fetched": "2026-12-08T01:13:26Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/0001628280-26-067038-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=898293&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -1008,7 +1048,7 @@
   },
   "c-kla": {
    "cik": 319201,
-   "fetched": "2026-12-08T01:12:06Z",
+   "fetched": "2026-12-08T01:13:45Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/0000319201-26-000027-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=319201&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -1022,7 +1062,7 @@
     "dso_prev": 67.9761,
     "fy_end": "2026-06-30",
     "gross_margin": 0.613,
-    "m_score": -2.0743,
+    "m_score": -2.0651,
     "net_income": 4830771000,
     "rev_growth": 0.1171,
     "revenue": 13579476000
@@ -1038,7 +1078,7 @@
   },
   "c-kodiak-ai": {
    "cik": 1853138,
-   "fetched": "2026-12-08T01:11:52Z",
+   "fetched": "2026-12-08T01:13:28Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1853138/000162828026016910/0001628280-26-016910-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1853138&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -1081,7 +1121,7 @@
   },
   "c-kratos-defense-security-solutions": {
    "cik": 1069258,
-   "fetched": "2026-12-08T01:11:54Z",
+   "fetched": "2026-12-08T01:13:30Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000013/0001069258-26-000013-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1069258&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -1099,6 +1139,7 @@
     "dso": 44.7171,
     "dso_prev": 37.7431,
     "fy_end": "2025-12-28",
+    "gross_margin": 0.2286,
     "net_income": 22000000,
     "op_margin": 0.019,
     "rev_growth": 0.1853,
@@ -1117,13 +1158,17 @@
   },
   "c-lam-research": {
    "cik": 707549,
-   "fetched": "2026-12-08T01:12:05Z",
+   "fetched": "2026-12-08T01:13:44Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/0000707549-26-000037-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=707549&type=10-K&dateb=&owner=include&count=40",
    "flags": [
     [
      "Days sales outstanding up more than 20%",
      "l-fin"
+    ],
+    [
+     "Beneish M-score above -1.78: earnings deserve a closer look",
+     "l-red"
     ]
    ],
    "metrics": {
@@ -1135,6 +1180,8 @@
     "dso": 83.8897,
     "dso_prev": 66.8813,
     "fy_end": "2026-06-28",
+    "gross_margin": 0.5047,
+    "m_score": -1.6762,
     "net_income": 7265396000,
     "op_margin": 0.3529,
     "rev_growth": 0.2602,
@@ -1153,13 +1200,17 @@
   },
   "c-marvell-technology": {
    "cik": 1835632,
-   "fetched": "2026-12-08T01:12:09Z",
+   "fetched": "2026-12-08T01:13:49Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/0001835632-26-000011-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835632&type=10-K&dateb=&owner=include&count=40",
    "flags": [
     [
      "Days sales outstanding up more than 20%",
      "l-fin"
+    ],
+    [
+     "Beneish M-score above -1.78: earnings deserve a closer look",
+     "l-red"
     ]
    ],
    "metrics": {
@@ -1172,6 +1223,7 @@
     "dso_prev": 65.0852,
     "fy_end": "2026-01-31",
     "gross_margin": 0.5102,
+    "m_score": -1.6048,
     "net_income": 2670100000,
     "op_margin": 0.1614,
     "rev_growth": 0.4209,
@@ -1190,7 +1242,7 @@
   },
   "c-meta": {
    "cik": 1326801,
-   "fetched": "2026-12-08T01:11:49Z",
+   "fetched": "2026-12-08T01:13:23Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/0001628280-26-003942-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -1222,7 +1274,7 @@
   },
   "c-micron-technology": {
    "cik": 723125,
-   "fetched": "2026-12-08T01:12:08Z",
+   "fetched": "2026-12-08T01:13:47Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -1259,7 +1311,7 @@
   },
   "c-micropolis-holding-micropolis-robotics": {
    "cik": 1993431,
-   "fetched": "2026-12-08T01:12:16Z",
+   "fetched": "2026-12-08T01:13:58Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1993431/000121390025040772/0001213900-25-040772-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1993431&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -1288,7 +1340,7 @@
   },
   "c-microsoft": {
    "cik": 789019,
-   "fetched": "2026-12-08T01:11:49Z",
+   "fetched": "2026-12-08T01:13:24Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -1301,6 +1353,7 @@
     "dso": 88.958,
     "dso_prev": 90.5685,
     "fy_end": "2026-06-30",
+    "gross_margin": 0.6794,
     "net_income": 133749000000,
     "op_margin": 0.4678,
     "rev_growth": 0.1779,
@@ -1319,7 +1372,7 @@
   },
   "c-mobileye": {
    "cik": 1910139,
-   "fetched": "2026-12-08T01:12:14Z",
+   "fetched": "2026-12-08T01:13:56Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/0001104659-26-014300-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1910139&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -1350,7 +1403,7 @@
   },
   "c-mp-materials": {
    "cik": 1801368,
-   "fetched": "2026-12-08T01:11:49Z",
+   "fetched": "2026-12-08T01:13:25Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/0001801368-26-000008-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1801368&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -1380,13 +1433,17 @@
   },
   "c-nebius-group": {
    "cik": 1513845,
-   "fetched": "2026-12-08T01:12:13Z",
+   "fetched": "2026-12-08T01:13:54Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/0001104659-26-052948-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1513845&type=10-K&dateb=&owner=include&count=40",
    "flags": [
     [
      "Days sales outstanding up more than 20%",
      "l-fin"
+    ],
+    [
+     "Beneish M-score above -1.78: earnings deserve a closer look",
+     "l-red"
     ]
    ],
    "metrics": {
@@ -1399,6 +1456,7 @@
     "dso_prev": 44.6776,
     "fy_end": "2025-12-31",
     "gross_margin": 0.6863,
+    "m_score": 10.415,
     "net_income": 82500000,
     "op_margin": -1.1546,
     "rev_growth": 4.7902,
@@ -1412,7 +1470,7 @@
   },
   "c-nova": {
    "cik": 1109345,
-   "fetched": "2026-12-08T01:12:16Z",
+   "fetched": "2026-12-08T01:13:58Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1109345/000117891326000504/0001178913-26-000504-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1109345&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -1439,7 +1497,7 @@
   },
   "c-nuscale-power": {
    "cik": 1822966,
-   "fetched": "2026-12-08T01:12:01Z",
+   "fetched": "2026-12-08T01:13:37Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000018/0001822966-26-000018-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1822966&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -1473,12 +1531,16 @@
   },
   "c-nvidia": {
    "cik": 1045810,
-   "fetched": "2026-12-08T01:11:45Z",
+   "fetched": "2026-12-08T01:13:20Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=10-K&dateb=&owner=include&count=40",
    "flags": [
     [
      "High accruals: profit well ahead of cash (above 10% of assets)",
+     "l-red"
+    ],
+    [
+     "Beneish M-score above -1.78: earnings deserve a closer look",
      "l-red"
     ]
    ],
@@ -1488,29 +1550,39 @@
     "cash_conversion": 0.8555,
     "cfo": 102718000000,
     "currency": "USD",
+    "dso": 65.0191,
+    "dso_prev": 64.5128,
     "fy_end": "2026-01-25",
+    "gross_margin": 0.7107,
+    "m_score": -1.152,
     "net_income": 120067000000,
-    "revenue": null,
+    "op_margin": 0.6038,
+    "rev_growth": 0.6547,
+    "revenue": 215938000000,
     "z2": 12.8537,
     "z2_zone": "safe"
    },
    "quarter": {
     "currency": "USD",
-    "end": "2020-01-26",
-    "revenue": 3105000000,
-    "yoy": 0.40816326530612246
+    "end": "2026-07-26",
+    "revenue": 96221000000,
+    "yoy": 1.0585114348672526
    },
    "source": "SEC EDGAR XBRL companyfacts",
    "ticker": "NASDAQ:NVDA"
   },
   "c-nvidia-gr00t-isaac": {
    "cik": 1045810,
-   "fetched": "2026-12-08T01:11:45Z",
+   "fetched": "2026-12-08T01:13:20Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=10-K&dateb=&owner=include&count=40",
    "flags": [
     [
      "High accruals: profit well ahead of cash (above 10% of assets)",
+     "l-red"
+    ],
+    [
+     "Beneish M-score above -1.78: earnings deserve a closer look",
      "l-red"
     ]
    ],
@@ -1520,24 +1592,30 @@
     "cash_conversion": 0.8555,
     "cfo": 102718000000,
     "currency": "USD",
+    "dso": 65.0191,
+    "dso_prev": 64.5128,
     "fy_end": "2026-01-25",
+    "gross_margin": 0.7107,
+    "m_score": -1.152,
     "net_income": 120067000000,
-    "revenue": null,
+    "op_margin": 0.6038,
+    "rev_growth": 0.6547,
+    "revenue": 215938000000,
     "z2": 12.8537,
     "z2_zone": "safe"
    },
    "quarter": {
     "currency": "USD",
-    "end": "2020-01-26",
-    "revenue": 3105000000,
-    "yoy": 0.40816326530612246
+    "end": "2026-07-26",
+    "revenue": 96221000000,
+    "yoy": 1.0585114348672526
    },
    "source": "SEC EDGAR XBRL companyfacts",
    "ticker": "NASDAQ:NVDA"
   },
   "c-nxp-semiconductors": {
    "cik": 1413447,
-   "fetched": "2026-12-08T01:12:14Z",
+   "fetched": "2026-12-08T01:13:56Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000008/0001413447-26-000008-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1413447&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -1570,7 +1648,7 @@
   },
   "c-oklo": {
    "cik": 1849056,
-   "fetched": "2026-12-08T01:12:01Z",
+   "fetched": "2026-12-08T01:13:37Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026018698/0001628280-26-018698-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1849056&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -1595,7 +1673,7 @@
   },
   "c-ouster": {
    "cik": 1816581,
-   "fetched": "2026-12-08T01:11:47Z",
+   "fetched": "2026-12-08T01:13:21Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026013313/0001628280-26-013313-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1816581&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -1631,7 +1709,7 @@
   },
   "c-pony-ai": {
    "cik": 1969302,
-   "fetched": "2026-12-08T01:11:52Z",
+   "fetched": "2026-12-08T01:13:29Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926046406/0001104659-26-046406-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1969302&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -1657,7 +1735,7 @@
   },
   "c-procept-biorobotics": {
    "cik": 1588978,
-   "fetched": "2026-12-08T01:11:55Z",
+   "fetched": "2026-12-08T01:13:32Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/0001588978-26-000009-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1588978&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -1689,7 +1767,7 @@
   },
   "c-qualcomm": {
    "cik": 804328,
-   "fetched": "2026-12-08T01:11:46Z",
+   "fetched": "2026-12-08T01:13:20Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/0000804328-26-000128-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=804328&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -1707,7 +1785,9 @@
     "net_income": 13628000000,
     "op_margin": 0.2008,
     "rev_growth": -0.0263,
-    "revenue": 43120000000
+    "revenue": 43120000000,
+    "z2": 4.5897,
+    "z2_zone": "safe"
    },
    "quarter": {
     "currency": "USD",
@@ -1720,7 +1800,7 @@
   },
   "c-quanta-services": {
    "cik": 1050915,
-   "fetched": "2026-12-08T01:12:02Z",
+   "fetched": "2026-12-08T01:13:38Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1050915/000105091526000006/0001050915-26-000006-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1050915&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -1752,10 +1832,14 @@
   },
   "c-red-cat-holdings": {
    "cik": 748268,
-   "fetched": "2026-12-08T01:11:54Z",
+   "fetched": "2026-12-08T01:13:31Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/748268/000162828026019861/0001628280-26-019861-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=748268&type=10-K&dateb=&owner=include&count=40",
    "flags": [
+    [
+     "High accruals: profit well ahead of cash (above 10% of assets)",
+     "l-red"
+    ],
     [
      "Days sales outstanding up more than 20%",
      "l-fin"
@@ -1763,11 +1847,13 @@
    ],
    "metrics": {
     "accn": "0001628280-26-019861",
-    "cfo": null,
+    "accruals": 0.1059,
+    "cfo": -89134000,
     "currency": "USD",
     "dso": 234.3926,
     "dso_prev": 89.2463,
     "fy_end": "2025-12-31",
+    "gross_margin": 0.0313,
     "net_income": -72075000,
     "op_margin": -1.6351,
     "rev_growth": 1.2835,
@@ -1786,7 +1872,7 @@
   },
   "c-sandisk": {
    "cik": 2023554,
-   "fetched": "2026-12-08T01:12:08Z",
+   "fetched": "2026-12-08T01:13:48Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/0001628280-26-057406-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2023554&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -1828,7 +1914,7 @@
   },
   "c-serve-robotics": {
    "cik": 1832483,
-   "fetched": "2026-12-08T01:11:56Z",
+   "fetched": "2026-12-08T01:13:33Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1832483/000183248326000010/0001832483-26-000010-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1832483&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -1845,6 +1931,7 @@
     "dso": 117.169,
     "dso_prev": 17.5152,
     "fy_end": "2025-12-31",
+    "gross_margin": -5.8023,
     "net_income": -101361000,
     "op_margin": -42.5383,
     "rev_growth": 0.4622,
@@ -1863,7 +1950,7 @@
   },
   "c-stmicroelectronics": {
    "cik": 932787,
-   "fetched": "2026-12-08T01:12:14Z",
+   "fetched": "2026-12-08T01:13:55Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/0000932787-26-000009-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=932787&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -1891,7 +1978,7 @@
   },
   "c-super-micro-computer": {
    "cik": 1375365,
-   "fetched": "2026-12-08T01:12:12Z",
+   "fetched": "2026-12-08T01:13:53Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/0001375365-26-000022-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1375365&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -1936,7 +2023,7 @@
   },
   "c-symbotic": {
    "cik": 1837240,
-   "fetched": "2026-12-08T01:12:03Z",
+   "fetched": "2026-12-08T01:13:41Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/0001837240-26-000049-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1837240&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -1974,7 +2061,7 @@
   },
   "c-synopsys": {
    "cik": 883241,
-   "fetched": "2026-12-08T01:12:06Z",
+   "fetched": "2026-12-08T01:13:45Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/0000883241-25-000028-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=883241&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -2011,7 +2098,7 @@
   },
   "c-talen-energy": {
    "cik": 1622536,
-   "fetched": "2026-12-08T01:12:00Z",
+   "fetched": "2026-12-08T01:13:36Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000017/0001622536-26-000017-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1622536&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -2046,7 +2133,7 @@
   },
   "c-tesla-optimus": {
    "cik": 1318605,
-   "fetched": "2026-12-08T01:11:48Z",
+   "fetched": "2026-12-08T01:13:22Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/0001628280-26-003952-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1318605&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -2078,7 +2165,7 @@
   },
   "c-texas-instruments": {
    "cik": 97476,
-   "fetched": "2026-12-08T01:12:10Z",
+   "fetched": "2026-12-08T01:13:50Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/0000097476-26-000059-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=97476&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -2091,6 +2178,8 @@
     "dso": 40.5212,
     "dso_prev": 40.1148,
     "fy_end": "2025-12-31",
+    "gross_margin": 0.5702,
+    "m_score": -2.6663,
     "net_income": 5001000000,
     "op_margin": 0.3406,
     "rev_growth": 0.1305,
@@ -2109,7 +2198,7 @@
   },
   "c-tower-semiconductor": {
    "cik": 928876,
-   "fetched": "2026-12-08T01:12:15Z",
+   "fetched": "2026-12-08T01:13:57Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/0001178913-26-002318-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=928876&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -2147,34 +2236,45 @@
   },
   "c-universal-robots-teradyne-robotics": {
    "cik": 97210,
-   "fetched": "2026-12-08T01:11:51Z",
+   "fetched": "2026-12-08T01:13:27Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/97210/000119312526059002/0001193125-26-059002-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=97210&type=10-K&dateb=&owner=include&count=40",
-   "flags": [],
+   "flags": [
+    [
+     "Days sales outstanding up more than 20%",
+     "l-fin"
+    ]
+   ],
    "metrics": {
     "accn": "0001193125-26-059002",
     "accruals": -0.0305,
     "cash_conversion": 1.2173,
     "cfo": 674415000,
     "currency": "USD",
+    "dso": 90.038,
+    "dso_prev": 61.0205,
     "fy_end": "2025-12-31",
+    "gross_margin": 0.5822,
+    "m_score": -2.2044,
     "net_income": 554047000,
-    "revenue": null,
+    "op_margin": 0.2038,
+    "rev_growth": 0.1313,
+    "revenue": 3190024000,
     "z2": 5.0473,
     "z2_zone": "safe"
    },
    "quarter": {
     "currency": "USD",
-    "end": "2020-12-31",
-    "revenue": 758968000,
-    "yoy": 0.15934927060261206
+    "end": "2026-09-27",
+    "revenue": 1305950000,
+    "yoy": 0.6977808400826822
    },
    "source": "SEC EDGAR XBRL companyfacts",
    "ticker": "NASDAQ:TER"
   },
   "c-usa-rare-earth": {
    "cik": 1970622,
-   "fetched": "2026-12-08T01:11:56Z",
+   "fetched": "2026-12-08T01:13:33Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/0001970622-26-000021-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1970622&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -2187,7 +2287,9 @@
     "gross_margin": 0.1187,
     "net_income": -297559000,
     "op_margin": -36.2161,
-    "revenue": 1643000
+    "revenue": 1643000,
+    "z2": 3.5932,
+    "z2_zone": "safe"
    },
    "quarter": {
     "currency": "USD",
@@ -2199,7 +2301,7 @@
   },
   "c-vertiv": {
    "cik": 1674101,
-   "fetched": "2026-12-08T01:12:03Z",
+   "fetched": "2026-12-08T01:13:40Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/0001674101-26-000008-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1674101&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
@@ -2232,7 +2334,7 @@
   },
   "c-vistra": {
    "cik": 1692819,
-   "fetched": "2026-12-08T01:11:59Z",
+   "fetched": "2026-12-08T01:13:36Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/0001692819-26-000006-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1692819&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -2268,7 +2370,7 @@
   },
   "c-vnet-group": {
    "cik": 1508475,
-   "fetched": "2026-12-08T01:12:04Z",
+   "fetched": "2026-12-08T01:13:43Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1508475/000110465926044361/0001104659-26-044361-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1508475&type=10-K&dateb=&owner=include&count=40",
    "flags": [
@@ -2294,7 +2396,7 @@
   },
   "c-weride": {
    "cik": 1867729,
-   "fetched": "2026-12-08T01:11:52Z",
+   "fetched": "2026-12-08T01:13:29Z",
    "filing": "https://www.sec.gov/Archives/edgar/data/1867729/000119312525062519/0001193125-25-062519-index.htm",
    "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1867729&type=10-K&dateb=&owner=include&count=40",
    "flags": [],
