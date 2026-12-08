@@ -40,18 +40,23 @@ def days(a, b):
 
 
 def series(facts, key):
-    """All usable USD facts for the first tag that has data, as a list of dicts."""
+    """Usable facts for every tag of a concept, each marked with its tag's rank (0 = preferred).
+    Companies switch tags over the years (NVIDIA moved from Revenues to the ASC 606 tag), so all are kept
+    and the preferred tag wins only where two tags report the same period."""
+    out = []
     for ns in ('us-gaap', 'ifrs-full'):
-        for tag in TAGS[key]:
+        for rank, tag in enumerate(TAGS[key]):
             t = facts.get(ns, {}).get(tag)
             if not t:
                 continue
             units = t.get('units', {})
-            vals = units.get('USD') or next((v for u, v in units.items() if re.fullmatch(r'[A-Z]{3}', u)), None)
             cur = 'USD' if units.get('USD') else next((u for u in units if re.fullmatch(r'[A-Z]{3}', u)), None)
-            if vals:
-                return [dict(v, _cur=cur, _tag=tag) for v in vals if v.get('form') in ('10-K', '10-K/A', '10-Q', '20-F', '20-F/A', '40-F', '6-K')]
-    return []
+            if not cur:
+                continue
+            out += [dict(v, _cur=cur, _tag=tag, _rank=rank) for v in units[cur] if v.get('form') in ('10-K', '10-K/A', '10-Q', '20-F', '20-F/A', '40-F', '6-K')]
+        if out:
+            break
+    return out
 
 
 def annual(facts):
@@ -64,19 +69,20 @@ def annual(facts):
             if k in FLOW:
                 if not v.get('start') or not (330 <= days(v['start'], v['end']) <= 400):
                     continue
-            out.setdefault(v['end'], {}).setdefault(k, (v['filed'], v['val'], v['_cur'], v.get('accn')))
-            prev = out[v['end']][k]
-            if v['filed'] > prev[0]:  # the latest filing for that period wins (restatements)
-                out[v['end']][k] = (v['filed'], v['val'], v['_cur'], v.get('accn'))
+            cand = (-v['_rank'], v['filed'], v['val'], v['_cur'], v.get('accn'))
+            prev = out.setdefault(v['end'], {}).get(k)
+            if prev is None or cand[:2] > prev[:2]:  # preferred tag first, then the latest filing (restatements)
+                out[v['end']][k] = cand
     ends = sorted(e for e in out if 'revenue' in out[e] or 'net_income' in out[e])
-    return [(e, {k: x[1] for k, x in out[e].items()}, next(iter(out[e].values()))[2], max(x[3] or '' for x in out[e].values())) for e in ends[-2:]]
+    return [(e, {k: x[2] for k, x in out[e].items()}, next(iter(out[e].values()))[3], max(x[4] or '' for x in out[e].values())) for e in ends[-2:]]
 
 
 def latest_quarter(facts):
     q = {}
     for v in series(facts, 'revenue'):
         if v.get('start') and 80 <= days(v['start'], v['end']) <= 100:
-            q[v['end']] = (v['val'], v['_cur'])
+            if v['end'] not in q or (-v['_rank'], v['filed']) > q[v['end']][2]:
+                q[v['end']] = (v['val'], v['_cur'], (-v['_rank'], v['filed']))
     if not q:
         return None
     e = max(q)
