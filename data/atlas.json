@@ -21887,7 +21887,9 @@
 "website": "",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Bearing rings and finished bearings, EV steering and braking parts, air-conditioning piping, planetary roller screws and reducer bearings for humanoid robots"
+},
 "sources": [
 [
 "Gelonghui — 五洲新春:新三大件成型 (2026)",
@@ -21900,6 +21902,14 @@
 [
 "humanoid.guide — Who actually builds the joints? The humanoid actuator supplier landscape (2026)",
 "https://humanoid.guide/humanoid-actuator-supplier-landscape/"
+],
+[
+"Eastmoney — Hualong Securities note on Wuzhou Xinchun Q3 2026 report (2026-11-01)",
+"https://data.eastmoney.com/report/info/AP202611011831293979.html"
+],
+[
+"Gelonghui — Wuzhou Xinchun roller-screw plant",
+"https://m.gelonghui.com/p/5401207"
 ]
 ],
 "tags": [],
@@ -21908,6 +21918,15 @@
 "std": "Components",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Shared precision machining (heat treatment, grinding) across bearings and screws. Building a plant for 2.1 million humanoid planetary roller screws a year and passed Tesla Optimus core-supplier review.",
+"financials": {
+"period": "Q1-Q3 2026",
+"revenue": "CNY 2.25B",
+"growth": "-15.45% YoY",
+"profit": "net income CNY 983M (incl. ~CNY 1.07B fair-value gain)",
+"other": "robot component revenue ~CNY 20M in H1 2026",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "news": [],
@@ -21940,7 +21959,9 @@
 "website": "",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Stepper, coreless, brushless DC and servo motors, drives, precision gearboxes, lead screws, encoders, LED lighting control, power control systems"
+},
 "sources": [
 [
 "Stockstar — 鸣志电器2026年半年度报告全文 (2026-08-25)",
@@ -21949,6 +21970,10 @@
 [
 "36Kr Europe — The 5,000-unit order for Tesla's robots has been finalized, and the factory audit is imminent (2026-09-18)",
 "https://eu.36kr.com/en/p/3987206969546624"
+],
+[
+"Stockstar — Moons' Electric 2026 interim report (2026-08-25)",
+"https://wap.stockstar.com/detail/SN2026082500045399"
 ]
 ],
 "tags": [],
@@ -21957,6 +21982,15 @@
 "std": "Components",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "About 30 years in motion control with an integrated motor, drive and control approach, supplying frameless motors, micro servos and joint parts for humanoid hands and joints.",
+"financials": {
+"period": "H1 2026",
+"revenue": "CNY 1.57B",
+"growth": "+19.2% YoY",
+"profit": "net income CNY 37.2M",
+"other": "robot-application motion-control revenue +58% YoY",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "news": [],
@@ -21989,10 +22023,20 @@
 "website": "linkerbot.cn",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Linker Hand dexterous hands (O6, L6, L20, O30, L30 Pro), Linker Arm P7, Linker Humanoid, motion-tracking and force-feedback gloves, LinkerSkillNet data platform"
+},
 "sources": [
 [
 "Reuters via VnExpress — China robot-hand-building unicorn Linkerbot targets $6B valuation (2026-05-04)",
+"https://e.vnexpress.net/news/world/china-robot-hand-building-unicorn-linkerbot-targets-6b-valuation-5069601.html"
+],
+[
+"Linkerbot — homepage",
+"https://www.linkerbot.cn"
+],
+[
+"VnExpress (Reuters) — Linkerbot targets $6B valuation (2026-05)",
 "https://e.vnexpress.net/news/world/china-robot-hand-building-unicorn-linkerbot-targets-6b-valuation-5069601.html"
 ]
 ],
@@ -22002,6 +22046,11 @@
 "std": "Components",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Tendon-driven, linkage and direct-drive hands with in-house joint modules, motors and reducers. LinkerSkillNet turns human skills into reusable hand skills (500+ so far).",
+"financials": {
+"other": "output ~5,000 hands per month (May 2026)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -22045,7 +22094,9 @@
 "website": "paxini.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "PX-6AX and PX-3AX tactile sensors, DexH13 and GMH18 dexterous hands, TORA ONE tactile humanoid, OmniSharing DB embodied dataset, data-capture gloves"
+},
 "sources": [
 [
 "Caixin Global — Robot sensor startup PaXini raises $145 million, tops $1.4 billion valuation (2026-03-07)",
@@ -22058,6 +22109,14 @@
 [
 "TMTPost — 独家对话帕西尼许晋诚 (2026-04-24)",
 "https://www.tmtpost.com/7966743.html"
+],
+[
+"PaXini — homepage",
+"https://www.paxini.com"
+],
+[
+"Caixin Global — PaXini raises $145 million (2026-03-07)",
+"https://www.caixinglobal.com/2026-03-07/robot-sensor-startup-paxini-raises-145-million-tops-14-billion-valuation-102420414.html"
 ]
 ],
 "tags": [],
@@ -22066,6 +22125,7 @@
 "std": "Components",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "6D Hall-array multidimensional tactile sensing chips. It cut tactile sensor cost sharply and collects touch data from workers in its own data factories.",
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -22116,7 +22176,9 @@
 "website": "jaka.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "JAKA Zu, S, A and Mini collaborative robots, K1 and Lumi general-purpose robots, EVO embodied-AI platform, JAKA vision and force sensors"
+},
 "sources": [
 [
 "10jqka — 节卡机器人获新一轮股权融资 临港数科基金领投 (2026-03-30)",
@@ -22124,6 +22186,14 @@
 ],
 [
 "The Robot Report — JAKA Robotics raises $150M for collaborative robots (2022-07-21)",
+"https://www.therobotreport.com/jaka-robotics-raises-150m-for-collaborative-robots/"
+],
+[
+"JAKA — homepage",
+"https://www.jaka.com"
+],
+[
+"The Robot Report — JAKA raises $150M for collaborative robots",
 "https://www.therobotreport.com/jaka-robotics-raises-150m-for-collaborative-robots/"
 ]
 ],
@@ -22133,6 +22203,11 @@
 "std": "Industrial arms and cobots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Collaborative arms with integrated force control, torque-feedback collision detection and vision, extended into embodied AI with perception and decision models.",
+"financials": {
+"other": "10,000+ cobots in operation (company claim, older figure)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -22177,10 +22252,20 @@
 "website": "eliterobots.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "CS series cobots (3-30 kg), CP palletizer, CW welding, M-Bot mobile manipulators, M-Spark AMR chassis, general-purpose embodied robots"
+},
 "sources": [
 [
 "PEdaily — 艾利特机器人完成6亿元D+轮融资 (2026-03-25)",
+"https://news.pedaily.cn/202603/562059.shtml"
+],
+[
+"Elite Robots — homepage",
+"https://www.eliterobots.com"
+],
+[
+"Pedaily — Elite Robots RMB 600M D+ round (2026-03-25)",
 "https://news.pedaily.cn/202603/562059.shtml"
 ]
 ],
@@ -22190,6 +22275,11 @@
 "std": "Industrial arms and cobots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "In-house stack from operating system to joint modules. Its VLA+T architecture adds torque-aware perception to a vision-language-action model for force-sensitive tasks.",
+"financials": {
+"other": "20,000+ units deployed (company claim)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -22233,7 +22323,9 @@
 "website": "hairobotics.com",
 "stage": "pipeline",
 "stage_label": "IPO pipeline",
-"profile": {},
+"profile": {
+"products": "HaiPick Climb rack-climbing AS/RS, HaiPick Systems 1-3, HaiPick Light, ACR robots, HaiQ software platform, workstations"
+},
 "sources": [
 [
 "iFeng — 一年营收超20亿元,海柔创新冲刺箱式仓储机器人第一股 (2026-11-06)",
@@ -22246,6 +22338,14 @@
 [
 "The Bamboo Works — Despite years of losses, Hai Robotics has some strong selling points (2026-02)",
 "https://thebambooworks.com/despite-years-of-losses-hai-robotics-has-some-strong-selling-points/"
+],
+[
+"Ifeng Finance — Hai Robotics prospectus analysis (2026)",
+"https://finance.ifeng.com/c/8xq3cqYuzKM"
+],
+[
+"Hai Robotics — homepage",
+"https://www.hairobotics.com"
 ]
 ],
 "tags": [],
@@ -22254,6 +22354,15 @@
 "std": "Mobile robots and logistics automation",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Autonomous case-handling robots that climb racks up to about 15 m to fetch totes for goods-to-person picking, a model it pioneered in 2017.",
+"financials": {
+"period": "H1 2026",
+"revenue": "CNY 1.12B",
+"growth": "+70.2% YoY",
+"profit": "net loss CNY 431M",
+"other": "gross margin 34.4%",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -22330,7 +22439,9 @@
 "website": "quicktron.com",
 "stage": "pipeline",
 "stage_label": "IPO pipeline",
-"profile": {},
+"profile": {
+"products": "Bin-to-person, pallet-to-person and shelf-to-person AMR systems (M, C, F, A series), QuickBin, QuickCube, robot forklifts, warehouse software"
+},
 "sources": [
 [
 "The Standard — Alibaba-backed Quicktron Robotics kick-starts HK listing (2025-09-02)",
@@ -22339,6 +22450,14 @@
 [
 "KrASIA — Quicktron files for Hong Kong IPO (2025-09-03)",
 "https://kr-asia.com/pulses/157076"
+],
+[
+"Quicktron — homepage",
+"https://www.quicktron.com"
+],
+[
+"The Standard — Alibaba-backed Quicktron kick-starts HK listing",
+"https://thestandard.com.hk/finance/article/310546/alibaba-backed-quicktron-robotics-kick-starts-hk-listing"
 ]
 ],
 "tags": [],
@@ -22347,6 +22466,11 @@
 "std": "Mobile robots and logistics automation",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Autonomous mobile robots guided by proprietary software, sensors and AI to navigate warehouses, fulfilment centres and factories.",
+"financials": {
+"other": "45,000+ AMR installations (company claim)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [],
@@ -22376,7 +22500,9 @@
 "website": "seer-group.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Robot controllers and software (Robot Brain), autonomous forklifts, lifting, bin-handling and cleaning robots, fleet-management platform"
+},
 "sources": [
 [
 "EqualOcean — SEER Robotics' overseas revenue nearly triples (2026-08-18)",
@@ -22385,6 +22511,14 @@
 [
 "36Kr — 浙大系创业者冲港股IPO,仙工智能招股书五大看点 (2026-06-17)",
 "https://www.36kr.com/p/3857011810112521"
+],
+[
+"EqualOcean — SEER Robotics H1 2026 results (2026-08-18)",
+"https://equalocean.com/news/2026081822120"
+],
+[
+"SEER Robotics — homepage",
+"https://seer-robotics.ai/"
 ]
 ],
 "tags": [],
@@ -22393,6 +22527,15 @@
 "std": "Mobile robots and logistics automation",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "General-purpose robot controller for perception, positioning, decision and motion control, plus end-to-end and VLA models. Ranked first globally in smart robot controllers in 2025 with about 25% share.",
+"financials": {
+"period": "H1 2026",
+"revenue": "CNY 264M",
+"growth": "+67.5% YoY",
+"profit": "net loss CNY 37.9M",
+"other": "gross margin 46.6%",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -22469,7 +22612,9 @@
 "website": "booster.tech",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "T1 and K1 humanoids, T2 development platform, Booster Studio, Booster App, Agent Store, RoboCup and education solutions"
+},
 "sources": [
 [
 "Huxiu — 加速进化官宣近10亿元融资 (2026-04-17)",
@@ -22477,6 +22622,14 @@
 ],
 [
 "Caixin Global — China's Booster Robotics lands new funding as it hits a winning streak (2025-07-25)",
+"https://www.caixinglobal.com/2025-07-25/chinas-booster-robotics-lands-new-funding-as-it-hits-a-winning-streak-102344904.html"
+],
+[
+"Booster Robotics — homepage",
+"https://www.booster.tech"
+],
+[
+"Caixin Global — Booster Robotics lands new funding (2025-07-25)",
 "https://www.caixinglobal.com/2025-07-25/chinas-booster-robotics-lands-new-funding-as-it-hits-a-winning-streak-102344904.html"
 ]
 ],
@@ -22486,6 +22639,7 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "In-house humanoid hardware and motion-control algorithms with an agent-based software layer for research, education and robot soccer.",
 "tier": "early",
 "region": "cn",
 "founders": [
@@ -22530,7 +22684,9 @@
 "website": "gotokepler.com",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "K2 Hornet industrial humanoid (52 DoF, 30 kg dual-arm payload, 8-hour battery) for manufacturing, warehousing and special operations"
+},
 "sources": [
 [
 "PEdaily — 开普勒机器人完成Pre-A+轮融资 (2025-06-30)",
@@ -22538,6 +22694,10 @@
 ],
 [
 "EqualOcean — Inside Kepler: focusing on the industrial implementation of embodied AI (2026-05-13)",
+"https://equalocean.com/news/2026051321887-inside-kepler-focusing-industrial-implementation-embodied-ai"
+],
+[
+"EqualOcean — Inside Kepler (2026-05-13)",
 "https://equalocean.com/news/2026051321887-inside-kepler-focusing-industrial-implementation-embodied-ai"
 ]
 ],
@@ -22547,6 +22707,7 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "In-house planetary roller-screw and rotary actuators, six-axis force-sensing wrists and dexterous hands, with a vision-tactile-language-action data approach.",
 "tier": "early",
 "region": "cn",
 "founders": [
@@ -22615,10 +22776,16 @@
 "website": "magiclab.top",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "General-purpose humanoid and quadruped robots for industrial, commercial and home use"
+},
 "sources": [
 [
 "Jiemian — 管理团队调整不到一周,魔法原子完成新一轮5亿元融资 (2026-03-10)",
+"https://m.jiemian.com/article/14090359.html"
+],
+[
+"Jiemian — MagicLab RMB 500M A round (2026-03)",
 "https://m.jiemian.com/article/14090359.html"
 ]
 ],
@@ -22628,6 +22795,7 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Embodied large-model development and an embodied data platform for its humanoids and quadrupeds.",
 "tier": "early",
 "region": "cn",
 "founders": [
@@ -22706,7 +22874,9 @@
 "website": "picklerobot.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Pickle Unload System robots for trucks, trailers and containers, Dill Autonomy Engine software, performance dashboards"
+},
 "sources": [
 [
 "The Robot Report — Pickle Robot gets orders for over 30 unloading systems plus $50M in funding (2024-11-21)",
@@ -22719,6 +22889,14 @@
 [
 "MIT News — Robots that spare warehouse workers the heavy lifting (2025-12-05)",
 "https://news.mit.edu/2025/robots-spare-warehouse-workers-heavy-lifting-1205"
+],
+[
+"Pickle Robot — homepage",
+"https://www.picklerobot.com"
+],
+[
+"The Robot Report — Pickle Robot gets orders for over 30 unloading systems",
+"https://www.therobotreport.com/pickle-robot-gets-orders-over-30-unloading-systems-plus-50m-funding/"
 ]
 ],
 "tags": [],
@@ -22727,6 +22905,11 @@
 "std": "Mobile robots and logistics automation",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Dill Autonomy Engine combines classical optimal control with generative AI foundation models and multi-camera machine vision to unload mixed, non-palletised freight.",
+"financials": {
+"other": "orders for 30+ robots from six customers (Q3 2024)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -22823,7 +23006,9 @@
 "website": "cocodelivery.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Coco and Coco 2 sidewalk delivery robots, delivery service for merchants and platforms, robot advertising"
+},
 "sources": [
 [
 "TechCrunch — Sam Altman-backed Coco Robotics raises $80M (2025-06-11)",
@@ -22831,6 +23016,14 @@
 ],
 [
 "Sacra — Coco Robotics company profile (accessed 2026-12-07)",
+"https://sacra.com/c/coco-robotics"
+],
+[
+"Coco Robotics — homepage",
+"https://www.cocodelivery.com"
+],
+[
+"Sacra — Coco Robotics",
 "https://sacra.com/c/coco-robotics"
 ]
 ],
@@ -22840,6 +23033,11 @@
 "std": "Mobile robots and logistics automation",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Cameras and LiDAR build real-time 3D maps, with remote operators taking over in under 300 ms and supervising several robots at once.",
+"financials": {
+"other": "500K deliveries, 1K robots produced (company site)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -22898,7 +23096,9 @@
 "website": "chefrobotics.ai",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "AI food assembly robots for meal production lines, offered as robotics-as-a-service with upgrades, field service and monitoring"
+},
 "sources": [
 [
 "The Robot Report — Chef Robotics brings in $43M (Mar 2025)",
@@ -22911,6 +23111,14 @@
 [
 "TechCrunch — Chef Robotics escaped the robot cooking graveyard (Apr 2026)",
 "https://techcrunch.com/2026/04/17/chef-robotics-escaped-the-robot-cooking-graveyard-and-says-its-thriving-heres-why/"
+],
+[
+"Chef Robotics — homepage",
+"https://www.chefrobotics.ai"
+],
+[
+"The Robot Report — Chef Robotics brings in $43M",
+"https://www.therobotreport.com/chef-robotics-brings-in-43m-to-deploy-more-food-assembly-robots/"
 ]
 ],
 "tags": [],
@@ -22919,6 +23127,11 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "ChefOS physical AI software that lets robot arms pick and place variable real food and improves with field data.",
+"financials": {
+"other": "98.6M servings produced (company site)",
+"verify": "S"
+},
 "tier": "early",
 "region": "us",
 "founders": [
@@ -22963,7 +23176,9 @@
 "website": "diligentrobots.com",
 "stage": "acq",
 "stage_label": "Acquired",
-"profile": {},
+"profile": {
+"products": "Moxi hospital logistics robot delivering lab samples, medications and supplies"
+},
 "sources": [
 [
 "TechCrunch — Why Serve Robotics is acquiring a hospital assistant robot company (2026-01-20)",
@@ -22972,6 +23187,10 @@
 [
 "24/7 Wall St. — Serve Robotics Q3 2026 earnings (2026-11-05)",
 "https://247wallst.com/cards/serve-robotics-q3-2026-earnings-serv-01m6ps7fbax28mwmzw6m4hq3tv"
+],
+[
+"Diligent Robotics — homepage",
+"https://www.diligentrobots.com"
 ]
 ],
 "tags": [],
@@ -22980,6 +23199,7 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Mobile manipulation with social intelligence and human-guided learning for working among clinical staff. Acquired by Serve Robotics in January 2026.",
 "tier": "other",
 "region": "us",
 "founders": [
@@ -23038,7 +23258,9 @@
 "website": "simbe.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Tally shelf-scanning robot, Tally Spot fixed sensors, Tally RFID, store intelligence platform, mobile app, Brand Insights, Virtual Tour"
+},
 "sources": [
 [
 "The Robot Report — Simbe raises $50M Series C, expands retail and wholesale inventory robotics (2024-10-24)",
@@ -23047,6 +23269,14 @@
 [
 "Fortune — Goldman Sachs-backed Simbe raises $50M Series C (2024-10-24)",
 "https://fortune.com/2024/10/24/goldman-sachs-simbe-series-c-robot-business/"
+],
+[
+"Simbe — homepage",
+"https://www.simberobotics.com"
+],
+[
+"The Robot Report — Simbe raises $50M Series C",
+"https://www.therobotreport.com/simbe-raises-50m-series-c-expands-retail-wholesale-inventory-robotics/"
 ]
 ],
 "tags": [],
@@ -23055,6 +23285,7 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Computer vision, RFID and fixed sensors combined with AI prioritisation to track stock, pricing and placement. Tally localises within 1-2 inches in large stores.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -23099,7 +23330,9 @@
 "website": "foundation.bot",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "Phantom humanoid robots (MK1, MKII) and Cortex II robot intelligence, sold as robots-as-a-service for heavy industry and defence"
+},
 "sources": [
 [
 "Humanoids Daily — Foundation missed payroll, Pathak $4.6M loan (2026-11-15)",
@@ -23116,6 +23349,14 @@
 [
 "Inc. — Trump-linked startup missed payroll twice (2026-11-16)",
 "https://www.inc.com/chloe-rosenberg/trump-linked-startup-missed-payroll-twice-ceo-house-loan-was-not-first-red-flag/91437163"
+],
+[
+"Foundation — homepage",
+"https://www.foundation.bot"
+],
+[
+"Sacra — Foundation",
+"https://sacra.com/c/foundation"
 ]
 ],
 "tags": [],
@@ -23124,6 +23365,7 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Builds both humanoid hardware with cycloidal actuators and its own AI stack pairing language models with proprietary action models.",
 "tier": "early",
 "region": "us",
 "founders": [
@@ -23214,7 +23456,9 @@
 "website": "personainc.ai",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "Humanoid robots for shipbuilding and heavy manufacturing, offered as robots-as-a-service"
+},
 "sources": [
 [
 "VCBeast — Persona AI Form D (filed 2026-09-14)",
@@ -23227,6 +23471,10 @@
 [
 "Dealroom — Daiwa House Growth Fund backs Persona AI (2026-10-02)",
 "https://dealroom.co/news/158471-daiwa-house-growth-fund-backs-texas-humanoid-robot-maker-persona-ai/"
+],
+[
+"The Robot Report — Persona AI raises $27M",
+"https://www.therobotreport.com/persona-ai-raises-27m-develops-purpose-built-humanoid-robots-shipyards/"
 ]
 ],
 "tags": [],
@@ -23235,6 +23483,7 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Purpose-built industrial humanoids aiming to combine industrial-grade precision with human-like dexterity for welding-yard and factory tasks.",
 "tier": "early",
 "region": "us",
 "founders": [
@@ -23323,7 +23572,9 @@
 "website": "reflexrobotics.com",
 "stage": "seed",
 "stage_label": "Pre-seed / seed",
-"profile": {},
+"profile": {
+"products": "General-purpose wheeled humanoid with two arms on a mobile base for warehouse and industrial material handling (50 lb payload)"
+},
 "sources": [
 [
 "The Robot Report — RBR50 2025: Reflex wheeled mobile manipulator",
@@ -23332,6 +23583,14 @@
 [
 "Humanoid Guide — Reflex",
 "https://humanoid.guide/product/reflex/"
+],
+[
+"Reflex Robotics — homepage",
+"https://www.reflexrobotics.com"
+],
+[
+"The Robot Report — RBR50 2025 Reflex Robotics",
+"https://www.therobotreport.com/rbr50-company-2025/wheeled-mobile-manipulator-uses-teleoperation-to-multi-task/"
 ]
 ],
 "tags": [],
@@ -23340,6 +23599,7 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Wheeled design avoids legged locomotion. A supervised reliability layer gives real-time oversight, and Reflex Intelligence policies learn from supervised work across shifts.",
 "tier": "early",
 "region": "us",
 "founders": [],
@@ -23369,10 +23629,16 @@
 "website": "graymatter-robotics.com",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "AI-powered robot cells for sanding, grinding, polishing and spray coating of manufactured parts"
+},
 "sources": [
 [
 "Los Angeles Business Journal — GrayMatter Robotics raises $45M (2024-06-24)",
+"https://labusinessjournal.com/featured/graymatter-robotics-raises-45m/"
+],
+[
+"LA Business Journal — GrayMatter Robotics raises $45M",
 "https://labusinessjournal.com/featured/graymatter-robotics-raises-45m/"
 ]
 ],
@@ -23382,6 +23648,7 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Robots 3D-scan each part and use physics-informed AI to generate tool paths that adapt to curves and surface irregularities without manual programming.",
 "tier": "early",
 "region": "us",
 "founders": [
@@ -23426,7 +23693,9 @@
 "website": "builtrobotics.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "RPD 35 and RPS 25 autonomous pile-driving robots for utility-scale solar, autonomy kits for heavy construction equipment"
+},
 "sources": [
 [
 "The Robot Report — Built Robotics digs up $64M for construction vehicle autonomy kits (2022-04-07)",
@@ -23435,6 +23704,10 @@
 [
 "Wikiwand — Built Robotics (accessed 2026-12-07)",
 "https://www.wikiwand.com/en/articles/Built_Robotics"
+],
+[
+"Built Robotics — homepage",
+"https://www.builtrobotics.com"
 ]
 ],
 "tags": [],
@@ -23443,6 +23716,11 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "AI-guided piling with coordinated robot fleets that can run 24 hours a day, an 8-layer safety system and survey-grade placement accuracy.",
+"financials": {
+"other": "40 deployments, 50,000 operating hours (company site)",
+"verify": "C"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -23508,10 +23786,16 @@
 "website": "procept-biorobotics.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "AQUABEAM and HYDROS robotic systems for Aquablation therapy in benign prostatic hyperplasia, single-use handpieces"
+},
 "sources": [
 [
 "SEC 8-K — PROCEPT BioRobotics reports third quarter 2026 financial results (2026-11-04)",
+"https://www.sec.gov/Archives/edgar/data/0001588978/000158897826000036/prct_q32026earningsrelease.htm"
+],
+[
+"SEC EDGAR — PROCEPT BioRobotics Q3 2026 earnings release (2026-11-04)",
 "https://www.sec.gov/Archives/edgar/data/0001588978/000158897826000036/prct_q32026earningsrelease.htm"
 ]
 ],
@@ -23521,6 +23805,15 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Image-guided, heat-free waterjet tissue resection planned and executed robotically.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$98.3M",
+"growth": "+18% YoY",
+"profit": "net loss $26.5M",
+"other": "US installed base 858 systems",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -23569,7 +23862,9 @@
 "website": "serverobotics.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Sidewalk delivery robots, Moxi hospital robots (via Diligent), Serve Physical AI Services licensing its autonomy stack, data and deployment tools"
+},
 "sources": [
 [
 "The Robot Report — Serve Robotics acquires Diligent Robotics (2026-01-20)",
@@ -23586,6 +23881,10 @@
 [
 "Nasdaq/Zacks — SERV fleet expansion (2025-12-16)",
 "https://www.nasdaq.com/articles/can-servs-rapid-fleet-expansion-drive-step-change-revenue-growth"
+],
+[
+"24/7 Wall St. — Serve Robotics Q3 2026 earnings",
+"https://247wallst.com/cards/serve-robotics-q3-2026-earnings-serv-01m6ps7fbax28mwmzw6m4hq3tv"
 ]
 ],
 "tags": [],
@@ -23594,6 +23893,14 @@
 "std": "Mobile robots and logistics automation",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Sidewalk-robot autonomy stack plus data and deployment tooling, now offered to other robot makers.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$2.8M",
+"growth": "+313% YoY",
+"other": "917 daily active robots",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -23642,7 +23949,9 @@
 "website": "co.bot",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Mobile collaborative robots that move carts and materials in hospitals and logistics sites"
+},
 "sources": [
 [
 "Robotics 24/7 — Cobot raises $100M Series B (Apr 23, 2024)",
@@ -23651,6 +23960,10 @@
 [
 "The Robot Report — Cobot's Proxie Gen 2 adds autotasking (Jun 22, 2026)",
 "https://www.therobotreport.com/cobots-proxie-gen-2-robot-adds-autotasking-mobile-manipulation/"
+],
+[
+"Robotics 24/7 — Cobot raises $100 million Series B",
+"https://www.robotics247.com/article/cobot_raises_100_million_series_b_capital"
 ]
 ],
 "tags": [],
@@ -23659,6 +23972,7 @@
 "std": "Mobile robots and logistics automation",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Mobile manipulation and AI built by a team from Amazon Robotics and big-tech labs, designed to work safely alongside people.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -23707,10 +24021,16 @@
 "website": "brightmachines.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Automated assembly equipment and software for electronics manufacturing, focused on AI server hardware"
+},
 "sources": [
 [
 "Reuters via Yahoo Finance — AI-focused manufacturing startup raises $106 million, from Nvidia and others (2024-06-25)",
+"https://ca.finance.yahoo.com/news/ai-focused-manufacturing-startup-raises-130425700.html"
+],
+[
+"Yahoo Finance — AI-focused manufacturing startup raises $106M (2024-06-25)",
 "https://ca.finance.yahoo.com/news/ai-focused-manufacturing-startup-raises-130425700.html"
 ]
 ],
@@ -23720,6 +24040,7 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Software-defined manufacturing that pairs robotic cells with computer vision and machine learning to automate electronics assembly.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -23763,7 +24084,9 @@
 "website": "machinalabs.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "RoboCraftsman robotic manufacturing cells and contract production of sheet-metal parts and structures for defence, aerospace and automotive"
+},
 "sources": [
 [
 "Business Wire — Machina Labs raises $124M (2026-02-04)",
@@ -23771,6 +24094,10 @@
 ],
 [
 "The Robot Report — Machina Labs raises $124M (2026-02-05)",
+"https://www.therobotreport.com/machina-labs-raises-124m-to-launch-large-scale-intelligent-u-s-factory/"
+],
+[
+"The Robot Report — Machina Labs raises $124M",
 "https://www.therobotreport.com/machina-labs-raises-124m-to-launch-large-scale-intelligent-u-s-factory/"
 ]
 ],
@@ -23780,6 +24107,7 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Robot arms form sheet metal directly from digital designs with AI-driven process control, integrating forming, machining, welding and assembly.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -28293,7 +28621,9 @@
 "website": "xpeng.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "IRON humanoid robot plus bipedal, quadruped and tracked robots"
+},
 "sources": [
 [
 "CnEVPost — XPeng carves out robotics business (2026-08-24)",
@@ -28310,6 +28640,7 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "IRON runs on three in-house Turing AI chips with 2,250 TOPS. Mass production targeted by end of 2026 with capacity above 1,000 units a month.",
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -28359,7 +28690,9 @@
 "website": "ubtrobot.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Walker S2 industrial humanoid, Walker C1, Cruzr Y1 wheeled robot, U1 household humanoids, education and service robots"
+},
 "sources": [
 [
 "KrASIA — UBTech's full-size humanoid robot revenue jumps 1,445% in H1 2026 (2026-08)",
@@ -28372,6 +28705,10 @@
 [
 "Korea Herald / PR — UBTech Walker S2 begins mass production, orders exceed RMB 800M (2025-11-17)",
 "https://www.koreaherald.com/article/10617864"
+],
+[
+"KrASIA — UBTech full-size humanoid revenue jumps 1,445% in H1 2026 (2026-08-31)",
+"https://kr-asia.com/ubtechs-full-size-humanoid-robot-revenue-jumps-1445-in-h1-2026"
 ]
 ],
 "tags": [],
@@ -28380,6 +28717,15 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Thinker foundation, world and VLA models for embodied intelligence plus BrainNet 2.0 multi-robot coordination, backed by 3,112 granted patents.",
+"financials": {
+"period": "H1 2026",
+"revenue": "CNY 1.27B",
+"growth": "+104.2% YoY",
+"profit": "net loss CNY 338.8M",
+"other": "921 full-size humanoids sold",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -28429,7 +28775,9 @@
 "website": "galbot.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Wheeled and bipedal general-purpose robots (G1, S1, ET1) for factories, retail, smart cities and healthcare"
+},
 "sources": [
 [
 "Caixin Global — Galbot raises $362 million in fresh funding, eyes Hong Kong IPO (2026-03-03)",
@@ -28442,6 +28790,10 @@
 [
 "Humanoids Daily — The $1.4 billion sprint: inside China's post-gala humanoid funding frenzy (2026-03-03)",
 "https://www.humanoidsdaily.com/features/the-1-4-billion-sprint-inside-china-s-post-gala-humanoid-funding-frenzy"
+],
+[
+"Caixin Global — Galbot raises $362 million (2026-03-03)",
+"https://www.caixinglobal.com/2026-03-03/galbot-raises-362-million-in-fresh-funding-eyes-hong-kong-ipo-102418742.html"
 ]
 ],
 "tags": [],
@@ -28450,6 +28802,11 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "AstraBrain models trained mainly on synthetic simulation data combined with real robot data.",
+"financials": {
+"other": "thousands of cumulative orders (company claim)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -28501,7 +28858,9 @@
 "website": "fftai.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "GR-1, GR-2 and GR-3 humanoids, M2 and X1 rehabilitation exoskeleton robots"
+},
 "sources": [
 [
 "STCN — Fourier completes RMB 800M Series E (2025-01-07)",
@@ -28514,6 +28873,10 @@
 [
 "Sacra — Fourier company profile (2026)",
 "https://sacra.com/c/fourier"
+],
+[
+"STCN — Fourier funding and products",
+"https://stcn.com/article/detail/1485390.html"
 ]
 ],
 "tags": [],
@@ -28522,6 +28885,11 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Actuator and control know-how from rehabilitation robotics applied to humanoids. GR-2 has 53 degrees of freedom and a swappable battery.",
+"financials": {
+"other": "100+ GR-1 units delivered within a year of launch",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -28566,7 +28934,9 @@
 "website": "lejurobot.com",
 "stage": "pipeline",
 "stage_label": "IPO pipeline",
-"profile": {},
+"profile": {
+"products": "Kuavo full-size humanoids, Roban mid-size research humanoid, Aelos education robot"
+},
 "sources": [
 [
 "TMTPost — Tencent-backed Leju Robot files for an IPO in Shenzhen (2026-05-21)",
@@ -28579,6 +28949,10 @@
 [
 "36Kr / IT Juzi — Leju Robotics profile (2026-08-26)",
 "https://eu.36kr.com/en/p/3955877004983425"
+],
+[
+"TMTPost — Leju ChiNext IPO prospectus analysis (2026-05)",
+"https://www.tmtpost.com/7997435.html"
 ]
 ],
 "tags": [],
@@ -28587,6 +28961,15 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Full-stack brain, cerebellum and on-device control approach, integrated with Huawei HarmonyOS and 5G-A.",
+"financials": {
+"period": "FY2025",
+"revenue": "CNY 258M",
+"growth": "+361% YoY (from CNY 56M)",
+"profit": "net loss CNY 69.8M",
+"other": "577 Kuavo humanoids sold",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -28667,7 +29050,9 @@
 "website": "robotera.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "L7 biped humanoid, Q5 wheeled robot, XHAND dexterous hands, ERA-42 VLA model"
+},
 "sources": [
 [
 "Dealroom — Robot Era raises $147M as Chinese state funds pile into embodied AI (2026-07-06)",
@@ -28680,6 +29065,10 @@
 [
 "KrASIA — Robot Era's founder sets the record straight (2025-07-18)",
 "https://kr-asia.com/more-than-a-hardware-play-robot-eras-founder-sets-the-record-straight-on-the-companys-true-ambitions"
+],
+[
+"Caixin Global — Robot Era raises more than $200 million (2026-04-27)",
+"https://www.caixinglobal.com/2026-04-27/robot-era-raises-more-than-200-million-as-chinas-humanoid-robot-race-heats-up-102438549.html"
 ]
 ],
 "tags": [],
@@ -28688,6 +29077,11 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "In-house hardware with end-to-end VLA models and a Ctrl-World data simulator, deployed in SF Express and China Post logistics centres.",
+"financials": {
+"other": "deployed in 10+ logistics centres",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -28740,7 +29134,9 @@
 "website": "galaxea-ai.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "R1 wheeled dual-arm humanoid, A1 robot arm, G1 gripper, dexterous hand, teleoperation kits"
+},
 "sources": [
 [
 "Caixin Global — Robot startup Galaxea AI raises $291 million (2026-04-02)",
@@ -28757,6 +29153,14 @@
 [
 "36Kr PitchHub — Galaxea company profile",
 "https://pitchhub.36kr.com/project/2878416934134791"
+],
+[
+"Galaxea — R1 product user guide",
+"https://userguide-galaxea.github.io/Product_User_Guide/Introducing_Galaxea_Robot/product_info/R1"
+],
+[
+"Caixin Global — Galaxea AI raises $291 million (2026-04-02)",
+"https://www.caixinglobal.com/2026-04-02/robot-startup-galaxea-ai-raises-291-million-102430297.html"
 ]
 ],
 "tags": [],
@@ -28765,6 +29169,7 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "In-house embodied models under a one-brain, many-forms approach. R1 has 24 DoF, up to 550 TOPS onboard compute, multi-camera vision and LiDAR.",
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -28856,7 +29261,9 @@
 "website": "engineai.com.cn",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "T800 full-size humanoid and other humanoid robots"
+},
 "sources": [
 [
 "China Biz Insider — 15 embodied AI unicorns in 6 months: China's robot race hits a reality check (2026-07)",
@@ -28865,6 +29272,10 @@
 [
 "New Market Pitch — Top robotics startups by valuation (2026)",
 "https://newmarketpitch.com/blogs/news/robotics-top-startups-valuation"
+],
+[
+"China Biz Insider — 15 embodied AI unicorns in 6 months",
+"https://chinabizinsider.com/15-embodied-ai-unicorns-in-6-months-chinas-robot-race-hits-a-reality-check/"
 ],
 [
 "Sina Finance (GPLP科技说) — 十年三战“机器人” 赵同阳离开小鹏再造众擎 (2026-06-24)",
@@ -28877,6 +29288,7 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Builds its hardware around in-house integrated joint modules.",
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -28927,7 +29339,9 @@
 "website": "",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Bumi consumer humanoid (about $1,400), N2 running humanoid, E series bipeds, Hobbs bionic head, Dora humanoid"
+},
 "sources": [
 [
 "China Biz Insider — 15 embodied AI unicorns in 6 months: China's robot race hits a reality check (2026-07)",
@@ -28936,6 +29350,14 @@
 [
 "New Market Pitch — Top robotics startups by valuation (2026)",
 "https://newmarketpitch.com/blogs/news/robotics-top-startups-valuation"
+],
+[
+"36Kr — Noetix Robotics (2025-05-14)",
+"https://www.36kr.com/p/3292167370417668"
+],
+[
+"Engadget — Noetix dancing humanoid starts at $1,400 (2025-10-25)",
+"https://www.engadget.com/ai/chinese-startup-shows-off-a-dancing-humanoid-robot-that-starts-at-1400-174010960.html"
 ],
 [
 "36Kr (华尔街科技眼) — 松延动力机器人卖爆,创始人姜哲源:商业化才能活下去 (2025-05-14)",
@@ -28948,6 +29370,11 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Low-cost small humanoids with multi-terrain walking, plus bionic heads with many facial degrees of freedom.",
+"financials": {
+"other": "1,000+ unit orders announced May 2025",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -29012,7 +29439,9 @@
 "website": "astribot.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Astribot S1 and T1 wheeled AI robot assistants (T1 from RMB 89,900), modular cable-driven robot bodies"
+},
 "sources": [
 [
 "China Biz Insider — 15 embodied AI unicorns in 6 months: China's robot race hits a reality check (2026-07)",
@@ -29021,6 +29450,10 @@
 [
 "New Market Pitch — Top robotics startups by valuation (2026)",
 "https://newmarketpitch.com/blogs/news/robotics-top-startups-valuation"
+],
+[
+"36Kr — Astribot Series B (2026)",
+"https://www.36kr.com/p/3836068296209537"
 ],
 [
 "36Kr — 深圳具身公司星尘智能完成超10亿B轮融资,估值破百亿 (2026-06-03)",
@@ -29037,6 +29470,11 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Cable-driven, modular hardware designed for AI, with the Lumo whole-body VLA model and DuoCore fast-slow dual-system control.",
+"financials": {
+"other": "thousand-unit order with Chuangda",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -29086,7 +29524,9 @@
 "website": "",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "AlphaBot wheeled general-purpose robots for automotive, display and semiconductor plants, NeuroVLA open-source model"
+},
 "sources": [
 [
 "Dealroom — AI² Robotics raises $700M, becomes Greater Bay Area's first embodied AI unicorn (2026-07-01)",
@@ -29099,6 +29539,10 @@
 [
 "Caixin Global — AI² Robotics raises fresh funds at over 10 billion yuan valuation (2026-02-23)",
 "https://www.caixinglobal.com/2026-02-23/chinas-ai-robotics-raises-fresh-funds-at-over-10-billion-yuan-valuation-102416310.html"
+],
+[
+"Dealroom — AI2 Robotics raises $700M (2026-06)",
+"https://dealroom.co/news/136693-ai2-robotics-raises-700m-becomes-greater-bay-areas-first-embodied-ai-uni"
 ]
 ],
 "tags": [],
@@ -29107,6 +29551,11 @@
 "std": "Robot foundation models",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "End-to-end vision-language-action models as the robot brain, with a semi-automated production line of 2,000+ units a year.",
+"financials": {
+"other": "production capacity 2,000+ robots a year",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -29160,7 +29609,9 @@
 "website": "x2robot.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "General-purpose embodied robots for homes, cleaning and logistics, WALL-B foundation model, open-source WALL-OSS and WALL-WM"
+},
 "sources": [
 [
 "PR Newswire via AAP — X Square Robot secures four consecutive financing rounds, surpasses $2.8B valuation (2026-06-29)",
@@ -29173,6 +29624,10 @@
 [
 "China Biz Insider — 15 embodied AI unicorns in 6 months: China's robot race hits a reality check (2026-07)",
 "https://chinabizinsider.com/15-embodied-ai-unicorns-in-6-months-chinas-robot-race-hits-a-reality-check/"
+],
+[
+"AAP / Cision — X Square Robot Series C (2026-06-29)",
+"https://www.aap.com.au/aapreleases/cision20260629ae94009/"
 ]
 ],
 "tags": [],
@@ -29181,6 +29636,7 @@
 "std": "Robot foundation models",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "WALL-B uses one unified network instead of separate vision, language and action modules. Runs an AI cleaning service with 58.com.",
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -29225,7 +29681,9 @@
 "website": "",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Moz1 manipulation robot, Moz2 commercial service robot, Spirit v1.5 and v1.6 embodied foundation models"
+},
 "sources": [
 [
 "China Biz Insider — 15 embodied AI unicorns in 6 months: China's robot race hits a reality check (2026-07)",
@@ -29238,6 +29696,14 @@
 [
 "AI in China — The $13.8 billion awakening: China's embodied AI sector hits escape velocity (2026)",
 "https://www.ainchina.com/blog/china-embodied-ai-13-billion-funding-boom-2026/"
+],
+[
+"Xinhua — Spirit AI at WRC 2026 (2026-08-20)",
+"https://www.news.cn/finance/20260820/01bdc4e4f2444eeebb741e36835d755f/c.html"
+],
+[
+"China Biz Insider — 15 embodied AI unicorns in 6 months",
+"https://chinabizinsider.com/15-embodied-ai-unicorns-in-6-months-chinas-robot-race-hits-a-reality-check/"
 ]
 ],
 "tags": [],
@@ -29246,6 +29712,7 @@
 "std": "Robot foundation models",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "General robot brain combining a long-horizon agent, perception and navigation, and a post-trained foundation model that maps language, vision and robot state to actions.",
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -29290,11 +29757,17 @@
 "website": "",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "Embodied AI software and hardware products (no named product disclosed)"
+},
 "sources": [
 [
 "China Biz Insider — 15 embodied AI unicorns in 6 months: China's robot race hits a reality check (2026-07)",
 "https://chinabizinsider.com/15-embodied-ai-unicorns-in-6-months-chinas-robot-race-hits-a-reality-check/"
+],
+[
+"Jiemian — TARS $120M angel round",
+"https://m.jiemian.com/article/12523148.html"
 ],
 [
 "Jiemian — 它石智航融资1.2亿美元,创下今年最大天使轮纪录 (2025)",
@@ -29307,6 +29780,7 @@
 "std": "Robot foundation models",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Human-centric embodied data engine collecting real-world human data, feeding an integrated embodied model that unites spatial perception, reasoning and decision-making.",
 "tier": "early",
 "region": "cn",
 "founders": [
@@ -29401,11 +29875,21 @@
 "website": "",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "GigaBrain embodied VLA models, GigaWorld world models, robot bodies"
+},
 "sources": [
 [
 "China Biz Insider — 15 embodied AI unicorns in 6 months: China's robot race hits a reality check (2026-07)",
 "https://chinabizinsider.com/15-embodied-ai-unicorns-in-6-months-chinas-robot-race-hits-a-reality-check/"
+],
+[
+"arXiv — GigaBrain-0: A World Model-Powered VLA Model",
+"https://arxiv.org/abs/2510.19430"
+],
+[
+"Sina Finance — GigaAI Pre-B round (2026-03)",
+"https://cj.sina.com.cn/articles/view/2587691232/9a3d08e002001mc92"
 ],
 [
 "Sina Finance (瑞财网) — 地平线前高管创业,极佳视界完成10亿元Pre-B轮融资 (2026-03-05)",
@@ -29418,6 +29902,7 @@
 "std": "Robot foundation models",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Uses world-model-generated video data to train VLA models, cutting reliance on real robot data. GigaBrain-0 adds RGBD input and embodied chain-of-thought.",
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -29477,10 +29962,16 @@
 "website": "",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "Curr-0 whole-body dexterous manipulation model, CurrentWorld-0 world simulator, HumanEx wearable data-capture system"
+},
 "sources": [
 [
 "Sina Finance — Current Robotics raises several hundred million yuan (2026-08-20)",
+"https://cj.sina.com.cn/articles/view/1726276573/66e4e3dd02001ac5e"
+],
+[
+"Sina Finance — Current Robotics funding and Curr-0",
 "https://cj.sina.com.cn/articles/view/1726276573/66e4e3dd02001ac5e"
 ]
 ],
@@ -29490,6 +29981,11 @@
 "std": "Robot foundation models",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "One shared-weight policy runs a 70+ DoF humanoid with 20+ DoF hands, trained on human data from exoskeleton, gloves and EMG wearables.",
+"financials": {
+"other": "21,000 hours of human behaviour data",
+"verify": "S"
+},
 "tier": "early",
 "region": "cn",
 "founders": [
@@ -29634,11 +30130,17 @@
 "website": "",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Force-controlled humanoid dual arms, integrated joint modules, components for humanoid makers"
+},
 "sources": [
 [
 "China Biz Insider — 15 embodied AI unicorns in 6 months: China's robot race hits a reality check (2026-07)",
 "https://chinabizinsider.com/15-embodied-ai-unicorns-in-6-months-chinas-robot-race-hits-a-reality-check/"
+],
+[
+"Eastmoney — Tianji Intelligent RMB 1B B/B+ round (2026-05-25)",
+"https://finance.eastmoney.com/a/202605253748100830.html"
 ],
 [
 "Gelonghui — 天机智能:10亿融资、百亿估值,具身智能赛道“硬通货” (2026-05-25)",
@@ -29655,6 +30157,11 @@
 "std": "Components",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "MEMS sensors, integrated joint modules and motion-control algorithms tuned for force-control precision, torque-loop bandwidth and payload-to-weight ratio.",
+"financials": {
+"other": "Q1 2026 orders in hand over 10,000 units",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -29707,11 +30214,17 @@
 "website": "rokae.com",
 "stage": "pipeline",
 "stage_label": "IPO pipeline",
-"profile": {},
+"profile": {
+"products": "Industrial robots, flexible collaborative robots, embodied-AI robot arms, HSA force-control joint modules for humanoids, xCore controller"
+},
 "sources": [
 [
 "HKEX — ROKAE application proof / prospectus summary (2026)",
 "https://www1.hkexnews.hk/app/sehk/2026/108386/a131532/sehk26033103937_c.pdf"
+],
+[
+"36Kr — Rokae HK IPO prospectus analysis",
+"https://www.36kr.com/p/3883708118921480"
 ],
 [
 "36Kr — 上市前夜 | 哈工大在读博士以百亿市值冲港股IPO,创始三人只剩一人 (2026-07-06)",
@@ -29728,6 +30241,15 @@
 "std": "Industrial arms and cobots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Force-controlled joints and arms with in-house control systems, actuator and reducer know-how.",
+"financials": {
+"period": "FY2025",
+"revenue": "CNY 522M",
+"growth": "+60.4% YoY",
+"profit": "net loss CNY 179M",
+"other": "gross margin 21.9%",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -29788,11 +30310,21 @@
 "website": "dobot-robots.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "CRA, Nova and CR collaborative robots, Magician education arms, robot dog, ATOM humanoid, LUMO home robot"
+},
 "sources": [
 [
 "Dobot — company website (2026)",
 "https://www.dobot-robots.com"
+],
+[
+"10jqka — Dobot H1 2026 results (2026-08-25)",
+"https://stock.10jqka.com.cn/20260825/c679239313.shtml"
+],
+[
+"Ifeng Finance — Dobot analysis",
+"https://finance.ifeng.com/c/8xVM6rnK5Es"
 ],
 [
 "ifeng Finance — 10万台做到全球第一,却3年亏2.8亿:越疆科技在赌什么? (2026-10-24)",
@@ -29809,6 +30341,15 @@
 "std": "Industrial arms and cobots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Collaborative arms plus the DobotWAM embodied model designed to run across arms, humanoids and legged bodies.",
+"financials": {
+"period": "H1 2026",
+"revenue": "CNY 320M",
+"growth": "+106.6% YoY",
+"profit": "net loss CNY 108M",
+"other": "gross margin 47.4%",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -29863,7 +30404,9 @@
 "website": "geekplus.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Shelf-, tote- and pallet-to-person systems, RS Hyper, sorting robots, AMR series (P, RS, X, M, S, F), robot-arm picking, WES and RMS software"
+},
 "sources": [
 [
 "Geek+ — investor relations site (2026)",
@@ -29872,6 +30415,14 @@
 [
 "Geek+ — company website (2026)",
 "https://www.geekplus.com/en"
+],
+[
+"Geek+ — 2026 interim results release (2026-08)",
+"https://www.geekplus.com/resources/news/subscription-based-services-boom-geek-reports-2026-interim-results-orders-up-35.5-breakthroughs-across-the-business-spectrum"
+],
+[
+"Geek+ — investor relations",
+"https://ir.geekplus.com"
 ]
 ],
 "tags": [],
@@ -29880,6 +30431,14 @@
 "std": "Mobile robots and logistics automation",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Warehouse software suite orchestrating mixed AMR fleets, plus Geek+ Brain for robotic picking.",
+"financials": {
+"period": "H1 2026",
+"revenue": "CNY 1.28B",
+"growth": "+25.3% YoY",
+"other": "order intake CNY 2.39B (+35.5%)",
+"verify": "V"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -29937,7 +30496,9 @@
 "website": "pudurobotics.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Delivery robots, commercial cleaning robots (CC1, MT1, ET1), T300 industrial delivery, D7 semi-humanoid, embodied AI robots"
+},
 "sources": [
 [
 "China Biz Insider — 15 embodied AI unicorns in 6 months: China's robot race hits a reality check (2026-07)",
@@ -29946,6 +30507,14 @@
 [
 "New Market Pitch — Top robotics startups by valuation (2026)",
 "https://newmarketpitch.com/blogs/news/robotics-top-startups-valuation"
+],
+[
+"Sina — Counterpoint ranks Pudu first in commercial cleaning robots (2026-08-14)",
+"https://news.sina.cn/sx/2026-08-14/detail-ininhait2908318.d.html"
+],
+[
+"21st Century Business Herald — Pudu (2024-11)",
+"https://www.sfccn.com/2024/11-1/2OMDE0NzNfMTk2MzY2OQ.html"
 ],
 [
 "21st Century Business Herald — 港创科·新势力⑥|普渡机器人张涛 (2024-11-01)",
@@ -29958,6 +30527,11 @@
 "std": "Mobile robots and logistics automation",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "360-degree VSLAM navigation with AI agents that detect dirt and floor types and plan cleaning routes, under a one-brain, many-forms strategy.",
+"financials": {
+"other": "80,000+ cumulative units shipped (Oct 2024)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -30012,7 +30586,9 @@
 "website": "deeprobotics.cn",
 "stage": "pipeline",
 "stage_label": "IPO pipeline",
-"profile": {},
+"profile": {
+"products": "Quadruped and wheel-legged robots for power, emergency response, security and industrial inspection"
+},
 "sources": [
 [
 "AI in China — The $13.8 billion awakening: China's embodied AI sector hits escape velocity (2026)",
@@ -30021,6 +30597,14 @@
 [
 "New Market Pitch — Top robotics startups by valuation (2026)",
 "https://newmarketpitch.com/blogs/news/robotics-top-startups-valuation"
+],
+[
+"Ifeng Finance — Deep Robotics updated STAR prospectus",
+"https://finance.ifeng.com/c/8x3t4OFBQHo"
+],
+[
+"Ifeng Finance — Deep Robotics IPO inquiry",
+"https://finance.ifeng.com/c/8v1lG6iBiMg"
 ],
 [
 "ifeng Finance (瑞财经) — 云深处IPO:浙大教授朱秋国兼职创业,四位核心技术人员来自南江机器人 (2026-07-24)",
@@ -30033,6 +30617,15 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Legged locomotion and embodied intelligence. Ranked first globally in industrial quadruped revenue in 2025.",
+"financials": {
+"period": "H1 2026",
+"revenue": "CNY 259M",
+"growth": "+117.7% YoY",
+"profit": "net loss CNY 8.8M",
+"other": "FY2025 net income CNY 28.7M",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -30101,7 +30694,9 @@
 "website": "atoms.co",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "CloudKitchens, Lab37 Bowl Builder kitchen automation, ProFood facilities, Otter restaurant software, Picnic, Pronto autonomous mine haulage"
+},
 "sources": [
 [
 "SiliconANGLE — Travis Kalanick's industrial automation startup Atoms raises $1.7B in funding (2026-07-23)",
@@ -30118,6 +30713,10 @@
 [
 "Crunchbase News — Sector Snapshot: 2026 construction robotics funding soars (2026-11-05)",
 "https://news.crunchbase.com/venture/sector-snapshot-2026-construction-robotics-funding-soars-bedrock/"
+],
+[
+"SiliconANGLE — Atoms raises $1.7B (2026-07-23)",
+"https://siliconangle.com/?p=794099"
 ]
 ],
 "tags": [],
@@ -30126,6 +30725,7 @@
 "std": "Deployment, integration and robots-as-a-service",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Specialised automation for manual work in restaurants, food production, mining and transport, such as Pronto's ruggedised autonomy kit for haul trucks.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -30174,10 +30774,12 @@
 "desc": "Led by CEO Russ Tedrake. Large behavior models. Robots in production at a Toyota plant in North America since Feb 2026",
 "status": "c",
 "status_label": "Closed round",
-"website": "",
+"website": "waldenrobotics.com",
 "stage": "seed",
 "stage_label": "Pre-seed / seed",
-"profile": {},
+"profile": {
+"products": "General-purpose robots for manufacturing and logistics"
+},
 "sources": [
 [
 "Dealroom — Walden launches with record $300M seed at $1.1B (15 Jul 2026)",
@@ -30186,6 +30788,10 @@
 [
 "TNW — Walden Robotics $300M (15 Jul 2026)",
 "https://thenextweb.com/news/walden-robotics-300-million-toyota-humanoid"
+],
+[
+"Business Wire — Walden Robotics $300M round (2026-07-15)",
+"https://www.businesswire.com/news/home/20260715089377/en/"
 ]
 ],
 "tags": [],
@@ -30194,6 +30800,11 @@
 "std": "Robot foundation models",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Large behavior models, building on its Diffusion Policy work, let robots learn new tasks quickly and keep improving through real-world practice.",
+"financials": {
+"other": "in production at a Toyota North America plant since Feb 2026",
+"verify": "V"
+},
 "tier": "early",
 "region": "us",
 "founders": [
@@ -30244,7 +30855,9 @@
 "website": "",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "Robot foundation models for licensing, planned humanoid-style robot hardware"
+},
 "sources": [
 [
 "SiliconANGLE — Rhoda AI raises $450M (2026-03-10)",
@@ -30261,6 +30874,7 @@
 "std": "Robot foundation models",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Direct Video Action models pretrained on internet videos of humans doing everyday tasks, supplemented by limited teleoperation data.",
 "tier": "early",
 "region": "us",
 "founders": [
@@ -30302,7 +30916,9 @@
 "website": "",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "Vision-force-action (VFA) manipulation model and robots for manufacturing and logistics"
+},
 "sources": [
 [
 "TechCrunch — Eka is worth $1.45B (Oct 2026)",
@@ -30315,6 +30931,10 @@
 [
 "Humanoids Daily — Eka $150M Series A (Oct 2026)",
 "https://www.humanoidsdaily.com/news/eka-robotics-150-million-series-a-vision-force-action"
+],
+[
+"The Robot Report — Eka Robotics raises $150M",
+"https://www.therobotreport.com/eka-robotics-raises-150m-scale-vision-force-action-model-robots/"
 ]
 ],
 "tags": [],
@@ -30323,6 +30943,7 @@
 "std": "Robot foundation models",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "VFA model trained mainly with reinforcement learning in simulation and transferred to real robots, picking unseen objects at about 1,500 operations per hour.",
 "tier": "early",
 "region": "us",
 "news": [],
@@ -30350,7 +30971,9 @@
 "website": "sunday.ai",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "Memo wheeled autonomous home robot for household chores, Skill Capture Glove"
+},
 "sources": [
 [
 "GlobeNewswire — Sunday raises $165M to launch first autonomous robots by Thanksgiving (2026-03-12)",
@@ -30359,6 +30982,10 @@
 [
 "SiliconANGLE — Sunday raises $165M at $1.15B valuation to launch Memo household robot (2026-03-12)",
 "https://siliconangle.com/2026/03/12/sunday-raises-165m-1-15b-valuation-launch-memo-household-robot/"
+],
+[
+"GlobeNewswire — Sunday raises $165M Series B (2026-03-12)",
+"https://www.globenewswire.com/news-release/2026/03/12/3254877/0/en/p.html"
 ]
 ],
 "tags": [],
@@ -30367,6 +30994,7 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "In-house hardware trained on movement data from its Skill Capture Glove and a data flywheel from robots in real homes.",
 "tier": "early",
 "region": "us",
 "founders": [
@@ -30422,10 +31050,12 @@
 "desc": "Kyle Vogt's startup building a wheeled, non-humanoid home robot for household chores. It has raised about $552M in three rounds and had not shown a public prototype as of 2026.",
 "status": "c",
 "status_label": "Closed round",
-"website": "",
+"website": "bot.co",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Wheeled, non-humanoid home robot for household chores (not yet shown publicly)"
+},
 "sources": [
 [
 "Bloomberg Law — Cruise founder's robot startup in talks for $4B value (Oct 2025)",
@@ -30446,6 +31076,7 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Undisclosed. Reported design uses cameras and LiDAR for mapping and language models for natural-language commands.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -30533,7 +31164,9 @@
 "website": "weaverobotics.com",
 "stage": "undisc",
 "stage_label": "Undisclosed",
-"profile": {},
+"profile": {
+"products": "Isaac 1 wheeled home robot for laundry folding, tidying and chores, $7,999 or $449 a month"
+},
 "sources": [
 [
 "Y Combinator — Weave Robotics (S24)",
@@ -30542,6 +31175,10 @@
 [
 "TNW — Weave's $7,999 Isaac 1 (3 Jul 2026)",
 "https://thenextweb.com/news/weave-robotics-isaac-1-home-robot"
+],
+[
+"The Robot Report — Top 10 robotics stories of July 2026",
+"https://www.therobotreport.com/top-10-robotics-stories-july-2026/"
 ]
 ],
 "tags": [],
@@ -30550,6 +31187,7 @@
 "std": "Humanoid robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Wheeled home humanoid built for everyday household manipulation tasks.",
 "tier": "other",
 "region": "us",
 "news": [],
@@ -30577,7 +31215,9 @@
 "website": "standardbots.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Spark (7 kg, from $29,900), Core (18 kg), Thor (30 kg) industrial robot arms, Bolt droid, robot software and AI platform"
+},
 "sources": [
 [
 "Standard Bots — Standard Bots raises $200M Series C at $1B valuation (2026-06-09)",
@@ -30590,6 +31230,10 @@
 [
 "Sacra — Standard Bots profile (accessed 2026-12-07)",
 "https://sacra.com/c/standard-bots"
+],
+[
+"Standard Bots — raises $200M Series C at $1B valuation (2026-06-09)",
+"https://standardbots.com/articles/standard-bots-raises-200m-series-c-at-1b-valuation-as-americas-largest-manufacturer-of-ai-native-industrial-robots"
 ]
 ],
 "tags": [],
@@ -30598,6 +31242,7 @@
 "std": "Industrial arms and cobots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "AI-native arms designed and assembled in New York that are taught by demonstration instead of code.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -30641,7 +31286,9 @@
 "website": "tutorintelligence.com",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "Cassie mobile palletizing and case-picking robot, Sonny two-arm mobile robot, rented from $14 an hour or per pick"
+},
 "sources": [
 [
 "a16z — Investing in Tutor Intelligence (Nov 2, 2026)",
@@ -30650,6 +31297,10 @@
 [
 "Tech Funding News — Tutor Intelligence $75M Series B (Nov 3, 2026)",
 "https://techfundingnews.com/tutor-intelligence-75m-series-b-robot-rental/"
+],
+[
+"Tutor Intelligence — homepage",
+"https://www.tutorintelligence.com/"
 ]
 ],
 "tags": [],
@@ -30658,6 +31309,7 @@
 "std": "Industrial arms and cobots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "General-purpose robots and foundation models guided by remote human tutors, with training data from its own data factory.",
 "tier": "early",
 "region": "us",
 "news": [],
@@ -30685,10 +31337,16 @@
 "website": "",
 "stage": "seed",
 "stage_label": "Pre-seed / seed",
-"profile": {},
+"profile": {
+"products": "Tabletop robot (about $5,000) with interchangeable tools for soldering, screwing, cable routing, film peeling and light food packaging"
+},
 "sources": [
 [
 "Crunchbase News — 5 interesting startup deals you may have missed in September (2025-09-26)",
+"https://news.crunchbase.com/venture/interesting-deals-september-2025-healthcare-robotics/"
+],
+[
+"Crunchbase News — Interesting deals September 2025",
 "https://news.crunchbase.com/venture/interesting-deals-september-2025-healthcare-robotics/"
 ]
 ],
@@ -30698,6 +31356,11 @@
 "std": "Industrial arms and cobots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Simple boxed robot arms without legs, fingers or batteries, making automation cheap with current robot AI models.",
+"financials": {
+"other": "paid reservations from 100+ customers",
+"verify": "S"
+},
 "tier": "early",
 "region": "us",
 "founders": [
@@ -30739,7 +31402,9 @@
 "website": "symbotic.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Distribution case-handling system, SymMicro micro-fulfillment, SymBots, robotic palletizing, AI software, Warehouse-as-a-Service"
+},
 "sources": [
 [
 "GlobeNewswire via Finviz — Symbotic reports fourth quarter and fiscal year 2026 results (2026-11-23)",
@@ -30752,6 +31417,14 @@
 [
 "The Robot Report — 2026 outlook report (2026-01)",
 "https://www.therobotreport.com/wp-content/uploads/2026/01/TheRobotReport2026_outlook.pdf"
+],
+[
+"SEC EDGAR — Symbotic Q4 and FY2026 results release (2026-11-23)",
+"https://www.sec.gov/Archives/edgar/data/0001837240/000183724026000047/q4268-k_ex991.htm"
+],
+[
+"Symbotic — homepage",
+"https://www.symbotic.com"
 ]
 ],
 "tags": [],
@@ -30760,6 +31433,15 @@
 "std": "Mobile robots and logistics automation",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Autonomous SymBots and robot arms with AI software store cases in native form without totes and build store-ready pallets. 1,050+ patents issued or pending.",
+"financials": {
+"period": "FY2026",
+"revenue": "$2.8B",
+"growth": "+25% YoY",
+"profit": "net income $133M",
+"other": "adjusted EBITDA $354M",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -30810,10 +31492,12 @@
 "desc": "Builds autonomous mobile robots for warehouse order picking. Its fleet has passed 7 billion picks and DHL has committed to deploying 5,000 Locus robots.",
 "status": "c",
 "status_label": "Closed round",
-"website": "",
+"website": "locusrobotics.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Locus Origin, Vector and Array robots, LocusONE orchestration platform, LocusIntelligence analytics, robots-as-a-service"
+},
 "sources": [
 [
 "Dealroom News — Locus Robotics adds $41.6M to Series G from existing backers (2026-09-03)",
@@ -30822,6 +31506,14 @@
 [
 "Supply Chain 24/7 — Locus Robotics raises $41.6 million in Series G funding (2026-09)",
 "https://www.supplychain247.com/article/locus-robotics-41-million-series-g-funding/forrester_research"
+],
+[
+"Locus Robotics — blog (2025-09-24)",
+"https://locusrobotics.com/blog/seven-billion-picks-warehouse"
+],
+[
+"Dealroom — Locus adds $41.6M to Series G",
+"https://dealroom.co/news/148722-locus-robotics-adds-41-6m-to-series-g-from-existing-backers/"
 ]
 ],
 "tags": [],
@@ -30830,6 +31522,7 @@
 "std": "Mobile robots and logistics automation",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Mixed-fleet orchestration of autonomous mobile robots that work with pickers, now extending to robot-to-goods fulfilment with mobile manipulation.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -30871,10 +31564,12 @@
 "desc": "Builds general-purpose warehouse robots and runs autonomous fulfillment centers with its own cloud logistics software. FedEx signed a commercial agreement to scale FedEx Fulfillment on Nimble's system.",
 "status": "c",
 "status_label": "Closed round",
-"website": "",
+"website": "nimble.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "General-purpose warehouse robots, autonomous fulfillment centers, Cloud Logistics Platform (WMS, OMS, TMS, IMS, RMS)"
+},
 "sources": [
 [
 "Business Wire — Nimble closes $106 million Series C funding round (2024-10-23)",
@@ -30887,6 +31582,10 @@
 [
 "Dealroom — Robotics unicorns (accessed 2026-12-07)",
 "https://dealroom.co/unicorns/robotics/"
+],
+[
+"Business Wire — Nimble closes $106M Series C (2024-10-23)",
+"https://www.businesswire.com/news/home/20241023998446/en/Nimble-Closes-106-Million-Series-C-Funding-Round-Scales-Fully-Autonomous-Fulfillment-with-FedEx"
 ]
 ],
 "tags": [],
@@ -30895,6 +31594,7 @@
 "std": "Mobile robots and logistics automation",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "One robot handles storage, retrieval, picking, packing and sorting, coordinated by its own cloud logistics software.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -30939,7 +31639,9 @@
 "website": "",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Pallet automated storage and retrieval system with climbing Mytrabots and AI inventory software"
+},
 "sources": [
 [
 "Fortune — Mytra raises $120M Series C (15 Jan 2026)",
@@ -30948,6 +31650,14 @@
 [
 "The Robot Report — Mytra closes $120M Series C (15 Jan 2026)",
 "https://www.therobotreport.com/mytra-closes-150m-series-c-funding-pallet-storing-robots/"
+],
+[
+"The Robot Report — Mytra closes Series C",
+"https://www.therobotreport.com/mytra-closes-150m-series-c-funding-pallet-storing-robots/"
+],
+[
+"Crunchbase News — Biggest funding rounds (Jan 2026)",
+"https://news.crunchbase.com/venture/biggest-funding-rounds-robotics-defense-tech-ai/"
 ]
 ],
 "tags": [],
@@ -30956,6 +31666,7 @@
 "std": "Mobile robots and logistics automation",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Robots climb passive storage structures to move pallets up to 1,360 kg. Software abstracts material flow into move, store, pick and route operations.",
 "tier": "growth",
 "region": "us",
 "news": [],
@@ -30980,14 +31691,20 @@
 "desc": "Austin maker of autonomous forklifts for trailer loading and unloading. Symbotic acquired it in February 2026.",
 "status": "x",
 "status_label": "Acquired",
-"website": "",
+"website": "foxrobotics.com",
 "stage": "acq",
 "stage_label": "Acquired",
-"profile": {},
+"profile": {
+"products": "Autonomous forklifts for trailer loading and unloading at warehouse docks"
+},
 "sources": [
 [
 "Crunchbase News — Startup venture funding surges in 2026 (2026-06-22)",
 "https://news.crunchbase.com/robotics/startup-venture-funding-surges-2026-data/"
+],
+[
+"Robotics and Automation News — Symbotic acquires Fox Robotics (2026-03-04)",
+"https://roboticsandautomationnews.com/2026/03/04/symbotic-acquires-autonomous-forklift-company-fox-robotics-as-revenue-and-profitability-grow/99224"
 ]
 ],
 "tags": [],
@@ -30996,6 +31713,11 @@
 "std": "Mobile robots and logistics automation",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Autonomous lift trucks that move pallets between trailers and warehouse docks. Now part of Symbotic.",
+"financials": {
+"other": "about 25 customers at acquisition",
+"verify": "S"
+},
 "tier": "other",
 "region": "us",
 "news": [],
@@ -31023,7 +31745,9 @@
 "website": "lyte.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "LyteVision perception platform for AMRs, robot arms, quadrupeds, humanoids and robotaxis"
+},
 "sources": [
 [
 "Lyte — Lyte raises $165M Series C (2026-09-02)",
@@ -31032,6 +31756,10 @@
 [
 "The Robot Report — Investments & funding listing: Lyte raises $165M to help robots better sense their surroundings (accessed 2026-12-07)",
 "https://www.therobotreport.com/category/financial/investments-funding/"
+],
+[
+"Business Wire — Lyte emerges from stealth with $107M (2026-01-05)",
+"https://www.businesswire.com/news/home/20260105818373/en/Lyte-Emerges-From-Stealth-With-$107-Million-to-Build-the-Perception-Foundation-for-Physical-AI"
 ]
 ],
 "tags": [],
@@ -31040,6 +31768,7 @@
 "std": "Components",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Vertically integrated custom silicon, sensors and software fusing 4D sensing, RGB imaging and motion sensing over one connection, removing multi-vendor calibration work.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -31088,13 +31817,19 @@
 "desc": "Market leader in robotic-assisted surgery with the da Vinci and Ion systems. It had 12,094 da Vinci systems installed at 30 September 2026 and da Vinci procedures grew about 14% in Q3 2026.",
 "status": "p",
 "status_label": "Public",
-"website": "",
+"website": "intuitive.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "da Vinci surgical systems (incl. da Vinci 5), Ion endoluminal system for lung biopsy, instruments, accessories and services"
+},
 "sources": [
 [
 "GlobeNewswire via Finviz — Intuitive announces third quarter earnings (2026-10-20)",
+"https://finviz.com/news/404822/intuitive-announces-third-quarter-earnings"
+],
+[
+"Finviz — Intuitive announces third quarter earnings (2026-10-20)",
 "https://finviz.com/news/404822/intuitive-announces-third-quarter-earnings"
 ]
 ],
@@ -31104,6 +31839,15 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Robotic-assisted minimally invasive surgery platforms with a large installed base driving recurring instrument and service revenue.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$3.05B",
+"growth": "+22% YoY",
+"profit": "net income $523M (incl. $450M antitrust charge)",
+"other": "12,094 da Vinci systems installed",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -31154,13 +31898,23 @@
 "desc": "Develops the N1 AI-enabled robotic system for endovascular procedures that can run on site, remotely or autonomously. It plans a pivotal trial with the University of California for neurovascular intervention.",
 "status": "c",
 "status_label": "Closed round",
-"website": "",
+"website": "remedyrobotics.com",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "N1 AI-enabled robotic system for endovascular and neurovascular procedures (in development)"
+},
 "sources": [
 [
 "MedTech Dive — Remedy Robotics raises $62M, Capstan's mitral replacement robot progresses (2026-11-18)",
+"https://www.medtechdive.com/news/remedy-robotics-raises-62m-capstans-mitral-replacement-robot-progresses/875061/"
+],
+[
+"Robotics and Automation News — Remedy Robotics raises $62M (2026-11-22)",
+"https://roboticsandautomationnews.com/2026/11/22/remedy-robotics-raises-62-million-to-advance-ai-powered-cardiovascular-surgery-robot/107450/"
+],
+[
+"MedTech Dive — Remedy raises $62M, Capstan progresses",
 "https://www.medtechdive.com/news/remedy-robotics-raises-62m-capstans-mitral-replacement-robot-progresses/875061/"
 ]
 ],
@@ -31170,6 +31924,7 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Combines robotics, machine learning and computer vision to analyse pre-op imaging, simulate cases and register images in real time, operating on site, remotely or autonomously.",
 "tier": "early",
 "region": "us",
 "news": [],
@@ -31197,7 +31952,9 @@
 "website": "",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Compass robotic system and heart valve implant for transcatheter mitral valve replacement"
+},
 "sources": [
 [
 "HIT Consultant — Capstan Medical raises $110M to advance minimally invasive heart valve treatment (2024-12-11)",
@@ -31205,6 +31962,10 @@
 ],
 [
 "MedTech Dive — Remedy Robotics raises $62M, Capstan's mitral replacement robot progresses (2026-11-18)",
+"https://www.medtechdive.com/news/remedy-robotics-raises-62m-capstans-mitral-replacement-robot-progresses/875061/"
+],
+[
+"MedTech Dive — Remedy raises $62M, Capstan progresses",
 "https://www.medtechdive.com/news/remedy-robotics-raises-62m-capstans-mitral-replacement-robot-progresses/875061/"
 ]
 ],
@@ -31214,6 +31975,7 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Flexible multi-axis catheter with robotic navigation controlled from a handheld controller to deliver its valve implant.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -31256,7 +32018,9 @@
 "website": "",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Galaxy System for robotic bronchoscopy, single-use four-way articulating bronchoscopes"
+},
 "sources": [
 [
 "The Robot Report — Noah Medical brings in $150M for Galaxy system (2023-04-19)",
@@ -31265,6 +32029,10 @@
 [
 "Crunchbase News — Noah Medical lung robot funding (2023-04-19)",
 "https://news.crunchbase.com/health-wellness-biotech/noah-medical-lung-robot-funding/"
+],
+[
+"The Robot Report — Noah Medical brings in $150M for Galaxy System",
+"https://www.therobotreport.com/noah-medical-brings-in-150m-for-galaxy-system/"
 ]
 ],
 "tags": [],
@@ -31273,6 +32041,7 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "TiLT+ technology combines tomosynthesis and augmented fluoroscopy on a standard C-arm for real-time navigation to lung nodules.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -31312,13 +32081,23 @@
 "desc": "Builds fully autonomous AI-driven massage robots and raised $83M in March 2025 to expand them.",
 "status": "c",
 "status_label": "Closed round",
-"website": "",
+"website": "aescape.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Autonomous AI massage robot sessions (incl. Brady Protocol) in gyms, spas and wellness centres, Aescape One for homes and offices"
+},
 "sources": [
 [
 "Crunchbase News — The non-humanoid robot startups are rising too (2025-10-31)",
+"https://news.crunchbase.com/venture/ai-non-humanoid-robot-startup-funding-data/"
+],
+[
+"Aescape — Experience page",
+"https://aescape.com/experience"
+],
+[
+"Crunchbase News — AI non-humanoid robot startup funding",
 "https://news.crunchbase.com/venture/ai-non-humanoid-robot-startup-funding-data/"
 ]
 ],
@@ -31328,6 +32107,11 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Body scan and real-time body mapping track each client's proportions and contours so robotic strokes land where intended, with user-adjustable pressure.",
+"financials": {
+"other": "150+ locations, 200K+ sessions (company site)",
+"verify": "C"
+},
 "tier": "growth",
 "region": "us",
 "news": [],
@@ -31355,7 +32139,9 @@
 "website": "",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "LaserWeeder G2 laser weeding implement, Carbon ATK autonomy kit for tractors"
+},
 "sources": [
 [
 "GeekWire — Carbon Robotics raises $20M as LaserWeeder maker plans secretive new AI robot for farms (2025-10-23)",
@@ -31364,6 +32150,10 @@
 [
 "The Robot Report — Carbon Robotics tag page (accessed 2026-12-07)",
 "https://www.therobotreport.com/tag/carbon-robotics/"
+],
+[
+"GeekWire — Carbon Robotics raises $20M (2025)",
+"https://www.geekwire.com/2025/carbon-robotics-raises-20m-as-laserweeder-maker-plans-secretive-new-ai-robot-for-farms/"
 ]
 ],
 "tags": [],
@@ -31372,6 +32162,11 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Computer vision and a large plant model identify crops and weeds, with targeting cameras keeping lasers on weeds while the machine moves.",
+"financials": {
+"other": "operates in the US and 14 other countries",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -31421,7 +32216,9 @@
 "website": "",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "Visionsteer autonomy, crop analysis, job planning and data software for orchard equipment"
+},
 "sources": [
 [
 "The Packer — Bonsai Robotics secures $15M to advance AI solutions for ag (2025-01-29)",
@@ -31430,6 +32227,10 @@
 [
 "TechCrunch — Eyeing vision-based autonomy for farm equipment, Bonsai Robotics raises $10.5M (2023-10-02)",
 "https://techcrunch.com/?p=2608434"
+],
+[
+"The Packer — Bonsai Robotics secures $15M (2025-01-29)",
+"https://www.thepacker.com/news/packer-tech/bonsai-robotics-secures-15m-advance-ai-solutions-ag"
 ]
 ],
 "tags": [],
@@ -31438,6 +32239,11 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Vision-based autonomous vehicle control built on its own AI model and dataset, deployed with equipment-maker partners.",
+"financials": {
+"other": "40+ units deployed, data from 500,000+ acres",
+"verify": "S"
+},
 "tier": "early",
 "region": "us",
 "founders": [
@@ -31480,7 +32286,9 @@
 "website": "",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Robotic 3D-printed homes and structures, construction services"
+},
 "sources": [
 [
 "Crunchbase News — Sector Snapshot: 2026 construction robotics funding soars (2026-11-05)",
@@ -31489,6 +32297,10 @@
 [
 "Dealroom — Robotics unicorns (accessed 2026-12-07)",
 "https://dealroom.co/unicorns/robotics/"
+],
+[
+"Crunchbase News — Sector snapshot 2026 construction robotics",
+"https://news.crunchbase.com/venture/sector-snapshot-2026-construction-robotics-funding-soars-bedrock/"
 ]
 ],
 "tags": [],
@@ -31497,6 +32309,11 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Large-scale robotic 3D printing system deployed in the field to build structures faster with fewer people.",
+"financials": {
+"other": "270+ homes and structures built",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [],
@@ -31526,10 +32343,20 @@
 "website": "",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "Robotic earthworks and site-preparation construction services, AI pre-construction software, remote command centre"
+},
 "sources": [
 [
 "The Robot Report — Terrafirma raises $115M to build robotic infrastructure construction (2026-07-16)",
+"https://www.therobotreport.com/terrafirma-raises-115m-build-robotic-infrastructure-construction/"
+],
+[
+"A3 Automate — The $2.9 billion construction robotics company that does not sell robots",
+"https://www.automate.org/robotics/industry-insights/the-2-9-billion-construction-robotics-company-that-doesnt-sell-robots"
+],
+[
+"The Robot Report — TerraFirma raises $115M",
 "https://www.therobotreport.com/terrafirma-raises-115m-build-robotic-infrastructure-construction/"
 ]
 ],
@@ -31539,6 +32366,11 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Retrofits excavators, dozers and loaders for semi-autonomous operation, with one remote operator supervising three to four machines.",
+"financials": {
+"other": "expects 2026 revenue above $90M, ~80 robotic machines",
+"verify": "S"
+},
 "tier": "early",
 "region": "us",
 "founders": [
@@ -31602,10 +32434,12 @@
 "desc": "Robot arms on skid steers to build solar farms. ~$32M raised",
 "status": "c",
 "status_label": "Closed round",
-"website": "",
+"website": "gritt.ai",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "AI robot arms on skid steers and rented equipment that unload and position solar panels, later fastening, post drilling and rebar tying"
+},
 "sources": [
 [
 "TechCrunch — Gritt exits stealth to build solar plants (2026-07-21)",
@@ -31614,6 +32448,10 @@
 [
 "Robotics 24/7 — Gritt launches with $32.4M (2026-08-03)",
 "https://www.robotics247.com/article/gritt-launches-with-32.4m-in-funding-to-build-physical-ai-that-accelerates-global-infrastructure-buildout/technologies"
+],
+[
+"TechCrunch — Gritt exits stealth (2026-07-21)",
+"https://techcrunch.com/2026/07/21/gritt-exits-stealth-with-34-million-for-robots-to-build-solar-plants-then-everything-else"
 ]
 ],
 "tags": [],
@@ -31622,6 +32460,11 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Off-the-shelf machines and industrial arms run by its own AI models, retrofitted onto standard construction equipment.",
+"financials": {
+"other": "contracted for 2.8 GW of solar installs",
+"verify": "S"
+},
 "tier": "early",
 "region": "us",
 "news": [],
@@ -31646,14 +32489,20 @@
 "desc": "Early-stage startup developing a general-purpose construction robot.",
 "status": "c",
 "status_label": "Closed round",
-"website": "",
+"website": "origin.tech",
 "stage": "seed",
 "stage_label": "Pre-seed / seed",
-"profile": {},
+"profile": {
+"products": "OG-1 general-purpose interior construction robot for wall finishing (compound, sanding, priming)"
+},
 "sources": [
 [
 "Crunchbase News — Sector Snapshot: 2026 construction robotics funding soars (2026-11-05)",
 "https://news.crunchbase.com/venture/sector-snapshot-2026-construction-robotics-funding-soars-bedrock/"
+],
+[
+"Robotics and Automation News — Origin raises $20M (2026-10-19)",
+"https://roboticsandautomationnews.com/2026/10/19/origin-raises-20-million-to-scale-general-purpose-construction-robots/106024/"
 ]
 ],
 "tags": [],
@@ -31662,6 +32511,7 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Construction Action Model combining reasoning, action policy and controller, trained on simulation and live job-site data, with real-time force control.",
 "tier": "early",
 "region": "us",
 "news": [],
@@ -31689,10 +32539,16 @@
 "website": "",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "Homes built with AI, robotics and automation"
+},
 "sources": [
 [
 "Crunchbase News — Sector Snapshot: 2026 construction robotics funding soars (2026-11-05)",
+"https://news.crunchbase.com/venture/sector-snapshot-2026-construction-robotics-funding-soars-bedrock/"
+],
+[
+"Crunchbase News — Sector snapshot 2026 construction robotics",
 "https://news.crunchbase.com/venture/sector-snapshot-2026-construction-robotics-funding-soars-bedrock/"
 ]
 ],
@@ -31702,6 +32558,7 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Uses AI and robotic automation to build homes.",
 "tier": "early",
 "region": "us",
 "news": [],
@@ -31729,10 +32586,16 @@
 "website": "",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "FieldPrinter mobile robot that prints construction layouts onto job-site floors"
+},
 "sources": [
 [
 "TechCrunch — Dusty's construction robots raise another $45M (2022-05-16)",
+"https://techcrunch.com/?p=2319099"
+],
+[
+"TechCrunch — Dusty Robotics raises $45M (2022-05-16)",
 "https://techcrunch.com/?p=2319099"
 ]
 ],
@@ -31742,6 +32605,11 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Prints digital plans directly onto floors with QR codes, automated obstacle avoidance and real-time progress updates, replacing chalk-line layout.",
+"financials": {
+"other": "25M sq ft laid out in Q1 2022",
+"verify": "S"
+},
 "tier": "early",
 "region": "us",
 "founders": [
@@ -31783,7 +32651,9 @@
 "website": "",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Wall-climbing, flying and swimming inspection robots and drones, Cantilever AI operating platform"
+},
 "sources": [
 [
 "The Robot Report — Gecko Robotics reaches unicorn status with latest funding (2025-06-12)",
@@ -31792,6 +32662,10 @@
 [
 "CNBC via NBC Connecticut — Gecko Robotics raises $125 million in deal valuing startup over $1 billion (2025-06-12)",
 "https://www.nbcconnecticut.com/news/business/money-report/gecko-robotics-raises-125-million-in-deal-valuing-critical-infrastructure-startup-over-1-billion/3585242/"
+],
+[
+"The Robot Report — Gecko Robotics reaches unicorn status",
+"https://www.therobotreport.com/gecko-robotics-reaches-unicorn-status-with-latest-funding/"
 ]
 ],
 "tags": [],
@@ -31800,6 +32674,7 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Robots gather high-fidelity data on assets such as Navy ships and power plants, analysed by Cantilever to predict failures and guide operations.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -31841,13 +32716,23 @@
 "desc": "Physical AI platform that combines sensors, drones and robots to monitor infrastructure in power, water and energy.",
 "status": "c",
 "status_label": "Closed round",
-"website": "",
+"website": "bright.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Stateful platform combining edge sensors, autonomous robots, drones and wearable AI copilots for power, water and energy infrastructure"
+},
 "sources": [
 [
 "Crunchbase News — The Week's 10 Biggest Funding Rounds: $400M for neurotech leads (2026-11-20)",
+"https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics/"
+],
+[
+"Fortune — BrightAI physical AI unicorn (2026-11-18)",
+"https://fortune.com/2026/11/18/brightai-alex-hawkinson-physical-ai-unicorn-roman-infrastructure-inspections/"
+],
+[
+"Crunchbase News — Biggest startup rounds (Nov 2026)",
 "https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics/"
 ]
 ],
@@ -31857,6 +32742,11 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Continuous sensor monitoring with AI replaces scheduled inspections, predicting failures about 51 days ahead on average across 50,000+ locations.",
+"financials": {
+"other": "50,000+ monitored locations",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "news": [],
@@ -66570,11 +67460,31 @@
 "https://m.gelonghui.com/p/5401207"
 ],
 [
+"Eastmoney — Hualong Securities note on Wuzhou Xinchun Q3 2026 report (2026-11-01)",
+"https://data.eastmoney.com/report/info/AP202611011831293979.html"
+],
+[
+"Gelonghui — Wuzhou Xinchun roller-screw plant",
+"https://m.gelonghui.com/p/5401207"
+],
+[
 "Stockstar — 鸣志电器2026年半年度报告全文 (2026-08-25)",
 "https://wap.stockstar.com/detail/SN2026082500045399"
 ],
 [
+"Stockstar — Moons' Electric 2026 interim report (2026-08-25)",
+"https://wap.stockstar.com/detail/SN2026082500045399"
+],
+[
 "Reuters via VnExpress — China robot-hand-building unicorn Linkerbot targets $6B valuation (2026-05-04)",
+"https://e.vnexpress.net/news/world/china-robot-hand-building-unicorn-linkerbot-targets-6b-valuation-5069601.html"
+],
+[
+"Linkerbot — homepage",
+"https://www.linkerbot.cn"
+],
+[
+"VnExpress (Reuters) — Linkerbot targets $6B valuation (2026-05)",
 "https://e.vnexpress.net/news/world/china-robot-hand-building-unicorn-linkerbot-targets-6b-valuation-5069601.html"
 ],
 [
@@ -66590,6 +67500,14 @@
 "https://www.tmtpost.com/7966743.html"
 ],
 [
+"PaXini — homepage",
+"https://www.paxini.com"
+],
+[
+"Caixin Global — PaXini raises $145 million (2026-03-07)",
+"https://www.caixinglobal.com/2026-03-07/robot-sensor-startup-paxini-raises-145-million-tops-14-billion-valuation-102420414.html"
+],
+[
 "10jqka — 节卡机器人获新一轮股权融资 临港数科基金领投 (2026-03-30)",
 "https://news.10jqka.com.cn/20260330/c675637024.shtml"
 ],
@@ -66598,7 +67516,23 @@
 "https://www.therobotreport.com/jaka-robotics-raises-150m-for-collaborative-robots/"
 ],
 [
+"JAKA — homepage",
+"https://www.jaka.com"
+],
+[
+"The Robot Report — JAKA raises $150M for collaborative robots",
+"https://www.therobotreport.com/jaka-robotics-raises-150m-for-collaborative-robots/"
+],
+[
 "PEdaily — 艾利特机器人完成6亿元D+轮融资 (2026-03-25)",
+"https://news.pedaily.cn/202603/562059.shtml"
+],
+[
+"Elite Robots — homepage",
+"https://www.eliterobots.com"
+],
+[
+"Pedaily — Elite Robots RMB 600M D+ round (2026-03-25)",
 "https://news.pedaily.cn/202603/562059.shtml"
 ],
 [
@@ -66614,12 +67548,28 @@
 "https://thebambooworks.com/despite-years-of-losses-hai-robotics-has-some-strong-selling-points/"
 ],
 [
+"Ifeng Finance — Hai Robotics prospectus analysis (2026)",
+"https://finance.ifeng.com/c/8xq3cqYuzKM"
+],
+[
+"Hai Robotics — homepage",
+"https://www.hairobotics.com"
+],
+[
 "The Standard — Alibaba-backed Quicktron Robotics kick-starts HK listing (2025-09-02)",
 "https://thestandard.com.hk/finance/article/310546/alibaba-backed-quicktron-robotics-kick-starts-hk-listing"
 ],
 [
 "KrASIA — Quicktron files for Hong Kong IPO (2025-09-03)",
 "https://kr-asia.com/pulses/157076"
+],
+[
+"Quicktron — homepage",
+"https://www.quicktron.com"
+],
+[
+"The Standard — Alibaba-backed Quicktron kick-starts HK listing",
+"https://thestandard.com.hk/finance/article/310546/alibaba-backed-quicktron-robotics-kick-starts-hk-listing"
 ],
 [
 "EqualOcean — SEER Robotics' overseas revenue nearly triples (2026-08-18)",
@@ -66630,11 +67580,27 @@
 "https://www.36kr.com/p/3857011810112521"
 ],
 [
+"EqualOcean — SEER Robotics H1 2026 results (2026-08-18)",
+"https://equalocean.com/news/2026081822120"
+],
+[
+"SEER Robotics — homepage",
+"https://seer-robotics.ai/"
+],
+[
 "Huxiu — 加速进化官宣近10亿元融资 (2026-04-17)",
 "https://www.huxiu.com/article/4851450.html"
 ],
 [
 "Caixin Global — China's Booster Robotics lands new funding as it hits a winning streak (2025-07-25)",
+"https://www.caixinglobal.com/2025-07-25/chinas-booster-robotics-lands-new-funding-as-it-hits-a-winning-streak-102344904.html"
+],
+[
+"Booster Robotics — homepage",
+"https://www.booster.tech"
+],
+[
+"Caixin Global — Booster Robotics lands new funding (2025-07-25)",
 "https://www.caixinglobal.com/2025-07-25/chinas-booster-robotics-lands-new-funding-as-it-hits-a-winning-streak-102344904.html"
 ],
 [
@@ -66646,7 +67612,15 @@
 "https://equalocean.com/news/2026051321887-inside-kepler-focusing-industrial-implementation-embodied-ai"
 ],
 [
+"EqualOcean — Inside Kepler (2026-05-13)",
+"https://equalocean.com/news/2026051321887-inside-kepler-focusing-industrial-implementation-embodied-ai"
+],
+[
 "Jiemian — 管理团队调整不到一周,魔法原子完成新一轮5亿元融资 (2026-03-10)",
+"https://m.jiemian.com/article/14090359.html"
+],
+[
+"Jiemian — MagicLab RMB 500M A round (2026-03)",
 "https://m.jiemian.com/article/14090359.html"
 ],
 [
@@ -66662,11 +67636,27 @@
 "https://news.mit.edu/2025/robots-spare-warehouse-workers-heavy-lifting-1205"
 ],
 [
+"Pickle Robot — homepage",
+"https://www.picklerobot.com"
+],
+[
+"The Robot Report — Pickle Robot gets orders for over 30 unloading systems",
+"https://www.therobotreport.com/pickle-robot-gets-orders-over-30-unloading-systems-plus-50m-funding/"
+],
+[
 "TechCrunch — Sam Altman-backed Coco Robotics raises $80M (2025-06-11)",
 "https://techcrunch.com/2025/06/11/sam-altman-backed-coco-robotics-raises-80m/"
 ],
 [
 "Sacra — Coco Robotics company profile (accessed 2026-12-07)",
+"https://sacra.com/c/coco-robotics"
+],
+[
+"Coco Robotics — homepage",
+"https://www.cocodelivery.com"
+],
+[
+"Sacra — Coco Robotics",
 "https://sacra.com/c/coco-robotics"
 ],
 [
@@ -66682,6 +67672,14 @@
 "https://techcrunch.com/2026/04/17/chef-robotics-escaped-the-robot-cooking-graveyard-and-says-its-thriving-heres-why/"
 ],
 [
+"Chef Robotics — homepage",
+"https://www.chefrobotics.ai"
+],
+[
+"The Robot Report — Chef Robotics brings in $43M",
+"https://www.therobotreport.com/chef-robotics-brings-in-43m-to-deploy-more-food-assembly-robots/"
+],
+[
 "TechCrunch — Why Serve Robotics is acquiring a hospital assistant robot company (2026-01-20)",
 "https://techcrunch.com/2026/01/20/why-serve-robotics-is-acquiring-a-hospital-assistant-robot-company"
 ],
@@ -66690,12 +67688,24 @@
 "https://247wallst.com/cards/serve-robotics-q3-2026-earnings-serv-01m6ps7fbax28mwmzw6m4hq3tv"
 ],
 [
+"Diligent Robotics — homepage",
+"https://www.diligentrobots.com"
+],
+[
 "The Robot Report — Simbe raises $50M Series C, expands retail and wholesale inventory robotics (2024-10-24)",
 "https://www.therobotreport.com/simbe-raises-50m-series-c-expands-retail-wholesale-inventory-robotics/"
 ],
 [
 "Fortune — Goldman Sachs-backed Simbe raises $50M Series C (2024-10-24)",
 "https://fortune.com/2024/10/24/goldman-sachs-simbe-series-c-robot-business/"
+],
+[
+"Simbe — homepage",
+"https://www.simberobotics.com"
+],
+[
+"The Robot Report — Simbe raises $50M Series C",
+"https://www.therobotreport.com/simbe-raises-50m-series-c-expands-retail-wholesale-inventory-robotics/"
 ],
 [
 "Humanoids Daily — Foundation missed payroll, Pathak $4.6M loan (2026-11-15)",
@@ -66714,6 +67724,14 @@
 "https://www.inc.com/chloe-rosenberg/trump-linked-startup-missed-payroll-twice-ceo-house-loan-was-not-first-red-flag/91437163"
 ],
 [
+"Foundation — homepage",
+"https://www.foundation.bot"
+],
+[
+"Sacra — Foundation",
+"https://sacra.com/c/foundation"
+],
+[
 "VCBeast — Persona AI Form D (filed 2026-09-14)",
 "https://vcbeast.com/deals/persona-ai-form-d-2026-08-28"
 ],
@@ -66726,6 +67744,10 @@
 "https://dealroom.co/news/158471-daiwa-house-growth-fund-backs-texas-humanoid-robot-maker-persona-ai/"
 ],
 [
+"The Robot Report — Persona AI raises $27M",
+"https://www.therobotreport.com/persona-ai-raises-27m-develops-purpose-built-humanoid-robots-shipyards/"
+],
+[
 "The Robot Report — RBR50 2025: Reflex wheeled mobile manipulator",
 "https://www.therobotreport.com/rbr50-company-2025/wheeled-mobile-manipulator-uses-teleoperation-to-multi-task/"
 ],
@@ -66734,7 +67756,19 @@
 "https://humanoid.guide/product/reflex/"
 ],
 [
+"Reflex Robotics — homepage",
+"https://www.reflexrobotics.com"
+],
+[
+"The Robot Report — RBR50 2025 Reflex Robotics",
+"https://www.therobotreport.com/rbr50-company-2025/wheeled-mobile-manipulator-uses-teleoperation-to-multi-task/"
+],
+[
 "Los Angeles Business Journal — GrayMatter Robotics raises $45M (2024-06-24)",
+"https://labusinessjournal.com/featured/graymatter-robotics-raises-45m/"
+],
+[
+"LA Business Journal — GrayMatter Robotics raises $45M",
 "https://labusinessjournal.com/featured/graymatter-robotics-raises-45m/"
 ],
 [
@@ -66746,7 +67780,15 @@
 "https://www.wikiwand.com/en/articles/Built_Robotics"
 ],
 [
+"Built Robotics — homepage",
+"https://www.builtrobotics.com"
+],
+[
 "SEC 8-K — PROCEPT BioRobotics reports third quarter 2026 financial results (2026-11-04)",
+"https://www.sec.gov/Archives/edgar/data/0001588978/000158897826000036/prct_q32026earningsrelease.htm"
+],
+[
+"SEC EDGAR — PROCEPT BioRobotics Q3 2026 earnings release (2026-11-04)",
 "https://www.sec.gov/Archives/edgar/data/0001588978/000158897826000036/prct_q32026earningsrelease.htm"
 ],
 [
@@ -66766,6 +67808,10 @@
 "https://www.nasdaq.com/articles/can-servs-rapid-fleet-expansion-drive-step-change-revenue-growth"
 ],
 [
+"24/7 Wall St. — Serve Robotics Q3 2026 earnings",
+"https://247wallst.com/cards/serve-robotics-q3-2026-earnings-serv-01m6ps7fbax28mwmzw6m4hq3tv"
+],
+[
 "Robotics 24/7 — Cobot raises $100M Series B (Apr 23, 2024)",
 "https://robotics247.com/article/cobot_raises_100_million_series_b_capital"
 ],
@@ -66774,7 +67820,15 @@
 "https://www.therobotreport.com/cobots-proxie-gen-2-robot-adds-autotasking-mobile-manipulation/"
 ],
 [
+"Robotics 24/7 — Cobot raises $100 million Series B",
+"https://www.robotics247.com/article/cobot_raises_100_million_series_b_capital"
+],
+[
 "Reuters via Yahoo Finance — AI-focused manufacturing startup raises $106 million, from Nvidia and others (2024-06-25)",
+"https://ca.finance.yahoo.com/news/ai-focused-manufacturing-startup-raises-130425700.html"
+],
+[
+"Yahoo Finance — AI-focused manufacturing startup raises $106M (2024-06-25)",
 "https://ca.finance.yahoo.com/news/ai-focused-manufacturing-startup-raises-130425700.html"
 ],
 [
@@ -66783,6 +67837,10 @@
 ],
 [
 "The Robot Report — Machina Labs raises $124M (2026-02-05)",
+"https://www.therobotreport.com/machina-labs-raises-124m-to-launch-large-scale-intelligent-u-s-factory/"
+],
+[
+"The Robot Report — Machina Labs raises $124M",
 "https://www.therobotreport.com/machina-labs-raises-124m-to-launch-large-scale-intelligent-u-s-factory/"
 ],
 [
@@ -67294,6 +68352,10 @@
 "https://www.koreaherald.com/article/10617864"
 ],
 [
+"KrASIA — UBTech full-size humanoid revenue jumps 1,445% in H1 2026 (2026-08-31)",
+"https://kr-asia.com/ubtechs-full-size-humanoid-robot-revenue-jumps-1445-in-h1-2026"
+],
+[
 "Caixin Global — Galbot raises $362 million in fresh funding, eyes Hong Kong IPO (2026-03-03)",
 "https://www.caixinglobal.com/2026-03-03/galbot-raises-362-million-in-fresh-funding-eyes-hong-kong-ipo-102418742.html"
 ],
@@ -67304,6 +68366,10 @@
 [
 "Humanoids Daily — The $1.4 billion sprint: inside China's post-gala humanoid funding frenzy (2026-03-03)",
 "https://www.humanoidsdaily.com/features/the-1-4-billion-sprint-inside-china-s-post-gala-humanoid-funding-frenzy"
+],
+[
+"Caixin Global — Galbot raises $362 million (2026-03-03)",
+"https://www.caixinglobal.com/2026-03-03/galbot-raises-362-million-in-fresh-funding-eyes-hong-kong-ipo-102418742.html"
 ],
 [
 "STCN — Fourier completes RMB 800M Series E (2025-01-07)",
@@ -67318,6 +68384,10 @@
 "https://sacra.com/c/fourier"
 ],
 [
+"STCN — Fourier funding and products",
+"https://stcn.com/article/detail/1485390.html"
+],
+[
 "TMTPost — Tencent-backed Leju Robot files for an IPO in Shenzhen (2026-05-21)",
 "https://www.tmtpost.com/7997435.html"
 ],
@@ -67330,6 +68400,10 @@
 "https://eu.36kr.com/en/p/3955877004983425"
 ],
 [
+"TMTPost — Leju ChiNext IPO prospectus analysis (2026-05)",
+"https://www.tmtpost.com/7997435.html"
+],
+[
 "Dealroom — Robot Era raises $147M as Chinese state funds pile into embodied AI (2026-07-06)",
 "https://dealroom.co/news/137033-robot-era-raises-147m-as-chinese-state-funds-pile-into-embodied-ai/"
 ],
@@ -67340,6 +68414,10 @@
 [
 "KrASIA — Robot Era's founder sets the record straight (2025-07-18)",
 "https://kr-asia.com/more-than-a-hardware-play-robot-eras-founder-sets-the-record-straight-on-the-companys-true-ambitions"
+],
+[
+"Caixin Global — Robot Era raises more than $200 million (2026-04-27)",
+"https://www.caixinglobal.com/2026-04-27/robot-era-raises-more-than-200-million-as-chinas-humanoid-robot-race-heats-up-102438549.html"
 ],
 [
 "Caixin Global — Robot startup Galaxea AI raises $291 million (2026-04-02)",
@@ -67358,6 +68436,14 @@
 "https://pitchhub.36kr.com/project/2878416934134791"
 ],
 [
+"Galaxea — R1 product user guide",
+"https://userguide-galaxea.github.io/Product_User_Guide/Introducing_Galaxea_Robot/product_info/R1"
+],
+[
+"Caixin Global — Galaxea AI raises $291 million (2026-04-02)",
+"https://www.caixinglobal.com/2026-04-02/robot-startup-galaxea-ai-raises-291-million-102430297.html"
+],
+[
 "China Biz Insider — 15 embodied AI unicorns in 6 months: China's robot race hits a reality check (2026-07)",
 "https://chinabizinsider.com/15-embodied-ai-unicorns-in-6-months-chinas-robot-race-hits-a-reality-check/"
 ],
@@ -67366,12 +68452,28 @@
 "https://newmarketpitch.com/blogs/news/robotics-top-startups-valuation"
 ],
 [
+"China Biz Insider — 15 embodied AI unicorns in 6 months",
+"https://chinabizinsider.com/15-embodied-ai-unicorns-in-6-months-chinas-robot-race-hits-a-reality-check/"
+],
+[
 "Sina Finance (GPLP科技说) — 十年三战“机器人” 赵同阳离开小鹏再造众擎 (2026-06-24)",
 "https://t.cj.sina.com.cn/articles/view/3914987272/e959f70802702wtuk"
 ],
 [
+"36Kr — Noetix Robotics (2025-05-14)",
+"https://www.36kr.com/p/3292167370417668"
+],
+[
+"Engadget — Noetix dancing humanoid starts at $1,400 (2025-10-25)",
+"https://www.engadget.com/ai/chinese-startup-shows-off-a-dancing-humanoid-robot-that-starts-at-1400-174010960.html"
+],
+[
 "36Kr (华尔街科技眼) — 松延动力机器人卖爆,创始人姜哲源:商业化才能活下去 (2025-05-14)",
 "https://www.36kr.com/p/3292167370417668"
+],
+[
+"36Kr — Astribot Series B (2026)",
+"https://www.36kr.com/p/3836068296209537"
 ],
 [
 "36Kr — 深圳具身公司星尘智能完成超10亿B轮融资,估值破百亿 (2026-06-03)",
@@ -67394,6 +68496,10 @@
 "https://www.caixinglobal.com/2026-02-23/chinas-ai-robotics-raises-fresh-funds-at-over-10-billion-yuan-valuation-102416310.html"
 ],
 [
+"Dealroom — AI2 Robotics raises $700M (2026-06)",
+"https://dealroom.co/news/136693-ai2-robotics-raises-700m-becomes-greater-bay-areas-first-embodied-ai-uni"
+],
+[
 "PR Newswire via AAP — X Square Robot secures four consecutive financing rounds, surpasses $2.8B valuation (2026-06-29)",
 "https://www.aap.com.au/aapreleases/cision20260629ae94009/"
 ],
@@ -67402,12 +68508,32 @@
 "https://siliconangle.com/?p=774179"
 ],
 [
+"AAP / Cision — X Square Robot Series C (2026-06-29)",
+"https://www.aap.com.au/aapreleases/cision20260629ae94009/"
+],
+[
 "AI in China — The $13.8 billion awakening: China's embodied AI sector hits escape velocity (2026)",
 "https://www.ainchina.com/blog/china-embodied-ai-13-billion-funding-boom-2026/"
 ],
 [
+"Xinhua — Spirit AI at WRC 2026 (2026-08-20)",
+"https://www.news.cn/finance/20260820/01bdc4e4f2444eeebb741e36835d755f/c.html"
+],
+[
+"Jiemian — TARS $120M angel round",
+"https://m.jiemian.com/article/12523148.html"
+],
+[
 "Jiemian — 它石智航融资1.2亿美元,创下今年最大天使轮纪录 (2025)",
 "https://m.jiemian.com/article/12523148.html"
+],
+[
+"arXiv — GigaBrain-0: A World Model-Powered VLA Model",
+"https://arxiv.org/abs/2510.19430"
+],
+[
+"Sina Finance — GigaAI Pre-B round (2026-03)",
+"https://cj.sina.com.cn/articles/view/2587691232/9a3d08e002001mc92"
 ],
 [
 "Sina Finance (瑞财网) — 地平线前高管创业,极佳视界完成10亿元Pre-B轮融资 (2026-03-05)",
@@ -67415,6 +68541,10 @@
 ],
 [
 "Sina Finance — Current Robotics raises several hundred million yuan (2026-08-20)",
+"https://cj.sina.com.cn/articles/view/1726276573/66e4e3dd02001ac5e"
+],
+[
+"Sina Finance — Current Robotics funding and Curr-0",
 "https://cj.sina.com.cn/articles/view/1726276573/66e4e3dd02001ac5e"
 ],
 [
@@ -67438,6 +68568,10 @@
 "https://www.36kr.com/p/2329458045363076"
 ],
 [
+"Eastmoney — Tianji Intelligent RMB 1B B/B+ round (2026-05-25)",
+"https://finance.eastmoney.com/a/202605253748100830.html"
+],
+[
 "Gelonghui — 天机智能:10亿融资、百亿估值,具身智能赛道“硬通货” (2026-05-25)",
 "https://m.gelonghui.com/p/4967023"
 ],
@@ -67450,6 +68584,10 @@
 "https://www1.hkexnews.hk/app/sehk/2026/108386/a131532/sehk26033103937_c.pdf"
 ],
 [
+"36Kr — Rokae HK IPO prospectus analysis",
+"https://www.36kr.com/p/3883708118921480"
+],
+[
 "36Kr — 上市前夜 | 哈工大在读博士以百亿市值冲港股IPO,创始三人只剩一人 (2026-07-06)",
 "https://www.36kr.com/p/3883708118921480"
 ],
@@ -67460,6 +68598,14 @@
 [
 "Dobot — company website (2026)",
 "https://www.dobot-robots.com"
+],
+[
+"10jqka — Dobot H1 2026 results (2026-08-25)",
+"https://stock.10jqka.com.cn/20260825/c679239313.shtml"
+],
+[
+"Ifeng Finance — Dobot analysis",
+"https://finance.ifeng.com/c/8xVM6rnK5Es"
 ],
 [
 "ifeng Finance — 10万台做到全球第一,却3年亏2.8亿:越疆科技在赌什么? (2026-10-24)",
@@ -67478,8 +68624,32 @@
 "https://www.geekplus.com/en"
 ],
 [
+"Geek+ — 2026 interim results release (2026-08)",
+"https://www.geekplus.com/resources/news/subscription-based-services-boom-geek-reports-2026-interim-results-orders-up-35.5-breakthroughs-across-the-business-spectrum"
+],
+[
+"Geek+ — investor relations",
+"https://ir.geekplus.com"
+],
+[
+"Sina — Counterpoint ranks Pudu first in commercial cleaning robots (2026-08-14)",
+"https://news.sina.cn/sx/2026-08-14/detail-ininhait2908318.d.html"
+],
+[
+"21st Century Business Herald — Pudu (2024-11)",
+"https://www.sfccn.com/2024/11-1/2OMDE0NzNfMTk2MzY2OQ.html"
+],
+[
 "21st Century Business Herald — 港创科·新势力⑥|普渡机器人张涛 (2024-11-01)",
 "https://www.sfccn.com/2024/11-1/2OMDE0NzNfMTk2MzY2OQ.html"
+],
+[
+"Ifeng Finance — Deep Robotics updated STAR prospectus",
+"https://finance.ifeng.com/c/8x3t4OFBQHo"
+],
+[
+"Ifeng Finance — Deep Robotics IPO inquiry",
+"https://finance.ifeng.com/c/8v1lG6iBiMg"
 ],
 [
 "ifeng Finance (瑞财经) — 云深处IPO:浙大教授朱秋国兼职创业,四位核心技术人员来自南江机器人 (2026-07-24)",
@@ -67502,12 +68672,20 @@
 "https://news.crunchbase.com/venture/sector-snapshot-2026-construction-robotics-funding-soars-bedrock/"
 ],
 [
+"SiliconANGLE — Atoms raises $1.7B (2026-07-23)",
+"https://siliconangle.com/?p=794099"
+],
+[
 "Dealroom — Walden launches with record $300M seed at $1.1B (15 Jul 2026)",
 "https://dealroom.co/news/139076-walden-robotics-launches-from-stealth-with-record-300m-seed-at-1-1b-valu/"
 ],
 [
 "TNW — Walden Robotics $300M (15 Jul 2026)",
 "https://thenextweb.com/news/walden-robotics-300-million-toyota-humanoid"
+],
+[
+"Business Wire — Walden Robotics $300M round (2026-07-15)",
+"https://www.businesswire.com/news/home/20260715089377/en/"
 ],
 [
 "SiliconANGLE — Rhoda AI raises $450M (2026-03-10)",
@@ -67530,12 +68708,20 @@
 "https://www.humanoidsdaily.com/news/eka-robotics-150-million-series-a-vision-force-action"
 ],
 [
+"The Robot Report — Eka Robotics raises $150M",
+"https://www.therobotreport.com/eka-robotics-raises-150m-scale-vision-force-action-model-robots/"
+],
+[
 "GlobeNewswire — Sunday raises $165M to launch first autonomous robots by Thanksgiving (2026-03-12)",
 "https://www.globenewswire.com/news-release/2026/03/12/3254877/0/en/p.html"
 ],
 [
 "SiliconANGLE — Sunday raises $165M at $1.15B valuation to launch Memo household robot (2026-03-12)",
 "https://siliconangle.com/2026/03/12/sunday-raises-165m-1-15b-valuation-launch-memo-household-robot/"
+],
+[
+"GlobeNewswire — Sunday raises $165M Series B (2026-03-12)",
+"https://www.globenewswire.com/news-release/2026/03/12/3254877/0/en/p.html"
 ],
 [
 "Bloomberg Law — Cruise founder's robot startup in talks for $4B value (Oct 2025)",
@@ -67558,6 +68744,10 @@
 "https://thenextweb.com/news/weave-robotics-isaac-1-home-robot"
 ],
 [
+"The Robot Report — Top 10 robotics stories of July 2026",
+"https://www.therobotreport.com/top-10-robotics-stories-july-2026/"
+],
+[
 "Standard Bots — Standard Bots raises $200M Series C at $1B valuation (2026-06-09)",
 "https://standardbots.com/articles/standard-bots-raises-200m-series-c-at-1b-valuation-as-americas-largest-manufacturer-of-ai-native-industrial-robots"
 ],
@@ -67570,6 +68760,10 @@
 "https://sacra.com/c/standard-bots"
 ],
 [
+"Standard Bots — raises $200M Series C at $1B valuation (2026-06-09)",
+"https://standardbots.com/articles/standard-bots-raises-200m-series-c-at-1b-valuation-as-americas-largest-manufacturer-of-ai-native-industrial-robots"
+],
+[
 "a16z — Investing in Tutor Intelligence (Nov 2, 2026)",
 "https://a16z.com/announcement/investing-in-tutor-intelligence/"
 ],
@@ -67578,7 +68772,15 @@
 "https://techfundingnews.com/tutor-intelligence-75m-series-b-robot-rental/"
 ],
 [
+"Tutor Intelligence — homepage",
+"https://www.tutorintelligence.com/"
+],
+[
 "Crunchbase News — 5 interesting startup deals you may have missed in September (2025-09-26)",
+"https://news.crunchbase.com/venture/interesting-deals-september-2025-healthcare-robotics/"
+],
+[
+"Crunchbase News — Interesting deals September 2025",
 "https://news.crunchbase.com/venture/interesting-deals-september-2025-healthcare-robotics/"
 ],
 [
@@ -67594,12 +68796,28 @@
 "https://www.therobotreport.com/wp-content/uploads/2026/01/TheRobotReport2026_outlook.pdf"
 ],
 [
+"SEC EDGAR — Symbotic Q4 and FY2026 results release (2026-11-23)",
+"https://www.sec.gov/Archives/edgar/data/0001837240/000183724026000047/q4268-k_ex991.htm"
+],
+[
+"Symbotic — homepage",
+"https://www.symbotic.com"
+],
+[
 "Dealroom News — Locus Robotics adds $41.6M to Series G from existing backers (2026-09-03)",
 "https://dealroom.co/news/148722-locus-robotics-adds-41-6m-to-series-g-from-existing-backers/"
 ],
 [
 "Supply Chain 24/7 — Locus Robotics raises $41.6 million in Series G funding (2026-09)",
 "https://www.supplychain247.com/article/locus-robotics-41-million-series-g-funding/forrester_research"
+],
+[
+"Locus Robotics — blog (2025-09-24)",
+"https://locusrobotics.com/blog/seven-billion-picks-warehouse"
+],
+[
+"Dealroom — Locus adds $41.6M to Series G",
+"https://dealroom.co/news/148722-locus-robotics-adds-41-6m-to-series-g-from-existing-backers/"
 ],
 [
 "Business Wire — Nimble closes $106 million Series C funding round (2024-10-23)",
@@ -67614,12 +68832,28 @@
 "https://dealroom.co/unicorns/robotics/"
 ],
 [
+"Business Wire — Nimble closes $106M Series C (2024-10-23)",
+"https://www.businesswire.com/news/home/20241023998446/en/Nimble-Closes-106-Million-Series-C-Funding-Round-Scales-Fully-Autonomous-Fulfillment-with-FedEx"
+],
+[
 "Fortune — Mytra raises $120M Series C (15 Jan 2026)",
 "https://fortune.com/2026/01/15/mytra-raises-120-million-series-c-scale-supply-chain-robotics/"
 ],
 [
 "The Robot Report — Mytra closes $120M Series C (15 Jan 2026)",
 "https://www.therobotreport.com/mytra-closes-150m-series-c-funding-pallet-storing-robots/"
+],
+[
+"The Robot Report — Mytra closes Series C",
+"https://www.therobotreport.com/mytra-closes-150m-series-c-funding-pallet-storing-robots/"
+],
+[
+"Crunchbase News — Biggest funding rounds (Jan 2026)",
+"https://news.crunchbase.com/venture/biggest-funding-rounds-robotics-defense-tech-ai/"
+],
+[
+"Robotics and Automation News — Symbotic acquires Fox Robotics (2026-03-04)",
+"https://roboticsandautomationnews.com/2026/03/04/symbotic-acquires-autonomous-forklift-company-fox-robotics-as-revenue-and-profitability-grow/99224"
 ],
 [
 "Lyte — Lyte raises $165M Series C (2026-09-02)",
@@ -67630,11 +68864,27 @@
 "https://www.therobotreport.com/category/financial/investments-funding/"
 ],
 [
+"Business Wire — Lyte emerges from stealth with $107M (2026-01-05)",
+"https://www.businesswire.com/news/home/20260105818373/en/Lyte-Emerges-From-Stealth-With-$107-Million-to-Build-the-Perception-Foundation-for-Physical-AI"
+],
+[
 "GlobeNewswire via Finviz — Intuitive announces third quarter earnings (2026-10-20)",
 "https://finviz.com/news/404822/intuitive-announces-third-quarter-earnings"
 ],
 [
+"Finviz — Intuitive announces third quarter earnings (2026-10-20)",
+"https://finviz.com/news/404822/intuitive-announces-third-quarter-earnings"
+],
+[
 "MedTech Dive — Remedy Robotics raises $62M, Capstan's mitral replacement robot progresses (2026-11-18)",
+"https://www.medtechdive.com/news/remedy-robotics-raises-62m-capstans-mitral-replacement-robot-progresses/875061/"
+],
+[
+"Robotics and Automation News — Remedy Robotics raises $62M (2026-11-22)",
+"https://roboticsandautomationnews.com/2026/11/22/remedy-robotics-raises-62-million-to-advance-ai-powered-cardiovascular-surgery-robot/107450/"
+],
+[
+"MedTech Dive — Remedy raises $62M, Capstan progresses",
 "https://www.medtechdive.com/news/remedy-robotics-raises-62m-capstans-mitral-replacement-robot-progresses/875061/"
 ],
 [
@@ -67650,7 +68900,19 @@
 "https://news.crunchbase.com/health-wellness-biotech/noah-medical-lung-robot-funding/"
 ],
 [
+"The Robot Report — Noah Medical brings in $150M for Galaxy System",
+"https://www.therobotreport.com/noah-medical-brings-in-150m-for-galaxy-system/"
+],
+[
 "Crunchbase News — The non-humanoid robot startups are rising too (2025-10-31)",
+"https://news.crunchbase.com/venture/ai-non-humanoid-robot-startup-funding-data/"
+],
+[
+"Aescape — Experience page",
+"https://aescape.com/experience"
+],
+[
+"Crunchbase News — AI non-humanoid robot startup funding",
 "https://news.crunchbase.com/venture/ai-non-humanoid-robot-startup-funding-data/"
 ],
 [
@@ -67662,6 +68924,10 @@
 "https://www.therobotreport.com/tag/carbon-robotics/"
 ],
 [
+"GeekWire — Carbon Robotics raises $20M (2025)",
+"https://www.geekwire.com/2025/carbon-robotics-raises-20m-as-laserweeder-maker-plans-secretive-new-ai-robot-for-farms/"
+],
+[
 "The Packer — Bonsai Robotics secures $15M to advance AI solutions for ag (2025-01-29)",
 "https://www.thepacker.com/news/packer-tech/bonsai-robotics-secures-15m-advance-ai-solutions-ag"
 ],
@@ -67670,7 +68936,23 @@
 "https://techcrunch.com/?p=2608434"
 ],
 [
+"The Packer — Bonsai Robotics secures $15M (2025-01-29)",
+"https://www.thepacker.com/news/packer-tech/bonsai-robotics-secures-15m-advance-ai-solutions-ag"
+],
+[
+"Crunchbase News — Sector snapshot 2026 construction robotics",
+"https://news.crunchbase.com/venture/sector-snapshot-2026-construction-robotics-funding-soars-bedrock/"
+],
+[
 "The Robot Report — Terrafirma raises $115M to build robotic infrastructure construction (2026-07-16)",
+"https://www.therobotreport.com/terrafirma-raises-115m-build-robotic-infrastructure-construction/"
+],
+[
+"A3 Automate — The $2.9 billion construction robotics company that does not sell robots",
+"https://www.automate.org/robotics/industry-insights/the-2-9-billion-construction-robotics-company-that-doesnt-sell-robots"
+],
+[
+"The Robot Report — TerraFirma raises $115M",
 "https://www.therobotreport.com/terrafirma-raises-115m-build-robotic-infrastructure-construction/"
 ],
 [
@@ -67682,7 +68964,19 @@
 "https://www.robotics247.com/article/gritt-launches-with-32.4m-in-funding-to-build-physical-ai-that-accelerates-global-infrastructure-buildout/technologies"
 ],
 [
+"TechCrunch — Gritt exits stealth (2026-07-21)",
+"https://techcrunch.com/2026/07/21/gritt-exits-stealth-with-34-million-for-robots-to-build-solar-plants-then-everything-else"
+],
+[
+"Robotics and Automation News — Origin raises $20M (2026-10-19)",
+"https://roboticsandautomationnews.com/2026/10/19/origin-raises-20-million-to-scale-general-purpose-construction-robots/106024/"
+],
+[
 "TechCrunch — Dusty's construction robots raise another $45M (2022-05-16)",
+"https://techcrunch.com/?p=2319099"
+],
+[
+"TechCrunch — Dusty Robotics raises $45M (2022-05-16)",
 "https://techcrunch.com/?p=2319099"
 ],
 [
@@ -67694,7 +68988,19 @@
 "https://www.nbcconnecticut.com/news/business/money-report/gecko-robotics-raises-125-million-in-deal-valuing-critical-infrastructure-startup-over-1-billion/3585242/"
 ],
 [
+"The Robot Report — Gecko Robotics reaches unicorn status",
+"https://www.therobotreport.com/gecko-robotics-reaches-unicorn-status-with-latest-funding/"
+],
+[
 "Crunchbase News — The Week's 10 Biggest Funding Rounds: $400M for neurotech leads (2026-11-20)",
+"https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics/"
+],
+[
+"Fortune — BrightAI physical AI unicorn (2026-11-18)",
+"https://fortune.com/2026/11/18/brightai-alex-hawkinson-physical-ai-unicorn-roman-infrastructure-inspections/"
+],
+[
+"Crunchbase News — Biggest startup rounds (Nov 2026)",
 "https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics/"
 ],
 [
