@@ -10236,6 +10236,10 @@
 [
 "NVIDIA IR — Q4 and FY2026 results (25 Feb 2026)",
 "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2026"
+],
+[
+"NVIDIA Newsroom — NVIDIA announces financial results for third quarter fiscal 2027 (2026-11-17)",
+"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
 ]
 ],
 "tags": [],
@@ -10244,6 +10248,15 @@
 "std": "Compute and semiconductors (on-robot and AI infrastructure)",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "GPU accelerated computing with the CUDA software ecosystem and NVLink scale-up networking. Sells full-stack AI systems from chips to racks and simulation software for robotics.",
+"financials": {
+"period": "Q3 FY2027",
+"revenue": "$115.8B",
+"growth": "+103% YoY",
+"profit": "GAAP net income $65.3B",
+"other": "data center revenue $107.6B · GAAP gross margin 74.8%",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "news": [
@@ -10387,6 +10400,10 @@
 [
 "TelecomLead — Qualcomm Q1 FY2026 results, Dragonwing IQ10 robotics",
 "https://telecomlead.com/telecom-chips/qualcomm-q1-fy2026-results-revenue-rises-5-as-automotive-and-iot-growth-offsets-smartphone-pressure-124412"
+],
+[
+"RTTNews — Qualcomm swings to Q4 profit (2026-11-04)",
+"https://www.rttnews.com/3709746/qualcomm-swings-to-q4-profit.aspx"
 ]
 ],
 "tags": [],
@@ -10395,6 +10412,15 @@
 "std": "Compute and semiconductors (on-robot and AI infrastructure)",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Low-power system-on-chip design combining CPU, GPU, NPU and 5G modem, backed by a large wireless patent portfolio.",
+"financials": {
+"period": "Q4 FY2026",
+"revenue": "$10.32B",
+"growth": "-8% YoY",
+"profit": "net income $1.25B",
+"other": "automotive revenue $1.99B (+89% YoY)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "news": [],
@@ -10451,6 +10477,10 @@
 "https://thenextweb.com/news/sima-ai-150m-series-c-1-45bn-valuation-physical-ai"
 ],
 [
+"SiMa.ai — homepage (2026-12-07)",
+"https://sima.ai"
+],
+[
 "SiMa.ai — CEO biography (2025)",
 "https://sima.ai/wp-content/uploads/2025/10/CEO-Bio.pdf"
 ],
@@ -10465,6 +10495,7 @@
 "std": "Compute and semiconductors (on-robot and AI infrastructure)",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Purpose-built machine learning system-on-chip for edge and physical AI, with co-designed hardware and software. Claims 50 TOPS under 10W and 10x performance per watt (company claim).",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -10736,6 +10767,10 @@
 [
 "Business Wire — Ouster acquires StereoLabs (Feb 2026)",
 "https://www.businesswire.com/news/home/20260209715094/en/Ouster-Acquires-StereoLabs-Creating-a-World-Leading-Physical-AI-Sensing"
+],
+[
+"Ouster via SEC 8-K — Ouster announces results for third quarter 2026 (2026-11-03)",
+"https://www.sec.gov/Archives/edgar/data/0001816581/000162828026069487/exhibit991-9302026.htm"
 ]
 ],
 "tags": [],
@@ -10744,6 +10779,15 @@
 "std": "Robot BOM: sensors (vision, lidar, force/torque, tactile)",
 "group": "semis",
 "old_layer": "sensing",
+"core_tech": "Digital lidar built on single-chip SPAD and VCSEL arrays, paired with perception software for physical AI applications.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$59.3M",
+"growth": "+50% YoY",
+"profit": "GAAP net loss $14.2M",
+"other": "GAAP gross margin 43% · cash and short-term investments $421M",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "news": [],
@@ -16618,6 +16662,10 @@
 "https://dealroom.co/companies/d-robotics/"
 ],
 [
+"36Kr — 地瓜机器人爆发:18亿,中东豪门投了 (2026-04-08)",
+"https://www.36kr.com/p/3757524077216519"
+],
+[
 "36Kr (via Pedaily) — 地瓜机器人爆发:18亿,中东豪门投了 (2026-04-08)",
 "https://www.36kr.com/p/3757524077216519"
 ]
@@ -16628,6 +16676,11 @@
 "std": "Compute and semiconductors (on-robot and AI infrastructure)",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Robot system-on-chips and developer kits that run Horizon's open-source HoloMotion and HoloBrain models. Sells compute platforms to robot makers rather than building robots.",
+"financials": {
+"other": "2025 shipments +180% YoY · B rounds totalled $270M in 2026",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -16935,7 +16988,9 @@
 "website": "horizon.auto",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Journey (征程) 6 series driving SoCs (J6M, J6B, J6E), Horizon SuperDrive (HSD) urban driver-assistance software"
+},
 "sources": [
 [
 "HKEXnews — Horizon Robotics 2026 interim results announcement (Aug 31, 2026)",
@@ -16948,6 +17003,10 @@
 [
 "Sina Finance — 地平线市占率首破50% (Aug 31, 2026)",
 "https://cj.sina.com.cn/articles/view/5115326071/130e5ae77020030ceo"
+],
+[
+"ifeng — 地平线年中业绩会:大算力芯片+HSD组合 (2026-09-02)",
+"https://i.ifeng.com/c/8w5m6CIcz4m"
 ]
 ],
 "tags": [],
@@ -16956,6 +17015,14 @@
 "std": "Compute and semiconductors (on-robot and AI infrastructure)",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "In-house BPU neural processing architecture in automotive SoCs, sold with an end-to-end driver-assistance software stack to Chinese carmakers.",
+"financials": {
+"period": "H1 2026",
+"revenue": "CNY 2.06B",
+"growth": "+32.9% YoY",
+"other": "gross margin 66.0% · 2.218M Journey units shipped (+12.1%)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "news": [],
@@ -17383,7 +17450,9 @@
 "website": "hesaitech.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Automotive lidars (ATX, AT series), robotics lidars (JT, XT, QT series), robot actuation modules"
+},
 "sources": [
 [
 "Hesai — Q3 2026 unaudited results via Finviz (10 Nov 2026)",
@@ -17392,6 +17461,10 @@
 [
 "KrASIA — Robotics over half of Hesai's Q3 2026 revenue (17 Nov 2026)",
 "https://kr-asia.com/robotics-related-businesses-account-for-over-half-of-hesais-q3-2026-revenue"
+],
+[
+"Hesai Group (via Finviz) — Hesai Group reports third quarter 2026 unaudited financial results (2026-11-10)",
+"https://finviz.com/news/419744/hesai-group-reports-third-quarter-2026-unaudited-financial-results"
 ]
 ],
 "tags": [],
@@ -17400,6 +17473,15 @@
 "std": "Robot BOM: sensors (vision, lidar, force/torque, tactile)",
 "group": "semis",
 "old_layer": "sensing",
+"core_tech": "In-house lidar chips and a vertically integrated factory give low-cost, high-volume lidar for driver assistance and robots.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 1.07B",
+"growth": "+34.3% YoY",
+"profit": "GAAP net income CNY 80.8M",
+"other": "lidar shipments 729,673 units (+65.3%) · gross margin 41.0%",
+"verify": "V"
+},
 "tier": "listed",
 "region": "cn",
 "news": [
@@ -17443,7 +17525,9 @@
 "website": "realsenseai.com",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "Stereo depth cameras (D400 series, D555 PoE, D585 Pro), GMSL industrial cameras, vision modules and processors, RealSense SDK 2.0, Perception Studio"
+},
 "sources": [
 [
 "Tom's Hardware — RealSense completes spin-out, $50M from Intel Capital and MediaTek (2025-07-11)",
@@ -17456,6 +17540,10 @@
 [
 "RealSense — News (RealSenseID spin-off, 2026-11-18)",
 "https://www.realsenseai.com/news/"
+],
+[
+"RealSense — homepage (2026-12-07)",
+"https://realsenseai.com"
 ]
 ],
 "tags": [],
@@ -17464,6 +17552,7 @@
 "std": "Robot BOM: sensors (vision, lidar, force/torque, tactile)",
 "group": "semis",
 "old_layer": "sensing",
+"core_tech": "Stereo depth sensing with global-shutter capture and in-house Vision AI silicon covering sensor to algorithm, plus an open-source SDK.",
 "tier": "early",
 "region": "us",
 "news": [
@@ -17502,11 +17591,17 @@
 "website": "orbbec.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "3D depth cameras (structured light, stereo, iToF, lidar), Gemini robot vision cameras, 3D vision modules for robots, biometrics and industrial use"
+},
 "sources": [
 [
 "Orbbec — About",
 "https://www.orbbec.com/about/"
+],
+[
+"10jqka (21st Century Business Herald) — 奥比中光用净利降三成,换来机器人收入翻倍 (2026-10-26)",
+"https://news.10jqka.com.cn/20261026/c681101690.shtml"
 ]
 ],
 "tags": [],
@@ -17515,6 +17610,15 @@
 "std": "Robot BOM: sensors (vision, lidar, force/torque, tactile)",
 "group": "semis",
 "old_layer": "sensing",
+"core_tech": "Full-stack 3D vision with in-house depth-engine chips and algorithms across structured light, stereo, time-of-flight and lidar.",
+"financials": {
+"period": "9M 2026",
+"revenue": "CNY 711M",
+"growth": "flat YoY",
+"profit": "net profit CNY 73.9M (-31.6% YoY)",
+"other": "robotics vision sales more than 2x prior-year period",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "news": [
@@ -28836,11 +28940,21 @@
 "website": "robosense.ai",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Automotive lidars (EM, MX series), robotics lidars (E1R, Airy, Fairy), active cameras (AC1, AC2), tactile sensors, robot joint modules"
+},
 "sources": [
 [
 "RoboSense — company website (2026)",
 "https://www.robosense.ai/en"
+],
+[
+"Jiemian — 速腾聚创2026中期业绩 (2026-08-26)",
+"https://m.jiemian.com/article/15009335.html"
+],
+[
+"ifeng — 速腾聚创公布2026中报 (2026-08-27)",
+"https://i.ifeng.com/c/8vw0iSDlXud"
 ],
 [
 "Caiwen News — 速腾聚创科技披露董事会名单及委员会职能 (2026-09-28)",
@@ -28857,6 +28971,14 @@
 "std": "Power and sensing chips",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "In-house SPAD-SoC and 2D scanning chips for digital lidar, extended into robot perception, touch sensing and joint modules.",
+"financials": {
+"period": "H1 2026",
+"revenue": "CNY 1.02B",
+"growth": "+30.2% YoY",
+"other": "gross margin 21.8% · robotics lidar units 282,600 (+510%)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -31160,7 +31282,9 @@
 "website": "mthreads.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "MTT S5000 GPUs, KUAE intelligent computing clusters, MUSA software stack, graphics GPUs"
+},
 "sources": [
 [
 "SSE (Global Times) — Moore Threads posts 147.42% growth in H1 revenue (2026-08-11)",
@@ -31181,6 +31305,10 @@
 [
 "Wikipedia — Moore Threads (accessed 2026-12-07)",
 "https://en.wikipedia.org/wiki/Moore_Threads"
+],
+[
+"10jqka — 摩尔线程三季度扣非2007万提前盈利 (2026-10-30)",
+"https://stock.10jqka.com.cn/20261030/c681266270.shtml"
 ]
 ],
 "tags": [],
@@ -31189,6 +31317,15 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Full-function GPU architecture handling AI compute, graphics and video, with the CUDA-compatible MUSA software stack.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 1.55B",
+"growth": "+1,774% YoY",
+"profit": "net profit CNY 49.3M",
+"other": "9M revenue CNY 3.29B (+319%)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -31242,7 +31379,9 @@
 "website": "metax-tech.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "MXC series AI training GPUs, MXN series inference GPUs, MXG series graphics GPUs, MXMACA software stack"
+},
 "sources": [
 [
 "36Kr — 沐曦股份首日涨幅超摩尔线程,“GPU四小龙”排队狂欢 (2025-12-17)",
@@ -31255,6 +31394,10 @@
 [
 "Wikipedia — MetaX (accessed 2026-12-07)",
 "https://en.wikipedia.org/wiki/MetaX"
+],
+[
+"10jqka — 沐曦股份2026三季报:营收同比增长128.45% (2026-11-02)",
+"https://news.10jqka.com.cn/20261102/c681339729.shtml"
 ]
 ],
 "tags": [],
@@ -31263,6 +31406,15 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "In-house GPU architecture and instruction set with a CUDA-compatible MXMACA software stack for AI training and inference.",
+"financials": {
+"period": "9M 2026",
+"revenue": "CNY 2.82B",
+"growth": "+128.5% YoY",
+"profit": "net profit CNY 639M",
+"other": "Q3 revenue CNY 1.5B",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -31356,7 +31508,9 @@
 "website": "birentech.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "BR100 series general-purpose GPUs, accelerator cards, Guangyue optical-interconnect GPU supernode, BLink interconnect"
+},
 "sources": [
 [
 "SCMP — Biren shares soar as Hong Kong investors seize China's first GPU start-up to list (2026-01-02)",
@@ -31373,6 +31527,10 @@
 [
 "Wikipedia — Biren Technology (accessed 2026-12-07)",
 "https://en.wikipedia.org/wiki/Biren_Technology"
+],
+[
+"Eastmoney — 壁仞科技上半年收入12.36亿元 (2026-08-28)",
+"https://finance.eastmoney.com/a/202608283858521895.html"
 ]
 ],
 "tags": [],
@@ -31381,6 +31539,15 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "General-purpose GPU architecture with chiplet design and the BLink 2.0 interconnect supporting scale-up to 1,024 cards.",
+"financials": {
+"period": "H1 2026",
+"revenue": "CNY 1.24B",
+"growth": "+1,998% YoY",
+"profit": "loss CNY 377M",
+"other": "gross margin 42.7% · adjusted loss CNY 337M",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -31466,7 +31633,9 @@
 "website": "enflame-tech.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Suisi (邃思) AI chips, Cloudblazer training and inference accelerator cards including S60, AI computing clusters, TopsRider software"
+},
 "sources": [
 [
 "Eastmoney — 涨188%,燧原科技科创板上市 (2026-09-11)",
@@ -31483,6 +31652,10 @@
 [
 "Wikipedia — Enflame (accessed 2026-12-07)",
 "https://en.wikipedia.org/wiki/Enflame"
+],
+[
+"ifeng (Leidi) — 燧原科技第三季营收12亿:净亏1.2亿 (2026-10-30)",
+"https://finance.ifeng.com/c/8xeghNm30MY"
 ]
 ],
 "tags": [],
@@ -31491,6 +31664,15 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "In-house GCU AI chip architecture for cloud training and inference, built increasingly on domestic supply chains.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 1.21B",
+"growth": "+395.3% YoY",
+"profit": "net loss CNY 122M",
+"other": "9M revenue CNY 2.33B (+331.7%)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -31566,7 +31748,9 @@
 "website": "iluvatar.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "TianGai (天垓) GPGPUs for AI training, ZhiKai (智铠) GPGPUs for inference, accelerator cards and software stack"
+},
 "sources": [
 [
 "ACN Newswire — Iluvatar CoreX soars by 31.54% in trading debut (2026-01-08)",
@@ -31575,6 +31759,10 @@
 [
 "Wikipedia — Iluvatar CoreX (accessed 2026-12-07)",
 "https://en.wikipedia.org/wiki/Iluvatar_CoreX"
+],
+[
+"Eastmoney — 天数智芯扭亏背后:营收增191% (2026-08-31)",
+"https://finance.eastmoney.com/a/202608313859600545.html"
 ]
 ],
 "tags": [],
@@ -31583,6 +31771,15 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Self-developed general-purpose GPU architecture compatible with mainstream AI frameworks, for cloud, data centre and government compute.",
+"financials": {
+"period": "H1 2026",
+"revenue": "CNY 946M",
+"growth": "+191.6% YoY",
+"profit": "net profit CNY 106M (includes CNY 756M fair-value gain)",
+"other": "inference revenue CNY 654M (+651.8%) · gross margin 17.2%",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -31636,7 +31833,9 @@
 "website": "kunlunxin.com",
 "stage": "pipeline",
 "stage_label": "IPO pipeline",
-"profile": {},
+"profile": {
+"products": "Kunlun AI chips (Gen 1, Gen 2, P800), R200 and RG800 accelerator cards, R480-X8 accelerator group, M100 and M300 chips, Tianchi supernodes"
+},
 "sources": [
 [
 "TrendForce — Baidu chip unit Kunlunxin reportedly launches STAR Market IPO process (2026-05-08)",
@@ -31649,6 +31848,10 @@
 [
 "Wikipedia — Kunlunxin (accessed 2026-12-07)",
 "https://en.wikipedia.org/wiki/Kunlunxin"
+],
+[
+"Kunlunxin — homepage (2026-12-07)",
+"https://www.kunlunxin.com"
 ]
 ],
 "tags": [],
@@ -31657,6 +31860,14 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Self-developed XPU AI chip architecture with high-speed interconnect, scaled from Baidu's internal AI workloads to external cloud and enterprise customers.",
+"financials": {
+"period": "FY2024",
+"revenue": "about CNY 2B",
+"profit": "net loss about CNY 200M",
+"other": "2025 revenue expected above CNY 3.5B",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -31701,7 +31912,9 @@
 "website": "cambricon.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Siyuan (思元) cloud AI chips and accelerator cards, edge AI chips, NeuWare software platform, IP licensing"
+},
 "sources": [
 [
 "TechNews — Cambricon Q3 profit jumps nearly 150% year on year (2026-10-27)",
@@ -31718,6 +31931,15 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "In-house neural processing unit architecture and instruction set for AI training and inference, with its own software stack.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 3.53B",
+"growth": "+104.5% YoY",
+"profit": "net profit CNY 1.40B (+147.7%)",
+"other": "9M revenue CNY 9.53B · 9M net profit CNY 3.72B",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -31773,7 +31995,9 @@
 "website": "hygon.cn",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Hygon x86 server and workstation CPUs, DCU deep computing units (AI accelerators)"
+},
 "sources": [
 [
 "ifeng Tech — 海光信息2026年第三季度归母净利润10.48亿元 (2026-10)",
@@ -31786,6 +32010,10 @@
 [
 "10jqka — 海光信息与中科曙光分道扬帆 双双回应终止重组原因 (2025-12-11)",
 "https://news.10jqka.com.cn/20251211/c673117595.shtml"
+],
+[
+"ifeng Tech (IT之家) — 海光信息2026年第三季度归母净利润10.48亿元 (2026-10-19)",
+"https://tech.ifeng.com/c/8xM4XaIczch"
 ]
 ],
 "tags": [],
@@ -31794,6 +32022,15 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "x86-compatible CPUs from licensed AMD Zen technology and GPGPU-style DCUs with a CUDA-like software environment for Chinese data centres.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 5.86B",
+"growth": "+45.5% YoY",
+"profit": "net profit CNY 1.05B (+37.9%)",
+"other": "9M revenue CNY 14.95B (+57.6%)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -31843,7 +32080,9 @@
 "website": "hisilicon.com",
 "stage": "big",
 "stage_label": "Big-tech program",
-"profile": {},
+"profile": {
+"products": "Ascend 950PR and 950DT AI accelerators, upcoming 960, 970 and 980, Atlas 950 SuperPoD systems, Kunpeng CPUs, Kirin phone chips"
+},
 "sources": [
 [
 "Tom's Hardware — Huawei details AI accelerator roadmap, pulls in next-generation Ascend NPUs by quarters (2026-09-18)",
@@ -31852,6 +32091,10 @@
 [
 "Wikipedia — HiSilicon (accessed 2026-12-07)",
 "https://en.wikipedia.org/wiki/HiSilicon"
+],
+[
+"Tom's Hardware — Huawei details AI accelerator roadmap, pulls in next-generation Ascend NPUs (2026-09-18)",
+"https://www.tomshardware.com/tech-industry/artificial-intelligence/huawei-details-ai-accelerator-roadmap-pulls-in-next-generation-ascend-npus-by-quarters-fp4-performance-of-the-ascend-960pr-doubles-expectations"
 ]
 ],
 "tags": [],
@@ -31860,6 +32103,7 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Da Vinci NPU architecture (SIMD plus SIMT from Ascend 950) with in-house HiBL and HiZQ memory and UnifiedBus interconnect for large SuperPoD clusters.",
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -31889,7 +32133,9 @@
 "website": "naura.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Plasma etch, PVD, CVD, ALD, oxidation and diffusion furnaces, cleaning and annealing tools, vacuum and lithium battery equipment, electronic components"
+},
 "sources": [
 [
 "CLS — 北方华创:第三季度净利润同比增长5% 环比增长16% (2026-10-29)",
@@ -31902,6 +32148,10 @@
 [
 "Wikipedia — NAURA Technology (accessed 2026-12-07)",
 "https://en.wikipedia.org/wiki/Naura_Technology"
+],
+[
+"CLS — 北方华创:第三季度净利润同比增长5% (2026-10-29)",
+"https://m.cls.cn/detail/2519399"
 ]
 ],
 "tags": [],
@@ -31910,6 +32160,15 @@
 "std": "Equipment and EDA",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Broadest wafer-fab tool portfolio in China, covering most front-end process steps for logic, memory and power chips.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 11.31B",
+"growth": "+1.3% YoY",
+"profit": "net profit CNY 2.02B (+5.2%)",
+"other": "9M revenue CNY 31.47B (+15.3%)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -31959,7 +32218,9 @@
 "website": "amec-inc.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "CCP and ICP plasma etch tools, MOCVD for LEDs, thin-film deposition (LPCVD, ALD, epitaxy), metrology tools"
+},
 "sources": [
 [
 "Science and Technology Daily — 中微公司前三季度营收首破百亿 (2026-10-30)",
@@ -31972,6 +32233,10 @@
 [
 "Wikipedia — Advanced Micro-Fabrication Equipment (accessed 2026-12-07)",
 "https://en.wikipedia.org/wiki/Advanced_Micro-Fabrication_Equipment"
+],
+[
+"10jqka — 中微公司前三季度营收达103.26亿元 (2026-10-31)",
+"https://stock.10jqka.com.cn/20261031/c681320675.shtml"
 ]
 ],
 "tags": [],
@@ -31980,6 +32245,14 @@
 "std": "Equipment and EDA",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Plasma etch technology for advanced logic and 3D NAND high-aspect-ratio etch, extended into deposition tools.",
+"financials": {
+"period": "9M 2026",
+"revenue": "CNY 10.33B",
+"growth": "+28.1% YoY",
+"profit": "net profit CNY 4.13B (+241.3%)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -32035,7 +32308,9 @@
 "website": "sicarrier.com",
 "stage": "undisc",
 "stage_label": "Undisclosed",
-"profile": {},
+"profile": {
+"products": "Etch, diffusion and thin-film deposition tools, optical inspection and metrology, PMI photomask inspection, mEBI multi-electron-beam wafer inspection"
+},
 "sources": [
 [
 "Jiemian — 2026湾芯展参展企业数量同比增长66%至上千家,新凯来公开两款新设备 (2026-10-14)",
@@ -32048,6 +32323,10 @@
 [
 "Wikipedia — SiCarrier (accessed 2026-12-07)",
 "https://en.wikipedia.org/wiki/SiCarrier"
+],
+[
+"Jiemian — 2026湾芯展参展企业数量同比增长66%,新凯来公开两款新设备 (2026-10-14)",
+"https://m.jiemian.com/article/15189207.html"
 ]
 ],
 "tags": [],
@@ -32056,6 +32335,7 @@
 "std": "Equipment and EDA",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Domestic wafer-fab process and metrology equipment, including multi-electron-beam defect inspection with AI-based defect classification.",
 "tier": "other",
 "region": "cn",
 "founders": [
@@ -32100,7 +32380,9 @@
 "website": "smee.com.cn",
 "stage": "undisc",
 "stage_label": "Undisclosed",
-"profile": {},
+"profile": {
+"products": "SSC800 KrF scanner (110nm and above), SSB800 i-line scanner (280nm and above), lithography for advanced packaging and displays"
+},
 "sources": [
 [
 "unwire.hk — SMEE SSC800 and SSB800 lithography at CIIE (2026-11-11)",
@@ -32117,6 +32399,7 @@
 "std": "Equipment and EDA",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "China's only commercial front-end lithography scanner maker, with dry KrF (248nm) and i-line (365nm) projection scanners.",
 "tier": "other",
 "region": "cn",
 "founders": [
@@ -32161,7 +32444,9 @@
 "website": "smics.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Contract wafer manufacturing from 0.35µm to FinFET advanced nodes, specialty processes (power, image sensor, embedded memory, RF)"
+},
 "sources": [
 [
 "TechNode Global — SMIC Q3 profit rises on AI demand (2026-11-13)",
@@ -32182,6 +32467,15 @@
 "std": "Foundry and advanced packaging",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "China's most advanced logic foundry, producing FinFET nodes with DUV multi-patterning for domestic AI and phone chips.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$3.19B",
+"growth": "+33.9% YoY",
+"profit": "net profit $428.4M (+123.4%)",
+"other": "gross margin 29.9% · utilisation 97.3%",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -32245,7 +32539,9 @@
 "website": "huahong.com.cn",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Specialty foundry services: embedded non-volatile memory, power discretes (IGBT, superjunction), analog and power management, logic and RF"
+},
 "sources": [
 [
 "TechNode Global — Hua Hong Grace Q3 profit rises 147 percent (2026-11-09)",
@@ -32266,6 +32562,15 @@
 "std": "Foundry and advanced packaging",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Specialty process platforms on 8-inch and 12-inch fabs, focused on embedded memory and power devices rather than leading-edge logic.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$987.1M",
+"growth": "+19.9% YoY",
+"profit": "net profit $123.4M (+147.1%)",
+"other": "gross margin 24.6% · includes Shanghai Huali",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -32315,7 +32620,9 @@
 "website": "jcetglobal.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Chip packaging and test: flip chip, wafer-level, system-in-package, 2.5D and 3D chiplet packaging (XDFOI), test services"
+},
 "sources": [
 [
 "10jqka — 扣非净利润同比增99.17% 封测龙头长电科技三季报成色足 (2026-10-23)",
@@ -32336,6 +32643,15 @@
 "std": "Foundry and advanced packaging",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "High-volume outsourced assembly and test with XDFOI chiplet and high-density fan-out packaging for computing and automotive chips.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 11.43B",
+"growth": "+13.5% YoY",
+"profit": "net profit CNY 773M (+60.0%)",
+"other": "9M revenue CNY 30.95B (+8.0%)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -32385,7 +32701,9 @@
 "website": "cxmt.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "DRAM chips and modules: DDR4, DDR5, LPDDR4X, LPDDR5X for servers, PCs and phones"
+},
 "sources": [
 [
 "Eastmoney / STAR Market Daily — 长鑫科技Q3营收同比增长6倍 归母净利扭亏 (2026-10-30)",
@@ -32410,6 +32728,15 @@
 "std": "Memory",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Integrated DRAM design and manufacturing on domestic process technology, China's only volume DRAM maker.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 118.71B",
+"growth": "+613.2% YoY",
+"profit": "net profit CNY 54.44B",
+"other": "gross margin 89.5%",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -32459,7 +32786,9 @@
 "website": "ymtc.com",
 "stage": "pipeline",
 "stage_label": "IPO pipeline",
-"profile": {},
+"profile": {
+"products": "3D NAND flash, enterprise and client SSDs, UFS and eMMC embedded storage, ZhiTai (致态) consumer SSDs"
+},
 "sources": [
 [
 "Phoenix Finance — 截至2026年10月长江存储IPO全景解析 (2026-10)",
@@ -32472,6 +32801,10 @@
 [
 "Wikipedia — Yangtze Memory Technologies (accessed 2026-12-07)",
 "https://en.wikipedia.org/wiki/Yangtze_Memory_Technologies"
+],
+[
+"YMTC — homepage (2026-12-07)",
+"https://www.ymtc.com"
 ]
 ],
 "tags": [],
@@ -32480,6 +32813,13 @@
 "std": "Memory",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Xtacking architecture builds the NAND cell array and the I/O and control logic on separate wafers, then bonds them, for faster I/O and denser storage.",
+"financials": {
+"period": "Q1 2026",
+"revenue": "CNY 47.04B",
+"profit": "net profit CNY 33.38B",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -32524,7 +32864,9 @@
 "website": "ovt.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "CMOS image sensors for phones, cars, security, medical and robots, display driver chips, analog and power chips"
+},
 "sources": [
 [
 "CLS — 豪威集团第三季度净利润环比增长50% (2026-10-28)",
@@ -32541,6 +32883,15 @@
 "std": "Power and sensing chips",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Fabless image sensor design with stacked BSI pixels and automotive-grade high-dynamic-range sensors.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 8.12B",
+"growth": "+3.8% YoY",
+"profit": "net profit CNY 1.08B (-8.7%)",
+"other": "9M revenue CNY 22.15B (+1.7%)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -32877,10 +33228,16 @@
 "website": "appliedmaterials.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Deposition (CVD, PVD, ALD, epitaxy), etch, ion implant, CMP, inspection and e-beam metrology tools, display equipment, services"
+},
 "sources": [
 [
 "SEC — Applied Materials announces fourth quarter and fiscal year 2026 results (2026-11-12)",
+"https://www.sec.gov/Archives/edgar/data/0000006951/000162828026073360/exhibit991q42026earningsre.htm"
+],
+[
+"Applied Materials via SEC — Applied Materials announces fourth quarter and fiscal year 2026 results (2026-11-12)",
 "https://www.sec.gov/Archives/edgar/data/0000006951/000162828026073360/exhibit991q42026earningsre.htm"
 ]
 ],
@@ -32890,6 +33247,15 @@
 "std": "Equipment and EDA",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Broadest materials-engineering tool portfolio in chipmaking, enabling gate-all-around transistors, backside power and HBM packaging.",
+"financials": {
+"period": "Q4 FY2026",
+"revenue": "$10.41B",
+"growth": "+53% YoY",
+"profit": "GAAP net income $2.72B",
+"other": "FY2026 revenue $34.45B (+21%) · GAAP gross margin 50.4%",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -32939,10 +33305,16 @@
 "website": "lamresearch.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Plasma etch, deposition (ALD, CVD, electroplating), wafer cleaning tools, customer support services"
+},
 "sources": [
 [
 "SEC — Lam Research reports financial results for the quarter ended September 27, 2026 (2026-10-21)",
+"https://www.sec.gov/Archives/edgar/data/0000707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm"
+],
+[
+"Lam Research via SEC — Lam Research reports financial results for the quarter ended September 27, 2026 (2026-10-21)",
 "https://www.sec.gov/Archives/edgar/data/0000707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm"
 ]
 ],
@@ -32952,6 +33324,15 @@
 "std": "Equipment and EDA",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Leading high-aspect-ratio etch and conformal deposition for 3D NAND, DRAM, HBM and gate-all-around logic.",
+"financials": {
+"period": "Q1 FY2027 (quarter ended 27 Sep 2026)",
+"revenue": "$8.22B",
+"growth": "+54% YoY",
+"profit": "GAAP net income $2.75B",
+"other": "gross margin 52.3%",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -33001,7 +33382,9 @@
 "website": "kla.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Wafer and reticle inspection, metrology, process control software, advanced packaging and PCB inspection, services"
+},
 "sources": [
 [
 "KLA via PR Newswire (Morningstar) — KLA Corporation reports fiscal 2027 first quarter results (2026-10-28)",
@@ -33014,6 +33397,15 @@
 "std": "Equipment and EDA",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Optical and e-beam inspection and metrology with data analytics that find defects and control yield in leading-edge fabs.",
+"financials": {
+"period": "Q1 FY2027 (quarter ended 30 Sep 2026)",
+"revenue": "$4.14B",
+"growth": "+29% YoY",
+"profit": "GAAP net income $1.55B",
+"other": "Q2 FY2027 revenue guidance $4.7B",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -33062,7 +33454,9 @@
 "website": "synopsys.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Electronic design automation software, semiconductor IP (interfaces, processors), Ansys simulation and analysis software, hardware emulation and prototyping"
+},
 "sources": [
 [
 "Synopsys — Synopsys posts financial results for third quarter fiscal year 2026 (2026-08-26)",
@@ -33075,6 +33469,15 @@
 "std": "Equipment and EDA",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Full-flow chip design and verification tools with AI-driven optimisation, plus the largest interface IP portfolio and multiphysics simulation from Ansys.",
+"financials": {
+"period": "Q3 FY2026",
+"revenue": "$2.48B",
+"growth": "+42% YoY",
+"profit": "GAAP net income $545.8M",
+"other": "FY2026 revenue guidance $9.715B (midpoint)",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -33124,10 +33527,16 @@
 "website": "cadence.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "EDA software for chip design and verification, Palladium and Protium hardware emulation, design IP, system simulation and analysis software"
+},
 "sources": [
 [
 "Investing News (Business Wire) — Cadence reports third quarter 2026 financial results (2026-10-26)",
+"https://investingnews.com/cadence-reports-third-quarter-2026-financial-results/"
+],
+[
+"Cadence via Business Wire (Investing News) — Cadence reports third quarter 2026 financial results (2026-10-26)",
 "https://investingnews.com/cadence-reports-third-quarter-2026-financial-results/"
 ]
 ],
@@ -33137,6 +33546,15 @@
 "std": "Equipment and EDA",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Computational software for chip and system design, with hardware emulation and AI-driven design optimisation.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$1.63B",
+"growth": "+22% YoY",
+"profit": "GAAP net income $289.7M",
+"other": "backlog $8.2B",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -33186,7 +33604,9 @@
 "website": "intel.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Core and Xeon processors, Gaudi AI accelerators, Intel Foundry wafer services (18A, 14A), advanced packaging (EMIB, Foveros)"
+},
 "sources": [
 [
 "Intel — Intel reports third-quarter 2026 financial results (2026-10-29)",
@@ -33199,6 +33619,15 @@
 "std": "Foundry and advanced packaging",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Integrated design and manufacturing with 18A gate-all-around transistors and backside power delivery, offered to outside customers through Intel Foundry.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$16.5B",
+"growth": "+21% YoY",
+"profit": "GAAP net income $3.3B (-18%)",
+"other": "Intel Foundry revenue $6.7B (+58%)",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -33248,10 +33677,16 @@
 "website": "amkor.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Outsourced chip packaging and test: flip chip, wafer-level, system-in-package, 2.5D and fan-out advanced packaging, test services"
+},
 "sources": [
 [
 "SEC — Amkor Technology reports financial results for the third quarter 2026 (2026-10-26)",
+"https://www.sec.gov/Archives/edgar/data/0001047127/000104712726000049/amkr9302026erex-991.htm"
+],
+[
+"Amkor via SEC — Amkor Technology reports financial results for the third quarter 2026 (2026-10-26)",
 "https://www.sec.gov/Archives/edgar/data/0001047127/000104712726000049/amkr9302026erex-991.htm"
 ]
 ],
@@ -33261,6 +33696,15 @@
 "std": "Foundry and advanced packaging",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "High-volume advanced packaging across Asia and a new Arizona campus, including 2.5D packaging for AI and high-performance chips.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$1.99B",
+"growth": "flat YoY (+0.2%)",
+"profit": "net income $191M",
+"other": "advanced products $1.63B · gross margin 18.3%",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -33309,7 +33753,9 @@
 "website": "micron.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "DRAM, HBM (HBM3E, HBM4), NAND flash, data centre and client SSDs, Crucial consumer memory"
+},
 "sources": [
 [
 "Micron — Q4 FY26 prepared remarks (2026-09-30)",
@@ -33326,6 +33772,14 @@
 "std": "Memory",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Leading-edge DRAM and HBM process technology and stacking for AI accelerators, plus high-layer-count NAND.",
+"financials": {
+"period": "Q4 FY2026",
+"revenue": "$54.2B",
+"growth": "+379% YoY",
+"other": "FY2026 revenue $133.2B · gross margin 87.0%",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -33375,7 +33829,9 @@
 "website": "sandisk.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "NAND flash, enterprise and client SSDs, SanDisk and WD consumer storage, memory cards and USB drives"
+},
 "sources": [
 [
 "StorageNewsletter — Sandisk fiscal 1Q27 financial results (2026-11-10)",
@@ -33388,6 +33844,15 @@
 "std": "Memory",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "BiCS 3D NAND flash made in a joint venture with Kioxia, used in high-capacity enterprise SSDs for AI data centres.",
+"financials": {
+"period": "Q1 FY2027",
+"revenue": "$11.0B",
+"growth": "+378% YoY",
+"profit": "GAAP net income $8.1B",
+"other": "revenue +23% QoQ",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -33437,7 +33902,9 @@
 "website": "amd.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "EPYC server CPUs, Instinct MI-series GPUs, Helios rack-scale AI systems, Ryzen PC processors, Radeon GPUs, Xilinx FPGAs and adaptive SoCs, ROCm software"
+},
 "sources": [
 [
 "AMD IR — AMD to acquire World Labs (Sep 28, 2026)",
@@ -33454,6 +33921,10 @@
 [
 "TechPowerUp — AMD completes acquisition of Taalas (Nov 17, 2026)",
 "https://www.techpowerup.com/354943/amd-completes-acquisition-of-taalas-to-advance-ai-inference"
+],
+[
+"Pulse 2.0 — AMD $13.4 billion Q3 revenue (2026-11-06)",
+"https://pulse2.com/amd-q3-2026/"
 ]
 ],
 "tags": [],
@@ -33462,6 +33933,15 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Chiplet-based CPU and GPU designs with high-bandwidth memory and the open ROCm software stack for AI.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$13.4B",
+"growth": "+45% YoY",
+"profit": "GAAP net income $2.4B",
+"other": "data centre revenue $8.5B (+97%)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -33511,7 +33991,9 @@
 "website": "broadcom.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Custom AI accelerators (XPUs), Tomahawk and Jericho Ethernet switch chips, networking and storage chips, VMware infrastructure software"
+},
 "sources": [
 [
 "Nasdaq — Broadcom Q3 earnings call highlights (2026-09-02)",
@@ -33524,6 +34006,15 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Custom ASIC design for hyperscalers plus leading Ethernet switching and SerDes for AI cluster networking.",
+"financials": {
+"period": "Q3 FY2026",
+"revenue": "$29.6B",
+"growth": "+86% YoY",
+"profit": "operating income $20.1B",
+"other": "AI semiconductor revenue $16.7B (+221%)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -33572,7 +34063,9 @@
 "website": "marvell.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Custom AI ASICs, electro-optics (DSPs, optical interconnect), Ethernet switches, storage controllers, Celestial AI photonic fabric"
+},
 "sources": [
 [
 "Panabee — Marvell Q3 FY27 revenue rises 52% (2026-12-01)",
@@ -33589,6 +34082,15 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Custom silicon and high-speed SerDes and optical DSPs for cloud AI infrastructure, extended into photonic interconnect.",
+"financials": {
+"period": "Q3 FY2027",
+"revenue": "$3.16B",
+"growth": "+52% YoY",
+"profit": "GAAP net income $693M",
+"other": "data centre 84% of revenue",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -33638,7 +34140,9 @@
 "website": "cerebras.ai",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Wafer-Scale Engine processors, CS-3 AI systems and supercomputers, Cerebras inference cloud service"
+},
 "sources": [
 [
 "Renaissance Capital — Cerebras Systems prices upsized IPO at $185 (2026-05-13)",
@@ -33651,6 +34155,10 @@
 [
 "Cerebras — Cerebras Systems raises $1 billion Series H (2026-02-03)",
 "https://www.cerebras.ai/news/cerebras-systems-raises-usd1-billion-series-h"
+],
+[
+"Cerebras via SEC 8-K — Cerebras Systems delivers record revenue in third quarter 2026 (2026-11-12)",
+"https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073366/cbrsannouncesfinancialresu.htm"
 ]
 ],
 "tags": [],
@@ -33659,6 +34167,15 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "A single wafer-scale processor with large on-chip SRAM, which removes off-chip memory bottlenecks for very fast inference.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$210.8M",
+"growth": "+55% YoY",
+"profit": "GAAP net loss $161.2M",
+"other": "remaining performance obligations $26.1B",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -33707,7 +34224,9 @@
 "website": "etched.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Transformer inference chips, inference cards and rack-scale inference systems"
+},
 "sources": [
 [
 "SiliconANGLE — Inference chip startup Etched raises another $700M at $21B valuation (2026-08-18)",
@@ -33716,6 +34235,10 @@
 [
 "TechCrunch — AI chip startup Etched hits $10.3B valuation (2026-07-23)",
 "https://techcrunch.com/2026/07/23/ai-chip-startup-etched-defies-skeptics-hits-10-3b-valuation-from-big-name-investors"
+],
+[
+"Etched — homepage (2026-12-07)",
+"https://etched.com"
 ]
 ],
 "tags": [],
@@ -33724,6 +34247,11 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Low Voltage Inference runs math blocks at under half typical voltage for higher FLOPs density, with a hybrid HBM and SRAM memory pool on TSMC N4P (company claim).",
+"financials": {
+"other": "over $1B in customer contracts (company claim)",
+"verify": "C"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -33796,11 +34324,17 @@
 "website": "sambanova.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "SambaRack systems (SN40-16, SN50), SambaStack software, SambaCloud inference service"
+},
 "sources": [
 [
 "TechCrunch — SambaNova draws $1B at $11B valuation in Series F first close (2026-07-08)",
 "https://techcrunch.com/2026/07/08/sambanova-draws-1b-at-11b-valuation-in-series-f-first-close"
+],
+[
+"SambaNova — homepage (2026-12-07)",
+"https://sambanova.ai"
 ]
 ],
 "tags": [],
@@ -33809,6 +34343,7 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Reconfigurable Dataflow Unit (RDU) chips with a three-tier memory architecture for fast, low-power inference of large and agentic models.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -33853,7 +34388,9 @@
 "website": "d-matrix.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Corsair inference PCIe cards, JetStream accelerator, Aviator SDK, Squadrack rack systems, Raptor XPUs"
+},
 "sources": [
 [
 "d-Matrix via PR Newswire — d-Matrix raises $275 million to power the age of AI inference (2025-11-12)",
@@ -33862,6 +34399,10 @@
 [
 "SiliconANGLE — Chip startup d-Matrix raises $275M (2025-11-12)",
 "https://siliconangle.com/2025/11/12/chip-startup-d-matrix-raises-275m-speed-inference-memory-compute/"
+],
+[
+"d-Matrix — homepage (2026-12-07)",
+"https://www.d-matrix.ai"
 ]
 ],
 "tags": [],
@@ -33870,6 +34411,7 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Memory-centric compute that puts compute inside SRAM memory to cut data movement for low-latency inference.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -33927,11 +34469,17 @@
 "website": "matx.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "MatX One chip for large language model training and inference"
+},
 "sources": [
 [
 "TechCrunch — Nvidia challenger AI chip startup MatX raised $500M (2026-02-24)",
 "https://techcrunch.com/2026/02/24/nvidia-challenger-ai-chip-startup-matx-raised-500m/"
+],
+[
+"MatX — homepage (2026-12-07)",
+"https://matx.com"
 ]
 ],
 "tags": [],
@@ -33940,6 +34488,7 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "High FLOPS per mm² chip that keeps weights in SRAM and KV cache in HBM, with large scale-up and scale-out interconnect (company claim).",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -34006,7 +34555,9 @@
 "website": "positron.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Atlas inference appliance (shipping), Asimov inference chip and Titan system (2027)"
+},
 "sources": [
 [
 "TechCrunch — Positron raises $230M Series B to take on Nvidia's AI chips (2026-02-04)",
@@ -34015,6 +34566,10 @@
 [
 "eWeek — Positron secures $230M AI funding for $1B valuation (2026-02-04)",
 "https://www.eweek.com/news/positron-230m-ai-funding/"
+],
+[
+"Positron AI — homepage (2026-12-07)",
+"https://www.positron.ai"
 ]
 ],
 "tags": [],
@@ -34023,6 +34578,7 @@
 "std": "Logic and accelerators",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Memory-heavy transformer inference hardware, with up to 2.3TB of memory per Asimov chip, aimed at better tokens per dollar and per watt than GPUs (company claim).",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -34066,7 +34622,9 @@
 "website": "ti.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Analog chips (power management, signal chain), embedded processors (MCUs, DSPs, Sitara), motor drivers, sensors"
+},
 "sources": [
 [
 "TI via PR Newswire (ariva.de) — TI reports third quarter 2026 financial results (2026-10-21)",
@@ -34079,6 +34637,15 @@
 "std": "Power and sensing chips",
 "group": "semis",
 "old_layer": "compute",
+"core_tech": "Broad analog and embedded catalog made in its own 300mm fabs, giving cost and supply advantages.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$6.06B",
+"growth": "+28% YoY",
+"profit": "net income $2.43B",
+"other": "revenue +11% QoQ",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -63667,6 +64234,10 @@
 "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2026"
 ],
 [
+"NVIDIA Newsroom — NVIDIA announces financial results for third quarter fiscal 2027 (2026-11-17)",
+"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+],
+[
 "Qualcomm — Qualcomm to acquire PickNik (2026-09-23)",
 "https://www.qualcomm.com/news/releases/2026/09/qualcomm-to-acquire-picknik-to-advance-the-future-of-open-roboti"
 ],
@@ -63679,12 +64250,20 @@
 "https://telecomlead.com/telecom-chips/qualcomm-q1-fy2026-results-revenue-rises-5-as-automotive-and-iot-growth-offsets-smartphone-pressure-124412"
 ],
 [
+"RTTNews — Qualcomm swings to Q4 profit (2026-11-04)",
+"https://www.rttnews.com/3709746/qualcomm-swings-to-q4-profit.aspx"
+],
+[
 "Business Wire — SiMa.ai reaches $1.45B valuation, $500M total funding (Sep 28, 2026)",
 "https://www.businesswire.com/news/home/20260928291227/en/SiMa.ai-Reaches-$1.45B-Valuation-with-$500-Million-in-Total-Funding-to-Scale-Physical-AI-in-Humanoids-Automotive-and-Drones"
 ],
 [
 "TNW — SiMa.ai raises $150m at a $1.45bn valuation (Sep 28, 2026)",
 "https://thenextweb.com/news/sima-ai-150m-series-c-1-45bn-valuation-physical-ai"
+],
+[
+"SiMa.ai — homepage (2026-12-07)",
+"https://sima.ai"
 ],
 [
 "SiMa.ai — CEO biography (2025)",
@@ -63733,6 +64312,10 @@
 [
 "Business Wire — Ouster acquires StereoLabs (Feb 2026)",
 "https://www.businesswire.com/news/home/20260209715094/en/Ouster-Acquires-StereoLabs-Creating-a-World-Leading-Physical-AI-Sensing"
+],
+[
+"Ouster via SEC 8-K — Ouster announces results for third quarter 2026 (2026-11-03)",
+"https://www.sec.gov/Archives/edgar/data/0001816581/000162828026069487/exhibit991-9302026.htm"
 ],
 [
 "Dealroom — Mecka raises $60M Series B (Oct 2026)",
@@ -64507,6 +65090,10 @@
 "https://dealroom.co/companies/d-robotics/"
 ],
 [
+"36Kr — 地瓜机器人爆发:18亿,中东豪门投了 (2026-04-08)",
+"https://www.36kr.com/p/3757524077216519"
+],
+[
 "36Kr (via Pedaily) — 地瓜机器人爆发:18亿,中东豪门投了 (2026-04-08)",
 "https://www.36kr.com/p/3757524077216519"
 ],
@@ -64553,6 +65140,10 @@
 [
 "Sina Finance — 地平线市占率首破50% (Aug 31, 2026)",
 "https://cj.sina.com.cn/articles/view/5115326071/130e5ae77020030ceo"
+],
+[
+"ifeng — 地平线年中业绩会:大算力芯片+HSD组合 (2026-09-02)",
+"https://i.ifeng.com/c/8w5m6CIcz4m"
 ],
 [
 "MP Materials IR — Q3 2026 results (5 Nov 2026)",
@@ -64639,6 +65230,10 @@
 "https://kr-asia.com/robotics-related-businesses-account-for-over-half-of-hesais-q3-2026-revenue"
 ],
 [
+"Hesai Group (via Finviz) — Hesai Group reports third quarter 2026 unaudited financial results (2026-11-10)",
+"https://finviz.com/news/419744/hesai-group-reports-third-quarter-2026-unaudited-financial-results"
+],
+[
 "Tom's Hardware — RealSense completes spin-out, $50M from Intel Capital and MediaTek (2025-07-11)",
 "https://www.tomshardware.com/tech-industry/realsense-completes-spin-out-from-intel-gets-usd50-million-in-funding-from-intel-capital-and-mediatek"
 ],
@@ -64651,8 +65246,16 @@
 "https://www.realsenseai.com/news/"
 ],
 [
+"RealSense — homepage (2026-12-07)",
+"https://realsenseai.com"
+],
+[
 "Orbbec — About",
 "https://www.orbbec.com/about/"
+],
+[
+"10jqka (21st Century Business Herald) — 奥比中光用净利降三成,换来机器人收入翻倍 (2026-10-26)",
+"https://news.10jqka.com.cn/20261026/c681101690.shtml"
 ],
 [
 "KrASIA — Sharpa surfaces as robotics venture linked to Hesai founders (Jan 2026)",
@@ -65895,6 +66498,14 @@
 "https://www.robosense.ai/en"
 ],
 [
+"Jiemian — 速腾聚创2026中期业绩 (2026-08-26)",
+"https://m.jiemian.com/article/15009335.html"
+],
+[
+"ifeng — 速腾聚创公布2026中报 (2026-08-27)",
+"https://i.ifeng.com/c/8vw0iSDlXud"
+],
+[
 "Caiwen News — 速腾聚创科技披露董事会名单及委员会职能 (2026-09-28)",
 "https://www.caiwennews.com/article/1630226.shtml"
 ],
@@ -66183,6 +66794,10 @@
 "https://en.wikipedia.org/wiki/Moore_Threads"
 ],
 [
+"10jqka — 摩尔线程三季度扣非2007万提前盈利 (2026-10-30)",
+"https://stock.10jqka.com.cn/20261030/c681266270.shtml"
+],
+[
 "36Kr — 沐曦股份首日涨幅超摩尔线程,“GPU四小龙”排队狂欢 (2025-12-17)",
 "https://www.36kr.com/p/3599732469874944"
 ],
@@ -66193,6 +66808,10 @@
 [
 "Wikipedia — MetaX (accessed 2026-12-07)",
 "https://en.wikipedia.org/wiki/MetaX"
+],
+[
+"10jqka — 沐曦股份2026三季报:营收同比增长128.45% (2026-11-02)",
+"https://news.10jqka.com.cn/20261102/c681339729.shtml"
 ],
 [
 "SCMP — Biren shares soar as Hong Kong investors seize China's first GPU start-up to list (2026-01-02)",
@@ -66211,6 +66830,10 @@
 "https://en.wikipedia.org/wiki/Biren_Technology"
 ],
 [
+"Eastmoney — 壁仞科技上半年收入12.36亿元 (2026-08-28)",
+"https://finance.eastmoney.com/a/202608283858521895.html"
+],
+[
 "Eastmoney — 涨188%,燧原科技科创板上市 (2026-09-11)",
 "https://finance.eastmoney.com/a/202609113871709416.html"
 ],
@@ -66227,12 +66850,20 @@
 "https://en.wikipedia.org/wiki/Enflame"
 ],
 [
+"ifeng (Leidi) — 燧原科技第三季营收12亿:净亏1.2亿 (2026-10-30)",
+"https://finance.ifeng.com/c/8xeghNm30MY"
+],
+[
 "ACN Newswire — Iluvatar CoreX soars by 31.54% in trading debut (2026-01-08)",
 "https://acnnewswire.com/press-release/english/104507/iluvatar-corex-soars-by-31.54-in-trading-debut:-'genuine-leader'-of-domestic-ai-computing-power-chips-emerges"
 ],
 [
 "Wikipedia — Iluvatar CoreX (accessed 2026-12-07)",
 "https://en.wikipedia.org/wiki/Iluvatar_CoreX"
+],
+[
+"Eastmoney — 天数智芯扭亏背后:营收增191% (2026-08-31)",
+"https://finance.eastmoney.com/a/202608313859600545.html"
 ],
 [
 "TrendForce — Baidu chip unit Kunlunxin reportedly launches STAR Market IPO process (2026-05-08)",
@@ -66245,6 +66876,10 @@
 [
 "Wikipedia — Kunlunxin (accessed 2026-12-07)",
 "https://en.wikipedia.org/wiki/Kunlunxin"
+],
+[
+"Kunlunxin — homepage (2026-12-07)",
+"https://www.kunlunxin.com"
 ],
 [
 "TechNews — Cambricon Q3 profit jumps nearly 150% year on year (2026-10-27)",
@@ -66267,12 +66902,20 @@
 "https://news.10jqka.com.cn/20251211/c673117595.shtml"
 ],
 [
+"ifeng Tech (IT之家) — 海光信息2026年第三季度归母净利润10.48亿元 (2026-10-19)",
+"https://tech.ifeng.com/c/8xM4XaIczch"
+],
+[
 "Tom's Hardware — Huawei details AI accelerator roadmap, pulls in next-generation Ascend NPUs by quarters (2026-09-18)",
 "https://www.tomshardware.com/tech-industry/artificial-intelligence/huawei-details-ai-accelerator-roadmap-pulls-in-next-generation-ascend-npus-by-quarters-fp4-performance-of-the-ascend-960pr-doubles-expectations"
 ],
 [
 "Wikipedia — HiSilicon (accessed 2026-12-07)",
 "https://en.wikipedia.org/wiki/HiSilicon"
+],
+[
+"Tom's Hardware — Huawei details AI accelerator roadmap, pulls in next-generation Ascend NPUs (2026-09-18)",
+"https://www.tomshardware.com/tech-industry/artificial-intelligence/huawei-details-ai-accelerator-roadmap-pulls-in-next-generation-ascend-npus-by-quarters-fp4-performance-of-the-ascend-960pr-doubles-expectations"
 ],
 [
 "CLS — 北方华创:第三季度净利润同比增长5% 环比增长16% (2026-10-29)",
@@ -66287,6 +66930,10 @@
 "https://en.wikipedia.org/wiki/Naura_Technology"
 ],
 [
+"CLS — 北方华创:第三季度净利润同比增长5% (2026-10-29)",
+"https://m.cls.cn/detail/2519399"
+],
+[
 "Science and Technology Daily — 中微公司前三季度营收首破百亿 (2026-10-30)",
 "https://www.stdaily.com/web/gdxw/2026-10/30/content_605679.html"
 ],
@@ -66299,6 +66946,10 @@
 "https://en.wikipedia.org/wiki/Advanced_Micro-Fabrication_Equipment"
 ],
 [
+"10jqka — 中微公司前三季度营收达103.26亿元 (2026-10-31)",
+"https://stock.10jqka.com.cn/20261031/c681320675.shtml"
+],
+[
 "Jiemian — 2026湾芯展参展企业数量同比增长66%至上千家,新凯来公开两款新设备 (2026-10-14)",
 "https://m.jiemian.com/article/15189207.html"
 ],
@@ -66309,6 +66960,10 @@
 [
 "Wikipedia — SiCarrier (accessed 2026-12-07)",
 "https://en.wikipedia.org/wiki/SiCarrier"
+],
+[
+"Jiemian — 2026湾芯展参展企业数量同比增长66%,新凯来公开两款新设备 (2026-10-14)",
+"https://m.jiemian.com/article/15189207.html"
 ],
 [
 "unwire.hk — SMEE SSC800 and SSB800 lithography at CIIE (2026-11-11)",
@@ -66383,6 +67038,10 @@
 "https://en.wikipedia.org/wiki/Yangtze_Memory_Technologies"
 ],
 [
+"YMTC — homepage (2026-12-07)",
+"https://www.ymtc.com"
+],
+[
 "CLS — 豪威集团第三季度净利润环比增长50% (2026-10-28)",
 "https://m.cls.cn/detail/2518103"
 ],
@@ -66435,7 +67094,15 @@
 "https://www.sec.gov/Archives/edgar/data/0000006951/000162828026073360/exhibit991q42026earningsre.htm"
 ],
 [
+"Applied Materials via SEC — Applied Materials announces fourth quarter and fiscal year 2026 results (2026-11-12)",
+"https://www.sec.gov/Archives/edgar/data/0000006951/000162828026073360/exhibit991q42026earningsre.htm"
+],
+[
 "SEC — Lam Research reports financial results for the quarter ended September 27, 2026 (2026-10-21)",
+"https://www.sec.gov/Archives/edgar/data/0000707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm"
+],
+[
+"Lam Research via SEC — Lam Research reports financial results for the quarter ended September 27, 2026 (2026-10-21)",
 "https://www.sec.gov/Archives/edgar/data/0000707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm"
 ],
 [
@@ -66451,11 +67118,19 @@
 "https://investingnews.com/cadence-reports-third-quarter-2026-financial-results/"
 ],
 [
+"Cadence via Business Wire (Investing News) — Cadence reports third quarter 2026 financial results (2026-10-26)",
+"https://investingnews.com/cadence-reports-third-quarter-2026-financial-results/"
+],
+[
 "Intel — Intel reports third-quarter 2026 financial results (2026-10-29)",
 "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results"
 ],
 [
 "SEC — Amkor Technology reports financial results for the third quarter 2026 (2026-10-26)",
+"https://www.sec.gov/Archives/edgar/data/0001047127/000104712726000049/amkr9302026erex-991.htm"
+],
+[
+"Amkor via SEC — Amkor Technology reports financial results for the third quarter 2026 (2026-10-26)",
 "https://www.sec.gov/Archives/edgar/data/0001047127/000104712726000049/amkr9302026erex-991.htm"
 ],
 [
@@ -66477,6 +67152,10 @@
 [
 "TechPowerUp — AMD completes acquisition of Taalas (Nov 17, 2026)",
 "https://www.techpowerup.com/354943/amd-completes-acquisition-of-taalas-to-advance-ai-inference"
+],
+[
+"Pulse 2.0 — AMD $13.4 billion Q3 revenue (2026-11-06)",
+"https://pulse2.com/amd-q3-2026/"
 ],
 [
 "Nasdaq — Broadcom Q3 earnings call highlights (2026-09-02)",
@@ -66503,6 +67182,10 @@
 "https://www.cerebras.ai/news/cerebras-systems-raises-usd1-billion-series-h"
 ],
 [
+"Cerebras via SEC 8-K — Cerebras Systems delivers record revenue in third quarter 2026 (2026-11-12)",
+"https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073366/cbrsannouncesfinancialresu.htm"
+],
+[
 "SiliconANGLE — Inference chip startup Etched raises another $700M at $21B valuation (2026-08-18)",
 "https://siliconangle.com/2026/08/18/inference-chip-startup-etched-raises-another-700m-at-21b-valuation/"
 ],
@@ -66511,8 +67194,16 @@
 "https://techcrunch.com/2026/07/23/ai-chip-startup-etched-defies-skeptics-hits-10-3b-valuation-from-big-name-investors"
 ],
 [
+"Etched — homepage (2026-12-07)",
+"https://etched.com"
+],
+[
 "TechCrunch — SambaNova draws $1B at $11B valuation in Series F first close (2026-07-08)",
 "https://techcrunch.com/2026/07/08/sambanova-draws-1b-at-11b-valuation-in-series-f-first-close"
+],
+[
+"SambaNova — homepage (2026-12-07)",
+"https://sambanova.ai"
 ],
 [
 "d-Matrix via PR Newswire — d-Matrix raises $275 million to power the age of AI inference (2025-11-12)",
@@ -66523,8 +67214,16 @@
 "https://siliconangle.com/2025/11/12/chip-startup-d-matrix-raises-275m-speed-inference-memory-compute/"
 ],
 [
+"d-Matrix — homepage (2026-12-07)",
+"https://www.d-matrix.ai"
+],
+[
 "TechCrunch — Nvidia challenger AI chip startup MatX raised $500M (2026-02-24)",
 "https://techcrunch.com/2026/02/24/nvidia-challenger-ai-chip-startup-matx-raised-500m/"
+],
+[
+"MatX — homepage (2026-12-07)",
+"https://matx.com"
 ],
 [
 "TechCrunch — Positron raises $230M Series B to take on Nvidia's AI chips (2026-02-04)",
@@ -66533,6 +67232,10 @@
 [
 "eWeek — Positron secures $230M AI funding for $1B valuation (2026-02-04)",
 "https://www.eweek.com/news/positron-230m-ai-funding/"
+],
+[
+"Positron AI — homepage (2026-12-07)",
+"https://www.positron.ai"
 ],
 [
 "TI via PR Newswire (ariva.de) — TI reports third quarter 2026 financial results (2026-10-21)",
