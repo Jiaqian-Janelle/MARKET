@@ -1,0 +1,343 @@
+NVIDIA
+Qualcomm
+SiMa.ai
+Lambda
+Psyonic
+Ouster
+Mecka AI
+XDOF
+Scale AI (Physical AI)
+Build AI
+Encord
+Foxglove
+Rerun
+Roboflow
+Hugging Face LeRobot
+World Labs
+Runway
+Decart
+Odyssey
+Applied Intuition
+AMI Labs
+SafeWorld
+Robocurve
+FORT Robotics
+Foretellix
+Physical Intelligence
+Skild AI
+FieldAI
+Genesis AI
+Generalist AI
+Mind Robotics
+Dyna Robotics
+Project Prometheus
+Formic
+Viam
+Intrinsic
+Vention
+AgiBot
+Figure AI
+Tesla Optimus
+Agility Robotics
+Apptronik
+1X Technologies
+Boston Dynamics
+Anduril
+Shield AI
+Saronic
+Zipline
+Hadrian
+Bedrock Robotics
+Path Robotics
+Dexterity
+Google DeepMind
+NVIDIA GR00T / Isaac
+OpenAI
+Amazon
+Meta
+Microsoft
+Config
+General Intuition
+Mimic
+Inria (Pinocchio · HUCEBOT)
+D-Robotics
+Unitree Robotics
+Mila (Quebec AI Institute)
+LawZero (Yoshua Bengio)
+Horizon Robotics (地平线)
+MP Materials
+Vulcan Elements
+Niron Magnetics
+Harmonic Drive Systems
+Leaderdrive (绿的谐波)
+Nabtesco
+Schaeffler
+Hesai Group
+RealSense
+Orbbec (奥比中光)
+Sharpa
+Inspire Robots (因时机器人)
+Jabil
+Foxconn (Hon Hai)
+FANUC
+ABB Robotics
+KUKA
+Universal Robots (Teradyne Robotics)
+Estun Automation (埃斯顿)
+NEURA Robotics
+LimX Dynamics (逐际动力)
+BitRobot (FrodoBots Lab)
+peaq
+XMAQUINA
+Waymo
+Zoox
+Aurora Innovation
+Kodiak AI
+Nuro
+Gatik
+PlusAI
+Pony.ai (小马智行)
+WeRide (文远知行)
+Baidu Apollo Go (萝卜快跑)
+Momenta (魔门塔)
+DeepRoute.ai (元戎启行)
+Zhuoyu Technology (卓驭科技)
+Inceptio Technology (嬴彻科技)
+Skydio
+Epirus
+Neros Technologies
+CHAOS Industries
+Firestorm Labs
+AeroVironment
+Kratos Defense & Security Solutions
+Red Cat Holdings
+DJI (大疆创新)
+Autel Robotics (道通智能)
+Aerospace CH UAV (航天彩虹)
+AVIC Chengdu UAS (中无人机)
+JOUAV (纵横股份)
+XAG (极飞科技)
+EHang (亿航智能)
+QCraft (轻舟智航)
+Zelos (九识智能)
+Neolix (新石器)
+Moonshot AI (月之暗面)
+Zhipu AI (Z.ai · 智谱)
+MiniMax (稀宇科技)
+DeepSeek (深度求索)
+StepFun (阶跃星辰)
+Baichuan AI (百川智能)
+ModelBest (面壁智能)
+Alibaba Qwen (通义千问)
+ByteDance Seed (字节跳动 Seed)
+Manus (Butterfly Effect)
+Evoken (演语科技 · Lovart / LiblibAI)
+Pragmatik Labs
+ShengShu Technology (生数科技)
+Vast (VAST · Tripo)
+Sanhua Intelligent Controls (三花智控)
+Tuopu Group (拓普集团)
+Zhaowei Machinery & Electronics (兆威机电)
+Shuanghuan Driveline (双环传动)
+Wuzhou Xinchun (五洲新春)
+Moons' Electric (鸣志电器)
+Linkerbot (灵心巧手)
+PaXini (帕西尼感知科技)
+JAKA Robotics (节卡机器人)
+Elite Robots (艾利特机器人)
+Hai Robotics (海柔创新)
+Quicktron Robotics (快仓智能)
+SEER Robotics (仙工智能)
+Booster Robotics (加速进化)
+Kepler Robotics (开普勒机器人)
+MagicLab (魔法原子)
+Pickle Robot
+Coco Robotics
+Chef Robotics
+Diligent Robotics
+Simbe
+Foundation
+Persona AI
+Reflex Robotics
+GrayMatter Robotics
+Built Robotics
+PROCEPT BioRobotics
+Serve Robotics
+Collaborative Robotics
+Bright Machines
+Machina Labs
+China Northern Rare Earth (北方稀土)
+JL Mag Rare-Earth (金力永磁)
+Ganfeng Lithium (赣锋锂业)
+Tianqi Lithium (天齐锂业)
+Huayou Cobalt (华友钴业)
+Zijin Mining (紫金矿业)
+CMOC Group (洛阳钼业)
+National Silicon Industry Group (沪硅产业)
+ESWIN Materials (奕斯伟材料)
+China Hongqiao Group (中国宏桥)
+CATL (宁德时代)
+Hithium (海辰储能)
+WeLion New Energy (卫蓝新能源)
+QingTao Energy (清陶能源)
+Sungrow Power Supply (阳光电源)
+LONGi Green Energy (隆基绿能)
+CGN Power (中广核电力)
+Nova Fusion (诺瓦聚变)
+TBEA (特变电工)
+NARI Technology (国电南瑞)
+Sieyuan Electric (思源电气)
+Kehua Data (科华数据)
+USA Rare Earth
+Noveon Magnetics
+Redwood Materials
+Albemarle
+Freeport-McMoRan
+Entegris
+Constellation Energy
+Vistra
+Talen Energy
+GE Vernova
+Oklo
+NuScale Power
+TerraPower
+X-energy
+Kairos Power
+Radiant Industries
+Commonwealth Fusion Systems
+Helion Energy
+Fervo Energy
+Quanta Services
+Heron Power
+Fluence Energy
+Form Energy
+Base Power
+Vertiv
+Bloom Energy
+Anthropic
+xAI
+Safe Superintelligence (SSI)
+Thinking Machines Lab
+Reflection AI
+Ai2 (Allen Institute for AI)
+Luma AI
+Periodic Labs
+Poolside
+Sierra
+Cognition
+Anysphere (Cursor)
+Harvey
+Decagon
+Replit
+Perplexity
+Genspark
+Glean
+XPENG Robotics (Dogotix · 小鹏机器人)
+UBTech Robotics (优必选)
+Galbot (银河通用)
+Fourier (傅利叶)
+Leju Robotics (乐聚机器人)
+Robot Era (星动纪元)
+Galaxea AI (星海图)
+EngineAI (众擎机器人)
+Noetix Robotics (松延动力)
+Astribot (星尘智能)
+AI² Robotics (智平方)
+X Square Robot (自变量机器人)
+Spirit AI (千寻智能)
+TARS Robotics (它石智航)
+GigaAI (极佳科技)
+Current Robotics (元流)
+RoboSense (速腾聚创)
+Tianji Robotics
+Rokae (珞石机器人)
+Dobot (越疆)
+Geek+ (极智嘉)
+Pudu Robotics (普渡机器人)
+Deep Robotics (云深处)
+Atoms
+Walden Robotics
+Rhoda AI
+Eka Robotics
+Sunday
+The Bot Company
+Weave Robotics
+Standard Bots
+Tutor Intelligence
+MicroFactory
+Symbotic
+Locus Robotics
+Nimble
+Mytra
+Fox Robotics
+Lyte
+Intuitive Surgical
+Remedy Robotics
+Capstan Medical
+Noah Medical
+Aescape
+Carbon Robotics
+Bonsai Robotics
+ICON
+Terrafirma
+Gritt
+Origin
+Reframe Systems
+Dusty Robotics
+Gecko Robotics
+BrightAI
+Moore Threads (摩尔线程)
+MetaX (沐曦股份)
+Biren Technology (壁仞科技)
+Enflame (燧原科技)
+Iluvatar CoreX (天数智芯)
+Kunlunxin (昆仑芯)
+Cambricon (寒武纪)
+Hygon Information Technology (海光信息)
+Huawei Ascend / HiSilicon (华为昇腾 / 海思)
+NAURA Technology Group (北方华创)
+AMEC (中微公司)
+SiCarrier (新凯来)
+SMEE (上海微电子)
+SMIC (中芯国际)
+Hua Hong Semiconductor (华虹半导体)
+JCET Group (长电科技)
+CXMT (长鑫科技)
+YMTC (长江存储)
+OmniVision (Will Semiconductor · 韦尔股份)
+Zhongji Innolight (中际旭创)
+Eoptolink (新易盛)
+Inspur Electronic Information (浪潮信息)
+Sugon (中科曙光)
+VNET Group (世纪互联)
+Applied Materials
+Lam Research
+KLA
+Synopsys
+Cadence Design Systems
+Intel (Intel Foundry)
+Amkor Technology
+Micron Technology
+Sandisk
+AMD
+Broadcom
+Marvell Technology
+Cerebras Systems
+Etched
+SambaNova Systems
+d-Matrix
+MatX
+Positron AI
+Texas Instruments
+Arista Networks
+Astera Labs
+Credo Technology
+Coherent
+Ayar Labs
+Lightmatter
+Celestial AI
+Super Micro Computer
+CoreWeave
+Crusoe
+Together AI
+Aligned Data Centers

@@ -1,0 +1,94 @@
+"""Merge research outputs into the repo's source files.
+  out_*.json (new companies)        -> data/source/expansion.json
+  out_founders_existing.json         -> data/source/founders.json
+Prints a report of problems found."""
+import json, glob, re, pathlib, collections
+
+REPO = pathlib.Path('data/source')
+TAX = json.loads((REPO / 'taxonomy.json').read_text())
+IND = {k for L in TAX['layers'] for k, _ in L['industries']}
+STAGES = {'seed', 'early', 'late', 'pipeline', 'public', 'acq', 'big', 'undisc', 'gov', 'dead'}
+STATUS = {'c', 't', 'u', 'x', 'p', 'b', 'd', 'r'}
+import sys
+sys.path.insert(0, str(REPO))
+import additions as _AD
+core = set(_AD.CORE)  # the curated core edition, not the agents' exclusion list
+nk = lambda s: re.sub(r'[^a-z0-9]', '', re.sub(r'\(.*?\)', '', (s or '').lower()))
+core_k = {nk(x) for x in core}
+
+
+def clean(v):
+    if isinstance(v, str):
+        v = re.sub(r'\s*;\s*', '. ', v).strip()
+        return v
+    if isinstance(v, list):
+        return [clean(x) for x in v]
+    if isinstance(v, dict):
+        return {k: clean(x) for k, x in v.items()}
+    return v
+
+
+recs, seen, problems = [], {}, collections.defaultdict(list)
+for f in sorted(glob.glob('research/out/out_*.json')):
+    if 'founders_' in f or 'update_' in f:
+        continue
+    try:
+        rows = json.load(open(f))
+    except Exception as e:
+        problems[f].append(f'unreadable: {e}')
+        continue
+    for r in rows:
+        r = clean(r)
+        k = nk(r.get('name'))
+        if not k:
+            continue
+        if k in core_k:
+            problems[f].append(f"already in core: {r['name']}")
+            continue
+        if k in seen:
+            problems[f].append(f"duplicate of {seen[k]}: {r['name']}")
+            continue
+        if r.get('industry') not in IND:
+            problems[f].append(f"bad industry {r.get('industry')}: {r['name']}")
+            continue
+        if r.get('stage') not in STAGES:
+            r['stage'] = 'public' if r.get('listed') else 'undisc'
+        if r.get('status') not in STATUS:
+            r['status'] = 'p' if r.get('listed') else 'u'
+        if not r.get('sources'):
+            problems[f].append(f"no sources, dropped: {r['name']}")
+            continue
+        if r.get('ticker') in ('null', '', None):
+            r['ticker'] = None
+        if all('wikipedia.org' in (x[1] if len(x) > 1 else '') for x in r['sources']):
+            r['verify'] = 'B'
+            r['wiki_only'] = True
+        seen[k] = f.rsplit('/', 1)[-1]
+        recs.append(r)
+
+# refreshed records replace earlier ones by name
+up = 'research/out/out_update_wiki.json'
+if pathlib.Path(up).exists():
+    by = {nk(r['name']): i for i, r in enumerate(recs)}
+    for r in json.load(open(up)):
+        r = clean(r)
+        r.pop('wiki_only', None)
+        i = by.get(nk(r.get('name')))
+        if i is not None and r.get('sources') and r.get('industry') in IND:
+            recs[i] = r
+            problems['update'].append('refreshed ' + r['name'])
+(REPO / 'expansion.json').write_text(json.dumps(recs, ensure_ascii=False, indent=1))
+fo = {}
+for fe in ['research/out/out_founders_existing.json', 'research/out/out_founders_cn.json']:
+    if not pathlib.Path(fe).exists():
+        continue
+    for r in json.load(open(fe)):
+        r = clean(r)
+        if r.get('founders'):
+            fo[r.get('id') or r['name']] = dict(founders=r['founders'], founded=r.get('founded'), sources=r.get('sources', []))
+    (REPO / 'founders.json').write_text(json.dumps(fo, ensure_ascii=False, indent=1))
+print('new companies:', len(recs), collections.Counter(r['industry'].split('_')[0] for r in recs))
+print('by region:', collections.Counter(r.get('region') for r in recs), 'verify:', collections.Counter(r.get('verify') for r in recs))
+print('founder profiles for existing companies:', len(fo))
+for f, ps in problems.items():
+    print(f.rsplit('/', 1)[-1], len(ps), ps[:12])

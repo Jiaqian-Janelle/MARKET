@@ -10591,6 +10591,13 @@
 "std": "Compute and semiconductors (on-robot and AI infrastructure)",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "Nvidia GPU clusters on Quantum-2 InfiniBand with SHARP, offered with self-serve, hourly billing and no egress fees.",
+"financials": {
+"period": "FY2024",
+"revenue": "$425M",
+"growth": "+70% YoY",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -17055,7 +17062,9 @@
 "website": "mpmaterials.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Rare earth concentrate, separated NdPr oxide, NdFeB metal, alloy and permanent magnets"
+},
 "sources": [
 [
 "MP Materials IR — Q3 2026 results (5 Nov 2026)",
@@ -17064,6 +17073,10 @@
 [
 "24/7 Wall St. — MP Materials Q3 2026 results (5 Nov 2026)",
 "https://247wallst.com/cards/mp-materials-q3-2026-earnings-mp-01m6pw5rybxy1nbkfz55feqnyy"
+],
+[
+"SEC — MP Materials Form 8-K Q3 2026 earnings release",
+"https://www.sec.gov/Archives/edgar/data/0001801368/000180136826000056/mpmcq32026er.htm"
 ]
 ],
 "tags": [],
@@ -17072,6 +17085,15 @@
 "std": "Robot BOM: materials (magnets, rare earths)",
 "group": "materials",
 "old_layer": "materials",
+"core_tech": "Integrated mine-to-magnet chain: Mountain Pass mining and separation feeding magnet production at its Independence plant in Fort Worth.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$147.7M",
+"growth": "+176% YoY",
+"profit": "net loss $20.7M",
+"other": "NdPr production 1,018 t (+41% YoY)",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "news": [],
@@ -17104,7 +17126,9 @@
 "website": "vulcanelements.com",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "Sintered rare earth (NdFeB) permanent magnets for defense and commercial applications"
+},
 "sources": [
 [
 "Defense News — Vulcan Elements wins Pentagon deals as $65M round fuels expansion (2025-08-25)",
@@ -17133,6 +17157,7 @@
 "std": "Robot BOM: materials (magnets, rare earths)",
 "group": "materials",
 "old_layer": "materials",
+"core_tech": "Domestic magnet manufacturing process validated by DOE Ames Laboratory, using only US and allied inputs, equipment and software.",
 "tier": "early",
 "region": "us",
 "founders": [
@@ -17202,7 +17227,9 @@
 "website": "nironmagnetics.com",
 "stage": "undisc",
 "stage_label": "Undisclosed",
-"profile": {},
+"profile": {
+"products": "Rare-earth-free iron nitride permanent magnets for motors, audio, robotics, data centres and defense"
+},
 "sources": [
 [
 "Niron Magnetics — conditional $150M Department of War commitment (Aug 7, 2026)",
@@ -17215,6 +17242,10 @@
 [
 "Niron Magnetics — investment from Honda Motor (Sep 9, 2026)",
 "https://nironmagnetics.com/niron-magnetics-secures-investment-from-honda-motor-co-ltd/"
+],
+[
+"Niron Magnetics — homepage",
+"https://nironmagnetics.com"
 ]
 ],
 "tags": [],
@@ -17223,6 +17254,7 @@
 "std": "Robot BOM: materials (magnets, rare earths)",
 "group": "materials",
 "old_layer": "materials",
+"core_tech": "Iron nitride magnet material made from abundant iron and nitrogen, a new class of permanent magnet that avoids rare earths.",
 "tier": "other",
 "region": "us",
 "news": [],
@@ -23792,7 +23824,9 @@
 "website": "reht.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Rare earth concentrate, separated rare earth oxides and metals, rare earth functional materials (magnet, polishing, hydrogen storage)"
+},
 "sources": [
 [
 "SMM — China Northern Rare Earth: Net Profit Forecast to Increase 135% to 139% YoY in First Three Quarters (2026-10-13)",
@@ -23809,6 +23843,13 @@
 "std": "Rare earths and permanent magnets",
 "group": "materials",
 "old_layer": "compute",
+"core_tech": "Controls the Bayan Obo light rare earth resource in Inner Mongolia with large-scale separation and smelting capacity.",
+"financials": {
+"period": "9M 2026",
+"growth": "net profit +135% to +139% YoY (forecast)",
+"profit": "net profit attributable CNY 3.62–3.68B (forecast)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -23843,11 +23884,17 @@
 "website": "jlmag.com.cn",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "High-performance sintered NdFeB magnets and magnet assemblies, robot motor rotor products"
+},
 "sources": [
 [
 "SMM — JL Mag Rare Earth H1 net profit expected to increase 31.17–50.84% YoY with revenue from industrial servo motors surging (2026-07-03)",
 "https://news.metal.com/newscontent/103987727/jl-mag-rare-earth-h1-net-profit-expected-to-increase-3117-5084-yoy-with-revenue-from-industrial-servo-motors-etc-surging/"
+],
+[
+"10jqka — 金力永磁绩后涨超4% 前三季度归母净利同比增长47.48% (2026-10-28)",
+"https://stock.10jqka.com.cn/20261028/c681173390.shtml"
 ]
 ],
 "tags": [],
@@ -23856,6 +23903,15 @@
 "std": "Rare earths and permanent magnets",
 "group": "materials",
 "old_layer": "compute",
+"core_tech": "Grain boundary diffusion technology that cuts heavy rare earth use in high-coercivity NdFeB magnets.",
+"financials": {
+"period": "9M 2026",
+"revenue": "CNY 7.57B",
+"growth": "+40.8% YoY",
+"profit": "net profit attributable CNY 760M (+47.5% YoY)",
+"other": "robot and industrial servo motor revenue CNY 428M (+101.8%)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -23890,7 +23946,9 @@
 "website": "ganfenglithium.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Lithium carbonate, hydroxide, chloride and metal, lithium batteries (power, storage, consumer), battery recycling"
+},
 "sources": [
 [
 "Gasgoo — Ganfeng Lithium net profit for first three quarters surged 195 times year-on-year (2026-10-17)",
@@ -23903,6 +23961,15 @@
 "std": "Battery minerals",
 "group": "materials",
 "old_layer": "compute",
+"core_tech": "Vertically integrated lithium chain from brine, spodumene and clay resources through chemical refining to solid-state and lithium-ion cells.",
+"financials": {
+"period": "9M 2026",
+"revenue": "CNY 36.16B",
+"growth": "+147.2% YoY",
+"profit": "net profit attributable CNY 5.01B",
+"other": "Q3 revenue CNY 13.06B (+109% YoY)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -23937,7 +24004,9 @@
 "website": "tianqilithium.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Spodumene concentrate, lithium carbonate, lithium hydroxide, lithium metal"
+},
 "sources": [
 [
 "SMM — Tianqi Lithium: Q3 Net Profit +1324% YoY, -42% QoQ (2026-10-25)",
@@ -23950,6 +24019,15 @@
 "std": "Battery minerals",
 "group": "materials",
 "old_layer": "compute",
+"core_tech": "Owns the Greenbushes hard-rock lithium mine stake and converts spodumene to battery-grade lithium chemicals, with an equity stake in SQM.",
+"financials": {
+"period": "9M 2026",
+"revenue": "CNY 18.28B",
+"growth": "+147.1% YoY",
+"profit": "net profit CNY 5.60B",
+"other": "Q3 revenue CNY 6.04B (+135.4% YoY)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -23984,7 +24062,9 @@
 "website": "huayou.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Cobalt and nickel products, lithium, ternary precursors and cathode materials, copper"
+},
 "sources": [
 [
 "Mysteel — Huayou Cobalt reports yuan 55.6 billion in H1 revenue but cobalt shipments drop 24% (2026-08-19)",
@@ -23997,6 +24077,15 @@
 "std": "Battery minerals",
 "group": "materials",
 "old_layer": "compute",
+"core_tech": "Integrated nickel-cobalt chain from Indonesian HPAL nickel and African cobalt and lithium resources to battery precursors and cathodes.",
+"financials": {
+"period": "H1 2026",
+"revenue": "CNY 55.57B",
+"growth": "+49.4% YoY",
+"profit": "net profit attributable CNY 3.51B (+29.4% YoY)",
+"other": "cobalt shipments 15,800 t (-24% YoY)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -24031,7 +24120,9 @@
 "website": "zjky.cn",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Copper, gold, zinc, lithium and silver mining, smelting and refining"
+},
 "sources": [
 [
 "Quartr — Zijin Mining Group (2899) Q3 2026 earnings summary (2026-10-23)",
@@ -24040,6 +24131,10 @@
 [
 "Mining.com — Zijin Mining's profit surges 52% on copper, gold prices",
 "https://www.mining.com/web/zijin-minings-profit-surges-52-on-copper-gold-prices/"
+],
+[
+"Quartr — Zijin Mining Group (2899) Q3 2026 earnings summary",
+"https://quartr.com/events/zijin-mining-group-2899-q3-2026_F3A5YDgi"
 ]
 ],
 "tags": [],
@@ -24048,6 +24143,15 @@
 "std": "Copper and conductors",
 "group": "materials",
 "old_layer": "compute",
+"core_tech": "Low-cost large-scale mine development and integrated mining, metallurgy and processing across China, Africa, South America and Central Asia.",
+"financials": {
+"period": "9M 2026",
+"revenue": "CNY 283.45B",
+"growth": "+11.5% YoY",
+"profit": "net profit attributable CNY 57.53B (+51.9% YoY)",
+"other": "Q3 revenue CNY 89.27B (+3.2% YoY)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -24096,7 +24200,9 @@
 "website": "cmoc.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Copper, cobalt, molybdenum, tungsten, niobium, phosphates, gold, metals trading (IXM)"
+},
 "sources": [
 [
 "SMM — CMOC: 2025 Net Profit up 50.3% YoY, Copper Production at 741,100 mt (2026-03-28)",
@@ -24105,6 +24211,10 @@
 [
 "Mining.com / Bloomberg — CMOC bets on copper growth, maintains cobalt target (2026-01-16)",
 "https://www.mining.com/web/cmoc-bets-on-copper-growth-maintains-cobalt-target"
+],
+[
+"Caiwen News — 洛阳钼业前三季度归母净利润240.20亿元 (2026-10)",
+"https://www.caiwennews.com/article/1666550.shtml"
 ]
 ],
 "tags": [],
@@ -24113,6 +24223,15 @@
 "std": "Copper and conductors",
 "group": "materials",
 "old_layer": "compute",
+"core_tech": "Operates large DRC copper-cobalt mines (Tenke Fungurume, Kisanfu) at low cost, plus a global metals trading arm.",
+"financials": {
+"period": "9M 2026",
+"revenue": "CNY 207.29B",
+"growth": "+42.5% YoY",
+"profit": "net profit attributable CNY 24.02B (+68.2% YoY)",
+"other": "copper output 596,700 t (+9.8% YoY)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -24147,7 +24266,9 @@
 "website": "nsig.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "300mm and 200mm polished, epitaxial and SOI silicon wafers"
+},
 "sources": [
 [
 "Stockstar — 沪硅产业（688126）2026年半年度管理层讨论与分析 (2026-08-20)",
@@ -24156,6 +24277,10 @@
 [
 "StockAnalysis — National Silicon Industry Group company profile",
 "https://stockanalysis.com/quote/sha/688126/company/"
+],
+[
+"10jqka — 沪硅产业前三季度营收同比增长37.69% (2026-10-31)",
+"https://news.10jqka.com.cn/20261031/c681321206.shtml"
 ]
 ],
 "tags": [],
@@ -24164,6 +24289,15 @@
 "std": "Semiconductor materials",
 "group": "materials",
 "old_layer": "compute",
+"core_tech": "Large-diameter semiconductor silicon wafer growth and processing, including SOI wafers, for logic, memory and power chips.",
+"financials": {
+"period": "9M 2026",
+"revenue": "CNY 3.64B",
+"growth": "+37.7% YoY",
+"profit": "Q3 net profit attributable CNY 237M (turned profitable)",
+"other": "300mm capacity 1M wafers/month (H1 2026)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -24213,7 +24347,9 @@
 "website": "eswin.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "12-inch (300mm) polished and epitaxial silicon wafers for memory and logic chips"
+},
 "sources": [
 [
 "Caixin Global — China's STAR Market Embraces Unprofitable Tech With $14.6 Billion ESWIN Debut (2025-10-29)",
@@ -24222,6 +24358,10 @@
 [
 "Tiger Brokers — Surge of 199%! Semiconductor Materials Giant Valued at 100 Billion Lists on STAR Market (2025-10-28)",
 "https://www.itiger.com/news/1123748650"
+],
+[
+"10jqka — 吃到长鑫红利 西安奕材第三季度归母净利润超4亿元 (2026-10-22)",
+"https://news.10jqka.com.cn/20261022/c680995172.shtml"
 ]
 ],
 "tags": [],
@@ -24230,6 +24370,15 @@
 "std": "Semiconductor materials",
 "group": "materials",
 "old_layer": "compute",
+"core_tech": "Large-scale 300mm silicon crystal growth and wafer processing, supplying memory makers and foundries.",
+"financials": {
+"period": "9M 2026",
+"revenue": "CNY 2.65B",
+"growth": "+37.2% YoY",
+"profit": "net profit attributable CNY 151M (turned profitable)",
+"other": "Q3 net profit attributable CNY 441M, mainly from fair-value gains",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -24278,7 +24427,9 @@
 "website": "hongqiaochina.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Alumina, primary aluminium alloy, aluminium processed products"
+},
 "sources": [
 [
 "SMM — China Hongqiao Reports 8.0% Revenue Growth and 39.2% Net Profit Increase in H1 2026 (2026-08-28)",
@@ -24291,6 +24442,15 @@
 "std": "Advanced structural materials",
 "group": "materials",
 "old_layer": "compute",
+"core_tech": "Low-cost integrated alumina refining and aluminium smelting, increasingly powered by hydropower in Yunnan.",
+"financials": {
+"period": "H1 2026",
+"revenue": "CNY 87.51B",
+"growth": "+8.0% YoY",
+"profit": "net profit attributable CNY 17.21B (+39.2% YoY)",
+"other": "aluminium alloy sales 2.811 Mt (-3.3%)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -24325,7 +24485,9 @@
 "website": "catl.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "EV power batteries, energy-storage cells and systems, battery swapping, battery materials and recycling"
+},
 "sources": [
 [
 "CnEVPost — CATL Q3 2026 earnings (2026-10-20)",
@@ -24342,6 +24504,15 @@
 "std": "Energy storage and batteries",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Large-scale lithium-ion cell manufacturing across LFP and NCM chemistries with cell-to-pack integration and fast-charging LFP designs, plus sodium-ion cells.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 165.22B",
+"growth": "+58.6% YoY",
+"profit": "net profit attributable CNY 21.25B (+14.5% YoY)",
+"other": "9M 2026 revenue CNY 442.14B (+56.2%) · 9M gross margin 22.72%",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -24376,7 +24547,9 @@
 "website": "hithium.com",
 "stage": "pipeline",
 "stage_label": "IPO pipeline",
-"profile": {},
+"profile": {
+"products": "LFP energy-storage battery cells, battery energy storage systems for utility, C&I and residential use"
+},
 "sources": [
 [
 "10jqka / Ifeng Finance — 海辰储能上市:一份写给资本市场的产业答卷 (2026-10-28)",
@@ -24397,6 +24570,14 @@
 "std": "Energy storage and batteries",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Specialises in large-format LFP cells built for stationary storage, with long cycle life cells and integrated BESS, made in China and at a US plant.",
+"financials": {
+"period": "FY2024",
+"revenue": "CNY 12.92B",
+"profit": "first annual profit in 2024 (amount not disclosed)",
+"other": "2025 storage battery shipments 69 GWh (+200% YoY)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -24452,10 +24633,12 @@
 "desc": "Semi-solid and solid-state lithium battery maker spun out of the Chinese Academy of Sciences, supplying a 360 Wh/kg cell to NIO since 2023 plus storage and low-altitude aircraft batteries. Has 28.2 GWh of capacity and has raised over RMB2.5B across nine rounds.",
 "status": "t",
 "status_label": "In talks",
-"website": "",
+"website": "solidstatelion.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Semi-solid and solid-state lithium battery cells and packs for EVs, energy storage, drones, robots and portable power"
+},
 "sources": [
 [
 "36Kr — 卫蓝估值200亿、清陶279亿,中科院和清华谁才是固态电池真正的底牌 (2026-08-06)",
@@ -24464,6 +24647,10 @@
 [
 "Jiemian — China's solid-state battery sector nears its first A-share IPO (2025-12)",
 "https://en.jiemian.com/article/13757802.html"
+],
+[
+"Wikiwand / Wikipedia — WeLion",
+"https://wikiwand.com/en/articles/WeLion"
 ]
 ],
 "tags": [],
@@ -24472,6 +24659,7 @@
 "std": "Energy storage and batteries",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Uses a solid-liquid hybrid electrolyte (in-situ solidification) to raise energy density to 360 Wh/kg in EV cells, with all-solid-state NMC cells in development.",
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -24545,14 +24733,24 @@
 "desc": "Solid-state lithium battery maker founded by Tsinghua University researchers, with SAIC as its largest industrial investor and a planned 30 GWh SAIC joint venture. Plans 35.2 GWh of capacity by end-2026.",
 "status": "c",
 "status_label": "Closed round",
-"website": "",
+"website": "jsqingtao.com",
 "stage": "pipeline",
 "stage_label": "IPO pipeline",
-"profile": {},
+"profile": {
+"products": "Solid-state lithium power and energy-storage batteries, solid electrolyte materials, battery manufacturing equipment"
+},
 "sources": [
 [
 "36Kr — 卫蓝估值200亿、清陶279亿,中科院和清华谁才是固态电池真正的底牌 (2026-08-06)",
 "https://www.36kr.com/p/3927429415343753"
+],
+[
+"QingTao — official site",
+"https://www.jsqingtao.com/en/index.aspx"
+],
+[
+"Battery-Tech — QingTao company profile",
+"https://battery-tech.net/company/qingtao/"
 ]
 ],
 "tags": [],
@@ -24561,6 +24759,7 @@
 "std": "Energy storage and batteries",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Develops solid-state lithium-ion cells that replace liquid electrolyte with solid electrolyte, including 368 Wh/kg modules for SAIC EVs.",
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -24607,11 +24806,17 @@
 "website": "sungrowpower.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "PV inverters, battery energy storage systems, wind converters, EV chargers, hydrogen electrolyzers, solar plant development"
+},
 "sources": [
 [
 "Energy-Storage.news — Sungrow re-files submission for Hong Kong Stock Exchange IPO (2026-04)",
 "https://www.energy-storage.news/sungrow-re-files-submission-for-hong-kong-stock-exchange-ipo/"
+],
+[
+"Gelonghui — 前三季度营收488亿,阳光电源最新业绩公布 (2026-10)",
+"https://m.gelonghui.com/p/7238981"
 ]
 ],
 "tags": [],
@@ -24620,6 +24825,15 @@
 "std": "Energy storage and batteries",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Power-electronics conversion technology for string and central inverters and liquid-cooled storage systems that integrate cells, PCS and controls.",
+"financials": {
+"period": "9M 2026",
+"revenue": "CNY 48.86B",
+"growth": "-26.4% YoY",
+"profit": "net profit CNY 6.60B (-44.5% YoY)",
+"other": "Q3 2026 net profit CNY 1.34B (-67.7% YoY)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -24654,11 +24868,17 @@
 "website": "longi.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Monocrystalline silicon wafers, solar cells and modules, green hydrogen equipment"
+},
 "sources": [
 [
 "PV Tech — LONGi tops global module shipments in Q3 2026 (2026-11-27)",
 "https://www.pv-tech.org/industry-updates/longi-tops-global-module-shipments-in-q3-2026/"
+],
+[
+"StockAnalysis — LONGi Green Energy quarterly financials",
+"https://stockanalysis.com/quote/sha/601012/financials/?p=quarterly"
 ]
 ],
 "tags": [],
@@ -24667,6 +24887,14 @@
 "std": "Generation",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Back-contact (BC) cell architecture that moves all contacts to the rear for higher module efficiency, on top of large-scale mono wafer pulling.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 16.82B",
+"growth": "-7.1% YoY",
+"profit": "net loss CNY 1.03B",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -24701,7 +24929,9 @@
 "website": "cgnp.com.cn",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Nuclear power generation and sale of electricity, nuclear plant construction, operation and maintenance services"
+},
 "sources": [
 [
 "Tiger Brokers — CGN Power H1 2026: Net Profit Edges Up 2.7% as Revenue Slips 2.8% (2026-08-31)",
@@ -24714,6 +24944,15 @@
 "std": "Generation",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Operates a fleet of 30 pressurised water reactor units based mainly on the CPR-1000 and Hualong One designs.",
+"financials": {
+"period": "H1 2026",
+"revenue": "CNY 31.48B",
+"growth": "-2.8% YoY",
+"profit": "net profit attributable CNY 6.11B (+2.7% YoY)",
+"other": "generation incl. associates 109,597 GWh · capacity factor 87.93%",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -24748,11 +24987,17 @@
 "website": "",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "Field-reversed configuration fusion reactors (Nova-1 device), planned small modular fusion power plants"
+},
 "sources": [
 [
 "36Kr — 1.2 billion yuan. The largest angel round of financing for nuclear fusion is here (2026-04-14)",
 "https://eu.36kr.com/en/p/3766057872687875"
+],
+[
+"10jqka — 上海诞生百亿估值核聚变独角兽 (2026-09-01)",
+"https://news.10jqka.com.cn/20260901/c679465914.shtml"
 ]
 ],
 "tags": [],
@@ -24761,6 +25006,11 @@
 "std": "Generation",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Pursues compact FRC fusion with solid-state pulsed power supplies, modular high-field magnets and nanosecond plasma control, targeting Q>1 in 2029.",
+"financials": {
+"other": "total funding CNY 2.4B · post-money valuation above CNY 10B (Aug 2026)",
+"verify": "S"
+},
 "tier": "early",
 "region": "cn",
 "founders": [
@@ -24812,10 +25062,16 @@
 "website": "tbea.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Power transformers, reactors, wires and cables, polysilicon, coal and power generation, grid and power EPC projects"
+},
 "sources": [
 [
 "10jqka — 特变电工发布前三季度业绩,归母净利润35.42亿元,同比下降35.41% (2026-10-30)",
+"https://stock.10jqka.com.cn/20261030/c681262551.shtml"
+],
+[
+"10jqka — 特变电工发布前三季度业绩,归母净利润35.42亿元 (2026-10-30)",
 "https://stock.10jqka.com.cn/20261030/c681262551.shtml"
 ]
 ],
@@ -24825,6 +25081,15 @@
 "std": "Grid and electrical equipment",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Ultra-high-voltage transformer and transmission equipment manufacturing, vertically linked with its own polysilicon, coal and power assets.",
+"financials": {
+"period": "9M 2026",
+"revenue": "CNY 85.59B",
+"growth": "+17.4% YoY",
+"profit": "net profit attributable CNY 3.54B (-35.4% YoY)",
+"other": "Q3 revenue +18.2% YoY",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -24859,7 +25124,9 @@
 "website": "naritech.cn",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Grid dispatch and automation systems, relay protection, power electronics (flexible AC/DC transmission), energy storage, grid IT"
+},
 "sources": [
 [
 "Gelonghui / CITIC Securities — 国电南瑞(600406)2026年三季报点评 (2026-11-16)",
@@ -24872,6 +25139,15 @@
 "std": "Grid and electrical equipment",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Grid control and protection software and hardware for State Grid, plus HVDC converter valves and power-electronic equipment.",
+"financials": {
+"period": "9M 2026",
+"revenue": "CNY 43.88B",
+"growth": "+13.8% YoY",
+"profit": "net profit attributable CNY 4.91B (+1.2% YoY)",
+"other": "H1 2026 new contracts CNY 45.63B (+28.8%)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -24906,11 +25182,17 @@
 "website": "sieyuan.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "High-voltage switchgear (GIS), transformers, reactive power compensation, power capacitors, energy storage systems"
+},
 "sources": [
 [
 "Tencent News — 1700亿输配电设备制造商龙头思源电气递表港交所 (2026-02-12)",
 "https://news.qq.com/rain/a/20260212A062AB00"
+],
+[
+"Caiwen News — 思源电气:前三季度净利润同比增长9.66% (2026-10-23)",
+"https://www.caiwennews.com/article/1665822.shtml"
 ]
 ],
 "tags": [],
@@ -24919,6 +25201,15 @@
 "std": "Grid and electrical equipment",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Designs and makes HV and UHV transmission and distribution equipment, combining switchgear, transformers and power electronics in integrated solutions.",
+"financials": {
+"period": "9M 2026",
+"revenue": "CNY 17.76B",
+"growth": "+28.5% YoY",
+"profit": "net profit attributable CNY 2.40B (+9.7% YoY)",
+"other": "Q3 revenue CNY 6.97B (+30.7% YoY)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -24968,7 +25259,9 @@
 "website": "kehua.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "UPS, HVDC power systems, prefabricated power modules, modular data centres, PV inverters and energy storage converters"
+},
 "sources": [
 [
 "Kehua — Kehua Tops Multiple Market Rankings in 2025 (2026-07-03)",
@@ -24977,6 +25270,10 @@
 [
 "MarketScreener — Kehua Data reports earnings results for the first quarter ended March 31, 2026 (2026-04-26)",
 "https://www.marketscreener.com/news/kehua-data-co-ltd-reports-earnings-results-for-the-first-quarter-ended-march-31-2026-ce7f59dcda8bf424"
+],
+[
+"10jqka — 科华数据:2026年前三季度净利润4.83亿元 同比增长40.2% (2026-10-28)",
+"https://news.10jqka.com.cn/20261028/c681206978.shtml"
 ]
 ],
 "tags": [],
@@ -24985,6 +25282,14 @@
 "std": "Data-centre power",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Power-conversion electronics for critical data centre power, including high-voltage DC supply and integrated prefabricated power modules.",
+"financials": {
+"period": "9M 2026",
+"revenue": "CNY 6.04B",
+"growth": "+5.9% YoY",
+"profit": "net profit attributable CNY 483M (+40.2% YoY)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -25019,11 +25324,17 @@
 "website": "usare.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Sintered NdFeB permanent magnets, rare earth mining (Round Top), rare earth feedstock"
+},
 "sources": [
 [
 "USA Rare Earth — USA Rare Earth achieves major operational and strategic milestone with commissioning of Phase 1a magnet production at Stillwater facility (2026-03-26)",
 "https://usare.gcs-web.com/news-releases/news-release-details/usa-rare-earth-achieves-major-operational-and-strategic"
+],
+[
+"SEC — USA Rare Earth Form 8-K Q3 2026 earnings release",
+"https://www.sec.gov/Archives/edgar/data/0001970622/000197062226000066/exhibit991-earningsrelease.htm"
 ]
 ],
 "tags": [],
@@ -25032,6 +25343,14 @@
 "std": "Rare earths and permanent magnets",
 "group": "materials",
 "old_layer": "compute",
+"core_tech": "Building a domestic mine-to-magnet chain with a 600 tpa sintered magnet line in Stillwater, Oklahoma, expanding to 1,200 tpa.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$3.0M",
+"profit": "net income attributable $11.7M (operating loss $141.4M)",
+"other": "cash and restricted cash $1.16B",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -25080,10 +25399,16 @@
 "website": "noveon.co",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Sintered NdFeB rare earth magnets, magnet recycling"
+},
 "sources": [
 [
 "Noveon Magnetics — Noveon Magnetics completes $215 million Series C to expand U.S. rare earth magnet manufacturing capacity (2026-01-19)",
+"https://noveon.co/noveon-completes-series-c"
+],
+[
+"Noveon Magnetics — Noveon completes $215 million Series C (2026-01-19)",
 "https://noveon.co/noveon-completes-series-c"
 ]
 ],
@@ -25093,6 +25418,7 @@
 "std": "Rare earths and permanent magnets",
 "group": "materials",
 "old_layer": "compute",
+"core_tech": "EcoFlux process that makes magnets from recycled rare earth feedstock in a closed-loop domestic supply chain.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -25136,7 +25462,9 @@
 "website": "redwoodmaterials.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Battery recycling, cathode and anode materials, Redwood Energy second-life battery storage systems"
+},
 "sources": [
 [
 "Redwood Materials — Redwood Materials announces final close of $425M Series E (2026-01-28)",
@@ -25145,6 +25473,10 @@
 [
 "TechCrunch — Redwood attracts Google for its $425M Series E as AI power needs rise (2026-01-28)",
 "https://techcrunch.com/2026/01/28/redwood-attracts-google-for-its-425m-series-e-as-ai-power-needs-rise"
+],
+[
+"Redwood Materials — Final close of $425M Series E (2026-01-28)",
+"https://www.redwoodmaterials.com/news/redwood-materials-announces-final-close-of-425m-series-e/"
 ]
 ],
 "tags": [],
@@ -25153,6 +25485,7 @@
 "std": "Battery minerals",
 "group": "materials",
 "old_layer": "compute",
+"core_tech": "Hydrometallurgical and pyrometallurgical recovery of lithium, nickel, cobalt and copper from spent batteries, and reuse of EV packs as grid storage.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -25202,11 +25535,17 @@
 "website": "albemarle.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Lithium carbonate and hydroxide, bromine specialties, catalysts (Ketjen)"
+},
 "sources": [
 [
 "Nasdaq — Albemarle Q2 earnings call highlights (2026-08-07)",
 "https://www.nasdaq.com/articles/albemarle-q2-earnings-call-highlights"
+],
+[
+"SEC — Albemarle Form 8-K Q3 2026 earnings release",
+"https://www.sec.gov/Archives/edgar/data/0000915913/000091591326000128/a3q26earningsreleaseex991.htm"
 ]
 ],
 "tags": [],
@@ -25215,6 +25554,15 @@
 "std": "Battery minerals",
 "group": "materials",
 "old_layer": "compute",
+"core_tech": "Low-cost lithium brine and hard-rock resources with conversion plants producing battery-grade lithium chemicals.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$1.55B",
+"growth": "+18.8% YoY",
+"profit": "net income attributable $296.8M",
+"other": "Energy Storage net sales $1.12B (+57.9%)",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -25263,11 +25611,17 @@
 "website": "fcx.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Copper cathode and concentrate, gold, molybdenum"
+},
 "sources": [
 [
 "The Motley Fool — Freeport-McMoRan (FCX) Q1 2026 earnings call transcript (2026-04-23)",
 "https://www.fool.com/earnings/call-transcripts/2026/04/23/freeport-fcx-q1-2026-earnings-transcript/"
+],
+[
+"Securities.io — Freeport-McMoRan Q3 net income rises to $1.2 billion from $674 million",
+"https://www.securities.io/freeport-mcmoran-q3-net-income-rises-to-1-2-billion-from-674-million/"
 ]
 ],
 "tags": [],
@@ -25276,6 +25630,15 @@
 "std": "Copper and conductors",
 "group": "materials",
 "old_layer": "compute",
+"core_tech": "Operates large long-lived copper mines such as Grasberg and Morenci, with leaching innovations to recover more copper from existing stockpiles.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$7.55B",
+"growth": "+8.2% YoY",
+"profit": "net income attributable $1.2B",
+"other": "copper sales 749M lb (-23% YoY)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "news": [],
@@ -25308,11 +25671,17 @@
 "website": "entegris.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Specialty chemicals, CMP slurries and pads, filtration and purification, wafer carriers and fluid handling"
+},
 "sources": [
 [
 "Futurum — Entegris targets 15% revenue CAGR as AI drives materials-limited era (2026-11-11)",
 "https://futurumgroup.com/insights/entegris-targets-15-revenue-cagr-as-ai-drives-materials-limited-era/"
+],
+[
+"SEC — Entegris Form 8-K Q3 2026 earnings release",
+"https://www.sec.gov/Archives/edgar/data/0001101302/000110130226000159/entgq32026ex991.htm"
 ]
 ],
 "tags": [],
@@ -25321,6 +25690,15 @@
 "std": "Semiconductor materials",
 "group": "materials",
 "old_layer": "compute",
+"core_tech": "Ultra-high-purity materials science and contamination control for advanced logic, HBM memory and packaging fabs.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$1.01B",
+"growth": "+24.6% YoY",
+"profit": "net income $157.8M",
+"other": "GAAP gross margin 49.7%",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -25369,11 +25747,17 @@
 "website": "constellationenergy.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Nuclear, gas, hydro, wind and solar power generation, wholesale and retail electricity and gas supply, clean power contracts for data centres"
+},
 "sources": [
 [
 "Constellation — Constellation completes Calpine transaction, powering America's clean energy future (2026-01-07)",
 "https://www.constellationenergy.com/newsroom/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html"
+],
+[
+"StockAnalysis — Constellation Energy quarterly financials",
+"https://stockanalysis.com/stocks/ceg/financials/?p=quarterly"
 ]
 ],
 "tags": [],
@@ -25382,6 +25766,14 @@
 "std": "Generation",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Runs the largest US nuclear fleet with high capacity factors and uprates, now combined with Calpine's gas fleet to sell firm 24/7 power.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$9.55B",
+"growth": "+45.4% YoY",
+"profit": "net income $1.84B",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -25430,11 +25822,17 @@
 "website": "vistracorp.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Nuclear, gas, coal and solar power generation, battery storage, retail electricity (TXU Energy and others)"
+},
 "sources": [
 [
 "World Nuclear News — Amazon and Meta agreements boost Vistra nuclear plants (2026-02-27)",
 "https://world-nuclear-news.org/articles/ppas-support-extended-operations-at-vistra-plants"
+],
+[
+"SEC — Vistra Form 8-K Q3 2026 earnings release",
+"https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000023/vistra-20260930xearningsre.htm"
 ]
 ],
 "tags": [],
@@ -25443,6 +25841,15 @@
 "std": "Generation",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Integrated generation-plus-retail model with a large dispatchable gas fleet and nuclear plants such as Comanche Peak contracted to hyperscalers.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$6.35B",
+"growth": "+27.7% YoY",
+"profit": "net income $1.14B",
+"other": "adjusted EBITDA (ongoing operations) $2.38B",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -25491,11 +25898,17 @@
 "website": "talenenergy.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Nuclear and gas power generation, wholesale electricity, co-located and contracted power for data centres"
+},
 "sources": [
 [
 "TechCrunch — Amazon joins the big nuclear party, buying 1.92 GW for AWS (2025-06-13)",
 "https://techcrunch.com/2025/06/13/amazon-joins-the-big-nuclear-party-buying-1-92-gw-for-aws"
+],
+[
+"SEC — Talen Energy Form 8-K Q3 2026 earnings release (2026-11-03)",
+"https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000084/a20261103q32026earningsrel.htm"
 ]
 ],
 "tags": [],
@@ -25504,6 +25917,15 @@
 "std": "Generation",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Owns the Susquehanna nuclear plant and a dispatchable gas fleet in PJM, selling carbon-free baseload power to AWS under a long-term PPA.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$1.33B",
+"growth": "+63% YoY",
+"profit": "net income attributable $138M",
+"other": "adjusted EBITDA $669M",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "news": [],
@@ -25536,7 +25958,9 @@
 "website": "gevernova.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Gas turbines, nuclear (BWRX-300 SMR), onshore and offshore wind turbines, grid equipment, electrification software and services"
+},
 "sources": [
 [
 "GE Vernova — GE Vernova reports strong third quarter 2026 financial performance (2026-10-28)",
@@ -25553,6 +25977,15 @@
 "std": "Generation",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Heavy-duty gas turbine and grid equipment engineering at scale, including HA-class turbines and the GE Hitachi BWRX-300 small modular reactor.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$12.64B",
+"growth": "+27% YoY",
+"profit": "net income $1.29B",
+"other": "orders $29.3B (+96% organic) · backlog $197B",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -25601,11 +26034,17 @@
 "website": "oklo.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Aurora advanced fission powerhouses, power sales under PPAs, nuclear fuel recycling, radioisotopes"
+},
 "sources": [
 [
 "Business Wire — Oklo, Meta announce agreement in support of 1.2 GW nuclear energy development in Southern Ohio (2026-01-09)",
 "https://www.businesswire.com/news/home/20260109127781/en/Oklo-Meta-Announce-Agreement-in-Support-of-1.2-GW-Nuclear-Energy-Development-in-Southern-Ohio"
+],
+[
+"Quartr — Oklo (OKLO) Q3 2026 earnings summary",
+"https://quartr.com/events/oklo-inc-oklo-q3-2026_FG52tjTr"
 ]
 ],
 "tags": [],
@@ -25614,6 +26053,14 @@
 "std": "Generation",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Liquid-metal-cooled fast reactor design derived from EBR-II, sold as a build-own-operate power service with fuel recycling plans.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$1.9M",
+"profit": "net loss $41.7M",
+"other": "cash and marketable securities $3.13B",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -25662,11 +26109,17 @@
 "website": "nuscalepower.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "NuScale Power Module small modular reactors, VOYGR plant designs, engineering and licensing services"
+},
 "sources": [
 [
 "World Nuclear News — TVA, ENTRA1 Energy team up for SMR deployment (2025-09-04)",
 "https://world-nuclear-news.org/articles/tva-entra1-energy-team-up-for-smr-deployment"
+],
+[
+"SEC — NuScale Power Form 8-K Q3 2026 press release",
+"https://www.sec.gov/Archives/edgar/data/0001822966/000182296626000089/pressreleasenuscale2026q.htm"
 ]
 ],
 "tags": [],
@@ -25675,6 +26128,15 @@
 "std": "Generation",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Light-water SMR with natural-circulation cooling and passive safety, the first SMR design to receive US NRC design certification.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$0.3M",
+"growth": "-97% YoY",
+"profit": "net loss $45.7M",
+"other": "cash and investments $1.9B",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -25723,11 +26185,17 @@
 "website": "terrapower.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Natrium reactor plants with molten salt energy storage, medical isotopes for cancer therapy"
+},
 "sources": [
 [
 "TerraPower — TerraPower announces $650 million fundraise (2025-06-18)",
 "https://www.terrapower.com/terrapower-announces-650-million-fundraise"
+],
+[
+"TerraPower — homepage",
+"https://www.terrapower.com"
 ]
 ],
 "tags": [],
@@ -25736,6 +26204,7 @@
 "std": "Generation",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Natrium is a 345 MWe sodium-cooled fast reactor running at low pressure, paired with molten salt storage that can boost output to 500 MWe.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -25779,11 +26248,17 @@
 "website": "x-energy.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Xe-100 small modular reactors, TRISO-X nuclear fuel"
+},
 "sources": [
 [
 "X-energy — X-energy closes oversubscribed $700 million Series D financing round (2025-11-24)",
 "https://x-energy.com/news/x-energy-closes-oversubscribed-700-million-series-d-financing-round-to-continue-expansion-to-meet-global-energy-demand/"
+],
+[
+"X-energy — homepage",
+"https://x-energy.com"
 ]
 ],
 "tags": [],
@@ -25792,6 +26267,7 @@
 "std": "Generation",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Xe-100 is a high-temperature gas-cooled pebble-bed reactor using TRISO-X coated particle fuel that retains fission products at very high temperatures.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -25850,7 +26326,9 @@
 "website": "kairospower.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "KP-FHR advanced reactors, Hermes demonstration reactors, in-house molten salt coolant and TRISO pebble fuel"
+},
 "sources": [
 [
 "Bloomberg Government — Nuclear startup Kairos raises $643 million for Tennessee project (2026-10-14)",
@@ -25859,6 +26337,10 @@
 [
 "Kairos Power — Google, Kairos Power, TVA collaborate to meet America's growing energy needs (2025-08-18)",
 "https://www.kairospower.com/updates/google-kairos-power-tva-collaborate-to-meet-americas-growing-energy-needs"
+],
+[
+"Kairos Power — homepage",
+"https://kairospower.com"
 ]
 ],
 "tags": [],
@@ -25867,6 +26349,7 @@
 "std": "Generation",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Fluoride salt-cooled high-temperature reactor using TRISO pebble fuel and molten fluoride salt coolant, built through iterative hardware testing.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -25911,11 +26394,17 @@
 "website": "radiantnuclear.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Kaleidos portable 1 MW nuclear microreactor, factory-built reactors for data centres, military bases and remote sites"
+},
 "sources": [
 [
 "Orrick — Radiant closes over $300 million in Series D funding (2025-12-17)",
 "https://www.orrick.com/fr-FR/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding"
+],
+[
+"Radiant — homepage",
+"https://radiantnuclear.com"
 ]
 ],
 "tags": [],
@@ -25924,6 +26413,7 @@
 "std": "Generation",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Factory-built, transportable 1 MW microreactor fuelled by TRISO, designed to ship by land, sea or air and run about 5 years per core.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -25967,7 +26457,9 @@
 "website": "cfs.energy",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "SPARC fusion demonstration tokamak, ARC 400 MW fusion power plant, HTS magnet technology"
+},
 "sources": [
 [
 "Dealroom — Commonwealth Fusion raises $1B Series B, hitting $4B total (2026-07-30)",
@@ -25984,6 +26476,11 @@
 "std": "Generation",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Compact tokamak enabled by high-temperature superconducting magnets that allow much stronger fields in a smaller machine.",
+"financials": {
+"other": "total capital raised about $4B",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -26027,7 +26524,9 @@
 "website": "helionenergy.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Pulsed fusion generators (Polaris prototype), Orion 50 MW fusion power plant for Microsoft"
+},
 "sources": [
 [
 "GeekWire — Helion hits $15.5B valuation with $465M in new cash to commercialize fusion this decade (2026-06-04)",
@@ -26036,6 +26535,10 @@
 [
 "TechCrunch — Helion raises $425M to help build a fusion reactor for Microsoft (2025-01-28)",
 "https://techcrunch.com/2025/01/28/helion-raises-425m-to-help-build-a-fusion-reactor-for-microsoft"
+],
+[
+"GeekWire — Helion hits $15.5B valuation with $465M in new cash (2026-06-04)",
+"https://www.geekwire.com/2026/helion-hits-15-5b-valuation-with-465m-in-new-cash-to-commercialize-fusion-this-decade/"
 ]
 ],
 "tags": [],
@@ -26044,6 +26547,11 @@
 "std": "Generation",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Pulsed magneto-inertial fusion that merges and compresses plasmas and aims to recover electricity directly from the plasma's magnetic field.",
+"financials": {
+"other": "total raised over $1.5B · valuation $15.5B (Jun 2026)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -26087,7 +26595,9 @@
 "website": "fervoenergy.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Enhanced geothermal power plants, firm clean electricity under long-term PPAs"
+},
 "sources": [
 [
 "Fortune — Fervo, the biggest clean energy IPO, at $10B valuation (2026-05-14)",
@@ -26096,6 +26606,10 @@
 [
 "Renaissance Capital — Geothermal energy developer Fervo Energy prices upsized IPO at $27 (2026-05-12)",
 "https://www.renaissancecapital.com/IPO-Center/News/118998/geothermal-energy-developer-fervo-energy-prices-upsized-ipo-at-27-above"
+],
+[
+"Fervo Energy via GlobeNewswire (Morningstar) — Fervo Energy reports third quarter 2026 results",
+"https://www.morningstar.com/news/globe-newswire/9873031/fervo-energy-reports-third-quarter-2026-results"
 ]
 ],
 "tags": [],
@@ -26104,6 +26618,14 @@
 "std": "Generation",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Applies horizontal drilling and multistage fracturing from oil and gas to create engineered geothermal reservoirs in hot dry rock.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$0.1M",
+"profit": "net loss to common stockholders $20.8M",
+"other": "1,054 MW under binding PPAs (~$11.9B contracted revenue)",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -26179,11 +26701,17 @@
 "website": "quantaservices.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Electric transmission, distribution and substation construction, renewable and generation EPC, underground utility and data centre infrastructure"
+},
 "sources": [
 [
 "Nasdaq (Zacks) — Can Quanta's record $48.5B backlog support another growth leg in 2026? (2026-05-05)",
 "https://www.nasdaq.com/articles/can-quantas-record-485b-backlog-support-another-growth-leg-2026"
+],
+[
+"SEC — Quanta Services Form 8-K Q3 2026 press release",
+"https://www.sec.gov/Archives/edgar/data/0001050915/000119312526436949/d77812dex991.htm"
 ]
 ],
 "tags": [],
@@ -26192,6 +26720,15 @@
 "std": "Grid and electrical equipment",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Self-performed specialty craft labour at national scale, including energized and high-voltage line work and engineering for utilities.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$12.01B",
+"growth": "+57% YoY",
+"profit": "net income attributable $694.9M",
+"other": "backlog $63.7B",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "news": [],
@@ -26224,7 +26761,9 @@
 "website": "heronpower.com",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "Heron Link 5 MW solid-state transformers for data centres, solar and battery sites"
+},
 "sources": [
 [
 "GlobeNewswire — Heron Power raises $140 million (2026-02-18)",
@@ -26241,6 +26780,7 @@
 "std": "Grid and electrical equipment",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Semiconductor-based solid-state transformer that converts medium voltage directly to 800 V DC, with swappable modules and built-in battery ride-through.",
 "tier": "early",
 "region": "us",
 "founders": [
@@ -26289,10 +26829,16 @@
 "website": "fluenceenergy.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Grid-scale battery energy storage products (Gridstack, Smartstack), services, Mosaic and Nispera software"
+},
 "sources": [
 [
 "Fluence — Fluence Energy, Inc. reports 2026 financial results (2026-11-23)",
+"https://stockanalysis.com/news/pr/5307-fluence-energy-inc-reports-2026-financial-results/"
+],
+[
+"Fluence via StockAnalysis — Fluence Energy reports 2026 financial results (2026-11-23)",
 "https://stockanalysis.com/news/pr/5307-fluence-energy-inc-reports-2026-financial-results/"
 ]
 ],
@@ -26302,6 +26848,15 @@
 "std": "Energy storage and batteries",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Integrates battery cells into modular storage systems with its own controls and AI bidding and asset-management software.",
+"financials": {
+"period": "FY2026",
+"revenue": "$2.33B",
+"growth": "+3% YoY",
+"profit": "net loss $273.9M",
+"other": "backlog ~$8.9B (up from $5.3B)",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -26350,7 +26905,9 @@
 "website": "formenergy.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Iron-air multi-day batteries (up to 100 hours) for utilities and data centres"
+},
 "sources": [
 [
 "TechCrunch — Form Energy raises $750M to build more 100-hour batteries for the grid (2026-08-12)",
@@ -26367,6 +26924,11 @@
 "std": "Energy storage and batteries",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Reversible rusting of iron in an aqueous battery gives very low-cost storage of up to 100 hours using abundant materials instead of lithium.",
+"financials": {
+"other": "project backlog about 80 GWh",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "news": [],
@@ -26394,7 +26956,9 @@
 "website": "basepowercompany.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Home battery backup systems, utility-dispatched distributed storage fleet, power electronics"
+},
 "sources": [
 [
 "Business Wire — Base Power raises $1 billion Series C to build the future of American power (2025-10-08)",
@@ -26403,6 +26967,10 @@
 [
 "Bloomberg Law — Household-battery startup raises $1 billion for expansion (2025-10-08)",
 "https://news.bloomberglaw.com/private-equity/household-battery-startup-raises-1-billion-from-vcs-to-expand"
+],
+[
+"Business Wire — Base Power raises $1 billion Series C (2025-10-08)",
+"https://www.businesswire.com/news/home/20251008106005/en/Base-Power-Raises-$1-Billion-Series-C-to-Build-the-Future-of-American-Power"
 ]
 ],
 "tags": [],
@@ -26411,6 +26979,11 @@
 "std": "Energy storage and batteries",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Installs and operates networked home batteries as a virtual power plant that bids into the Texas grid and serves utility programmes.",
+"financials": {
+"other": "over 100 MWh residential battery capacity deployed (Oct 2025)",
+"verify": "V"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -26469,7 +27042,9 @@
 "website": "vertiv.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "UPS, power distribution, thermal management and liquid cooling, prefabricated modular data centres, services"
+},
 "sources": [
 [
 "DatacenterDynamics — Vertiv shares jump 14 percent as data center earnings beat expectations (2026-10)",
@@ -26482,6 +27057,14 @@
 "std": "Data-centre power",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Critical power and cooling engineering for high-density AI racks, including coolant distribution units and integrated power-and-cooling designs for GPU platforms.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$4.31B",
+"growth": "+61% YoY",
+"other": "orders doubled YoY · adjusted EPS $2.21",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -26530,10 +27113,20 @@
 "website": "bloomenergy.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Solid oxide fuel cell power servers, electrolyzers, microgrids, onsite power for data centres"
+},
 "sources": [
 [
 "Bloom Energy — Brookfield and Bloom Energy announce $5 billion strategic AI infrastructure partnership (2025-10-13)",
+"https://www.bloomenergy.com/news/brookfield-and-bloom-energy-announce-5-billion-strategic-ai-infrastructure-partnership/"
+],
+[
+"SEC — Bloom Energy Form 8-K Q3 2026 financial results",
+"https://www.sec.gov/Archives/edgar/data/0001664703/000162828026066890/ex991_q326financialresults.htm"
+],
+[
+"Bloom Energy — Brookfield and Bloom Energy announce $5 billion partnership (2025-10-13)",
 "https://www.bloomenergy.com/news/brookfield-and-bloom-energy-announce-5-billion-strategic-ai-infrastructure-partnership/"
 ]
 ],
@@ -26543,6 +27136,15 @@
 "std": "Data-centre power",
 "group": "energy",
 "old_layer": "compute",
+"core_tech": "Solid oxide fuel cells that convert natural gas, biogas or hydrogen to electricity electrochemically without combustion, deployable in modular blocks.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$1.24B",
+"growth": "+138% YoY",
+"profit": "net income to common stockholders $250.3M",
+"other": "GAAP gross margin 33.8%",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -32926,7 +33528,9 @@
 "website": "innolight.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "High-speed optical transceiver modules (400G, 800G, 1.6T) for AI data centres and telecom"
+},
 "sources": [
 [
 "Phoenix Finance — 中际旭创第三季营收278亿:净利86亿 (2026-10-29)",
@@ -32947,6 +33551,15 @@
 "std": "Networking and optics",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "High-volume design and manufacturing of 800G and 1.6T optical modules, including silicon photonics based modules.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 27.77B",
+"growth": "+171.8% YoY",
+"profit": "net profit CNY 8.59B (+173.7% YoY)",
+"other": "9M 2026 revenue CNY 69.55B (+178%)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -32996,7 +33609,9 @@
 "website": "eoptolink.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Optical transceiver modules (400G, 800G, 1.6T) for AI data centres, telecom and metro networks"
+},
 "sources": [
 [
 "Eastmoney — 易中天前三季度营收超千亿:净赚357亿元 (2026-10-30)",
@@ -33013,6 +33628,15 @@
 "std": "Networking and optics",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "High-speed optical module design including LPO and silicon photonics modules, with plants in China and Thailand.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 10.94B",
+"growth": "+80.3% YoY",
+"profit": "net profit attributable CNY 3.84B (+61.2% YoY)",
+"other": "9M 2026 revenue CNY 31.85B (+93%)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -33062,7 +33686,9 @@
 "website": "inspur.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "AI and general-purpose servers, storage, liquid-cooled racks, data centre infrastructure"
+},
 "sources": [
 [
 "National Business Daily — 浪潮信息2026年三季报 (2026-10-28)",
@@ -33079,6 +33705,15 @@
 "std": "Servers, cooling and power distribution",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "JDM server design and manufacturing at scale for Chinese cloud providers, with liquid-cooled AI server systems.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 44.95B",
+"growth": "+11.1% YoY",
+"profit": "net profit attributable CNY 980M (+43.5% YoY)",
+"other": "9M 2026 revenue CNY 129.33B (+7.2%)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "news": [],
@@ -33111,7 +33746,9 @@
 "website": "sugon.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Supercomputers, servers, storage, immersion liquid cooling, data centre systems, scaleX640 AI supernode"
+},
 "sources": [
 [
 "10jqka — 海光信息与中科曙光分道扬帆 双双回应终止重组原因 (2025-12-11)",
@@ -33120,6 +33757,10 @@
 [
 "Wikipedia — Sugon (accessed 2026-12-07)",
 "https://en.wikipedia.org/wiki/Sugon"
+],
+[
+"Cailian Press — 中科曙光:前三季度净利润同比增长78.48% (2026-10)",
+"https://m.cls.cn/detail/2505957"
 ]
 ],
 "tags": [],
@@ -33128,6 +33769,15 @@
 "std": "Servers, cooling and power distribution",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "High-performance computing system design with immersion phase-change liquid cooling and domestic CPU and accelerator integration.",
+"financials": {
+"period": "9M 2026",
+"revenue": "CNY 12.24B",
+"growth": "+38.8% YoY",
+"profit": "net profit attributable CNY 1.72B (+78.5% YoY)",
+"other": "Q3 net profit attributable CNY 753M",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -33162,7 +33812,9 @@
 "website": "vnet.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Wholesale and retail data centre colocation, interconnection, managed hosting and cloud services in China"
+},
 "sources": [
 [
 "VNET (PR Newswire via Webull) — VNET Reports Unaudited Third Quarter 2026 Financial Results (2026-11-23)",
@@ -33179,6 +33831,15 @@
 "std": "Data centres and colocation",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "Builds and operates large hyperscale wholesale data centre campuses near Chinese metro hubs for cloud and AI tenants.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 2.96B",
+"growth": "+14.8% YoY",
+"profit": "net loss attributable CNY 83.1M",
+"other": "wholesale capacity in service 1,127 MW (+44.1%)",
+"verify": "V"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -34695,7 +35356,9 @@
 "website": "arista.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Ethernet data centre and AI switches, routing, EOS software, CloudVision, campus networking"
+},
 "sources": [
 [
 "Arista via Business Wire (Morningstar) — Arista Networks reports third quarter 2026 financial results (2026-11-03)",
@@ -34708,6 +35371,15 @@
 "std": "Networking and optics",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "Single-image EOS network operating system on merchant-silicon switches, tuned for lossless high-bandwidth AI back-end networks.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$3.66B",
+"growth": "+58.5% YoY",
+"profit": "net income $1.56B",
+"other": "GAAP gross margin 63.6%",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -34757,7 +35429,9 @@
 "website": "asteralabs.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "PCIe and CXL retimers, Scorpio fabric switches, Taurus Ethernet cable modules, Leo CXL memory controllers, COSMOS software"
+},
 "sources": [
 [
 "SEC — Astera Labs reports third quarter 2026 financial results (2026-11-03)",
@@ -34770,6 +35444,15 @@
 "std": "Networking and optics",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "Mixed-signal connectivity silicon with a software layer for fleet management that improves signal integrity and bandwidth in AI racks.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$584.9M",
+"growth": "+154% YoY",
+"profit": "net income $182.9M",
+"other": "GAAP gross margin 72.3%",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -34819,7 +35502,9 @@
 "website": "credosemi.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Active electrical cables (HiWire AECs), SerDes chiplets and IP, optical DSPs, line cards"
+},
 "sources": [
 [
 "SEC — Credo reports second quarter of fiscal year 2027 financial results (2026-12-01)",
@@ -34832,6 +35517,15 @@
 "std": "Networking and optics",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "Low-power high-speed SerDes design that enables copper AECs and optical DSPs at 100G and 200G per lane.",
+"financials": {
+"period": "Q2 FY2027",
+"revenue": "$540.2M",
+"growth": "+101.5% YoY",
+"profit": "net income $157.0M",
+"other": "GAAP gross margin 63.9%",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -34881,7 +35575,9 @@
 "website": "coherent.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Optical transceivers, lasers, indium phosphide and silicon carbide materials, optical networking components"
+},
 "sources": [
 [
 "24/7 Wall St — Coherent Q1 2027 earnings (2026-11-04)",
@@ -34889,6 +35585,10 @@
 ],
 [
 "Panabee — Coherent Q1 revenue rises 56% (2026-11-04)",
+"https://www.panabee.com/news/coherent-earnings-q1-2027"
+],
+[
+"Panabee — Coherent Q1 revenue rises (2026-11-04)",
 "https://www.panabee.com/news/coherent-earnings-q1-2027"
 ]
 ],
@@ -34898,6 +35598,14 @@
 "std": "Networking and optics",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "Vertically integrated photonics from compound semiconductor wafers (InP, GaAs, SiC) through lasers to 800G and 1.6T transceivers.",
+"financials": {
+"period": "Q1 FY2027",
+"revenue": "$2.37B",
+"growth": "about +50% YoY",
+"other": "datacenter and communications 82% of revenue · non-GAAP gross margin 40.6%",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -34946,7 +35654,9 @@
 "website": "ayarlabs.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "TeraPHY optical I/O chiplets, SuperNova remote light sources, co-packaged optics"
+},
 "sources": [
 [
 "Insight Partners — Ayar Labs closes $500M Series E (2026-03-03)",
@@ -34963,6 +35673,11 @@
 "std": "Networking and optics",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "Optical I/O chiplets placed in the package beside the GPU replace copper links with higher bandwidth, lower power and lower latency optics.",
+"financials": {
+"other": "Series E extended to $650M · just over $1B raised in total",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -35007,7 +35722,9 @@
 "website": "lightmatter.co",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Passage photonic interconnect, Envise photonic AI accelerator"
+},
 "sources": [
 [
 "TechCrunch — Lightmatter's $400M D round has AI hyperscalers hyped for photonic datacenters (2024-10-16)",
@@ -35024,6 +35741,11 @@
 "std": "Networking and optics",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "Silicon photonic interconnect layer with up to 1.6 Tb per fibre and 256 fibres per chip to link GPUs and racks optically.",
+"financials": {
+"other": "valuation $4.4B at $400M Series D (Oct 2024)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -35067,7 +35789,9 @@
 "website": "celestial.ai",
 "stage": "acq",
 "stage_label": "Acquired",
-"profile": {},
+"profile": {
+"products": "Photonic Fabric optical interconnect for scale-up AI memory and compute links (now part of Marvell)"
+},
 "sources": [
 [
 "Marvell — Marvell completes acquisition of Celestial AI (2026-02-02)",
@@ -35080,6 +35804,11 @@
 "std": "Networking and optics",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "Photonic Fabric delivers high-bandwidth, low-latency optical connectivity that can disaggregate memory from compute across large AI systems.",
+"financials": {
+"other": "Marvell targets $500M annualized revenue run rate by Q4 FY2028",
+"verify": "V"
+},
 "tier": "other",
 "region": "us",
 "news": [],
@@ -35107,7 +35836,9 @@
 "website": "supermicro.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "GPU servers, liquid-cooled rack-scale AI systems (DLC), storage, data centre building block solutions"
+},
 "sources": [
 [
 "Supermicro — Supermicro announces first quarter fiscal year 2027 financial results (2026-11-03)",
@@ -35120,6 +35851,15 @@
 "std": "Servers, cooling and power distribution",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "Modular building-block server architecture and direct liquid cooling that let it ship new Nvidia and AMD GPU platforms quickly at rack scale.",
+"financials": {
+"period": "Q1 FY2027",
+"revenue": "$19.95B",
+"growth": "+298% YoY",
+"profit": "net income $1.59B",
+"other": "FY2027 net sales guidance $72.0B to $82.0B",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -35169,7 +35909,9 @@
 "website": "coreweave.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "GPU cloud compute, AI training and inference clusters, managed Kubernetes, storage, Weights & Biases tools"
+},
 "sources": [
 [
 "Pulse 2.0 — CoreWeave record Q3 revenue reaches $3.66 billion (2026-11-11)",
@@ -35182,6 +35924,15 @@
 "std": "Cloud and GPU cloud",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "Purpose-built cloud for large Nvidia GPU clusters, with bare-metal Kubernetes orchestration and fast deployment of new GPU generations.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$3.66B",
+"growth": "+168% YoY",
+"profit": "net loss $709M",
+"other": "backlog ~$132.5B",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -35231,7 +35982,9 @@
 "website": "crusoe.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "AI data centre campuses, Spark modular data centres, Crusoe Cloud GPU rental and inference"
+},
 "sources": [
 [
 "TechCrunch — Crusoe raises $3.9B to build massive data centers and small modular AI factories (2026-09-17)",
@@ -35248,6 +36001,11 @@
 "std": "Data centres and colocation",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "Vertically integrated AI data centres sited at stranded or low-cost power, plus factory-built modular data centres that can be trucked to sites.",
+"financials": {
+"other": "valuation $30.9B at $3.9B Series F (Sep 2026)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -35292,7 +36050,9 @@
 "website": "together.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "GPU cluster rental, serverless inference for open-source models, fine-tuning, dedicated endpoints"
+},
 "sources": [
 [
 "TechCrunch — Neocloud Together AI raises $800M, leaps to $8.3B valuation (2026-07-01)",
@@ -35309,6 +36069,11 @@
 "std": "Cloud and GPU cloud",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "AI-native cloud that combines Nvidia GPU clusters with its own inference and training software optimisations for open-source models.",
+"financials": {
+"other": "annual bookings over $1.15B",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -35390,7 +36155,9 @@
 "website": "aligneddc.com",
 "stage": "acq",
 "stage_label": "Acquired",
-"profile": {},
+"profile": {
+"products": "Hyperscale data centre campuses for AI and cloud customers in the US and Latin America"
+},
 "sources": [
 [
 "Gulf News — MGX, AIP and BlackRock's GIP close $40 billion Aligned Data Centres deal (2026-07-21)",
@@ -35403,6 +36170,11 @@
 "std": "Data centres and colocation",
 "group": "compute",
 "old_layer": "compute",
+"core_tech": "Patented cooling technologies that cut water use and raise energy efficiency, with adaptive designs for high-density AI loads.",
+"financials": {
+"other": "51 campuses and over 6.4 GW capacity · acquired at about $40B valuation",
+"verify": "S"
+},
 "tier": "other",
 "region": "us",
 "founders": [
@@ -65154,6 +65926,10 @@
 "https://247wallst.com/cards/mp-materials-q3-2026-earnings-mp-01m6pw5rybxy1nbkfz55feqnyy"
 ],
 [
+"SEC — MP Materials Form 8-K Q3 2026 earnings release",
+"https://www.sec.gov/Archives/edgar/data/0001801368/000180136826000056/mpmcq32026er.htm"
+],
+[
 "Defense News — Vulcan Elements wins Pentagon deals as $65M round fuels expansion (2025-08-25)",
 "https://www.defensenews.com/industry/2025/08/25/vulcan-elements-wins-pentagon-deals-as-65m-round-fuels-expansion/"
 ],
@@ -65184,6 +65960,10 @@
 [
 "Niron Magnetics — investment from Honda Motor (Sep 9, 2026)",
 "https://nironmagnetics.com/niron-magnetics-secures-investment-from-honda-motor-co-ltd/"
+],
+[
+"Niron Magnetics — homepage",
+"https://nironmagnetics.com"
 ],
 [
 "Stock Analysis — Harmonic Drive Systems (TYO:6324) profile",
@@ -66018,6 +66798,10 @@
 "https://news.metal.com/newscontent/103987727/jl-mag-rare-earth-h1-net-profit-expected-to-increase-3117-5084-yoy-with-revenue-from-industrial-servo-motors-etc-surging/"
 ],
 [
+"10jqka — 金力永磁绩后涨超4% 前三季度归母净利同比增长47.48% (2026-10-28)",
+"https://stock.10jqka.com.cn/20261028/c681173390.shtml"
+],
+[
 "Gasgoo — Ganfeng Lithium net profit for first three quarters surged 195 times year-on-year (2026-10-17)",
 "https://autonews.gasgoo.com/articles/news/ganfeng-lithium-net-profit-for-first-three-quarters-surged-195-times-year-on-year-2111353166137802752"
 ],
@@ -66038,12 +66822,20 @@
 "https://www.mining.com/web/zijin-minings-profit-surges-52-on-copper-gold-prices/"
 ],
 [
+"Quartr — Zijin Mining Group (2899) Q3 2026 earnings summary",
+"https://quartr.com/events/zijin-mining-group-2899-q3-2026_F3A5YDgi"
+],
+[
 "SMM — CMOC: 2025 Net Profit up 50.3% YoY, Copper Production at 741,100 mt (2026-03-28)",
 "https://news.metal.com/newscontent/103830601/CMOC:-2025-Net-Profit-up-503-YoY,-Copper-Production-at-741,100-mt"
 ],
 [
 "Mining.com / Bloomberg — CMOC bets on copper growth, maintains cobalt target (2026-01-16)",
 "https://www.mining.com/web/cmoc-bets-on-copper-growth-maintains-cobalt-target"
+],
+[
+"Caiwen News — 洛阳钼业前三季度归母净利润240.20亿元 (2026-10)",
+"https://www.caiwennews.com/article/1666550.shtml"
 ],
 [
 "Stockstar — 沪硅产业（688126）2026年半年度管理层讨论与分析 (2026-08-20)",
@@ -66054,12 +66846,20 @@
 "https://stockanalysis.com/quote/sha/688126/company/"
 ],
 [
+"10jqka — 沪硅产业前三季度营收同比增长37.69% (2026-10-31)",
+"https://news.10jqka.com.cn/20261031/c681321206.shtml"
+],
+[
 "Caixin Global — China's STAR Market Embraces Unprofitable Tech With $14.6 Billion ESWIN Debut (2025-10-29)",
 "https://www.caixinglobal.com/2025-10-29/chinas-star-market-embraces-unprofitable-tech-with-146-billion-eswin-debut-102376695.html"
 ],
 [
 "Tiger Brokers — Surge of 199%! Semiconductor Materials Giant Valued at 100 Billion Lists on STAR Market (2025-10-28)",
 "https://www.itiger.com/news/1123748650"
+],
+[
+"10jqka — 吃到长鑫红利 西安奕材第三季度归母净利润超4亿元 (2026-10-22)",
+"https://news.10jqka.com.cn/20261022/c680995172.shtml"
 ],
 [
 "SMM — China Hongqiao Reports 8.0% Revenue Growth and 39.2% Net Profit Increase in H1 2026 (2026-08-28)",
@@ -66094,12 +66894,32 @@
 "https://en.jiemian.com/article/13757802.html"
 ],
 [
+"Wikiwand / Wikipedia — WeLion",
+"https://wikiwand.com/en/articles/WeLion"
+],
+[
+"QingTao — official site",
+"https://www.jsqingtao.com/en/index.aspx"
+],
+[
+"Battery-Tech — QingTao company profile",
+"https://battery-tech.net/company/qingtao/"
+],
+[
 "Energy-Storage.news — Sungrow re-files submission for Hong Kong Stock Exchange IPO (2026-04)",
 "https://www.energy-storage.news/sungrow-re-files-submission-for-hong-kong-stock-exchange-ipo/"
 ],
 [
+"Gelonghui — 前三季度营收488亿,阳光电源最新业绩公布 (2026-10)",
+"https://m.gelonghui.com/p/7238981"
+],
+[
 "PV Tech — LONGi tops global module shipments in Q3 2026 (2026-11-27)",
 "https://www.pv-tech.org/industry-updates/longi-tops-global-module-shipments-in-q3-2026/"
+],
+[
+"StockAnalysis — LONGi Green Energy quarterly financials",
+"https://stockanalysis.com/quote/sha/601012/financials/?p=quarterly"
 ],
 [
 "Tiger Brokers — CGN Power H1 2026: Net Profit Edges Up 2.7% as Revenue Slips 2.8% (2026-08-31)",
@@ -66110,7 +66930,15 @@
 "https://eu.36kr.com/en/p/3766057872687875"
 ],
 [
+"10jqka — 上海诞生百亿估值核聚变独角兽 (2026-09-01)",
+"https://news.10jqka.com.cn/20260901/c679465914.shtml"
+],
+[
 "10jqka — 特变电工发布前三季度业绩,归母净利润35.42亿元,同比下降35.41% (2026-10-30)",
+"https://stock.10jqka.com.cn/20261030/c681262551.shtml"
+],
+[
+"10jqka — 特变电工发布前三季度业绩,归母净利润35.42亿元 (2026-10-30)",
 "https://stock.10jqka.com.cn/20261030/c681262551.shtml"
 ],
 [
@@ -66122,6 +66950,10 @@
 "https://news.qq.com/rain/a/20260212A062AB00"
 ],
 [
+"Caiwen News — 思源电气:前三季度净利润同比增长9.66% (2026-10-23)",
+"https://www.caiwennews.com/article/1665822.shtml"
+],
+[
 "Kehua — Kehua Tops Multiple Market Rankings in 2025 (2026-07-03)",
 "https://www.kehua.com/newsroom/2073956343633231872.html"
 ],
@@ -66130,11 +66962,23 @@
 "https://www.marketscreener.com/news/kehua-data-co-ltd-reports-earnings-results-for-the-first-quarter-ended-march-31-2026-ce7f59dcda8bf424"
 ],
 [
+"10jqka — 科华数据:2026年前三季度净利润4.83亿元 同比增长40.2% (2026-10-28)",
+"https://news.10jqka.com.cn/20261028/c681206978.shtml"
+],
+[
 "USA Rare Earth — USA Rare Earth achieves major operational and strategic milestone with commissioning of Phase 1a magnet production at Stillwater facility (2026-03-26)",
 "https://usare.gcs-web.com/news-releases/news-release-details/usa-rare-earth-achieves-major-operational-and-strategic"
 ],
 [
+"SEC — USA Rare Earth Form 8-K Q3 2026 earnings release",
+"https://www.sec.gov/Archives/edgar/data/0001970622/000197062226000066/exhibit991-earningsrelease.htm"
+],
+[
 "Noveon Magnetics — Noveon Magnetics completes $215 million Series C to expand U.S. rare earth magnet manufacturing capacity (2026-01-19)",
+"https://noveon.co/noveon-completes-series-c"
+],
+[
+"Noveon Magnetics — Noveon completes $215 million Series C (2026-01-19)",
 "https://noveon.co/noveon-completes-series-c"
 ],
 [
@@ -66146,28 +66990,56 @@
 "https://techcrunch.com/2026/01/28/redwood-attracts-google-for-its-425m-series-e-as-ai-power-needs-rise"
 ],
 [
+"Redwood Materials — Final close of $425M Series E (2026-01-28)",
+"https://www.redwoodmaterials.com/news/redwood-materials-announces-final-close-of-425m-series-e/"
+],
+[
 "Nasdaq — Albemarle Q2 earnings call highlights (2026-08-07)",
 "https://www.nasdaq.com/articles/albemarle-q2-earnings-call-highlights"
+],
+[
+"SEC — Albemarle Form 8-K Q3 2026 earnings release",
+"https://www.sec.gov/Archives/edgar/data/0000915913/000091591326000128/a3q26earningsreleaseex991.htm"
 ],
 [
 "The Motley Fool — Freeport-McMoRan (FCX) Q1 2026 earnings call transcript (2026-04-23)",
 "https://www.fool.com/earnings/call-transcripts/2026/04/23/freeport-fcx-q1-2026-earnings-transcript/"
 ],
 [
+"Securities.io — Freeport-McMoRan Q3 net income rises to $1.2 billion from $674 million",
+"https://www.securities.io/freeport-mcmoran-q3-net-income-rises-to-1-2-billion-from-674-million/"
+],
+[
 "Futurum — Entegris targets 15% revenue CAGR as AI drives materials-limited era (2026-11-11)",
 "https://futurumgroup.com/insights/entegris-targets-15-revenue-cagr-as-ai-drives-materials-limited-era/"
+],
+[
+"SEC — Entegris Form 8-K Q3 2026 earnings release",
+"https://www.sec.gov/Archives/edgar/data/0001101302/000110130226000159/entgq32026ex991.htm"
 ],
 [
 "Constellation — Constellation completes Calpine transaction, powering America's clean energy future (2026-01-07)",
 "https://www.constellationenergy.com/newsroom/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html"
 ],
 [
+"StockAnalysis — Constellation Energy quarterly financials",
+"https://stockanalysis.com/stocks/ceg/financials/?p=quarterly"
+],
+[
 "World Nuclear News — Amazon and Meta agreements boost Vistra nuclear plants (2026-02-27)",
 "https://world-nuclear-news.org/articles/ppas-support-extended-operations-at-vistra-plants"
 ],
 [
+"SEC — Vistra Form 8-K Q3 2026 earnings release",
+"https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000023/vistra-20260930xearningsre.htm"
+],
+[
 "TechCrunch — Amazon joins the big nuclear party, buying 1.92 GW for AWS (2025-06-13)",
 "https://techcrunch.com/2025/06/13/amazon-joins-the-big-nuclear-party-buying-1-92-gw-for-aws"
+],
+[
+"SEC — Talen Energy Form 8-K Q3 2026 earnings release (2026-11-03)",
+"https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000084/a20261103q32026earningsrel.htm"
 ],
 [
 "GE Vernova — GE Vernova reports strong third quarter 2026 financial performance (2026-10-28)",
@@ -66182,16 +67054,32 @@
 "https://www.businesswire.com/news/home/20260109127781/en/Oklo-Meta-Announce-Agreement-in-Support-of-1.2-GW-Nuclear-Energy-Development-in-Southern-Ohio"
 ],
 [
+"Quartr — Oklo (OKLO) Q3 2026 earnings summary",
+"https://quartr.com/events/oklo-inc-oklo-q3-2026_FG52tjTr"
+],
+[
 "World Nuclear News — TVA, ENTRA1 Energy team up for SMR deployment (2025-09-04)",
 "https://world-nuclear-news.org/articles/tva-entra1-energy-team-up-for-smr-deployment"
+],
+[
+"SEC — NuScale Power Form 8-K Q3 2026 press release",
+"https://www.sec.gov/Archives/edgar/data/0001822966/000182296626000089/pressreleasenuscale2026q.htm"
 ],
 [
 "TerraPower — TerraPower announces $650 million fundraise (2025-06-18)",
 "https://www.terrapower.com/terrapower-announces-650-million-fundraise"
 ],
 [
+"TerraPower — homepage",
+"https://www.terrapower.com"
+],
+[
 "X-energy — X-energy closes oversubscribed $700 million Series D financing round (2025-11-24)",
 "https://x-energy.com/news/x-energy-closes-oversubscribed-700-million-series-d-financing-round-to-continue-expansion-to-meet-global-energy-demand/"
+],
+[
+"X-energy — homepage",
+"https://x-energy.com"
 ],
 [
 "Bloomberg Government — Nuclear startup Kairos raises $643 million for Tennessee project (2026-10-14)",
@@ -66202,8 +67090,16 @@
 "https://www.kairospower.com/updates/google-kairos-power-tva-collaborate-to-meet-americas-growing-energy-needs"
 ],
 [
+"Kairos Power — homepage",
+"https://kairospower.com"
+],
+[
 "Orrick — Radiant closes over $300 million in Series D funding (2025-12-17)",
 "https://www.orrick.com/fr-FR/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding"
+],
+[
+"Radiant — homepage",
+"https://radiantnuclear.com"
 ],
 [
 "Dealroom — Commonwealth Fusion raises $1B Series B, hitting $4B total (2026-07-30)",
@@ -66222,6 +67118,10 @@
 "https://techcrunch.com/2025/01/28/helion-raises-425m-to-help-build-a-fusion-reactor-for-microsoft"
 ],
 [
+"GeekWire — Helion hits $15.5B valuation with $465M in new cash (2026-06-04)",
+"https://www.geekwire.com/2026/helion-hits-15-5b-valuation-with-465m-in-new-cash-to-commercialize-fusion-this-decade/"
+],
+[
 "Fortune — Fervo, the biggest clean energy IPO, at $10B valuation (2026-05-14)",
 "https://fortune.com/2026/05/14/fervo-clean-energy-biggest-ipo-10b-valuation-powered-earths-heat-ai-hunger/"
 ],
@@ -66230,8 +67130,16 @@
 "https://www.renaissancecapital.com/IPO-Center/News/118998/geothermal-energy-developer-fervo-energy-prices-upsized-ipo-at-27-above"
 ],
 [
+"Fervo Energy via GlobeNewswire (Morningstar) — Fervo Energy reports third quarter 2026 results",
+"https://www.morningstar.com/news/globe-newswire/9873031/fervo-energy-reports-third-quarter-2026-results"
+],
+[
 "Nasdaq (Zacks) — Can Quanta's record $48.5B backlog support another growth leg in 2026? (2026-05-05)",
 "https://www.nasdaq.com/articles/can-quantas-record-485b-backlog-support-another-growth-leg-2026"
+],
+[
+"SEC — Quanta Services Form 8-K Q3 2026 press release",
+"https://www.sec.gov/Archives/edgar/data/0001050915/000119312526436949/d77812dex991.htm"
 ],
 [
 "GlobeNewswire — Heron Power raises $140 million (2026-02-18)",
@@ -66243,6 +67151,10 @@
 ],
 [
 "Fluence — Fluence Energy, Inc. reports 2026 financial results (2026-11-23)",
+"https://stockanalysis.com/news/pr/5307-fluence-energy-inc-reports-2026-financial-results/"
+],
+[
+"Fluence via StockAnalysis — Fluence Energy reports 2026 financial results (2026-11-23)",
 "https://stockanalysis.com/news/pr/5307-fluence-energy-inc-reports-2026-financial-results/"
 ],
 [
@@ -66262,11 +67174,23 @@
 "https://news.bloomberglaw.com/private-equity/household-battery-startup-raises-1-billion-from-vcs-to-expand"
 ],
 [
+"Business Wire — Base Power raises $1 billion Series C (2025-10-08)",
+"https://www.businesswire.com/news/home/20251008106005/en/Base-Power-Raises-$1-Billion-Series-C-to-Build-the-Future-of-American-Power"
+],
+[
 "DatacenterDynamics — Vertiv shares jump 14 percent as data center earnings beat expectations (2026-10)",
 "https://datacenterdynamics.com/en/news/vertiv-shares-jump-14-percent-as-data-center-earnings-beat-expectations"
 ],
 [
 "Bloom Energy — Brookfield and Bloom Energy announce $5 billion strategic AI infrastructure partnership (2025-10-13)",
+"https://www.bloomenergy.com/news/brookfield-and-bloom-energy-announce-5-billion-strategic-ai-infrastructure-partnership/"
+],
+[
+"SEC — Bloom Energy Form 8-K Q3 2026 financial results",
+"https://www.sec.gov/Archives/edgar/data/0001664703/000162828026066890/ex991_q326financialresults.htm"
+],
+[
+"Bloom Energy — Brookfield and Bloom Energy announce $5 billion partnership (2025-10-13)",
 "https://www.bloomenergy.com/news/brookfield-and-bloom-energy-announce-5-billion-strategic-ai-infrastructure-partnership/"
 ],
 [
@@ -67082,6 +68006,10 @@
 "https://en.wikipedia.org/wiki/Sugon"
 ],
 [
+"Cailian Press — 中科曙光:前三季度净利润同比增长78.48% (2026-10)",
+"https://m.cls.cn/detail/2505957"
+],
+[
 "VNET (PR Newswire via Webull) — VNET Reports Unaudited Third Quarter 2026 Financial Results (2026-11-23)",
 "https://www.webull.com/news/15972267605422080"
 ],
@@ -67259,6 +68187,10 @@
 ],
 [
 "Panabee — Coherent Q1 revenue rises 56% (2026-11-04)",
+"https://www.panabee.com/news/coherent-earnings-q1-2027"
+],
+[
+"Panabee — Coherent Q1 revenue rises (2026-11-04)",
 "https://www.panabee.com/news/coherent-earnings-q1-2027"
 ],
 [

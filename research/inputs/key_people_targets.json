@@ -1,0 +1,962 @@
+[
+{
+"id": "c-anthropic",
+"name": "Anthropic",
+"website": "anthropic.com",
+"hq": "United States",
+"region": "us",
+"industry": "frontier_labs"
+},
+{
+"id": "c-anduril",
+"name": "Anduril",
+"website": "anduril.com",
+"hq": "Costa Mesa, CA",
+"region": "us",
+"industry": "defense_autonomy"
+},
+{
+"id": "c-deepseek",
+"name": "DeepSeek (深度求索)",
+"website": "deepseek.com",
+"hq": "Hangzhou, China",
+"region": "cn",
+"industry": "open_models"
+},
+{
+"id": "c-anysphere-cursor",
+"name": "Anysphere (Cursor)",
+"website": "cursor.com",
+"hq": "United States",
+"region": "us",
+"industry": "agents"
+},
+{
+"id": "c-cognition",
+"name": "Cognition",
+"website": "cognition.ai",
+"hq": "United States",
+"region": "us",
+"industry": "agents"
+},
+{
+"id": "c-project-prometheus",
+"name": "Project Prometheus",
+"website": "",
+"hq": "San Francisco",
+"region": "us",
+"industry": "robot_models"
+},
+{
+"id": "c-thinking-machines-lab",
+"name": "Thinking Machines Lab",
+"website": "thinkingmachines.ai",
+"hq": "United States",
+"region": "us",
+"industry": "frontier_labs"
+},
+{
+"id": "c-figure-ai",
+"name": "Figure AI",
+"website": "figure.ai",
+"hq": "San Jose, CA",
+"region": "us",
+"industry": "humanoids"
+},
+{
+"id": "c-moonshot-ai",
+"name": "Moonshot AI (月之暗面)",
+"website": "moonshot.cn",
+"hq": "Beijing, China",
+"region": "cn",
+"industry": "frontier_labs"
+},
+{
+"id": "c-safe-superintelligence-ssi",
+"name": "Safe Superintelligence (SSI)",
+"website": "ssi.inc",
+"hq": "United States",
+"region": "us",
+"industry": "frontier_labs"
+},
+{
+"id": "c-crusoe",
+"name": "Crusoe",
+"website": "crusoe.ai",
+"hq": "United States",
+"region": "us",
+"industry": "datacenters"
+},
+{
+"id": "c-sierra",
+"name": "Sierra",
+"website": "sierra.ai",
+"hq": "United States",
+"region": "us",
+"industry": "agents"
+},
+{
+"id": "c-scale-ai-physical-ai",
+"name": "Scale AI (Physical AI)",
+"website": "scale.com",
+"hq": "San Francisco",
+"region": "us",
+"industry": "physical_ai_tooling"
+},
+{
+"id": "c-shield-ai",
+"name": "Shield AI",
+"website": "shield.ai",
+"hq": "San Diego, CA",
+"region": "us",
+"industry": "defense_autonomy"
+},
+{
+"id": "c-zipline",
+"name": "Zipline",
+"website": "flyzipline.com",
+"hq": "South San Francisco",
+"region": "us",
+"industry": "mobile_logistics"
+},
+{
+"id": "c-etched",
+"name": "Etched",
+"website": "etched.com",
+"hq": "San Jose, CA",
+"region": "us",
+"industry": "logic_accel"
+},
+{
+"id": "c-perplexity",
+"name": "Perplexity",
+"website": "perplexity.ai",
+"hq": "United States",
+"region": "us",
+"industry": "agents"
+},
+{
+"id": "c-helion-energy",
+"name": "Helion Energy",
+"website": "helionenergy.com",
+"hq": "Everett, WA",
+"region": "us",
+"industry": "generation"
+},
+{
+"id": "c-harvey",
+"name": "Harvey",
+"website": "harvey.ai",
+"hq": "United States",
+"region": "us",
+"industry": "agents"
+},
+{
+"id": "c-applied-intuition",
+"name": "Applied Intuition",
+"website": "appliedintuition.com",
+"hq": "Mountain View, CA",
+"region": "us",
+"industry": "world_models_sim"
+},
+{
+"id": "c-lambda",
+"name": "Lambda",
+"website": "lambda.com",
+"hq": "San Jose, CA",
+"region": "us",
+"industry": "cloud_gpu"
+},
+{
+"id": "c-skild-ai",
+"name": "Skild AI",
+"website": "skild.ai",
+"hq": "Pittsburgh, PA",
+"region": "us",
+"industry": "robot_models"
+},
+{
+"id": "c-poolside",
+"name": "Poolside",
+"website": "poolside.ai",
+"hq": "United States",
+"region": "us",
+"industry": "frontier_labs"
+},
+{
+"id": "c-sambanova-systems",
+"name": "SambaNova Systems",
+"website": "sambanova.ai",
+"hq": "Palo Alto, CA",
+"region": "us",
+"industry": "logic_accel"
+},
+{
+"id": "c-saronic",
+"name": "Saronic",
+"website": "saronic.com",
+"hq": "Austin, TX",
+"region": "us",
+"industry": "defense_autonomy"
+},
+{
+"id": "c-replit",
+"name": "Replit",
+"website": "replit.com",
+"hq": "United States",
+"region": "us",
+"industry": "agents"
+},
+{
+"id": "c-together-ai",
+"name": "Together AI",
+"website": "together.ai",
+"hq": "San Francisco, CA",
+"region": "us",
+"industry": "cloud_gpu"
+},
+{
+"id": "c-chaos-industries",
+"name": "CHAOS Industries",
+"website": "chaos.industries",
+"hq": "Los Angeles, CA",
+"region": "us",
+"industry": "defense_autonomy"
+},
+{
+"id": "c-reflection-ai",
+"name": "Reflection AI",
+"website": "reflection.ai",
+"hq": "United States",
+"region": "us",
+"industry": "open_models"
+},
+{
+"id": "c-hadrian",
+"name": "Hadrian",
+"website": "hadrian.co",
+"hq": "Los Angeles area",
+"region": "us",
+"industry": "vertical_robots"
+},
+{
+"id": "c-periodic-labs",
+"name": "Periodic Labs",
+"website": "",
+"hq": "United States",
+"region": "us",
+"industry": "frontier_labs"
+},
+{
+"id": "c-glean",
+"name": "Glean",
+"website": "glean.com",
+"hq": "United States",
+"region": "us",
+"industry": "agents"
+},
+{
+"id": "c-neura-robotics",
+"name": "NEURA Robotics",
+"website": "neura-robotics.com",
+"hq": "Metzingen, Germany",
+"region": "other",
+"industry": "humanoids"
+},
+{
+"id": "c-atoms",
+"name": "Atoms",
+"website": "atoms.co",
+"hq": "Los Angeles, CA",
+"region": "us",
+"industry": "deployment_raas"
+},
+{
+"id": "c-1x-technologies",
+"name": "1X Technologies",
+"website": "1x.tech",
+"hq": "Palo Alto, CA (manufacturing Hayward and Moss, Norway)",
+"region": "us",
+"industry": "humanoids"
+},
+{
+"id": "c-nuro",
+"name": "Nuro",
+"website": "nuro.ai",
+"hq": "Mountain View, CA",
+"region": "us",
+"industry": "autonomous_driving"
+},
+{
+"id": "c-redwood-materials",
+"name": "Redwood Materials",
+"website": "redwoodmaterials.com",
+"hq": "Carson City, NV",
+"region": "us",
+"industry": "battery_minerals"
+},
+{
+"id": "c-physical-intelligence",
+"name": "Physical Intelligence",
+"website": "pi.website",
+"hq": "San Francisco",
+"region": "us",
+"industry": "robot_models"
+},
+{
+"id": "c-apptronik",
+"name": "Apptronik",
+"website": "apptronik.com",
+"hq": "Austin, TX",
+"region": "us",
+"industry": "humanoids"
+},
+{
+"id": "c-runway",
+"name": "Runway",
+"website": "runwayml.com",
+"hq": "New York",
+"region": "us",
+"industry": "world_models_sim"
+},
+{
+"id": "c-skydio",
+"name": "Skydio",
+"website": "skydio.com",
+"hq": "San Mateo, CA",
+"region": "us",
+"industry": "defense_autonomy"
+},
+{
+"id": "c-pragmatik-labs",
+"name": "Pragmatik Labs",
+"website": "",
+"hq": "Shanghai, China",
+"region": "cn",
+"industry": "agents"
+},
+{
+"id": "c-xpeng-robotics-dogotix",
+"name": "XPENG Robotics (Dogotix · 小鹏机器人)",
+"website": "xpeng.com",
+"hq": "Shenzhen, China",
+"region": "cn",
+"industry": "humanoids"
+},
+{
+"id": "c-decagon",
+"name": "Decagon",
+"website": "decagon.ai",
+"hq": "United States",
+"region": "us",
+"industry": "agents"
+},
+{
+"id": "c-lightmatter",
+"name": "Lightmatter",
+"website": "lightmatter.co",
+"hq": "Boston, MA",
+"region": "us",
+"industry": "networking_optics"
+},
+{
+"id": "c-bedrock-robotics",
+"name": "Bedrock Robotics",
+"website": "bedrockrobotics.com",
+"hq": "San Francisco",
+"region": "us",
+"industry": "vertical_robots"
+},
+{
+"id": "c-decart",
+"name": "Decart",
+"website": "decart.ai",
+"hq": "San Francisco / Tel Aviv",
+"region": "us",
+"industry": "world_models_sim"
+},
+{
+"id": "c-the-bot-company",
+"name": "The Bot Company",
+"website": "",
+"hq": "San Francisco, CA",
+"region": "us",
+"industry": "humanoids"
+},
+{
+"id": "c-ayar-labs",
+"name": "Ayar Labs",
+"website": "ayarlabs.com",
+"hq": "San Jose, CA",
+"region": "us",
+"industry": "networking_optics"
+},
+{
+"id": "c-ami-labs",
+"name": "AMI Labs",
+"website": "",
+"hq": "Paris (France)",
+"region": "other",
+"industry": "world_models_sim"
+},
+{
+"id": "c-mind-robotics",
+"name": "Mind Robotics",
+"website": "",
+"hq": "United States (Rivian spinout)",
+"region": "us",
+"industry": "robot_models"
+},
+{
+"id": "c-evoken-lovart-liblibai",
+"name": "Evoken (演语科技 · Lovart / LiblibAI)",
+"website": "lovart.ai",
+"hq": "Beijing, China",
+"region": "cn",
+"industry": "agents"
+},
+{
+"id": "c-genesis-ai",
+"name": "Genesis AI",
+"website": "genesis.ai",
+"hq": "San Carlos, CA / Paris",
+"region": "us",
+"industry": "robot_models"
+},
+{
+"id": "c-linkerbot",
+"name": "Linkerbot (灵心巧手)",
+"website": "linkerbot.cn",
+"hq": "Beijing, China",
+"region": "cn",
+"industry": "components"
+},
+{
+"id": "c-foundation",
+"name": "Foundation",
+"website": "foundation.bot",
+"hq": "San Francisco, CA",
+"region": "us",
+"industry": "humanoids"
+},
+{
+"id": "c-galbot",
+"name": "Galbot (银河通用)",
+"website": "galbot.com",
+"hq": "Beijing, China",
+"region": "cn",
+"industry": "humanoids"
+},
+{
+"id": "c-x-square-robot",
+"name": "X Square Robot (自变量机器人)",
+"website": "x2robot.com",
+"hq": "Shenzhen, China",
+"region": "cn",
+"industry": "robot_models"
+},
+{
+"id": "c-genspark",
+"name": "Genspark",
+"website": "genspark.ai",
+"hq": "Palo Alto, CA",
+"region": "us",
+"industry": "agents"
+},
+{
+"id": "c-neros-technologies",
+"name": "Neros Technologies",
+"website": "neros.tech",
+"hq": "El Segundo, CA",
+"region": "us",
+"industry": "defense_autonomy"
+},
+{
+"id": "c-path-robotics",
+"name": "Path Robotics",
+"website": "path-robotics.com",
+"hq": "Columbus, OH",
+"region": "us",
+"industry": "industrial_cobots"
+},
+{
+"id": "c-general-intuition",
+"name": "General Intuition",
+"website": "",
+"hq": "New York",
+"region": "us",
+"industry": "world_models_sim"
+},
+{
+"id": "c-limx-dynamics",
+"name": "LimX Dynamics (逐际动力)",
+"website": "limxdynamics.com",
+"hq": "Shenzhen, China",
+"region": "cn",
+"industry": "humanoids"
+},
+{
+"id": "c-fieldai",
+"name": "FieldAI",
+"website": "fieldai.com",
+"hq": "Irvine, CA",
+"region": "us",
+"industry": "robot_models"
+},
+{
+"id": "c-generalist-ai",
+"name": "Generalist AI",
+"website": "generalistai.com",
+"hq": "San Mateo, CA",
+"region": "us",
+"industry": "robot_models"
+},
+{
+"id": "c-manus-butterfly-effect",
+"name": "Manus (Butterfly Effect)",
+"website": "manus.im",
+"hq": "Singapore",
+"region": "other",
+"industry": "agents"
+},
+{
+"id": "c-locus-robotics",
+"name": "Locus Robotics",
+"website": "",
+"hq": "Wilmington, MA",
+"region": "us",
+"industry": "mobile_logistics"
+},
+{
+"id": "c-d-matrix",
+"name": "d-Matrix",
+"website": "d-matrix.ai",
+"hq": "Santa Clara, CA",
+"region": "us",
+"industry": "logic_accel"
+},
+{
+"id": "c-form-energy",
+"name": "Form Energy",
+"website": "formenergy.com",
+"hq": "Somerville, MA",
+"region": "us",
+"industry": "storage_batteries"
+},
+{
+"id": "c-rhoda-ai",
+"name": "Rhoda AI",
+"website": "",
+"hq": "Palo Alto, CA",
+"region": "us",
+"industry": "robot_models"
+},
+{
+"id": "c-dexterity",
+"name": "Dexterity",
+"website": "dexterity.ai",
+"hq": "Redwood City, CA",
+"region": "us",
+"industry": "mobile_logistics"
+},
+{
+"id": "c-lyte",
+"name": "Lyte",
+"website": "lyte.ai",
+"hq": "Sunnyvale, CA",
+"region": "us",
+"industry": "components"
+},
+{
+"id": "c-pudu-robotics",
+"name": "Pudu Robotics (普渡机器人)",
+"website": "pudurobotics.com",
+"hq": "China",
+"region": "cn",
+"industry": "mobile_logistics"
+},
+{
+"id": "c-deep-robotics",
+"name": "Deep Robotics (云深处)",
+"website": "deeprobotics.cn",
+"hq": "China",
+"region": "cn",
+"industry": "vertical_robots"
+},
+{
+"id": "c-sima-ai",
+"name": "SiMa.ai",
+"website": "sima.ai",
+"hq": "San Jose, CA",
+"region": "us",
+"industry": "logic_accel"
+},
+{
+"id": "c-odyssey",
+"name": "Odyssey",
+"website": "odyssey.systems",
+"hq": "Bay Area",
+"region": "us",
+"industry": "world_models_sim"
+},
+{
+"id": "c-eka-robotics",
+"name": "Eka Robotics",
+"website": "",
+"hq": "Cambridge, MA",
+"region": "us",
+"industry": "robot_models"
+},
+{
+"id": "c-zelos",
+"name": "Zelos (九识智能)",
+"website": "",
+"hq": "China",
+"region": "cn",
+"industry": "autonomous_driving"
+},
+{
+"id": "c-icon",
+"name": "ICON",
+"website": "",
+"hq": "Austin, TX",
+"region": "us",
+"industry": "vertical_robots"
+},
+{
+"id": "c-gecko-robotics",
+"name": "Gecko Robotics",
+"website": "",
+"hq": "Pittsburgh, PA",
+"region": "us",
+"industry": "vertical_robots"
+},
+{
+"id": "c-sunday",
+"name": "Sunday",
+"website": "sunday.ai",
+"hq": "Mountain View, CA",
+"region": "us",
+"industry": "humanoids"
+},
+{
+"id": "c-walden-robotics",
+"name": "Walden Robotics",
+"website": "",
+"hq": "Cambridge, MA (TRI spinout)",
+"region": "us",
+"industry": "robot_models"
+},
+{
+"id": "c-vast-vast-tripo",
+"name": "Vast (VAST · Tripo)",
+"website": "tripo3d.ai",
+"hq": "Beijing, China",
+"region": "cn",
+"industry": "world_models_sim"
+},
+{
+"id": "c-standard-bots",
+"name": "Standard Bots",
+"website": "standardbots.com",
+"hq": "Glen Cove, NY",
+"region": "us",
+"industry": "industrial_cobots"
+},
+{
+"id": "c-nimble",
+"name": "Nimble",
+"website": "",
+"hq": "San Francisco, CA",
+"region": "us",
+"industry": "mobile_logistics"
+},
+{
+"id": "c-positron-ai",
+"name": "Positron AI",
+"website": "positron.ai",
+"hq": "Reno, NV",
+"region": "us",
+"industry": "logic_accel"
+},
+{
+"id": "c-plusai",
+"name": "PlusAI",
+"website": "plus.ai",
+"hq": "Santa Clara, CA",
+"region": "us",
+"industry": "autonomous_driving"
+},
+{
+"id": "c-dyna-robotics",
+"name": "Dyna Robotics",
+"website": "dyna.co",
+"hq": "Palo Alto, CA",
+"region": "us",
+"industry": "robot_models"
+},
+{
+"id": "c-fort-robotics",
+"name": "FORT Robotics",
+"website": "fortrobotics.com",
+"hq": "Philadelphia, PA",
+"region": "us",
+"industry": "physical_ai_tooling"
+},
+{
+"id": "c-mecka-ai",
+"name": "Mecka AI",
+"website": "mecka.ai",
+"hq": "New York / Toronto",
+"region": "us",
+"industry": "physical_ai_tooling"
+},
+{
+"id": "c-collaborative-robotics",
+"name": "Collaborative Robotics",
+"website": "co.bot",
+"hq": "Santa Clara, CA",
+"region": "us",
+"industry": "mobile_logistics"
+},
+{
+"id": "c-dusty-robotics",
+"name": "Dusty Robotics",
+"website": "",
+"hq": "Bay Area, CA",
+"region": "us",
+"industry": "vertical_robots"
+},
+{
+"id": "c-config",
+"name": "Config",
+"website": "",
+"hq": "San Jose / Seoul",
+"region": "us",
+"industry": "physical_ai_tooling"
+},
+{
+"id": "c-xdof",
+"name": "XDOF",
+"website": "xdof.ai",
+"hq": "Bay Area",
+"region": "us",
+"industry": "physical_ai_tooling"
+},
+{
+"id": "c-build-ai",
+"name": "Build AI",
+"website": "build.ai",
+"hq": "United States",
+"region": "us",
+"industry": "physical_ai_tooling"
+},
+{
+"id": "c-encord",
+"name": "Encord",
+"website": "encord.com",
+"hq": "London / San Francisco",
+"region": "other",
+"industry": "physical_ai_tooling"
+},
+{
+"id": "c-foxglove",
+"name": "Foxglove",
+"website": "foxglove.dev",
+"hq": "San Francisco",
+"region": "us",
+"industry": "physical_ai_tooling"
+},
+{
+"id": "c-rerun",
+"name": "Rerun",
+"website": "rerun.io",
+"hq": "Stockholm (Sweden)",
+"region": "other",
+"industry": "physical_ai_tooling"
+},
+{
+"id": "c-roboflow",
+"name": "Roboflow",
+"website": "roboflow.com",
+"hq": "Des Moines, IA",
+"region": "us",
+"industry": "physical_ai_tooling"
+},
+{
+"id": "c-hugging-face-lerobot",
+"name": "Hugging Face LeRobot",
+"website": "huggingface.co",
+"hq": "New York / Paris",
+"region": "us",
+"industry": "physical_ai_tooling"
+},
+{
+"id": "c-safeworld",
+"name": "SafeWorld",
+"website": "",
+"hq": "Palo Alto, CA (CMU roots)",
+"region": "us",
+"industry": "physical_ai_tooling"
+},
+{
+"id": "c-robocurve",
+"name": "Robocurve",
+"website": "robocurve.org",
+"hq": "San Francisco",
+"region": "us",
+"industry": "physical_ai_tooling"
+},
+{
+"id": "c-foretellix",
+"name": "Foretellix",
+"website": "foretellix.com",
+"hq": "Tel Aviv (Israel)",
+"region": "other",
+"industry": "physical_ai_tooling"
+},
+{
+"id": "c-formic",
+"name": "Formic",
+"website": "formic.co",
+"hq": "Chicago, IL",
+"region": "us",
+"industry": "deployment_raas"
+},
+{
+"id": "c-viam",
+"name": "Viam",
+"website": "viam.com",
+"hq": "New York",
+"region": "us",
+"industry": "deployment_raas"
+},
+{
+"id": "c-vention",
+"name": "Vention",
+"website": "vention.io",
+"hq": "Montreal (Canada)",
+"region": "other",
+"industry": "industrial_cobots"
+},
+{
+"id": "c-agibot",
+"name": "AgiBot",
+"website": "agibot.com",
+"hq": "Shanghai, China",
+"region": "cn",
+"industry": "humanoids"
+},
+{
+"id": "c-mimic",
+"name": "Mimic",
+"website": "",
+"hq": "Zurich (Switzerland)",
+"region": "other",
+"industry": "components"
+},
+{
+"id": "c-d-robotics",
+"name": "D-Robotics",
+"website": "d-robotics.cc",
+"hq": "Shenzhen, China",
+"region": "cn",
+"industry": "logic_accel"
+},
+{
+"id": "c-vulcan-elements",
+"name": "Vulcan Elements",
+"website": "vulcanelements.com",
+"hq": "Research Triangle, NC",
+"region": "us",
+"industry": "rare_earth_magnets"
+},
+{
+"id": "c-realsense",
+"name": "RealSense",
+"website": "realsenseai.com",
+"hq": "Cupertino, CA",
+"region": "us",
+"industry": "power_sensing_semis"
+},
+{
+"id": "c-inspire-robots",
+"name": "Inspire Robots (因时机器人)",
+"website": "inspire-robots.com",
+"hq": "Beijing, China (unverified)",
+"region": "cn",
+"industry": "components"
+},
+{
+"id": "c-bitrobot-frodobots-lab",
+"name": "BitRobot (FrodoBots Lab)",
+"website": "bitrobot.ai",
+"hq": "Singapore",
+"region": "other",
+"industry": "crypto_networks"
+},
+{
+"id": "c-xmaquina",
+"name": "XMAQUINA",
+"website": "xmaquina.io",
+"hq": "Spain",
+"region": "other",
+"industry": "crypto_networks"
+},
+{
+"id": "c-gatik",
+"name": "Gatik",
+"website": "gatik.ai",
+"hq": "Mountain View, CA",
+"region": "us",
+"industry": "autonomous_driving"
+},
+{
+"id": "c-deeproute-ai",
+"name": "DeepRoute.ai (元戎启行)",
+"website": "deeproute.ai",
+"hq": "Shenzhen, China",
+"region": "cn",
+"industry": "autonomous_driving"
+},
+{
+"id": "c-zhuoyu-technology",
+"name": "Zhuoyu Technology (卓驭科技)",
+"website": "zyt.com",
+"hq": "Shenzhen, China",
+"region": "cn",
+"industry": "autonomous_driving"
+},
+{
+"id": "c-inceptio-technology",
+"name": "Inceptio Technology (嬴彻科技)",
+"website": "inceptio.ai",
+"hq": "Shanghai, China",
+"region": "cn",
+"industry": "autonomous_driving"
+},
+{
+"id": "c-epirus",
+"name": "Epirus",
+"website": "epirusinc.com",
+"hq": "Torrance, CA",
+"region": "us",
+"industry": "defense_autonomy"
+},
+{
+"id": "c-firestorm-labs",
+"name": "Firestorm Labs",
+"website": "firestormlabs.com",
+"hq": "San Diego, CA",
+"region": "us",
+"industry": "defense_autonomy"
+},
+{
+"id": "c-autel-robotics",
+"name": "Autel Robotics (道通智能)",
+"website": "autelrobotics.com",
+"hq": "Shenzhen, China",
+"region": "cn",
+"industry": "defense_autonomy"
+}
+]
