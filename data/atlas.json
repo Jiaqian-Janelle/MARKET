@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-08",
 "audit_as_of": "2026-12-08T19:00:56Z",
-"refreshed": "2026-12-08T19:56:20Z",
+"refreshed": "2026-12-08T22:35:48Z",
 "reviewed": "2026-12-06",
-"events": 96,
+"events": 102,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,16 @@
 ],
 "feed": [
 {
+"t": "DroneShield Books ~190 FY26 Orders as RfRecon Sells 43% of Debut Run - ad-hoc-news.de",
+"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTWFqNXBWSGViTWRhdzJTd0VSMEY0RHlXbVB6cElyM1g3U3J0LVV3NE5mWW9ZTktXUmFiZjlaNWFvOEVaMF9XSW10RkhjNHM2QVdmcUxEUEdXS28yOTVxNWtBWHRGUDhmMVVYOVZOREdEdTdXUGVjVG0wb2xVcWVVWWEzMEJqVEY5VVBORWJ3bzlpWmxLVGFwaW0waHgtWEFNTHBCM0RJS2o3Y01mR3h6OVp0Ri1CbmRCbEVYMXhvOXlvQldkcmJVNDZZQnVTaHBwUGk3TVU3Y3BmX1hxU1Vz?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
+"k": "ipo",
+"c": [
+"c-droneshield"
+]
+},
+{
 "t": "In Syria , joyful crowds mark 2 years since Assad fall amid a stubborn economic reality",
 "u": "http://www.stardem.com/ap/world/in-syria-joyful-crowds-mark-2-years-since-assads-fall-amid-a-stubborn-economic-reality/article_30d58e51-bad1-5c76-aec9-8d4b3ca1250a.html",
 "s": "stardem.com",
@@ -1283,6 +1293,16 @@
 ]
 },
 {
+"t": "AMD Acquires Robotec.ai to Add Robotics and Autonomous Vehicle Simulation to Its Physical AI Portfolio",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ1NlOERXTHVxVnRsaGNZVzQyMUxOUHVmRW1LdklHYi1yLVlEZXhJTWFGcDNOYV83UWNwYkdDLV9pUjBrVUdSTUNnemtyS0kyYXJiU1doUjNqWXJySDN3YlFrQlBhLTZDQkExVTNyVHZxOGFmb1lTTERHa2ZUa2JXcGNYMXBnYzBJSFdwa2NCRkJUY2R20gGaAUFVX3lxTE9OLXpnMk1HU3BvZWQxSlpLcTNYRDg3d2dwaE91OFdHR0ROZk5FMGhtUlFqRnZoQ2VYZXZKNjhtTDRpUjZUT19iZzVlMERMU1ZZY3pXRW1tczNjbTd3RndQMGJZcUprVGU3RTZKanNvV2RISkJVWGs5RGR3TVBsN2VaYTZsLVd0VUZTZlp3R3NBbEtRbjFZbG5jRVE?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
+"k": "ma",
+"c": [
+"c-amd"
+]
+},
+{
 "t": "NTWO: Newbury Street II amends merger deal with Fort Robotics",
 "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX2tOUHdBUmhLTTk3alVVS0RUZjdjT2VzUXhTb3BsNFJ2aGk5ck1JemxPM2RKeENrbVp6Nkp0RlJ5N21fVExUSk80cXRwaUM3VkEyaW5tam5za3R5Y1IzUVh0a1NPWEZnVzl5YlJxTzZzS1hiN08weXpXYVE0alZiUXNRRVU5RFZZX0tjT1h2NXdjQ1p1cG40blBCVm5HY3lL?oc=5",
 "s": "Google News",
@@ -1290,6 +1310,27 @@
 "k": "ma",
 "c": [
 "c-fort-robotics"
+]
+},
+{
+"t": "AMD Acquires Robotec.ai To Challenge NVIDIA In Physical AI",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYmRad0NjLVlRUlUwREprTFZMN2k5VVBhLUdRZWcxc2xUYkxxQ0RkTlNjV1RZZkU2YnVFdDZHQ1h1TWw5T2o2cUVvXzhmR25nTzRqa2dsNkhQMEI1Umx3U3cxOTAxQk1xMEoyOWxhZVdjQzFYQ0pDTDhWUm9YZ0REMS16cF9iR3FpSnNBVzAyTQ?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
+"k": "ma",
+"c": [
+"c-amd",
+"c-nvidia"
+]
+},
+{
+"t": "AMD Acquires Robotec.ai to Advance Physical AI and Robotics Simulation",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYk13aTU5cmxnTmxxU2c1RE92UkVxdlFYVnM4QWIyME9WdXFkR3lhZ2V6aXNJRjV2UjJlVVE3UTBmM2RJbGhxUmt0VjVUdHF2RTVNUXg2bFN3TzhLaEI0ckRYYjVFMm9nQk5kcW5NeHBtMkpJX05zSHVBRnZmektwWURNbmE2WFU?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
+"k": "ma",
+"c": [
+"c-amd"
 ]
 },
 {
@@ -1354,6 +1395,16 @@
 "c": [
 "c-amd",
 "c-nvidia"
+]
+},
+{
+"t": "Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
+"u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNRnFHajI2NlhhbTRfNHBIX3JkVEhLTkN2U1V5TlpwU2gyZW93WWtoU0dzT094cmlhVEZPcDhwZWxyWUIzY2pQLXBXbkJuV21McVoxRE1QS3hwWFRSNmthZGVkbUxGTFhianlXR1EzX3BTbWFwNzUwNWlzN0h0VVNuV1l3ZXlPVWtCd2s0aEFJZ1RtanIybHJ6YlNvN25qWE9KVHZVWTY1Q3h4WVBkWUFJZG9zbVRiSDZ1M2pnS0kxdHZETzhVSHlKY2dQa0MxMG5XMWh3MWxmajcySktrX3EybzlEdWtYWldHbERoZzlDRDZFbm93R2s2cmF5Zlh5dGZ4Z3YxeDc0MDVRcVRnYnc?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
+"k": "ma",
+"c": [
+"c-amd"
 ]
 },
 {
@@ -1472,6 +1523,16 @@
 "s": "Google News",
 "d": "2026-12-07",
 "k": "ipo",
+"c": [
+"c-fort-robotics"
+]
+},
+{
+"t": "FORT Robotics names post-merger board ahead of Nasdaq listing By Investing.com",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTHVRZU92SFpWQ1M4YnR2NDBsbXcwMHdYVzdpUG5ldExiNVBvcmhNNFJWOGdUWWhmcU1ZclE5OWlNRDFSam16aHhYRWtPZ2prU2stZnZFVmtIS1Z3M1ZyeVVva2pZcWVpYXFQOXZDWFdLXzdzZGh0SWFKRDZnc1ZXMXFHWWpiVTIzWVBJcjlGLUtYbV9EN3NXdnJjWVQxZzhtU0M2cDJKeXExRS1sV2E0cXZPaTJZS3JaYTRhbXdR?oc=5",
+"s": "Google News",
+"d": "2026-12-07",
+"k": "ma",
 "c": [
 "c-fort-robotics"
 ]
@@ -5004,8 +5065,24 @@
 ],
 "candidates": [
 {
+"t": "Uber Faces Valuation Pressure From Debt and Robotaxi Costs",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4ZjFSR1g1TFlxaXhRRHNVU0tjYVZIT05abmVDekZCOWNSUExkSnlINklWb3JudEZuUHJnalhSTlpsQ1c3eVlsNE1OX2FyVVJoUDdBbVJEZ0dUR3V1TXhXbGxRcG12X082NS13?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
+"k": "funding",
+"c": []
+},
+{
 "t": "Youibot’s Hong Kong IPO: How Its Robots Entered Semiconductor Factories",
 "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcXUyeWVVOXFSbkgzZTM2NTlkQWhIREE4XzFPSVlXY2hfcWktdTQ5eUxjbDJqcm9vWUFtWnAycnI0ODROQjJPTjFMLUpqZDdNaU5OSnQ4Y2lGdjM5RDd5V3Zsby14bElnY0tTUlVqbGJUQVFfUVV2UmgzMkZtZzlSMA?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
+"k": "ipo",
+"c": []
+},
+{
+"t": "Innok Robotics Confirms Listing Completion and Plans Xetra Move",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLWNKQTlBZWcxbXI2SG9reGZNSWVOUFhFN2FOTHFYVm1jZlFWdFlxamtwTHA0MHpzam11MEFKRUpXdEtseUVKcEt0YW1FdkFyWG5yZ3BWVFM0R1pkZkRmVVhoN2Iwc2pwTXdURVpNdGVHV295TVVpMDJXa0h4YmdCdFNoVi13Yk5DVzl3NGhR?oc=5",
 "s": "Google News",
 "d": "2026-12-08",
 "k": "ipo",
@@ -5025,6 +5102,14 @@
 "s": "Google News",
 "d": "2026-12-07",
 "k": "ma",
+"c": []
+},
+{
+"t": "Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWENpYjVOUVRLcnZPaS1wbzY4MEItdDVsVzl2QWxQYS01RUl6RndOemZ0LTFsVTE1S01INXhILU1fbUlveHNJaEtfbW5LTXRadlViMmM0eDh3NTd5MmR5N2hqcDd5d2NTalUxdmNaSm52SGJkRVZCdzEtT3JYbkxVOTcwbHR0Wjl6N29MWnQ0ME9oWGVIUWFRNmlvVXNnTnRJQ1ZzUA?oc=5",
+"s": "Google News",
+"d": "2026-12-07",
+"k": "funding",
 "c": []
 },
 {
@@ -22146,6 +22231,17 @@
 ]
 },
 {
+"t": "AMD Acquires Robotec.ai To Challenge NVIDIA In Physical AI",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYmRad0NjLVlRUlUwREprTFZMN2k5VVBhLUdRZWcxc2xUYkxxQ0RkTlNjV1RZZkU2YnVFdDZHQ1h1TWw5T2o2cUVvXzhmR25nTzRqa2dsNkhQMEI1Umx3U3cxOTAxQk1xMEoyOWxhZVdjQzFYQ0pDTDhWUm9YZ0REMS16cF9iR3FpSnNBVzAyTQ?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
+"k": "ma",
+"c": [
+"c-amd",
+"c-nvidia"
+]
+},
+{
 "t": "AMD follows in Nvidia’s footsteps with Robotec.ai acquisition",
 "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGFDOFZ4eVFnMElIcVFmWW9PamIzMnBTOHZ0VWRmQzV1clgxVTIyM2V0R3A1UkJLSWJwZzNPQzNwSDJoWE1XQnlTRnpFSzZrY3JfTTh2YUJIbl9uVGFIX1o0V1AzWTRjbkxkclRhZ29jN2FRLVVfa1JaNXV0OUNyTGdESGFTcnlMSk9fd2NWS3F4bkdqcWhMbXI1LW93dFV0dDhIR0xlelhyZmlFaVBF?oc=5",
 "s": "Google News",
@@ -22208,17 +22304,6 @@
 "c": [
 "c-nvidia"
 ]
-},
-{
-"t": "Robotics startup Genesis AI raises $500m backed by Nvidia",
-"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1c3VtQkRvTHBNQVRCX2k2WVdOWmJHUlJCNGhUdldPMnJTN3RhenFoMWV1Z3BESFhYaEhqaXN6NEtQN3lPZ0c5Y1JOelljbVR4ck9aYms3dFpjaFRXMGc?oc=5",
-"s": "Google News",
-"d": "2026-11-17",
-"k": "funding",
-"c": [
-"c-genesis-ai",
-"c-nvidia"
-]
 }
 ],
 "ticker": {
@@ -22229,10 +22314,10 @@
 "val_usd": null,
 "round_ym": "2025-08",
 "activity": {
-"n30": 10,
-"n90": 16,
-"deals90": 4,
-"score": 16.43
+"n30": 11,
+"n90": 17,
+"deals90": 5,
+"score": 19.43
 }
 },
 {
@@ -25255,6 +25340,16 @@
 ]
 },
 {
+"t": "FORT Robotics names post-merger board ahead of Nasdaq listing By Investing.com",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTHVRZU92SFpWQ1M4YnR2NDBsbXcwMHdYVzdpUG5ldExiNVBvcmhNNFJWOGdUWWhmcU1ZclE5OWlNRDFSam16aHhYRWtPZ2prU2stZnZFVmtIS1Z3M1ZyeVVva2pZcWVpYXFQOXZDWFdLXzdzZGh0SWFKRDZnc1ZXMXFHWWpiVTIzWVBJcjlGLUtYbV9EN3NXdnJjWVQxZzhtU0M2cDJKeXExRS1sV2E0cXZPaTJZS3JaYTRhbXdR?oc=5",
+"s": "Google News",
+"d": "2026-12-07",
+"k": "ma",
+"c": [
+"c-fort-robotics"
+]
+},
+{
 "t": "FORT Robotics names new board members ahead of Nasdaq listing",
 "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMjVOcjU2UlAzRjhhVWdsVnhHQThXaGFKWkZkaEtTNWZUQjR4LV9LN1h2TWtidTZQYnZsOHJKTWdNVmhkSG1wUHJUUXBpMUp3X1k0bTNjT1JzY1czZVhtVzBSckprRXUzLWZZSTNEdWg3ZG95TlRidW9vS2I4NUtQMXhTd3p5ZXh1YXZfV2dkUTdwWG1odG9uN21tR1gxT2FLc1UtZWd0a0dKdmVVR01yU2RFNmRiQ2dCaWJr?oc=5",
 "s": "Google News",
@@ -25278,10 +25373,10 @@
 "val_usd": 556600000.0,
 "round_ym": "2026-11",
 "activity": {
-"n30": 5,
-"n90": 5,
-"deals90": 5,
-"score": 14.73
+"n30": 6,
+"n90": 6,
+"deals90": 6,
+"score": 17.66
 },
 "key_people": [
 {
@@ -55583,6 +55678,37 @@
 "founded": 1969,
 "news": [
 {
+"t": "AMD Acquires Robotec.ai to Add Robotics and Autonomous Vehicle Simulation to Its Physical AI Portfolio",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ1NlOERXTHVxVnRsaGNZVzQyMUxOUHVmRW1LdklHYi1yLVlEZXhJTWFGcDNOYV83UWNwYkdDLV9pUjBrVUdSTUNnemtyS0kyYXJiU1doUjNqWXJySDN3YlFrQlBhLTZDQkExVTNyVHZxOGFmb1lTTERHa2ZUa2JXcGNYMXBnYzBJSFdwa2NCRkJUY2R20gGaAUFVX3lxTE9OLXpnMk1HU3BvZWQxSlpLcTNYRDg3d2dwaE91OFdHR0ROZk5FMGhtUlFqRnZoQ2VYZXZKNjhtTDRpUjZUT19iZzVlMERMU1ZZY3pXRW1tczNjbTd3RndQMGJZcUprVGU3RTZKanNvV2RISkJVWGs5RGR3TVBsN2VaYTZsLVd0VUZTZlp3R3NBbEtRbjFZbG5jRVE?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
+"k": "ma",
+"c": [
+"c-amd"
+]
+},
+{
+"t": "AMD Acquires Robotec.ai To Challenge NVIDIA In Physical AI",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYmRad0NjLVlRUlUwREprTFZMN2k5VVBhLUdRZWcxc2xUYkxxQ0RkTlNjV1RZZkU2YnVFdDZHQ1h1TWw5T2o2cUVvXzhmR25nTzRqa2dsNkhQMEI1Umx3U3cxOTAxQk1xMEoyOWxhZVdjQzFYQ0pDTDhWUm9YZ0REMS16cF9iR3FpSnNBVzAyTQ?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
+"k": "ma",
+"c": [
+"c-amd",
+"c-nvidia"
+]
+},
+{
+"t": "AMD Acquires Robotec.ai to Advance Physical AI and Robotics Simulation",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYk13aTU5cmxnTmxxU2c1RE92UkVxdlFYVnM4QWIyME9WdXFkR3lhZ2V6aXNJRjV2UjJlVVE3UTBmM2RJbGhxUmt0VjVUdHF2RTVNUXg2bFN3TzhLaEI0ckRYYjVFMm9nQk5kcW5NeHBtMkpJX05zSHVBRnZmektwWURNbmE2WFU?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
+"k": "ma",
+"c": [
+"c-amd"
+]
+},
+{
 "t": "AMD follows in Nvidia’s footsteps with Robotec.ai acquisition",
 "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGFDOFZ4eVFnMElIcVFmWW9PamIzMnBTOHZ0VWRmQzV1clgxVTIyM2V0R3A1UkJLSWJwZzNPQzNwSDJoWE1XQnlTRnpFSzZrY3JfTTh2YUJIbl9uVGFIX1o0V1AzWTRjbkxkclRhZ29jN2FRLVVfa1JaNXV0OUNyTGdESGFTcnlMSk9fd2NWS3F4bkdqcWhMbXI1LW93dFV0dDhIR0xlelhyZmlFaVBF?oc=5",
 "s": "Google News",
@@ -55627,40 +55753,10 @@
 ]
 },
 {
-"t": "AMD acquires robotics simulation developer Robotec.ai",
-"u": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
-"s": "The Robot Report",
-"d": "2026-12-07",
-"k": "ma",
-"c": [
-"c-amd"
-]
-},
-{
-"t": "AMD Acquires Robotec.AI to Expand Robotics Simulation Tools",
-"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUE43UFpIc1hqNmJobXBPazF1NC1qcXhYMzJZM2Fjc0NYMzVVQ0FrazZ6SkEzcnZSdkdkMVpPQTJ5ZU5WTDVrLTlORXgta1lnNlZfcDNEcHEtOE5hNlZpa1ZOaWdMcGMxRnVydDdwOHhZYzdnVG5nNDVjS184ZVJtdXBLUFI2NTNiX0k5end6czVuRkZJSWtTeVpacnRoejNWS0xOdmxNNkxOZjVpZVZhZjN2WkxMRXZ3WEZETWdydw?oc=5",
+"t": "Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
+"u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNRnFHajI2NlhhbTRfNHBIX3JkVEhLTkN2U1V5TlpwU2gyZW93WWtoU0dzT094cmlhVEZPcDhwZWxyWUIzY2pQLXBXbkJuV21McVoxRE1QS3hwWFRSNmthZGVkbUxGTFhianlXR1EzX3BTbWFwNzUwNWlzN0h0VVNuV1l3ZXlPVWtCd2s0aEFJZ1RtanIybHJ6YlNvN25qWE9KVHZVWTY1Q3h4WVBkWUFJZG9zbVRiSDZ1M2pnS0kxdHZETzhVSHlKY2dQa0MxMG5XMWh3MWxmajcySktrX3EybzlEdWtYWldHbERoZzlDRDZFbm93R2s2cmF5Zlh5dGZ4Z3YxeDc0MDVRcVRnYnc?oc=5",
 "s": "Google News",
-"d": "2026-12-07",
-"k": "ma",
-"c": [
-"c-amd"
-]
-},
-{
-"t": "AMD acquires Robotec.AI to expand robotic simulation tools",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RRDFYR1RtZTIyR25WMm5xMWRiRDRrZ1lWS2poXzBfTDlqUnpRVkNxVmlKdU1yT3Yxc1dtakpLS1NBaWtfZ2d0WEJCU1VOX0pFby03NDk3TThQQnc?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ma",
-"c": [
-"c-amd"
-]
-},
-{
-"t": "AMD says it has acquired robotics simulation specialist Robotec.ai",
-"u": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBjVFcyVThDRWJfOVQ2REotdWI1WFdycVl1MHRVZDZkYXhpbW04dUtBVUc1aGJZMWdHdXZPeUFkNmhMNFlE?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
+"d": "2026-12-08",
 "k": "ma",
 "c": [
 "c-amd"
@@ -55675,10 +55771,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 8,
-"n90": 9,
-"deals90": 8,
-"score": 24.07
+"n30": 12,
+"n90": 13,
+"deals90": 12,
+"score": 36.07
 }
 },
 {
@@ -67716,7 +67812,18 @@
 "pid": "p-angus-bean"
 }
 ],
-"news": [],
+"news": [
+{
+"t": "DroneShield Books ~190 FY26 Orders as RfRecon Sells 43% of Debut Run - ad-hoc-news.de",
+"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTWFqNXBWSGViTWRhdzJTd0VSMEY0RHlXbVB6cElyM1g3U3J0LVV3NE5mWW9ZTktXUmFiZjlaNWFvOEVaMF9XSW10RkhjNHM2QVdmcUxEUEdXS28yOTVxNWtBWHRGUDhmMVVYOVZOREdEdTdXUGVjVG0wb2xVcWVVWWEzMEJqVEY5VVBORWJ3bzlpWmxLVGFwaW0waHgtWEFNTHBCM0RJS2o3Y01mR3h6OVp0Ri1CbmRCbEVYMXhvOXlvQldkcmJVNDZZQnVTaHBwUGk3TVU3Y3BmX1hxU1Vz?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
+"k": "ipo",
+"c": [
+"c-droneshield"
+]
+}
+],
 "ticker": {
 "tv": "ASX:DRO",
 "parent": "",
@@ -67725,10 +67832,10 @@
 "val_usd": null,
 "round_ym": "2026-08",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 3.0
 }
 },
 {

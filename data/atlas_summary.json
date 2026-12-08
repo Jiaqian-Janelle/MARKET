@@ -145,20 +145,20 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "84",
+      "v": "87",
       "pct": 100,
       "hi": true
      },
      {
       "k": "Chips",
-      "v": "53",
-      "pct": 63,
+      "v": "68",
+      "pct": 78,
       "hi": false
      },
      {
       "k": "AI models",
-      "v": "33",
-      "pct": 39,
+      "v": "36",
+      "pct": 41,
       "hi": false
      },
      {
@@ -177,19 +177,19 @@
    },
    "foot": [
     {
+     "k": "DroneShield Books ~190 FY26 Orders as RfRecon Sells 43% of Debut Run…",
+     "v": "Listing · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTWFqNXBWSGViTWRhdzJTd0VSMEY0RHlXbVB6cElyM1g3U3J0LVV3NE5mWW9ZTktXUmFiZjlaNWFvOEVaMF9XSW10RkhjNHM2QVdmcUxEUEdXS28yOTVxNWtBWHRGUDhmMVVYOVZOREdEdTdXUGVjVG0wb2xVcWVVWWEzMEJqVEY5VVBORWJ3bzlpWmxLVGFwaW0waHgtWEFNTHBCM0RJS2o3Y01mR3h6OVp0Ri1CbmRCbEVYMXhvOXlvQldkcmJVNDZZQnVTaHBwUGk3TVU3Y3BmX1hxU1Vz?oc=5"
+    },
+    {
+     "k": "AMD Acquires Robotec.ai to Add Robotics and Autonomous Vehicle…",
+     "v": "M&A · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ1NlOERXTHVxVnRsaGNZVzQyMUxOUHVmRW1LdklHYi1yLVlEZXhJTWFGcDNOYV83UWNwYkdDLV9pUjBrVUdSTUNnemtyS0kyYXJiU1doUjNqWXJySDN3YlFrQlBhLTZDQkExVTNyVHZxOGFmb1lTTERHa2ZUa2JXcGNYMXBnYzBJSFdwa2NCRkJUY2R20gGaAUFVX3lxTE9OLXpnMk1HU3BvZWQxSlpLcTNYRDg3d2dwaE91OFdHR0ROZk5FMGhtUlFqRnZoQ2VYZXZKNjhtTDRpUjZUT19iZzVlMERMU1ZZY3pXRW1tczNjbTd3RndQMGJZcUprVGU3RTZKanNvV2RISkJVWGs5RGR3TVBsN2VaYTZsLVd0VUZTZlp3R3NBbEtRbjFZbG5jRVE?oc=5"
+    },
+    {
      "k": "NTWO: Newbury Street II amends merger deal with Fort Robotics",
      "v": "M&A · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX2tOUHdBUmhLTTk3alVVS0RUZjdjT2VzUXhTb3BsNFJ2aGk5ck1JemxPM2RKeENrbVp6Nkp0RlJ5N21fVExUSk80cXRwaUM3VkEyaW5tam5za3R5Y1IzUVh0a1NPWEZnVzl5YlJxTzZzS1hiN08weXpXYVE0alZiUXNRRVU5RFZZX0tjT1h2NXdjQ1p1cG40blBCVm5HY3lL?oc=5"
-    },
-    {
-     "k": "AMD follows in Nvidia’s footsteps with Robotec.ai acquisition",
-     "v": "M&A · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGFDOFZ4eVFnMElIcVFmWW9PamIzMnBTOHZ0VWRmQzV1clgxVTIyM2V0R3A1UkJLSWJwZzNPQzNwSDJoWE1XQnlTRnpFSzZrY3JfTTh2YUJIbl9uVGFIX1o0V1AzWTRjbkxkclRhZ29jN2FRLVVfa1JaNXV0OUNyTGdESGFTcnlMSk9fd2NWS3F4bkdqcWhMbXI1LW93dFV0dDhIR0xlelhyZmlFaVBF?oc=5"
-    },
-    {
-     "k": "Cognex completes RealSense acquisition to expand 3D robotic vision",
-     "v": "M&A · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM0luczQ0VWtoY0pZcS1wNFV6Q3lKNDhBamIxQ0Q3cmhrS0xYV3VrZUxTNmhsQ1RCOVM1WjU5d19PajV4OWRyYm1OMzlBb0VSeFAxZGJKLXlMaWVVN21DTDdRRmdqeHA2QkJHS3d0V1BwcFEtYnZnMUwtb2ZCTUdFTE1KeHRheGFVZUs2dnp4djZneF9ZNzE5bUsyR1k1QQ?oc=5"
     }
    ]
   }
