@@ -203,17 +203,26 @@ def run_gnews(comps, batch=10):
     for g, suffix in zip(groups, (ctx, '')):
         for i in range(0, len(g), batch):
             queries.append('(' + ' OR '.join(f'"{c["base"]}"' for c in g[i:i + batch]) + ')' + suffix)
+    deals, per_key = ('funding', 'ma', 'ipo', 'shutdown'), {}
+    ctx_words = CONF['context_words']
     for q in queries + GNEWS_TOPICS:
         for it in _gnews(q):
             title = re.sub(r'\s+-\s+[^-]+$', '', it['title'])  # Google appends " - Publisher"
+            n += 1
+            # Google News is general news, so keep only deal headlines that are clearly in scope
+            # (a bare name match pulled in e.g. "RJ Harvey" for Harvey and "Blue Origin" for Origin)
+            if not (looks_relevant(title) or any(w in title.lower() for w in ctx_words)):
+                continue
             hits = match_companies(title, comps)
             r = record(url=it['url'], title=title, source='Google News', collector=NAME_GNEWS,
                        published=to_iso(it['date']), companies=hits)
-            n += 1
-            if hits:
-                ev.append(r)
-            elif r['kind'] in ('funding', 'ma', 'ipo', 'shutdown') and looks_relevant(title):
-                cand.append(r)
+            if r['kind'] not in deals:
+                continue
+            key = (tuple(hits), r['kind'])
+            per_key[key] = per_key.get(key, 0) + 1
+            if per_key[key] > 3:  # one deal is syndicated by dozens of outlets: keep three reports
+                continue
+            (ev if hits else cand).append(r)
     print(f'gnews: {len(queries) + len(GNEWS_TOPICS)} queries, {n} items, {len(ev)} matched, {len(cand)} candidates')
     return ev, cand
 

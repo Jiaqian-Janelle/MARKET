@@ -135,7 +135,7 @@
    "tag": "Last 90 days",
    "color": "teal",
    "main": {
-    "value": "Semiconductors",
+    "value": "Autonomous machines",
     "label": "Most active segment by news, filings and deals, recent items weighted more",
     "source": "Physical AI Atlas · terminal",
     "url": "https://jiaqian-janelle.github.io/MARKET/#terminal"
@@ -144,52 +144,52 @@
     "type": "bars",
     "rows": [
      {
-      "k": "Chips",
-      "v": "940",
+      "k": "Machines",
+      "v": "84",
       "pct": 100,
       "hi": true
      },
      {
-      "k": "Machines",
-      "v": "796",
-      "pct": 85,
+      "k": "Chips",
+      "v": "53",
+      "pct": 63,
       "hi": false
      },
      {
       "k": "AI models",
-      "v": "449",
-      "pct": 48,
+      "v": "33",
+      "pct": 39,
       "hi": false
      },
      {
-      "k": "Compute",
-      "v": "264",
-      "pct": 28,
+      "k": "Ecosystem",
+      "v": "4",
+      "pct": 5,
       "hi": false
      },
      {
-      "k": "Energy",
-      "v": "259",
-      "pct": 28,
+      "k": "Materials",
+      "v": "1",
+      "pct": 2,
       "hi": false
      }
     ]
    },
    "foot": [
     {
-     "k": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI)…",
-     "v": "Listing · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT1ZqR2tCOFNsRzNLbUlyakw0aE5SYlhhaDNQOHRhN3gyM1pzckt2VV9tblZ1TmlucmxIaGVOYXBtSmk0T05YSFZGZE9PZVM3TFFKcC1kN1VRY2hWMHdkeUgzN21SOHRhaVdKcHoxaUpGS1BGaDREMDk3NjNWNmhmcFJYb3UwSTNIZ1ZJQmVhazZHWWs2SUVWVEdsV3dfMDUxbFdtbXFKb1ZkOGdmZGlSSmFIektvUmZJbFk3MzdKUzNNekVIQ1hqaWRDcWpSaHdYZ1ExVkVtbw?oc=5"
+     "k": "NTWO: Newbury Street II amends merger deal with Fort Robotics",
+     "v": "M&A · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX2tOUHdBUmhLTTk3alVVS0RUZjdjT2VzUXhTb3BsNFJ2aGk5ck1JemxPM2RKeENrbVp6Nkp0RlJ5N21fVExUSk80cXRwaUM3VkEyaW5tam5za3R5Y1IzUVh0a1NPWEZnVzl5YlJxTzZzS1hiN08weXpXYVE0alZiUXNRRVU5RFZZX0tjT1h2NXdjQ1p1cG40blBCVm5HY3lL?oc=5"
     },
     {
-     "k": "Blue Origin raises more than $10 billion in first outside funding…",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zQ0cyWTFrR0g2THIxcnZVczl2VzNtdXdzRmhyWFZqSUVTR3BnVHVBdDFEeUJXUy13LWZmM2R5WDF0VWUyeTBMcVdxOVc4R0dyVGhabXBKQzJBUG4yOFE?oc=5"
+     "k": "AMD follows in Nvidia’s footsteps with Robotec.ai acquisition",
+     "v": "M&A · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGFDOFZ4eVFnMElIcVFmWW9PamIzMnBTOHZ0VWRmQzV1clgxVTIyM2V0R3A1UkJLSWJwZzNPQzNwSDJoWE1XQnlTRnpFSzZrY3JfTTh2YUJIbl9uVGFIX1o0V1AzWTRjbkxkclRhZ29jN2FRLVVfa1JaNXV0OUNyTGdESGFTcnlMSk9fd2NWS3F4bkdqcWhMbXI1LW93dFV0dDhIR0xlelhyZmlFaVBF?oc=5"
     },
     {
-     "k": "Blue Origin raises over $10B in first external funding round",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNVA4bjJXUzhwSmU4Mm9rUXhCdVhhUnFiVTRMelNrT1Rya0FyYXY1Y1hrUnBKdERfNDNRVWVIeGFVNGp0cDIzYlhFRG9NbXEtdWxYMjJsdzByZWE5cXl1cW9vWHZXLWVKRVo3Z21wcUZPQVRtX3k5eXlhaVlyNXRMMkJpYTdMeVktLW8zUk96Mk1vdw?oc=5"
+     "k": "Cognex completes RealSense acquisition to expand 3D robotic vision",
+     "v": "M&A · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM0luczQ0VWtoY0pZcS1wNFV6Q3lKNDhBamIxQ0Q3cmhrS0xYV3VrZUxTNmhsQ1RCOVM1WjU5d19PajV4OWRyYm1OMzlBb0VSeFAxZGJKLXlMaWVVN21DTDdRRmdqeHA2QkJHS3d0V1BwcFEtYnZnMUwtb2ZCTUdFTE1KeHRheGFVZUs2dnp4djZneF9ZNzE5bUsyR1k1QQ?oc=5"
     }
    ]
   }
