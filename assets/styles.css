@@ -351,3 +351,22 @@ a.pname:hover{color:var(--accent)}
 .plinks a{font-size:12px;color:var(--accent);text-decoration:none;border:1px solid var(--line2);border-radius:999px;padding:2px 9px}
 #tl-rows .prow{align-items:center}
 .netlink{display:inline-block}
+/* learn: calm version, one accent only */
+.gsec,.gsec.c-blue,.gsec.c-amber,.gsec.c-green,.gsec.c-violet,.gsec.c-red{--sc:var(--accent)}
+.guide section.gsec{border:1px solid var(--line);border-left:1px solid var(--line);background:var(--surface)}
+.gnum{background:var(--sunk);color:var(--soft);border:1px solid var(--line2)}
+.callout.key{background:var(--sunk);border:0;border-left:2px solid var(--accent);border-radius:6px}
+.callout.key .cl{color:var(--accent)}
+.callout.warn,.callout.tip{background:transparent;border:1px solid var(--line2);border-left:1px solid var(--line2);border-radius:8px}
+.callout.warn .cl,.callout.tip .cl{color:var(--muted)}
+.steps.cards li{background:var(--sunk)}
+.steps.cards li::before{background:var(--surface);color:var(--soft);border:1px solid var(--line2)}
+.phases>div,.phases>div:nth-child(n){border-top:1px solid var(--line);background:var(--sunk)}
+.asserts>div{background:var(--sunk);border:1px solid var(--line)}
+.asserts b{color:var(--fg)}
+.flags.red>div{border-left:1px solid var(--line);background:var(--sunk)}
+.flags.red b{color:var(--fg)}
+.scores>div{border-top:1px solid var(--line2);background:var(--sunk)}
+.scores b{color:var(--fg)}
+.guide table.dense thead th{background:var(--sunk);color:var(--muted)}
+.zs{color:var(--fg)}
