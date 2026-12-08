@@ -1,0 +1,1618 @@
+{
+ "p-aj-meyer": {
+  "bio": "https://picklerobot.com/company",
+  "photo": "https://cdn.prod.website-files.com/68ea98941aadb827f71f9316/68ea996ff37b93870d710c0c_aj_meyer.webp",
+  "photo_source": "https://picklerobot.com/company"
+ },
+ "p-ariana-eisenstein": {
+  "bio": "https://picklerobot.com/company",
+  "photo": "https://cdn.prod.website-files.com/68ea98941aadb827f71f9316/68ea9b48ba52da1cc0b7469c_ari_Eisenstein.webp",
+  "photo_source": "https://picklerobot.com/company",
+  "linkedin": "https://www.linkedin.com/in/ariana-eisenstein-90a38898/"
+ },
+ "p-boris-sofman": {
+  "bio": "https://bedrockrobotics.com/about/team/boris-sofman",
+  "photo": "https://cdn.sanity.io/images/llk6fg5i/production/4894a33d55a0f09fab92c777f3bdb73d4c5b78f0-658x872.webp",
+  "photo_source": "https://bedrockrobotics.com/about/team/boris-sofman"
+ },
+ "p-ajay-gummalla": {
+  "bio": "https://bedrockrobotics.com/about/team/ajay-gummalla",
+  "photo": "https://cdn.sanity.io/images/llk6fg5i/production/88cef91bb79701eea5e011de77ed367e20b7a892-656x872.webp",
+  "photo_source": "https://bedrockrobotics.com/about/team/ajay-gummalla"
+ },
+ "p-andrew-reiter": {
+  "bio": "https://shield.ai/company-leadership/",
+  "photo": "https://shield.ai/wp-content/uploads/2026/07/andrew-reiter.webp",
+  "photo_source": "https://shield.ai/company-leadership/"
+ },
+ "p-brandon-tseng": {
+  "bio": "https://shield.ai/company-leadership/",
+  "photo": "https://shield.ai/wp-content/uploads/2026/01/BRANDON-DSC00149-BW-2-scaled-e1771516697226.jpg",
+  "photo_source": "https://shield.ai/company-leadership/"
+ },
+ "p-armor-harris": {
+  "bio": "https://shield.ai/company-leadership/",
+  "photo": "https://shield.ai/wp-content/uploads/2026/01/DSC00170_2BW-scaled.jpg",
+  "photo_source": "https://shield.ai/company-leadership/"
+ },
+ "p-christian-gutierrez": {
+  "bio": "https://shield.ai/company-leadership/",
+  "photo": "https://shield.ai/wp-content/uploads/2026/02/CHRISTIAN-DSC00579_2-scaled.png",
+  "photo_source": "https://shield.ai/company-leadership/"
+ },
+ "p-adam-bry": {
+  "bio": "https://www.skydio.com/about",
+  "photo": "https://cdn.sanity.io/images/mgxz50fq/production-v3-red/fb3aa8f779f1160f96bdae69c5d899c092bdfaa6-512x512.png",
+  "photo_source": "https://www.skydio.com/about"
+ },
+ "p-ben-thompson": {
+  "bio": "https://www.skydio.com/about",
+  "photo": "https://cdn.sanity.io/images/mgxz50fq/production-v3-red/431966835f30cae83f189591fbd7b41796f3d768-512x512.webp",
+  "photo_source": "https://www.skydio.com/about"
+ },
+ "p-cj-johnston": {
+  "bio": "https://www.skydio.com/about",
+  "photo": "https://cdn.sanity.io/images/mgxz50fq/production-v3-red/5396825b6a7bf17a760464b71730e7a77f4d99f3-512x512.jpg",
+  "photo_source": "https://www.skydio.com/about"
+ },
+ "p-aadeel-akhtar": {
+  "bio": "https://www.psyonic.io/who-we-are",
+  "photo": "https://images.squarespace-cdn.com/content/v1/61229f1b98e6c829c570bace/1630533975628-AP5TWB7BZK57K7XO14MW/AA-heroshot.png",
+  "photo_source": "https://www.psyonic.io/who-we-are"
+ },
+ "p-ajat-hukkoo": {
+  "bio": "https://www.etched.com/",
+  "photo": "https://cdn.sanity.io/images/rwbees58/production/7f30d709addc0ee14fc51bcb7557bfcd6c3fc190-1600x1303.png",
+  "photo_source": "https://www.etched.com/"
+ },
+ "p-chris-zhu": {
+  "bio": "https://www.etched.com/",
+  "photo": "https://cdn.sanity.io/images/rwbees58/production/fa430b72e285007cf681f1f02480a8a2b711021a-1600x1298.png",
+  "photo_source": "https://www.etched.com/"
+ },
+ "p-andrew-lien": {
+  "bio": "https://www.path-robotics.com/about",
+  "photo": "https://www.path-robotics.com/images/headshots/leadership/Andrew_Lien.jpg",
+  "photo_source": "https://www.path-robotics.com/about"
+ },
+ "p-andy-lonsberry": {
+  "bio": "https://www.path-robotics.com/about",
+  "photo": "https://www.path-robotics.com/images/headshots/leadership/Andy-2.jpg",
+  "photo_source": "https://www.path-robotics.com/about",
+  "linkedin": "https://www.linkedin.com/in/andrew-lonsberry-32154448/"
+ },
+ "p-andrew-schaap": {
+  "bio": "https://aligneddc.com/team/andrew-schaap/",
+  "photo": "https://aligneddc.com/wp-content/uploads/2025/08/02.02-Aligned-DC6072.jpg",
+  "photo_source": "https://aligneddc.com/team/andrew-schaap/",
+  "linkedin": "https://www.linkedin.com/in/andrewschaap1/"
+ },
+ "p-andrea-thomaz": {
+  "bio": "https://www.diligentrobots.com/about",
+  "photo": "https://images.squarespace-cdn.com/content/v1/606f1bb0f7e05e3329035ff8/1618238303532-5UCYADO1B35PLTEXPGHO/Andrea-Thomaz.png",
+  "photo_source": "https://www.diligentrobots.com/about",
+  "homepage": "https://sim.ece.utexas.edu/people.html"
+ },
+ "p-adrian-macneil": {
+  "bio": "https://foxglove.dev/about",
+  "photo": "https://foxglove.dev/images/about/adrian.png",
+  "photo_source": "https://foxglove.dev/about"
+ },
+ "p-ce-zhang": {
+  "bio": "https://www.together.ai/about",
+  "photo": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a83447fa7141b2ef14f2686_6a83440aa4dfb784793ccd9a_ce-zhang-color-nobg.webp",
+  "photo_source": "https://www.together.ai/about",
+  "linkedin": "https://www.linkedin.com/in/ce-zhang-6aa37419/"
+ },
+ "p-chris-olah": {
+  "bio": "https://www.anthropic.com/company/leadership",
+  "homepage": "https://colah.github.io/",
+  "photo": "https://assets.claude.com/fcc30d635acba82820bde8e6c8153c360a99bc26.jpg",
+  "photo_source": "https://www.anthropic.com/company/leadership",
+  "x": "https://x.com/ch402",
+  "scholar": "https://scholar.google.com/citations?user=6dskOSUAAAAJ"
+ },
+ "p-chris-levesque": {
+  "bio": "https://www.terrapower.com/about",
+  "photo": "https://www.terrapower.com/sub-images/headshots/Chris-Levesque-headshot.webp",
+  "photo_source": "https://www.terrapower.com/about"
+ },
+ "p-bill-brennan": {
+  "bio": "https://credosemi.com/about-credo/leadership/",
+  "photo": "https://credosemi.com/wp-content/uploads/Bill-Brennan.png",
+  "photo_source": "https://credosemi.com/about-credo/leadership/"
+ },
+ "p-axel-meier": {
+  "bio": "https://fluenceenergy.com/about/leadership/",
+  "photo": "https://fluenceenergy.com/wp-content/uploads/2026/09/Axel-Meier_color_tex-300x300-1.png",
+  "photo_source": "https://fluenceenergy.com/about/leadership/"
+ },
+ "p-chase-lochmiller": {
+  "bio": "https://www.crusoe.ai/about/leadership",
+  "photo": "https://cdn.prod.website-files.com/6863cc86499b79ce3ab28f8b/6a903a316ddbfcb3d28c0de3_Chase%20Lochmiller.png",
+  "photo_source": "https://www.crusoe.ai/about/leadership"
+ },
+ "p-chris-dolan": {
+  "bio": "https://www.crusoe.ai/about/leadership",
+  "photo": "https://cdn.prod.website-files.com/6863cc86499b79ce3ab28f8b/6a906713ea1b20d096f7e010_Chris%20Dolan.png",
+  "photo_source": "https://www.crusoe.ai/about/leadership"
+ },
+ "p-arvind-jain": {
+  "bio": "https://www.glean.com/about",
+  "photo": "https://cdn.prod.website-files.com/613513981b0efaf850830620/6aa1c27315c19c62e6654d97_Arvind%20Jain.webp",
+  "photo_source": "https://www.glean.com/about",
+  "linkedin": "https://www.linkedin.com/in/arvind-jain-5935161/"
+ },
+ "p-andy-lowery": {
+  "bio": "https://www.epirusinc.com/team/andy-lowery",
+  "photo": "https://www.epirusinc.com/cms/66114962f840660db905e78a_AndyLowery_Jan_2024.avif",
+  "photo_source": "https://www.epirusinc.com/leadership"
+ },
+ "p-ali-agha": {
+  "bio": "https://www.fieldai.com/leadership",
+  "photo": "https://cdn.prod.website-files.com/66f60ba1b55a2bf61129d1fa/695c3d490391e1c82ad59804_67120b646dd97695b9d94e87_ali-image.webp",
+  "photo_source": "https://www.fieldai.com/leadership",
+  "scholar": "https://scholar.google.com/citations?hl=en&user=36qnUD4AAAAJ",
+  "linkedin": "https://www.linkedin.com/in/ali-agha-7aa5212a/"
+ },
+ "p-ali-kashani": {
+  "bio": "https://www.serverobotics.com/company",
+  "photo": "https://cdn.sanity.io/images/dh33lj7y/production/77e3758dab0869e00610a63010fbbe3e7f1e0a44-1110x1275.jpg",
+  "photo_source": "https://www.serverobotics.com/company"
+ },
+ "p-brad-squicciarini": {
+  "bio": "https://www.cocodelivery.com/about",
+  "photo": "https://framerusercontent.com/images/B18V9RG5VMC2WPc1RzkC7qzmAo0.jpg",
+  "photo_source": "https://www.cocodelivery.com/about"
+ },
+ "p-cheng-chi": {
+  "bio": "https://www.sunday.ai/company",
+  "x": "https://x.com/chichengcc",
+  "homepage": "https://cheng-chi.github.io/",
+  "github": "https://github.com/cheng-chi",
+  "scholar": "https://scholar.google.com/citations?user=Kbi2t9sAAAAJ",
+  "photo": "https://cheng-chi.github.io/assets/images/profile.jpg",
+  "photo_source": "https://cheng-chi.github.io/"
+ },
+ "p-amit-jain": {
+  "bio": "https://lumalabs.ai/about"
+ },
+ "p-brad-dwyer": {
+  "bio": "https://roboflow.com/about"
+ },
+ "p-chris-urmson": {
+  "bio": "https://aurora.tech/company",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Chris_Urmson_%282019%29.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Chris_Urmson_(2019).jpg"
+ },
+ "p-cheng-hao": {
+  "bio": "https://www.booster.tech/about-us"
+ },
+ "p-brad-porter": {
+  "bio": "https://www.co.bot/team"
+ },
+ "p-apeksha-kumavat": {
+  "bio": "https://archive.gatik.ai/about/"
+ },
+ "p-arjun-narang": {
+  "bio": "https://archive.gatik.ai/about/"
+ },
+ "p-anthony-hu": {
+  "homepage": "https://anthonyhu.github.io/",
+  "linkedin": "https://www.linkedin.com/in/anthhu/",
+  "x": "https://x.com/hu_anth",
+  "github": "https://github.com/anthonyhu",
+  "photo": "https://anthonyhu.github.io/img/me.jpg",
+  "photo_source": "https://anthonyhu.github.io/"
+ },
+ "p-andy-zeng": {
+  "homepage": "https://andyzeng.github.io/",
+  "x": "https://x.com/andyzengineer",
+  "scholar": "https://scholar.google.com/citations?user=q7nFtUcAAAAJ",
+  "github": "https://github.com/andyzeng",
+  "photo": "https://andyzeng.github.io/images/profile.jpg",
+  "photo_source": "https://andyzeng.github.io/"
+ },
+ "p-chelsea-finn": {
+  "homepage": "https://ai.stanford.edu/~cbfinn/",
+  "scholar": "https://scholar.google.com/citations?user=vfPE6hgAAAAJ",
+  "github": "https://github.com/cbfinn",
+  "x": "https://x.com/chelseabfinn",
+  "photo": "https://ai.stanford.edu/~cbfinn/_files/sail_headshot_left_facing_crop.jpg",
+  "photo_source": "https://ai.stanford.edu/~cbfinn/"
+ },
+ "p-abhinav-gupta": {
+  "homepage": "https://www.cs.cmu.edu/~abhinavg/",
+  "scholar": "https://scholar.google.com/citations?user=tLrLu1cAAAAJ",
+  "photo": "https://www.cs.cmu.edu/~abhinavg/projects/me.jpg",
+  "photo_source": "https://www.cs.cmu.edu/~abhinavg/"
+ },
+ "p-charles-liang": {
+  "bio": "https://www.supermicro.com/en/about/leadership/charles-liang",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/4/40/Charles_Liang_2025.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Charles_Liang_2025.jpg"
+ },
+ "p-barbara-humpton": {
+  "bio": "https://usare.gcs-web.com/management/barbara-humpton"
+ },
+ "p-colin-campbell": {
+  "bio": "https://www.redwoodmaterials.com/about",
+  "photo": "https://a.storyblok.com/f/170040/413x496/f16a91331b/about_exec_headshots_colin_campbell.png",
+  "photo_source": "https://www.redwoodmaterials.com/about"
+ },
+ "p-anirudh-devgan": {
+  "bio": "https://www.cadence.com/en_US/home/company/leadership-team.html",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/8/87/Anirudh_Devgan_%28cropped%29.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Anirudh_Devgan_(cropped).jpg"
+ },
+ "p-christopher-reynolds": {
+  "bio": "https://formenergy.com/team/christopher-reynolds/",
+  "photo": "https://formenergy.com/wp-content/uploads/2021/07/image1-1-862x1024.jpg",
+  "photo_source": "https://formenergy.com/team/christopher-reynolds/"
+ },
+ "p-bijan-nowroozi": {
+  "bio": "https://lightmatter.co/person/bijan-nowroozi/"
+ },
+ "p-andrew-feldman": {
+  "bio": "https://cerebras.gcs-web.com/board-member/andrew-feldman"
+ },
+ "p-chen-tianshi": {
+  "homepage": "https://novel.ict.ac.cn/tchen/"
+ },
+ "p-cl-ment-delangue": {
+  "bio": "https://huggingface.co/clem",
+  "x": "https://x.com/ClementDelangue",
+  "github": "https://github.com/clmnt",
+  "photo": "https://cdn-avatars.huggingface.co/v1/production/uploads/1583857146757-5e67bdd61009063689407479.jpeg",
+  "photo_source": "https://huggingface.co/clem"
+ },
+ "p-crist-bal-valenzuela": {
+  "homepage": "https://cvalenzuelab.com/",
+  "github": "https://github.com/cvalenzuela",
+  "x": "https://x.com/c_valenzuelab"
+ },
+ "p-anastasis-germanidis": {
+  "homepage": "https://agermanidis.com/",
+  "github": "https://github.com/agermanidis",
+  "x": "https://x.com/agermanidis"
+ },
+ "p-chen-jianyu": {
+  "homepage": "https://people.iiis.tsinghua.edu.cn/~jychen/",
+  "scholar": "https://scholar.google.com/citations?user=wncjwW8AAAAJ",
+  "github": "https://github.com/cjy1992",
+  "linkedin": "https://www.linkedin.com/in/jianyu-chen-b91756132/",
+  "photo": "https://people.iiis.tsinghua.edu.cn/~jychen/authors/admin/avatar_huc0cb0d5b6e43c7b7224c0538e2aff171_416877_270x270_fill_q75_lanczos_center.jpg",
+  "photo_source": "https://people.iiis.tsinghua.edu.cn/~jychen/"
+ },
+ "p-brett-adcock": {
+  "homepage": "https://www.brettadcock.com/",
+  "x": "https://x.com/adcock_brett",
+  "linkedin": "https://www.linkedin.com/in/brettadcock",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/98/Brett_Adcock_01.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Brett_Adcock_01.jpg"
+ },
+ "p-arjun-sethi": {
+  "bio": "https://tribecap.co/team"
+ },
+ "p-chen-weiliang": {
+  "bio": "https://www.metax-tech.com/about.html"
+ },
+ "p-bret-taylor": {
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4f/TechCrunch_Disrupt_2024_D2_Bret_Taylor-3_%28cropped%29.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_2024_D2_Bret_Taylor-3_(cropped).jpg"
+ },
+ "p-aicha-evans": {
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Aicha_Evans_at_TechCrunch_Disrupt%2C_SF_2019.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Aicha_Evans_at_TechCrunch_Disrupt,_SF_2019.jpg"
+ },
+ "p-alexandr-wang": {
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Alexandr_Wang%2C_Chief_A.I._Officer%2C_Meta.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Alexandr_Wang,_Chief_A.I._Officer,_Meta.jpg"
+ },
+ "p-aman-sanger": {
+  "homepage": "https://www.amansanger.com/",
+  "x": "https://x.com/amanrsanger",
+  "github": "https://github.com/Sanger2000"
+ },
+ "p-andrew-liang": {
+  "bio": "https://builtrobotics.com/quote/andrew-liang"
+ },
+ "p-dan-fu": {
+  "bio": "https://www.together.ai/about-us",
+  "photo": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a874129af51c8b2fead0f88_6a8741169949afbfe9372a2f_dan-fu-color-nobg.webp",
+  "photo_source": "https://www.together.ai/about-us",
+  "linkedin": "https://www.linkedin.com/in/danfu09/",
+  "homepage": "https://danfu.org",
+  "github": "https://github.com/DanFu09",
+  "x": "https://twitter.com/realDanFu"
+ },
+ "p-dan-paluska": {
+  "bio": "https://www.picklerobot.com/company",
+  "photo": "https://cdn.prod.website-files.com/68ea98941aadb827f71f9316/68ea9c24dab278a394957336_people_dan%201.webp",
+  "photo_source": "https://www.picklerobot.com/company",
+  "linkedin": "https://www.linkedin.com/in/dan-paluska-58b6321a1/"
+ },
+ "p-dario-amodei": {
+  "bio": "https://www.anthropic.com/company/leadership",
+  "homepage": "https://darioamodei.com/",
+  "photo": "https://assets.claude.com/755f591386038c5c00102aee16ac2f9245ba5d1e.jpg",
+  "photo_source": "https://www.anthropic.com/company/leadership"
+ },
+ "p-dave-ferguson": {
+  "bio": "https://www.nuro.ai/company",
+  "linkedin": "https://www.linkedin.com/in/dave-ferguson-565b974/"
+ },
+ "p-jack-guo": {
+  "bio": "https://www.nuro.ai/company"
+ },
+ "p-dave-johnson": {
+  "bio": "https://www.waldenrobotics.com/company",
+  "photo": "https://images.prismic.io/walden-robotics/xie8TeGahVrWtTfp_walden_team_dave.png?auto=format,compress",
+  "photo_source": "https://www.waldenrobotics.com/company"
+ },
+ "p-dave-ward": {
+  "bio": "https://lambda.com/leadership",
+  "photo": "https://lambda.com/hubfs/Dave%20Ward.jpg",
+  "photo_source": "https://lambda.com/leadership",
+  "linkedin": "https://www.linkedin.com/in/davidwardjr"
+ },
+ "p-david-fan": {
+  "bio": "https://www.fieldai.com/team",
+  "photo": "https://cdn.prod.website-files.com/66f60ba1b55a2bf61129d1fa/692b5a170fc65f366000b5c8_David%20Web%20copy.webp",
+  "photo_source": "https://www.fieldai.com/team",
+  "linkedin": "https://www.linkedin.com/in/david-d-fan-8157a797/"
+ },
+ "p-eric-krotkov": {
+  "bio": "https://www.fieldai.com/team",
+  "photo": "https://cdn.prod.website-files.com/66f60ba1b55a2bf61129d1fa/6785e575c7df4073230b077a_6712fabc6e212bd89c3a95c0_Eric-image.webp",
+  "photo_source": "https://www.fieldai.com/team",
+  "linkedin": "https://www.linkedin.com/in/eric-krotkov/"
+ },
+ "p-david-kirtley": {
+  "bio": "https://www.helionenergy.com/about",
+  "linkedin": "https://www.linkedin.com/in/david-kirtley-490b8230/"
+ },
+ "p-george-votroubek": {
+  "bio": "https://www.helionenergy.com/about",
+  "linkedin": "https://www.linkedin.com/in/george-votroubek-709740/"
+ },
+ "p-david-liu": {
+  "bio": "https://www.plus.ai/company",
+  "photo": "https://www.plus.ai/images/about-2026/team/david-liu.jpg",
+  "photo_source": "https://www.plus.ai/company"
+ },
+ "p-hao-zheng": {
+  "bio": "https://www.plus.ai/company",
+  "photo": "https://www.plus.ai/images/about-2026/team/hao-zheng.jpg",
+  "photo_source": "https://www.plus.ai/company"
+ },
+ "p-dino-mavrookas": {
+  "bio": "https://www.saronic.com/team",
+  "photo": "https://www.saronic.com/_next/static/media/bio-dino.1f390f36.jpg",
+  "photo_source": "https://www.saronic.com/team",
+  "linkedin": "https://www.linkedin.com/in/dino-mavrookas-190244127/"
+ },
+ "p-doug-lambert": {
+  "bio": "https://www.saronic.com/team",
+  "photo": "https://www.saronic.com/_next/static/media/bio-doug.d71fe2b7.jpg",
+  "photo_source": "https://www.saronic.com/team",
+  "linkedin": "https://www.linkedin.com/in/doug-lambert-00463a1b"
+ },
+ "p-goutham-subramanian": {
+  "bio": "https://www.saronic.com/team",
+  "photo": "https://www.saronic.com/_next/static/media/bio-goutham.d9a40baf.jpg",
+  "photo_source": "https://www.saronic.com/team",
+  "linkedin": "https://www.linkedin.com/in/goutham-subramanian/"
+ },
+ "p-ding-zhao": {
+  "linkedin": "https://www.linkedin.com/in/ding-zhao-01130730/",
+  "homepage": "https://safeai-lab.github.io"
+ },
+ "p-eric-demarco": {
+  "bio": "https://www.kratosdefense.com/about/leadership/eric-demarco"
+ },
+ "p-erwan-menard": {
+  "bio": "https://www.crusoe.ai/about/leadership",
+  "photo": "https://cdn.prod.website-files.com/6863cc86499b79ce3ab28f8b/6a9069b7e49385e9f88fee34_Erwan%20Menard%E2%80%A8.png",
+  "photo_source": "https://www.crusoe.ai/about/leadership"
+ },
+ "p-etienne-lacroix": {
+  "bio": "https://vention.com/about",
+  "photo": "https://assets.vention.com/web-content/media/etienneheadshot.png",
+  "photo_source": "https://vention.com/about"
+ },
+ "p-fran-ois-gigu-re": {
+  "bio": "https://vention.com/about",
+  "photo": "https://assets.vention.com/web-content/media/francoisheadshot.png",
+  "photo_source": "https://vention.com/about"
+ },
+ "p-evan-beard": {
+  "bio": "https://standardbots.com/about",
+  "photo": "https://cdn.prod.website-files.com/6a79f27a2db19b673bdd1000/6ac53636ded575c4d944a9dd_standard-bots_team_evan-beard.webp",
+  "photo_source": "https://standardbots.com/about"
+ },
+ "p-fabian-g-ra": {
+  "bio": "https://odyssey.systems/about",
+  "photo": "https://framerusercontent.com/images/Oxz2bXgbRNDxFiing3cgPloX1UU.jpg",
+  "photo_source": "https://odyssey.systems/about",
+  "linkedin": "https://www.linkedin.com/in/guera/"
+ },
+ "p-gavin-uberti": {
+  "bio": "https://www.etched.com/",
+  "photo": "https://cdn.sanity.io/images/rwbees58/production/287a5976589953f4f8bdb80c260fb5b41663580d-800x800.png",
+  "photo_source": "https://www.etched.com/"
+ },
+ "p-gil-amid": {
+  "bio": "https://www.foretellix.com/about/",
+  "photo": "https://www.foretellix.com/wp-content/uploads/2026/03/gil-amid.png",
+  "photo_source": "https://www.foretellix.com/about/"
+ },
+ "p-gopal-hegde": {
+  "bio": "https://www.d-matrix.ai/about/",
+  "photo": "https://www.d-matrix.ai/wp-content/uploads/2026/12/Gopal_Hedge_1.jpg",
+  "photo_source": "https://www.d-matrix.ai/about/",
+  "linkedin": "https://www.linkedin.com/in/gohegde/"
+ },
+ "p-j-clay-sell": {
+  "bio": "https://x-energy.com/leadership/j-clay-sell/",
+  "photo": "https://cdn.x-energy.com/wp-content/uploads/2026/03/16141739/Clay_Sell_FINAL.png",
+  "photo_source": "https://x-energy.com/leadership/"
+ },
+ "p-jb-straubel": {
+  "bio": "https://www.redwoodmaterials.com/about/",
+  "photo": "https://a.storyblok.com/f/170040/204x271/83931cfbb5/headshot-1.jpeg",
+  "photo_source": "https://www.redwoodmaterials.com/about/"
+ },
+ "p-jacob-dewitte": {
+  "bio": "https://oklo.com/about/leadership",
+  "photo": "https://cdn.sanity.io/images/lxzjf5ub/production/f76a9cbb9a0d6ad9fa7cb6db2f196310914686d0-3105x3105.png",
+  "photo_source": "https://oklo.com/about/leadership"
+ },
+ "p-don-burnette": {
+  "bio": "https://kodiak.ai/company",
+  "photo": "https://images.prismic.io/kodiak-ai-website/ey0cjpVXaazjTEsN_company-leadership-don-burnette.jpg?auto=format,compress",
+  "photo_source": "https://kodiak.ai/company"
+ },
+ "p-drew-baglino": {
+  "bio": "https://heronpower.com/company/about",
+  "photo": "https://cdn.prod.website-files.com/6ab136d52071244000d0d004/6abe7ba481c239d053954649_drew.webp",
+  "photo_source": "https://heronpower.com/company/about"
+ },
+ "p-eliot-horowitz": {
+  "bio": "https://www.viam.com/about",
+  "github": "https://github.com/erh",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Eliot_Horowitz%2C_Collision_2019_01_%28cropped%29.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Eliot_Horowitz,_Collision_2019_01_(cropped).jpg"
+ },
+ "p-haviv-ilan": {
+  "bio": "https://investor.ti.com/corporate-governance/leadership"
+ },
+ "p-dan-chu": {
+  "bio": "https://apptronik.com/company/leadership",
+  "photo": "https://cdn.prod.website-files.com/6a0dd86942776facbc2f6baa/6a29b36011d891ede0b18500_daniel.jpg",
+  "photo_source": "https://apptronik.com/company/leadership"
+ },
+ "p-hock-tan": {
+  "bio": "https://www.broadcom.com/company/about-us/executives/hock-e-tan",
+  "photo": "https://www.broadcom.com/media/blt4ac44e0e6c6d8341/blt74b0a70907edd3fa/63fd4ee961a09910bc4d097f/Hock_Tan.jpg",
+  "photo_source": "https://www.broadcom.com/company/about-us/executives/hock-e-tan"
+ },
+ "p-gary-dickerson": {
+  "bio": "https://www.appliedmaterials.com/us/en/about/leadership/executive-team/gary-dickerson.html"
+ },
+ "p-giordano-albertazzi": {
+  "bio": "https://www.vertiv.com/en-us/about/about-vertiv/executives/giordano-albertazzi/"
+ },
+ "p-david-goeckeler": {
+  "bio": "https://investor.sandisk.com/management/david-goeckeler"
+ },
+ "p-dave-rosa": {
+  "bio": "https://www.intuitive.com/en-us/about-us/company/leadership/dave-rosa"
+ },
+ "p-dave-reeder": {
+  "bio": "https://www.entegris.com/en/home/about-us/corporate-overview/david-reeder.html"
+ },
+ "p-daniel-gross": {
+  "homepage": "https://dcgross.com",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/97/TechCrunch_Disrupt_San_Francisco_2018_-_day_2_%2843613758885%29.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2018_-_day_2_(43613758885).jpg"
+ },
+ "p-daniel-levy": {
+  "homepage": "https://cs.stanford.edu/~danilevy/",
+  "scholar": "https://scholar.google.com/citations?user=canwhPgAAAAJ",
+  "photo": "https://cs.stanford.edu/~danilevy/img/daniel.jpg",
+  "photo_source": "https://cs.stanford.edu/~danilevy/"
+ },
+ "p-deepak-pathak": {
+  "homepage": "https://www.cs.cmu.edu/~dpathak/",
+  "github": "https://github.com/pathak22",
+  "x": "https://twitter.com/deepakpathak",
+  "linkedin": "https://www.linkedin.com/in/pathak22/",
+  "photo": "https://www.cs.cmu.edu/~dpathak/images/Deepak_Pathak-compressed.jpeg",
+  "photo_source": "https://www.cs.cmu.edu/~dpathak/"
+ },
+ "p-emil-ernerfeldt": {
+  "homepage": "https://www.ilikebigbits.com",
+  "github": "https://github.com/emilk",
+  "bio": "https://rerun.io/about"
+ },
+ "p-eloi-alonso": {
+  "homepage": "https://eloialonso.github.io",
+  "github": "https://github.com/eloialonso",
+  "scholar": "https://scholar.google.com/citations?user=Ya4KugcAAAAJ",
+  "x": "https://twitter.com/EloiAlonso1",
+  "photo": "https://eloialonso.github.io/static/images/profile.png",
+  "photo_source": "https://eloialonso.github.io"
+ },
+ "p-eric-ryan-chan": {
+  "homepage": "https://ericryanchan.github.io",
+  "github": "https://github.com/ericryanchan"
+ },
+ "p-elvis-nava": {
+  "homepage": "https://elvisnava.com",
+  "scholar": "https://scholar.google.com/citations?user=c5Z7qwgAAAAJ",
+  "github": "https://github.com/elvisnava",
+  "linkedin": "https://www.linkedin.com/in/elvisnava/"
+ },
+ "p-ilya-sutskever": {
+  "homepage": "https://www.cs.toronto.edu/~ilya/",
+  "scholar": "https://scholar.google.com/citations?user=x04W_mMAAAAJ",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ilya_Sutskever_and_Sam_Altman_in_TAU_%28cropped%29.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Ilya_Sutskever_and_Sam_Altman_in_TAU_(cropped).jpg"
+ },
+ "p-denis-yarats": {
+  "github": "https://github.com/denisyarats"
+ },
+ "p-deng-taihua": {
+  "bio": "https://agibot.com/about/team",
+  "photo": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/Team/team-list-img1.png",
+  "photo_source": "https://agibot.com/about/team"
+ },
+ "p-eddy-xu": {
+  "homepage": "https://eddy.build",
+  "x": "https://x.com/eddybuild",
+  "bio": "https://www.build.ai/about"
+ },
+ "p-edward-mehr": {
+  "bio": "https://machinalabs.ai/machina-labs-media-kit",
+  "photo": "https://243317408.fs1.hubspotusercontent-na2.net/hub/243317408/hubfs/Machina%20Labs%20Media%20Kit/Edward%20Mehr_ML_headshot.jpg",
+  "photo_source": "https://machinalabs.ai/machina-labs-media-kit"
+ },
+ "p-ignacio-sanz-pastor": {
+  "bio": "https://www.aechelon.com/leadership",
+  "photo": "https://shield.ai/wp-content/uploads/2026/07/nachoShieldAI_ver2-scaled.png",
+  "photo_source": "https://www.aechelon.com/leadership"
+ },
+ "p-ekin-dogus-cubuk": {
+  "bio": "https://periodic.com/"
+ },
+ "p-huazhi-hu": {
+  "bio": "https://ir.ehang.com/corporate-governance/management"
+ },
+ "p-gautam-narang": {
+  "bio": "https://archive.gatik.ai/about/"
+ },
+ "p-david-reger": {
+  "bio": "https://neura-robotics.com/about-us/",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f5/David_Reger%2C_CEO%2C_Neura_Robotics_%2854134917209%29_%28cropped%29.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:David_Reger,_CEO,_Neura_Robotics_(54134917209)_(cropped).jpg"
+ },
+ "p-elon-musk": {
+  "x": "https://x.com/elonmusk",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/6/69/Elon_Musk_-_54820081119_%283x4_cropped%2C_Rule_of_thirds%29.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg"
+ },
+ "p-guy-halperin": {
+  "bio": "https://www.realsenseai.com/leadership/guy-halperin/",
+  "photo": "https://www.realsenseai.com/wp-content/uploads/2025/06/Guy-1.png",
+  "photo_source": "https://www.realsenseai.com/leadership/guy-halperin/"
+ },
+ "p-gabe-pereyra": {
+  "bio": "https://www.harvey.ai/blog/author/gabe-pereyra",
+  "x": "https://x.com/gabepereyra",
+  "linkedin": "https://www.linkedin.com/in/gabepereyra/",
+  "photo": "https://cdn.sanity.io/images/07s0r5r6/production/b07a6fad36b8e6180334bb8d0e44a6d141a8764f-1600x1600.png?w=500&h=500",
+  "photo_source": "https://www.harvey.ai/blog/author/gabe-pereyra"
+ },
+ "p-he-xiaopeng": {
+  "bio": "https://ir.xiaopeng.com/governance/senior-management"
+ },
+ "p-gu-jie": {
+  "bio": "https://fftai.com/about-us"
+ },
+ "p-jack-norbeck": {
+  "bio": "https://ir.fervoenergy.com/corporate-governance/management-team"
+ },
+ "p-gerald-yin": {
+  "bio": "https://www.amec-inc.com/en/index/Lists/index/catid/13.html",
+  "photo": "https://www.amec-inc.com/uploads/images/20240820/17241362961940.png",
+  "photo_source": "https://www.amec-inc.com/en/index/Lists/index/catid/13.html"
+ },
+ "p-dong-boyu": {
+  "bio": "https://www.naura.com/about/"
+ },
+ "p-jim-anderson": {
+  "bio": "https://www.coherent.com/company/leadership/jim-anderson",
+  "photo": "https://www.coherent.com/media/wysiwyg/Leadership/jim-anderson-tile.jpg",
+  "photo_source": "https://www.coherent.com/company/leadership"
+ },
+ "p-joe-dominguez": {
+  "bio": "https://www.constellationenergy.com/about/leadership/joseph-dominguez.html"
+ },
+ "p-john-hopkins": {
+  "bio": "https://www.nuscalepower.com/about/leadership/john-hopkins",
+  "photo": "https://www.nuscalepower.com/hs-fs/hubfs/Website/Our%20Company/Leadership/Senior%20Leadership/hopkins.png?width=600&name=hopkins.png",
+  "photo_source": "https://www.nuscalepower.com/en/about/leadership"
+ },
+ "p-kent-masters": {
+  "bio": "https://www.albemarle.com/about/leadership"
+ },
+ "p-lisa-su": {
+  "bio": "https://www.amd.com/en/corporate/leadership/lisa-su.html",
+  "photo": "https://www.amd.com/content/dam/amd/en/images/photography/corporate/lisa-su/lisa-su-executive-photo.jpg",
+  "photo_source": "https://www.amd.com/en/corporate/leadership/lisa-su.html"
+ },
+ "p-jeff-thompson": {
+  "bio": "https://redcat.red/leadership",
+  "linkedin": "https://www.linkedin.com/in/jeff-thompson-red-cat/",
+  "photo": "https://redcat.red/wp-content/uploads/2026/10/rc-leader-jeff-thompson.webp",
+  "photo_source": "https://redcat.red/leadership"
+ },
+ "p-mark-wade": {
+  "bio": "https://www.ayarlabs.com/leadership/",
+  "photo": "https://ayarlabs.com/wp-content/uploads/2026/03/MarkWade2.jpg",
+  "photo_source": "https://www.ayarlabs.com/leadership/"
+ },
+ "p-kelly-cerier": {
+  "bio": "https://www.epirusinc.com/team/k-cerier",
+  "photo": "https://cdn.sanity.io/images/pvcspg6l/production/7a9bc9f827739f6330fc35d75f94b63dfc7b963d-2023x2023.jpg",
+  "photo_source": "https://www.epirusinc.com/team/k-cerier"
+ },
+ "p-lars-bach": {
+  "bio": "https://standardbots.com/about",
+  "photo": "https://cdn.prod.website-files.com/6a79f27a2db19b673bdd1000/6ac53636ded575c4d944a9ef_standard-bots_team_lars-bach.webp",
+  "photo_source": "https://standardbots.com/about"
+ },
+ "p-lee-gross": {
+  "bio": "https://standardbots.com/about",
+  "photo": "https://cdn.prod.website-files.com/6a79f27a2db19b673bdd1000/6ac53636ded575c4d944a9e0_standard-bots_team_lee-gross.webp",
+  "photo_source": "https://standardbots.com/about"
+ },
+ "p-leif-jentoft": {
+  "bio": "https://standardbots.com/about",
+  "photo": "https://cdn.prod.website-files.com/6a79f27a2db19b673bdd1000/6ac53636ded575c4d944a9da_standard-bots_team_leif-jentoft.avif",
+  "photo_source": "https://standardbots.com/about"
+ },
+ "p-mark-ross": {
+  "bio": "https://www.etched.com/",
+  "photo": "https://cdn.sanity.io/images/rwbees58/production/bda312e3b49abe4351ed8acfbfc0634f2dfee60f-720x587.png",
+  "photo_source": "https://www.etched.com/"
+ },
+ "p-mahadev-konar": {
+  "bio": "https://www.together.ai/about",
+  "photo": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a834484a7141b2ef14f275d_6a83443a93f87e1e0ab4497b_mahadev-konar-color-nobg.webp",
+  "photo_source": "https://www.together.ai/about"
+ },
+ "p-kyle-wong": {
+  "bio": "https://www.safeworld.ai/",
+  "linkedin": "https://www.linkedin.com/in/kylewong/"
+ },
+ "p-jim-burke": {
+  "bio": "https://vistracorp.com/about/leadership/",
+  "photo": "https://vistracorp.com/wp-content/uploads/2023/01/Burke-Headshot-232x300-1.jpg",
+  "photo_source": "https://vistracorp.com/about/leadership/"
+ },
+ "p-jitendra-mohan": {
+  "bio": "https://www.asteralabs.com/about/leadership/jitendra-mohan/",
+  "photo": "https://www.asteralabs.com/wp-content/uploads/2022/02/Jitendra-11-Edit-square-e1701293155899.jpg",
+  "photo_source": "https://www.asteralabs.com/about/leadership/"
+ },
+ "p-kevin-peterson": {
+  "bio": "https://bedrockrobotics.com/about/team/kevin-peterson",
+  "photo": "https://cdn.sanity.io/images/llk6fg5i/production/f3f9b9c4feaf239fee59d51f392bbac8e078e33e-658x872.webp",
+  "photo_source": "https://bedrockrobotics.com/about/team/kevin-peterson"
+ },
+ "p-juraj-kabzan": {
+  "bio": "https://www.skydio.com/about",
+  "photo": "https://cdn.sanity.io/images/mgxz50fq/production-v3-red/f3c688a0a70f6ab27ce5ebdc1dddbba92a28d5a0-4081x4081.png?w=1600&fit=max&auto=format",
+  "photo_source": "https://www.skydio.com/about"
+ },
+ "p-jeff-hawke": {
+  "bio": "https://odyssey.systems/about",
+  "linkedin": "https://www.linkedin.com/in/jeffrey-hawke/",
+  "photo": "https://framerusercontent.com/images/7xxRm4nlM25YthriT54kaUIhE.jpg?width=1000&height=1000",
+  "photo_source": "https://odyssey.systems/about"
+ },
+ "p-jonathan-jia": {
+  "x": "https://x.com/jonathanjia05"
+ },
+ "p-matt-renna": {
+  "bio": "https://www.nuro.ai/company"
+ },
+ "p-jared-kaplan": {
+  "homepage": "https://sites.krieger.jhu.edu/jared-kaplan",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/1/16/Jared_Kaplan_%283%C3%974_cropped%29.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Jared_Kaplan_(3%C3%974_cropped).jpg"
+ },
+ "p-jayshree-ullal": {
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Jayshree_Ullal_Arista_CEO.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Jayshree_Ullal_Arista_CEO.jpg",
+  "bio": "https://www.arista.com/en/company/management-team"
+ },
+ "p-jeff-bezos": {
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fc/260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_(3x4_cropped_on_Bezos_and_rotated).jpg"
+ },
+ "p-kam-ghaffarian": {
+  "photo": "https://cdn.x-energy.com/wp-content/uploads/2026/04/22162933/Kam_Ghaffarian_FINAL.png",
+  "photo_source": "https://x-energy.com/team/kam-ghaffarian",
+  "bio": "https://x-energy.com/team/kam-ghaffarian"
+ },
+ "p-kunle-olukotun": {
+  "homepage": "https://www.cs.stanford.edu/people/oyekunle-olukotun",
+  "photo": "https://www.cs.stanford.edu/sites/g/files/sbiybj28076/files/styles/large_square/public/media/person/kunle-olukotun1553893997357.jpg?h=8d5378fc&itok=A9XsEzNE",
+  "photo_source": "https://www.cs.stanford.edu/people/oyekunle-olukotun"
+ },
+ "p-kyle-vogt": {
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b5/TechCrunch_Disrupt_San_Francisco_2018_-_day_2_%2829585110087%29.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2018_-_day_2_(29585110087).jpg"
+ },
+ "p-liang-wenfeng": {
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/4/48/%E6%A2%81%E6%96%87%E9%8B%92_Liang_WenFeng.png",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:%E6%A2%81%E6%96%87%E9%8B%92_Liang_WenFeng.png"
+ },
+ "p-lip-bu-tan": {
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/1/10/Howard_Lutnick_with_Intel_CEO_Lip-Bu_Tan_%282025%29_%28cropped3%29.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_with_Intel_CEO_Lip-Bu_Tan_(2025)_(cropped3).jpg",
+  "bio": "https://www.intel.com/content/www/us/en/corporate/biography/lip-bu-tan.html"
+ },
+ "p-lucy-guo": {
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Lucy_Guo_Summit_Dec2025_%28cropped%29.png",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Lucy_Guo_Summit_Dec2025_(cropped).png"
+ },
+ "p-john-schulman": {
+  "homepage": "https://people.eecs.berkeley.edu/~joschu/",
+  "github": "https://github.com/joschu",
+  "photo": "https://people.eecs.berkeley.edu/~joschu/images/me-beach.jpg",
+  "photo_source": "https://people.eecs.berkeley.edu/~joschu/"
+ },
+ "p-jia-pan": {
+  "homepage": "https://ai.hku.hk/people/academic-staff/jpan",
+  "photo": "https://ai.hku.hk/images/Staff/jpan_full.jpg",
+  "photo_source": "https://ai.hku.hk/people/academic-staff/jpan"
+ },
+ "p-kfir-aberman": {
+  "homepage": "https://kfiraberman.github.io/",
+  "scholar": "https://scholar.google.com/citations?user=jdbZDakAAAAJ",
+  "linkedin": "https://www.linkedin.com/in/kfir-aberman-502703131/",
+  "x": "https://x.com/AbermanKfir"
+ },
+ "p-luo-jianlan": {
+  "homepage": "https://people.eecs.berkeley.edu/~jianlanluo/",
+  "scholar": "https://scholar.google.com/citations?user=SJoRNbYAAAAJ",
+  "github": "https://github.com/jianlanluo",
+  "x": "https://x.com/jianlanluo",
+  "photo": "https://people.eecs.berkeley.edu/~jianlanluo/images/jianlanluo.webp",
+  "photo_source": "https://people.eecs.berkeley.edu/~jianlanluo/"
+ },
+ "p-karol-hausman": {
+  "homepage": "https://karolhausman.github.io/",
+  "scholar": "https://scholar.google.com/citations?user=yy0UFOwAAAAJ",
+  "x": "https://x.com/hausman_k",
+  "photo": "https://karolhausman.github.io/img/karol3.jpg",
+  "photo_source": "https://karolhausman.github.io/"
+ },
+ "p-matt-murphy": {
+  "bio": "https://www.marvell.com/company/leadership/matt-murphy.html"
+ },
+ "p-kr-sridhar": {
+  "bio": "https://www.bloomenergy.com/team/kr-sridhar/",
+  "photo": "https://www.bloomenergy.com/wp-content/uploads/KR-Sridhar-PhD.jpg",
+  "photo_source": "https://www.bloomenergy.com/team/kr-sridhar/"
+ },
+ "p-kevin-engel": {
+  "bio": "https://amkor.com/leadership/kevin-engel/",
+  "photo": "https://amkormarcomexternal.blob.core.windows.net/amkordotcom/wp-content/uploads/2023/11/Kevin_Engel2.png",
+  "photo_source": "https://amkor.com/leadership/"
+ },
+ "p-larry-wood": {
+  "bio": "https://ir.procept-biorobotics.com/corporate-governance/management"
+ },
+ "p-liu-zhiyuan": {
+  "homepage": "https://nlp.csai.tsinghua.edu.cn/~lzy/",
+  "scholar": "https://scholar.google.com/citations?user=dT0v5u0AAAAJ",
+  "photo": "https://thunlp.oss-cn-qingdao.aliyuncs.com/HomePage/profile_c.jpg",
+  "photo_source": "https://nlp.csai.tsinghua.edu.cn/~lzy/"
+ },
+ "p-lin-junyang": {
+  "homepage": "https://justinlin610.github.io/",
+  "github": "https://github.com/JustinLin610",
+  "x": "https://x.com/JustinLin610",
+  "scholar": "https://scholar.google.com/citations?user=qp6IwtgAAAAJ",
+  "linkedin": "https://www.linkedin.com/in/%E4%BF%8A%E6%97%B8-%E6%9E%97-0b2b38151/",
+  "photo": "https://justinlin610.github.io/images/avatar.jpeg",
+  "photo_source": "https://justinlin610.github.io/"
+ },
+ "p-julien-chaumond": {
+  "bio": "https://huggingface.co/julien-c",
+  "github": "https://github.com/julien-c",
+  "x": "https://x.com/julien_c",
+  "linkedin": "https://www.linkedin.com/in/julienchaumond",
+  "photo": "https://cdn-avatars.huggingface.co/v1/production/uploads/5dd96eb166059660ed1ee413/NQtzmrDdbG0H8qkZvRyGk.jpeg",
+  "photo_source": "https://huggingface.co/julien-c"
+ },
+ "p-malik-ismail": {
+  "bio": "https://www.glean.com/authors/malik-ismail",
+  "linkedin": "https://www.linkedin.com/in/malik-ismail/",
+  "photo": "https://cdn.prod.website-files.com/613513981b0efaf850830620/6a8ecc88202eae656d145868_Malik%20Ismail.webp",
+  "photo_source": "https://www.glean.com/authors/malik-ismail"
+ },
+ "p-john-morgan": {
+  "bio": "https://saronic.com/team",
+  "photo": "https://saronic.com/_next/static/media/bio-john-morgan.62be6be1.png",
+  "photo_source": "https://saronic.com/team"
+ },
+ "p-kyle-sosnowski": {
+  "bio": "https://www.crusoe.ai/leadership",
+  "photo": "https://cdn.prod.website-files.com/6863cc86499b79ce3ab28f8b/6a906c302dc6851d8dfe5bf2_Kyle%20Sosnowski%E2%80%A8.png",
+  "photo_source": "https://www.crusoe.ai/leadership"
+ },
+ "p-malhar-patel": {
+  "bio": "https://www.appliedintuition.com/blog/malhar-patel"
+ },
+ "p-kaushik-patel": {
+  "bio": "https://lightmatter.co/about/",
+  "photo": "https://lightmatter.com/wp-content/uploads/2024/02/Kaushik_LM_FNL_022024_01A.jpg",
+  "photo_source": "https://lightmatter.co/about/"
+ },
+ "p-jian-zhang": {
+  "bio": "https://www.noahmed.com/about",
+  "photo": "https://www.noahmed.com/hubfs/site%20images/Noah_About_Leadership_Jian_Zhang_1080x608pxl.jpg",
+  "photo_source": "https://www.noahmed.com/about"
+ },
+ "p-maggie-nixon": {
+  "bio": "https://www.capstanmedical.com/"
+ },
+ "p-joseph-nelson": {
+  "homepage": "https://josephofiowa.com/",
+  "bio": "https://blog.roboflow.com/author/joseph/",
+  "github": "https://github.com/josephofiowa",
+  "linkedin": "https://www.linkedin.com/in/josephofiowa/",
+  "photo": "https://josephofiowa.com/assets/img/headshot-jn-dsm-bw-circle.png",
+  "photo_source": "https://josephofiowa.com/"
+ },
+ "p-jake-loosararian": {
+  "bio": "https://www.geckorobotics.com/about"
+ },
+ "p-kamil-sindi": {
+  "bio": "https://runwayml.com/news/new-leaders-to-support-next-phase-of-growth",
+  "github": "https://github.com/ksindi"
+ },
+ "p-lior-susan": {
+  "bio": "https://www.brightmachines.com/about"
+ },
+ "p-li-hongbo": {
+  "bio": "https://www.geekplus.com/company/team",
+  "photo": "https://www.geekplus.com/hubfs/%E6%9D%8E%E6%B4%AA%E6%B3%A2-2.png",
+  "photo_source": "https://www.geekplus.com/company/team"
+ },
+ "p-james-peng": {
+  "bio": "https://www.pony.ai/about"
+ },
+ "p-josh-sheng-chen": {
+  "bio": "https://21vianetgroupinc.gcs-web.com/corporate-governance/management-team"
+ },
+ "p-john-maslin": {
+  "bio": "https://vulcanelements.com/company/about",
+  "linkedin": "https://www.linkedin.com/in/johnmaslin",
+  "photo": "https://cdn.sanity.io/images/yk41woqa/production/23561c666ed328069e77ecccecf7f1e5d9280f60-2320x2820.jpg?q=90&auto=format&w=1920&fit=max",
+  "photo_source": "https://vulcanelements.com/company/about"
+ },
+ "p-jeff-cardenas": {
+  "bio": "https://apptronik.com/company/leadership",
+  "photo": "https://cdn.prod.website-files.com/6a0dd86942776facbc2f6baa/6a29ab003e11e19ca4547448_jeff.jpg",
+  "photo_source": "https://apptronik.com/company/leadership"
+ },
+ "p-krishna-rangasayee": {
+  "bio": "https://sima.ai/wp-content/uploads/2025/10/CEO-Bio.pdf"
+ },
+ "p-matthew-randle": {
+  "bio": "https://www.path-robotics.com/about",
+  "photo": "https://www.path-robotics.com/images/headshots/leadership/Matt%20Randle%20Headshot%20for%20Web.jpg",
+  "photo_source": "https://www.path-robotics.com/about"
+ },
+ "p-matthieu-guilbert": {
+  "bio": "https://bedrockrobotics.com/about",
+  "photo": "https://cdn.sanity.io/images/llk6fg5i/production/74818585f49ae586cc69b11383cc48464606aef8-658x874.webp",
+  "photo_source": "https://bedrockrobotics.com/about"
+ },
+ "p-max-ryabinin": {
+  "bio": "https://www.together.ai/about-us",
+  "photo": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a874128af51c8b2fead0f57_6a8741114cf1b4544b699b74_max-ryabinin-color-nobg.webp",
+  "photo_source": "https://www.together.ai/about-us",
+  "linkedin": "https://www.linkedin.com/in/max-ryabinin",
+  "homepage": "https://mryab.github.io/",
+  "github": "https://github.com/mryab",
+  "scholar": "https://scholar.google.com/citations?user=930PERsAAAAJ",
+  "x": "https://x.com/m_ryabinin"
+ },
+ "p-max-windisch": {
+  "bio": "https://vention.com/about",
+  "photo": "https://assets.vention.com/web-content/media/maxheadshot.png",
+  "photo_source": "https://vention.com/about"
+ },
+ "p-michael-balaban": {
+  "bio": "https://lambda.com/leadership",
+  "photo": "https://lambda.com/hubfs/Michael%20Balaban-1.jpg",
+  "photo_source": "https://lambda.com/leadership"
+ },
+ "p-michael-intrator": {
+  "bio": "https://coreweave.com/about-us",
+  "photo": "https://cdn.prod.website-files.com/62bc66d283fd9c34ffec780a/69e01968eee7c544667074ce_Mike%20Intrator_CoreWeave_Headshot.avif",
+  "photo_source": "https://coreweave.com/about-us",
+  "linkedin": "https://www.linkedin.com/in/michael-intrator-2383aa57"
+ },
+ "p-michele-catasta": {
+  "bio": "https://replit.com/about",
+  "photo": "https://replit.com/cdn-cgi/imagedelivery/3caXs657xcWBvFz04GwEnw/f886bcd2-db49-49dd-65c3-4c245c7c6500/width=1280,quality=80,fit=scale-down,format=auto",
+  "photo_source": "https://replit.com/about"
+ },
+ "p-mike-hiatt": {
+  "bio": "https://www.epirusinc.com/leadership",
+  "photo": "https://www.epirusinc.com/cms/68f64a306c2d57d0ac1d6694_MikeHiatt_Sep_2025_1-2.avif",
+  "photo_source": "https://www.epirusinc.com/leadership"
+ },
+ "p-mike-laufer": {
+  "bio": "https://www.kairospower.com/about",
+  "photo": "https://cdn.prod.website-files.com/69c2ac9b7806bfa302dc5820/69c2ac9b7806bfa302dc582e_Mike%20Laufer.avif",
+  "photo_source": "https://www.kairospower.com/about",
+  "linkedin": "https://www.linkedin.com/in/mike-laufer-1993965"
+ },
+ "p-mitesh-agrawal": {
+  "bio": "https://www.positron.ai/about",
+  "photo": "https://www.positron.ai/assets/team/mitesh-new2.jpg",
+  "photo_source": "https://www.positron.ai/about"
+ },
+ "p-nathan-bivans": {
+  "bio": "https://www.fortrobotics.com/about",
+  "photo": "https://www.fortrobotics.com/hubfs/Untitled%20(400%20x%20500%20px)%20(7).png",
+  "photo_source": "https://www.fortrobotics.com/about"
+ },
+ "p-nathan-michael": {
+  "bio": "https://shield.ai/company",
+  "photo": "https://shield.ai/wp-content/uploads/2026/02/NATE-DSC00510_2-1024x1024.jpg",
+  "photo_source": "https://shield.ai/company"
+ },
+ "p-nitin-perumbeti": {
+  "bio": "https://www.crusoe.ai/about/leadership",
+  "photo": "https://cdn.prod.website-files.com/6863cc86499b79ce3ab28f8b/6a9067cb2c5105f37a1ee903_Nitin%20Perumbeti%E2%80%A8.png",
+  "photo_source": "https://www.crusoe.ai/about/leadership"
+ },
+ "p-oliver-cameron": {
+  "bio": "https://odyssey.systems/about",
+  "photo": "https://framerusercontent.com/images/xeEENBs7HPcVqQSO22xjroB2o.jpg?width=2048&height=2048",
+  "photo_source": "https://odyssey.systems/about",
+  "linkedin": "https://www.linkedin.com/in/olivercameron"
+ },
+ "p-peng-zhihui": {
+  "bio": "https://www.agibot.com/about/team",
+  "photo": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/Team/team-list-img2.png",
+  "photo_source": "https://www.agibot.com/about/team"
+ },
+ "p-percy-liang": {
+  "bio": "https://www.together.ai/about-us",
+  "photo": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a834485a7141b2ef14f2784_6a83444393f87e1e0ab44f59_percy-liang-color-nobg.webp",
+  "photo_source": "https://www.together.ai/about-us",
+  "linkedin": "https://www.linkedin.com/in/percy-liang-717b8a",
+  "homepage": "https://cs.stanford.edu/~pliang/",
+  "scholar": "https://scholar.google.com/citations?user=pouyVyUAAAAJ"
+ },
+ "p-perry-jia": {
+  "bio": "https://www.sunday.ai/company",
+  "photo": "https://cdn.sanity.io/images/1omys9i3/production/087a2d1f892ff4b603970f38488b214c6f5c0c08-1600x2400.jpg?rect=212,166,1102,1100&w=800",
+  "photo_source": "https://www.sunday.ai/company",
+  "x": "https://x.com/perryzjia"
+ },
+ "p-peter-clark": {
+  "bio": "https://allenai.org/team",
+  "photo": "https://www.datocms-assets.com/64837/1718733942-clark-peter.jpg?fit=crop&h=305&w=305",
+  "photo_source": "https://allenai.org/team",
+  "homepage": "https://pclark425.github.io/"
+ },
+ "p-peter-ludwig": {
+  "bio": "https://www.appliedintuition.com/about",
+  "photo": "https://cdn.sanity.io/images/a86leg7v/production/e4aee354521eeb9115c79c4e52df59b9b413543c-4096x3072.jpg?rect=948,681,2008,1967&w=1200&fm=webp&q=80",
+  "photo_source": "https://www.appliedintuition.com/about"
+ },
+ "p-phil-waymouth": {
+  "bio": "https://odyssey.systems/about",
+  "photo": "https://framerusercontent.com/images/M2lGaFlyH2X3KZ61Dw7d7nW3l4.jpg?width=1000&height=1000",
+  "photo_source": "https://odyssey.systems/about",
+  "linkedin": "https://www.linkedin.com/in/philwaymouth"
+ },
+ "p-qasar-younis": {
+  "bio": "https://www.appliedintuition.com/about",
+  "photo": "https://cdn.sanity.io/images/a86leg7v/production/ffd48cbc01da3565eb2155b644f56682424e948d-4096x3449.jpg?rect=506,385,3051,2914&w=1200&fm=webp&q=80",
+  "photo_source": "https://www.appliedintuition.com/about"
+ },
+ "p-rahul-patil": {
+  "bio": "https://www.anthropic.com/company/leadership",
+  "photo": "https://assets.claude.com/f546cace1253027f7a7dbee00e9964e0c7def0ee.jpg?w=1200&q=70&fm=webp&fit=max",
+  "photo_source": "https://www.anthropic.com/company/leadership"
+ },
+ "p-rajat-bhageria": {
+  "bio": "https://www.chefrobotics.ai/company",
+  "photo": "https://cdn.prod.website-files.com/661e0fb119c647c1b081ba05/663ea8b6d6d90016f0985c7e_Rajat%20Headshot%20Smaller.avif",
+  "photo_source": "https://www.chefrobotics.ai/company"
+ },
+ "p-ren-bin": {
+  "bio": "https://www.jouav.com/company",
+  "photo": "https://www.jouav.com/wp-content/uploads/2022/07/BillRen-1.png",
+  "photo_source": "https://www.jouav.com/company"
+ },
+ "p-rich-heaton": {
+  "bio": "https://sambanova.ai/company/team",
+  "photo": "https://sambanova.ai/hs-fs/hubfs/Rich%20Heaton.jpg?width=400&height=400&name=Rich%20Heaton.jpg",
+  "photo_source": "https://sambanova.ai/company/team"
+ },
+ "p-rick-cohen": {
+  "bio": "https://www.symbotic.com/company/leadership/",
+  "photo": "https://www.symbotic.com/wp-content/uploads/2025/10/SYM_Headshots_Rick_Cohen-640x640.jpg",
+  "photo_source": "https://www.symbotic.com/company/leadership/"
+ },
+ "p-rick-faulk": {
+  "bio": "https://locusrobotics.com/company/leadership/",
+  "photo": "https://locusrobotics.com/wp-content/uploads/2026/09/2023_Faulk-Rick-029-scaled-e1705431694453-768x753.jpg",
+  "photo_source": "https://locusrobotics.com/company/leadership/",
+  "linkedin": "https://www.linkedin.com/in/rickfaulk"
+ },
+ "p-ritesh-jain": {
+  "bio": "https://lightmatter.co/about/",
+  "photo": "https://lightmatter.com/wp-content/uploads/2023/06/RITESH_JPG-300x197.jpg",
+  "photo_source": "https://lightmatter.co/about/"
+ },
+ "p-robert-irwin": {
+  "bio": "https://standardbots.com/about",
+  "photo": "https://cdn.prod.website-files.com/6a79f27a2db19b673bdd1000/6ac53636ded575c4d944a9f5_standard-bots_team_robert-irwin.webp",
+  "photo_source": "https://standardbots.com/about"
+ },
+ "p-robert-wachen": {
+  "bio": "https://www.etched.com/",
+  "photo": "https://cdn.sanity.io/images/rwbees58/production/4b397d71a70d770848c6f31782cc0f547cd27e37-724x590.png?auto=format&fit=max&w=4096&q=85",
+  "photo_source": "https://www.etched.com/"
+ },
+ "p-rodrigo-liang": {
+  "bio": "https://sambanova.ai/company/team",
+  "photo": "https://sambanova.ai/hs-fs/hubfs/rodrigo-liang-headshot.jpg?width=400&height=400&name=rodrigo-liang-headshot.jpg",
+  "photo_source": "https://sambanova.ai/company/team"
+ },
+ "p-roman-shtylman": {
+  "bio": "https://foxglove.dev/about",
+  "photo": "https://foxglove.dev/images/about/roman.png",
+  "photo_source": "https://foxglove.dev/about"
+ },
+ "p-ron-grosberg": {
+  "bio": "https://www.foretellix.com/about/",
+  "photo": "https://www.foretellix.com/wp-content/uploads/2026/03/ron-grosberg.png",
+  "photo_source": "https://www.foretellix.com/about/"
+ },
+ "p-roy-kim": {
+  "bio": "https://lightmatter.co/about/",
+  "photo": "https://lightmatter.com/wp-content/uploads/2026/04/Roy-Kim-300x194.webp",
+  "photo_source": "https://lightmatter.co/about/"
+ },
+ "p-russ-tedrake": {
+  "bio": "https://www.waldenrobotics.com/company",
+  "photo": "https://images.prismic.io/walden-robotics/xbk7NOotr5jgneOh_walden_team_russ.png?auto=format%2Ccompress&rect=0%2C0%2C1200%2C1400&w=1200&fit=max",
+  "photo_source": "https://www.waldenrobotics.com/company",
+  "linkedin": "https://www.linkedin.com/in/russ-tedrake-88648a4a",
+  "homepage": "https://groups.csail.mit.edu/locomotion/russt.html"
+ },
+ "p-ryan-reading": {
+  "bio": "https://www.skydio.com/about",
+  "photo": "https://cdn.sanity.io/images/mgxz50fq/production-v3-red/6a27b33382530ac21d6f3198e9c6d7218159735a-512x512.png",
+  "photo_source": "https://www.skydio.com/about"
+ },
+ "p-ryan-tseng": {
+  "bio": "https://shield.ai/about"
+ },
+ "p-sam-mccandlish": {
+  "bio": "https://www.anthropic.com/company/leadership",
+  "photo": "https://assets.claude.com/99e69f466595bb64dc2704017695c5d9614ec957.jpg?w=1200&q=70&fm=webp&fit=max",
+  "photo_source": "https://www.anthropic.com/company/leadership"
+ },
+ "p-samir-menon": {
+  "bio": "https://dexterity.ai/about",
+  "photo": "https://dexterity.ai/images/headshot-samir-menon.jpeg",
+  "photo_source": "https://dexterity.ai/about",
+  "linkedin": "https://www.linkedin.com/in/samirmenon"
+ },
+ "p-samuel-reeves": {
+  "bio": "https://www.fortrobotics.com/about",
+  "photo": "https://www.fortrobotics.com/hs-fs/hubfs/Samuel%20Reeves%2c%20FORT%20Robotics.webp?width=400&height=500&name=Samuel%20Reeves%2c%20FORT%20Robotics.webp",
+  "photo_source": "https://www.fortrobotics.com/about"
+ },
+ "p-sanjay-mehrotra": {
+  "bio": "https://www.micron.com/about/company/leadership",
+  "photo": "https://assets.micron.com/adobe/assets/urn:aaid:aem:6f61febb-7395-49c1-9c0b-a1e017caa227/as/sanjay-mehrotra.jpg?preferwebp=true&smartcrop=3-2-all-others",
+  "photo_source": "https://www.micron.com/about/company/leadership"
+ },
+ "p-sankaet-pathak": {
+  "bio": "https://foundation.bot/",
+  "photo": "https://framerusercontent.com/images/X7HHcrk8l5rjNdPadMIdwToFdsg.jpg?width=1560&height=2080",
+  "photo_source": "https://foundation.bot/"
+ },
+ "p-saptadeep-pal": {
+  "bio": "https://www.etched.com/",
+  "photo": "https://cdn.sanity.io/images/rwbees58/production/9b47f31be784dfee760b3e8791ffd07dacf1cc58-800x800.png?auto=format&fit=max&w=4096&q=85",
+  "photo_source": "https://www.etched.com/"
+ },
+ "p-scott-dunn": {
+  "bio": "https://noveon.co/about",
+  "photo": "https://static1.squarespace.com/static/61a65a31bb6d752d60c19547/t/625226b14aa61f202717bb99/1649551027746/_0000_Scott_Dunn.png",
+  "photo_source": "https://noveon.co/about"
+ },
+ "p-scott-sheaf": {
+  "bio": "https://www.fortrobotics.com/about",
+  "photo": "https://www.fortrobotics.com/hs-fs/hubfs/Scott%20Sheaf%20FORT.png?width=400&height=500&name=Scott%20Sheaf%20FORT.png",
+  "photo_source": "https://www.fortrobotics.com/about"
+ },
+ "p-scott-strazik": {
+  "bio": "https://www.gevernova.com/company/leadership",
+  "photo": "https://www.gevernova.com/sites/default/files/styles/leaders/public/2024-03/01_strazik_scott.jpg?itok=mcVUOSaf",
+  "photo_source": "https://www.gevernova.com/company/leadership"
+ },
+ "p-sean-johnson": {
+  "bio": "https://locusrobotics.com/company/leadership/",
+  "photo": "https://locusrobotics.com/wp-content/uploads/2026/09/2023_Johnson-Sean-010-scaled-e1706029254459-768x753.jpg",
+  "photo_source": "https://locusrobotics.com/company/leadership/",
+  "linkedin": "https://www.linkedin.com/in/seanbjohnson"
+ },
+ "p-sebastian-scherer": {
+  "bio": "https://www.fieldai.com/team",
+  "photo": "https://cdn.prod.website-files.com/66f60ba1b55a2bf61129d1fa/68a62486b4c485b0f21fb97c_Sebastian%20S%20Web.webp",
+  "photo_source": "https://www.fieldai.com/team",
+  "homepage": "https://theairlab.org/team/sebastian/"
+ },
+ "p-sharon-rosenberg": {
+  "bio": "https://www.foretellix.com/about/",
+  "photo": "https://www.foretellix.com/wp-content/uploads/2026/03/sharon-2-1.png",
+  "photo_source": "https://www.foretellix.com/about/"
+ },
+ "p-shayegan-omidshafiei": {
+  "bio": "https://www.fieldai.com/team",
+  "photo": "https://cdn.prod.website-files.com/66f60ba1b55a2bf61129d1fa/6a360aee5ad0303f4ae9a2a2_Shay%20Web%20copy.webp",
+  "photo_source": "https://www.fieldai.com/team"
+ },
+ "p-sid-sheth": {
+  "bio": "https://www.d-matrix.ai/about/",
+  "photo": "https://www.d-matrix.ai/wp-content/uploads/2023/08/sid-sheth-headshot@2x.png",
+  "photo_source": "https://www.d-matrix.ai/about/"
+ },
+ "p-nick-harris": {
+  "bio": "https://lightmatter.com/about/",
+  "photo": "https://lightmatter.com/wp-content/uploads/2023/06/NICK_JPG-900x591.jpg",
+  "photo_source": "https://lightmatter.com/about/"
+ },
+ "p-sergey-levine": {
+  "homepage": "https://people.eecs.berkeley.edu/~svlevine/",
+  "x": "https://x.com/svlevine",
+  "photo": "https://people.eecs.berkeley.edu/~svlevine/images/portrait_lab_small.png",
+  "photo_source": "https://people.eecs.berkeley.edu/~svlevine/"
+ },
+ "p-pulkit-agrawal": {
+  "homepage": "https://people.csail.mit.edu/pulkitag/",
+  "linkedin": "https://www.linkedin.com/in/pulkit-agrawal-967a4218",
+  "x": "https://x.com/pulkitology",
+  "github": "https://github.com/pulkitag",
+  "photo": "https://people.csail.mit.edu/pulkitag/images/pulkit.jpg",
+  "photo_source": "https://people.csail.mit.edu/pulkitag/"
+ },
+ "p-minjoon-seo": {
+  "homepage": "https://seominjoon.github.io/",
+  "github": "https://github.com/seominjoon",
+  "scholar": "https://scholar.google.com/citations?user=zYze5fIAAAAJ",
+  "linkedin": "https://www.linkedin.com/in/minjoon",
+  "x": "https://x.com/seo_minjoon",
+  "photo": "https://seominjoon.github.io/assets/img/240914_square_lowres.jpg",
+  "photo_source": "https://seominjoon.github.io/"
+ },
+ "p-misha-laskin": {
+  "homepage": "https://www.mishalaskin.com/",
+  "x": "https://x.com/MishaLaskin"
+ },
+ "p-reiner-pope": {
+  "homepage": "https://reiner.org/",
+  "x": "https://x.com/reinerpope",
+  "bio": "https://matx.com/jobs"
+ },
+ "p-pim-de-witte": {
+  "homepage": "https://pimdewitte.com/",
+  "x": "https://x.com/pimdewitte",
+  "github": "https://github.com/PimDeWitte"
+ },
+ "p-palmer-luckey": {
+  "homepage": "https://palmerluckey.com/",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ef/CES_2026_-_Palmer_Luckey_01_%28cropped%29.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:CES_2026_-_Palmer_Luckey_01_(cropped).jpg"
+ },
+ "p-pete-florence": {
+  "homepage": "https://www.peteflorence.com/",
+  "github": "https://github.com/peteflorence",
+  "x": "https://x.com/peteflorence",
+  "linkedin": "https://www.linkedin.com/in/peteflorence",
+  "photo": "https://www.peteflorence.com/img/pete-crop-compressed.jpg",
+  "photo_source": "https://www.peteflorence.com/"
+ },
+ "p-mohi-khansari": {
+  "homepage": "https://cs.stanford.edu/people/khansari/",
+  "photo": "https://cs.stanford.edu/people/khansari/images/mohammad_snap240.jpg",
+  "photo_source": "https://cs.stanford.edu/people/khansari/"
+ },
+ "p-sassine-ghazi": {
+  "bio": "https://www.synopsys.com/company/management-team/sassine-ghazi-bio.html",
+  "photo": "https://images.synopsys.com/is/image/synopsys/sassine-ghazi-grey-500x500?qlt=82&wid=400",
+  "photo_source": "https://www.synopsys.com/company/management-team/sassine-ghazi-bio.html"
+ },
+ "p-rick-wallace": {
+  "bio": "https://ir.kla.com/company-information/management-team",
+  "photo": "https://d1io3yog0oux5.cloudfront.net/_188dfffe948655771a9ebb5f1b53c52e/klatencor/db/1103/9820/photo_resized.jpg",
+  "photo_source": "https://ir.kla.com/company-information/management-team"
+ },
+ "p-paul-mikesell": {
+  "bio": "https://carbonrobotics.com/leadership",
+  "photo": "https://images.squarespace-cdn.com/content/v1/606b788e71df0270bd2616de/fba5d450-1418-4585-9996-a5107e0ce53c/paul_wae_crop_20220210_122413+%282%29.jpg",
+  "photo_source": "https://carbonrobotics.com/leadership"
+ },
+ "p-mira-murati": {
+  "x": "https://x.com/miramurati",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Guests_at_the_2026_Met_Gala_274_%28Mira_Murati%29.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_274_(Mira_Murati).jpg"
+ },
+ "p-rj-scaringe": {
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/2/26/Rivian_founder_and_CEO_Robert_%22RJ%22_Scaringe_at_the_debut_of_the_Rivian_R1S_SUV_at_the_2018_Los_Angeles_Auto_Show%2C_November_27%2C_2018_%28cropped%29.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Rivian_founder_and_CEO_Robert_%22RJ%22_Scaringe_at_the_debut_of_the_Rivian_R1S_SUV_at_the_2018_Los_Angeles_Auto_Show,_November_27,_2018_(cropped).jpg"
+ },
+ "p-scott-wu": {
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/4/46/Scott_Wu_at_the_2016_ACM-ICPC_World_Finals.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Scott_Wu_at_the_2016_ACM-ICPC_World_Finals.jpg"
+ },
+ "p-michael-truell": {
+  "homepage": "https://mntruell.com/",
+  "github": "https://github.com/truell20",
+  "x": "https://x.com/mntruell",
+  "linkedin": "https://www.linkedin.com/in/michael-t-5b1bbb122"
+ },
+ "p-philipp-wu": {
+  "homepage": "https://wuphilipp.github.io/",
+  "x": "https://x.com/philippswu",
+  "github": "https://github.com/wuphilipp",
+  "scholar": "https://scholar.google.com/citations?user=8j-IC6sAAAAJ",
+  "linkedin": "https://www.linkedin.com/in/wuphilipp",
+  "photo": "https://wuphilipp.github.io/philipp.jpg",
+  "photo_source": "https://wuphilipp.github.io/"
+ },
+ "p-nikolaus-west": {
+  "github": "https://github.com/nikolausWest"
+ },
+ "p-mike-gunter": {
+  "bio": "https://matx.com/jobs"
+ },
+ "p-peng-li": {
+  "bio": "https://www.metax-tech.com/about.html"
+ },
+ "p-nan-cewen": {
+  "homepage": "https://www.mse.tsinghua.edu.cn/info/1024/1618.htm",
+  "photo": "https://www.mse.tsinghua.edu.cn/__local/1/4C/F5/880DBFDC5B73C52E7D8BE487CB2_8D2D2AA5_C130.jpg?e=.jpg",
+  "photo_source": "https://www.mse.tsinghua.edu.cn/info/1024/1618.htm"
+ },
+ "p-sree-ganesan": {
+  "bio": "https://www.d-matrix.ai/about/",
+  "linkedin": "https://www.linkedin.com/in/sree-ganesan-68b5973/",
+  "photo": "https://www.d-matrix.ai/wp-content/uploads/2024/05/sree-ganesan-headshot@2x.png",
+  "photo_source": "https://www.d-matrix.ai/about/"
+ },
+ "p-sudeep-bhoja": {
+  "bio": "https://www.d-matrix.ai/about/",
+  "linkedin": "https://www.linkedin.com/in/sudeep-bhoja-070a111/",
+  "photo": "https://www.d-matrix.ai/wp-content/uploads/2023/08/sudeep-bhoja-headshot@2x.png",
+  "photo_source": "https://www.d-matrix.ai/about/"
+ },
+ "p-vid-jain": {
+  "bio": "https://www.d-matrix.ai/about/",
+  "linkedin": "https://www.linkedin.com/in/vidjain",
+  "photo": "https://www.d-matrix.ai/wp-content/uploads/2026/09/vid-jain-1.jpg",
+  "photo_source": "https://www.d-matrix.ai/about/"
+ },
+ "p-tri-dao": {
+  "homepage": "https://tridao.me/",
+  "bio": "https://www.together.ai/about-us",
+  "linkedin": "https://www.linkedin.com/in/tri-dao-71544155/",
+  "github": "https://github.com/tridao",
+  "photo": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a834488a7141b2ef14f2811_6a8344646c9468c2857841d2_tri-dao-color-nobg.webp",
+  "photo_source": "https://www.together.ai/about-us"
+ },
+ "p-vipul-ved-prakash": {
+  "bio": "https://www.together.ai/about-us",
+  "linkedin": "https://www.linkedin.com/in/vipulved/",
+  "photo": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a84cb9a72106d2e6fa0460b_6a84cb99ccd80e86d3c5e9c2_vipul-ved-prakash-color-nobg-v2.webp",
+  "photo_source": "https://www.together.ai/about-us"
+ },
+ "p-stephen-balaban": {
+  "bio": "https://lambda.com/leadership",
+  "linkedin": "https://www.linkedin.com/in/sbalaban/",
+  "photo": "https://lambda.com/hubfs/Stephen%20Balaban-1.jpg",
+  "photo_source": "https://lambda.com/leadership"
+ },
+ "p-steve-stewart": {
+  "bio": "https://lambda.com/leadership",
+  "linkedin": "https://www.linkedin.com/in/steve-s-9a263613",
+  "photo": "https://lambda.com/hubfs/Steve%20Stewart.jpg",
+  "photo_source": "https://lambda.com/leadership"
+ },
+ "p-thomas-sohmers": {
+  "bio": "https://www.positron.ai/about",
+  "photo": "https://www.positron.ai/assets/team/thomas.avif",
+  "photo_source": "https://www.positron.ai/about"
+ },
+ "p-tilo-schwarz": {
+  "bio": "https://www.nuro.ai/company"
+ },
+ "p-tim-archer": {
+  "bio": "https://www.lamresearch.com/company/company-overview/",
+  "photo": "https://www.lamresearch.com/content/dam/lamresearch/2024/02/Tim_website-500x500.jpg",
+  "photo_source": "https://www.lamresearch.com/company/company-overview/"
+ },
+ "p-tim-daly": {
+  "bio": "https://www.plus.ai/company",
+  "linkedin": "https://www.linkedin.com/in/tim-daly-1b41635/",
+  "photo": "https://www.plus.ai/images/about-2026/team/tim-daly.jpg",
+  "photo_source": "https://www.plus.ai/company"
+ },
+ "p-tony-han": {
+  "bio": "https://weride.ai/about",
+  "photo": "https://webui.weride.ai/webui/tony_lg_2a1a6ea335_596320b3af.jpg",
+  "photo_source": "https://weride.ai/about"
+ },
+ "p-vibhav-altekar": {
+  "bio": "https://www.saronic.com/team",
+  "photo": "https://www.saronic.com/_next/static/media/bio-vib.bfb1206b.jpg",
+  "photo_source": "https://www.saronic.com/team"
+ },
+ "p-vincent-gonguet": {
+  "bio": "https://bedrockrobotics.com/about/team/vincent-gonguet"
+ },
+ "p-vivian-chu": {
+  "bio": "https://www.diligentrobots.com/vivian-chu",
+  "photo": "https://images.squarespace-cdn.com/content/v1/606f1bb0f7e05e3329035ff8/1617988887901-2VC66O71GHCFYLN1CDUV/Vivian-Chu.jpg",
+  "photo_source": "https://www.diligentrobots.com/about"
+ },
+ "p-wahid-nawabi": {
+  "bio": "https://www.avinc.com/team/wahid-nawabi/",
+  "photo": "https://www.avinc.com/wp-content/uploads/2026/04/AV_Headshots_WahidNawabi.webp",
+  "photo_source": "https://www.avinc.com/about/team/"
+ },
+ "p-yoav-hollander": {
+  "bio": "https://www.foretellix.com/about/",
+  "photo": "https://www.foretellix.com/wp-content/uploads/2026/03/yoav-hollander.png",
+  "photo_source": "https://www.foretellix.com/about/"
+ },
+ "p-ziv-binyamini": {
+  "bio": "https://www.foretellix.com/about/",
+  "photo": "https://www.foretellix.com/wp-content/uploads/2026/03/ziv-binyamini.png",
+  "photo_source": "https://www.foretellix.com/about/"
+ },
+ "p-tekedra-mawakana": {
+  "bio": "https://waymo.com/about/",
+  "photo": "https://storage.googleapis.com/waymo-prod-cdn/uploads/08fb42e4744ab574ae8d3f5fc8b15fb7-unnamed.webp",
+  "photo_source": "https://waymo.com/about/"
+ },
+ "p-soumith-chintala": {
+  "homepage": "https://soumith.ch/",
+  "linkedin": "https://linkedin.com/in/soumith",
+  "x": "https://x.com/soumithchintala",
+  "github": "https://github.com/soumith",
+  "scholar": "https://scholar.google.com/citations?user=36ofBJgAAAAJ"
+ },
+ "p-thomas-wolf": {
+  "homepage": "https://thomwolf.io/",
+  "x": "https://x.com/Thom_Wolf",
+  "github": "https://github.com/thomwolf"
+ },
+ "p-wang-he": {
+  "homepage": "https://hughw19.github.io/",
+  "scholar": "https://scholar.google.com/citations?user=roCAWkoAAAAJ",
+  "x": "https://x.com/HughWang19",
+  "photo": "https://oss-cn-beijing.galbot.com/online/blog/wh.jpg",
+  "photo_source": "https://hughw19.github.io/"
+ },
+ "p-zhou-xian": {
+  "homepage": "https://www.zhou-xian.com/",
+  "scholar": "https://scholar.google.com/citations?user=Kbi2t9sAAAAJ",
+  "github": "https://github.com/zhouxian"
+ },
+ "p-th-ophile-gervet": {
+  "homepage": "https://theophilegervet.github.io/",
+  "scholar": "https://scholar.google.com/citations?user=-o8kQPwAAAAJ",
+  "github": "https://github.com/theophilegervet",
+  "linkedin": "https://www.linkedin.com/in/theophile-gervet",
+  "x": "https://x.com/theo_gervet",
+  "photo": "https://theophilegervet.github.io/assets/img/prof_pic.jpg",
+  "photo_source": "https://theophilegervet.github.io/"
+ },
+ "p-yang-zhilin": {
+  "homepage": "https://kimiyoung.github.io/",
+  "scholar": "https://scholar.google.com/citations?user=7qXxyJkAAAAJ",
+  "github": "https://github.com/kimiyoung",
+  "photo": "https://kimiyoung.github.io/img/profilepic4.jpg",
+  "photo_source": "https://kimiyoung.github.io/"
+ },
+ "p-vincent-micheli": {
+  "homepage": "https://vmicheli.github.io/",
+  "x": "https://x.com/micheli_vincent",
+  "github": "https://github.com/vmicheli",
+  "scholar": "https://scholar.google.com/citations?user=Dx7fMZ4AAAAJ",
+  "photo": "https://vmicheli.github.io/images/profilepic.png",
+  "photo_source": "https://vmicheli.github.io/"
+ },
+ "p-tony-zhao": {
+  "homepage": "https://tonyzhaozh.github.io/",
+  "x": "https://x.com/tonyzzhao",
+  "linkedin": "https://www.linkedin.com/in/tony-z-zhao/",
+  "scholar": "https://scholar.google.com/citations?user=DkUUhXEAAAAJ",
+  "photo": "https://tonyzhaozh.github.io/images/tony_21.jpg",
+  "photo_source": "https://tonyzhaozh.github.io/"
+ },
+ "p-yanpei-cao": {
+  "homepage": "https://yanpei.me/",
+  "scholar": "https://scholar.google.com/citations?user=50194vkAAAAJ",
+  "linkedin": "https://www.linkedin.com/in/yanpei-cao-034b8b26",
+  "x": "https://x.com/yanpei_cao",
+  "photo": "https://yanpei.me/assets/img/prof_pic.jpg",
+  "photo_source": "https://yanpei.me/"
+ },
+ "p-simon-kalouche": {
+  "homepage": "https://simonkalouche.com/",
+  "scholar": "https://scholar.google.com/citations?user=ZbupVHkAAAAJ",
+  "x": "https://x.com/simonkalouche",
+  "linkedin": "https://www.linkedin.com/in/simon-kalouche-98883343/",
+  "photo": "https://simonkalouche.com/assets/simon.jpg",
+  "photo_source": "https://simonkalouche.com/"
+ },
+ "p-zhu-jun": {
+  "homepage": "https://ml.cs.tsinghua.edu.cn/~jun/index.shtml",
+  "photo": "https://ml.cs.tsinghua.edu.cn/~jun/images/junzhu.jpg",
+  "photo_source": "https://ml.cs.tsinghua.edu.cn/~jun/index.shtml"
+ },
+ "p-tessa-lau": {
+  "linkedin": "https://www.linkedin.com/in/tessalau"
+ },
+ "p-wang-chuang": {
+  "bio": "https://www.agibot.com/about/team",
+  "photo": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/Team/team-list-img6.png",
+  "photo_source": "https://www.agibot.com/about/team"
+ },
+ "p-yao-maoqing": {
+  "bio": "https://www.agibot.com/about/team",
+  "photo": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/Team/team-list-img4.png",
+  "photo_source": "https://www.agibot.com/about/team"
+ },
+ "p-zheng-yong": {
+  "bio": "https://www.geekplus.com/company/team",
+  "photo": "https://www.geekplus.com/hs-fs/hubfs/%E9%83%91%E5%8B%87-1%201.png?width=531&height=702&name=%E9%83%91%E5%8B%87-1%201.png",
+  "photo_source": "https://www.geekplus.com/company/team"
+ },
+ "p-zheng-li": {
+  "bio": "https://www.jcetglobal.com/en/site/senior-leadership",
+  "photo": "https://www.jcetglobal.com/uploads/2026-10-19/646b64ea36935ba3.png",
+  "photo_source": "https://www.jcetglobal.com/en/site/senior-leadership"
+ },
+ "p-zhao-tongyang": {
+  "bio": "https://www.engineai.com.cn/about-team.html",
+  "photo": "https://cn-engineai-1304599088.cos.ap-guangzhou.myqcloud.com/uploads/upload/images/20251107/b42fbd24c7192e99f2b6748162ff22f7.jpeg",
+  "photo_source": "https://www.engineai.com.cn/about-team.html"
+ },
+ "p-xu-shengdong": {
+  "bio": "https://www.hairobotics.com/company",
+  "photo": "https://www.hairobotics.com/sites/default/files/styles/convert_to_webp/public/2024-02/shengdong-xu_530x530.png.webp?itok=EU4xImpH",
+  "photo_source": "https://www.hairobotics.com/company"
+ },
+ "p-yang-jian": {
+  "bio": "https://www.metax-tech.com/about.html"
+ },
+ "p-tzu-yin-chiu": {
+  "bio": "https://nsig.com/about"
+ },
+ "p-wang-dongsheng": {
+  "bio": "https://www.eswin.com/about.html"
+ },
+ "p-xu-huazhe": {
+  "homepage": "https://iiis.tsinghua.edu.cn/en/People/Faculty/XuHuazhe.htm",
+  "photo": "https://iiis.tsinghua.edu.cn/en/zpyx/xuhuazhe.jpg",
+  "photo_source": "https://iiis.tsinghua.edu.cn/en/People/Faculty/XuHuazhe.htm"
+ },
+ "p-ulrik-stig-hansen": {
+  "bio": "https://encord.com/author/ulrik-stig-hansen/",
+  "linkedin": "https://www.linkedin.com/in/ulrik-stig-hansen-2658273b",
+  "x": "https://x.com/ulrikstighansen",
+  "photo": "https://images.prismic.io/encord/aJMuiaTt2nPbZ5aH_USH.png?auto=format%2Ccompress&fit=max&w=320&h=320",
+  "photo_source": "https://encord.com/author/ulrik-stig-hansen/"
+ },
+ "p-sualeh-asif": {
+  "homepage": "https://www.sualehasif.me/",
+  "x": "https://x.com/sualehasif996",
+  "photo": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/avatars/sualeh-asif-avatar.jpg",
+  "photo_source": "https://cursor.com/en-US/blog/team"
+ },
+ "p-trae-stephens": {
+  "bio": "https://foundersfund.com/team/trae-stephens/",
+  "photo": "https://foundersfund.com/wp-content/uploads/2014/05/Trae.jpg",
+  "photo_source": "https://foundersfund.com/team/trae-stephens/"
+ },
+ "p-tim-latimer": {
+  "bio": "https://fervoenergy.com/team/",
+  "linkedin": "https://linkedin.com/in/timlatimer",
+  "photo": "https://fervoenergy.com/wp-content/uploads/2023/01/Tim-Latimer-683x1024.jpg",
+  "photo_source": "https://fervoenergy.com/team/"
+ },
+ "p-tyler-niday": {
+  "bio": "https://bonsairobotics.ai/about/",
+  "linkedin": "https://www.linkedin.com/in/tyler-niday-16a67650",
+  "photo": "https://bonsairobotics.ai/assets/images/about/team/tyler-niday.webp",
+  "photo_source": "https://bonsairobotics.ai/about/"
+ },
+ "p-tamar-yehoshua": {
+  "bio": "https://www.glean.com/authors/tamar-yehoshua",
+  "photo": "https://cdn.prod.website-files.com/613513981b0efaf850830620/6602b3c8cd0a02b23d66b187_Tamar.webp",
+  "photo_source": "https://www.glean.com/authors/tamar-yehoshua"
+ },
+ "p-winston-weinberg": {
+  "bio": "https://www.harvey.ai/blog/author/winston-weinberg",
+  "photo": "https://cdn.sanity.io/images/07s0r5r6/production/0bdd2883890baae083e9ae8aa69cca67d88c881d-1600x1600.png",
+  "photo_source": "https://www.harvey.ai/blog/author/winston-weinberg"
+ },
+ "p-zach-rash": {
+  "homepage": "https://samueli.ucla.edu/dcab-zach-rash/",
+  "photo": "https://samueli.ucla.edu/wp-content/uploads/samueli/ZachHeadshot.jpg",
+  "photo_source": "https://samueli.ucla.edu/dcab-zach-rash/"
+ },
+ "p-zhao-xing": {
+  "homepage": "https://iiis.tsinghua.edu.cn/en/People/Faculty/ZhaoHang.htm",
+  "github": "https://github.com/hangzhaomit",
+  "photo": "https://iiis.tsinghua.edu.cn/en/zpyx/zhaohang.jpg",
+  "photo_source": "https://iiis.tsinghua.edu.cn/en/People/Faculty/ZhaoHang.htm"
+ },
+ "p-zhao-haijun": {
+  "bio": "https://www.smics.com/en/site/company_info",
+  "photo": "https://smic.cdn.shwebspace.com/uploads/6311ccff/2(2).jpg",
+  "photo_source": "https://www.smics.com/en/site/company_info"
+ },
+ "p-zhou-xinyu": {
+  "x": "https://x.com/zxytim"
+ },
+ "p-yann-lecun": {
+  "x": "https://x.com/ylecun",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Yann_LeCun_-_2025_%28cropped%29.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Yann_LeCun_-_2025_(cropped).jpg",
+  "homepage": "https://cs.nyu.edu/~yann/"
+ },
+ "p-travis-kalanick": {
+  "x": "https://x.com/travisk",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Travis_Kalanick_2014.jpg",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Travis_Kalanick_2014.jpg"
+ },
+ "p-yan-junjie": {
+  "bio": "https://ir.minimax.io/corporate-information/management"
+ },
+ "p-vivek-khanzod": {
+  "bio": "https://ayarlabs.com/leadership/"
+ },
+ "p-tobias-schmieg": {
+  "bio": "https://formenergy.com/team/tobias-schmieg/",
+  "photo": "https://formenergy.com/wp-content/uploads/2025/04/TobiasSchmieg-cropped-795x1024.jpg",
+  "photo_source": "https://formenergy.com/team/tobias-schmieg/"
+ },
+ "p-zhao-yue": {
+  "bio": "https://seer-robotics.ai/about-us"
+ }
+}
