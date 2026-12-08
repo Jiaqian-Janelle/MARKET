@@ -1,0 +1,1694 @@
+{
+ "as_of": "2026-12-07",
+ "access": "https://jiaqian-janelle.github.io/",
+ "note": "Preliminary directory. Vendor descriptions follow the November 2026 vendor census and company sources. Scale figures are as published.",
+ "categories": {
+  "teleop_factory": "Teleoperation and data factories",
+  "egocentric_human": "Egocentric human video",
+  "wearable_mocap": "Wearables, gloves and motion capture",
+  "sim_synthetic": "Simulation and synthetic data",
+  "platform_annotation": "Platforms, tooling and annotation",
+  "cn_data_factory": "China data factories and training grounds",
+  "inhouse_lab": "Labs collecting their own data",
+  "open_dataset": "Open datasets",
+  "marketplace": "Marketplaces"
+ },
+ "records": [
+  {
+   "id": "scale-ai",
+   "name": "Scale AI",
+   "category": "teleop_factory",
+   "region": "US",
+   "one_line": "Robot data collection and labelling, with teleoperation on many robots and egocentric capture rigs.",
+   "sources": [
+    {
+     "title": "Scale AI — Next phase of company evolution, Meta investment (Jun 12, 2025)",
+     "url": "https://scale.com/blog/scale-ai-announces-next-phase-of-company-evolution"
+    },
+    {
+     "title": "Scale AI — Expanding our data engine for physical AI (Sep 24, 2025)",
+     "url": "https://scale.com/blog/physical-ai"
+    },
+    {
+     "title": "TNW — Universal Robots and Scale AI launch UR AI Trainer (Mar 17, 2026)",
+     "url": "https://thenextweb.com/news/universal-robots-and-scale-ai-launch-the-ur-ai-trainer"
+    },
+    {
+     "title": "Scale AI — Physical AI",
+     "url": "https://scale.com/physical-ai"
+    }
+   ],
+   "website": "https://scale.com"
+  },
+  {
+   "id": "galbot",
+   "name": "Galbot 银河通用",
+   "category": "cn_data_factory",
+   "region": "China",
+   "one_line": "Builds wheeled and bipedal general-purpose robots (G1, S1, ET1) driven by its AstraBrain model, trained largely on synthetic data.",
+   "sources": [
+    {
+     "title": "Caixin Global — Galbot raises $362 million in fresh funding, eyes Hong Kong IPO (2026-03-03)",
+     "url": "https://www.caixinglobal.com/2026-03-03/galbot-raises-362-million-in-fresh-funding-eyes-hong-kong-ipo-102418742.html"
+    },
+    {
+     "title": "Humanoids Daily — Galbot company profile (2026)",
+     "url": "https://www.humanoidsdaily.com/companies/galbot"
+    },
+    {
+     "title": "Humanoids Daily — The $1.4 billion sprint: inside China's post-gala humanoid funding frenzy (2026-03-03)",
+     "url": "https://www.humanoidsdaily.com/features/the-1-4-billion-sprint-inside-china-s-post-gala-humanoid-funding-frenzy"
+    },
+    {
+     "title": "Caixin Global — Galbot raises $362 million (2026-03-03)",
+     "url": "https://www.caixinglobal.com/2026-03-03/galbot-raises-362-million-in-fresh-funding-eyes-hong-kong-ipo-102418742.html"
+    }
+   ],
+   "website": "https://galbot.com"
+  },
+  {
+   "id": "paxini",
+   "name": "PaXini 帕西尼",
+   "category": "cn_data_factory",
+   "region": "China",
+   "one_line": "Builds tactile sensors, a 6D tactile chip and tactile dexterous hands for robots, and sells touch data from its own data factories.",
+   "sources": [
+    {
+     "title": "Caixin Global — Robot sensor startup PaXini raises $145 million, tops $1.4 billion valuation (2026-03-07)",
+     "url": "https://www.caixinglobal.com/2026-03-07/robot-sensor-startup-paxini-raises-145-million-tops-14-billion-valuation-102420414.html"
+    },
+    {
+     "title": "Gelonghui — 帕西尼再获B++轮融资 累计超40亿 (2026-09)",
+     "url": "https://m.gelonghui.com/p/6698802"
+    },
+    {
+     "title": "TMTPost — 独家对话帕西尼许晋诚 (2026-04-24)",
+     "url": "https://www.tmtpost.com/7966743.html"
+    },
+    {
+     "title": "PaXini — homepage",
+     "url": "https://www.paxini.com"
+    }
+   ],
+   "website": "https://paxini.com"
+  },
+  {
+   "id": "agibot",
+   "name": "AgiBot",
+   "category": "cn_data_factory",
+   "region": "China",
+   "one_line": "Humanoid maker running large in-house data collection, publisher of the AgiBot World dataset.",
+   "sources": [
+    {
+     "title": "Caixin Global — AgiBot begins Hong Kong IPO process (Jul 2026)",
+     "url": "https://www.caixinglobal.com/2026-07-24/agibot-begins-hong-kong-ipo-process-as-chinas-embodied-ai-startups-race-to-list-102467856.html"
+    },
+    {
+     "title": "Sina Finance — AgiBot starts HK listing, HK$40–50B target (Jul 2026)",
+     "url": "https://finance.sina.com.cn/roll/2026-07-25/doc-iniizerf4362397.shtml"
+    },
+    {
+     "title": "TechNode — AgiBot nears new round at RMB 50B valuation (Oct 2026)",
+     "url": "https://technode.com/2026/10/14/robot-maker-agibot-nears-new-funding-round-at-rmb-50-billion-valuation/"
+    },
+    {
+     "title": "Humanoid Guide — AgiBot H1 2026 revenue nears CNY 2B (Oct 2026)",
+     "url": "https://humanoid.guide/agibot-revenue-nears-2-billion-yuan-as-humanoid-shipments-rise/"
+    }
+   ],
+   "website": "https://agibot.com"
+  },
+  {
+   "id": "xdof",
+   "name": "XDOF",
+   "category": "teleop_factory",
+   "region": "US",
+   "one_line": "Teleoperation rigs and data pipelines for robot labs, co-author of the open ABC-130K dataset.",
+   "sources": [
+    {
+     "title": "TechCrunch — XDOF emerges with $70M (2026-06-17)",
+     "url": "https://techcrunch.com/2026/06/17/collecting-robot-training-data-is-dirty-unglamorous-work-some-ai-labs-are-already-paying-xdof-to-do-it/"
+    },
+    {
+     "title": "Sacra — XDOF profile",
+     "url": "https://sacra.com/c/xdof/"
+    },
+    {
+     "title": "TechCrunch — Some AI labs are already paying XDOF to collect robot data (2026-06-17)",
+     "url": "https://techcrunch.com/2026/06/17/collecting-robot-training-data-is-dirty-unglamorous-work-some-ai-labs-are-already-paying-xdof-to-do-it/"
+    },
+    {
+     "title": "SiliconANGLE — Robotic teleoperation data startup XDOF launches with $70M (2026-06-17)",
+     "url": "https://siliconangle.com/2026/06/17/robotic-teleoperation-data-startup-xdof-launches-70m-funding/"
+    }
+   ],
+   "website": "https://xdof.ai",
+   "funding": "$70M raised, in talks at about $1.2B (reported)"
+  },
+  {
+   "id": "config",
+   "name": "Config",
+   "category": "teleop_factory",
+   "region": "US",
+   "one_line": "Data layer for robot foundation models (100k+ hours of human motion data)",
+   "sources": [
+    {
+     "title": "TechCrunch — Korea's biggest manufacturers back Config (11 May 2026)",
+     "url": "https://techcrunch.com/2026/05/11/koreas-biggest-manufacturers-back-config-the-tsmc-of-robot-data/"
+    },
+    {
+     "title": "Sacra — Config",
+     "url": "https://sacra.com/c/config"
+    },
+    {
+     "title": "TechCrunch — Korea's biggest manufacturers back Config (2026-05-11)",
+     "url": "https://techcrunch.com/2026/05/11/koreas-biggest-manufacturers-back-config-the-tsmc-of-robot-data/"
+    }
+   ],
+   "website": "https://config.inc",
+   "funding": "$27M seed"
+  },
+  {
+   "id": "build-ai",
+   "name": "Build AI",
+   "category": "egocentric_human",
+   "region": "US",
+   "one_line": "Egocentric video of factory workers, publisher of the open Egocentric-100K dataset.",
+   "sources": [
+    {
+     "title": "Humanoids Daily — Build AI scales to 100,000 hours (Dec 19, 2025)",
+     "url": "https://www.humanoidsdaily.com/news/build-ai-scales-to-100-000-hours-as-data-scaling-becomes-robotics-new-frontier"
+    },
+    {
+     "title": "StartupHub.ai — Build AI's $5M bet on human-view robotics (Sep 2025)",
+     "url": "https://www.startuphub.ai/news/build-ais-5m-bet-on-human-view-robotics"
+    },
+    {
+     "title": "Hugging Face — builddotai/Egocentric-100K",
+     "url": "https://huggingface.co/datasets/builddotai/Egocentric-100K"
+    },
+    {
+     "title": "Mike Kalil — The teenager who built the world's largest human-labor dataset",
+     "url": "https://mikekalil.com/blog/build-ai-ecocentric-100k-dataset/"
+    }
+   ],
+   "website": "https://build.ai",
+   "funding": "$15M total including a $5M seed"
+  },
+  {
+   "id": "mecka-ai",
+   "name": "Mecka AI",
+   "category": "wearable_mocap",
+   "region": "US",
+   "one_line": "Captures human motion with its own sensors and iPhones.",
+   "sources": [
+    {
+     "title": "Dealroom — Mecka raises $60M Series B (Oct 2026)",
+     "url": "https://dealroom.co/news/160699-mecka-raises-60m-series-b-to-turn-human-motion-into-robot-training-data/"
+    },
+    {
+     "title": "Fortune — Mecka AI $60M Series A (Jun 2026)",
+     "url": "https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training/"
+    },
+    {
+     "title": "TechCrunch — Mecka nears $500M valuation in Sequoia-led deal (Sep 2026)",
+     "url": "https://techcrunch.com/2026/09/11/mecka-ai-nears-500m-valuation-in-sequoia-led-deal-amid-rush-for-robot-training-data/"
+    },
+    {
+     "title": "Sequoia — Partnering with Mecka (Oct 2026)",
+     "url": "https://sequoiacap.com/article/partnering-with-mecka"
+    }
+   ],
+   "website": "https://mecka.ai",
+   "funding": "$60M Series B (Oct 2026)"
+  },
+  {
+   "id": "genesis-ai",
+   "name": "Genesis AI",
+   "category": "sim_synthetic",
+   "region": "US",
+   "one_line": "Open-source Genesis simulator for generating robot training data, plus its own models and hand.",
+   "sources": [
+    {
+     "title": "TechCrunch — Genesis AI raises $500M (Nov 2026)",
+     "url": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/"
+    },
+    {
+     "title": "The Robot Report — Genesis AI introduces GENE foundation model (May 2026)",
+     "url": "https://www.therobotreport.com/genesis-ai-introduces-gene-foundation-model-more-dexterous-manipulation/"
+    },
+    {
+     "title": "Genesis AI — GENE-26.5 blog",
+     "url": "https://www.genesis.ai/blog/gene-26-5-advancing-robotic-manipulation-to-human-level"
+    },
+    {
+     "title": "Genesis AI — homepage",
+     "url": "https://genesis.ai"
+    }
+   ],
+   "website": "https://genesis.ai"
+  },
+  {
+   "id": "applied-intuition",
+   "name": "Applied Intuition",
+   "category": "sim_synthetic",
+   "region": "US",
+   "one_line": "Simulation and validation software, expanding from vehicles into physical AI.",
+   "sources": [
+    {
+     "title": "Applied Intuition — Series F at $15B valuation (Jun 17, 2025)",
+     "url": "https://www.appliedintuition.com/news/series-f"
+    },
+    {
+     "title": "AI Weekly — Applied Intuition in talks to raise $1.5B at $30B, citing Bloomberg (Nov 11, 2026)",
+     "url": "https://aiweekly.co/alerts/applied-intuition-in-talks-to-raise-15b-at-30b-valuation"
+    },
+    {
+     "title": "FourWeekMBA — Applied Intuition eyes $30B value (Nov 2026)",
+     "url": "https://fourweekmba.com/ai-applied-intuition-eyes-30b-value-54x-its-2026-sales-target/"
+    },
+    {
+     "title": "Sacra — Applied Intuition",
+     "url": "https://sacra.com/c/applied-intuition/"
+    }
+   ],
+   "website": "https://appliedintuition.com"
+  },
+  {
+   "id": "world-labs",
+   "name": "World Labs",
+   "category": "sim_synthetic",
+   "region": "US",
+   "one_line": "Generates persistent, exportable 3D worlds (Marble) that can serve as simulation scenes.",
+   "sources": [
+    {
+     "title": "AMD IR — AMD to acquire World Labs (Sep 28, 2026)",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1299/amd-acquire-world-labs-to-advance-the-future-of-ai-compute"
+    },
+    {
+     "title": "HPCwire — AMD completes acquisition of World Labs (Nov 16, 2026)",
+     "url": "https://www.hpcwire.com/aiwire/2026/11/16/amd-completes-acquisition-of-world-labs/"
+    },
+    {
+     "title": "World Labs — Funding 2026 (Feb 18, 2026)",
+     "url": "https://www.worldlabs.ai/blog/funding-2026"
+    },
+    {
+     "title": "Reuters via Yahoo Finance — World Labs raises $1B (Feb 18, 2026)",
+     "url": "https://finance.yahoo.com/news/ai-pioneer-fei-fei-lis-202957884.html"
+    }
+   ],
+   "website": "https://worldlabs.ai"
+  },
+  {
+   "id": "encord",
+   "name": "Encord",
+   "category": "platform_annotation",
+   "region": "Europe and UK",
+   "one_line": "Data curation and annotation platform for physical AI",
+   "sources": [
+    {
+     "title": "Encord — $60M Series C announcement (2026-02-26)",
+     "url": "https://encord.com/blog/encord-announces-60-million-series-c"
+    },
+    {
+     "title": "Sacra — Encord profile",
+     "url": "https://sacra.com/c/encord"
+    },
+    {
+     "title": "Encord — homepage",
+     "url": "https://encord.com/"
+    },
+    {
+     "title": "UKTN — Encord founder Ulrik Stig Hansen interview (2022-04-08)",
+     "url": "https://www.uktech.news/news/founder-interviews/encord-founder-ulrik-stig-hansen-20220408"
+    }
+   ],
+   "website": "https://encord.com",
+   "funding": "$110M total"
+  },
+  {
+   "id": "foxglove",
+   "name": "Foxglove",
+   "category": "platform_annotation",
+   "region": "US",
+   "one_line": "De facto standard for robot logging and visualization",
+   "sources": [
+    {
+     "title": "Business Wire — Foxglove raises $40M Series B (12 Nov 2025)",
+     "url": "https://www.businesswire.com/news/home/20251112126106/en/Foxglove-Raises-%2440-Million-Series-B-to-Power-the-Future-of-Physical-AI"
+    },
+    {
+     "title": "The Robot Report — Foxglove raises $40M (12 Nov 2025)",
+     "url": "https://www.therobotreport.com/foxglove-raises-40m-scale-data-platform-roboticists/"
+    },
+    {
+     "title": "Foxglove — homepage",
+     "url": "https://foxglove.dev/"
+    },
+    {
+     "title": "TechCrunch — Foxglove raises $16M to build dev infrastructure for robots (2022-10-11)",
+     "url": "https://techcrunch.com/2022/10/11/foxglove-raises-16m-to-build-dev-infrastructure-for-robots/amp/"
+    }
+   ],
+   "website": "https://foxglove.dev"
+  },
+  {
+   "id": "rerun",
+   "name": "Rerun",
+   "category": "platform_annotation",
+   "region": "Europe and UK",
+   "one_line": "Open-source multimodal data visualization, used by LeRobot",
+   "sources": [
+    {
+     "title": "GlobeNewswire — Rerun raises $17M (2025-03-20)",
+     "url": "https://www.globenewswire.com/news-release/2025/03/20/3046617/0/en/Rerun-Raises-17M-to-Build-the-Data-Infrastructure-Powering-the-Physical-AI-Revolution.html"
+    },
+    {
+     "title": "TechCrunch — Rerun revs up with $17M seed (2025-03-20)",
+     "url": "https://techcrunch.com/2025/03/20/reruns-open-source-ai-platform-for-robots-drones-and-cars-revs-up-with-17m-seed/"
+    },
+    {
+     "title": "TechCrunch — Rerun's open-source AI platform revs up with $17M seed (2025-03-20)",
+     "url": "https://techcrunch.com/2025/03/20/reruns-open-source-ai-platform-for-robots-drones-and-cars-revs-up-with-17m-seed/"
+    }
+   ],
+   "website": "https://rerun.io"
+  },
+  {
+   "id": "hugging-face-lerobot",
+   "name": "Hugging Face LeRobot",
+   "category": "platform_annotation",
+   "region": "US",
+   "one_line": "Open hub for VLA datasets and models (SmolVLA)",
+   "sources": [
+    {
+     "title": "Hugging Face — LeRobot organisation page (accessed Dec 2026)",
+     "url": "https://huggingface.co/lerobot"
+    },
+    {
+     "title": "Hugging Face — LeRobot organization page",
+     "url": "https://huggingface.co/lerobot"
+    },
+    {
+     "title": "Wikipedia — Hugging Face",
+     "url": "https://en.wikipedia.org/wiki/Hugging_Face"
+    }
+   ],
+   "website": "https://huggingface.co"
+  },
+  {
+   "id": "physical-intelligence",
+   "name": "Physical Intelligence",
+   "category": "inhouse_lab",
+   "region": "US",
+   "one_line": "Robot foundation models (π0 to π0.7) built on its own large teleoperation corpus.",
+   "sources": [
+    {
+     "title": "AI Weekly (citing Bloomberg) — PI lines up $1B at $20B (2026-10-27)",
+     "url": "https://aiweekly.co/alerts/physical-intelligence-lines-up-1b-round-at-20b-nearly-doubling-may-valuation"
+    },
+    {
+     "title": "The Robotics Media — PI closes ~$1B at $11B+, Founders Fund lead (2026-06-01)",
+     "url": "https://theroboticsmedia.com/article/physical-intelligence-1-billion-series-11-billion-valuation-founders-fund"
+    },
+    {
+     "title": "Revenue Memo — Physical Intelligence funding, every round (2026-10-14)",
+     "url": "https://www.revenuememo.com/p/physical-intelligence-funding"
+    },
+    {
+     "title": "Physical Intelligence — homepage",
+     "url": "https://www.pi.website"
+    }
+   ],
+   "website": "https://pi.website"
+  },
+  {
+   "id": "tesla-optimus",
+   "name": "Tesla Optimus",
+   "category": "inhouse_lab",
+   "region": "US",
+   "one_line": "Optimus humanoid programme with early production in Fremont.",
+   "sources": [
+    {
+     "title": "TechCrunch — Tesla starts Optimus production in California (Oct 21, 2026)",
+     "url": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/"
+    },
+    {
+     "title": "Humanoid.guide — Tesla confirms Optimus production, targets late 2027 sales (Oct 22, 2026)",
+     "url": "https://humanoid.guide/tesla-confirms-optimus-production-targets-late-2027-sales/"
+    },
+    {
+     "title": "Tesla — AI & Robotics",
+     "url": "https://www.tesla.com/AI"
+    },
+    {
+     "title": "Wikipedia — Optimus (robot)",
+     "url": "https://en.wikipedia.org/wiki/Optimus_(robot)"
+    }
+   ],
+   "website": "https://tesla.com"
+  },
+  {
+   "id": "dyna-robotics",
+   "name": "Dyna Robotics",
+   "category": "inhouse_lab",
+   "region": "US",
+   "one_line": "Commercial robot model DYNA-1 with RL reward modelling.",
+   "sources": [
+    {
+     "title": "The Robot Report — Dyna Robotics closes $120M round (2025-09-16)",
+     "url": "https://www.therobotreport.com/dyna-robotics-closes-120m-funding-round-to-scale-robotics-foundation-model/"
+    },
+    {
+     "title": "Sacra — Dyna Robotics",
+     "url": "https://sacra.com/c/dyna-robotics"
+    },
+    {
+     "title": "Dealroom (citing Business Insider) — Dyna in talks to raise $300M at $3B (2026-12-04)",
+     "url": "https://dealroom.co/news/178943-dyna-robotics-in-talks-to-raise-300m-at-3b-valuation/"
+    },
+    {
+     "title": "Dyna Robotics — homepage",
+     "url": "https://www.dyna.co"
+    }
+   ],
+   "website": "https://dyna.co"
+  },
+  {
+   "id": "generalist-ai",
+   "name": "Generalist AI",
+   "category": "inhouse_lab",
+   "region": "US",
+   "one_line": "GEN-1 robot model, trained mostly on human data captured with wearables.",
+   "sources": [
+    {
+     "title": "SiliconANGLE — Generalist AI raises $400M at $2B valuation (2026-06-04)",
+     "url": "https://siliconangle.com/2026/06/04/generalist-ai-raises-400m-2b-valuation-build-general-intelligence-real-world/"
+    },
+    {
+     "title": "Sacra — Generalist profile",
+     "url": "https://sacra.com/c/generalist/"
+    },
+    {
+     "title": "The Robot Report — Generalist introduces GEN-1 (2026-04-03)",
+     "url": "https://www.therobotreport.com/generalist-introduces-gen-1-general-purpose-model-for-physical-ai/"
+    },
+    {
+     "title": "Generalist AI — homepage",
+     "url": "https://generalistai.com"
+    }
+   ],
+   "website": "https://generalistai.com"
+  },
+  {
+   "id": "skild-ai",
+   "name": "Skild AI",
+   "category": "inhouse_lab",
+   "region": "US",
+   "one_line": "Cross-embodiment robot model (Skild Brain).",
+   "sources": [
+    {
+     "title": "Business Wire via StreetInsider — Skild AI raises $1.4B, now valued over $14B (Jan 14, 2026)",
+     "url": "https://www.streetinsider.com/Business+Wire/Skild+AI+Raises+%241.4B%2C+Now+Valued+Over+%2414B/25848129.html"
+    },
+    {
+     "title": "TNW — Skild AI $100M run-rate",
+     "url": "https://thenextweb.com/news/skild-ai-100m-run-rate-eu-rules"
+    },
+    {
+     "title": "Robotics & Automation News — Skild AI reaches $100M ARR (Sep 18, 2026)",
+     "url": "https://roboticsandautomationnews.com/2026/09/18/skild-ai-reaches-100-million-in-annual-recurring-revenue-after-10-months/104958/"
+    },
+    {
+     "title": "Skild AI — homepage",
+     "url": "https://www.skild.ai"
+    }
+   ],
+   "website": "https://skild.ai"
+  },
+  {
+   "id": "claru",
+   "name": "Claru",
+   "category": "egocentric_human",
+   "region": "Not stated",
+   "one_line": "Egocentric video and trajectory collection.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "micro1",
+   "name": "micro1",
+   "category": "egocentric_human",
+   "region": "US",
+   "one_line": "Robot video capture and annotation with home collectors.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "alignerr",
+   "name": "Alignerr",
+   "category": "egocentric_human",
+   "region": "US",
+   "one_line": "Home robot task video recorded by contributors.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "hireart",
+   "name": "HireArt",
+   "category": "teleop_factory",
+   "region": "US",
+   "one_line": "Teleoperator staffing for robot data collection.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "rws-trainai",
+   "name": "RWS TrainAI",
+   "category": "platform_annotation",
+   "region": "Europe and UK",
+   "one_line": "Data collection, annotation and validation.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "telus-digital",
+   "name": "TELUS Digital",
+   "category": "teleop_factory",
+   "region": "Other",
+   "one_line": "Teleoperation and robot video review.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "alten-technology-usa",
+   "name": "ALTEN Technology USA",
+   "category": "teleop_factory",
+   "region": "US",
+   "one_line": "Teleoperation with Vision Pro and motion capture.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "ay-robots",
+   "name": "AY Robots",
+   "category": "teleop_factory",
+   "region": "Europe and UK",
+   "one_line": "Teleoperation and simulated demonstrations.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "doordash-tasks",
+   "name": "DoorDash Tasks",
+   "category": "egocentric_human",
+   "region": "US",
+   "one_line": "Courier-filmed task videos in selected US locations.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "figure-index",
+   "name": "Figure Index",
+   "category": "egocentric_human",
+   "region": "US",
+   "one_line": "Home and labour task videos from creators.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "fs-studio",
+   "name": "FS Studio",
+   "category": "teleop_factory",
+   "region": "US",
+   "one_line": "Teleoperation data floors with on-site teams.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "handshake-ai",
+   "name": "Handshake AI",
+   "category": "platform_annotation",
+   "region": "US",
+   "one_line": "AI training work through a large expert network.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "human-archive",
+   "name": "Human Archive",
+   "category": "egocentric_human",
+   "region": "Not stated",
+   "one_line": "Egocentric data from 1,000+ headsets.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "keywords-studios",
+   "name": "Keywords Studios",
+   "category": "wearable_mocap",
+   "region": "Europe and UK",
+   "one_line": "Motion capture and a teleoperation lab.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "lightwheel",
+   "name": "Lightwheel 光轮智能",
+   "category": "sim_synthetic",
+   "region": "China",
+   "one_line": "Simulation assets, egocentric data and evaluation.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "maxinsights",
+   "name": "Maxinsights",
+   "category": "egocentric_human",
+   "region": "Not stated",
+   "one_line": "Head, wrist and chest camera capture in real work by 5,000+ contractors.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ],
+   "funding": "$30M seed"
+  },
+  {
+   "id": "mercor",
+   "name": "Mercor",
+   "category": "egocentric_human",
+   "region": "US",
+   "one_line": "Egocentric household data collection.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "waffle-video-grid",
+   "name": "Waffle Video (GRID)",
+   "category": "marketplace",
+   "region": "Not stated",
+   "one_line": "First-person video marketplace.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "appen",
+   "name": "Appen",
+   "category": "egocentric_human",
+   "region": "Other",
+   "one_line": "Egocentric, lidar and driving data from its own facilities.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "axis-robotics",
+   "name": "Axis Robotics",
+   "category": "sim_synthetic",
+   "region": "Not stated",
+   "one_line": "Simulation, egocentric and human-in-the-loop data.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "bones-studio",
+   "name": "Bones Studio",
+   "category": "wearable_mocap",
+   "region": "Not stated",
+   "one_line": "Motion capture library (BONES-SEED).",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "centific",
+   "name": "Centific",
+   "category": "teleop_factory",
+   "region": "US",
+   "one_line": "Robot and human demonstrations (HumanoidIQ).",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "cortex-ai",
+   "name": "Cortex AI",
+   "category": "egocentric_human",
+   "region": "US",
+   "one_line": "Workplace egocentric dataset.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "egolab-ai",
+   "name": "Egolab.AI",
+   "category": "egocentric_human",
+   "region": "Not stated",
+   "one_line": "Factory point-of-view video.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "firsthand",
+   "name": "Firsthand",
+   "category": "egocentric_human",
+   "region": "US",
+   "one_line": "Custom first-person datasets.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "imerit",
+   "name": "iMerit",
+   "category": "platform_annotation",
+   "region": "US",
+   "one_line": "Annotation for robotics and agriculture data.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "innodata",
+   "name": "Innodata",
+   "category": "platform_annotation",
+   "region": "US",
+   "one_line": "Egocentric labelling and robotics data.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "instawork",
+   "name": "Instawork",
+   "category": "egocentric_human",
+   "region": "US",
+   "one_line": "Housework video from gig workers.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "kognic",
+   "name": "Kognic",
+   "category": "platform_annotation",
+   "region": "Europe and UK",
+   "one_line": "Sensor-fusion labelling.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "labelbox",
+   "name": "Labelbox",
+   "category": "platform_annotation",
+   "region": "US",
+   "one_line": "Egocentric and teleoperation data, multi-view rigs.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "luel",
+   "name": "Luel",
+   "category": "marketplace",
+   "region": "Not stated",
+   "one_line": "Rights-cleared data marketplace.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ],
+   "funding": "$31.2M (Lightspeed)"
+  },
+  {
+   "id": "memories-ai",
+   "name": "Memories.ai",
+   "category": "egocentric_human",
+   "region": "US",
+   "one_line": "First-person video collection.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "microagi",
+   "name": "microagi",
+   "category": "wearable_mocap",
+   "region": "Not stated",
+   "one_line": "Physical task video with sensor gloves.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ],
+   "funding": "$55M seed"
+  },
+  {
+   "id": "objectways",
+   "name": "Objectways",
+   "category": "egocentric_human",
+   "region": "Not stated",
+   "one_line": "Egocentric and teleoperation data.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "perle",
+   "name": "Perle",
+   "category": "egocentric_human",
+   "region": "Not stated",
+   "one_line": "Egocentric contributor video across several countries.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "prismax",
+   "name": "PrismaX",
+   "category": "teleop_factory",
+   "region": "Not stated",
+   "one_line": "Teleoperation and egocentric episodes.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "prolific",
+   "name": "Prolific",
+   "category": "egocentric_human",
+   "region": "Europe and UK",
+   "one_line": "Commissioned egocentric and manipulation recordings.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "ropedia",
+   "name": "Ropedia",
+   "category": "wearable_mocap",
+   "region": "Not stated",
+   "one_line": "Head-worn capture of video, depth, hands and gaze.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ],
+   "funding": "$30M pre-A"
+  },
+  {
+   "id": "sensei-robotics",
+   "name": "Sensei Robotics",
+   "category": "teleop_factory",
+   "region": "US",
+   "one_line": "Contractor demonstrations.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "shaip",
+   "name": "Shaip",
+   "category": "wearable_mocap",
+   "region": "US",
+   "one_line": "Egocentric VR motion capture.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "tsmg",
+   "name": "TSMG",
+   "category": "teleop_factory",
+   "region": "US",
+   "one_line": "On-site teleoperators in Milpitas, California.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "uber-ai-solutions",
+   "name": "Uber AI Solutions",
+   "category": "platform_annotation",
+   "region": "US",
+   "one_line": "Lidar and multi-sensor labelling (Segments.ai).",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "vision-lab",
+   "name": "Vision Lab",
+   "category": "egocentric_human",
+   "region": "Not stated",
+   "one_line": "Factory production-floor data.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "1618-robotics",
+   "name": "1618 Robotics",
+   "category": "egocentric_human",
+   "region": "Not stated",
+   "one_line": "First-person video.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "asimov",
+   "name": "Asimov",
+   "category": "wearable_mocap",
+   "region": "US",
+   "one_line": "Human movement data.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "cntxt-ai",
+   "name": "CNTXT AI",
+   "category": "wearable_mocap",
+   "region": "Middle East",
+   "one_line": "Motion-sensor suits and head cameras in Dubai and Abu Dhabi.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "deepen-ai",
+   "name": "Deepen AI",
+   "category": "platform_annotation",
+   "region": "US",
+   "one_line": "Sensor-fusion annotation.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "defined-ai",
+   "name": "Defined.ai",
+   "category": "egocentric_human",
+   "region": "US",
+   "one_line": "Egocentric household dataset.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "digital-divide-data",
+   "name": "Digital Divide Data",
+   "category": "platform_annotation",
+   "region": "US",
+   "one_line": "Stereo egocentric data and VLA annotation.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "haitian-ruisheng",
+   "name": "Haitian Ruisheng 海天瑞声",
+   "category": "platform_annotation",
+   "region": "China",
+   "one_line": "AI training datasets.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "kinetic-blocks",
+   "name": "Kinetic Blocks",
+   "category": "marketplace",
+   "region": "Not stated",
+   "one_line": "Humanoid data marketplace, beta since Sep 2026.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "opentrain-ai",
+   "name": "OpenTrain AI",
+   "category": "egocentric_human",
+   "region": "Not stated",
+   "one_line": "Home robot video.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "pangeanic",
+   "name": "Pangeanic",
+   "category": "egocentric_human",
+   "region": "Europe and UK",
+   "one_line": "Egocentric video.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "robo-ai",
+   "name": "Robo.ai",
+   "category": "teleop_factory",
+   "region": "Middle East",
+   "one_line": "RGB-D, trajectory and tactile data.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "sama",
+   "name": "Sama",
+   "category": "platform_annotation",
+   "region": "US",
+   "one_line": "Multi-sensor annotation for up to 14 sensors.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "transperfect-dataforce",
+   "name": "TransPerfect DataForce",
+   "category": "teleop_factory",
+   "region": "US",
+   "one_line": "Teleoperation and annotation.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "turing-data-services",
+   "name": "Turing (data services)",
+   "category": "platform_annotation",
+   "region": "US",
+   "one_line": "Synthetic, teleoperation, motion capture and data enrichment.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "welo-data",
+   "name": "Welo Data",
+   "category": "platform_annotation",
+   "region": "Not stated",
+   "one_line": "Managed data collection.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "toloka",
+   "name": "Toloka",
+   "category": "egocentric_human",
+   "region": "Europe and UK",
+   "one_line": "Open egocentric dataset HomER across 17 task categories.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "midcentury",
+   "name": "Midcentury",
+   "category": "egocentric_human",
+   "region": "US",
+   "one_line": "First-person human action data.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ],
+   "funding": "$15M seed"
+  },
+  {
+   "id": "hub-labs",
+   "name": "Hub Labs",
+   "category": "egocentric_human",
+   "region": "US",
+   "one_line": "Skilled-trade egocentric video.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "open-x-embodiment",
+   "name": "Open X-Embodiment",
+   "category": "open_dataset",
+   "region": "Global",
+   "one_line": "Over 1M trajectories, 160k tasks and 527 skills across 22+ robots.",
+   "sources": [
+    {
+     "title": "Open X-Embodiment project",
+     "url": "https://robotics-transformer-x.github.io/"
+    }
+   ],
+   "episodes": 1000000
+  },
+  {
+   "id": "droid",
+   "name": "DROID",
+   "category": "open_dataset",
+   "region": "Global",
+   "one_line": "76k teleoperated Franka trajectories in 564 scenes from 13 institutions, plus 16k failed attempts.",
+   "sources": [
+    {
+     "title": "DROID dataset",
+     "url": "https://droid-dataset.github.io/"
+    }
+   ],
+   "hours": 350,
+   "episodes": 76000
+  },
+  {
+   "id": "agibot-world-beta",
+   "name": "AgiBot World Beta",
+   "category": "open_dataset",
+   "region": "China",
+   "one_line": "Over 1M dual-arm humanoid trajectories across 100+ scenarios and 200+ task types.",
+   "sources": [
+    {
+     "title": "AgiBot World Beta (Hugging Face)",
+     "url": "https://huggingface.co/datasets/agibot-world/AgiBotWorld-Beta"
+    }
+   ],
+   "hours": 2976,
+   "episodes": 1000000,
+   "license": "CC BY-NC-SA 4.0"
+  },
+  {
+   "id": "abc-130k",
+   "name": "ABC-130K",
+   "category": "open_dataset",
+   "region": "Global",
+   "one_line": "134,806 bimanual episodes over 195 tasks from Berkeley, MIT, Amazon FAR, XDOF and CMU.",
+   "sources": [
+    {
+     "title": "Scalable Behavior Cloning with Open Data (arXiv 2606.27375)",
+     "url": "https://arxiv.org/pdf/2606.27375"
+    }
+   ],
+   "hours": 3553,
+   "episodes": 134806
+  },
+  {
+   "id": "robomind-2-0",
+   "name": "RoboMIND 2.0",
+   "category": "open_dataset",
+   "region": "China",
+   "one_line": "310k trajectories over 739 tasks on several robots, tactile on a subset.",
+   "sources": [
+    {
+     "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
+     "url": "https://arxiv.org/pdf/2611.13610",
+     "date": "2026-11"
+    }
+   ],
+   "episodes": 310000
+  },
+  {
+   "id": "galaxea-open-world",
+   "name": "Galaxea Open-World",
+   "category": "open_dataset",
+   "region": "China",
+   "one_line": "100k bimanual trajectories across 150 task categories.",
+   "sources": [
+    {
+     "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
+     "url": "https://arxiv.org/pdf/2611.13610",
+     "date": "2026-11"
+    }
+   ],
+   "hours": 500,
+   "episodes": 100000
+  },
+  {
+   "id": "yubi",
+   "name": "YUBI",
+   "category": "open_dataset",
+   "region": "Global",
+   "one_line": "1.2M episodes from handheld grippers over 119 tasks.",
+   "sources": [
+    {
+     "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
+     "url": "https://arxiv.org/pdf/2611.13610",
+     "date": "2026-11"
+    }
+   ],
+   "hours": 8400,
+   "episodes": 1200000
+  },
+  {
+   "id": "vtouch",
+   "name": "VTouch++",
+   "category": "open_dataset",
+   "region": "Global",
+   "one_line": "120k+ episodes with tactile signals over 380+ tasks.",
+   "sources": [
+    {
+     "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
+     "url": "https://arxiv.org/pdf/2611.13610",
+     "date": "2026-11"
+    }
+   ],
+   "hours": 1000,
+   "episodes": 120000
+  },
+  {
+   "id": "humanoid-everyday",
+   "name": "Humanoid Everyday",
+   "category": "open_dataset",
+   "region": "Global",
+   "one_line": "10.3k humanoid trajectories over 260 tasks with tactile signals.",
+   "sources": [
+    {
+     "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
+     "url": "https://arxiv.org/pdf/2611.13610",
+     "date": "2026-11"
+    }
+   ],
+   "episodes": 10300
+  },
+  {
+   "id": "airoa-moma",
+   "name": "AIRoA MoMa",
+   "category": "open_dataset",
+   "region": "Global",
+   "one_line": "25k mobile manipulation episodes with force and torque.",
+   "sources": [
+    {
+     "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
+     "url": "https://arxiv.org/pdf/2611.13610",
+     "date": "2026-11"
+    }
+   ],
+   "hours": 94,
+   "episodes": 25000
+  },
+  {
+   "id": "gr00t-x-embodiment-sim",
+   "name": "GR00T X-Embodiment-Sim",
+   "category": "open_dataset",
+   "region": "Global",
+   "one_line": "Simulated trajectories for Franka, GR-1 and Unitree G1 (1.91 TB).",
+   "sources": [
+    {
+     "title": "NVIDIA PhysicalAI-Robotics-GR00T-X-Embodiment-Sim (Hugging Face)",
+     "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim"
+    }
+   ],
+   "license": "CC BY 4.0"
+  },
+  {
+   "id": "ego4d",
+   "name": "Ego4D",
+   "category": "open_dataset",
+   "region": "Global",
+   "one_line": "Daily-activity egocentric video from many countries.",
+   "sources": [
+    {
+     "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
+     "url": "https://arxiv.org/pdf/2611.13610",
+     "date": "2026-11"
+    }
+   ],
+   "hours": 3700,
+   "license": "Licence agreement"
+  },
+  {
+   "id": "ego-exo4d",
+   "name": "Ego-Exo4D",
+   "category": "open_dataset",
+   "region": "Global",
+   "one_line": "Skilled activities filmed from first-person and outside views.",
+   "sources": [
+    {
+     "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
+     "url": "https://arxiv.org/pdf/2611.13610",
+     "date": "2026-11"
+    }
+   ],
+   "hours": 1286,
+   "license": "Licence agreement"
+  },
+  {
+   "id": "egodex-apple",
+   "name": "EgoDex (Apple)",
+   "category": "open_dataset",
+   "region": "Global",
+   "one_line": "Dexterous tabletop manipulation with 3D hand pose, 90M frames.",
+   "sources": [
+    {
+     "title": "EgoDex licence explained",
+     "url": "https://www.cloudpano.com/blog/egodex-license-explained"
+    }
+   ],
+   "hours": 829,
+   "license": "CC BY-NC-ND"
+  },
+  {
+   "id": "egoverse",
+   "name": "EgoVerse",
+   "category": "open_dataset",
+   "region": "Global",
+   "one_line": "Lab and real-world manipulation video pooled from several collectors.",
+   "sources": [
+    {
+     "title": "EgoVerse (arXiv 2604.07607)",
+     "url": "https://arxiv.org/abs/2604.07607"
+    }
+   ],
+   "hours": 1362
+  },
+  {
+   "id": "egocentric-100k",
+   "name": "Egocentric-100K",
+   "category": "open_dataset",
+   "region": "Global",
+   "one_line": "Factory manual labour filmed from the worker's view.",
+   "sources": [
+    {
+     "title": "Humanoids Daily, Build AI scales to 100,000 hours",
+     "url": "https://www.humanoidsdaily.com/news/build-ai-scales-to-100-000-hours-as-data-scaling-becomes-robotics-new-frontier"
+    }
+   ],
+   "hours": 100405,
+   "license": "Apache 2.0"
+  },
+  {
+   "id": "hubego-100k",
+   "name": "HubEgo-100K",
+   "category": "open_dataset",
+   "region": "Global",
+   "one_line": "Skilled-trade egocentric video at 1080p with 100 Hz IMU, 72,754 clips in the first release.",
+   "sources": [
+    {
+     "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
+     "url": "https://arxiv.org/pdf/2611.13610",
+     "date": "2026-11"
+    }
+   ],
+   "hours": 10124,
+   "episodes": 72754
+  },
+  {
+   "id": "open-aoe",
+   "name": "Open-AoE",
+   "category": "open_dataset",
+   "region": "Global",
+   "one_line": "Everyday manipulation video.",
+   "sources": [
+    {
+     "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
+     "url": "https://arxiv.org/pdf/2611.13610",
+     "date": "2026-11"
+    }
+   ],
+   "hours": 2000
+  },
+  {
+   "id": "lumine-2-gameplay",
+   "name": "Lumine 2 gameplay",
+   "category": "open_dataset",
+   "region": "Global",
+   "one_line": "1080p60 gameplay with keyboard and mouse actions across 134 games.",
+   "sources": [
+    {
+     "title": "Lumine 2 (arXiv 2612.02332)",
+     "url": "https://arxiv.org/html/2612.02332"
+    }
+   ],
+   "hours": 8788
+  },
+  {
+   "id": "emg-1-encord",
+   "name": "EMG-1 (Encord)",
+   "category": "open_dataset",
+   "region": "Global",
+   "one_line": "Open dataset pairing manipulation with muscle (EMG) signals.",
+   "sources": [
+    {
+     "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
+     "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
+     "date": "2026-11"
+    }
+   ],
+   "hours": 300
+  }
+ ]
+}
