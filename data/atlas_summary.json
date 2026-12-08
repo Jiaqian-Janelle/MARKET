@@ -135,7 +135,7 @@
    "tag": "Last 90 days",
    "color": "teal",
    "main": {
-    "value": "Autonomous machines",
+    "value": "Semiconductors",
     "label": "Most active segment by news, filings and deals, recent items weighted more",
     "source": "Physical AI Atlas · terminal",
     "url": "https://jiaqian-janelle.github.io/MARKET/#terminal"
@@ -144,52 +144,52 @@
     "type": "bars",
     "rows": [
      {
-      "k": "Machines",
-      "v": "40",
+      "k": "Chips",
+      "v": "940",
       "pct": 100,
       "hi": true
      },
      {
-      "k": "Chips",
-      "v": "16",
-      "pct": 40,
+      "k": "Machines",
+      "v": "796",
+      "pct": 85,
       "hi": false
      },
      {
       "k": "AI models",
-      "v": "11",
+      "v": "449",
+      "pct": 48,
+      "hi": false
+     },
+     {
+      "k": "Compute",
+      "v": "264",
       "pct": 28,
       "hi": false
      },
      {
-      "k": "Ecosystem",
-      "v": "4",
-      "pct": 10,
-      "hi": false
-     },
-     {
-      "k": "Materials",
-      "v": "1",
-      "pct": 4,
+      "k": "Energy",
+      "v": "259",
+      "pct": 28,
       "hi": false
      }
     ]
    },
    "foot": [
     {
-     "k": "AMD acquires robotics simulation developer Robotec.ai",
-     "v": "M&A · 2026-12",
-     "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/"
-    },
-    {
-     "k": "11 Companies Raised More Than Half Of November’s $50B In Startup…",
-     "v": "Funding · 2026-12",
-     "url": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/"
-    },
-    {
-     "k": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A…",
+     "k": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI)…",
      "v": "Listing · 2026-12",
-     "url": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/"
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT1ZqR2tCOFNsRzNLbUlyakw0aE5SYlhhaDNQOHRhN3gyM1pzckt2VV9tblZ1TmlucmxIaGVOYXBtSmk0T05YSFZGZE9PZVM3TFFKcC1kN1VRY2hWMHdkeUgzN21SOHRhaVdKcHoxaUpGS1BGaDREMDk3NjNWNmhmcFJYb3UwSTNIZ1ZJQmVhazZHWWs2SUVWVEdsV3dfMDUxbFdtbXFKb1ZkOGdmZGlSSmFIektvUmZJbFk3MzdKUzNNekVIQ1hqaWRDcWpSaHdYZ1ExVkVtbw?oc=5"
+    },
+    {
+     "k": "Blue Origin raises more than $10 billion in first outside funding…",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zQ0cyWTFrR0g2THIxcnZVczl2VzNtdXdzRmhyWFZqSUVTR3BnVHVBdDFEeUJXUy13LWZmM2R5WDF0VWUyeTBMcVdxOVc4R0dyVGhabXBKQzJBUG4yOFE?oc=5"
+    },
+    {
+     "k": "Blue Origin raises over $10B in first external funding round",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNVA4bjJXUzhwSmU4Mm9rUXhCdVhhUnFiVTRMelNrT1Rya0FyYXY1Y1hrUnBKdERfNDNRVWVIeGFVNGp0cDIzYlhFRG9NbXEtdWxYMjJsdzByZWE5cXl1cW9vWHZXLWVKRVo3Z21wcUZPQVRtX3k5eXlhaVlyNXRMMkJpYTdMeVktLW8zUk96Mk1vdw?oc=5"
     }
    ]
   }
