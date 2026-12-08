@@ -1,0 +1,197 @@
+{
+ "schema": 1,
+ "updated": "2026-12-07",
+ "title": "From the Physical AI Atlas",
+ "lead": "Our open market map tracks 480 companies and 991 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
+ "link": "https://jiaqian-janelle.github.io/MARKET/",
+ "link_label": "Open the Physical AI Atlas",
+ "cards": [
+  {
+   "key": "atlas-capital",
+   "label": "Capital and valuation",
+   "tag": "125 private companies",
+   "color": "violet",
+   "main": {
+    "value": "$2.1T",
+    "label": "Sum of the latest private valuations tracked in the Atlas, by segment below",
+    "source": "Physical AI Atlas",
+    "url": "https://jiaqian-janelle.github.io/MARKET/#analysis"
+   },
+   "viz": {
+    "type": "bars",
+    "rows": [
+     {
+      "k": "AI models",
+      "v": "71%",
+      "pct": 100,
+      "hi": true
+     },
+     {
+      "k": "Machines",
+      "v": "20%",
+      "pct": 28,
+      "hi": false
+     },
+     {
+      "k": "Compute",
+      "v": "5%",
+      "pct": 7,
+      "hi": false
+     },
+     {
+      "k": "Chips",
+      "v": "3%",
+      "pct": 4,
+      "hi": false
+     },
+     {
+      "k": "Energy",
+      "v": "1%",
+      "pct": 1,
+      "hi": false
+     }
+    ]
+   },
+   "foot": [
+    {
+     "k": "Cognition",
+     "v": "$48B · 2026-09",
+     "url": "https://jiaqian-janelle.github.io/MARKET/#companies"
+    },
+    {
+     "k": "Thinking Machines Lab",
+     "v": "$40B · 2026-09",
+     "url": "https://jiaqian-janelle.github.io/MARKET/#companies"
+    },
+    {
+     "k": "Crusoe",
+     "v": "$31B · 2026-09",
+     "url": "https://jiaqian-janelle.github.io/MARKET/#companies"
+    }
+   ]
+  },
+  {
+   "key": "atlas-data",
+   "label": "Robot data market",
+   "tag": "Who sells robot data",
+   "color": "acc",
+   "main": {
+    "value": "101",
+    "label": "Companies and open datasets producing data for robot learning",
+    "source": "Physical AI Atlas · robot data directory",
+    "url": "https://jiaqian-janelle.github.io/MARKET/#robotdata"
+   },
+   "viz": {
+    "type": "bars",
+    "rows": [
+     {
+      "k": "Egocentric video",
+      "v": "26",
+      "pct": 100,
+      "hi": true
+     },
+     {
+      "k": "Open datasets",
+      "v": "20",
+      "pct": 77,
+      "hi": false
+     },
+     {
+      "k": "Platforms",
+      "v": "17",
+      "pct": 65,
+      "hi": false
+     },
+     {
+      "k": "Teleoperation",
+      "v": "14",
+      "pct": 54,
+      "hi": false
+     },
+     {
+      "k": "Wearables",
+      "v": "8",
+      "pct": 31,
+      "hi": false
+     }
+    ]
+   },
+   "foot": [
+    {
+     "k": "Hours published by the open datasets and vendors",
+     "v": "146k",
+     "url": "https://jiaqian-janelle.github.io/MARKET/#robotdata"
+    },
+    {
+     "k": "Categories tracked",
+     "v": "9",
+     "url": "https://jiaqian-janelle.github.io/MARKET/#robotdata"
+    }
+   ]
+  },
+  {
+   "key": "atlas-momentum",
+   "label": "Segment momentum",
+   "tag": "Last 90 days",
+   "color": "teal",
+   "main": {
+    "value": "Autonomous machines",
+    "label": "Most active segment by news, filings and deals, recent items weighted more",
+    "source": "Physical AI Atlas · terminal",
+    "url": "https://jiaqian-janelle.github.io/MARKET/#terminal"
+   },
+   "viz": {
+    "type": "bars",
+    "rows": [
+     {
+      "k": "Machines",
+      "v": "41",
+      "pct": 100,
+      "hi": true
+     },
+     {
+      "k": "Chips",
+      "v": "17",
+      "pct": 40,
+      "hi": false
+     },
+     {
+      "k": "AI models",
+      "v": "11",
+      "pct": 28,
+      "hi": false
+     },
+     {
+      "k": "Ecosystem",
+      "v": "4",
+      "pct": 10,
+      "hi": false
+     },
+     {
+      "k": "Materials",
+      "v": "2",
+      "pct": 4,
+      "hi": false
+     }
+    ]
+   },
+   "foot": [
+    {
+     "k": "AMD acquires robotics simulation developer Robotec.ai",
+     "v": "M&A · 2026-12",
+     "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/"
+    },
+    {
+     "k": "11 Companies Raised More Than Half Of November’s $50B In Startup…",
+     "v": "Funding · 2026-12",
+     "url": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/"
+    },
+    {
+     "k": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A…",
+     "v": "Listing · 2026-12",
+     "url": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/"
+    }
+   ]
+  }
+ ]
+}

@@ -524,4 +524,6 @@ if _rd.exists():
     out['robotdata'] = _rdd
 (ROOT / 'data').mkdir(exist_ok=True)
 json.dump(out, open(ROOT / 'data' / 'atlas.json', 'w'), ensure_ascii=False, indent=0)
+import sys as _s2; _s2.path.insert(0, str(ROOT / 'scripts')); import atlas_summary as _as
+_as.write(out, ROOT)
 print(out['meta'])
