@@ -400,3 +400,4 @@ header.bar .wrap{flex-wrap:nowrap}
 #v-explore .hero h1{font-size:clamp(30px,3.6vw,48px);max-width:none}
 #v-explore .hero .lede{font-size:16px;max-width:90ch}
 #v-explore .stat .v{font-size:24px}
+.ln.cust{border-top:2px dotted #4FB6A8}

@@ -1,0 +1,1476 @@
+000 contributors
+10D
+10X Founders
+137 Ventures
+1789 Capital
+1955 Capital
+1X Technologies
+1st kind
+201 Ventures
+2100 Ventures
+5Y Capital
+8090 Industries
+83North
+8VC
+A*
+ABB Robotics
+ADIA
+AI Infrastructure Partnership
+AI21 Labs
+AI71
+AITAN
+AI² Robotics (智平方)
+AMD
+AME Cloud Ventures
+AMEC (中微公司)
+AMI Labs
+AMP
+ANYbotics
+ARCH Venture Partners
+ARK
+ARK Invest
+ARK Investment Management
+ARX Robotics
+ASE Technology Holding
+ASM International
+ASML
+AT&T Ventures
+AVIC Chengdu UAS (中无人机)
+Abstract Ventures
+Accel
+Accel and Zacua Ventures
+Accenture
+Acre Venture Partners
+Activate
+Active Impact
+Addition
+Addverb Technologies
+Adobe Ventures
+Advanced Blockchain
+Advanced Navigation
+Advanced Technology Research Council
+Advantest
+Advent
+Advent Global Opportunities
+AeroVironment
+Aerospace CH UAV (航天彩虹)
+Aescape
+AgiBot
+Agile Robots
+Agility Robotics
+Aglaé Ventures
+Ahren
+Ai2 (Allen Institute for AI)
+Air Street Capital
+AirTrunk
+Airbus
+Airbus Ventures
+Airtree Ventures
+Aishida
+Aker ASA
+Aker ASA and 8090 Industries
+Albemarle
+Alchip Technologies
+Alibaba
+Alibaba AEF NextGen
+Alibaba Cloud
+Alibaba Group
+Alibaba Qwen (通义千问)
+Aligned Data Centers
+Aliya Capital Partners
+Allen & Company
+AllianceBernstein
+Almaz Capital
+Alpha Intelligence Capital
+Alpha Wave Global
+Alphabet
+Altimeter
+Altimeter Capital
+Amazon
+Amazon Industrial Innovation Fund
+American Strategic Technology Fund
+Amkor Technology
+Amplify
+Amplify Partners
+Andreessen Horowitz (a16z)
+Andreessen Horowitz and F-Prime
+Anduril
+Animoca
+Anjney Midha
+Ant Group
+Anthropic
+Antler
+Anysphere (Cursor)
+Applied Intuition
+Applied Materials
+Apptronik
+Ara Partners
+Aramco
+Aramco Ventures
+Ardian
+Arena Private Wealth
+Ares Management
+Arista Networks
+Arm
+Arm Holdings
+Aspex
+Astera Labs
+Astribot (星尘智能)
+Athera Venture Partners
+Ati Motors
+Atoms
+Atreides
+Atreides Management
+Aurora Innovation
+Aurubis
+Autel Robotics (道通智能)
+Auterion
+Autodesk
+Avataar Ventures
+Avenir
+Avenir Growth
+Avenir Growth Capital
+Axelera AI
+Axiom Asia
+Axon
+Ayar Labs
+Azimut Investments
+B Capital
+BAIC
+BAIC Capital
+BAM Elevate
+BANNER VC
+BCE
+BDC Capital
+BE Semiconductor Industries (Besi)
+BOND
+BYD
+Baichuan AI (百川智能)
+Baidu
+Baidu Apollo Go (萝卜快跑)
+Baidu Capital
+Baidu Ventures
+Baillie Gifford
+Baillie Gifford and BlackRock
+Bain Capital
+Bain Capital Ventures
+Baker Hughes
+Balderton
+Balderton Capital
+Balerion Space Ventures
+Bank of China
+Bank of China Asset Management
+Baron Capital
+Base Power
+Battery Ventures
+Bayern Kapital
+Bedrock Robotics
+Beijing AI Fund
+Beijing AI Industry Investment Fund
+Beijing High-Tech Industry Fund
+Beijing Robot Industry Development Fund
+Beijing Robot Industry Fund
+Beijing State-owned Capital
+Bell Ventures
+Benchmark
+Bernard Arnault
+Bessemer
+Bessemer Venture Partners
+Bessemer Venture Partners and Atreides Management
+Bezos Expeditions
+Bhavish Aggarwal
+Big Brain Holdings
+Bill Ackman
+Bill Gates
+Biren Technology (壁仞科技)
+Bison
+Bison Ventures
+BitRobot (FrodoBots Lab)
+Bitfury
+Black Forest Labs
+BlackRock
+BlackRock GIP
+Blackstone
+Blisce
+Bloom Energy
+Bloomberg Beta
+BlueFive Capital
+Bluelake Capital
+Blume Ventures
+Boeing
+Bond
+Bonsai Robotics
+Boost VC
+Booster Robotics (加速进化)
+Booz Allen Ventures
+Borderless Capital
+Bosch
+Boston Dynamics
+BoxGroup
+Boyu Capital
+Boyu Capital and a national-level fund
+Boyuan
+Bpifrance
+Breakthrough Energy Ventures
+Bright Machines
+Bright Pixel
+BrightAI
+British Business Bank
+BroadLight
+Broadcom
+Brookfield
+Build AI
+Building Ventures
+Built Robotics
+Bullhound Capital
+BullhoundCapital
+ByteDance
+ByteDance Seed (字节跳动 Seed)
+CATL
+CATL (宁德时代)
+CDH
+CDH Bofu
+CDH Investments
+CDH VGC
+CDP Venture Capital
+CERN pension fund
+CGN Power (中广核电力)
+CHAOS Industries
+CICC Capital
+CICC Porsche Fund
+CIM International
+CITIC Capital
+CITIC Group
+CITIC Private Equity
+CMA CGM
+CMC Capital
+CMOC Group (洛阳钼业)
+CMU Endowment
+CNTXT AI
+CPE Yuanfeng
+CPP Investments
+CRRC
+CRV
+CXMT (长鑫科技)
+Cadence Design Systems
+Caffeinated
+Cainiao
+Calibrate Ventures
+Cambricon (寒武纪)
+Canada Growth Fund
+Canon
+Canva
+Capital Group
+Capital Today
+CapitalG
+Capricorn
+Capricorn Investment Group
+Capstan Medical
+Carbon Robotics
+Carmignac
+Catapult Ventures
+Cathay Capital
+Cathay Innovation
+Cedar Pine
+Celestial AI
+Cementir
+Centaurus Capital
+Centurium Capital
+Cerebras Systems
+Chartered Group
+Chef Robotics
+Chengtong Fund
+Chengwei Capital
+Cherry Ventures
+China Everbright Limited
+China Hongqiao Group (中国宏桥)
+China Insurance Investment Fund
+China Integrated Circuit Industry Investment Fund
+China Integrated Circuit Industry Investment Fund II
+China Internet Investment Fund
+China Life
+China Life-backed fund
+China Merchants Capital
+China Mobile
+China Mobile Chain Leader Fund and Shenzhen Capital Group
+China Northern Rare Earth (北方稀土)
+China Resources Microelectronics
+China Structural Reform Fund
+Cibus Capital
+Cisco Investments
+Cisco Ventures
+Citi
+Claltech
+Clearpath Robotics (OTTO Motors)
+Clement Delangue
+Climactic
+Climate Investment
+CloudHQ
+CoStone Capital
+Coatue
+Coatue Management
+Coco Robotics
+Coefficient Giving
+Cogito Capital Partners
+Cognition
+Cohere
+Coherent
+CoinIX
+Collaborative Robotics
+Commonwealth Fusion Systems
+Config
+Congruent
+Congruent Ventures
+Constellation Energy
+Construct Capital
+Conviction
+Core42
+CoreWeave
+CoreWeave Ventures
+Costanoa
+Costanoa Ventures
+Counterpoint Global
+Cox Enterprises
+Craft Ventures
+Crane Venture Partners
+Creandum
+Credo Technology
+Crescent Cove
+Crusoe
+Current Robotics (元流)
+Cyclic Materials
+CynLr
+D-Robotics
+D. E. Shaw
+D. E. Shaw Ventures
+D1 Capital Partners
+DCVC
+DCVC expected
+DFJ Growth
+DJI (大疆创新)
+DLR Institute of Robotics and Mechatronics
+DSC Investment
+DST Global
+Dachen Caizhi
+Daiwa House Group fund
+Danieli
+DataVolt
+Databricks Ventures
+Decagon
+Decart
+Decasonic
+Deep Robotics (云深处)
+Deep33
+DeepL
+DeepRoute.ai (元戎启行)
+DeepSeek (深度求索)
+DeepTech & Climate Fonds
+Deepwater Asset Management
+Definition
+Dell Technologies
+Dell Technologies Capital
+Delta Electronics
+Denso
+Deppon Express
+Desjardins Capital
+Development Bank of Japan
+Deviation Capital
+Dexterity
+Didi
+Diffusion
+Diffusion Capital
+Diligent Robotics
+Disruptive
+Dobot (越疆)
+Doosan Enerbility
+Doosan Robotics
+Dragoneer
+Dragoneer Investment Group
+Draper Associates
+Draper Associates and Boost VC
+Dreame
+Drive Capital
+DriveNets
+DroneShield
+Dropbox and Cruise co-founders
+Dustin Moskovitz
+Dusty Robotics
+Dylan Field
+Dyna Robotics
+Döpfner Capital
+E Fund
+E14 Fund
+EBRD Venture Capital
+EDBI
+EDGE Group
+EHang (亿航智能)
+EIC Fund
+ELLIS Institute Tübingen
+EQT
+ERI
+ESWIN Materials (奕斯伟材料)
+EU Horizon
+Earlybird VC
+Eastern Bell Capital
+Eclipse Ventures
+Ecovacs
+Eight Roads
+Eka Robotics
+Elad Gil
+Elaia
+Elaia Partners
+Elbit Systems
+Element Labs
+Elephant Lake Ventures
+ElevenLabs
+Elite Robots (艾利特机器人)
+Emergence
+Emerson Collective
+Eminence Ventures
+Encord
+Energy Fuels
+Energy Impact Partners
+Enflame (燧原科技)
+EngineAI (众擎机器人)
+Eni
+Entegris
+Eoptolink (新易盛)
+Epirus
+Eric Schmidt
+Eric Schmidt foundation
+Estun Automation (埃斯顿)
+Etched
+European Investment Bank
+European Tech Collective
+Evantic Capital
+Evoken (演语科技 · Lovart / LiblibAI)
+Exfinity Venture Partners
+Exotec
+Export Development Canada
+Export-Import Bank of Korea
+F-Prime
+FANUC
+FAW Group
+FORT Robotics
+Fabric Ventures
+Factorial
+Factorial Funds
+Fall Line Capital
+Fanuc
+FedEx
+Felicis
+Fervo Energy
+Fidelity
+Fidelity Canada
+Fidelity International
+Fidelity and Atreides Management
+FieldAI
+Fifth Wall
+Fifth Wall Ventures
+Figma Ventures
+Figure AI
+Firestorm Labs
+First Round Capital
+Fluence Energy
+Fluidstack
+Flume Ventures
+Forebase
+Forerunner
+Foretellix
+Form Energy
+Formic
+Fortune Capital
+Fosun Capital
+Fosun RZ Capital
+Foundation
+Founderful
+Founders Fund
+Fourier (傅利叶)
+Fox Robotics
+Foxconn
+Foxconn (Hon Hai)
+Foxglove
+Fractile
+Framework Ventures
+Franklin Templeton
+Freeport-McMoRan
+French government
+Frontline
+Fubon Financial Holding Venture Capital
+Fujikura
+Fujitsu
+Fundamental Labs
+FuriosaAI
+Future Capital
+Future of Life Institute
+G2 Venture Partners
+G42
+GE Vernova
+GGG Group
+GGV Capital
+GIC
+GL Ventures
+GLP Hidden Hill
+GLP Hidden Hill Capital
+GV
+Gaingels
+Gaja Capital
+Galaxea
+Galaxea AI (星海图)
+Galbot (银河通用)
+Ganfeng Lithium (赣锋锂业)
+Gaocheng Capital
+Gaorong Capital
+Gaorong Ventures
+Garry Tan
+Gates Foundation
+Gatik
+Gecko Robotics
+Geek+ (极智嘉)
+Geely
+Geely Capital
+Geely Holding
+General Atlantic
+General Catalyst
+General Dynamics Land Systems
+General Intuition
+Generalist AI
+Generative Ventures
+Genesis AI
+Genesis Capital
+Genspark
+Geodesic
+Georgian
+Giant Ventures
+GiantLeap Capital
+Gideon Strategic Partners
+GigaAI (极佳科技)
+Gigascale Capital
+Glade Brook Capital
+Glade Brook Capital Partners
+Glasswing Ventures
+Glean
+Global Infrastructure Partners
+Globis Capital Partners
+Goldman Sachs
+Goldman Sachs Alternatives
+Goldman Sachs Alternatives Growth Equity
+Goldman Sachs Asset Management
+Google
+Google DeepMind
+Google Ventures
+Government of Canada
+Governments of Canada and Germany
+Graham Partners
+Grand Duchy of Luxembourg
+Granite Asia
+Graphcore
+GrayMatter Robotics
+Great Wall Motor
+Greenfield Partners
+Greenoaks
+Greenoaks Capital
+Greycroft
+Greylock
+Gritt
+Guangdong AI Fund
+Guangdong Energy Group
+Guanggu Industrial Investment
+Guangxin Fund
+Guangyu Technology
+Guangzhou government-backed investors
+Guillermo Rauch
+Guotai Haitong Securities
+H Company
+HCLTech
+HD Hyundai
+HD Hyundai Electric
+HD Hyundai Robotics
+HF0
+HH-CTBC Partnership
+HOOPP
+HSG
+HTGF
+HUMAIN
+HV Capital
+Hadrian
+Hai Robotics (海柔创新)
+Hailo
+Halcyon Futures
+Hanabi Capital
+Hanwha Aerospace
+HarbourVest Partners
+Harmonic Drive Systems
+Harvey
+Hatch
+Hefei Binhu Industry Development Group
+Hefei Jixin
+Hefei state VC
+Helena
+Helion Energy
+Helsing
+Heron Power
+Hesai Group
+High-Flyer
+Hillhouse
+Hillhouse Capital
+Hillhouse HHLRA
+Hiranandani Group
+Hiro Capital
+Hitachi
+Hitachi Ventures
+Hithium (海辰储能)
+Honda
+HongShan
+Hongtai Capital
+Hony Capital
+Horizon Robotics (地平线)
+Hostplus
+Hua Hong Semiconductor (华虹半导体)
+Huakong Fund
+Huangpu River Capital
+Huaqin Technology
+Huawei
+Huawei Ascend / HiSilicon (华为昇腾 / 海思)
+Huawei Hubble
+Huawei Hubble Investment
+Huaying Capital
+Huayou Cobalt
+Huayou Cobalt (华友钴业)
+HubSpot Ventures
+Hubble Investment
+Hubei Changsheng
+Hubei Guoxin Fund
+Hubei Meihua
+Hugging Face
+Hugging Face LeRobot
+Humanoid (SKL Robotics)
+HyT Capital
+Hydrostor
+Hygon Information Technology (海光信息)
+Hyperplane
+Hyundai
+Hyundai Motor Company
+Hyundai Motor Group
+Hyundai ZER01NE
+ICBC Capital
+ICON
+ICONIQ
+ICONIQ Growth
+IDG Capital
+IP Group
+IPA ¥100B
+ISAI Cap Venture
+IVECO
+IVP
+Iberis Capital
+Icehouse Ventures
+Iconiq
+Iliad
+Iluvatar CoreX (天数智芯)
+In-Q-Tel
+Inail
+Inarcassa
+Ince Capital
+Ince Capital and China Life-backed fund
+Inceptio Technology (嬴彻科技)
+Indaco Ventures
+Index Ventures
+Industry Ventures
+Infineon Technologies
+Infini Capital
+Infinitum
+Info Edge
+Information-technology Promotion Agency
+Ingérop
+Initialized Capital
+Innoangel Fund
+Innovation Endeavors
+Innovation Industries
+Innovation Works
+Innovation X
+Innoviz Technologies
+Inovia Capital
+Inria (Pinocchio · HUCEBOT)
+Insight Partners
+Inspire Robots (因时机器人)
+Inspur Electronic Information (浪潮信息)
+Intact Private Capital
+Intel
+Intel (Intel Foundry)
+Intel Capital
+InterAlpen Partners
+Interlagos
+Intervest
+Intrinsic
+Intuitive Surgical
+Intuitive Ventures
+Invest-NL
+Investissement Québec
+IronArc
+Isomer Capital
+Istituto Italiano di Tecnologia (IIT)
+Isuzu
+J.P. Morgan
+JAFCO
+JAKA Robotics (节卡机器人)
+JCET Group (长电科技)
+JD
+JD Logistics
+JD.com
+JL Mag Rare-Earth (金力永磁)
+JOUAV (纵横股份)
+JPMorgan
+JPMorgan SIG
+JPMorganChase
+Jaan Tallinn
+Jabil
+Jane Street
+Jeff Bezos
+Jeff Dean
+Jericho Capital
+Jiangxi State Holding
+Jiaxing Yuanshi
+Jinding Capital
+Jingguosheng Fund
+Jinyu Maowu
+John Collison
+John Deere
+Jump Trading
+Junshan Capital
+K2 Global
+K5 Global
+KB Securities
+KDB
+KDDI Open Innovation Fund
+KE:SAI
+KKR
+KLA
+KT
+KT Corporation
+KUKA
+KY Private Equity
+Kaihui Fund
+Kairos
+Kairos Power
+Kaitai Capital
+Kakao Investment
+Kakao Ventures
+Kawasaki Robotics (Kawasaki Heavy Industries)
+Kehua Data (科华数据)
+Kela Technologies
+Kepler Robotics (开普勒机器人)
+Key1 Capital
+Khazna Data Centers
+Khosla Ventures
+Khosla Ventures and G2 Venture Partners
+Kia
+Kindred Capital
+Kindred Ventures
+Kinova
+Kioxia
+Kivu
+Kleiner Perkins
+Koch Disruptive Technologies
+Kodansha
+Kodiak AI
+Korea Development Bank
+Korea Mirae Asset
+Korea National Growth Fund
+Korea National Growth Fund largest investor · Infinitum
+Kratos Defense & Security Solutions
+Krutrim
+Kunlunxin (昆仑芯)
+Kyle Vogt
+Kyutai
+LG AI Research (EXAONE)
+LG Electronics
+LG Energy Solution
+LG Group
+LG Tech Ventures
+LONGi Green Energy (隆基绿能)
+LS Electric
+Lakestar
+Lam Research
+Lambda
+Lavender Hill Capital Partners
+LawZero (Yoshua Bengio)
+Layer Global
+Leaderdrive (绿的谐波)
+Legend Capital
+Legend Star
+Leitmotif
+Leju Robotics (乐聚机器人)
+Lens Technology
+Liangxi Science and Innovation Fund
+Light Ray Ventures
+Lightmatter
+Lightscape Partners
+Lightspeed
+Lightspeed Venture Partners
+LimX Dynamics (逐际动力)
+Lineage
+Linear Capital
+Lingang Digital Tech Fund
+Lingang Digital Technology Fund
+Lingang Sci-Tech Innovation Investment
+Lingotto
+Lingotto Horizon
+Linkerbot (灵心巧手)
+Liquid 2
+Lockheed Martin
+Lockheed Martin Ventures
+Locus Robotics
+Loongson Capital
+Lovable
+Lowercarbon Capital
+Luma AI
+Luminous Ventures
+Lux Capital
+Lyfe Capital
+Lynas Rare Earths
+Lyte
+MFV Partners
+MGX
+MH Ventures
+MP Materials
+MUFG Bank
+Machina Labs
+Macquarie Asset Management
+Macquarie Capital
+MagicLab (魔法原子)
+Magna International
+Magnetar Capital
+Main Sequence
+Manuel Alba-Marquez
+Manus (Butterfly Effect)
+March Capital
+Mark Cuban
+Mark Cuban Companies
+Marvell Technology
+MatX
+Matrix Partners
+Matrix Partners China
+Matrix Partners India
+Maverick
+Maverick Silicon
+Max Altman
+Mayfield
+Mecka AI
+MediaTek
+MediaTek Innovation Fund
+Meitu
+Meituan
+Meituan Dragonball
+Meituan Long-Z
+Meituan Longzhu
+Menlo Ventures
+Menlo Ventures and Scaleup Europe Fund
+Mentee Robotics
+Mercato Partners
+Mercedes-Benz
+Meritech
+Merlyn Advisors
+Meta
+Meta affiliate
+MetaX (沐曦股份)
+MiHoYo
+MicroFactory
+Microchip
+Microchip Technology
+Micron Technology
+Micropolis Holding (Micropolis Robotics)
+Microsoft
+Microsoft (M12)
+Midea Group
+Mila (Quebec AI Institute)
+Mila–Inovia Venture Scientist Fund
+Millennium Management
+Mimic
+Mind Robotics
+Mingshi Venture Capital
+Mingtai Capital
+MiniMax (稀宇科技)
+Mirae Asset
+Mirae Asset Financial Group
+Mirae Asset Financial Group and Korea National Growth Fund
+Mirae Asset Venture Investment
+Mistral AI
+Mithril Capital
+Mitsubishi Corporation
+Mitsubishi Electric
+Mitsubishi HC Capital Realty
+Mitsubishi UFJ Financial Group
+Mitsubishi UFJ Trust and Banking
+Mitsui & Co
+Mobileye
+ModelBest (面壁智能)
+Momenta (魔门塔)
+Monoful Venture Partners
+Monolith
+Monolith Management
+Moonrock Capital
+Moons' Electric (鸣志电器)
+Moonshot AI (月之暗面)
+Moore Threads (摩尔线程)
+Mosaic Ventures
+Motley Fool Ventures
+Moutai Group
+Mubadala
+Mubadala Capital
+Mujin
+Mytra
+N47
+NARI Technology (国电南瑞)
+NATO Innovation Fund
+NAURA Technology Group (北方华创)
+NAVER D2SF
+NAVER Ventures
+NEA
+NEURA Robotics
+NFDG
+NGP
+NGP Capital
+NIO Capital
+NJJ Capital
+NSSF Zhongguancun Fund
+NTT
+NTT Group
+NVIDIA
+NVIDIA GR00T / Isaac
+NVIDIA Israel
+NXP Semiconductors
+Nabtesco
+National AI Industry Investment Fund
+National Council for Social Security Fund
+National Infrastructure Fund
+National Reconstruction Fund Corporation
+National SME Development Fund
+National Science Foundation
+National Silicon Industry Group (沪硅产业)
+National Wealth Fund
+Natural Capital
+Nautilus Venture Partners
+Naval Ravikant
+Nebius Group
+Neo
+NeoFort Holding
+Neolix (新石器)
+Neros Technologies
+NetEase
+Network1 Financial Securities
+Neuberger Berman
+Neurone
+New Enterprise Associates
+Next47
+NextChem
+NextSilicon
+NightDragon
+Nimble
+Ningbo Ninghai Xingtaihe Fund
+Niron Magnetics
+Nissan
+Noah Medical
+Noetix Robotics (松延动力)
+Nokia
+Nomagic
+Norrsken VC
+Northzone
+Notable Capital
+Noteus
+Nova
+Nova Fusion (诺瓦聚变)
+Noveon Magnetics
+Nscale
+NuScale Power
+Nucor
+Nuro
+OMNES Capital
+Oasis Capital
+Obvious Ventures
+Ocado
+Odyssey
+Offline
+Offline Ventures
+Oklo
+Okta Ventures
+Omnes Capital
+OmniVision (Will Semiconductor · 韦尔股份)
+Ondas
+One Investment Management
+One Madison Group
+OneIM
+Ontario Teachers' Pension Plan
+OpenAI
+OpenAI Startup Fund
+Oppenheimer
+Ora Global
+Orbbec (奥比中光)
+Oriental Fortune Capital
+Origin
+Otium
+Our Innovation Fund
+Ouster
+Outlander VC
+Oxa
+Oxford Science Enterprises
+PAG
+PEAK6
+PLS Group (Pilbara Minerals)
+PROCEPT BioRobotics
+PSG Equity
+PSP Investments
+PaXini (帕西尼感知科技)
+Paradigm
+Parkway
+Pat Gelsinger
+Path Robotics
+Patrick Collison
+Pavestone
+Pavestone and Athera Venture Partners
+Peak XV Partners
+Pear VC
+Pegasus Tech Ventures
+Pegatron
+Pelion Venture Partners
+Periodic Labs
+Perplexity
+Persona AI
+Peter Thiel
+Pharmaron
+Photosynthetic Venture Capital
+Physical Intelligence
+Pickle Robot
+Pitango
+Playground Global
+Plural
+PlusAI
+Point Nine
+Point72
+Pony.ai (小马智行)
+Poolside
+Porsche Automobil Holding
+Positron AI
+Pragmatik Labs
+Preferred Networks
+Prelude Ventures
+Premier Partners
+Premji Invest
+Presight AI
+Prima Materia
+Primavera Capital
+Primavera Venture Partners
+Prime Movers Lab
+Project A
+Project Prometheus
+Prologis Ventures
+Promus Ventures
+Prosperity7
+Prosperity7 Ventures
+Protego Ventures
+Protocol VC
+Proxima Fusion
+Prysm
+Prysmian
+Psyonic
+Public Investment Fund
+Pudong Venture Capital
+Pudu Robotics (普渡机器人)
+QCraft (轻舟智航)
+QIA
+QSS AI & Robotics
+QUDA Capital Partners
+Qatar Investment Authority
+Qiming
+Qiming Venture Partners
+QingTao Energy (清陶能源)
+Quadrant Private Equity
+Qualcomm
+Quanta Computer
+Quanta Services
+Quantum Systems
+Quebec and Canadian governments
+Quicktron Robotics (快仓智能)
+Radiant Industries
+Radical Ventures
+Rainbow Robotics
+Ranpak
+Rapidus
+Ravelin Capital
+RealSense
+Realize Capital Partners
+Rebellions
+Red Cat Holdings
+Red Dot Capital
+Redpoint
+Redpoint Ventures
+Redstone VC
+Redwood Materials
+Reflection AI
+Reflex Robotics
+Reframe Systems
+Reliance Industries
+Remedy Robotics
+Replit
+Rerun
+Resilience Reserve
+Resonac
+Rheinmetall
+Rhoda AI
+Ribbit
+Ribbit Capital
+Rivian
+RobCo
+RoboSense (速腾聚创)
+RoboStrategy
+Robocurve
+Roboflow
+Robot Era (星动纪元)
+Rockwell Automation
+Rokae (珞石机器人)
+Runway
+Runyang Technology
+RyderVentures
+S2G Investments
+SAIC
+SAIC Motor
+SAIF Partners
+SASAC
+SBI Group
+SDF
+SEER Robotics (仙工智能)
+SF Express
+SFPIM
+SK Hynix
+SK hynix
+SKT America
+SMEE (上海微电子)
+SMIC (中芯国际)
+SNR.vc
+SPRIND
+STMicroelectronics
+SUMCO
+SV Angel
+Safe Superintelligence (SSI)
+SafeWorld
+Saga Ventures
+Sakana AI
+Sakura Internet
+Salesforce Ventures
+Salesforce Ventures and Anjney Midha
+Saltwater
+Sam Altman
+SambaNova Systems
+Samsung
+Samsung C&T
+Samsung Catalyst Fund
+Samsung Electronics
+Samsung SDI
+Sanctuary AI
+Sandisk
+Sanhua Intelligent Controls (三花智控)
+Sapphire Ventures
+Saronic
+Sarvam AI
+Saudi Aramco-linked fund
+Sazze Partners
+Scale AI (Physical AI)
+Scale Venture Partners
+Scaleup Europe Fund
+Schaeffler
+Schmidt Sciences
+Schneider Electric
+Schroders
+Schwarz Group
+Sea
+Seedcamp
+Segra Capital Management
+Sekisui House Investment
+Sequoia Capital
+Sequoia Capital China
+Sequoia China
+Sequoia Global Equities
+Sequoia Scout Fund
+Serra Ventures
+Serve Robotics
+Sfermion
+Shakopee Mdewakanton Sioux Community
+Shandong Zhengfang
+Shanghai Guoxin Investment
+Shanghai Jijuntou
+Shanghai State-owned Capital Investment
+Shanghai state funds
+Shangqi Capital
+Sharpa
+ShengShu Technology (生数科技)
+Shenzhen Capital Group
+Shenzhen Major Industry Investment Group
+Shield AI
+Shin-Etsu Chemical
+Shine Capital
+Shinhan Venture Investment
+Shuanghuan Driveline (双环传动)
+Shunwei Capital
+SiCarrier (新凯来)
+SiMa.ai
+Sichuan Science and Technology Innovation Investment Group
+Siemens Energy
+Sierra
+Sieyuan Electric (思源电气)
+Siltronic
+Silver Lake
+Simbe
+Sino Biopharmaceutical
+Sinopec
+SiteGround Capital
+Situational Awareness
+Skild AI
+Skip Capital
+Skydio
+Smash Capital
+Smith Point Capital
+SoftBank
+SoftBank Group
+SoftBank Ventures Asia
+SoftBank Vision Fund
+SoftBank Vision Fund 2
+Soitec
+Solana Ventures
+Sony (Sony Semiconductor Solutions)
+Sony Group
+Soul Capital
+Source Code Capital
+Sozo Ventures
+SpaceX
+Spark Capital
+Spartan
+Speciale Invest
+Speedinvest
+Spirit AI (千寻智能)
+Spring Capital
+Standard Bots
+Stark Defence
+Stellantis
+StepFun (阶跃星辰)
+StepStone
+StepStone Group
+Stone Venture
+StoneVenture
+Stripes
+Stripes and D1
+Sugon (中科曙光)
+Sumitomo
+Sumitomo Mitsui Trust Bank
+Sunday
+Sunflower Capital
+Sungrow Power Supply (阳光电源)
+Super Micro Computer
+Supernova Invest
+Symbotic
+Synopsys
+T. Rowe Price
+T.Capital
+TAL Education
+TARS Robotics (它石智航)
+TBEA (特变电工)
+TBS Innovation Partners
+TCL
+TCL Ventures
+TDK Ventures
+TIER IV
+TPG
+TPG Rise Climate
+TRATON
+TSMC (Taiwan Semiconductor Manufacturing Company)
+TWG Global
+Talen Energy
+Tata Electronics
+Tata Sons
+Teachers' Venture Growth
+Technology Innovation Institute (TII)
+Tekever
+Telexistence
+Temasek
+Tencent
+Teradyne
+Teradyne Robotics Ventures
+TerraPower
+Terrafirma
+Tesla
+Tesla Optimus
+Tether
+Texas Instruments
+The Bot Company
+Thiel Capital
+Thinking Machines Lab
+Third Kind Venture Capital
+Thomas Wolf
+Three Gorges Group
+Thrive Capital
+Tianji Robotics
+Tianqi Lithium
+Tianqi Lithium (天齐锂业)
+Tianyi Capital
+Tides Ventures
+Tiger Global
+Tioga Capital
+Toei Animation
+Together AI
+Tokyo Electron
+Tony Xu
+Tower Semiconductor
+Toyota (Woven Capital / Toyota Ventures)
+Toyota Invention Partners
+Toyota and Deviation Capital
+Triatomic Capital
+Tribe Capital
+True Ventures
+TrueLight Capital
+Trust Ventures
+Tsinghua Capital
+Tuopu Group
+Tuopu Group (拓普集团)
+Turing
+Tutor Intelligence
+UBTech Robotics (优必选)
+UC Investments
+UK Sovereign AI Fund
+US Department of Commerce
+US Department of Defense
+USA Rare Earth
+USIT
+UVC Partners
+Uber
+UiPath
+Umicore
+Union Square Ventures
+Union-Tech Ventures
+Unitree Robotics
+Unity Growth
+Universal Robots (Teradyne Robotics)
+Unless
+UpHonest Capital
+Upstage
+VNET Group (世纪互联)
+VSORA
+VW and Salesforce venture arms
+Vacuumschmelze (VAC)
+Valo Ventures
+Valor
+Valor Atreides AI Fund
+Valor Capital
+Valor Equity Partners
+Valor Equity Partners expected
+Vast (VAST · Tripo)
+Vention
+Ventura Capital
+Vertiv
+Verve Investments
+Viam
+Virtuals Protocol
+Vision Invest
+Vista Equity
+Vista Equity Partners
+Vistra
+Volvo Group Venture Capital
+Voyager Capital
+Vulcan Elements
+WCM
+Waabi
+Walden Catalyst
+Walden Catalyst Ventures
+Walden Catalyst Ventures and NGP Capital
+Walden Robotics
+Walmart
+Walter Tosto
+Washington Harbour Partners
+Waterdrip Capital
+Waymo
+Wayve
+WeLion New Energy (卫蓝新能源)
+WeRide (文远知行)
+Weave Robotics
+Wellington
+Wellington Management
+WestSummit Capital
+Whale Rock
+Wistron
+Wiwynn
+WndrCo
+Wonderland Capital
+Woori Venture Partners
+World Labs
+Wuhan Xinfei Technology
+Wuxi Venture Capital
+Wuzhou Xinchun (五洲新春)
+X Square Robot (自变量机器人)
+X-energy
+XAG (极飞科技)
+XAnge
+XDOF
+XMAQUINA
+XN
+XPENG Robotics (Dogotix · 小鹏机器人)
+XPeng Motors
+XTEND
+XTX Ventures
+Xavier Niel
+Xiamen C&D
+Xiaomi
+Xiaomi Changjiang Industry Fund
+Xingyu Co
+Xinlian Capital
+Xizang Meiling
+Xsight Labs
+Xtal Ventures
+Y Combinator
+YMTC (长江存储)
+Yamaha Motor Ventures
+Yaskawa Electric
+Yipu Fund
+Yorkville Advisors
+Yotta Data Services
+Yu Galaxy
+Yuanfeng Capital
+Yuanhe Holdings
+Yuanjing Capital
+Yuexiu Industry Fund
+Yunqi Partners
+Yuri Milner
+Z Venture
+Zacua Ventures
+Zee Prime Capital
+Zeev
+Zelos (九识智能)
+Zeon
+Zhangjiang Science Investment
+Zhangjiang Technology Investment
+Zhaowei Machinery & Electronics (兆威机电)
+ZhenFund
+Zhengzhou Embodied Intelligence Industry Fund
+Zhihu
+Zhipu AI
+Zhipu AI (Z.ai · 智谱)
+Zhongguancun Science Park Fund
+Zhongji Innolight (中际旭创)
+Zhuoyu Technology (卓驭科技)
+Zijin Mining (紫金矿业)
+Zipline
+Zoox
+a16z American Dynamism
+bp Ventures
+d-Matrix
+dormakaba
+eBay Ventures
+evroc
+ideaForge Technology
+imec.xpand
+incl. Balaji Srinivasan
+incl. Eric Schmidt
+newcleo
+no
+peaq
+redalpine
+seed: Eclipse
+xAI
+~2

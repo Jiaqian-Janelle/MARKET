@@ -199,6 +199,7 @@ CORP = [
 ]
 
 CORP += AD.EXTRA_CORP
+CORP += [tuple(r[:4]) for r in json.loads((ROOT / 'data' / 'source' / 'relations.json').read_text())['relations']]
 companies, inv_edges = [], []
 names = {c[0] for c in D['CO']}
 for c in D['CO']:

@@ -1,0 +1,209 @@
+{
+ "note": "Curated relationships taken from each company's sourced Atlas text. Edge runs from counterparty to company. customer = the counterparty buys from the company.",
+ "relations": [
+  [
+   "Psyonic",
+   "ABB Robotics",
+   "partner",
+   "Human touch data partnership for robot dexterity, Jun 2026"
+  ],
+  [
+   "Google DeepMind",
+   "Alphabet",
+   "parent",
+   "Alphabet's AI research unit"
+  ],
+  [
+   "Apptronik",
+   "Google DeepMind",
+   "partner",
+   "Gemini Robotics 2 runs on Apptronik Apollo"
+  ],
+  [
+   "Boston Dynamics",
+   "Google DeepMind",
+   "partner",
+   "Gemini Robotics partnership on Atlas, CES 2026"
+  ],
+  [
+   "Unitree Robotics",
+   "Galbot (银河通用)",
+   "customer",
+   "Galbot listed among Unitree's major customers, CNY 18M+ in 2025 (IPO prospectus)"
+  ],
+  [
+   "Leaderdrive (绿的谐波)",
+   "AgiBot",
+   "customer",
+   "Harmonic reducers for AgiBot humanoids"
+  ],
+  [
+   "Leaderdrive (绿的谐波)",
+   "UBTech Robotics (优必选)",
+   "customer",
+   "Harmonic reducers for UBTech humanoids"
+  ],
+  [
+   "Sharpa",
+   "NVIDIA",
+   "partner",
+   "Sharpa hands in NVIDIA's GR00T humanoid reference design, Mar 2026"
+  ],
+  [
+   "Alibaba Qwen (通义千问)",
+   "Alibaba",
+   "parent",
+   "Alibaba's model family"
+  ],
+  [
+   "ByteDance Seed (字节跳动 Seed)",
+   "ByteDance",
+   "parent",
+   "ByteDance's foundation model team"
+  ],
+  [
+   "Huawei Ascend / HiSilicon (华为昇腾 / 海思)",
+   "Huawei",
+   "parent",
+   "Huawei's chip arm"
+  ],
+  [
+   "NVIDIA Israel",
+   "NVIDIA",
+   "parent",
+   "NVIDIA's Israeli R&D organisation"
+  ],
+  [
+   "Sony (Sony Semiconductor Solutions)",
+   "Sony Group",
+   "parent",
+   "Sony Group's image sensor and semiconductor unit"
+  ],
+  [
+   "HD Hyundai Electric",
+   "HD Hyundai",
+   "parent",
+   "HD Hyundai group company"
+  ],
+  [
+   "Wiwynn",
+   "Wistron",
+   "stake",
+   "Wistron-backed server maker"
+  ],
+  [
+   "Tuopu Group (拓普集团)",
+   "Tesla",
+   "customer",
+   "Chassis and thermal parts supplier to Tesla, also making humanoid actuators"
+  ],
+  [
+   "Wuzhou Xinchun (五洲新春)",
+   "Tesla Optimus",
+   "customer",
+   "Reported to have passed a Tesla Optimus supplier audit, late 2025 (reported)"
+  ],
+  [
+   "National Silicon Industry Group (沪硅产业)",
+   "TSMC (Taiwan Semiconductor Manufacturing Company)",
+   "customer",
+   "300mm and 200mm wafers for TSMC"
+  ],
+  [
+   "National Silicon Industry Group (沪硅产业)",
+   "SMIC (中芯国际)",
+   "customer",
+   "300mm and 200mm wafers for SMIC"
+  ],
+  [
+   "National Silicon Industry Group (沪硅产业)",
+   "YMTC (长江存储)",
+   "customer",
+   "300mm and 200mm wafers for YMTC"
+  ],
+  [
+   "Vistra",
+   "Amazon",
+   "customer",
+   "20-year deal for up to 1,200 MW from Comanche Peak to AWS"
+  ],
+  [
+   "Vistra",
+   "Meta",
+   "customer",
+   "20-year nuclear PPAs above 2,600 MW, Jan 2026"
+  ],
+  [
+   "Talen Energy",
+   "Amazon",
+   "customer",
+   "1.92 GW Susquehanna nuclear PPA with AWS through 2042, Jun 2025"
+  ],
+  [
+   "Oklo",
+   "Meta",
+   "customer",
+   "Meta prepays power for a 1.2 GW Ohio nuclear campus, Jan 2026"
+  ],
+  [
+   "Fervo Energy",
+   "Google",
+   "partner",
+   "Geothermal pilot for Google in Nevada"
+  ],
+  [
+   "Bloom Energy",
+   "Brookfield",
+   "partner",
+   "Up to $5B fuel cell partnership for AI factories, Oct 2025"
+  ],
+  [
+   "Geek+ (极智嘉)",
+   "Walmart",
+   "customer",
+   "Goods-to-person and sorting robots for Walmart"
+  ],
+  [
+   "Weave Robotics",
+   "Y Combinator",
+   "stake",
+   "Y Combinator S24"
+  ],
+  [
+   "Fox Robotics",
+   "Symbotic",
+   "acquired",
+   "Acquired by Symbotic, Feb 2026"
+  ],
+  [
+   "Nebius Group",
+   "Microsoft",
+   "customer",
+   "Microsoft is a major GPU capacity customer"
+  ],
+  [
+   "BE Semiconductor Industries (Besi)",
+   "Applied Materials",
+   "partner",
+   "Joint die-to-wafer hybrid bonding platform"
+  ],
+  [
+   "Agile Robots",
+   "DLR Institute of Robotics and Mechatronics",
+   "spinout",
+   "Agile Robots is a spin-off of DLR"
+  ],
+  [
+   "LG Energy Solution",
+   "Google",
+   "customer",
+   "LFP storage for Google's largest solar-storage project, Jul 2026"
+  ],
+  [
+   "QSS AI & Robotics",
+   "Humanoid (SKL Robotics)",
+   "partner",
+   "Saudi partner of Humanoid, framework for up to 10,000 robots, Nov 2025 (non-binding)"
+  ]
+ ]
+}

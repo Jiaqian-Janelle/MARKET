@@ -47,7 +47,7 @@
 "companies": 480,
 "investors": 991,
 "corporates": 5,
-"edges": 1695
+"edges": 1729
 },
 "layers": [
 {
@@ -106608,6 +106608,244 @@
 "type": "partner",
 "talks": false,
 "note": "Jabil manufactures Apollo (Feb 2025)"
+},
+{
+"s": "c-abb-robotics",
+"t": "c-psyonic",
+"type": "partner",
+"talks": false,
+"note": "Human touch data partnership for robot dexterity, Jun 2026"
+},
+{
+"s": "i-alphabet",
+"t": "c-google-deepmind",
+"type": "parent",
+"talks": false,
+"note": "Alphabet's AI research unit"
+},
+{
+"s": "c-google-deepmind",
+"t": "c-apptronik",
+"type": "partner",
+"talks": false,
+"note": "Gemini Robotics 2 runs on Apptronik Apollo"
+},
+{
+"s": "c-google-deepmind",
+"t": "c-boston-dynamics",
+"type": "partner",
+"talks": false,
+"note": "Gemini Robotics partnership on Atlas, CES 2026"
+},
+{
+"s": "c-galbot",
+"t": "c-unitree-robotics",
+"type": "customer",
+"talks": false,
+"note": "Galbot listed among Unitree's major customers, CNY 18M+ in 2025 (IPO prospectus)"
+},
+{
+"s": "c-agibot",
+"t": "c-leaderdrive",
+"type": "customer",
+"talks": false,
+"note": "Harmonic reducers for AgiBot humanoids"
+},
+{
+"s": "c-ubtech-robotics",
+"t": "c-leaderdrive",
+"type": "customer",
+"talks": false,
+"note": "Harmonic reducers for UBTech humanoids"
+},
+{
+"s": "c-nvidia",
+"t": "c-sharpa",
+"type": "partner",
+"talks": false,
+"note": "Sharpa hands in NVIDIA's GR00T humanoid reference design, Mar 2026"
+},
+{
+"s": "i-alibaba",
+"t": "c-alibaba-qwen",
+"type": "parent",
+"talks": false,
+"note": "Alibaba's model family"
+},
+{
+"s": "i-bytedance",
+"t": "c-bytedance-seed-seed",
+"type": "parent",
+"talks": false,
+"note": "ByteDance's foundation model team"
+},
+{
+"s": "i-huawei",
+"t": "c-huawei-ascend-hisilicon",
+"type": "parent",
+"talks": false,
+"note": "Huawei's chip arm"
+},
+{
+"s": "c-nvidia",
+"t": "c-nvidia-israel",
+"type": "parent",
+"talks": false,
+"note": "NVIDIA's Israeli R&D organisation"
+},
+{
+"s": "i-sony-group",
+"t": "c-sony-sony-semiconductor-solutions",
+"type": "parent",
+"talks": false,
+"note": "Sony Group's image sensor and semiconductor unit"
+},
+{
+"s": "i-hd-hyundai",
+"t": "c-hd-hyundai-electric",
+"type": "parent",
+"talks": false,
+"note": "HD Hyundai group company"
+},
+{
+"s": "c-wistron",
+"t": "c-wiwynn",
+"type": "stake",
+"talks": false,
+"note": "Wistron-backed server maker"
+},
+{
+"s": "i-tesla",
+"t": "c-tuopu-group",
+"type": "customer",
+"talks": false,
+"note": "Chassis and thermal parts supplier to Tesla, also making humanoid actuators"
+},
+{
+"s": "c-tesla-optimus",
+"t": "c-wuzhou-xinchun",
+"type": "customer",
+"talks": false,
+"note": "Reported to have passed a Tesla Optimus supplier audit, late 2025 (reported)"
+},
+{
+"s": "c-tsmc-taiwan-semiconductor-manufacturing-company",
+"t": "c-national-silicon-industry-group",
+"type": "customer",
+"talks": false,
+"note": "300mm and 200mm wafers for TSMC"
+},
+{
+"s": "c-smic",
+"t": "c-national-silicon-industry-group",
+"type": "customer",
+"talks": false,
+"note": "300mm and 200mm wafers for SMIC"
+},
+{
+"s": "c-ymtc",
+"t": "c-national-silicon-industry-group",
+"type": "customer",
+"talks": false,
+"note": "300mm and 200mm wafers for YMTC"
+},
+{
+"s": "c-amazon",
+"t": "c-vistra",
+"type": "customer",
+"talks": false,
+"note": "20-year deal for up to 1,200 MW from Comanche Peak to AWS"
+},
+{
+"s": "c-meta",
+"t": "c-vistra",
+"type": "customer",
+"talks": false,
+"note": "20-year nuclear PPAs above 2,600 MW, Jan 2026"
+},
+{
+"s": "c-amazon",
+"t": "c-talen-energy",
+"type": "customer",
+"talks": false,
+"note": "1.92 GW Susquehanna nuclear PPA with AWS through 2042, Jun 2025"
+},
+{
+"s": "c-meta",
+"t": "c-oklo",
+"type": "customer",
+"talks": false,
+"note": "Meta prepays power for a 1.2 GW Ohio nuclear campus, Jan 2026"
+},
+{
+"s": "i-google",
+"t": "c-fervo-energy",
+"type": "partner",
+"talks": false,
+"note": "Geothermal pilot for Google in Nevada"
+},
+{
+"s": "i-brookfield",
+"t": "c-bloom-energy",
+"type": "partner",
+"talks": false,
+"note": "Up to $5B fuel cell partnership for AI factories, Oct 2025"
+},
+{
+"s": "i-walmart",
+"t": "c-geek",
+"type": "customer",
+"talks": false,
+"note": "Goods-to-person and sorting robots for Walmart"
+},
+{
+"s": "i-y-combinator",
+"t": "c-weave-robotics",
+"type": "stake",
+"talks": false,
+"note": "Y Combinator S24"
+},
+{
+"s": "c-symbotic",
+"t": "c-fox-robotics",
+"type": "acquired",
+"talks": false,
+"note": "Acquired by Symbotic, Feb 2026"
+},
+{
+"s": "c-microsoft",
+"t": "c-nebius-group",
+"type": "customer",
+"talks": false,
+"note": "Microsoft is a major GPU capacity customer"
+},
+{
+"s": "c-applied-materials",
+"t": "c-be-semiconductor-industries-besi",
+"type": "partner",
+"talks": false,
+"note": "Joint die-to-wafer hybrid bonding platform"
+},
+{
+"s": "c-dlr-institute-of-robotics-and-mechatronics",
+"t": "c-agile-robots",
+"type": "spinout",
+"talks": false,
+"note": "Agile Robots is a spin-off of DLR"
+},
+{
+"s": "i-google",
+"t": "c-lg-energy-solution",
+"type": "customer",
+"talks": false,
+"note": "LFP storage for Google's largest solar-storage project, Jul 2026"
+},
+{
+"s": "c-humanoid-skl-robotics",
+"t": "c-qss-ai-robotics",
+"type": "partner",
+"talks": false,
+"note": "Saudi partner of Humanoid, framework for up to 10,000 robots, Nov 2025 (non-binding)"
 }
 ],
 "sources": [

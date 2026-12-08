@@ -36,7 +36,7 @@ const Analytics = {
 let GROUP = {}, GROUP_NAME = {};
 const STAGE_ORDER = ['seed', 'early', 'late', 'pipeline', 'public', 'acq', 'big', 'gov', 'undisc', 'dead'];
 const STAGE_COL = { seed: '#F8DFA8', early: '#F2B84B', late: '#C9861C', pipeline: '#B7DDF8', public: '#5FB3F0', acq: '#2F6E9E', big: '#7F8B96', gov: '#B9B3A6', undisc: '#3A4752', dead: '#26313A' };
-const EDGE_LABEL = { invest: 'investor', lead: 'lead investor', acquired: 'acquired by', spinout: 'spun out of', parent: 'owned by', stake: 'stake held by', partner: 'partner' };
+const EDGE_LABEL = { invest: 'investor', lead: 'lead investor', acquired: 'acquired by', spinout: 'spun out of', parent: 'owned by', stake: 'stake held by', partner: 'Partner of', customer: 'Customer:' };
 
 let A, byId = {}, adj = {}, layerName = {};
 
@@ -193,7 +193,7 @@ function showDetail(id, from) {
     if (n.audit) h += `<div class="block"><h4>Audit screen · ${esc(n.audit.ticker)}</h4>${auditBlock(n.audit)}</div>`;
     if ((n.key_people || []).length) h += `<div class="block"><h4>Key technical people</h4>${n.key_people.map(f => `<div class="fd prow">${avatar(f.name, f.links)}<div><b>${personName(f.name, f.links)}</b>${f.role ? ` <span class="note">${esc(f.role)}</span>` : ''} <a href="#talent" data-person="${esc(f.pid || '')}" class="netlink" title="Show in the talent network">network</a>${(f.orgs || []).length ? `<div class="note">Before: ${esc(f.orgs.join(', '))}</div>` : ''}${(f.schools || []).length || f.degree ? `<div class="note">${esc([f.degree, (f.schools || []).join(', ')].filter(Boolean).join(' · '))}</div>` : ''}${f.note ? `<div class="note">${esc(f.note)}</div>` : ''}</div></div>`).join('')}</div>`;
     if (funders.length) h += `<div class="block"><h4>Funded by (${funders.length})</h4><div class="taglist">${funders.sort((a, b) => (b.e.type === 'lead') - (a.e.type === 'lead')).map(x => chip(x.other, x.e.type === 'lead' ? 'lead' : '')).join('')}</div><p class="note">Highlighted = led a round.</p></div>`;
-    if (corp.length) h += `<div class="block"><h4>Corporate links</h4>${corp.map(x => `<div>${esc(x.out ? (x.e.type === 'acquired' ? 'Acquired' : x.e.type === 'spinout' ? 'Spun out' : x.e.type === 'parent' ? 'Owns' : x.e.type === 'partner' ? 'Partner of' : 'Holds a stake in') : EDGE_LABEL[x.e.type])} ${chip(x.other)} <span class="note">${esc(x.e.note || '')}</span></div>`).join('')}</div>`;
+    if (corp.length) h += `<div class="block"><h4>Corporate and commercial links</h4>${corp.map(x => `<div>${esc(x.out ? (x.e.type === 'acquired' ? 'Acquired' : x.e.type === 'spinout' ? 'Spun out' : x.e.type === 'parent' ? 'Owns' : x.e.type === 'partner' ? 'Partner of' : x.e.type === 'customer' ? 'Buys from' : 'Holds a stake in') : EDGE_LABEL[x.e.type])} ${chip(x.other)} <span class="note">${esc(x.e.note || '')}</span></div>`).join('')}</div>`;
     if (invested.length) h += `<div class="block"><h4>Invests in (${invested.length})</h4><div class="taglist">${invested.map(x => chip(x.other, x.e.type === 'lead' ? 'lead' : '')).join('')}</div></div>`;
     const deep = [['Business model', p.model], ['Traction', p.traction], ['Market position', p.share], ['Pricing', p.price], ['Moat', p.moat], ['Weak points', p.weak], ['Hard problems', p.tech]].filter(x => x[1]);
     if (deep.length) h += `<div class="block"><h4>Profile</h4><dl class="kv">${deep.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div>`;
@@ -307,8 +307,8 @@ function initGraph() {
     L.exit().remove();
     L.enter().append('line').merge(L)
       .attr('x1', l => l.source.x).attr('y1', l => l.source.y).attr('x2', l => l.target.x).attr('y2', l => l.target.y)
-      .attr('stroke', l => l.type === 'lead' ? 'var(--edge-lead)' : ['invest'].includes(l.type) ? 'var(--edge)' : 'var(--corp)')
-      .attr('stroke-width', l => l.type === 'lead' ? 1.8 : 1).attr('stroke-dasharray', l => ['invest', 'lead'].includes(l.type) ? null : '4 3')
+      .attr('stroke', l => l.type === 'lead' ? 'var(--edge-lead)' : ['invest'].includes(l.type) ? 'var(--edge)' : ['customer', 'partner'].includes(l.type) ? '#4FB6A8' : 'var(--corp)')
+      .attr('stroke-width', l => l.type === 'lead' ? 1.8 : ['customer', 'partner'].includes(l.type) ? 1.4 : 1).attr('stroke-dasharray', l => ['invest', 'lead'].includes(l.type) ? null : ['customer', 'partner'].includes(l.type) ? '1.5 3' : '4 3')
       .attr('stroke-opacity', 0.8);
     const N = gn.selectAll('path').data(nodes, n => n.id);
     N.exit().remove();
@@ -383,7 +383,7 @@ function initGraph() {
   ctl.innerHTML = Object.entries(GROUP_NAME).map(([g, nm]) => `<button class="chipbtn" data-g="${g}" aria-pressed="true"><i class="dot" style="background:var(--g-${g})"></i>${nm}</button>`).join('') +
     `<select id="g-region" aria-label="Region"><option value="all">All regions</option><option value="us">US only</option><option value="non">Outside the US</option></select>
      <select id="g-min" aria-label="Investors shown"><option value="1">All investors</option><option value="2" selected>Investors with 2+ deals</option><option value="3">Investors with 3+ deals</option><option value="99">Hide investors</option></select>
-     <button class="chipbtn" data-e="corporate" aria-pressed="true">M&amp;A and ownership</button>
+     <button class="chipbtn" data-e="corporate" aria-pressed="true">Ownership, M&amp;A and partners</button>
      <button class="chipbtn" data-l="1" aria-pressed="false">Unconnected companies</button>
      <button class="chipbtn" data-x="1" aria-pressed="false">Crypto lens</button>
      <input type="search" id="g-q" placeholder="Find a company or investor" aria-label="Find a company or investor" list="g-list"><datalist id="g-list"></datalist>`;

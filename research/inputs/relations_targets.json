@@ -1,0 +1,1026 @@
+[
+ {
+  "name": "Ouster",
+  "tier": "listed",
+  "region": "us",
+  "segment": "semis",
+  "website": "ouster.com",
+  "desc": "Lidar maker repositioning as a physical AI perception company"
+ },
+ {
+  "name": "Harmonic Drive Systems",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "machines",
+  "website": "hds.co.jp",
+  "desc": "Inventor and reference supplier of strain-wave (harmonic) gear reducers, the standard precision reducer in robot and humanoid joints. For comparison only"
+ },
+ {
+  "name": "Nabtesco",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "machines",
+  "website": "nabtesco.com",
+  "desc": "Leading maker of RV (cycloidal) precision reducers used in the heavy joints of industrial robots. For comparison only"
+ },
+ {
+  "name": "Hesai Group",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "semis",
+  "website": "hesaitech.com",
+  "desc": "Largest lidar maker by volume. Robotics-related businesses (robot lidar, 3D spatial data, robot joint modules) were over half of Q3 2026 revenue. 729,673 lidars"
+ },
+ {
+  "name": "Orbbec (奥比中光)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "semis",
+  "website": "orbbec.com",
+  "desc": "3D vision and depth sensors. A main depth-camera supplier to Chinese robot makers. For comparison only"
+ },
+ {
+  "name": "FANUC",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "machines",
+  "website": "fanuc.co.jp",
+  "desc": "Largest industrial-robot and CNC maker. Names AI data centres, semiconductors and humanoid-robot components among China demand drivers. For comparison only"
+ },
+ {
+  "name": "Estun Automation (埃斯顿)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "machines",
+  "website": "estun.com",
+  "desc": "Leading Chinese industrial-robot maker. Chinese brands are gaining share at home and exporting (IFR, Sep 2026). For comparison only"
+ },
+ {
+  "name": "Aurora Innovation",
+  "tier": "listed",
+  "region": "us",
+  "segment": "machines",
+  "website": "aurora.tech",
+  "desc": "Develops the Aurora Driver for Class 8 trucks and runs driverless freight hauls for carriers in Texas. It ended Q3 2026 with more than $1B in cash and signed a "
+ },
+ {
+  "name": "Kodiak AI",
+  "tier": "listed",
+  "region": "us",
+  "segment": "machines",
+  "website": "kodiak.ai",
+  "desc": "Autonomous trucking company selling the Kodiak Driver as a service to carriers and to off-road operators such as Atlas Energy Solutions. It had logged over 58,0"
+ },
+ {
+  "name": "Pony.ai (小马智行)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "machines",
+  "website": "pony.ai",
+  "desc": "Operates fully driverless robotaxi services in Guangzhou, Shenzhen, Shanghai and other Chinese cities, with launches in Europe and the Middle East. Its robotaxi"
+ },
+ {
+  "name": "WeRide (文远知行)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "machines",
+  "website": "weride.ai",
+  "desc": "Develops L4 driving for robotaxis, robobuses, robosweepers and robovans, operating in 13 countries including the UAE, Singapore and Switzerland. It runs over 2,"
+ },
+ {
+  "name": "AeroVironment",
+  "tier": "listed",
+  "region": "us",
+  "segment": "machines",
+  "website": "avinc.com",
+  "desc": "Defense prime for small drones, Switchblade loitering munitions, counter-UAS, space and directed-energy systems. Fiscal Q1 2027 revenue was $480.5M with $1.5B f"
+ },
+ {
+  "name": "Kratos Defense & Security Solutions",
+  "tier": "listed",
+  "region": "us",
+  "segment": "machines",
+  "website": "kratosdefense.com",
+  "desc": "Defense contractor that builds jet-powered drones including the XQ-58 Valkyrie and target drones. It is building a second lot of 12 Valkyries and reported Q3 20"
+ },
+ {
+  "name": "Red Cat Holdings",
+  "tier": "listed",
+  "region": "us",
+  "segment": "machines",
+  "website": "redcat.red",
+  "desc": "Makes the Black Widow small reconnaissance drone and a family of sUAS for the US Army, and is expanding into maritime drones. Nine-month 2026 revenue rose 227% "
+ },
+ {
+  "name": "DJI (大疆创新)",
+  "tier": "other",
+  "region": "cn",
+  "segment": "machines",
+  "website": "dji.com",
+  "desc": "World's largest drone maker, covering consumer, enterprise, agricultural and now heavy-lift delivery drones plus handheld cameras. It holds over 70% of the glob"
+ },
+ {
+  "name": "Autel Robotics (道通智能)",
+  "tier": "growth",
+  "region": "cn",
+  "segment": "machines",
+  "website": "autelrobotics.com",
+  "desc": "Makes the EVO consumer and enterprise drone lines and the Dragonfish fixed-wing VTOL drones. It was spun off from Autel Intelligent Technology (SSE:688208) befo"
+ },
+ {
+  "name": "Aerospace CH UAV (航天彩虹)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "machines",
+  "website": "",
+  "desc": "Makes the Rainbow (CH) family of medium and large military UAVs, including the CH-3, CH-4, CH-5 and CH-9, plus UAV-launched missiles and loitering munitions. Mo"
+ },
+ {
+  "name": "AVIC Chengdu UAS (中无人机)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "machines",
+  "website": "",
+  "desc": "Makes the Wing Loong (翼龙) family of medium and large military UAVs, which the company says is deployed in more than ten countries. H1 2026 revenue rose 272% to "
+ },
+ {
+  "name": "JOUAV (纵横股份)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "machines",
+  "website": "jouav.com",
+  "desc": "Makes industrial vertical takeoff and landing fixed-wing drones, autopilots and low-altitude governance systems for surveying, inspection and local government. "
+ },
+ {
+  "name": "EHang (亿航智能)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "machines",
+  "website": "ehang.com",
+  "desc": "Makes the EH216-S pilotless passenger eVTOL and the VT35 long-range eVTOL, plus formation display drones. It delivered 36 eVTOLs in Q2 2026 on revenue of RMB 77"
+ },
+ {
+  "name": "Sanhua Intelligent Controls (三花智控)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "machines",
+  "website": "",
+  "desc": "Thermal-management and refrigeration parts maker that is building electromechanical actuators for humanoid robots. It reached batch delivery and line ramp-up of"
+ },
+ {
+  "name": "Zhaowei Machinery & Electronics (兆威机电)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "machines",
+  "website": "",
+  "desc": "Maker of precision micro-drive and transmission systems for vehicles, consumer electronics, medical devices and robots. Its ZW Hand dexterous hand has 17 to 20 "
+ },
+ {
+  "name": "Shuanghuan Driveline (双环传动)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "machines",
+  "website": "",
+  "desc": "Leading gear maker for new-energy vehicles that also builds RV reducers for industrial robots and new transmission products for humanoid and legged robots. Gear"
+ },
+ {
+  "name": "Moons' Electric (鸣志电器)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "machines",
+  "website": "",
+  "desc": "Motion-control maker offering frameless motors, coreless micro servos, encoders, micro screws and joint modules for humanoid hands and joints. Motion-control re"
+ },
+ {
+  "name": "PROCEPT BioRobotics",
+  "tier": "listed",
+  "region": "us",
+  "segment": "machines",
+  "website": "procept-biorobotics.com",
+  "desc": "Makes the AQUABEAM and HYDROS robotic systems for Aquablation therapy in urology. Its US installed base reached 858 systems in Q3 2026 and it guides 2026 revenu"
+ },
+ {
+  "name": "China Northern Rare Earth (北方稀土)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "materials",
+  "website": "reht.com",
+  "desc": "State-controlled light rare earth producer that supplies separated oxides and metals to Chinese magnet makers such as JL Mag. Forecast nine-month 2026 attributa"
+ },
+ {
+  "name": "JL Mag Rare-Earth (金力永磁)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "materials",
+  "website": "jlmag.com.cn",
+  "desc": "Sintered NdFeB magnet maker supplying EV, wind, air-conditioning and robotics motors, with plants in Ganzhou and Baotou. Robot and industrial servo motor revenu"
+ },
+ {
+  "name": "Ganfeng Lithium (赣锋锂业)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "materials",
+  "website": "ganfenglithium.com",
+  "desc": "Integrated lithium group spanning resources, lithium salts (carbonate, hydroxide, chloride) and battery manufacturing, also listed in Hong Kong (01772). Nine-mo"
+ },
+ {
+  "name": "Tianqi Lithium (天齐锂业)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "materials",
+  "website": "tianqilithium.com",
+  "desc": "Hard-rock lithium miner and lithium chemicals producer with an equity stake in Chilean producer SQM, also listed in Hong Kong (09696). Nine-month 2026 net profi"
+ },
+ {
+  "name": "Huayou Cobalt (华友钴业)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "materials",
+  "website": "huayou.com",
+  "desc": "Nickel, cobalt and lithium refiner and cathode-precursor maker serving battery makers. H1 2026 revenue rose 49% to RMB55.6B and net profit rose 29% to RMB3.51B,"
+ },
+ {
+  "name": "Zijin Mining (紫金矿业)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "materials",
+  "website": "zjky.cn",
+  "desc": "One of China's largest copper and gold miners with mines in China, Africa and South America, also listed in Hong Kong (2899). Nine-month 2026 attributable net p"
+ },
+ {
+  "name": "CMOC Group (洛阳钼业)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "materials",
+  "website": "cmoc.com",
+  "desc": "Copper and cobalt miner with major operations in the Democratic Republic of Congo, including Tenke Fungurume, and the world's largest cobalt producer. Produced "
+ },
+ {
+  "name": "ESWIN Materials (奕斯伟材料)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "materials",
+  "website": "eswin.com",
+  "desc": "Mainland China's largest and the world's sixth-largest maker of 12-inch silicon wafers, with about 7% of global capacity at end-2024. First unprofitable company"
+ },
+ {
+  "name": "China Hongqiao Group (中国宏桥)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "materials",
+  "website": "hongqiaochina.com",
+  "desc": "One of the world's largest aluminium producers, making alumina, aluminium alloy and processed products used in vehicles, electronics and power equipment. Sold a"
+ },
+ {
+  "name": "CATL (宁德时代)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "energy",
+  "website": "catl.com",
+  "desc": "World's largest battery maker, supplying EV and energy-storage cells and systems. Held a 39.4% share of global battery installations in January–August 2026 (SNE"
+ },
+ {
+  "name": "Hithium (海辰储能)",
+  "tier": "growth",
+  "region": "cn",
+  "segment": "energy",
+  "website": "hithium.com",
+  "desc": "Lithium iron phosphate energy-storage battery and BESS maker with a US production base opened in 2025. Shipped 69 GWh of storage batteries in 2025, up 200%, and"
+ },
+ {
+  "name": "Sungrow Power Supply (阳光电源)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "energy",
+  "website": "sungrowpower.com",
+  "desc": "World's largest PV inverter supplier by shipments for ten years and a leading battery energy-storage system integrator. 2025 revenue was RMB89.2B, with storage "
+ },
+ {
+  "name": "LONGi Green Energy (隆基绿能)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "energy",
+  "website": "longi.com",
+  "desc": "Largest solar wafer and module manufacturer, focused on back-contact (BC) cell technology. Shipped 48.61 GW of modules in the first nine months of 2026 and sold"
+ },
+ {
+  "name": "CGN Power (中广核电力)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "energy",
+  "website": "cgnp.com.cn",
+  "desc": "China's largest nuclear power operator, running 30 units and building more, also listed in Shenzhen (003816). H1 2026 attributable net profit rose 2.7% to RMB6."
+ },
+ {
+  "name": "TBEA (特变电工)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "energy",
+  "website": "tbea.com",
+  "desc": "Maker of power transformers, transmission equipment, cables and polysilicon, and a builder of grid and power projects at home and abroad. Nine-month 2026 revenu"
+ },
+ {
+  "name": "NARI Technology (国电南瑞)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "energy",
+  "website": "naritech.cn",
+  "desc": "State Grid-controlled supplier of grid automation, dispatch, protection and power-electronics systems, plus energy storage. Signed RMB45.6B of new contracts in "
+ },
+ {
+  "name": "Sieyuan Electric (思源电气)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "energy",
+  "website": "sieyuan.com",
+  "desc": "Private maker of transmission and distribution equipment and integrated power solutions, including storage. Preliminary 2025 revenue was about RMB21.2B, up 37%,"
+ },
+ {
+  "name": "Kehua Data (科华数据)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "energy",
+  "website": "kehua.com",
+  "desc": "Supplier of UPS, HVDC power systems, prefabricated power modules and modular data centres for internet, finance and telecom data centres. Claims first place in "
+ },
+ {
+  "name": "USA Rare Earth",
+  "tier": "listed",
+  "region": "us",
+  "segment": "materials",
+  "website": "usare.com",
+  "desc": "Builds a US mine-to-magnet supply chain for sintered NdFeB permanent magnets used in motors, robots and electronics. Phase 1a targets a 600 tonne per year run-r"
+ },
+ {
+  "name": "Albemarle",
+  "tier": "listed",
+  "region": "us",
+  "segment": "materials",
+  "website": "albemarle.com",
+  "desc": "Largest US-based lithium producer, supplying lithium compounds for EV and stationary storage batteries. Its Energy Storage segment sales rose 78% in Q2 2026, an"
+ },
+ {
+  "name": "Freeport-McMoRan",
+  "tier": "listed",
+  "region": "us",
+  "segment": "materials",
+  "website": "fcx.com",
+  "desc": "Copper miner and the largest contributor to US copper supply, with operations including Morenci in Arizona and Grasberg in Indonesia. Management says US custome"
+ },
+ {
+  "name": "Entegris",
+  "tier": "listed",
+  "region": "us",
+  "segment": "materials",
+  "website": "entegris.com",
+  "desc": "Supplies specialty chemicals, filtration and materials-handling products used in advanced logic, HBM memory and packaging fabs. At its November 2026 investor da"
+ },
+ {
+  "name": "Constellation Energy",
+  "tier": "listed",
+  "region": "us",
+  "segment": "energy",
+  "website": "constellationenergy.com",
+  "desc": "Largest US nuclear fleet operator, now also a major gas generator after buying Calpine from Energy Capital Partners. The combined company has about 55 GW of cap"
+ },
+ {
+  "name": "NuScale Power",
+  "tier": "listed",
+  "region": "us",
+  "segment": "energy",
+  "website": "nuscalepower.com",
+  "desc": "Designs small modular pressurised water reactors, the first SMR design certified by the US NRC. Partner ENTRA1 Energy agreed with TVA to deploy up to 6 GW of Nu"
+ },
+ {
+  "name": "Quanta Services",
+  "tier": "listed",
+  "region": "us",
+  "segment": "energy",
+  "website": "quantaservices.com",
+  "desc": "Largest US contractor for electric transmission, distribution and substation construction. It reported a record $48.5B backlog at the end of Q1 2026, driven by "
+ },
+ {
+  "name": "Fluence Energy",
+  "tier": "listed",
+  "region": "us",
+  "segment": "energy",
+  "website": "fluenceenergy.com",
+  "desc": "Supplies grid-scale battery energy storage systems and software to utilities and developers. Backlog rose to about $8.9B at the end of fiscal 2026 from $5.3B a "
+ },
+ {
+  "name": "Vertiv",
+  "tier": "listed",
+  "region": "us",
+  "segment": "energy",
+  "website": "vertiv.com",
+  "desc": "Supplies power distribution, UPS, thermal management and liquid cooling for data centres. Q3 2026 net sales rose 61% to $4.31B and orders doubled year over year"
+ },
+ {
+  "name": "Perplexity",
+  "tier": "growth",
+  "region": "us",
+  "segment": "models",
+  "website": "perplexity.ai",
+  "desc": "AI answer engine and maker of the Comet agentic browser for consumers. Total funding is about $1.72B."
+ },
+ {
+  "name": "EngineAI (众擎机器人)",
+  "tier": "growth",
+  "region": "cn",
+  "segment": "machines",
+  "website": "engineai.com.cn",
+  "desc": "Humanoid robot maker founded in October 2023 that closed eight funding rounds in under two years."
+ },
+ {
+  "name": "Astribot (星尘智能)",
+  "tier": "growth",
+  "region": "cn",
+  "segment": "machines",
+  "website": "astribot.com",
+  "desc": "Builds wheeled AI robot assistants and crossed a RMB 10B valuation after three rounds in 90 days. One tracker reports a further $150M Series B in Oct 2026 at ab"
+ },
+ {
+  "name": "RoboSense (速腾聚创)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "semis",
+  "website": "robosense.ai",
+  "desc": "Listed lidar maker that sells robotics sensors (E1R, Airy, Fairy lidars and AC1, AC2 active cameras) alongside automotive lidar."
+ },
+ {
+  "name": "Tianji Robotics",
+  "tier": "growth",
+  "region": "cn",
+  "segment": "machines",
+  "website": "",
+  "desc": "Component supplier to about 45 robot makers."
+ },
+ {
+  "name": "Dobot (越疆)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "machines",
+  "website": "dobot-robots.com",
+  "desc": "Collaborative robot maker (CRA, Nova, CR series) that also sells education arms, a robot dog and the ATOM humanoid. It reports over 100,000 robots sold."
+ },
+ {
+  "name": "Pudu Robotics (普渡机器人)",
+  "tier": "growth",
+  "region": "cn",
+  "segment": "machines",
+  "website": "pudurobotics.com",
+  "desc": "Service-robot maker of delivery and cleaning robots that is moving into embodied AI and humanoids in 2026."
+ },
+ {
+  "name": "Intuitive Surgical",
+  "tier": "listed",
+  "region": "us",
+  "segment": "machines",
+  "website": "intuitive.com",
+  "desc": "Market leader in robotic-assisted surgery with the da Vinci and Ion systems. It had 12,094 da Vinci systems installed at 30 September 2026 and da Vinci procedur"
+ },
+ {
+  "name": "Aescape",
+  "tier": "growth",
+  "region": "us",
+  "segment": "machines",
+  "website": "aescape.com",
+  "desc": "Builds fully autonomous AI-driven massage robots and raised $83M in March 2025 to expand them."
+ },
+ {
+  "name": "Cambricon (寒武纪)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "semis",
+  "website": "cambricon.com",
+  "desc": "Designs AI processors and accelerator cards for Chinese data centres and cloud providers. Revenue for the first nine months of 2026 was ¥9.53B with net profit o"
+ },
+ {
+  "name": "Hygon Information Technology (海光信息)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "semis",
+  "website": "hygon.cn",
+  "desc": "Designs x86-compatible server CPUs and DCU AI coprocessors for Chinese servers and data centres. Revenue for the first nine months of 2026 was about ¥14.95B. A "
+ },
+ {
+  "name": "NAURA Technology Group (北方华创)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "semis",
+  "website": "naura.com",
+  "desc": "China's largest maker of wafer fab equipment, covering plasma etch, PVD, CVD, diffusion, cleaning and annealing tools. Revenue for the first nine months of 2026"
+ },
+ {
+  "name": "AMEC (中微公司)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "semis",
+  "website": "amec-inc.com",
+  "desc": "Makes plasma etch and deposition tools for logic and memory fabs. Revenue for the first nine months of 2026 passed ¥10B for the first time, at ¥10.33B."
+ },
+ {
+  "name": "Hua Hong Semiconductor (华虹半导体)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "semis",
+  "website": "huahong.com.cn",
+  "desc": "Pure-play foundry focused on specialty processes. Q3 2026 revenue was $987.1M including Shanghai Huali Microelectronics, whose acquisition completed in the quar"
+ },
+ {
+  "name": "OmniVision (Will Semiconductor · 韦尔股份)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "semis",
+  "website": "ovt.com",
+  "desc": "Makes CMOS image sensors for phones, cars, security and medical devices. The parent now trades as OmniVision Group (豪威集团), and nine-month 2026 revenue was ¥22.1"
+ },
+ {
+  "name": "Zhongji Innolight (中际旭创)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "compute",
+  "website": "innolight.com",
+  "desc": "Makes high-speed optical transceiver modules that link GPUs inside AI data centre clusters. It listed H shares in Hong Kong on 30 July 2026 at HK$980 in the yea"
+ },
+ {
+  "name": "Eoptolink (新易盛)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "compute",
+  "website": "eoptolink.com",
+  "desc": "Makes optical transceiver modules for AI data centres and telecom networks. Q3 2026 revenue was ¥10.94B, up 80% year on year."
+ },
+ {
+  "name": "Inspur Electronic Information (浪潮信息)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "compute",
+  "website": "inspur.com",
+  "desc": "Server arm of Inspur Group and a major Chinese server maker. Nine-month 2026 revenue was ¥129.33B, with Q3 revenue of ¥44.95B. Inspur was added to the US Entity"
+ },
+ {
+  "name": "Sugon (中科曙光)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "compute",
+  "website": "sugon.com",
+  "desc": "Builds supercomputers, x86 servers, data centre systems and the scaleX640 supernode for AI computing. It held about 27.96% of Hygon when their planned merger wa"
+ },
+ {
+  "name": "VNET Group (世纪互联)",
+  "tier": "listed",
+  "region": "cn",
+  "segment": "compute",
+  "website": "vnet.com",
+  "desc": "Carrier-neutral data centre operator in China focused on wholesale capacity for cloud and AI customers. Wholesale capacity in service reached 1,127MW at end-Sep"
+ },
+ {
+  "name": "Lam Research",
+  "tier": "listed",
+  "region": "us",
+  "segment": "semis",
+  "website": "lamresearch.com",
+  "desc": "Supplies etch and deposition tools for advanced logic, DRAM, HBM and 3D NAND production. Revenue reached a record $8.22B in the quarter ended 27 September 2026."
+ },
+ {
+  "name": "KLA",
+  "tier": "listed",
+  "region": "us",
+  "segment": "semis",
+  "website": "kla.com",
+  "desc": "Leading supplier of process control, inspection and metrology systems for wafer fabs and advanced packaging. Revenue was $4.14B in the quarter ended 30 Septembe"
+ },
+ {
+  "name": "Synopsys",
+  "tier": "listed",
+  "region": "us",
+  "segment": "semis",
+  "website": "synopsys.com",
+  "desc": "Leading electronic design automation and semiconductor IP vendor, now combined with simulation software maker Ansys. Q3 FY2026 revenue was $2.477B, up from $1.7"
+ },
+ {
+  "name": "Cadence Design Systems",
+  "tier": "listed",
+  "region": "us",
+  "segment": "semis",
+  "website": "cadence.com",
+  "desc": "Electronic design automation, IP and system simulation software used to design AI chips and systems. Q3 2026 revenue was $1.633B with an $8.2B backlog."
+ },
+ {
+  "name": "Intel (Intel Foundry)",
+  "tier": "listed",
+  "region": "us",
+  "segment": "semis",
+  "website": "intel.com",
+  "desc": "US integrated chipmaker building a contract foundry business on its 18A and 14A process nodes and advanced packaging. Q3 2026 revenue was $16.5B, with Intel Fou"
+ },
+ {
+  "name": "Amkor Technology",
+  "tier": "listed",
+  "region": "us",
+  "segment": "semis",
+  "website": "amkor.com",
+  "desc": "Largest US-headquartered outsourced semiconductor assembly and test provider, offering flip chip, wafer-level and system-in-package services. Q3 2026 net sales "
+ },
+ {
+  "name": "Micron Technology",
+  "tier": "listed",
+  "region": "us",
+  "segment": "semis",
+  "website": "micron.com",
+  "desc": "The only US maker of DRAM, HBM and NAND memory, supplying HBM for AI accelerators. Fiscal 2026 revenue was $133.2B and fiscal Q4 revenue was $54.2B. It is devel"
+ },
+ {
+  "name": "Sandisk",
+  "tier": "listed",
+  "region": "us",
+  "segment": "semis",
+  "website": "sandisk.com",
+  "desc": "NAND flash and SSD maker spun off from Western Digital, selling enterprise SSDs to AI data centres. Fiscal Q1 2027 revenue was $11.0B, up 23% sequentially."
+ },
+ {
+  "name": "Broadcom",
+  "tier": "listed",
+  "region": "us",
+  "segment": "semis",
+  "website": "broadcom.com",
+  "desc": "Builds custom AI accelerators (XPUs) for hyperscalers plus Ethernet switch silicon. Q3 FY2026 revenue was $29.6B, including $16.7B of AI semiconductor revenue, "
+ },
+ {
+  "name": "Texas Instruments",
+  "tier": "listed",
+  "region": "us",
+  "segment": "semis",
+  "website": "ti.com",
+  "desc": "Largest US analog and embedded processing chipmaker, supplying power management, sensing and motor-control chips to industrial, robotics, automotive and data ce"
+ },
+ {
+  "name": "Arista Networks",
+  "tier": "listed",
+  "region": "us",
+  "segment": "compute",
+  "website": "arista.com",
+  "desc": "Sells high-speed Ethernet switches and software for AI back-end and cloud networks. Q3 2026 revenue was $3.66B, up 58.5%."
+ },
+ {
+  "name": "Astera Labs",
+  "tier": "listed",
+  "region": "us",
+  "segment": "compute",
+  "website": "asteralabs.com",
+  "desc": "Makes PCIe, CXL and Ethernet connectivity chips and Scorpio fabric switches for AI racks. Q3 2026 revenue was a record $584.9M, up 154%."
+ },
+ {
+  "name": "Credo Technology",
+  "tier": "listed",
+  "region": "us",
+  "segment": "compute",
+  "website": "credosemi.com",
+  "desc": "Supplies active electrical cables, SerDes and optical DSPs for AI data centre links. Q2 FY2027 revenue was $540.2M, up 101.5%."
+ },
+ {
+  "name": "Coherent",
+  "tier": "listed",
+  "region": "us",
+  "segment": "compute",
+  "website": "coherent.com",
+  "desc": "Makes optical transceivers, lasers and materials for AI data centre networks. Q1 FY2027 revenue was $2.37B, and datacenter and communications made up 82% of sal"
+ },
+ {
+  "name": "Super Micro Computer",
+  "tier": "listed",
+  "region": "us",
+  "segment": "compute",
+  "website": "supermicro.com",
+  "desc": "Builds GPU servers and liquid-cooled rack-scale systems for AI data centres. Q1 FY2027 net sales were $19.9B, up from $5.0B a year earlier."
+ },
+ {
+  "name": "CoreWeave",
+  "tier": "listed",
+  "region": "us",
+  "segment": "compute",
+  "website": "coreweave.com",
+  "desc": "Largest US neocloud renting Nvidia GPU clusters to AI labs and hyperscalers. Q3 2026 revenue was $3.66B, up 168%, with a $132.5B backlog. It guided 2026 revenue"
+ },
+ {
+  "name": "Umicore",
+  "tier": "listed",
+  "region": "eu",
+  "segment": "materials",
+  "website": "umicore.com",
+  "desc": "Belgian materials group with four business groups: Battery Materials Solutions (cathode materials), Catalysis, Recycling and Specialty Materials. H1 2026 revenu"
+ },
+ {
+  "name": "Soitec",
+  "tier": "listed",
+  "region": "eu",
+  "segment": "materials",
+  "website": "soitec.com",
+  "desc": "Makes engineered substrates such as silicon-on-insulator wafers for mobile, automotive and AI data-centre chips. FY2026 revenue was €592M (-34%) while Edge & Cl"
+ },
+ {
+  "name": "Siltronic",
+  "tier": "listed",
+  "region": "eu",
+  "segment": "materials",
+  "website": "siltronic.com",
+  "desc": "Producer of hyperpure silicon wafers up to 300 mm for chipmakers, expanding 300 mm capacity in Singapore. Q3 2026 sales were €355.4M (+10.5% on Q2) with a 22.9%"
+ },
+ {
+  "name": "Aurubis",
+  "tier": "listed",
+  "region": "eu",
+  "segment": "materials",
+  "website": "aurubis.com",
+  "desc": "Copper smelter, refiner and recycler that makes cathodes, wire rod and rolled copper products. 9M FY2025/26 operating EBT rose 31% to €374M and its Richmond, Ge"
+ },
+ {
+  "name": "Siemens Energy",
+  "tier": "listed",
+  "region": "eu",
+  "segment": "energy",
+  "website": "siemens-energy.com",
+  "desc": "Supplier of gas turbines, grid equipment and wind turbines. FY2026 revenue was €44.2B (+15.5%), orders €68.1B and the order backlog a record €164B, with Grid Te"
+ },
+ {
+  "name": "Schneider Electric",
+  "tier": "listed",
+  "region": "eu",
+  "segment": "energy",
+  "website": "se.com",
+  "desc": "Energy management and automation group supplying power distribution and cooling infrastructure for data centres. Q3 2026 revenue was a record of about €11.5B (+"
+ },
+ {
+  "name": "Prysmian",
+  "tier": "listed",
+  "region": "eu",
+  "segment": "energy",
+  "website": "prysmian.com",
+  "desc": "Cable maker for power transmission, grids, telecom fibre and buildings. Q3 2026 revenue was €6,417M (+13.1% organic) with Transmission margin at 20.0%, and it r"
+ },
+ {
+  "name": "Infineon Technologies",
+  "tier": "listed",
+  "region": "eu",
+  "segment": "semis",
+  "website": "infineon.com",
+  "desc": "Power semiconductor and microcontroller maker supplying cars, industry and AI data-centre power supplies. FY2026 revenue was €16.35B, of which €1.7B was dedicat"
+ },
+ {
+  "name": "STMicroelectronics",
+  "tier": "listed",
+  "region": "eu",
+  "segment": "semis",
+  "website": "st.com",
+  "desc": "Franco-Italian maker of microcontrollers, sensors, power and analog chips for cars, industry and data centres. Q3 2026 revenue rose 17.9% to $3.76B, led by AI d"
+ },
+ {
+  "name": "NXP Semiconductors",
+  "tier": "listed",
+  "region": "eu",
+  "segment": "semis",
+  "website": "nxp.com",
+  "desc": "Supplies automotive processors, radar, microcontrollers and secure connectivity chips for cars, industrial and IoT edge devices. Q3 2026 revenue rose 19.3% to $"
+ },
+ {
+  "name": "ASM International",
+  "tier": "listed",
+  "region": "eu",
+  "segment": "semis",
+  "website": "asm.com",
+  "desc": "Leading supplier of atomic layer deposition and epitaxy tools used in gate-all-around logic and memory production. Q3 2026 revenue hit a record €1.16B, up 45% y"
+ },
+ {
+  "name": "NextSilicon",
+  "tier": "growth",
+  "region": "il",
+  "segment": "semis",
+  "website": "nextsilicon.com",
+  "desc": "Designs the Maverick-2 dataflow accelerator for high-performance scientific computing and AI. Sandia National Laboratories has evaluated its prototype systems f"
+ },
+ {
+  "name": "Elbit Systems",
+  "tier": "listed",
+  "region": "il",
+  "segment": "machines",
+  "website": "elbitsystems.com",
+  "desc": "Israel's largest listed defence electronics group, making drones, uncrewed ground and sea systems, and sensors. Reported a $33.0B order backlog at end of Septem"
+ },
+ {
+  "name": "Tower Semiconductor",
+  "tier": "listed",
+  "region": "il",
+  "segment": "semis",
+  "website": "towersemi.com",
+  "desc": "Specialty analog foundry whose silicon photonics business supplies optical chips for AI data centres. Q3 2026 revenue rose 33% to $526M. Targets a $1.1B annuali"
+ },
+ {
+  "name": "Innoviz Technologies",
+  "tier": "listed",
+  "region": "il",
+  "segment": "semis",
+  "website": "innoviz.tech",
+  "desc": "Makes automotive LiDAR for VW and Daimler Truck programmes and sells it for defence under the Perciz brand. Cut 2026 revenue guidance to $44M to $46M as it shif"
+ },
+ {
+  "name": "Nova",
+  "tier": "listed",
+  "region": "il",
+  "segment": "semis",
+  "website": "novami.com",
+  "desc": "Makes optical, material and chemical metrology tools for process control in chip fabs. Q3 2026 revenue rose 28% to $287.8M on memory and advanced packaging dema"
+ },
+ {
+  "name": "SK hynix",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "semis",
+  "website": "skhynix.com",
+  "desc": "Leading supplier of HBM, DRAM and NAND for AI accelerators and data centers. Q3 2026 revenue passed KRW 100T in a quarter for the first time and the company exp"
+ },
+ {
+  "name": "Tokyo Electron",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "semis",
+  "website": "tel.com",
+  "desc": "Japan's largest semiconductor equipment maker, supplying etch, deposition, coater-developer and cleaning tools to chipmakers. First-half FY2027 revenue rose 41."
+ },
+ {
+  "name": "Advantest",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "semis",
+  "website": "advantest.com",
+  "desc": "Leading maker of automated test equipment for semiconductors, including SoC testers used for AI accelerators and memory testers. First-half FY2026 net sales ros"
+ },
+ {
+  "name": "ASE Technology Holding",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "semis",
+  "website": "aseglobal.com",
+  "desc": "World's largest outsourced semiconductor assembly and test (OSAT) group, providing packaging, testing and electronics manufacturing services. It raised its 2026"
+ },
+ {
+  "name": "Kioxia",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "semis",
+  "website": "kioxia.com",
+  "desc": "Japanese NAND flash and SSD maker, the former Toshiba memory business, supplying storage for data centers and smartphones. Quarterly revenue hit a record ¥2.48T"
+ },
+ {
+  "name": "Yaskawa Electric",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "machines",
+  "website": "yaskawa-global.com",
+  "desc": "Japanese maker of MOTOMAN industrial and collaborative robots, servo motors and AC drives. Consolidated revenue was 542.1 billion yen in the fiscal year ended F"
+ },
+ {
+  "name": "Kawasaki Robotics (Kawasaki Heavy Industries)",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "machines",
+  "website": "kawasakirobotics.com",
+  "desc": "Robot division of Kawasaki Heavy Industries, which built Japan's first domestically made industrial robot (Kawasaki-Unimate 2000) in 1969 and now develops the K"
+ },
+ {
+  "name": "Doosan Robotics",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "machines",
+  "website": "doosanrobotics.com",
+  "desc": "Korean collaborative robot maker of the Doosan Group that is moving into AI robot solutions and industrial humanoids. It bought 89.59% of US integrator ONExia f"
+ },
+ {
+  "name": "Hanwha Aerospace",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "machines",
+  "website": "hanwhaaerospace.com",
+  "desc": "Korean defence and aerospace group that makes the K9 howitzer, Chunmoo rocket launcher and the Arion-SMET AI-enabled unmanned ground vehicle. Arion-SMET won the"
+ },
+ {
+  "name": "Quanta Computer",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "compute",
+  "website": "quantatw.com",
+  "desc": "Taiwanese ODM that builds AI servers and racks for hyperscalers alongside notebooks. AI servers were 75–80% of server revenue in Q3 2026 and AI server revenue g"
+ },
+ {
+  "name": "Delta Electronics",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "energy",
+  "website": "deltaww.com",
+  "desc": "Power and thermal management maker supplying AI server power, 800 VDC rack power, liquid cooling and modular data centers. AI and data center products were abou"
+ },
+ {
+  "name": "Fujikura",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "compute",
+  "website": "fujikura.co.jp",
+  "desc": "Japanese maker of optical fibre, cable and connectivity that supplies almost all US hyperscalers for AI data centres. In March 2026 it approved up to ¥300B of i"
+ },
+ {
+  "name": "Sakura Internet",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "compute",
+  "website": "sakura.ad.jp",
+  "desc": "Japanese cloud provider running the Koukaryoku Nvidia GPU cloud and SAKURA Cloud, the only domestically developed service in Japan's Government Cloud. FY3/2026 "
+ },
+ {
+  "name": "Shin-Etsu Chemical",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "materials",
+  "website": "shinetsu.co.jp",
+  "desc": "Japanese chemicals group whose Electronics Materials division supplies semiconductor silicon wafers and other chip materials. Electronics Materials sales rose 1"
+ },
+ {
+  "name": "SUMCO",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "materials",
+  "website": "sumcosi.com",
+  "desc": "Japanese maker of silicon wafers for logic and memory chips. Sales rose to JPY332.5B in January to September 2026 and SUMCO says it is becoming unable to meet r"
+ },
+ {
+  "name": "Resonac",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "materials",
+  "website": "resonac.com",
+  "desc": "Japanese chemicals group focused on front-end and back-end semiconductor materials such as encapsulants and thermal interface materials for AI servers. Semicond"
+ },
+ {
+  "name": "Samsung SDI",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "energy",
+  "website": "samsungsdi.com",
+  "desc": "Korean battery maker supplying EV cells, grid energy storage and battery backup units for AI data centres. It has secured more than 60 GWh of US energy storage "
+ },
+ {
+  "name": "Doosan Enerbility",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "energy",
+  "website": "doosanenerbility.com",
+  "desc": "Korean maker of gas and steam turbines for power plants. It has contracted 12 gas turbines for US customers, including seven 380MW units for a data centre under"
+ },
+ {
+  "name": "LS Electric",
+  "tier": "listed",
+  "region": "jkt",
+  "segment": "energy",
+  "website": "ls-electric.com",
+  "desc": "Korean maker of switchgear, transformers and power distribution systems with a growing North American data-centre business. Its order backlog reached about KRW7"
+ },
+ {
+  "name": "EDGE Group",
+  "tier": "listed",
+  "region": "me",
+  "segment": "machines",
+  "website": "edgegroup.ae",
+  "desc": "UAE state defence group with over 35 subsidiaries, including the ANAVIA unmanned helicopter maker. At UMEX in January 2026 it won over $200M in deals including "
+ },
+ {
+  "name": "ideaForge Technology",
+  "tier": "listed",
+  "region": "other",
+  "segment": "machines",
+  "website": "ideaforgetech.com",
+  "desc": "Indian maker of ISR, EW-resilient and enterprise drones for the military and civil agencies, now developing loitering munitions and strike drones. Booked a reco"
+ },
+ {
+  "name": "Lynas Rare Earths",
+  "tier": "listed",
+  "region": "other",
+  "segment": "materials",
+  "website": "lynasrareearths.com",
+  "desc": "Rare earths producer with a separation plant at Kuantan, Malaysia that sells a growing share of heavy rare earths and began commercial samarium oxide production"
+ },
+ {
+  "name": "DroneShield",
+  "tier": "listed",
+  "region": "other",
+  "segment": "machines",
+  "website": "droneshield.com",
+  "desc": "Counter-drone company selling RF detection, AI software (RfAI-3) and vehicle-mounted and handheld defeat systems to militaries and security agencies. Record H1 "
+ },
+ {
+  "name": "PLS Group (Pilbara Minerals)",
+  "tier": "listed",
+  "region": "other",
+  "segment": "materials",
+  "website": "pls.com",
+  "desc": "Australian lithium producer of spodumene concentrate (formerly Pilbara Minerals). Produced 879,500 tonnes in FY26, up 17%, and swung to an A$526M profit."
+ }
+]
