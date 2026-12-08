@@ -1,3 +1,4 @@
+# schedule re-registered 2026-12-08 after the repository move
 name: hourly-refresh
 # SEC latest filings and robotics news feeds every hour; the daily job adds GDELT and the full EDGAR index.
 on:

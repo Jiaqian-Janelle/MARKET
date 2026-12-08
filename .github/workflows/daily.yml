@@ -1,3 +1,4 @@
+# schedule re-registered 2026-12-08 after the repository move
 name: daily-collect
 # Collects SEC filings and news every day, rebuilds data/atlas.json and the site, and commits the result.
 on:
