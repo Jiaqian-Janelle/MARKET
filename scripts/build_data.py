@@ -287,6 +287,7 @@ for c in companies:
         if list(src) not in c['sources']: c['sources'].append(list(src))
 for c in companies:
     if c.get('website'): c['website'] = re.sub(r'^https?://(www\.)?', '', c['website']).rstrip('/')
+    if c.get('website') in ('firestormlabs.com',): c['website'] = ''  # domain redirects to an unrelated site (Dec 2026 check)
 
 # ---- tiers, regions, founders ----
 TIER = {'public': 'listed', 'pipeline': 'growth', 'big': 'listed', 'late': 'growth', 'seed': 'early', 'early': 'early'}

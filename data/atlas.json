@@ -13974,6 +13974,10 @@
 "https://www.therobotreport.com/psyonic-abb-robotics-partner-apply-human-touch-data-robot-dexterity/"
 ],
 [
+"Psyonic — homepage",
+"https://www.psyonic.io"
+],
+[
 "Wikipedia — Aadeel Akhtar",
 "https://en.wikipedia.org/wiki/Aadeel_Akhtar"
 ]
@@ -13984,6 +13988,7 @@
 "std": "Robot BOM: end effectors (hands, grippers)",
 "group": "machines",
 "old_layer": "hands",
+"core_tech": "Touch-sensing bionic hand with a patented motor control and sensory feedback system. The company says it is over 2x faster than other bionic hands at a quarter to half the cost.",
 "tier": "other",
 "region": "us",
 "founders": [
@@ -16524,6 +16529,10 @@
 "https://www.revenuememo.com/p/physical-intelligence-funding"
 ],
 [
+"Physical Intelligence — homepage",
+"https://www.pi.website"
+],
+[
 "The Robotics Media — Physical Intelligence $1B Series at $11B (2026)",
 "https://theroboticsmedia.com/article/physical-intelligence-1-billion-series-11-billion-valuation-founders-fund"
 ],
@@ -16538,6 +16547,7 @@
 "std": "Software: robot foundation models",
 "group": "machines",
 "old_layer": "brain",
+"core_tech": "Vision-language-action models that control many robot types across tasks. Uses FAST action tokenization, RL from experience, real-time action chunking and transfer from human video. π0 weights are open source.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -16665,6 +16675,18 @@
 "https://roboticsandautomationnews.com/2026/09/18/skild-ai-reaches-100-million-in-annual-recurring-revenue-after-10-months/104958/"
 ],
 [
+"Skild AI — homepage",
+"https://www.skild.ai"
+],
+[
+"The Next Web — Skild AI hit $100M in run-rate revenue (2026-09-10)",
+"https://thenextweb.com/news/skild-ai-100m-run-rate-eu-rules"
+],
+[
+"Crunchbase News — Robotics startup Skild AI triples valuation (2026-01-14)",
+"https://news.crunchbase.com/venture/robotics-startup-skild-ai-triples-valuation/"
+],
+[
 "Business Wire via StreetInsider — Skild AI raises $1.4B, valued over $14B (2026-01)",
 "https://www.streetinsider.com/Business+Wire/Skild+AI+Raises+%241.4B%2C+Now+Valued+Over+%2414B/25848129.html"
 ]
@@ -16675,6 +16697,13 @@
 "std": "Software: robot foundation models",
 "group": "machines",
 "old_layer": "brain",
+"core_tech": "One omni-bodied AI brain meant to control any robot for any task, trained largely on human video.",
+"financials": {
+"period": "2025",
+"revenue": "~$30M (2025)",
+"other": "Run-rate revenue $100M (Sep 2026) · 60+ customers",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -16763,6 +16792,14 @@
 [
 "Contrary Research — FieldAI",
 "https://research.contrary.com/company/fieldai"
+],
+[
+"FieldAI — homepage",
+"https://www.fieldai.com"
+],
+[
+"SiliconANGLE — Robotics AI developer FieldAI reportedly raising $700M (2026-10-02)",
+"https://siliconangle.com/2026/10/02/robotics-ai-developer-fieldai-reportedly-raising-700m-in-funding/"
 ]
 ],
 "tags": [],
@@ -16771,6 +16808,11 @@
 "std": "Software: robot foundation models",
 "group": "machines",
 "old_layer": "brain",
+"core_tech": "Robot brain that combines data-driven AI with physics-based reasoning and uncertainty quantification. Navigates without prior maps, GPS or connectivity and runs across robot types from quadrupeds to humanoids.",
+"financials": {
+"other": "Revenue plus customer contracts above $135M (reported Oct 2026) · 30+ customers",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -16954,6 +16996,10 @@
 "https://www.genesis.ai/blog/gene-26-5-advancing-robotic-manipulation-to-human-level"
 ],
 [
+"Genesis AI — homepage",
+"https://genesis.ai"
+],
+[
 "TechCrunch — Genesis AI raises $500M (2026-11-17)",
 "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/"
 ]
@@ -16964,6 +17010,11 @@
 "std": "Software: robot foundation models",
 "group": "machines",
 "old_layer": "brain",
+"core_tech": "Physics simulation and generated data used to train general-purpose robot models. The homepage gives no further technical detail.",
+"financials": {
+"other": "$500M Series A (homepage banner)",
+"verify": "C"
+},
 "tier": "early",
 "region": "us",
 "founders": [
@@ -17106,6 +17157,10 @@
 "https://www.therobotreport.com/generalist-introduces-gen-1-general-purpose-model-for-physical-ai/"
 ],
 [
+"Generalist AI — homepage",
+"https://generalistai.com"
+],
+[
 "Sacra — Generalist",
 "https://sacra.com/c/generalist/"
 ]
@@ -17116,6 +17171,7 @@
 "std": "Software: robot foundation models",
 "group": "machines",
 "old_layer": "brain",
+"core_tech": "Embodied foundation models pretrained on large-scale physical experience. GEN-1.5 learns a new task in context from about 12 seconds of demonstration and adapts with 1 to 10 gradient steps.",
 "tier": "early",
 "region": "us",
 "founders": [
@@ -17219,7 +17275,7 @@
 "desc": "Founded by RJ Scaringe. Industrial AI models plus robots",
 "status": "c",
 "status_label": "Closed round",
-"website": "",
+"website": "mindrobotics.com",
 "stage": "early",
 "stage_label": "Series A–B",
 "profile": {
@@ -17254,6 +17310,14 @@
 "https://finance.yahoo.com/news/rivian-spinoff-mind-robotics-raises-163421993.html"
 ],
 [
+"TechCrunch — Rivian spinout Mind Robotics raises $500M Series A (2026-03-11)",
+"https://techcrunch.com/2026/03/11/rivian-mind-robotics-series-a-500m-fund-raise-industrial-ai-powered-robots/"
+],
+[
+"The Robot Report — Mind Robotics raises $400M (2026-05-14)",
+"https://www.therobotreport.com/mind-robotics-raises-400m-scale-ai-powered-robots-in-manufacturing/"
+],
+[
 "SiliconANGLE — Rivian spinout Mind Robotics lands $400M (2026-05-13)",
 "https://siliconangle.com/2026/05/13/rivian-spinout-mind-robotics-lands-400m-push-ai-robots-onto-factory-floors/"
 ],
@@ -17268,6 +17332,7 @@
 "std": "Software: robot foundation models",
 "group": "machines",
 "old_layer": "brain",
+"core_tech": "Full-stack platform of foundation models, purpose-built robot hardware and deployment infrastructure for dexterous factory tasks, trained on data from Rivian production lines.",
 "tier": "early",
 "region": "us",
 "founders": [
@@ -17378,6 +17443,10 @@
 "https://dealroom.co/news/178943-dyna-robotics-in-talks-to-raise-300m-at-3b-valuation/"
 ],
 [
+"Dyna Robotics — homepage",
+"https://www.dyna.co"
+],
+[
 "The Robot Report — Dyna Robotics closes $120M round",
 "https://www.therobotreport.com/dyna-robotics-closes-120m-funding-round-to-scale-robotics-foundation-model/"
 ]
@@ -17388,6 +17457,7 @@
 "std": "Software: robot foundation models",
 "group": "machines",
 "old_layer": "brain",
+"core_tech": "Stack of workflow orchestrator, vision-language model, Dyna-2 policy, world-action model and whole-body controller, trained with RL in simulation and vision, tactile and proprioceptive sensing.",
 "tier": "early",
 "region": "us",
 "founders": [
@@ -17478,6 +17548,10 @@
 "https://sacra.com/c/project-prometheus"
 ],
 [
+"GeekWire — Jeff Bezos describes his $38B startup Prometheus for the first time (2026-05-20)",
+"https://geekwire.com/2026/jeff-bezos-describes-his-38b-startup-prometheus-for-the-first-time-nothing-to-do-with-robotics"
+],
+[
 "Semafor — Jeff Bezos raises $12B for AI that builds things (2026-06-11)",
 "https://www.semafor.com/article/06/11/2026/jeff-bezos-raises-12b-for-ai-that-builds-things"
 ],
@@ -17492,6 +17566,11 @@
 "std": "Software: robot foundation models",
 "group": "machines",
 "old_layer": "brain",
+"core_tech": "AI that acts as a modern successor to CAD for designing physical objects such as cars and spacecraft. No product details are public.",
+"financials": {
+"other": "$10B round at $38B valuation (Bloomberg, Apr 2026) · ~120 staff",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -17578,6 +17657,10 @@
 "https://theaiinsider.tech/2026/10/23/formic-raises-50m-to-expand-from-factory-automation-into-general-purpose-robotics/"
 ],
 [
+"Formic — homepage",
+"https://formic.co"
+],
+[
 "The AI Insider — Formic raises $50M (2026-10-23)",
 "https://theaiinsider.tech/2026/10/23/formic-raises-50m-to-expand-from-factory-automation-into-general-purpose-robotics/"
 ]
@@ -17588,6 +17671,11 @@
 "std": "Software: robot middleware, OS and fleet management",
 "group": "machines",
 "old_layer": "mw",
+"core_tech": "Magic platform with Cortex (perception, decisions, fleet vision models, OTA updates) and Core (hard real-time, safety-rated motion). Company claims 99.3% uptime over 12 months.",
+"financials": {
+"other": "645,520 hours of training data (company site)",
+"verify": "C"
+},
 "tier": "early",
 "region": "us",
 "founders": [
@@ -17650,6 +17738,10 @@
 "https://www.viam.com/press-releases/viam-announces-30-million-series-c"
 ],
 [
+"Viam — homepage",
+"https://www.viam.com"
+],
+[
 "Viam — Viam announces $30M Series C (2025-03)",
 "https://www.viam.com/press-releases/viam-announces-30-million-series-c"
 ]
@@ -17660,6 +17752,11 @@
 "std": "Software: robot middleware, OS and fleet management",
 "group": "machines",
 "old_layer": "mw",
+"core_tech": "Open-source viam-server with vendor-agnostic APIs for arms, cameras and grippers, self-describing machines, enforced motion limits, OTA deployment and MCP integration for AI agents.",
+"financials": {
+"other": "Customer fleets cited: 1,000+ Tennibot robots, 200+ Kongsberg boats",
+"verify": "C"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -17731,6 +17828,10 @@
 [
 "Hackster — Intrinsic buys Open Robotics' commercial arm, ROS stays with OSRF (Dec 2022)",
 "https://www.hackster.io/news/intrinsic-buys-open-robotics-commercial-arm-but-leaves-ros-and-gazebo-with-the-foundation-98db7ed2ddbf"
+],
+[
+"Intrinsic — homepage",
+"https://intrinsic.ai"
 ]
 ],
 "tags": [],
@@ -17739,6 +17840,7 @@
 "std": "Software: robot middleware, OS and fleet management",
 "group": "machines",
 "old_layer": "mw",
+"core_tech": "AI-trained pose estimation, auto-generated collision-free motion planning and real-time force and torque sensor-based control for industrial robots.",
 "tier": "listed",
 "region": "us",
 "news": [
@@ -17808,6 +17910,10 @@
 "https://betakit.com/montreal-industrial-ai-scaleup-vention-raises-110-million-usd-series-d/"
 ],
 [
+"Vention — homepage",
+"https://vention.com/"
+],
+[
 "BetaKit — Vention raises $110M USD Series D (2026-01)",
 "https://betakit.com/montreal-industrial-ai-scaleup-vention-raises-110-million-usd-series-d/"
 ]
@@ -17818,6 +17924,11 @@
 "std": "Software: robot middleware, OS and fleet management",
 "group": "machines",
 "old_layer": "mw",
+"core_tech": "Browser-based platform to design, program, simulate and deploy automation with a physics digital twin and agentic AI. MachineMotion AI controller uses an NVIDIA Jetson GPU.",
+"financials": {
+"other": "28K+ machines running in 6K+ factories (company site)",
+"verify": "C"
+},
 "tier": "growth",
 "region": "other",
 "founders": [
@@ -17938,6 +18049,14 @@
 "https://humanoid.guide/agibot-revenue-nears-2-billion-yuan-as-humanoid-shipments-rise/"
 ],
 [
+"AgiBot — homepage",
+"https://www.agibot.com"
+],
+[
+"EqualOcean — AgiBot starts Hong Kong IPO process after reporting RMB1.05B 2025 revenue (2026-07-28)",
+"https://equalocean.com/news/2026072822058-agibot-starts-hong-kong-ipo-process-after-reporting-rmb1-05-billion-2025-revenue"
+],
+[
 "Wikipedia — AgiBot",
 "https://en.wikipedia.org/wiki/AgiBot"
 ]
@@ -17948,6 +18067,14 @@
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "machines",
 "old_layer": "humanoid",
+"core_tech": "Integrates locomotion, interaction and manipulation intelligence with in-house dexterous hands, robot foundation models, datasets and software tools.",
+"financials": {
+"period": "FY2025",
+"revenue": "~CNY 1.05B",
+"growth": "~17x YoY (from over CNY 60M in 2024)",
+"other": "5,168 units shipped in 2025 (Omdia) · 20,000th robot off the line",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -18124,6 +18251,14 @@
 "https://www.humanoidsdaily.com/news/figure-completes-100-million-employee-tender-offer-as-robotics-talent-war-intensifies"
 ],
 [
+"Figure — homepage",
+"https://www.figure.ai"
+],
+[
+"Figure — Ramping Figure 03 production (2026-04-29)",
+"https://www.figure.ai/news/ramping-figure-03-production"
+],
+[
 "Wikipedia — Figure AI",
 "https://en.wikipedia.org/wiki/Figure_AI"
 ],
@@ -18138,6 +18273,11 @@
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "machines",
 "old_layer": "humanoid",
+"core_tech": "Helix vision-language-action model runs the robot end to end, including a System 0 whole-body controller trained in simulation. In-house actuators, batteries and BotQ production lines.",
+"financials": {
+"other": "350+ Figure 03 delivered from BotQ at 1 robot per hour (Apr 2026)",
+"verify": "C"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -18216,6 +18356,10 @@
 [
 "Tesla — AI & Robotics",
 "https://www.tesla.com/AI"
+],
+[
+"Wikipedia — Optimus (robot)",
+"https://en.wikipedia.org/wiki/Optimus_(robot)"
 ]
 ],
 "tags": [],
@@ -18224,6 +18368,11 @@
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "machines",
 "old_layer": "humanoid",
+"core_tech": "Uses Tesla's driver-assistance AI stack and custom inference chips. Linear actuators with planetary roller screws and 22-DoF hands (Gen 3).",
+"financials": {
+"other": "Fremont first-generation line designed for 1M robots a year (Q1 2026 filing)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "news": [
@@ -18297,6 +18446,14 @@
 [
 "Crypto Briefing — Agility Robotics Nasdaq listing (2026-11)",
 "https://cryptobriefing.com/agility-robotics-nasdaq-humanoid-listing/"
+],
+[
+"Agility Robotics — homepage",
+"https://www.agilityrobotics.com"
+],
+[
+"Tech Times — Agility Robotics AGLT debuts on Nasdaq with $1.8M sales and $138M net loss (2026-11-06)",
+"https://techtimes.com/articles/330157/20261106/agility-robotics-aglt-stock-debuts-nasdaq-18m-sales-138m-net-loss.htm"
 ]
 ],
 "tags": [],
@@ -18305,6 +18462,15 @@
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "machines",
 "old_layer": "humanoid",
+"core_tech": "Bipedal humanoid with in-house whole-body control for tote handling in warehouses and factories, managed through the Arc cloud platform.",
+"financials": {
+"period": "FY2025",
+"revenue": "$1.78M",
+"growth": "+474% YoY (from $0.31M)",
+"profit": "net loss $138.1M",
+"other": "65,000 hours of production experience (company site)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "news": [
@@ -18398,6 +18564,10 @@
 "https://www.therobotreport.com/apptronik-brings-in-another-520m-to-ramp-up-apollo-production/"
 ],
 [
+"Apptronik — homepage",
+"https://www.apptronik.com"
+],
+[
 "The Robot Report — Apptronik brings in another $520M (2026-02)",
 "https://www.therobotreport.com/apptronik-brings-in-another-520m-to-ramp-up-apollo-production/"
 ],
@@ -18414,6 +18584,7 @@
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "machines",
 "old_layer": "humanoid",
+"core_tech": "Embodied AI with dexterous manipulation and fleet management tools. Google DeepMind and NVIDIA are technology partners.",
 "tier": "early",
 "region": "us",
 "founders": [
@@ -18571,6 +18742,10 @@
 [
 "Wikipedia — 1X Technologies",
 "https://en.wikipedia.org/wiki/1X_Technologies"
+],
+[
+"1X — homepage",
+"https://www.1x.tech"
 ]
 ],
 "tags": [],
@@ -18579,6 +18754,7 @@
 "std": "ISO 8373 / IFR: service robot (humanoid. Consumer and professional)",
 "group": "machines",
 "old_layer": "humanoid",
+"core_tech": "Soft, safe-by-design home humanoid paired with in-house AI models. The homepage gives no technical detail.",
 "tier": "early",
 "region": "us",
 "founders": [
@@ -18695,6 +18871,14 @@
 [
 "Axios — Hyundai plans 30,000 humanoid robots a year by 2028 (Jan 5, 2026)",
 "https://www.axios.com/2026/01/05/hyundai-humanoid-robots-boston-dynamics"
+],
+[
+"Boston Dynamics — homepage",
+"https://bostondynamics.com"
+],
+[
+"Wikipedia — Boston Dynamics",
+"https://en.wikipedia.org/wiki/Boston_Dynamics"
 ]
 ],
 "tags": [],
@@ -18703,6 +18887,7 @@
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "machines",
 "old_layer": "humanoid",
+"core_tech": "Dynamic locomotion, balance and mobile manipulation with camera, lidar and thermal perception. Atlas moved from hydraulic to all-electric in 2024.",
 "tier": "listed",
 "region": "us",
 "news": [
@@ -18865,6 +19050,10 @@
 [
 "Wikipedia — Anduril Industries",
 "https://en.wikipedia.org/wiki/Anduril_Industries"
+],
+[
+"Contrary Research — Anduril doubles revenue to $4.3B (2026-03-07)",
+"https://research.contrary.com/report/anduril-doubles-revenue-to-4-3-billion"
 ]
 ],
 "tags": [],
@@ -18873,6 +19062,13 @@
 "std": "Defense autonomy (outside IFR service-robot scope)",
 "group": "machines",
 "old_layer": "vertical",
+"core_tech": "Lattice fuses data from many sensors with AI to detect, classify and track objects and command autonomous systems. Onboard processing allows operation under radio silence.",
+"financials": {
+"period": "FY2025",
+"revenue": "$2B",
+"other": "2026 revenue expected $4.3B with $1.2B operating loss (Mar 2026 report)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -19024,6 +19220,14 @@
 "https://fortune.com/2026/03/26/shield-ai-revenue-series-g-funding-12-billion-valuation/"
 ],
 [
+"Shield AI — homepage",
+"https://shield.ai"
+],
+[
+"Breaking Defense — Shield AI acquires radar firm Echodyne in $5.3B deal (2026-11-05)",
+"https://breakingdefense.com/2026/11/shield-ai-acquires-radar-firm-echodyne-in-5-3b-deal/"
+],
+[
 "Wikipedia — Shield AI",
 "https://en.wikipedia.org/wiki/Shield_AI"
 ]
@@ -19034,6 +19238,11 @@
 "std": "Defense autonomy (outside IFR service-robot scope)",
 "group": "machines",
 "old_layer": "vertical",
+"core_tech": "Hivemind AI pilot that flies aircraft without GPS or communications, plus synthetic-reality simulation for training and testing autonomy.",
+"financials": {
+"other": "$2.5B raise at $28.8B valuation · Echodyne deal valued at $5.3B (Nov 2026)",
+"verify": "C"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -19237,6 +19446,10 @@
 "https://www.prnewswire.com/apac/news-releases/saronic-closes-1-75b-series-d-at-9-25b-valuation-to-accelerate-a-new-era-of-maritime-autonomy-302729324.html"
 ],
 [
+"Saronic — homepage",
+"https://www.saronic.com"
+],
+[
 "PR Newswire — Saronic closes $1.75B Series D at $9.25B valuation (2026-03)",
 "https://www.prnewswire.com/apac/news-releases/saronic-closes-1-75b-series-d-at-9-25b-valuation-to-accelerate-a-new-era-of-maritime-autonomy-302729324.html"
 ]
@@ -19247,6 +19460,11 @@
 "std": "Defense autonomy (outside IFR service-robot scope)",
 "group": "machines",
 "old_layer": "vertical",
+"core_tech": "Autonomy software that plans and runs one vessel or a fleet from one interface, on hulls built for 15g+ shock loads. 100,000+ nautical miles logged.",
+"financials": {
+"other": "US Navy production contract for 180-foot Marauder",
+"verify": "C"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -19431,6 +19649,14 @@
 "https://dealroom.co/news/169983-zipline-raises-1-5b-at-21-5b-valuation-to-scale-us-drone-delivery/"
 ],
 [
+"Inc. — Zipline is making drone delivery a $21 billion business (2026-11-19)",
+"https://www.inc.com/michael-rapkin/zipline-drone-delivery-amazon-prime-air-uber-eats-wing-faa/91430551"
+],
+[
+"DroneXL — Walmart passes 1M drone deliveries (2026-05-31)",
+"https://dronexl.co/2026/05/31/walmart-1m-drone-deliveries-40/"
+],
+[
 "Wikipedia — Zipline (drone delivery company)",
 "https://en.wikipedia.org/wiki/Zipline_(drone_delivery_company)"
 ]
@@ -19443,6 +19669,11 @@
 "std": "ISO 8373 / IFR: professional service robot (delivery drones)",
 "group": "machines",
 "old_layer": "vertical",
+"core_tech": "Autonomous electric drones with parachute drop (P1) or tethered precise lowering (P2), quiet propellers and docking and charging stations.",
+"financials": {
+"other": "3M deliveries completed (Nov 2026) · $21.5B valuation",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -19563,6 +19794,10 @@
 "https://thenextweb.com/news/hadrian-1-37bn-series-d-7-87bn-defence-factories"
 ],
 [
+"Hadrian — homepage",
+"https://www.hadrian.co"
+],
+[
 "The Next Web — Hadrian raises $1.37B Series D (2026-08)",
 "https://thenextweb.com/news/hadrian-1-37bn-series-d-7-87bn-defence-factories"
 ],
@@ -19577,6 +19812,7 @@
 "std": "Robotic manufacturing (factory operator)",
 "group": "machines",
 "old_layer": "vertical",
+"core_tech": "Opus AI platform that reads legacy designs and automates machining and inspection, and trains factory technicians in 30 days or less.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -19645,6 +19881,10 @@
 "https://thenextweb.com/news/bedrock-robotics-600m-series-c-4-1bn-valuation"
 ],
 [
+"Bedrock Robotics — homepage",
+"https://www.bedrockrobotics.com"
+],
+[
 "The Next Web — Bedrock Robotics $600M Series C at $4.1B (2026-10)",
 "https://thenextweb.com/news/bedrock-robotics-600m-series-c-4-1bn-valuation"
 ],
@@ -19659,6 +19899,7 @@
 "std": "ISO 8373 / IFR: professional service robot",
 "group": "machines",
 "old_layer": "vertical",
+"core_tech": "Autonomy system that turns existing heavy equipment into autonomous machines, improved with data from tens of thousands of field hours.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -19809,6 +20050,10 @@
 "https://unite.ai/path-robotics-raises-300m-series-e-at-2-45b-to-expand-manufacturing-ai/"
 ],
 [
+"Path Robotics — homepage",
+"https://www.path-robotics.com"
+],
+[
 "Unite.AI — Path Robotics raises $300M Series E at $2.45B (2026-11)",
 "https://unite.ai/path-robotics-raises-300m-series-e-at-2-45b-to-expand-manufacturing-ai/"
 ]
@@ -19819,6 +20064,11 @@
 "std": "ISO 8373 / IFR: industrial robot (welding)",
 "group": "machines",
 "old_layer": "vertical",
+"core_tech": "Physical AI for welding that adapts in real time to part-to-part variation, trained on tens of millions of welded inches.",
+"financials": {
+"other": "$600M agreement with HII (Aug 2026) · $300M Series E at $2.45B valuation",
+"verify": "C"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -19926,6 +20176,10 @@
 [
 "SiliconANGLE — Dexterity raises $95M (2025-03-11)",
 "https://siliconangle.com/2025/03/11/ai-powered-industrial-robotics-startup-dexterity-raises-95m/"
+],
+[
+"The Robot Report — Dexterity picks up $95M for container unloading robots (2025-03-12)",
+"https://www.therobotreport.com/dexterity-picks-up-95m-funding-container-unloading-robots/"
 ]
 ],
 "tags": [],
@@ -19934,6 +20188,11 @@
 "std": "ISO 8373 / IFR: professional service robot",
 "group": "machines",
 "old_layer": "vertical",
+"core_tech": "Physical AI combining machine vision, force sensing and integrated motion planning. Machine learning improves trailer packing over time. DexR handles 60 kg payloads with 5 m reach.",
+"financials": {
+"other": "$95M round at $1.65B valuation (Mar 2025)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -20913,7 +21172,7 @@
 "desc": "Dexterous hands plus physical AI for factories",
 "status": "c",
 "status_label": "Closed round",
-"website": "",
+"website": "mimicrobotics.com",
 "stage": "seed",
 "stage_label": "Pre-seed / seed",
 "profile": {
@@ -20940,6 +21199,10 @@
 "https://siliconangle.com/2025/11/04/mimic-raises-16m-build-ai-models-human-like-robotic-hands/"
 ],
 [
+"SiliconANGLE — Mimic raises $16M to build AI models for human-like robotic hands (2025-11-04)",
+"https://siliconangle.com/2025/11/04/mimic-raises-16m-build-ai-models-human-like-robotic-hands/"
+],
+[
 "Venture Kick — USD 16 million for Mimic Robotics",
 "https://www.venturekick.ch/USD-16-million-for-Mimic-Robotics-to-bring-physical-AI-to-industry"
 ]
@@ -20950,6 +21213,11 @@
 "std": "Robot BOM: end effectors (hands, grippers)",
 "group": "machines",
 "old_layer": "hands",
+"core_tech": "AI models trained on data captured from workers doing real tasks on live production lines, driving human-like robotic hands.",
+"financials": {
+"other": "$16M seed (Nov 2025) · total funding over $20M",
+"verify": "S"
+},
 "tier": "early",
 "region": "other",
 "founders": [
@@ -21239,6 +21507,10 @@
 [
 "Tencent News — Unitree STAR IPO registered in 104 days (Jul 2, 2026)",
 "https://news.qq.com/rain/a/20260702A08FHE00"
+],
+[
+"SSE / China Daily — Unitree IPO draws spotlight to China's humanoid sector (2026-08-11)",
+"https://english.sse.com.cn/news/newsrelease/voice/c/c_20260811_10828578.shtml"
 ]
 ],
 "tags": [],
@@ -21247,6 +21519,15 @@
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "machines",
 "old_layer": "humanoid",
+"core_tech": "Low-cost legged robots built on in-house motors, reducers, controllers and lidar, with high-volume hardware manufacturing.",
+"financials": {
+"period": "FY2025",
+"revenue": "CNY 1.70B",
+"growth": "+333% YoY (from CNY 392.8M)",
+"profit": "net profit CNY 278.2M",
+"other": "5,500+ humanoids shipped in 2025 · overseas 43.7% of revenue",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "news": [
@@ -21766,7 +22047,9 @@
 "website": "hds.co.jp",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "HarmonicDrive strain-wave gears, gearheads, actuators and planetary reducers for robots, semiconductor tools and aerospace"
+},
 "sources": [
 [
 "Stock Analysis — Harmonic Drive Systems (TYO:6324) profile",
@@ -21779,6 +22062,14 @@
 [
 "Investing.com — Harmonic Drive surges on humanoid order outlook (Nov 2025)",
 "https://www.investing.com/news/stock-market-news/this-japanese-stock-is-surging-on-positive-outlook-for-humanoid-robot-orders-4367329"
+],
+[
+"Stock Analysis — Harmonic Drive Systems quarterly income statement",
+"https://stockanalysis.com/quote/tyo/6324/financials/?p=quarterly"
+],
+[
+"Wikipedia — Harmonic Drive",
+"https://en.wikipedia.org/wiki/Harmonic_Drive"
 ]
 ],
 "tags": [],
@@ -21787,6 +22078,15 @@
 "std": "Robot BOM: actuation (reducers, motors, screws, bearings, joint modules)",
 "group": "machines",
 "old_layer": "motion",
+"core_tech": "Strain-wave gearing with a wave generator, flexspline and circular spline giving zero backlash and 30:1 to 320:1 ratios in a compact package.",
+"financials": {
+"period": "Q1 FY2026/27 (Apr–Jun 2026)",
+"revenue": "JPY 16.7B",
+"growth": "+23.6% YoY",
+"profit": "net income JPY 1.27B",
+"other": "operating income JPY 1.84B",
+"verify": "S"
+},
 "tier": "listed",
 "region": "other",
 "news": [],
@@ -21819,7 +22119,9 @@
 "website": "leaderdrive.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Harmonic (strain-wave) reducers, mechatronic actuators and hydraulic components for industrial and humanoid robots"
+},
 "sources": [
 [
 "Jiemian — Leaderdrive 2025 annual report (2026-04-23)",
@@ -21828,6 +22130,10 @@
 [
 "Humanoid Guide — Leaderdrive reducers surge as humanoid demand lifts shares",
 "https://humanoid.guide/leaderdrive-harmonic-reducers-surge-as-humanoid-demand-lifts-shares/"
+],
+[
+"Stock Analysis — Leader Harmonious Drive Systems quarterly income statement",
+"https://stockanalysis.com/quote/sha/688017/financials/?p=quarterly"
 ]
 ],
 "tags": [],
@@ -21836,6 +22142,14 @@
 "std": "Robot BOM: actuation (reducers, motors, screws, bearings, joint modules)",
 "group": "machines",
 "old_layer": "motion",
+"core_tech": "Domestic Chinese strain-wave reducer design and high-volume production at lower cost than Japanese incumbents.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 242.3M",
+"growth": "+56.1% YoY",
+"profit": "net income CNY 52.0M",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "news": [],
@@ -21868,7 +22182,9 @@
 "website": "nabtesco.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "RV precision reducers for industrial robots, railway brakes and doors, aircraft flight controls, automatic doors, hydraulic equipment"
+},
 "sources": [
 [
 "Google Finance — Nabtesco Corp (TYO: 6268)",
@@ -21877,6 +22193,14 @@
 [
 "Nabtesco — corporate site (Precision Reduction Gears)",
 "https://www.nabtesco.com/en/"
+],
+[
+"Stock Analysis — Nabtesco quarterly income statement",
+"https://stockanalysis.com/quote/tyo/6268/financials/?p=quarterly"
+],
+[
+"Wikipedia — Nabtesco",
+"https://en.wikipedia.org/wiki/Nabtesco"
 ]
 ],
 "tags": [],
@@ -21885,6 +22209,14 @@
 "std": "Robot BOM: actuation (reducers, motors, screws, bearings, joint modules)",
 "group": "machines",
 "old_layer": "motion",
+"core_tech": "Cycloidal (RV) precision reducers that carry heavy loads with high rigidity in robot base and shoulder joints.",
+"financials": {
+"period": "Q1 2026",
+"revenue": "JPY 83.0B",
+"profit": "net income JPY 5.48B",
+"other": "operating income JPY 8.21B",
+"verify": "S"
+},
 "tier": "listed",
 "region": "other",
 "news": [],
@@ -21917,7 +22249,9 @@
 "website": "schaeffler.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Rolling bearings (INA, FAG), electric axles, drivetrain and chassis parts, humanoid robot actuators"
+},
 "sources": [
 [
 "Robotics Tomorrow — Humanoid signs landmark deal with Schaeffler (2026-05-13)",
@@ -21926,6 +22260,14 @@
 [
 "Raue — Raue advises Schaeffler on NEURA Robotics financing round (2026-06-15)",
 "https://raue.com/en/news/industries/private-equity-und-venture-capital-en/raue-advises-schaeffler-on-participation-in-financing-round-of-neura-robotics/"
+],
+[
+"Stock Analysis — Schaeffler quarterly income statement",
+"https://stockanalysis.com/quote/etr/SHA0/financials/?p=quarterly"
+],
+[
+"Wikipedia — Schaeffler Group",
+"https://en.wikipedia.org/wiki/Schaeffler_Group"
 ]
 ],
 "tags": [],
@@ -21934,6 +22276,15 @@
 "std": "Robot BOM: actuation (reducers, motors, screws, bearings, joint modules)",
 "group": "machines",
 "old_layer": "motion",
+"core_tech": "Precision bearing, gearing and electric-motor know-how applied to rotary and linear actuators for humanoid robots.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "EUR 5.81B",
+"growth": "-0.2% YoY",
+"profit": "net loss EUR 83M",
+"other": "operating loss EUR 13M",
+"verify": "S"
+},
 "tier": "listed",
 "region": "other",
 "news": [],
@@ -22397,7 +22748,9 @@
 "website": "inspire-robots.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Dexterous robot hands, micro linear servo actuators (100,000 a year), electric grippers"
+},
 "sources": [
 [
 "Eastmoney — 因时机器人完成数亿元C1轮及C2轮融资 (Feb 2026)",
@@ -22410,6 +22763,10 @@
 [
 "Eastmoney — 因时机器人:灵巧手今年出货量目标为3万—5万台 (Apr 2026)",
 "https://finance.eastmoney.com/a/202604283723097841.html"
+],
+[
+"Humanoid Robotics Technology — Inspire Robots celebrates 10,000 dexterous hands (2026-03-19)",
+"https://humanoidroboticstechnology.com/industry-news/inspire-robots-celebrates-10000-units-of-the-dexterous-hands/"
 ],
 [
 "36Kr (via 中国企业家) — 让马斯克焦头烂额的“手”,这家中国公司已在九年前进行布局 (2025-12-17)",
@@ -22426,6 +22783,13 @@
 "std": "Robot BOM: end effectors (hands, grippers)",
 "group": "machines",
 "old_layer": "hands",
+"core_tech": "In-house micro linear actuators that drive compact multi-finger hands, backed by over 100 patents.",
+"financials": {
+"period": "FY2025",
+"growth": "~5x shipment growth",
+"other": "10,000 dexterous hands delivered in 2025 · 700+ partners",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -22479,7 +22843,9 @@
 "website": "jabil.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Electronics manufacturing services, design engineering, supply chain services, data center power systems, humanoid robot assembly for Apptronik"
+},
 "sources": [
 [
 "Business Wire — Apptronik and Jabil collaborate to scale Apollo production (2025-02-25)",
@@ -22488,6 +22854,14 @@
 [
 "The Robot Report — Jabil discusses pace of humanoid development (2026-10-08)",
 "https://www.therobotreport.com/jabil-discusses-pace-humanoid-robot-development-production/"
+],
+[
+"Stock Analysis — Jabil quarterly income statement",
+"https://stockanalysis.com/stocks/jbl/financials/?p=quarterly"
+],
+[
+"Wikipedia — Jabil",
+"https://en.wikipedia.org/wiki/Jabil"
 ]
 ],
 "tags": [],
@@ -22496,6 +22870,14 @@
 "std": "Robot BOM: assembly and contract manufacturing",
 "group": "machines",
 "old_layer": "mfg",
+"core_tech": "Large-scale precision manufacturing and supply chain management for OEMs across electronics, medical, cloud and robotics.",
+"financials": {
+"period": "Q4 FY2026 (Jun–Aug 2026)",
+"revenue": "$10.62B",
+"growth": "+28.7% YoY",
+"profit": "net income $398M",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "news": [],
@@ -22528,7 +22910,9 @@
 "website": "foxconn.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Electronics contract manufacturing, AI servers, EVs (Foxtron), semiconductors, robot manufacturing partnerships"
+},
 "sources": [
 [
 "Google Finance — Hon Hai Precision Industry (TPE: 2317)",
@@ -22541,6 +22925,14 @@
 [
 "Agility Robotics — Press (business combination with Churchill Capital Corp XI, Nov 2026)",
 "https://www.agilityrobotics.com/about/press"
+],
+[
+"Stock Analysis — Hon Hai Precision Industry quarterly income statement",
+"https://stockanalysis.com/quote/tpe/2317/financials/?p=quarterly"
+],
+[
+"Wikipedia — Foxconn",
+"https://en.wikipedia.org/wiki/Foxconn"
 ]
 ],
 "tags": [],
@@ -22549,6 +22941,14 @@
 "std": "Robot BOM: assembly and contract manufacturing",
 "group": "machines",
 "old_layer": "mfg",
+"core_tech": "Global high-volume manufacturing and system integration, now pushing AI, robotics and automated factories.",
+"financials": {
+"period": "Q2 2026",
+"revenue": "TWD 2.53T",
+"growth": "+40.8% YoY",
+"profit": "net income TWD 60.0B",
+"verify": "S"
+},
 "tier": "listed",
 "region": "other",
 "news": [],
@@ -22581,7 +22981,9 @@
 "website": "fanuc.co.jp",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Industrial robots (1 to 2,300 kg payload), CRX cobots, CNC controls, servo motors, ROBODRILL, ROBOSHOT, ROBOCUT machines"
+},
 "sources": [
 [
 "AJ Bell / Alliance News — Fanuc raises outlook after first-half profit jump (2026-10-23)",
@@ -22590,6 +22992,14 @@
 [
 "Quartr — Fanuc (6954) H1 earnings summary (2026-10-23)",
 "https://quartr.com/events/fanuc-corporation-6954-q2-2027_Fkvjxo0B"
+],
+[
+"Stock Analysis — Fanuc quarterly income statement",
+"https://stockanalysis.com/quote/tyo/6954/financials/?p=quarterly"
+],
+[
+"Wikipedia — FANUC",
+"https://en.wikipedia.org/wiki/FANUC"
 ]
 ],
 "tags": [],
@@ -22598,6 +23008,15 @@
 "std": "ISO 8373 / IFR: industrial robot",
 "group": "machines",
 "old_layer": "industrial",
+"core_tech": "In-house CNC, servo and controller technology with iRVision 2D and 3D vision across the widest industrial robot range.",
+"financials": {
+"period": "Q1 FY2026/27 (Apr–Jun 2026)",
+"revenue": "JPY 231.0B",
+"growth": "+17.7% YoY",
+"profit": "net income JPY 51.0B",
+"other": "operating income JPY 53.5B",
+"verify": "S"
+},
 "tier": "listed",
 "region": "other",
 "news": [],
@@ -22630,7 +23049,9 @@
 "website": "abb.com/robotics",
 "stage": "acq",
 "stage_label": "Acquired",
-"profile": {},
+"profile": {
+"products": "Industrial robots, YuMi and GoFa cobots, FlexPicker delta robots, AMRs, RobotStudio software"
+},
 "sources": [
 [
 "Robotics 24/7 — SoftBank's $5.4B ABB Robotics deal blocked by China (5 Nov 2026)",
@@ -22647,6 +23068,14 @@
 [
 "PLCMatrix — EU clearance of SoftBank/ABB Robotics (Oct 2026)",
 "https://www.plcmatrix.com/softbank-abb-robotics-eu-approval-spare-parts-transition/"
+],
+[
+"Stock Analysis — ABB quarterly income statement",
+"https://stockanalysis.com/quote/swx/ABBN/financials/?p=quarterly"
+],
+[
+"Wikipedia — ABB Group",
+"https://en.wikipedia.org/wiki/ABB_Group"
 ]
 ],
 "tags": [],
@@ -22655,6 +23084,15 @@
 "std": "ISO 8373 / IFR: industrial robot",
 "group": "machines",
 "old_layer": "industrial",
+"core_tech": "Robot controllers, motion software and simulation built over 300,000+ installed robots. Being sold to SoftBank for $5.4B.",
+"financials": {
+"period": "Q3 2026 (ABB Group)",
+"revenue": "$9.70B",
+"growth": "+14.3% YoY",
+"profit": "net income $1.18B",
+"other": "Robotics 2024 revenue $2.3B (about 7% of group)",
+"verify": "S"
+},
 "tier": "other",
 "region": "other",
 "news": [],
@@ -22687,7 +23125,9 @@
 "website": "kuka.com",
 "stage": "acq",
 "stage_label": "Acquired",
-"profile": {},
+"profile": {
+"products": "Industrial robots, LBR cobots, automation systems, Swisslog warehouse and healthcare automation, Visual Components simulation software"
+},
 "sources": [
 [
 "KUKA — Squeeze-out completed (Nov 8, 2022)",
@@ -22696,6 +23136,10 @@
 [
 "MarketScreener — Midea completed acquisition of KUKA (Nov 2022)",
 "https://www.marketscreener.com/quote/stock/KUKA-AG-436260/news/Guangdong-Midea-Electric-Appliances-Co-Ltd-completed-the-acquisition-of-KUKA-Aktiengesellschaft-42383981/"
+],
+[
+"Wikipedia — KUKA",
+"https://en.wikipedia.org/wiki/KUKA"
 ]
 ],
 "tags": [],
@@ -22704,6 +23148,13 @@
 "std": "ISO 8373 / IFR: industrial robot",
 "group": "machines",
 "old_layer": "industrial",
+"core_tech": "Industrial robot arms, controllers and system software with the KCP teach pendant, plus simulation and intralogistics automation.",
+"financials": {
+"period": "FY2025",
+"revenue": "EUR 3.9B",
+"other": "14,542 employees (2025) · owned by Midea",
+"verify": "S"
+},
 "tier": "other",
 "region": "other",
 "news": [
@@ -22748,11 +23199,21 @@
 "website": "universal-robots.com",
 "stage": "acq",
 "stage_label": "Acquired",
-"profile": {},
+"profile": {
+"products": "UR3e, UR5e, UR10e, UR16e, UR20 and UR30 collaborative robot arms, MiR mobile robots (Teradyne Robotics)"
+},
 "sources": [
 [
 "The Robot Report — Teradyne Robotics revenue rises 33% in Q2 2026 (Jul 2026)",
 "https://www.therobotreport.com/teradyne-robotics-revenue-rises-33-year-over-year-in-q2/"
+],
+[
+"Stock Analysis — Teradyne quarterly income statement",
+"https://stockanalysis.com/stocks/ter/financials/?p=quarterly"
+],
+[
+"Wikipedia — Universal Robots",
+"https://en.wikipedia.org/wiki/Universal_Robots"
 ]
 ],
 "tags": [],
@@ -22761,6 +23222,15 @@
 "std": "ISO 8373 / IFR: industrial robot",
 "group": "machines",
 "old_layer": "industrial",
+"core_tech": "Six-joint cobots that work next to people without safety cages, with an app ecosystem and simple programming.",
+"financials": {
+"period": "Q3 2026 (Teradyne group)",
+"revenue": "$1.31B",
+"growth": "+69.8% YoY",
+"profit": "net income $342M (Teradyne group)",
+"other": "~50,000 cobots installed by 2020",
+"verify": "S"
+},
 "tier": "other",
 "region": "other",
 "news": [
@@ -22819,7 +23289,9 @@
 "website": "estun.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Industrial robots, servo motors and drives, motion controllers, welding robots"
+},
 "sources": [
 [
 "etnet — Estun Automation (02715) IPO details",
@@ -22836,6 +23308,10 @@
 [
 "IFR — Exciting times for robot suppliers (Sep 2026)",
 "https://ifr.org/post/exciting-times-for-robot-suppliers"
+],
+[
+"Stock Analysis — Estun Automation quarterly income statement",
+"https://stockanalysis.com/quote/she/002747/financials/?p=quarterly"
 ]
 ],
 "tags": [],
@@ -22844,6 +23320,14 @@
 "std": "ISO 8373 / IFR: industrial robot",
 "group": "machines",
 "old_layer": "industrial",
+"core_tech": "Vertically integrated robot maker with in-house servo, motion control and robot arm production.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 1.12B",
+"growth": "-11.2% YoY",
+"profit": "net income CNY 9.4M",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "news": [],
@@ -22876,7 +23360,9 @@
 "website": "neura-robotics.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "4NE1 humanoid, MAiRA cognitive cobots, MAV mobile robots, MiPA mobile manipulator, Neuraverse platform, NEURA Gyms"
+},
 "sources": [
 [
 "The Next Web — NEURA raises up to $1.4B, Tether leads (2026-06-10)",
@@ -22891,6 +23377,10 @@
 "https://thenextweb.com/news/neura-robotics-acquires-adlatus-cleaning-robots"
 ],
 [
+"The Robot Report — Neura Robotics to raise up to $1.4B in Series C (2026-06-10)",
+"https://www.therobotreport.com/neura-robotics-raise-up-1-4b-in-series-c-funding-physical-ai/"
+],
+[
 "Wikipedia — Neura Robotics",
 "https://en.wikipedia.org/wiki/Neura_Robotics"
 ]
@@ -22903,6 +23393,11 @@
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "machines",
 "old_layer": "humanoid",
+"core_tech": "Cognitive robots that combine robotics, AI, sensors and edge compute in one architecture, trained in NEURA Gyms real-world training sites.",
+"financials": {
+"other": "Order book and pipeline above $1B (company claim, Jun 2026)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "other",
 "founders": [
@@ -22979,7 +23474,9 @@
 "website": "limxdynamics.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Oli humanoid, TRON 1 and TRON 2 legged and reconfigurable robots, COSA agentic robot OS"
+},
 "sources": [
 [
 "LimX Dynamics — closes US$200M Pre-IPO round (2026-07-14)",
@@ -22991,6 +23488,10 @@
 ],
 [
 "The Robot Report — LimX Dynamics raises $200M for humanoid expansion (2026-02-04)",
+"https://www.therobotreport.com/limx-dynamics-raises-200m-for-humanoid-robot-expansion/"
+],
+[
+"The Robot Report — LimX Dynamics raises $200M for humanoid robot expansion (2026-02-04)",
 "https://www.therobotreport.com/limx-dynamics-raises-200m-for-humanoid-robot-expansion/"
 ],
 [
@@ -23008,6 +23509,11 @@
 "std": "ISO 8373 / IFR: service robot (humanoid, general purpose)",
 "group": "machines",
 "old_layer": "humanoid",
+"core_tech": "In-house robot hardware, motion-control foundation models and the COSA agentic operating system that links cognitive planning with whole-body control.",
+"financials": {
+"other": "$200M Series B (Feb 2026)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -23337,11 +23843,21 @@
 "website": "waymo.com",
 "stage": "big",
 "stage_label": "Big-tech program",
-"profile": {},
+"profile": {
+"products": "Waymo One driverless ride-hailing service, Waymo Driver autonomous driving system"
+},
 "sources": [
 [
 "Waymo — Waymo raises USD16 billion investment round (2026-02-02)",
 "https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round"
+],
+[
+"Waymo — homepage",
+"https://waymo.com"
+],
+[
+"Wikipedia — Waymo",
+"https://en.wikipedia.org/wiki/Waymo"
 ]
 ],
 "tags": [],
@@ -23350,6 +23866,11 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "In-house Waymo Driver with lidar (up to 300 m), cameras and radar plus ML prediction. Company claims a 95% reduction in serious-injury crashes versus human drivers.",
+"financials": {
+"other": "500,000 paid rides a week (Mar 2026) · 20M+ total rides · 15 US cities",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -23394,11 +23915,21 @@
 "website": "zoox.com",
 "stage": "big",
 "stage_label": "Big-tech program",
-"profile": {},
+"profile": {
+"products": "Purpose-built bidirectional robotaxi with no steering wheel or pedals, robotaxi ride service"
+},
 "sources": [
 [
 "Al Jazeera — Amazon's Zoox secures US federal approval for steering-wheel-free robotaxis (2026-07-30)",
 "https://www.aljazeera.com/economy/2026/7/30/amazons-zoox-secures-us-federal-approval-for-steering-wheel-free-robotaxis"
+],
+[
+"Zoox — homepage",
+"https://zoox.com"
+],
+[
+"Wikipedia — Zoox (company)",
+"https://en.wikipedia.org/wiki/Zoox_(company)"
 ]
 ],
 "tags": [],
@@ -23407,6 +23938,11 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Full autonomy stack on a symmetrical, bidirectional battery-electric vehicle designed for riders. NHTSA exemption granted Aug 2025.",
+"financials": {
+"other": "Service in 6 cities including Las Vegas and San Francisco · ~50 robotaxis (Jan 2026)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -23451,11 +23987,21 @@
 "website": "aurora.tech",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Aurora Driver and Aurora Driver 2 for Class 8 trucks, driverless freight service"
+},
 "sources": [
 [
 "Business Wire via Arizona Technology Council — Aurora Announces Third Quarter 2026 Results (2026-11-05)",
 "https://www.aztechcouncil.org/aurora-announces-third-quarter-2026-results/"
+],
+[
+"Aurora — homepage",
+"https://aurora.tech"
+],
+[
+"Stock Analysis — Aurora Innovation quarterly income statement",
+"https://stockanalysis.com/stocks/aur/financials/?p=quarterly"
 ]
 ],
 "tags": [],
@@ -23464,6 +24010,15 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "In-house FirstLight lidar that sees 1,000 m ahead and 'verifiable AI' for driverless trucking, built with Volvo, PACCAR, AUMOVIO and NVIDIA.",
+"financials": {
+"period": "Q2 2026",
+"revenue": "$2M",
+"growth": "+100% YoY",
+"profit": "net loss $270M",
+"other": "operating loss $266M",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -23513,11 +24068,21 @@
 "website": "kodiak.ai",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Kodiak Driver for Class 8 trucks, off-road industrial vehicles and military logistics"
+},
 "sources": [
 [
 "Finviz (company release) — Kodiak AI Reports Third Quarter 2026 Results (2026-11-05)",
 "https://finviz.com/news/417716/kodiak-ai-reports-third-quarter-2026-results-secures-landmark-unsupervised-autonomous-trucking-agreement-as-company-nears-long-haul-launch"
+],
+[
+"Kodiak — homepage",
+"https://kodiak.ai"
+],
+[
+"Stock Analysis — Kodiak AI quarterly income statement",
+"https://stockanalysis.com/stocks/kdk/financials/?p=quarterly"
 ]
 ],
 "tags": [],
@@ -23526,6 +24091,15 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "One autonomy system that runs on highway trucks, pickups and military vehicles, sold as driver-as-a-service.",
+"financials": {
+"period": "Q2 2026",
+"revenue": "$3.5M",
+"growth": "+596% YoY",
+"profit": "net loss $37.7M",
+"other": "37 customer-owned driverless trucks (Sep 2026)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -23575,7 +24149,9 @@
 "website": "nuro.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Nuro Driver self-driving system and Nuro Toolkit licensed to automakers and mobility platforms"
+},
 "sources": [
 [
 "Business Wire — Nuro closes $203M Series E (Aug 21, 2025)",
@@ -23584,6 +24160,10 @@
 [
 "Dealroom News — Uber commits close to $500M to Nuro (Jun 3, 2026)",
 "https://dealroom.co/news/131131-uber-commits-close-to-500m-to-nuro-bundling-series-e-participation-with-/"
+],
+[
+"Nuro — homepage",
+"https://nuro.ai"
 ]
 ],
 "tags": [],
@@ -23592,6 +24172,11 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "AI-first, vehicle-agnostic autonomy platform validated with 5+ years of driverless deployments and over 2M autonomous miles.",
+"financials": {
+"other": "Uber and Lucid robotaxi partner · SF Bay driverless testing from Nov 2026",
+"verify": "C"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -23718,11 +24303,17 @@
 "website": "gatik.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Driverless box trucks for short-haul middle-mile freight between distribution centers and stores"
+},
 "sources": [
 [
 "SiliconANGLE — Gatik raises $200M to grow driverless fleet past 100 trucks this year (2026-08-25)",
 "https://siliconangle.com/2026/08/25/gatik-raises-200m-to-grow-driverless-fleet-past-100-trucks-this-year/"
+],
+[
+"Gatik — homepage",
+"https://gatik.ai"
 ]
 ],
 "tags": [],
@@ -23731,6 +24322,11 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Level 4 autonomy for fixed, repeatable B2B routes in medium-duty trucks.",
+"financials": {
+"other": "$600M+ contracted revenue (Bloomberg, Jan 2026)",
+"verify": "C"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -23817,7 +24413,9 @@
 "website": "plus.ai",
 "stage": "pipeline",
 "stage_label": "IPO pipeline",
-"profile": {},
+"profile": {
+"products": "SuperDrive virtual driver for factory-built autonomous trucks, HyperFoundry physical AI development platform"
+},
 "sources": [
 [
 "FreightWaves — PlusAI targets year-end close on $800M Texas Ventures SPAC (2026-10-01)",
@@ -23830,6 +24428,10 @@
 [
 "Business Wire — PlusAI nears completion of business combination (2026-02-01)",
 "https://www.businesswire.com/news/home/20260201150760/en"
+],
+[
+"PlusAI — homepage",
+"https://plus.ai"
 ]
 ],
 "tags": [],
@@ -23838,6 +24440,7 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "AV 2.0 end-to-end AI driver built with HyperFoundry (DataFactory, ModelFactory, SimVerse, SystemNexus) and designed for OEM factory integration with TRATON and others.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -23937,11 +24540,17 @@
 "website": "pony.ai",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Robotaxi service, Robotruck freight, vehicle-grade autonomous driving domain controllers"
+},
 "sources": [
 [
 "SEC 6-K — Pony AI Inc. reports third quarter 2026 financial results (2026-11-18)",
 "https://www.sec.gov/Archives/edgar/data/0001969302/000110465926129308/tm2629888d1_ex99-1.htm"
+],
+[
+"Pony.ai IR — Third quarter 2026 financial results (2026-11-18)",
+"https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-third-quarter-2026-financial-results-total"
 ]
 ],
 "tags": [],
@@ -23950,6 +24559,15 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "L4 virtual driver trained with the PonyWorld 2.0 world model, with 20-layer redundant safety design and remote assistance.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$44.6M",
+"growth": "+75.2% YoY",
+"profit": "net loss $136.3M",
+"other": "robotaxi fleet 2,768 vehicles · gross margin 17.8%",
+"verify": "V"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -23999,11 +24617,21 @@
 "website": "weride.ai",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Robotaxi GXR, Robobus, Robosweeper S1, Robovan W5, WRD assisted driving"
+},
 "sources": [
 [
 "Quiver Quant (company release) — WeRide Reports Third Quarter 2026 Unaudited Financial Results (2026-11-20)",
 "https://www.quiverquant.com/news/WeRide+Reports+Third+Quarter+2026+Unaudited+Financial+Results+and+Business+Update"
+],
+[
+"WeRide — homepage",
+"https://www.weride.ai"
+],
+[
+"Stock Analysis — WeRide quarterly income statement",
+"https://stockanalysis.com/stocks/wrd/financials/?p=quarterly"
 ]
 ],
 "tags": [],
@@ -24012,6 +24640,15 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "WeRide One universal autonomous driving platform covering L2 to L4 with a self-developed toolchain and large real-world data.",
+"financials": {
+"period": "Q2 2026",
+"revenue": "CNY 231.7M",
+"growth": "+82.2% YoY",
+"profit": "net loss CNY 400.7M",
+"other": "60+ cities in 13 countries",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -24061,11 +24698,21 @@
 "website": "apollogo.com",
 "stage": "big",
 "stage_label": "Big-tech program",
-"profile": {},
+"profile": {
+"products": "Apollo Go robotaxi service, Apollo RT6 driverless vehicle"
+},
 "sources": [
 [
 "36Kr Japan — Baidu robotaxi expands to 30 cities worldwide (2026-11-30)",
 "https://36kr.jp/504780/"
+],
+[
+"Finviz — Baidu announces third quarter 2026 results (2026-11)",
+"https://finviz.com/news/422901/baidu-announces-third-quarter-2026-results"
+],
+[
+"Wikipedia — Apollo Go",
+"https://en.wikipedia.org/wiki/Apollo_Go"
 ]
 ],
 "tags": [],
@@ -24074,6 +24721,12 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Baidu's Apollo autonomous driving platform on the RT6 vehicle with redundant computing and braking.",
+"financials": {
+"period": "Q3 2026",
+"other": "~34M autonomous km in Q3 · 390M+ cumulative · 30 cities",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -24103,7 +24756,9 @@
 "website": "momenta.cn",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Highway and urban navigation assisted driving software, L4 robotaxi technology"
+},
 "sources": [
 [
 "KrASIA — Momenta makes public debut in Hong Kong (2026-07-08)",
@@ -24112,6 +24767,10 @@
 [
 "TMTPost — Momenta lists on HKEX, market cap tops HK$70B (2026-07-08)",
 "https://www.tmtpost.com/8056886.html"
+],
+[
+"CnEVPost — Momenta earnings H1 2026 (2026-08-31)",
+"https://cnevpost.com/2026/08/31/momenta-earnings-h1-2026/"
 ]
 ],
 "tags": [],
@@ -24120,6 +24779,15 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Data-driven flywheel that trains end-to-end driving models on fleet data from mass-production cars.",
+"financials": {
+"period": "H1 2026",
+"revenue": "CNY 1.6B",
+"growth": "+75.9% YoY",
+"profit": "IFRS net loss CNY 16.5B (non-cash) · adjusted loss CNY 14.1M",
+"other": "1M+ cumulative vehicles · 26 automakers",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -24169,11 +24837,17 @@
 "website": "deeproute.ai",
 "stage": "pipeline",
 "stage_label": "IPO pipeline",
-"profile": {},
+"profile": {
+"products": "DeepRoute IO assisted driving platform for carmakers, robotaxi, RoadAGI"
+},
 "sources": [
 [
 "Just Auto — DeepRoute.ai considers Hong Kong IPO (2026-03-26)",
 "https://www.just-auto.com/news/deeproute-ai-considers-hong-kong-ipo/"
+],
+[
+"Automotive World — DeepRoute.ai presents 40B VLA model (2026-03-18)",
+"https://www.automotiveworld.com/news/deeproute-ai-presents-40b-vla-model-for-scalable-autonomy/"
 ]
 ],
 "tags": [],
@@ -24182,6 +24856,11 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "40B-parameter vision-language-action foundation model that drives, analyses and critiques trajectories, and automates the training-data pipeline.",
+"financials": {
+"other": "250,000+ production vehicles (Mar 2026)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [],
@@ -24261,11 +24940,17 @@
 "website": "zyt.com",
 "stage": "pipeline",
 "stage_label": "IPO pipeline",
-"profile": {},
+"profile": {
+"products": "Chengxing assisted driving platform for highway, urban and parking"
+},
 "sources": [
 [
 "TechNode — DJI car tech unit spinout ZYT is raising pre-IPO funding (2026-03-18)",
 "https://technode.com/2026/03/18/dji-car-tech-unit-spinout-zyt-is-raising-pre-ipo-funding-report-says/"
+],
+[
+"Wikipedia — Zhuoyu Technology",
+"https://en.wikipedia.org/wiki/Zhuoyu_Technology"
 ]
 ],
 "tags": [],
@@ -24274,6 +24959,11 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Low-compute approach to high-level assisted driving: highway pilot on 32 TOPS and urban pilot on 100 TOPS, using stereo vision.",
+"financials": {
+"other": "~40 models across 11 brands · 9 OEM partners",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [],
@@ -24325,7 +25015,9 @@
 "website": "inceptio.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Xuanyuan autonomous driving system for heavy-duty trucks, sold with Dongfeng and Sinotruk"
+},
 "sources": [
 [
 "Shanghai Government — Changning tech firm expands global footprint (2026-03-06)",
@@ -24334,6 +25026,10 @@
 [
 "The Robot Report — Inceptio Technology raises $270M (2021-08-03)",
 "https://www.therobotreport.com/inceptio-technology-270m-autonomous-trucking-tech/"
+],
+[
+"Wikipedia — Inceptio Technology",
+"https://en.wikipedia.org/wiki/Inceptio_Technology"
 ]
 ],
 "tags": [],
@@ -24342,6 +25038,11 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Full-stack L3 truck autonomy with ultra-long-range and high-precision lateral sensing on Horizon Robotics and Ambarella chips.",
+"financials": {
+"other": "50M+ km driven (Aug 2023)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -24386,7 +25087,9 @@
 "website": "skydio.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "X10 and X10D drones, R10 indoor drone, F10 fixed-wing, docks, DFR Command and fleet software"
+},
 "sources": [
 [
 "Dealroom — Axon invests $1.2B in Skydio taking drone maker to a $5.2B valuation (2026-11-05)",
@@ -24395,6 +25098,10 @@
 [
 "Skydio — Strong Business, Bigger Mission, New Capital (Series F) (2026-04-23)",
 "https://www.skydio.com/blog/skydio-series-f"
+],
+[
+"Skydio — homepage",
+"https://www.skydio.com"
 ]
 ],
 "tags": [],
@@ -24403,6 +25110,7 @@
 "std": "Defence autonomy and drones",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Skydio Autonomy onboard AI for obstacle avoidance and GPS-denied flight, with remote docks for drone-as-first-responder operations.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -24559,7 +25267,9 @@
 "website": "epirusinc.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Leonidas high-power microwave counter-drone system, Manta sensing, Kosmos mission suite"
+},
 "sources": [
 [
 "Epirus — Epirus Closes $250M Series D (2025-03-05)",
@@ -24568,6 +25278,10 @@
 [
 "DefenseScoop — Marine Corps awards Epirus contract for HAVOC (2026-08-10)",
 "https://defensescoop.com/2026/08/10/marine-corps-epirus-high-powered-microwave-havoc/"
+],
+[
+"Epirus — homepage",
+"https://www.epirusinc.com"
 ]
 ],
 "tags": [],
@@ -24576,6 +25290,11 @@
 "std": "Defence autonomy and drones",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Solid-state high-power microwave that defeats many drones with one pulse, running on standard generator power with software-controlled safety zones.",
+"financials": {
+"other": "$11M USMC HAVOC contract (Aug 2026)",
+"verify": "C"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -24675,11 +25394,17 @@
 "website": "neros.tech",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Archer FPV attack and interceptor drones (5, 8 and 10 inch), Archer AI, Crossbow ground station"
+},
 "sources": [
 [
 "DroneXL — Neros raises $250M Series C (2026-08-18)",
 "https://dronexl.co/2026/08/18/neros-250m-series-c-army-million-drones/"
+],
+[
+"Neros — homepage",
+"https://neros.tech"
 ]
 ],
 "tags": [],
@@ -24688,6 +25413,11 @@
 "std": "Defence autonomy and drones",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Jamming-resistant dual-band frequency-hopping radios (25+ km), terminal guidance autonomy and low-cost mass production.",
+"financials": {
+"other": "$100M order for 14,000 drones · target 1M drones a year by 2028",
+"verify": "C"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -24814,7 +25544,7 @@
 "desc": "Makes modular drones and xCell, a containerised 3D-printing factory that builds drones and parts near the front line. It holds a US Air Force contract with a $100M ceiling.",
 "status": "c",
 "status_label": "Closed round",
-"website": "firestormlabs.com",
+"website": "",
 "stage": "early",
 "stage_label": "Series A–B",
 "profile": {},
@@ -24923,11 +25653,21 @@
 "website": "avinc.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Switchblade loitering munitions, Puma and Raven small drones, counter-UAS, directed energy and space systems (BlueHalo)"
+},
 "sources": [
 [
 "SEC 8-K — AeroVironment fiscal 2027 first quarter results (2026-09-09)",
 "https://www.sec.gov/Archives/edgar/data/0001368622/000110465926106304/avav-20260909xex99d1.htm"
+],
+[
+"Stock Analysis — AeroVironment quarterly income statement",
+"https://stockanalysis.com/stocks/avav/financials/?p=quarterly"
+],
+[
+"Wikipedia — AeroVironment",
+"https://en.wikipedia.org/wiki/AeroVironment"
 ]
 ],
 "tags": [],
@@ -24936,6 +25676,14 @@
 "std": "Defence autonomy and drones",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Man-portable autonomous drones and loitering munitions, plus directed-energy and space communications from the BlueHalo acquisition.",
+"financials": {
+"period": "Q1 FY2027 (May–Jul 2026)",
+"revenue": "$480.5M",
+"growth": "+5.7% YoY",
+"profit": "net loss $5.1M",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -24985,11 +25733,21 @@
 "website": "kratosdefense.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "XQ-58 Valkyrie, target drones, small turbojet engines, hypersonic and directed-energy systems"
+},
 "sources": [
 [
 "GlobeNewswire via Morningstar — Kratos Reports Third Quarter 2026 Financial Results (2026-11-05)",
 "https://www.morningstar.com/news/globe-newswire/9871607/kratos-reports-third-quarter-2026-financial-results"
+],
+[
+"Stock Analysis — Kratos quarterly income statement",
+"https://stockanalysis.com/stocks/ktos/financials/?p=quarterly"
+],
+[
+"Wikipedia — Kratos Defense & Security Solutions",
+"https://en.wikipedia.org/wiki/Kratos_Defense_%26_Security_Solutions"
 ]
 ],
 "tags": [],
@@ -24998,6 +25756,15 @@
 "std": "Defence autonomy and drones",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Low-cost attritable jet drones and in-house small turbojet engines, plus directed-energy and military electronics.",
+"financials": {
+"period": "Q2 2026",
+"revenue": "$458.8M",
+"growth": "+30.5% YoY",
+"profit": "net income $4.4M",
+"other": "operating loss $0.8M",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -25047,11 +25814,17 @@
 "website": "redcat.red",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Black Widow small reconnaissance drone, family of sUAS for the US Army, unmanned maritime systems"
+},
 "sources": [
 [
 "Finviz (company release) — Red Cat reports Q3 2026 revenue growth (2026-11-16)",
 "https://finviz.com/news/423491/red-cat-reports-q3-2026-revenue-growth-of-22-yy-ytd-q3-2026-revenue-growth-of-227-yy-announced-public-purchase-to-acquire-steyr-motors-ag-and-advancement-to-dow-swarm-forge-crucible-4"
+],
+[
+"Stock Analysis — Red Cat quarterly income statement",
+"https://stockanalysis.com/stocks/rcat/financials/?p=quarterly"
 ]
 ],
 "tags": [],
@@ -25060,6 +25833,14 @@
 "std": "Defence autonomy and drones",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "NDAA-compliant small drones built in the US for Army short-range reconnaissance.",
+"financials": {
+"period": "Q2 2026",
+"revenue": "$20.2M",
+"growth": "+527% YoY",
+"profit": "net loss $35.3M",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "founders": [
@@ -25109,7 +25890,9 @@
 "website": "dji.com",
 "stage": "undisc",
 "stage_label": "Undisclosed",
-"profile": {},
+"profile": {
+"products": "Mavic, Mini, Air consumer drones, Osmo cameras, Ronin stabilizers, Matrice and Dock enterprise drones, Agras farm drones, FlyCart delivery"
+},
 "sources": [
 [
 "CKGSB Knowledge — Facing uncertainty: DJI's future amid US regulations (2026-01-26)",
@@ -25122,6 +25905,14 @@
 [
 "36Kr (Business Data School) — DJI founder Wang Tao learned to admit defeat (2026-04-22)",
 "https://eu.36kr.com/en/p/3776555707894018"
+],
+[
+"DJI — homepage",
+"https://www.dji.com"
+],
+[
+"36Kr Europe — DJI revenue article (2026-04-22)",
+"https://eu.36kr.com/en/p/3776555707894018"
 ]
 ],
 "tags": [],
@@ -25130,6 +25921,12 @@
 "std": "Defence autonomy and drones",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "In-house flight control, imaging, gimbal stabilization and transmission technology at very high manufacturing scale.",
+"financials": {
+"period": "FY2025",
+"revenue": "over CNY 80B",
+"verify": "S"
+},
 "tier": "other",
 "region": "cn",
 "founders": [
@@ -25258,11 +26055,17 @@
 "website": "",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Rainbow (CH-3, CH-4, CH-5, CH-9) military UAVs, membrane materials"
+},
 "sources": [
 [
 "SZSE filing — 航天彩虹 2026 半年度报告 (2026-08-28)",
 "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-28/aba43f9a-021c-4a43-a2e3-de9bb0fa63a7.PDF"
+],
+[
+"Stock Analysis — Aerospace CH UAV quarterly income statement",
+"https://stockanalysis.com/quote/she/002389/financials/?p=quarterly"
 ]
 ],
 "tags": [],
@@ -25271,6 +26074,14 @@
 "std": "Defence autonomy and drones",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Medium and large military UAVs from the China Academy of Aerospace Aerodynamics lineage.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 598.7M",
+"growth": "-15.9% YoY",
+"profit": "net loss CNY 77.1M",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -25319,7 +26130,9 @@
 "website": "",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Wing Loong I, Wing Loong II and Wing Loong 1E medium-altitude long-endurance UAVs"
+},
 "sources": [
 [
 "Sina Finance — 中无人机营收狂飙272%,毛利率却跌至10% (2026-08-26)",
@@ -25332,6 +26145,14 @@
 [
 "Gelonghui — 中无人机(688297):交付放量业绩高增 (2026-09-15)",
 "https://m.gelonghui.com/news/5312672"
+],
+[
+"Stock Analysis — AVIC (Chengdu) UAS quarterly income statement",
+"https://stockanalysis.com/quote/sha/688297/financials/?p=quarterly"
+],
+[
+"Wikipedia — CAIG Wing Loong",
+"https://en.wikipedia.org/wiki/CAIG_Wing_Loong"
 ]
 ],
 "tags": [],
@@ -25340,6 +26161,14 @@
 "std": "Defence autonomy and drones",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "MALE drones for surveillance and strike designed by the Chengdu Aircraft Design Institute, exported to many countries including the UAE, Egypt and Pakistan.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 144.0M",
+"growth": "-87.0% YoY",
+"profit": "net income CNY 7.7M",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "news": [],
@@ -25372,7 +26201,9 @@
 "website": "jouav.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Industrial VTOL fixed-wing drones, autopilots, low-altitude governance systems"
+},
 "sources": [
 [
 "Stockstar — 纵横股份:11月10日召开业绩说明会 (2026-11-10)",
@@ -25381,6 +26212,10 @@
 [
 "36Kr PitchHub — 纵横股份 company profile",
 "https://pitchhub.36kr.com/project/1817550336165764"
+],
+[
+"Stock Analysis — JOUAV quarterly income statement",
+"https://stockanalysis.com/quote/sha/688070/financials/?p=quarterly"
 ]
 ],
 "tags": [],
@@ -25389,6 +26224,14 @@
 "std": "Defence autonomy and drones",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Vertical takeoff and landing fixed-wing designs with in-house autopilots for mapping and inspection.",
+"financials": {
+"period": "Q2 2026",
+"revenue": "CNY 124.6M",
+"growth": "+30.0% YoY",
+"profit": "net loss CNY 6.9M",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -25438,7 +26281,9 @@
 "website": "xa.com",
 "stage": "pipeline",
 "stage_label": "IPO pipeline",
-"profile": {},
+"profile": {
+"products": "Agricultural spraying drones, farm robots and smart-farm IoT systems"
+},
 "sources": [
 [
 "Jiemian — 卖农业无人机年入11亿,大疆最强对手极飞科技冲港股IPO (2026-03)",
@@ -25447,6 +26292,10 @@
 [
 "Sina Finance — 极飞科技递表港交所 (2026-03-27)",
 "https://finance.sina.cn/stock/jdts/2026-03-27/detail-inhsmamt9575097.d.html?vt=4"
+],
+[
+"Caixin Global — Chinese drone maker XAG files for Hong Kong IPO after first annual profit (2025-09-27)",
+"https://caixinglobal.com/2025-09-27/chinese-drone-maker-xag-files-for-hong-kong-ipo-after-first-annual-profit-102366760.html"
 ]
 ],
 "tags": [],
@@ -25455,6 +26304,15 @@
 "std": "Vertical robots",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Autonomous agricultural drones and ground robots for precision spraying and seeding.",
+"financials": {
+"period": "H1 2025",
+"revenue": "CNY 745M",
+"growth": "+2.1% YoY",
+"profit": "net profit CNY 130M",
+"other": "2024 revenue CNY 1.07B · 20.8% China share (2024)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -25521,7 +26379,9 @@
 "website": "ehang.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "EH216-S pilotless passenger eVTOL, EH216-F firefighting and EH216-L logistics variants, VT35 long-range eVTOL, formation display drones"
+},
 "sources": [
 [
 "SEC 6-K — EHang Reports Second Quarter 2026 Unaudited Financial Results (2026-08-25)",
@@ -25529,6 +26389,10 @@
 ],
 [
 "Finviz (GlobeNewswire) — EHang Reports Second Quarter 2026 Unaudited Financial Results (2026-08-25)",
+"https://finviz.com/news/385059/ehang-reports-second-quarter-2026-unaudited-financial-results"
+],
+[
+"Finviz / EHang — Second quarter 2026 unaudited financial results (2026-08-25)",
 "https://finviz.com/news/385059/ehang-reports-second-quarter-2026-unaudited-financial-results"
 ]
 ],
@@ -25538,6 +26402,15 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Autonomous multi-rotor eVTOL with fleet command and control, holding the first type, production and air operator certificates for pilotless passenger flights.",
+"financials": {
+"period": "Q2 2026",
+"revenue": "CNY 77.9M",
+"growth": "-31.3% YoY",
+"profit": "net loss CNY 128.3M",
+"other": "36 eVTOL units delivered · gross margin 61.2%",
+"verify": "V"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -25586,11 +26459,21 @@
 "website": "qcraft.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "QPilot L2++ assisted driving, QPilot Pro urban NOA, L4 autonomous logistics vehicles, robotaxi pilot"
+},
 "sources": [
 [
 "Business Wire — QCraft Closes $100 Million New Series D Financing (2026-03-22)",
 "https://businesswire.com/news/home/20260322358063/en/QCraft-Closes-%24100-Million-New-Series-D-Financing-to-Advance-Physical-AI-for-Autonomous-Driving-and-Mobility"
+],
+[
+"Business Wire — QCraft closes $100M Series D (2026-03-22)",
+"https://www.businesswire.com/news/home/20260322358063/en"
+],
+[
+"China Daily — QCraft Series D (2026-03-23)",
+"https://www.chinadaily.com.cn/a/202603/23/WS69c0c67ca310d6866eb3f4fd.html"
 ]
 ],
 "tags": [],
@@ -25599,6 +26482,11 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Urban navigation assisted driving on a single 128 TOPS chip, now building world models and reinforcement learning for L4.",
+"financials": {
+"other": "1M+ vehicles · ~30 production models · $100M Series D (Mar 2026)",
+"verify": "V"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -25645,7 +26533,9 @@
 "website": "",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Level 4 autonomous urban delivery vans (RoboVans) for parcel and logistics carriers"
+},
 "sources": [
 [
 "36Kr — 九识智能再获3亿美元融资,估值超百亿 (2026-02-24)",
@@ -25658,6 +26548,10 @@
 [
 "China.com — 九识智能CEO孔旗:资本涌入无人物流车 (2025-09-03)",
 "https://m.tech.china.com/hea/articles/20250903/202509031725116.html"
+],
+[
+"Dealroom — Zelos raises $300M as robovan fleet tops 20,000 vehicles (2026-02-25)",
+"https://dealroom.co/news/126133-zelos-raises-300m-as-robovan-fleet-tops-20-000-vehicles/"
 ]
 ],
 "tags": [],
@@ -25666,6 +26560,11 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "L4 autonomous driving for low-speed urban logistics vehicles.",
+"financials": {
+"other": "20,000+ vehicles in ~300 cities (Feb 2026)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -25737,7 +26636,9 @@
 "website": "",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Level 4 autonomous delivery vans (RoboVans) for logistics and retail, RoboVan-as-a-service"
+},
 "sources": [
 [
 "EqualOcean — Neolix Raises Nearly US$400 Million in Series E (2026-10-22)",
@@ -25746,6 +26647,10 @@
 [
 "The Robot Report — Neolix raises $600M to continue scaling autonomous RoboVan fleet (2025-10-24)",
 "https://www.therobotreport.com/neolix-raises-600m-to-continue-scaling-autonomous-robovan-fleet/"
+],
+[
+"EqualOcean — Neolix raises nearly $400M Series E (2026-10-22)",
+"https://equalocean.com/news/2026102222319-neolix-raises-nearly-us-400-million-series-e-expand-autonomous-delivery-network"
 ]
 ],
 "tags": [],
@@ -25754,6 +26659,11 @@
 "std": "Autonomous driving",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "L4 autonomous driving for delivery vans, moving to end-to-end models trained on operating data.",
+"financials": {
+"other": "30,000+ L4 vehicles (Oct 2026) · ~$400M Series E",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -27034,7 +27944,9 @@
 "website": "",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Refrigeration and air-conditioning valves, EV thermal management parts, electromechanical actuators for humanoid robots"
+},
 "sources": [
 [
 "SMM / Gasgoo — China's Sanhua Intelligent Controls goes public on HKEX (2025-06-24)",
@@ -27051,6 +27963,10 @@
 [
 "humanoid.guide — Who actually builds the joints? The humanoid actuator supplier landscape (2026)",
 "https://humanoid.guide/humanoid-actuator-supplier-landscape/"
+],
+[
+"Stock Analysis — Zhejiang Sanhua Intelligent Controls quarterly income statement",
+"https://stockanalysis.com/quote/she/002050/financials/?p=quarterly"
 ]
 ],
 "tags": [],
@@ -27059,6 +27975,14 @@
 "std": "Components",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Precision valve and pump manufacturing applied to robot actuator assemblies.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 8.37B",
+"growth": "+7.8% YoY",
+"profit": "net income CNY 1.02B",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -27093,7 +28017,9 @@
 "website": "tuopu.com",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Chassis, NVH and thermal parts for EVs, linear and rotary actuators and dexterous-hand parts for humanoid robots"
+},
 "sources": [
 [
 "10jqka — 拓普集团上半年营收逆势增长9.78% (2026-08-28)",
@@ -27106,6 +28032,10 @@
 [
 "humanoid.guide — Who actually builds the joints? The humanoid actuator supplier landscape (2026)",
 "https://humanoid.guide/humanoid-actuator-supplier-landscape/"
+],
+[
+"Stock Analysis — Ningbo Tuopu Group quarterly income statement",
+"https://stockanalysis.com/quote/sha/601689/financials/?p=quarterly"
 ]
 ],
 "tags": [],
@@ -27114,6 +28044,14 @@
 "std": "Components",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Automotive-scale precision manufacturing applied to humanoid robot actuators.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 8.42B",
+"growth": "+5.3% YoY",
+"profit": "net income CNY 639.5M",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "news": [],
@@ -27146,7 +28084,9 @@
 "website": "",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "Micro-drive and precision transmission systems for vehicles, consumer electronics, medical devices and robot hands"
+},
 "sources": [
 [
 "Law.asia — Firms advise on micro-drive maker Zhaowei's HKD1.9bn HKEX IPO (2026-03)",
@@ -27155,6 +28095,10 @@
 [
 "The Standard — Zhaowei Machinery Electronics retail tranche oversubscribed (2026-03-02)",
 "https://www.thestandard.com.hk/finance/article/325630/Zhaowei-Machinery-Electronics-retail-tranche-56-times-oversubscribed"
+],
+[
+"Stock Analysis — Shenzhen Zhaowei Machinery & Electronics quarterly income statement",
+"https://stockanalysis.com/quote/she/003021/financials/?p=quarterly"
 ]
 ],
 "tags": [],
@@ -27163,6 +28107,14 @@
 "std": "Components",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "Miniature gearboxes and micro motors used in dexterous robot hands and small actuators.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "CNY 445.5M",
+"growth": "-4.9% YoY",
+"profit": "net income CNY 48.0M",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [],
@@ -27197,11 +28149,17 @@
 "website": "",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "NEV transmission gears, RV reducers for industrial robots, new transmissions for robots"
+},
 "sources": [
 [
 "10jqka — 机器人业务勾勒第二成长曲线,华鑫证券首予双环传动买入评级 (2026-10-08)",
 "https://stock.10jqka.com.cn/20261008/c680472701.shtml"
+],
+[
+"Stock Analysis — Zhejiang Shuanghuan Driveline quarterly income statement",
+"https://stockanalysis.com/quote/she/002472/financials/?p=quarterly"
 ]
 ],
 "tags": [],
@@ -27210,6 +28168,14 @@
 "std": "Components",
 "group": "machines",
 "old_layer": "compute",
+"core_tech": "High-precision gear manufacturing at scale, extended to RV reducers for robot joints.",
+"financials": {
+"period": "Q2 2026",
+"revenue": "CNY 2.46B",
+"growth": "+13.8% YoY",
+"profit": "net income CNY 302.6M",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "news": [],
@@ -73047,6 +74013,10 @@
 "https://www.therobotreport.com/psyonic-abb-robotics-partner-apply-human-touch-data-robot-dexterity/"
 ],
 [
+"Psyonic — homepage",
+"https://www.psyonic.io"
+],
+[
 "Wikipedia — Aadeel Akhtar",
 "https://en.wikipedia.org/wiki/Aadeel_Akhtar"
 ],
@@ -73383,6 +74353,10 @@
 "https://www.revenuememo.com/p/physical-intelligence-funding"
 ],
 [
+"Physical Intelligence — homepage",
+"https://www.pi.website"
+],
+[
 "The Robotics Media — Physical Intelligence $1B Series at $11B (2026)",
 "https://theroboticsmedia.com/article/physical-intelligence-1-billion-series-11-billion-valuation-founders-fund"
 ],
@@ -73401,6 +74375,18 @@
 [
 "Robotics & Automation News — Skild AI reaches $100M ARR (Sep 18, 2026)",
 "https://roboticsandautomationnews.com/2026/09/18/skild-ai-reaches-100-million-in-annual-recurring-revenue-after-10-months/104958/"
+],
+[
+"Skild AI — homepage",
+"https://www.skild.ai"
+],
+[
+"The Next Web — Skild AI hit $100M in run-rate revenue (2026-09-10)",
+"https://thenextweb.com/news/skild-ai-100m-run-rate-eu-rules"
+],
+[
+"Crunchbase News — Robotics startup Skild AI triples valuation (2026-01-14)",
+"https://news.crunchbase.com/venture/robotics-startup-skild-ai-triples-valuation/"
 ],
 [
 "Business Wire via StreetInsider — Skild AI raises $1.4B, valued over $14B (2026-01)",
@@ -73423,6 +74409,14 @@
 "https://research.contrary.com/company/fieldai"
 ],
 [
+"FieldAI — homepage",
+"https://www.fieldai.com"
+],
+[
+"SiliconANGLE — Robotics AI developer FieldAI reportedly raising $700M (2026-10-02)",
+"https://siliconangle.com/2026/10/02/robotics-ai-developer-fieldai-reportedly-raising-700m-in-funding/"
+],
+[
 "TechCrunch — Genesis AI raises $500M (Nov 2026)",
 "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/"
 ],
@@ -73433,6 +74427,10 @@
 [
 "Genesis AI — GENE-26.5 blog",
 "https://www.genesis.ai/blog/gene-26-5-advancing-robotic-manipulation-to-human-level"
+],
+[
+"Genesis AI — homepage",
+"https://genesis.ai"
 ],
 [
 "TechCrunch — Genesis AI raises $500M (2026-11-17)",
@@ -73449,6 +74447,10 @@
 [
 "The Robot Report — Generalist introduces GEN-1 (2026-04-03)",
 "https://www.therobotreport.com/generalist-introduces-gen-1-general-purpose-model-for-physical-ai/"
+],
+[
+"Generalist AI — homepage",
+"https://generalistai.com"
 ],
 [
 "Sacra — Generalist",
@@ -73471,6 +74473,14 @@
 "https://finance.yahoo.com/news/rivian-spinoff-mind-robotics-raises-163421993.html"
 ],
 [
+"TechCrunch — Rivian spinout Mind Robotics raises $500M Series A (2026-03-11)",
+"https://techcrunch.com/2026/03/11/rivian-mind-robotics-series-a-500m-fund-raise-industrial-ai-powered-robots/"
+],
+[
+"The Robot Report — Mind Robotics raises $400M (2026-05-14)",
+"https://www.therobotreport.com/mind-robotics-raises-400m-scale-ai-powered-robots-in-manufacturing/"
+],
+[
 "SiliconANGLE — Rivian spinout Mind Robotics lands $400M (2026-05-13)",
 "https://siliconangle.com/2026/05/13/rivian-spinout-mind-robotics-lands-400m-push-ai-robots-onto-factory-floors/"
 ],
@@ -73491,6 +74501,10 @@
 "https://dealroom.co/news/178943-dyna-robotics-in-talks-to-raise-300m-at-3b-valuation/"
 ],
 [
+"Dyna Robotics — homepage",
+"https://www.dyna.co"
+],
+[
 "The Robot Report — Dyna Robotics closes $120M round",
 "https://www.therobotreport.com/dyna-robotics-closes-120m-funding-round-to-scale-robotics-foundation-model/"
 ],
@@ -73501,6 +74515,10 @@
 [
 "Sacra — Project Prometheus (accessed Oct 2026)",
 "https://sacra.com/c/project-prometheus"
+],
+[
+"GeekWire — Jeff Bezos describes his $38B startup Prometheus for the first time (2026-05-20)",
+"https://geekwire.com/2026/jeff-bezos-describes-his-38b-startup-prometheus-for-the-first-time-nothing-to-do-with-robotics"
 ],
 [
 "Semafor — Jeff Bezos raises $12B for AI that builds things (2026-06-11)",
@@ -73515,12 +74533,20 @@
 "https://theaiinsider.tech/2026/10/23/formic-raises-50m-to-expand-from-factory-automation-into-general-purpose-robotics/"
 ],
 [
+"Formic — homepage",
+"https://formic.co"
+],
+[
 "The AI Insider — Formic raises $50M (2026-10-23)",
 "https://theaiinsider.tech/2026/10/23/formic-raises-50m-to-expand-from-factory-automation-into-general-purpose-robotics/"
 ],
 [
 "Viam — Viam announces $30M Series C (Mar 2025)",
 "https://www.viam.com/press-releases/viam-announces-30-million-series-c"
+],
+[
+"Viam — homepage",
+"https://www.viam.com"
 ],
 [
 "Viam — Viam announces $30M Series C (2025-03)",
@@ -73535,12 +74561,20 @@
 "https://www.hackster.io/news/intrinsic-buys-open-robotics-commercial-arm-but-leaves-ros-and-gazebo-with-the-foundation-98db7ed2ddbf"
 ],
 [
+"Intrinsic — homepage",
+"https://intrinsic.ai"
+],
+[
 "Newswire.ca — Vention raises $110M USD ($150M CAD) (Jan 27, 2026)",
 "https://www.newswire.ca/news-releases/vention-raises-110m-usd-150m-cad-to-accelerate-physical-ai-deployment-across-global-manufacturing-827298952.html"
 ],
 [
 "BetaKit — Vention raises $110M USD Series D (Jan 27, 2026)",
 "https://betakit.com/montreal-industrial-ai-scaleup-vention-raises-110-million-usd-series-d/"
+],
+[
+"Vention — homepage",
+"https://vention.com/"
 ],
 [
 "BetaKit — Vention raises $110M USD Series D (2026-01)",
@@ -73563,6 +74597,14 @@
 "https://humanoid.guide/agibot-revenue-nears-2-billion-yuan-as-humanoid-shipments-rise/"
 ],
 [
+"AgiBot — homepage",
+"https://www.agibot.com"
+],
+[
+"EqualOcean — AgiBot starts Hong Kong IPO process after reporting RMB1.05B 2025 revenue (2026-07-28)",
+"https://equalocean.com/news/2026072822058-agibot-starts-hong-kong-ipo-process-after-reporting-rmb1-05-billion-2025-revenue"
+],
+[
 "Wikipedia — AgiBot",
 "https://en.wikipedia.org/wiki/AgiBot"
 ],
@@ -73573,6 +74615,14 @@
 [
 "Humanoids Daily — Figure completes $100M employee tender offer (2026-06-02)",
 "https://www.humanoidsdaily.com/news/figure-completes-100-million-employee-tender-offer-as-robotics-talent-war-intensifies"
+],
+[
+"Figure — homepage",
+"https://www.figure.ai"
+],
+[
+"Figure — Ramping Figure 03 production (2026-04-29)",
+"https://www.figure.ai/news/ramping-figure-03-production"
 ],
 [
 "Wikipedia — Figure AI",
@@ -73595,6 +74645,10 @@
 "https://www.tesla.com/AI"
 ],
 [
+"Wikipedia — Optimus (robot)",
+"https://en.wikipedia.org/wiki/Optimus_(robot)"
+],
+[
 "SEC — Agility Robotics 8-K Ex. 99.2, closing of business combination (2026-11-04)",
 "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026116898/ea031120401ex99-2.htm"
 ],
@@ -73611,6 +74665,14 @@
 "https://cryptobriefing.com/agility-robotics-nasdaq-humanoid-listing/"
 ],
 [
+"Agility Robotics — homepage",
+"https://www.agilityrobotics.com"
+],
+[
+"Tech Times — Agility Robotics AGLT debuts on Nasdaq with $1.8M sales and $138M net loss (2026-11-06)",
+"https://techtimes.com/articles/330157/20261106/agility-robotics-aglt-stock-debuts-nasdaq-18m-sales-138m-net-loss.htm"
+],
+[
 "GlobeNewswire — Apptronik closes over $935M Series A with $520M extension (11 Feb 2026)",
 "https://www.globenewswire.com/news-release/2026/02/11/3236352/0/en/Apptronik-Closes-Over-935-Million-Series-A-with-New-520-Million-Extension-Round.html"
 ],
@@ -73621,6 +74683,10 @@
 [
 "The Robot Report — Apptronik brings in another $520M (Feb 2026)",
 "https://www.therobotreport.com/apptronik-brings-in-another-520m-to-ramp-up-apollo-production/"
+],
+[
+"Apptronik — homepage",
+"https://www.apptronik.com"
 ],
 [
 "The Robot Report — Apptronik brings in another $520M (2026-02)",
@@ -73647,12 +74713,24 @@
 "https://en.wikipedia.org/wiki/1X_Technologies"
 ],
 [
+"1X — homepage",
+"https://www.1x.tech"
+],
+[
 "The Register — Boston Dynamics Atlas production (Jan 6, 2026)",
 "https://www.theregister.com/2026/01/06/boston_dynamics_atlas_production/"
 ],
 [
 "Axios — Hyundai plans 30,000 humanoid robots a year by 2028 (Jan 5, 2026)",
 "https://www.axios.com/2026/01/05/hyundai-humanoid-robots-boston-dynamics"
+],
+[
+"Boston Dynamics — homepage",
+"https://bostondynamics.com"
+],
+[
+"Wikipedia — Boston Dynamics",
+"https://en.wikipedia.org/wiki/Boston_Dynamics"
 ],
 [
 "TechCrunch — Anduril raises $5B at $61B (May 13, 2026)",
@@ -73671,6 +74749,10 @@
 "https://en.wikipedia.org/wiki/Anduril_Industries"
 ],
 [
+"Contrary Research — Anduril doubles revenue to $4.3B (2026-03-07)",
+"https://research.contrary.com/report/anduril-doubles-revenue-to-4-3-billion"
+],
+[
 "Inside Unmanned Systems — Shield to acquire Echodyne in $5.3B deal (2026-11)",
 "https://insideunmannedsystems.com/shield-to-acquire-echodyne-in-5-3-billion-deal-adding-radar-and-counter-uas-business/"
 ],
@@ -73683,12 +74765,24 @@
 "https://fortune.com/2026/03/26/shield-ai-revenue-series-g-funding-12-billion-valuation/"
 ],
 [
+"Shield AI — homepage",
+"https://shield.ai"
+],
+[
+"Breaking Defense — Shield AI acquires radar firm Echodyne in $5.3B deal (2026-11-05)",
+"https://breakingdefense.com/2026/11/shield-ai-acquires-radar-firm-echodyne-in-5-3b-deal/"
+],
+[
 "Wikipedia — Shield AI",
 "https://en.wikipedia.org/wiki/Shield_AI"
 ],
 [
 "PR Newswire — Saronic closes $1.75B Series D at $9.25B (31 Mar 2026)",
 "https://www.prnewswire.com/apac/news-releases/saronic-closes-1-75b-series-d-at-9-25b-valuation-to-accelerate-a-new-era-of-maritime-autonomy-302729324.html"
+],
+[
+"Saronic — homepage",
+"https://www.saronic.com"
 ],
 [
 "PR Newswire — Saronic closes $1.75B Series D at $9.25B valuation (2026-03)",
@@ -73703,6 +74797,14 @@
 "https://dealroom.co/news/169983-zipline-raises-1-5b-at-21-5b-valuation-to-scale-us-drone-delivery/"
 ],
 [
+"Inc. — Zipline is making drone delivery a $21 billion business (2026-11-19)",
+"https://www.inc.com/michael-rapkin/zipline-drone-delivery-amazon-prime-air-uber-eats-wing-faa/91430551"
+],
+[
+"DroneXL — Walmart passes 1M drone deliveries (2026-05-31)",
+"https://dronexl.co/2026/05/31/walmart-1m-drone-deliveries-40/"
+],
+[
 "Wikipedia — Zipline (drone delivery company)",
 "https://en.wikipedia.org/wiki/Zipline_(drone_delivery_company)"
 ],
@@ -73713,6 +74815,10 @@
 [
 "TNW — Hadrian $1.37bn Series D at $7.87bn (Aug 6, 2026)",
 "https://thenextweb.com/news/hadrian-1-37bn-series-d-7-87bn-defence-factories"
+],
+[
+"Hadrian — homepage",
+"https://www.hadrian.co"
 ],
 [
 "The Next Web — Hadrian raises $1.37B Series D (2026-08)",
@@ -73731,6 +74837,10 @@
 "https://thenextweb.com/news/bedrock-robotics-600m-series-c-4-1bn-valuation"
 ],
 [
+"Bedrock Robotics — homepage",
+"https://www.bedrockrobotics.com"
+],
+[
 "The Next Web — Bedrock Robotics $600M Series C at $4.1B (2026-10)",
 "https://thenextweb.com/news/bedrock-robotics-600m-series-c-4-1bn-valuation"
 ],
@@ -73747,6 +74857,10 @@
 "https://unite.ai/path-robotics-raises-300m-series-e-at-2-45b-to-expand-manufacturing-ai/"
 ],
 [
+"Path Robotics — homepage",
+"https://www.path-robotics.com"
+],
+[
 "Unite.AI — Path Robotics raises $300M Series E at $2.45B (2026-11)",
 "https://unite.ai/path-robotics-raises-300m-series-e-at-2-45b-to-expand-manufacturing-ai/"
 ],
@@ -73757,6 +74871,10 @@
 [
 "SiliconANGLE — Dexterity raises $95M (2025-03-11)",
 "https://siliconangle.com/2025/03/11/ai-powered-industrial-robotics-startup-dexterity-raises-95m/"
+],
+[
+"The Robot Report — Dexterity picks up $95M for container unloading robots (2025-03-12)",
+"https://www.therobotreport.com/dexterity-picks-up-95m-funding-container-unloading-robots/"
 ],
 [
 "Google DeepMind — Gemini Robotics 2 brings whole-body intelligence (30 Jul 2026)",
@@ -73875,6 +74993,10 @@
 "https://siliconangle.com/2025/11/04/mimic-raises-16m-build-ai-models-human-like-robotic-hands/"
 ],
 [
+"SiliconANGLE — Mimic raises $16M to build AI models for human-like robotic hands (2025-11-04)",
+"https://siliconangle.com/2025/11/04/mimic-raises-16m-build-ai-models-human-like-robotic-hands/"
+],
+[
 "Venture Kick — USD 16 million for Mimic Robotics",
 "https://www.venturekick.ch/USD-16-million-for-Mimic-Robotics-to-bring-physical-AI-to-industry"
 ],
@@ -73917,6 +75039,10 @@
 [
 "Tencent News — Unitree STAR IPO registered in 104 days (Jul 2, 2026)",
 "https://news.qq.com/rain/a/20260702A08FHE00"
+],
+[
+"SSE / China Daily — Unitree IPO draws spotlight to China's humanoid sector (2026-08-11)",
+"https://english.sse.com.cn/news/newsrelease/voice/c/c_20260811_10828578.shtml"
 ],
 [
 "Mila — Quebec government grants $36M to Mila (Feb 2026)",
@@ -74023,12 +75149,24 @@
 "https://www.investing.com/news/stock-market-news/this-japanese-stock-is-surging-on-positive-outlook-for-humanoid-robot-orders-4367329"
 ],
 [
+"Stock Analysis — Harmonic Drive Systems quarterly income statement",
+"https://stockanalysis.com/quote/tyo/6324/financials/?p=quarterly"
+],
+[
+"Wikipedia — Harmonic Drive",
+"https://en.wikipedia.org/wiki/Harmonic_Drive"
+],
+[
 "Jiemian — Leaderdrive 2025 annual report (2026-04-23)",
 "https://m.jiemian.com/article/14297299.html"
 ],
 [
 "Humanoid Guide — Leaderdrive reducers surge as humanoid demand lifts shares",
 "https://humanoid.guide/leaderdrive-harmonic-reducers-surge-as-humanoid-demand-lifts-shares/"
+],
+[
+"Stock Analysis — Leader Harmonious Drive Systems quarterly income statement",
+"https://stockanalysis.com/quote/sha/688017/financials/?p=quarterly"
 ],
 [
 "Google Finance — Nabtesco Corp (TYO: 6268)",
@@ -74039,12 +75177,28 @@
 "https://www.nabtesco.com/en/"
 ],
 [
+"Stock Analysis — Nabtesco quarterly income statement",
+"https://stockanalysis.com/quote/tyo/6268/financials/?p=quarterly"
+],
+[
+"Wikipedia — Nabtesco",
+"https://en.wikipedia.org/wiki/Nabtesco"
+],
+[
 "Robotics Tomorrow — Humanoid signs landmark deal with Schaeffler (2026-05-13)",
 "https://www.roboticstomorrow.com/news/2026/05/13/humanoid-secures-landmark-deal-with-schaeffler-to-deploy-thousands-of-humanoid-robots/26562/"
 ],
 [
 "Raue — Raue advises Schaeffler on NEURA Robotics financing round (2026-06-15)",
 "https://raue.com/en/news/industries/private-equity-und-venture-capital-en/raue-advises-schaeffler-on-participation-in-financing-round-of-neura-robotics/"
+],
+[
+"Stock Analysis — Schaeffler quarterly income statement",
+"https://stockanalysis.com/quote/etr/SHA0/financials/?p=quarterly"
+],
+[
+"Wikipedia — Schaeffler Group",
+"https://en.wikipedia.org/wiki/Schaeffler_Group"
 ],
 [
 "Hesai — Q3 2026 unaudited results via Finviz (10 Nov 2026)",
@@ -74107,6 +75261,10 @@
 "https://finance.eastmoney.com/a/202604283723097841.html"
 ],
 [
+"Humanoid Robotics Technology — Inspire Robots celebrates 10,000 dexterous hands (2026-03-19)",
+"https://humanoidroboticstechnology.com/industry-news/inspire-robots-celebrates-10000-units-of-the-dexterous-hands/"
+],
+[
 "36Kr (via 中国企业家) — 让马斯克焦头烂额的“手”,这家中国公司已在九年前进行布局 (2025-12-17)",
 "https://eu.36kr.com/zh/p/3598876297183237"
 ],
@@ -74123,6 +75281,14 @@
 "https://www.therobotreport.com/jabil-discusses-pace-humanoid-robot-development-production/"
 ],
 [
+"Stock Analysis — Jabil quarterly income statement",
+"https://stockanalysis.com/stocks/jbl/financials/?p=quarterly"
+],
+[
+"Wikipedia — Jabil",
+"https://en.wikipedia.org/wiki/Jabil"
+],
+[
 "Google Finance — Hon Hai Precision Industry (TPE: 2317)",
 "https://www.google.com/finance/quote/2317:TPE"
 ],
@@ -74135,12 +75301,28 @@
 "https://www.agilityrobotics.com/about/press"
 ],
 [
+"Stock Analysis — Hon Hai Precision Industry quarterly income statement",
+"https://stockanalysis.com/quote/tpe/2317/financials/?p=quarterly"
+],
+[
+"Wikipedia — Foxconn",
+"https://en.wikipedia.org/wiki/Foxconn"
+],
+[
 "AJ Bell / Alliance News — Fanuc raises outlook after first-half profit jump (2026-10-23)",
 "https://www.ajbell.co.uk/news/articles/fanuc-raises-outlook-record-highs-following-first-half-profit-jump"
 ],
 [
 "Quartr — Fanuc (6954) H1 earnings summary (2026-10-23)",
 "https://quartr.com/events/fanuc-corporation-6954-q2-2027_Fkvjxo0B"
+],
+[
+"Stock Analysis — Fanuc quarterly income statement",
+"https://stockanalysis.com/quote/tyo/6954/financials/?p=quarterly"
+],
+[
+"Wikipedia — FANUC",
+"https://en.wikipedia.org/wiki/FANUC"
 ],
 [
 "Robotics 24/7 — SoftBank's $5.4B ABB Robotics deal blocked by China (5 Nov 2026)",
@@ -74159,6 +75341,14 @@
 "https://www.plcmatrix.com/softbank-abb-robotics-eu-approval-spare-parts-transition/"
 ],
 [
+"Stock Analysis — ABB quarterly income statement",
+"https://stockanalysis.com/quote/swx/ABBN/financials/?p=quarterly"
+],
+[
+"Wikipedia — ABB Group",
+"https://en.wikipedia.org/wiki/ABB_Group"
+],
+[
 "KUKA — Squeeze-out completed (Nov 8, 2022)",
 "https://kuka.com/en-ch/company/press/news/2022/11/squeeze-out-completed"
 ],
@@ -74167,8 +75357,20 @@
 "https://www.marketscreener.com/quote/stock/KUKA-AG-436260/news/Guangdong-Midea-Electric-Appliances-Co-Ltd-completed-the-acquisition-of-KUKA-Aktiengesellschaft-42383981/"
 ],
 [
+"Wikipedia — KUKA",
+"https://en.wikipedia.org/wiki/KUKA"
+],
+[
 "The Robot Report — Teradyne Robotics revenue rises 33% in Q2 2026 (Jul 2026)",
 "https://www.therobotreport.com/teradyne-robotics-revenue-rises-33-year-over-year-in-q2/"
+],
+[
+"Stock Analysis — Teradyne quarterly income statement",
+"https://stockanalysis.com/stocks/ter/financials/?p=quarterly"
+],
+[
+"Wikipedia — Universal Robots",
+"https://en.wikipedia.org/wiki/Universal_Robots"
 ],
 [
 "etnet — Estun Automation (02715) IPO details",
@@ -74187,6 +75389,10 @@
 "https://ifr.org/post/exciting-times-for-robot-suppliers"
 ],
 [
+"Stock Analysis — Estun Automation quarterly income statement",
+"https://stockanalysis.com/quote/she/002747/financials/?p=quarterly"
+],
+[
 "The Next Web — NEURA raises up to $1.4B, Tether leads (2026-06-10)",
 "https://thenextweb.com/news/neura-robotics-1-4b-series-c-physical-ai"
 ],
@@ -74197,6 +75403,10 @@
 [
 "The Next Web — NEURA buys its second company in eleven days (2026-08-25)",
 "https://thenextweb.com/news/neura-robotics-acquires-adlatus-cleaning-robots"
+],
+[
+"The Robot Report — Neura Robotics to raise up to $1.4B in Series C (2026-06-10)",
+"https://www.therobotreport.com/neura-robotics-raise-up-1-4b-in-series-c-funding-physical-ai/"
 ],
 [
 "Wikipedia — Neura Robotics",
@@ -74212,6 +75422,10 @@
 ],
 [
 "The Robot Report — LimX Dynamics raises $200M for humanoid expansion (2026-02-04)",
+"https://www.therobotreport.com/limx-dynamics-raises-200m-for-humanoid-robot-expansion/"
+],
+[
+"The Robot Report — LimX Dynamics raises $200M for humanoid robot expansion (2026-02-04)",
 "https://www.therobotreport.com/limx-dynamics-raises-200m-for-humanoid-robot-expansion/"
 ],
 [
@@ -74263,16 +75477,48 @@
 "https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round"
 ],
 [
+"Waymo — homepage",
+"https://waymo.com"
+],
+[
+"Wikipedia — Waymo",
+"https://en.wikipedia.org/wiki/Waymo"
+],
+[
 "Al Jazeera — Amazon's Zoox secures US federal approval for steering-wheel-free robotaxis (2026-07-30)",
 "https://www.aljazeera.com/economy/2026/7/30/amazons-zoox-secures-us-federal-approval-for-steering-wheel-free-robotaxis"
+],
+[
+"Zoox — homepage",
+"https://zoox.com"
+],
+[
+"Wikipedia — Zoox (company)",
+"https://en.wikipedia.org/wiki/Zoox_(company)"
 ],
 [
 "Business Wire via Arizona Technology Council — Aurora Announces Third Quarter 2026 Results (2026-11-05)",
 "https://www.aztechcouncil.org/aurora-announces-third-quarter-2026-results/"
 ],
 [
+"Aurora — homepage",
+"https://aurora.tech"
+],
+[
+"Stock Analysis — Aurora Innovation quarterly income statement",
+"https://stockanalysis.com/stocks/aur/financials/?p=quarterly"
+],
+[
 "Finviz (company release) — Kodiak AI Reports Third Quarter 2026 Results (2026-11-05)",
 "https://finviz.com/news/417716/kodiak-ai-reports-third-quarter-2026-results-secures-landmark-unsupervised-autonomous-trucking-agreement-as-company-nears-long-haul-launch"
+],
+[
+"Kodiak — homepage",
+"https://kodiak.ai"
+],
+[
+"Stock Analysis — Kodiak AI quarterly income statement",
+"https://stockanalysis.com/stocks/kdk/financials/?p=quarterly"
 ],
 [
 "Business Wire — Nuro closes $203M Series E (Aug 21, 2025)",
@@ -74283,8 +75529,16 @@
 "https://dealroom.co/news/131131-uber-commits-close-to-500m-to-nuro-bundling-series-e-participation-with-/"
 ],
 [
+"Nuro — homepage",
+"https://nuro.ai"
+],
+[
 "SiliconANGLE — Gatik raises $200M to grow driverless fleet past 100 trucks this year (2026-08-25)",
 "https://siliconangle.com/2026/08/25/gatik-raises-200m-to-grow-driverless-fleet-past-100-trucks-this-year/"
+],
+[
+"Gatik — homepage",
+"https://gatik.ai"
 ],
 [
 "FreightWaves — PlusAI targets year-end close on $800M Texas Ventures SPAC (2026-10-01)",
@@ -74299,16 +75553,40 @@
 "https://www.businesswire.com/news/home/20260201150760/en"
 ],
 [
+"PlusAI — homepage",
+"https://plus.ai"
+],
+[
 "SEC 6-K — Pony AI Inc. reports third quarter 2026 financial results (2026-11-18)",
 "https://www.sec.gov/Archives/edgar/data/0001969302/000110465926129308/tm2629888d1_ex99-1.htm"
+],
+[
+"Pony.ai IR — Third quarter 2026 financial results (2026-11-18)",
+"https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-third-quarter-2026-financial-results-total"
 ],
 [
 "Quiver Quant (company release) — WeRide Reports Third Quarter 2026 Unaudited Financial Results (2026-11-20)",
 "https://www.quiverquant.com/news/WeRide+Reports+Third+Quarter+2026+Unaudited+Financial+Results+and+Business+Update"
 ],
 [
+"WeRide — homepage",
+"https://www.weride.ai"
+],
+[
+"Stock Analysis — WeRide quarterly income statement",
+"https://stockanalysis.com/stocks/wrd/financials/?p=quarterly"
+],
+[
 "36Kr Japan — Baidu robotaxi expands to 30 cities worldwide (2026-11-30)",
 "https://36kr.jp/504780/"
+],
+[
+"Finviz — Baidu announces third quarter 2026 results (2026-11)",
+"https://finviz.com/news/422901/baidu-announces-third-quarter-2026-results"
+],
+[
+"Wikipedia — Apollo Go",
+"https://en.wikipedia.org/wiki/Apollo_Go"
 ],
 [
 "KrASIA — Momenta makes public debut in Hong Kong (2026-07-08)",
@@ -74319,12 +75597,24 @@
 "https://www.tmtpost.com/8056886.html"
 ],
 [
+"CnEVPost — Momenta earnings H1 2026 (2026-08-31)",
+"https://cnevpost.com/2026/08/31/momenta-earnings-h1-2026/"
+],
+[
 "Just Auto — DeepRoute.ai considers Hong Kong IPO (2026-03-26)",
 "https://www.just-auto.com/news/deeproute-ai-considers-hong-kong-ipo/"
 ],
 [
+"Automotive World — DeepRoute.ai presents 40B VLA model (2026-03-18)",
+"https://www.automotiveworld.com/news/deeproute-ai-presents-40b-vla-model-for-scalable-autonomy/"
+],
+[
 "TechNode — DJI car tech unit spinout ZYT is raising pre-IPO funding (2026-03-18)",
 "https://technode.com/2026/03/18/dji-car-tech-unit-spinout-zyt-is-raising-pre-ipo-funding-report-says/"
+],
+[
+"Wikipedia — Zhuoyu Technology",
+"https://en.wikipedia.org/wiki/Zhuoyu_Technology"
 ],
 [
 "Shanghai Government — Changning tech firm expands global footprint (2026-03-06)",
@@ -74335,12 +75625,20 @@
 "https://www.therobotreport.com/inceptio-technology-270m-autonomous-trucking-tech/"
 ],
 [
+"Wikipedia — Inceptio Technology",
+"https://en.wikipedia.org/wiki/Inceptio_Technology"
+],
+[
 "Dealroom — Axon invests $1.2B in Skydio taking drone maker to a $5.2B valuation (2026-11-05)",
 "https://dealroom.co/news/170172-axon-invests-1-2b-in-skydio-taking-drone-maker-to-a-5-2b-valuation/"
 ],
 [
 "Skydio — Strong Business, Bigger Mission, New Capital (Series F) (2026-04-23)",
 "https://www.skydio.com/blog/skydio-series-f"
+],
+[
+"Skydio — homepage",
+"https://www.skydio.com"
 ],
 [
 "Epirus — Epirus Closes $250M Series D (2025-03-05)",
@@ -74351,8 +75649,16 @@
 "https://defensescoop.com/2026/08/10/marine-corps-epirus-high-powered-microwave-havoc/"
 ],
 [
+"Epirus — homepage",
+"https://www.epirusinc.com"
+],
+[
 "DroneXL — Neros raises $250M Series C (2026-08-18)",
 "https://dronexl.co/2026/08/18/neros-250m-series-c-army-million-drones/"
+],
+[
+"Neros — homepage",
+"https://neros.tech"
 ],
 [
 "Dealroom (The Information) — Drone startup Chaos Industries in talks for $8.25B valuation (2026-12-01)",
@@ -74367,12 +75673,32 @@
 "https://www.sec.gov/Archives/edgar/data/0001368622/000110465926106304/avav-20260909xex99d1.htm"
 ],
 [
+"Stock Analysis — AeroVironment quarterly income statement",
+"https://stockanalysis.com/stocks/avav/financials/?p=quarterly"
+],
+[
+"Wikipedia — AeroVironment",
+"https://en.wikipedia.org/wiki/AeroVironment"
+],
+[
 "GlobeNewswire via Morningstar — Kratos Reports Third Quarter 2026 Financial Results (2026-11-05)",
 "https://www.morningstar.com/news/globe-newswire/9871607/kratos-reports-third-quarter-2026-financial-results"
 ],
 [
+"Stock Analysis — Kratos quarterly income statement",
+"https://stockanalysis.com/stocks/ktos/financials/?p=quarterly"
+],
+[
+"Wikipedia — Kratos Defense & Security Solutions",
+"https://en.wikipedia.org/wiki/Kratos_Defense_%26_Security_Solutions"
+],
+[
 "Finviz (company release) — Red Cat reports Q3 2026 revenue growth (2026-11-16)",
 "https://finviz.com/news/423491/red-cat-reports-q3-2026-revenue-growth-of-22-yy-ytd-q3-2026-revenue-growth-of-227-yy-announced-public-purchase-to-acquire-steyr-motors-ag-and-advancement-to-dow-swarm-forge-crucible-4"
+],
+[
+"Stock Analysis — Red Cat quarterly income statement",
+"https://stockanalysis.com/stocks/rcat/financials/?p=quarterly"
 ],
 [
 "CKGSB Knowledge — Facing uncertainty: DJI's future amid US regulations (2026-01-26)",
@@ -74384,6 +75710,14 @@
 ],
 [
 "36Kr (Business Data School) — DJI founder Wang Tao learned to admit defeat (2026-04-22)",
+"https://eu.36kr.com/en/p/3776555707894018"
+],
+[
+"DJI — homepage",
+"https://www.dji.com"
+],
+[
+"36Kr Europe — DJI revenue article (2026-04-22)",
 "https://eu.36kr.com/en/p/3776555707894018"
 ],
 [
@@ -74399,6 +75733,10 @@
 "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-28/aba43f9a-021c-4a43-a2e3-de9bb0fa63a7.PDF"
 ],
 [
+"Stock Analysis — Aerospace CH UAV quarterly income statement",
+"https://stockanalysis.com/quote/she/002389/financials/?p=quarterly"
+],
+[
 "Sina Finance — 中无人机营收狂飙272%,毛利率却跌至10% (2026-08-26)",
 "https://cj.sina.com.cn/articles/view/7734357053/1cd00ec3d001026fhi"
 ],
@@ -74411,12 +75749,24 @@
 "https://m.gelonghui.com/news/5312672"
 ],
 [
+"Stock Analysis — AVIC (Chengdu) UAS quarterly income statement",
+"https://stockanalysis.com/quote/sha/688297/financials/?p=quarterly"
+],
+[
+"Wikipedia — CAIG Wing Loong",
+"https://en.wikipedia.org/wiki/CAIG_Wing_Loong"
+],
+[
 "Stockstar — 纵横股份:11月10日召开业绩说明会 (2026-11-10)",
 "https://wap.stockstar.com/detail/RB2026111000039431"
 ],
 [
 "36Kr PitchHub — 纵横股份 company profile",
 "https://pitchhub.36kr.com/project/1817550336165764"
+],
+[
+"Stock Analysis — JOUAV quarterly income statement",
+"https://stockanalysis.com/quote/sha/688070/financials/?p=quarterly"
 ],
 [
 "Jiemian — 卖农业无人机年入11亿,大疆最强对手极飞科技冲港股IPO (2026-03)",
@@ -74427,6 +75777,10 @@
 "https://finance.sina.cn/stock/jdts/2026-03-27/detail-inhsmamt9575097.d.html?vt=4"
 ],
 [
+"Caixin Global — Chinese drone maker XAG files for Hong Kong IPO after first annual profit (2025-09-27)",
+"https://caixinglobal.com/2025-09-27/chinese-drone-maker-xag-files-for-hong-kong-ipo-after-first-annual-profit-102366760.html"
+],
+[
 "SEC 6-K — EHang Reports Second Quarter 2026 Unaudited Financial Results (2026-08-25)",
 "https://www.sec.gov/Archives/edgar/data/0001759783/000119312526364154/d415442dex991.htm"
 ],
@@ -74435,8 +75789,20 @@
 "https://finviz.com/news/385059/ehang-reports-second-quarter-2026-unaudited-financial-results"
 ],
 [
+"Finviz / EHang — Second quarter 2026 unaudited financial results (2026-08-25)",
+"https://finviz.com/news/385059/ehang-reports-second-quarter-2026-unaudited-financial-results"
+],
+[
 "Business Wire — QCraft Closes $100 Million New Series D Financing (2026-03-22)",
 "https://businesswire.com/news/home/20260322358063/en/QCraft-Closes-%24100-Million-New-Series-D-Financing-to-Advance-Physical-AI-for-Autonomous-Driving-and-Mobility"
+],
+[
+"Business Wire — QCraft closes $100M Series D (2026-03-22)",
+"https://www.businesswire.com/news/home/20260322358063/en"
+],
+[
+"China Daily — QCraft Series D (2026-03-23)",
+"https://www.chinadaily.com.cn/a/202603/23/WS69c0c67ca310d6866eb3f4fd.html"
 ],
 [
 "36Kr — 九识智能再获3亿美元融资,估值超百亿 (2026-02-24)",
@@ -74451,12 +75817,20 @@
 "https://m.tech.china.com/hea/articles/20250903/202509031725116.html"
 ],
 [
+"Dealroom — Zelos raises $300M as robovan fleet tops 20,000 vehicles (2026-02-25)",
+"https://dealroom.co/news/126133-zelos-raises-300m-as-robovan-fleet-tops-20-000-vehicles/"
+],
+[
 "EqualOcean — Neolix Raises Nearly US$400 Million in Series E (2026-10-22)",
 "https://equalocean.com/news/2026102222319-neolix-raises-nearly-us-400-million-series-e-expand-autonomous-delivery-network"
 ],
 [
 "The Robot Report — Neolix raises $600M to continue scaling autonomous RoboVan fleet (2025-10-24)",
 "https://www.therobotreport.com/neolix-raises-600m-to-continue-scaling-autonomous-robovan-fleet/"
+],
+[
+"EqualOcean — Neolix raises nearly $400M Series E (2026-10-22)",
+"https://equalocean.com/news/2026102222319-neolix-raises-nearly-us-400-million-series-e-expand-autonomous-delivery-network"
 ],
 [
 "TechCrunch — China's Moonshot AI raises $2B at $20B valuation as demand for open source AI skyrockets (2026-05-07)",
@@ -74631,8 +76005,16 @@
 "https://humanoid.guide/humanoid-actuator-supplier-landscape/"
 ],
 [
+"Stock Analysis — Zhejiang Sanhua Intelligent Controls quarterly income statement",
+"https://stockanalysis.com/quote/she/002050/financials/?p=quarterly"
+],
+[
 "10jqka — 拓普集团上半年营收逆势增长9.78% (2026-08-28)",
 "https://stock.10jqka.com.cn/20260828/c679364916.shtml"
+],
+[
+"Stock Analysis — Ningbo Tuopu Group quarterly income statement",
+"https://stockanalysis.com/quote/sha/601689/financials/?p=quarterly"
 ],
 [
 "Law.asia — Firms advise on micro-drive maker Zhaowei's HKD1.9bn HKEX IPO (2026-03)",
@@ -74643,8 +76025,16 @@
 "https://www.thestandard.com.hk/finance/article/325630/Zhaowei-Machinery-Electronics-retail-tranche-56-times-oversubscribed"
 ],
 [
+"Stock Analysis — Shenzhen Zhaowei Machinery & Electronics quarterly income statement",
+"https://stockanalysis.com/quote/she/003021/financials/?p=quarterly"
+],
+[
 "10jqka — 机器人业务勾勒第二成长曲线,华鑫证券首予双环传动买入评级 (2026-10-08)",
 "https://stock.10jqka.com.cn/20261008/c680472701.shtml"
+],
+[
+"Stock Analysis — Zhejiang Shuanghuan Driveline quarterly income statement",
+"https://stockanalysis.com/quote/she/002472/financials/?p=quarterly"
 ],
 [
 "Gelonghui — 五洲新春:新三大件成型 (2026)",
