@@ -102,6 +102,30 @@ function linkIcons(l) {
   const L = [['homepage', 'Website'], ['bio', 'Company bio'], ['scholar', 'Scholar'], ['linkedin', 'LinkedIn'], ['x', 'X'], ['github', 'GitHub']].filter(([k]) => l[k]);
   return L.length ? `<div class="plinks">${L.map(([k, t]) => `<a href="${esc(l[k])}" target="_blank" rel="noopener" class="ext">${t} ↗</a>`).join('')}</div>` : '';
 }
+// ---------- audit screen helpers ----------
+const fmtMoney = (v, cur) => { if (v == null) return '—'; if (!cur || cur === 'USD') return (v < 0 ? '−' : '') + fmtUSD(Math.abs(v)); const a = Math.abs(v); return (v < 0 ? '−' : '') + cur + ' ' + (a >= 1e9 ? (a / 1e9).toFixed(1) + 'B' : (a / 1e6).toFixed(0) + 'M'); };
+const fpct = v => v == null ? '—' : (v * 100).toFixed(1) + '%';
+const AUDIT_ROWS = [
+  ['rev_growth', 'Revenue growth', fpct, v => v < -0.2 ? 'flag' : v < 0 ? 'watch' : 'ok', 'l-fin'],
+  ['gross_margin', 'Gross margin', fpct, () => 'info', 'l-fin'],
+  ['op_margin', 'Operating margin', fpct, v => v < 0 ? 'watch' : 'ok', 'l-fin'],
+  ['cash_conversion', 'Cash conversion (CFO / net income)', v => v == null ? '—' : v.toFixed(2) + '×', v => v < 0.5 ? 'flag' : v < 0.8 ? 'watch' : 'ok', 'l-red'],
+  ['accruals', 'Accruals ratio', fpct, v => v > 0.1 ? 'flag' : v > 0.05 ? 'watch' : 'ok', 'l-red'],
+  ['dso', 'Days sales outstanding', v => v == null ? '—' : Math.round(v) + ' days', (v, m) => m.dso_prev && v / m.dso_prev > 1.2 && v > 45 ? 'flag' : 'ok', 'l-fin'],
+  ['z2', "Altman Z'' (book equity)", v => v == null ? '—' : v.toFixed(2), v => v < 1.1 ? 'flag' : v < 2.6 ? 'watch' : 'ok', 'l-red'],
+  ['m_score', 'Beneish M-score', v => v == null ? '—' : v.toFixed(2), v => v > -1.78 ? 'flag' : v > -2.22 ? 'watch' : 'ok', 'l-red'],
+];
+const STATUS_TXT = { ok: 'OK', watch: 'Watch', flag: 'Flag', info: '' };
+function auditBlock(a, compact) {
+  const m = a.metrics || {};
+  const rows = AUDIT_ROWS.filter(([k]) => m[k] != null).map(([k, label, f, st, sec]) => { const s = st(m[k], m); return `<tr><td>${esc(label)}${k === 'dso' && m.dso_prev ? ` <span class="note">prior year ${Math.round(m.dso_prev)}</span>` : ''}</td><td class="num mono">${esc(f(m[k]))}</td><td>${s !== 'info' ? `<span class="st st-${s}">${STATUS_TXT[s]}</span>` : ''}</td><td><a href="#learn" class="howto" data-learn="${sec}">how to read</a></td></tr>`; }).join('');
+  const q = a.quarter;
+  return `<div class="note">Fiscal year ending ${esc(m.fy_end)} · revenue ${esc(fmtMoney(m.revenue, m.currency))} · net income ${esc(fmtMoney(m.net_income, m.currency))} · operating cash flow ${esc(fmtMoney(m.cfo, m.currency))}${q ? ` · latest quarter (${esc(q.end)}) ${esc(fmtMoney(q.revenue, q.currency))}${q.yoy != null ? ', ' + (q.yoy >= 0 ? '+' : '') + fpct(q.yoy) + ' YoY' : ''}` : ''}</div>
+    <div class="tbl-wrap"><table class="dense audit"><thead><tr><th>Check</th><th class="num">Value</th><th>Status</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>
+    ${(a.flags || []).length ? `<ul class="flaglist">${a.flags.map(([t]) => `<li>${esc(t)}</li>`).join('')}</ul>` : '<p class="note">No red flags on these screens.</p>'}
+    <p class="note">Computed from the company's SEC XBRL filings. ${a.filing ? `<a href="${esc(a.filing)}" target="_blank" rel="noopener">Annual report filing ↗</a> · ` : ''}<a href="${esc(a.filings)}" target="_blank" rel="noopener">All filings ↗</a>. Screens rank what to investigate. They are not conclusions.</p>`;
+}
+document.addEventListener('click', e => { const h = e.target.closest('[data-learn]'); if (!h) return; e.preventDefault(); location.hash = '#learn'; setTimeout(() => { const el = document.getElementById(h.dataset.learn); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60); });
 // ---------- detail panel ----------
 function neighbours(id) {
   return (adj[id] || []).map(e => ({ e, other: byId[e.s === id ? e.t : e.s], out: e.s === id }));
@@ -142,6 +166,7 @@ function showDetail(id, from) {
     if (n.ticker) h += `<div class="block"><h4>Share price${n.ticker.parent ? ' · ' + esc(n.ticker.parent) : ''}</h4>${LIVE ? '<div class="tvq" data-tv="' + esc(n.ticker.tv) + '"></div>' : ''}<div class="note"><span class="mono">${esc(n.ticker.tv)}</span> · <a href="https://www.tradingview.com/symbols/${esc(n.ticker.tv.replace(':', '-'))}/" target="_blank" rel="noopener">Open chart ↗</a></div></div>`;
     if ((n.news || []).length) h += `<div class="block"><h4>Recent coverage (${n.news.length})</h4><div class="feed mini">${n.news.map(r => feedItem(r, id)).join('')}</div><p class="note">Collected automatically and not individually reviewed.</p></div>`;
     if ((n.founders || []).length) h += `<div class="block"><h4>${n.tier === 'listed' ? 'Leadership' : 'Founders'}${n.founded ? ' · founded ' + esc(n.founded) : ''}</h4>${n.founders.map(f => `<div class="fd prow">${avatar(f.name, f.links)}<div><b>${personName(f.name, f.links)}</b>${f.role ? ` <span class="note">${esc(f.role)}</span>` : ''} <a href="#talent" data-person="${esc(f.pid || '')}" class="netlink" title="Show in the talent network">network</a><div class="taglist">${(f.background || []).map(b => `<span class="tag">${esc(BG_NAME[b] || b)}</span>`).join('')}</div>${(f.prior || []).length ? `<div class="note">Before: ${esc(f.prior.join(', '))}</div>` : ''}${(f.education || []).length ? `<div class="note">${esc(f.education.join(', '))}</div>` : ''}${f.note ? `<div class="note">${esc(f.note)}</div>` : ''}</div></div>`).join('')}</div>`;
+    if (n.audit) h += `<div class="block"><h4>Audit screen · ${esc(n.audit.ticker)}</h4>${auditBlock(n.audit)}</div>`;
     if ((n.key_people || []).length) h += `<div class="block"><h4>Key technical people</h4>${n.key_people.map(f => `<div class="fd prow">${avatar(f.name, f.links)}<div><b>${personName(f.name, f.links)}</b>${f.role ? ` <span class="note">${esc(f.role)}</span>` : ''} <a href="#talent" data-person="${esc(f.pid || '')}" class="netlink" title="Show in the talent network">network</a>${(f.orgs || []).length ? `<div class="note">Before: ${esc(f.orgs.join(', '))}</div>` : ''}${(f.schools || []).length || f.degree ? `<div class="note">${esc([f.degree, (f.schools || []).join(', ')].filter(Boolean).join(' · '))}</div>` : ''}${f.note ? `<div class="note">${esc(f.note)}</div>` : ''}</div></div>`).join('')}</div>`;
     if (funders.length) h += `<div class="block"><h4>Funded by (${funders.length})</h4><div class="taglist">${funders.sort((a, b) => (b.e.type === 'lead') - (a.e.type === 'lead')).map(x => chip(x.other, x.e.type === 'lead' ? 'lead' : '')).join('')}</div><p class="note">Highlighted = led a round.</p></div>`;
     if (corp.length) h += `<div class="block"><h4>Corporate links</h4>${corp.map(x => `<div>${esc(x.out ? (x.e.type === 'acquired' ? 'Acquired' : x.e.type === 'spinout' ? 'Spun out' : x.e.type === 'parent' ? 'Owns' : x.e.type === 'partner' ? 'Partner of' : 'Holds a stake in') : EDGE_LABEL[x.e.type])} ${chip(x.other)} <span class="note">${esc(x.e.note || '')}</span></div>`).join('')}</div>`;
@@ -716,6 +741,27 @@ function renderTalent() {
 // ---------- learn ----------
 function renderLearn() {
   document.querySelectorAll('.toc a[data-sec]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); if (location.hash !== '#learn') location.hash = '#learn'; setTimeout(() => document.getElementById(a.dataset.sec).scrollIntoView({ behavior: 'smooth', block: 'start' }), 30); }));
+  // live examples from the data
+  const AU = A.companies.filter(c => c.audit && c.audit.metrics);
+  const asof = A.meta.audit_as_of ? ' · SEC data as of ' + A.meta.audit_as_of.slice(0, 10) : '';
+  const live = (id, title, body) => { const el = document.getElementById(id); if (el) el.innerHTML = `<div class="lv-head"><span class="lv-dot"></span>Live in the Atlas · ${esc(title)}<span class="note">${esc(asof)}</span></div>${body}`; };
+  const ipo = (A.feed || []).filter(r => r.k === 'ipo').slice(0, 8);
+  live('live-ipo', 'listings and filings', ipo.length ? `<ul class="lv-list">${ipo.map(r => `<li><span class="mono note">${esc(r.d)}</span> <a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a></li>`).join('')}</ul>` : '<p class="note">No listings recorded yet.</p>');
+  if (AU.length) {
+    const cc = AU.filter(c => c.audit.metrics.cash_conversion != null).sort((a, b) => a.audit.metrics.cash_conversion - b.audit.metrics.cash_conversion).slice(0, 6);
+    live('live-fin', 'weakest cash conversion', `<table class="dense lv"><thead><tr><th>Company</th><th class="num">Net income</th><th class="num">Operating cash flow</th><th class="num">CFO / NI</th></tr></thead><tbody>${cc.map(c => { const m = c.audit.metrics; return `<tr data-open="${esc(c.id)}"><td>${esc(short(c.name))}</td><td class="num mono">${esc(fmtMoney(m.net_income, m.currency))}</td><td class="num mono">${esc(fmtMoney(m.cfo, m.currency))}</td><td class="num mono">${m.cash_conversion.toFixed(2)}×</td></tr>`; }).join('')}</tbody></table>`);
+    const qq = AU.filter(c => c.audit.quarter && c.audit.quarter.yoy != null).sort((a, b) => b.audit.quarter.yoy - a.audit.quarter.yoy);
+    const qrow = c => { const q = c.audit.quarter; return `<tr data-open="${esc(c.id)}"><td>${esc(short(c.name))}</td><td class="mono">${esc(q.end)}</td><td class="num mono">${esc(fmtMoney(q.revenue, q.currency))}</td><td class="num mono">${q.yoy >= 0 ? '+' : ''}${fpct(q.yoy)}</td></tr>`; };
+    live('live-q', 'latest quarter, fastest and slowest growth', `<table class="dense lv"><thead><tr><th>Company</th><th>Quarter end</th><th class="num">Revenue</th><th class="num">YoY</th></tr></thead><tbody>${[...qq.slice(0, 4), ...qq.slice(-3)].map(qrow).join('')}</tbody></table>`);
+    const fl = AU.filter(c => (c.audit.flags || []).length).sort((a, b) => b.audit.flags.length - a.audit.flags.length).slice(0, 10);
+    live('live-red', `${fl.length} of ${AU.length} screened companies flagged`, fl.length ? `<table class="dense lv"><thead><tr><th>Company</th><th>Flags</th></tr></thead><tbody>${fl.map(c => `<tr data-open="${esc(c.id)}"><td>${esc(short(c.name))}</td><td>${c.audit.flags.map(f => esc(f[0])).join('<br>')}</td></tr>`).join('')}</tbody></table>` : '<p class="note">No company is flagged on the current screens.</p>');
+    $('#ad-pick').innerHTML = AU.slice().sort((a, b) => a.name.localeCompare(b.name)).map(c => `<option value="${esc(c.id)}">${esc(short(c.name))} · ${esc(c.audit.ticker)}</option>`).join('');
+    const pick = () => { const c = byId[$('#ad-pick').value]; $('#ad-out').innerHTML = c ? auditBlock(c.audit) : ''; };
+    $('#ad-pick').addEventListener('change', pick); pick();
+  } else {
+    ['live-fin', 'live-q', 'live-red'].forEach(id => live(id, 'audit screen', '<p class="note">The SEC financial data is refreshed by the daily job. The first run fills this box.</p>'));
+    $('#ad-pick').hidden = true; $('#ad-out').innerHTML = '<p class="note">The SEC financial data is refreshed by the daily job. The first run fills the audit desk.</p>';
+  }
   // highlight the section in view
   if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) document.querySelectorAll('.toc a[data-sec]').forEach(a => a.classList.toggle('on', a.dataset.sec === e.target.id)); }), { rootMargin: '-30% 0px -60% 0px' }); document.querySelectorAll('.gsec').forEach(x => io.observe(x)); }
   // Altman Z

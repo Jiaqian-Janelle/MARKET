@@ -289,6 +289,14 @@ for c in companies:
     if c.get('website'): c['website'] = re.sub(r'^https?://(www\.)?', '', c['website']).rstrip('/')
     if c.get('website') in ('firestormlabs.com',): c['website'] = ''  # domain redirects to an unrelated site (Dec 2026 check)
 
+# ---- audit screen from SEC XBRL data (data/fundamentals.json, refreshed daily) ----
+_fd = ROOT / 'data' / 'fundamentals.json'
+FUND = json.loads(_fd.read_text()) if _fd.exists() else {}
+for c in companies:
+    f = (FUND.get('companies') or {}).get(c['id'])
+    if f: c['audit'] = f
+AUDIT_AS_OF = FUND.get('as_of', '')
+
 # ---- tiers, regions, founders ----
 TIER = {'public': 'listed', 'pipeline': 'growth', 'big': 'listed', 'late': 'growth', 'seed': 'early', 'early': 'early'}
 CN = re.compile(r'China|Beijing|Shanghai|Shenzhen|Hangzhou|Suzhou|Nanjing|Guangzhou|Hong Kong|Hefei|Wuhan|Chengdu|Xi.an|Dongguan|Ningbo|Changzhou|Tianjin|Changsha|Chongqing|Jinan|Qingdao|Xiamen|Wuxi|Foshan|Zhuhai')
@@ -500,7 +508,7 @@ for q in QS:
     for k in ('title', 'criteria', 'context'):
         q[k] = _prose(q[k]) if ';' in q[k] else q[k]
 
-out = dict(verify_labels=AD.VERIFY_LABEL, groups=[dict(key=k, name=n) for k, n in GROUPS], meta=dict(title='Physical AI Atlas', as_of=AS_OF, refreshed=max([r['fetched'] for r in EV], default=''), reviewed='2026-12-06', events=len(EV), companies=len(companies), investors=len(inv),
+out = dict(verify_labels=AD.VERIFY_LABEL, groups=[dict(key=k, name=n) for k, n in GROUPS], meta=dict(title='Physical AI Atlas', as_of=AS_OF, audit_as_of=AUDIT_AS_OF, refreshed=max([r['fetched'] for r in EV], default=''), reviewed='2026-12-06', events=len(EV), companies=len(companies), investors=len(inv),
                      corporates=len(corps), edges=len(edges)),
            layers=lay, feed=feed, candidates=cand_out, questions=QS, people=PEOPLE, talent_flow=[[o, g, n] for (o, g), n in flow.most_common()], stages=STAGES, status=STATUS, companies=companies,
            investors=list(inv.values()), corporates=list(corps.values()), edges=edges,

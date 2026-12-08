@@ -1,0 +1,35 @@
+name: audit-screen
+# Pulls SEC XBRL financial statements for US-listed companies in the Atlas and recomputes the audit checks.
+on:
+  schedule:
+    - cron: '47 12 * * *'   # daily; new 10-K, 10-Q and 20-F data appears within a day of filing
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: collect
+  cancel-in-progress: false
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Fetch and compute
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: |
+          python3 scripts/collect/fundamentals.py
+          python3 scripts/build_data.py
+          python3 scripts/build_site.py
+      - name: Commit
+        run: |
+          git config user.name "atlas-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data index.html assets dist
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "data: audit screen $(date -u +%F)"
+          git pull --rebase -X theirs origin main || true
+          git push

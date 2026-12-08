@@ -35,6 +35,7 @@
       <section id="l-ipo" class="gsec c-amber">
         <div class="ghead"><span class="gnum">2</span><h3>IPO prospectuses</h3></div>
         <div class="callout key"><span class="cl">Key idea</span><p>A prospectus is the most complete document a company will ever publish about itself. Read it in a fixed order.</p></div>
+        <div class="live" id="live-ipo"></div>
         <p><b>Where to find them.</b> US: Form S-1 (domestic) or F-1 (foreign issuers) on SEC EDGAR, followed by the final 424B4 prospectus. SPAC mergers file an S-4 or F-4. Hong Kong: the Application Proof and the final prospectus on HKEXnews. Mainland China: the STAR Market and ChiNext prospectus on the SSE or SZSE sites, with the exchange's inquiry letters and the company's replies, which often contain the most candid answers.</p>
         <p><b>Read in this order.</b></p>
         <ol class="steps cards">
@@ -54,6 +55,7 @@
       <section id="l-fin" class="gsec c-green">
         <div class="ghead"><span class="gnum">3</span><h3>Financial statements</h3></div>
         <div class="callout key"><span class="cl">Key idea</span><p>Profit is an opinion, cash is a fact. The three statements must agree with each other.</p></div>
+        <div class="live" id="live-fin"></div>
         <p><b>The three statements tie together.</b> Net income from the income statement flows into retained earnings on the balance sheet. The cash flow statement reconciles net income to cash. If profit rises while operating cash flow falls for several periods, find out why before believing the profit.</p>
         <div class="tbl-wrap"><table class="dense"><thead><tr><th>Statement</th><th>Answers</th><th>Look at first</th></tr></thead><tbody>
           <tr><td>Income statement</td><td>Is the business profitable on its activity?</td><td>Revenue growth, gross margin, operating margin, stock-based compensation</td></tr>
@@ -70,6 +72,7 @@
       <section id="l-q" class="gsec c-violet">
         <div class="ghead"><span class="gnum">4</span><h3>Quarterly results</h3></div>
         <div class="callout key"><span class="cl">Key idea</span><p>Quarterly figures are reviewed, not audited. Trends across quarters matter more than any single beat.</p></div>
+        <div class="live" id="live-q"></div>
         <ul class="tight">
           <li><b>Quarterly statements are reviewed, not audited.</b> A US 10-Q gets a limited review (PCAOB AS 4105), much narrower than the annual audit. Hong Kong and mainland interim reports are similar. Expect more adjustments at year end.</li>
           <li><b>Compare like with like.</b> Year-over-year growth removes seasonality. Quarter-over-quarter shows momentum but mixes in seasonal effects. Hardware deliveries are often lumpy, so look at trailing twelve months too.</li>
@@ -134,6 +137,7 @@
       <section id="l-red" class="gsec c-red">
         <div class="ghead"><span class="gnum">7</span><h3>Red flags and screening scores</h3></div>
         <div class="callout key"><span class="cl">Key idea</span><p>Screens rank what to investigate. They are never proof on their own.</p></div>
+        <div class="live" id="live-red"></div>
         <div class="flags red">
           <div><b>Revenue quality</b><span>Receivables growing much faster than revenue. Large sales in the last weeks of a quarter. Revenue from related parties or from customers that are also investors. Rising returns or credits after period end.</span></div>
           <div><b>Cash</b><span>Profit without operating cash flow for several periods. Cash flow propped up by stretching payables or selling receivables.</span></div>
@@ -149,6 +153,11 @@
       <section id="l-tools" class="gsec c-green">
         <div class="ghead"><span class="gnum">8</span><h3>Tools and checklist</h3></div>
         <div class="callout key"><span class="cl">Key idea</span><p>Apply the method to a real company with the calculator and the checklist.</p></div>
+        <div class="panel" style="padding:14px">
+          <div class="p-head"><h2>Audit desk</h2><span class="note">the checks above, run on a listed company's latest annual report</span></div>
+          <select id="ad-pick" aria-label="Choose a company"></select>
+          <div id="ad-out"></div>
+        </div>
         <div class="t-grid two">
           <div class="panel" style="padding:14px">
             <div class="p-head"><h2>Altman Z-score calculator</h2><div class="seg" role="group" aria-label="Model"><button data-zm="z" aria-pressed="true">Listed manufacturer (Z)</button><button data-zm="zpp" aria-pressed="false">Non-manufacturer (Z'')</button></div></div>
