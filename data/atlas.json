@@ -13911,7 +13911,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-dave-ward"
 },
 {
 "name": "Steve Stewart",
@@ -13931,7 +13931,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-steve-stewart"
 }
 ]
 },
@@ -15391,7 +15391,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-kamil-sindi"
 }
 ]
 },
@@ -15524,7 +15524,7 @@
 "Google",
 "Snap"
 ],
-"_kind": "key"
+"pid": "p-kfir-aberman"
 }
 ]
 },
@@ -15654,7 +15654,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-fabian-g-ra"
 },
 {
 "name": "Phil Waymouth",
@@ -15674,7 +15674,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-phil-waymouth"
 }
 ]
 },
@@ -15833,7 +15833,7 @@
 ],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-malhar-patel"
 }
 ]
 },
@@ -16292,7 +16292,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-nathan-bivans"
 },
 {
 "name": "Scott Sheaf",
@@ -16312,7 +16312,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-scott-sheaf"
 }
 ]
 },
@@ -16462,7 +16462,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-ron-grosberg"
 },
 {
 "name": "Sharon Rosenberg",
@@ -16482,7 +16482,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-sharon-rosenberg"
 }
 ]
 },
@@ -16921,7 +16921,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-sebastian-scherer"
 },
 {
 "name": "Eric Krotkov",
@@ -16949,7 +16949,7 @@
 "orgs": [
 "DARPA"
 ],
-"_kind": "key"
+"pid": "p-eric-krotkov"
 }
 ]
 },
@@ -17110,7 +17110,7 @@
 "Lyft",
 "Cobot"
 ],
-"_kind": "key"
+"pid": "p-pally-kumar"
 }
 ]
 },
@@ -17259,7 +17259,7 @@
 "orgs": [
 "Google DeepMind"
 ],
-"_kind": "key"
+"pid": "p-kamyar-ghasemipour"
 }
 ]
 },
@@ -17396,7 +17396,7 @@
 "Tesla",
 "Segway"
 ],
-"_kind": "key"
+"pid": "p-doug-field"
 }
 ]
 },
@@ -17998,7 +17998,7 @@
 "orgs": [
 "GE"
 ],
-"_kind": "key"
+"pid": "p-fran-ois-gigu-re"
 }
 ]
 },
@@ -18151,7 +18151,7 @@
 "Waymo",
 "NIO"
 ],
-"_kind": "key"
+"pid": "p-yao-maoqing"
 },
 {
 "name": "Wang Chuang (王闯)",
@@ -18175,7 +18175,7 @@
 "orgs": [
 "DJI"
 ],
-"_kind": "key"
+"pid": "p-wang-chuang"
 },
 {
 "name": "Luo Jianlan (罗剑岚)",
@@ -18208,7 +18208,7 @@
 "Google",
 "Google DeepMind"
 ],
-"_kind": "key"
+"pid": "p-luo-jianlan"
 }
 ]
 },
@@ -18666,7 +18666,7 @@
 "orgs": [
 "Amazon"
 ],
-"_kind": "key"
+"pid": "p-chirag-shah"
 },
 {
 "name": "Dan Chu",
@@ -18693,7 +18693,7 @@
 "Waymo",
 "23andMe"
 ],
-"_kind": "key"
+"pid": "p-dan-chu"
 }
 ]
 },
@@ -18806,7 +18806,7 @@
 "orgs": [
 "Everyday Robots"
 ],
-"_kind": "key"
+"pid": "p-mohi-khansari"
 },
 {
 "name": "Sam Sinha",
@@ -18830,7 +18830,7 @@
 "orgs": [
 "Luma AI"
 ],
-"_kind": "key"
+"pid": "p-sam-sinha"
 }
 ]
 },
@@ -19173,7 +19173,7 @@
 "United Launch Alliance",
 "Ball Aerospace"
 ],
-"_kind": "key"
+"pid": "p-burhan-muzaffar"
 }
 ]
 },
@@ -19324,7 +19324,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-nathan-michael"
 },
 {
 "name": "Armor Harris",
@@ -19352,7 +19352,7 @@
 "orgs": [
 "SpaceX"
 ],
-"_kind": "key"
+"pid": "p-armor-harris"
 },
 {
 "name": "Christian Gutierrez",
@@ -19383,7 +19383,7 @@
 "US Air Force",
 "Lockheed Martin"
 ],
-"_kind": "key"
+"pid": "p-christian-gutierrez"
 },
 {
 "name": "Ignacio Sanz-Pastor",
@@ -19407,7 +19407,7 @@
 "orgs": [
 "Aechelon Technology"
 ],
-"_kind": "key"
+"pid": "p-ignacio-sanz-pastor"
 }
 ]
 },
@@ -19524,7 +19524,7 @@
 "Juicero",
 "8VC"
 ],
-"_kind": "key"
+"pid": "p-vibhav-altekar"
 },
 {
 "name": "Doug Lambert",
@@ -19555,7 +19555,7 @@
 "Terradepth",
 "Liquid Robotics"
 ],
-"_kind": "key"
+"pid": "p-doug-lambert"
 },
 {
 "name": "Goutham Subramanian",
@@ -19582,7 +19582,7 @@
 "orgs": [
 "Anduril"
 ],
-"_kind": "key"
+"pid": "p-goutham-subramanian"
 },
 {
 "name": "John Morgan",
@@ -19606,7 +19606,7 @@
 "orgs": [
 "SpaceX"
 ],
-"_kind": "key"
+"pid": "p-john-morgan"
 }
 ]
 },
@@ -19987,7 +19987,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-matthieu-guilbert"
 },
 {
 "name": "Vincent Gonguet",
@@ -20007,7 +20007,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-vincent-gonguet"
 }
 ]
 },
@@ -20115,7 +20115,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-andrew-lien"
 },
 {
 "name": "Matthew Randle",
@@ -20135,7 +20135,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-matthew-randle"
 }
 ]
 },
@@ -20300,7 +20300,7 @@
 "orgs": [
 "Applied Materials"
 ],
-"_kind": "key"
+"pid": "p-keshav-prasad"
 }
 ]
 },
@@ -21136,7 +21136,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-anthony-hu"
 },
 {
 "name": "Chris Mulder",
@@ -21156,7 +21156,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-chris-mulder"
 }
 ]
 },
@@ -22465,7 +22465,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-guy-halperin"
 },
 {
 "name": "Eyal Rond",
@@ -22485,7 +22485,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-eyal-rond"
 },
 {
 "name": "Ilan Ofek",
@@ -22505,7 +22505,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-ilan-ofek"
 }
 ]
 },
@@ -23455,7 +23455,7 @@
 "orgs": [
 "Bosch"
 ],
-"_kind": "key"
+"pid": "p-oliver-wolst"
 }
 ]
 },
@@ -23613,7 +23613,7 @@
 "orgs": [
 "UC Berkeley"
 ],
-"_kind": "key"
+"pid": "p-jia-pan"
 }
 ]
 },
@@ -24224,7 +24224,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-jack-guo"
 },
 {
 "name": "Tilo Schwarz",
@@ -24244,7 +24244,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-tilo-schwarz"
 },
 {
 "name": "Matt Renna",
@@ -24264,7 +24264,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-matt-renna"
 },
 {
 "name": "Robert Kim",
@@ -24284,7 +24284,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-robert-kim"
 }
 ]
 },
@@ -24374,7 +24374,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-arjun-narang"
 },
 {
 "name": "Apeksha Kumavat",
@@ -24394,7 +24394,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-apeksha-kumavat"
 }
 ]
 },
@@ -24501,7 +24501,7 @@
 "Zynga",
 "Ztelic"
 ],
-"_kind": "key"
+"pid": "p-hao-zheng"
 },
 {
 "name": "Tim Daly",
@@ -24521,7 +24521,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-tim-daly"
 }
 ]
 },
@@ -24901,7 +24901,7 @@
 "orgs": [
 "DeepSeek"
 ],
-"_kind": "key"
+"pid": "p-ruan-chong"
 },
 {
 "name": "Liu Xuan (刘轩)",
@@ -24921,7 +24921,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-liu-xuan"
 }
 ]
 },
@@ -24996,7 +24996,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-chen-xiaozhi"
 }
 ]
 },
@@ -25165,7 +25165,7 @@
 "Samsara",
 "Cisco Meraki"
 ],
-"_kind": "key"
+"pid": "p-ryan-reading"
 },
 {
 "name": "Juraj Kabzan",
@@ -25193,7 +25193,7 @@
 "Motional",
 "nuTonomy"
 ],
-"_kind": "key"
+"pid": "p-juraj-kabzan"
 },
 {
 "name": "Ben Thompson",
@@ -25219,7 +25219,7 @@
 "Tesla",
 "Northrop Grumman"
 ],
-"_kind": "key"
+"pid": "p-ben-thompson"
 },
 {
 "name": "CJ Johnston",
@@ -25248,7 +25248,7 @@
 "Apple",
 "3D Robotics"
 ],
-"_kind": "key"
+"pid": "p-cj-johnston"
 }
 ]
 },
@@ -25355,7 +25355,7 @@
 "orgs": [
 "Raytheon Technologies"
 ],
-"_kind": "key"
+"pid": "p-mike-hiatt"
 },
 {
 "name": "Kelly Cerier",
@@ -25375,7 +25375,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-kelly-cerier"
 }
 ]
 },
@@ -25634,7 +25634,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-ian-muceus"
 }
 ]
 },
@@ -26803,7 +26803,7 @@
 "orgs": [
 "Recurrent AI"
 ],
-"_kind": "key"
+"pid": "p-zhang-yutao"
 },
 {
 "name": "Zhou Xinyu",
@@ -26831,7 +26831,7 @@
 ],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-zhou-xinyu"
 }
 ]
 },
@@ -27557,7 +27557,7 @@
 "orgs": [
 "Peak Labs"
 ],
-"_kind": "key"
+"pid": "p-yichao-peak-ji"
 }
 ]
 },
@@ -27890,7 +27890,7 @@
 "orgs": [
 "SenseTime"
 ],
-"_kind": "key"
+"pid": "p-liang-ding"
 },
 {
 "name": "Yanpei Cao (曹炎培)",
@@ -27925,7 +27925,7 @@
 "Tencent",
 "Owlii"
 ],
-"_kind": "key"
+"pid": "p-yanpei-cao"
 }
 ]
 },
@@ -30349,7 +30349,7 @@
 "orgs": [
 "Amazon"
 ],
-"_kind": "key"
+"pid": "p-michael-vogelsong"
 }
 ]
 },
@@ -32217,7 +32217,7 @@
 "orgs": [
 "Tesla"
 ],
-"_kind": "key"
+"pid": "p-colin-campbell"
 }
 ]
 },
@@ -33299,7 +33299,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-chris-pihl"
 },
 {
 "name": "George Votroubek",
@@ -33319,7 +33319,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-george-votroubek"
 }
 ]
 },
@@ -33702,7 +33702,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-christopher-reynolds"
 },
 {
 "name": "Tobias Schmieg",
@@ -33722,7 +33722,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-tobias-schmieg"
 }
 ]
 },
@@ -34065,7 +34065,7 @@
 "Microsoft",
 "Oracle Cloud Infrastructure"
 ],
-"_kind": "key"
+"pid": "p-rahul-patil"
 },
 {
 "name": "Jared Kaplan",
@@ -34085,7 +34085,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-jared-kaplan"
 },
 {
 "name": "Sam McCandlish",
@@ -34109,7 +34109,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-sam-mccandlish"
 },
 {
 "name": "Chris Olah",
@@ -34129,7 +34129,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-chris-olah"
 }
 ]
 },
@@ -34406,7 +34406,7 @@
 "orgs": [
 "Meta"
 ],
-"_kind": "key"
+"pid": "p-soumith-chintala"
 },
 {
 "name": "John Schulman",
@@ -34436,7 +34436,7 @@
 "OpenAI",
 "Anthropic"
 ],
-"_kind": "key"
+"pid": "p-john-schulman"
 }
 ]
 },
@@ -34930,7 +34930,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-walden-yan"
 }
 ]
 },
@@ -35134,7 +35134,7 @@
 "Google DeepMind",
 "Google"
 ],
-"_kind": "key"
+"pid": "p-adam-sadovsky"
 }
 ]
 },
@@ -35203,7 +35203,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-sunny-rekhi"
 }
 ]
 },
@@ -35290,7 +35290,7 @@
 "Google",
 "Sindice"
 ],
-"_kind": "key"
+"pid": "p-michele-catasta"
 }
 ]
 },
@@ -35372,7 +35372,7 @@
 "Microsoft",
 "Yandex"
 ],
-"_kind": "key"
+"pid": "p-denis-yarats"
 },
 {
 "name": "Alexandr Yarats",
@@ -35402,7 +35402,7 @@
 "Google",
 "Yandex"
 ],
-"_kind": "key"
+"pid": "p-alexandr-yarats"
 }
 ]
 },
@@ -35554,7 +35554,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-tamar-yehoshua"
 },
 {
 "name": "Malik Ismail",
@@ -35591,7 +35591,7 @@
 "Boston Consulting Group",
 "Cisco"
 ],
-"_kind": "key"
+"pid": "p-malik-ismail"
 }
 ]
 },
@@ -35682,7 +35682,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-jacky-gu"
 }
 ]
 },
@@ -37600,7 +37600,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-guo-cong"
 }
 ]
 },
@@ -37895,7 +37895,7 @@
 "orgs": [
 "Amazon"
 ],
-"_kind": "key"
+"pid": "p-andy-marchese"
 },
 {
 "name": "Joe Romano",
@@ -37921,7 +37921,7 @@
 "Berkshire Grey",
 "Kiva Systems"
 ],
-"_kind": "key"
+"pid": "p-joe-romano"
 },
 {
 "name": "Dave Johnson",
@@ -37948,7 +37948,7 @@
 "Draper",
 "Dexai Robotics"
 ],
-"_kind": "key"
+"pid": "p-dave-johnson"
 }
 ]
 },
@@ -38037,7 +38037,7 @@
 "orgs": [
 "World Labs"
 ],
-"_kind": "key"
+"pid": "p-eric-ryan-chan"
 }
 ]
 },
@@ -38118,7 +38118,7 @@
 "orgs": [
 "MIT"
 ],
-"_kind": "key"
+"pid": "p-pulkit-agrawal"
 },
 {
 "name": "Tuomas Haarnoja",
@@ -38142,7 +38142,7 @@
 "orgs": [
 "Google DeepMind"
 ],
-"_kind": "key"
+"pid": "p-tuomas-haarnoja"
 }
 ]
 },
@@ -38250,7 +38250,7 @@
 "orgs": [
 "Tesla"
 ],
-"_kind": "key"
+"pid": "p-perry-jia"
 }
 ]
 },
@@ -38505,7 +38505,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-leif-jentoft"
 },
 {
 "name": "Lee Gross",
@@ -38525,7 +38525,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-lee-gross"
 },
 {
 "name": "Robert Irwin",
@@ -38545,7 +38545,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-robert-irwin"
 },
 {
 "name": "Lars Bach",
@@ -38565,7 +38565,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-lars-bach"
 }
 ]
 },
@@ -38868,7 +38868,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-sean-johnson"
 }
 ]
 },
@@ -39151,7 +39151,7 @@
 "orgs": [
 "Apple"
 ],
-"_kind": "key"
+"pid": "p-arman-hajati"
 },
 {
 "name": "Yuval Gerson",
@@ -39178,7 +39178,7 @@
 "PrimeSense",
 "Apple"
 ],
-"_kind": "key"
+"pid": "p-yuval-gerson"
 }
 ]
 },
@@ -40103,7 +40103,7 @@
 ],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-edward-bryner"
 }
 ]
 },
@@ -43296,7 +43296,7 @@
 "Striiv",
 "Sun Microsystems"
 ],
-"_kind": "key"
+"pid": "p-mark-ross"
 },
 {
 "name": "Ajat Hukkoo",
@@ -43326,7 +43326,7 @@
 "Intel",
 "Broadcom"
 ],
-"_kind": "key"
+"pid": "p-ajat-hukkoo"
 },
 {
 "name": "Saptadeep Pal",
@@ -43358,7 +43358,7 @@
 "Auradine",
 "NVIDIA"
 ],
-"_kind": "key"
+"pid": "p-saptadeep-pal"
 },
 {
 "name": "Prasad Bolisetty",
@@ -43390,7 +43390,7 @@
 "Soft Machines",
 "Broadcom"
 ],
-"_kind": "key"
+"pid": "p-prasad-bolisetty"
 }
 ]
 },
@@ -43486,7 +43486,7 @@
 "orgs": [
 "Afara Websystems"
 ],
-"_kind": "key"
+"pid": "p-kunle-olukotun"
 },
 {
 "name": "Rich Heaton",
@@ -43513,7 +43513,7 @@
 "Amazon",
 "Cisco"
 ],
-"_kind": "key"
+"pid": "p-rich-heaton"
 }
 ]
 },
@@ -43616,7 +43616,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-gopal-hegde"
 },
 {
 "name": "Vid Jain",
@@ -43636,7 +43636,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-vid-jain"
 },
 {
 "name": "Sree Ganesan",
@@ -43656,7 +43656,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-sree-ganesan"
 }
 ]
 },
@@ -43839,7 +43839,7 @@
 "orgs": [
 "Groq"
 ],
-"_kind": "key"
+"pid": "p-thomas-sohmers"
 }
 ]
 },
@@ -44308,7 +44308,7 @@
 "Qualcomm",
 "Atheros"
 ],
-"_kind": "key"
+"pid": "p-sankara-venkateswaran"
 },
 {
 "name": "Vivek Khanzodé",
@@ -44336,7 +44336,7 @@
 "orgs": [
 "Marvell"
 ],
-"_kind": "key"
+"pid": "p-vivek-khanzod"
 }
 ]
 },
@@ -44425,7 +44425,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-ritesh-jain"
 },
 {
 "name": "Kaushik Patel",
@@ -44447,7 +44447,7 @@
 "schools": [],
 "degree": "PhD",
 "orgs": [],
-"_kind": "key"
+"pid": "p-kaushik-patel"
 },
 {
 "name": "Roy Kim",
@@ -44467,7 +44467,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-roy-kim"
 },
 {
 "name": "Bijan Nowroozi",
@@ -44501,7 +44501,7 @@
 "Samsung",
 "Nortel"
 ],
-"_kind": "key"
+"pid": "p-bijan-nowroozi"
 }
 ]
 },
@@ -44795,7 +44795,7 @@
 "Bright.com",
 "Polychain Capital"
 ],
-"_kind": "key"
+"pid": "p-nitin-perumbeti"
 },
 {
 "name": "Kyle Sosnowski",
@@ -44826,7 +44826,7 @@
 "LinkedIn",
 "Curated"
 ],
-"_kind": "key"
+"pid": "p-kyle-sosnowski"
 },
 {
 "name": "Erwan Menard",
@@ -44859,7 +44859,7 @@
 "Alcatel",
 "Hewlett-Packard"
 ],
-"_kind": "key"
+"pid": "p-erwan-menard"
 },
 {
 "name": "Chris Dolan",
@@ -44888,7 +44888,7 @@
 "orgs": [
 "365 Main"
 ],
-"_kind": "key"
+"pid": "p-chris-dolan"
 }
 ]
 },
@@ -45015,7 +45015,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-tri-dao"
 },
 {
 "name": "Dan Fu",
@@ -45035,7 +45035,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-dan-fu"
 },
 {
 "name": "Max Ryabinin",
@@ -45055,7 +45055,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-max-ryabinin"
 },
 {
 "name": "Mahadev Konar",
@@ -45075,7 +45075,7 @@
 "schools": [],
 "degree": null,
 "orgs": [],
-"_kind": "key"
+"pid": "p-mahadev-konar"
 }
 ]
 },

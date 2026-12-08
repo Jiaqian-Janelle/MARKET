@@ -433,8 +433,9 @@ for c in companies:
             if b not in pr['background']: pr['background'].append(b)
         if f.get('note'): pr['notes'].append(f['note'])
 for c in companies:
-    for f in c.get('founders') or []:
+    for f in (c.get('founders') or []) + (c.get('key_people') or []):
         f['pid'] = 'p-' + slug(re.sub(r'\s*\(.*?\)', '', f['name']))
+        f.pop('_kind', None)
 # talent flow: prior employer -> company group (people whose current company is early or growth stage)
 cmap = {c['id']: c for c in companies}
 flow = collections.Counter()
