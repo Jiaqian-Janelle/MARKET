@@ -39,11 +39,11 @@
 ],
 "meta": {
 "title": "Physical AI Atlas",
-"as_of": "2026-12-07",
+"as_of": "2026-12-08",
 "audit_as_of": "2026-12-08T01:13:58Z",
-"refreshed": "2026-12-07T21:37:09Z",
+"refreshed": "2026-12-08T02:15:17Z",
 "reviewed": "2026-12-06",
-"events": 39,
+"events": 56,
 "companies": 480,
 "investors": 991,
 "corporates": 5,
@@ -1263,6 +1263,26 @@
 ],
 "feed": [
 {
+"t": "ALBEMARLE CORP filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000136/0000915913-26-000136-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-07",
+"k": "filing",
+"c": [
+"c-albemarle"
+]
+},
+{
+"t": "AMD acquires robotics simulation developer Robotec.ai",
+"u": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+"s": "The Robot Report",
+"d": "2026-12-07",
+"k": "ma",
+"c": [
+"c-amd"
+]
+},
+{
 "t": "How Silicon Valley is tethered to China  Robot Valley",
 "u": "https://www.latimes.com/business/story/2026-12-07/how-silicon-valley-is-tethered-to-chinas-robot-valley",
 "s": "latimes.com",
@@ -1293,6 +1313,16 @@
 ]
 },
 {
+"t": "Put the right intelligence in the right place",
+"u": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+"s": "The Robot Report",
+"d": "2026-12-04",
+"k": "news",
+"c": [
+"c-intel-intel-foundry"
+]
+},
+{
 "t": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
 "u": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
 "s": "The Robot Report",
@@ -1310,7 +1340,12 @@
 "k": "news",
 "c": [
 "c-boston-dynamics",
-"c-unitree-robotics"
+"c-diligent-robotics",
+"c-humanoid-skl-robotics",
+"c-sunday",
+"c-ubtech-robotics",
+"c-unitree-robotics",
+"c-waymo"
 ]
 },
 {
@@ -1321,6 +1356,36 @@
 "k": "filing",
 "c": [
 "c-hesai-group"
+]
+},
+{
+"t": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
+"u": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+"s": "The Robot Report",
+"d": "2026-12-03",
+"k": "news",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding",
+"u": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
+"s": "Crunchbase News",
+"d": "2026-12-03",
+"k": "funding",
+"c": [
+"c-anthropic"
+]
+},
+{
+"t": "Marvell Technology, Inc. filed SEC Form 425",
+"u": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133996/0001104659-26-133996-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-03",
+"k": "ma",
+"c": [
+"c-marvell-technology"
 ]
 },
 {
@@ -1352,6 +1417,36 @@
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
+]
+},
+{
+"t": "Top 10 robotics stories of November 2026",
+"u": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+"s": "The Robot Report",
+"d": "2026-12-01",
+"k": "news",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO",
+"u": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/",
+"s": "Crunchbase News",
+"d": "2026-12-01",
+"k": "ipo",
+"c": [
+"c-anthropic"
+]
+},
+{
+"t": "How Generative Bionics built a humanoid robot in six months",
+"u": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
+"s": "The Robot Report",
+"d": "2026-12-01",
+"k": "news",
+"c": [
+"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -1403,8 +1498,11 @@
 "d": "2026-11-20",
 "k": "news",
 "c": [
+"c-astribot",
 "c-boston-dynamics",
-"c-dexterity"
+"c-dexterity",
+"c-humanoid-skl-robotics",
+"c-walden-robotics"
 ]
 },
 {
@@ -1429,14 +1527,36 @@
 ]
 },
 {
+"t": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
+"u": "https://spectrum.ieee.org/telesurgery-stroke",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-16",
+"k": "news",
+"c": [
+"c-nimble",
+"c-remedy-robotics"
+]
+},
+{
 "t": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
 "u": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
 "s": "IEEE Spectrum Robotics",
 "d": "2026-11-16",
 "k": "news",
 "c": [
+"c-humanoid-skl-robotics",
 "c-meta",
 "c-nvidia"
+]
+},
+{
+"t": "Why Skydio Built a Lopsided Drone",
+"u": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-15",
+"k": "news",
+"c": [
+"c-skydio"
 ]
 },
 {
@@ -1449,7 +1569,10 @@
 "c-amazon",
 "c-apptronik",
 "c-boston-dynamics",
-"c-limx-dynamics"
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-limx-dynamics",
+"c-waymo"
 ]
 },
 {
@@ -1469,9 +1592,12 @@
 "d": "2026-11-09",
 "k": "news",
 "c": [
+"c-humanoid-skl-robotics",
 "c-intrinsic",
 "c-nvidia",
-"c-nvidia-gr00t-isaac"
+"c-nvidia-gr00t-isaac",
+"c-sunday",
+"c-wistron"
 ]
 },
 {
@@ -1481,7 +1607,29 @@
 "d": "2026-11-06",
 "k": "news",
 "c": [
-"c-agility-robotics"
+"c-agility-robotics",
+"c-dusty-robotics",
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Serve Robotics launches new business to become the AWS for robots",
+"u": "https://techcrunch.com/2026/11/05/serve-robotics-launches-new-business-to-become-the-aws-for-robots/",
+"s": "TechCrunch Robotics",
+"d": "2026-11-05",
+"k": "news",
+"c": [
+"c-serve-robotics"
+]
+},
+{
+"t": "Agility is the first pure humanoid robot company on the stock market. Are you buying?",
+"u": "https://techcrunch.com/2026/11/05/agility-is-the-first-pure-humanoid-robot-company-on-the-stock-market-are-you-buying/",
+"s": "TechCrunch Robotics",
+"d": "2026-11-05",
+"k": "news",
+"c": [
+"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -1623,6 +1771,8 @@
 "d": "2026-10-30",
 "k": "news",
 "c": [
+"c-anybotics",
+"c-humanoid-skl-robotics",
 "c-limx-dynamics"
 ]
 },
@@ -1633,6 +1783,7 @@
 "d": "2026-10-27",
 "k": "news",
 "c": [
+"c-humanoid-skl-robotics",
 "c-nvidia"
 ]
 },
@@ -1643,6 +1794,9 @@
 "d": "2026-10-23",
 "k": "news",
 "c": [
+"c-amd",
+"c-humanoid-skl-robotics",
+"c-persona-ai",
 "c-unitree-robotics"
 ]
 },
@@ -1677,6 +1831,16 @@
 ]
 },
 {
+"t": "Eka is worth $1.45B thanks to a physical AI model that has experts raving",
+"u": "https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/",
+"s": "TechCrunch Robotics",
+"d": "2026-10-20",
+"k": "news",
+"c": [
+"c-eka-robotics"
+]
+},
+{
 "t": "The Robot I Didn’t Expect to Build",
 "u": "https://spectrum.ieee.org/agility-robotics-digit-5-redesign",
 "s": "IEEE Spectrum Robotics",
@@ -1685,7 +1849,9 @@
 "c": [
 "c-agility-robotics",
 "c-amazon",
-"c-dexterity"
+"c-dexterity",
+"c-foundation",
+"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -1697,8 +1863,12 @@
 "c": [
 "c-apptronik",
 "c-boston-dynamics",
+"c-deep-robotics",
 "c-google-deepmind",
-"c-sharpa"
+"c-humanoid-skl-robotics",
+"c-kawasaki-robotics-kawasaki-heavy-industries",
+"c-sharpa",
+"c-ubtech-robotics"
 ]
 },
 {
@@ -1722,14 +1892,37 @@
 ]
 },
 {
+"t": "Q&A: Mars Perseverance Rover Sets a Distance Record",
+"u": "https://spectrum.ieee.org/mars-rover-distance-record",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-13",
+"k": "news",
+"c": [
+"c-anthropic"
+]
+},
+{
 "t": "Video Friday: Robot Decommissioning Takes a Fun Turn",
 "u": "https://spectrum.ieee.org/video-friday-reachy-mini-raps",
 "s": "IEEE Spectrum Robotics",
 "d": "2026-10-09",
 "k": "news",
 "c": [
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
 "c-kuka",
+"c-sanctuary-ai",
 "c-unitree-robotics"
+]
+},
+{
+"t": "HiPHI: A Large-Scale Benchmark for High-Precision Human Motion and Object Interaction",
+"u": "https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-07",
+"k": "news",
+"c": [
+"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -1741,7 +1934,9 @@
 "c": [
 "c-boston-dynamics",
 "c-dexterity",
+"c-humanoid-skl-robotics",
 "c-physical-intelligence",
+"c-sanctuary-ai",
 "c-sharpa",
 "c-unitree-robotics"
 ]
@@ -1754,6 +1949,7 @@
 "k": "news",
 "c": [
 "c-boston-dynamics",
+"c-humanoid-skl-robotics",
 "c-unitree-robotics"
 ]
 },
@@ -1886,9 +2082,13 @@
 "k": "news",
 "c": [
 "c-amazon",
+"c-astribot",
 "c-boston-dynamics",
 "c-hugging-face-lerobot",
+"c-humanoid-skl-robotics",
 "c-limx-dynamics",
+"c-pickle-robot",
+"c-skydio",
 "c-unitree-robotics",
 "c-universal-robots-teradyne-robotics"
 ]
@@ -1904,12 +2104,25 @@
 ]
 },
 {
+"t": "Video Friday: Two Birotors Make a Quadrotor",
+"u": "https://spectrum.ieee.org/video-friday-quadrotor-from-birotor",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-18",
+"k": "news",
+"c": [
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-nova"
+]
+},
+{
 "t": "Rethinking Robot Safety in the Age of AI",
 "u": "https://spectrum.ieee.org/physical-ai-robot-cybersecurity-vicone",
 "s": "IEEE Spectrum Robotics",
 "d": "2026-09-16",
 "k": "news",
 "c": [
+"c-humanoid-skl-robotics",
 "c-nvidia",
 "c-nvidia-gr00t-isaac",
 "c-unitree-robotics"
@@ -1922,7 +2135,8 @@
 "d": "2026-09-15",
 "k": "news",
 "c": [
-"c-agility-robotics"
+"c-agility-robotics",
+"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -1932,6 +2146,7 @@
 "d": "2026-09-11",
 "k": "news",
 "c": [
+"c-humanoid-skl-robotics",
 "c-unitree-robotics"
 ]
 },
@@ -21495,6 +21710,7 @@
 "d": "2026-11-16",
 "k": "news",
 "c": [
+"c-humanoid-skl-robotics",
 "c-meta",
 "c-nvidia"
 ]
@@ -21506,9 +21722,12 @@
 "d": "2026-11-09",
 "k": "news",
 "c": [
+"c-humanoid-skl-robotics",
 "c-intrinsic",
 "c-nvidia",
-"c-nvidia-gr00t-isaac"
+"c-nvidia-gr00t-isaac",
+"c-sunday",
+"c-wistron"
 ]
 },
 {
@@ -21518,6 +21737,7 @@
 "d": "2026-10-27",
 "k": "news",
 "c": [
+"c-humanoid-skl-robotics",
 "c-nvidia"
 ]
 },
@@ -21543,7 +21763,7 @@
 "n30": 6,
 "n90": 11,
 "deals90": 0,
-"score": 6.33
+"score": 6.18
 }
 },
 {
@@ -22286,7 +22506,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 1.93
+"score": 1.89
 }
 },
 {
@@ -22433,7 +22653,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 1.93
+"score": 1.89
 }
 },
 {
@@ -23272,9 +23492,13 @@
 "k": "news",
 "c": [
 "c-amazon",
+"c-astribot",
 "c-boston-dynamics",
 "c-hugging-face-lerobot",
+"c-humanoid-skl-robotics",
 "c-limx-dynamics",
+"c-pickle-robot",
+"c-skydio",
 "c-unitree-robotics",
 "c-universal-robots-teradyne-robotics"
 ]
@@ -23286,7 +23510,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.06
+"score": 1.03
 }
 },
 {
@@ -24277,7 +24501,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.89
+"score": 0.87
 }
 },
 {
@@ -24873,7 +25097,9 @@
 "c": [
 "c-boston-dynamics",
 "c-dexterity",
+"c-humanoid-skl-robotics",
 "c-physical-intelligence",
+"c-sanctuary-ai",
 "c-sharpa",
 "c-unitree-robotics"
 ]
@@ -24885,7 +25111,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.22
+"score": 0.21
 }
 },
 {
@@ -25392,7 +25618,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 1.89
+"score": 1.85
 },
 "key_people": [
 {
@@ -26227,9 +26453,12 @@
 "d": "2026-11-09",
 "k": "news",
 "c": [
+"c-humanoid-skl-robotics",
 "c-intrinsic",
 "c-nvidia",
-"c-nvidia-gr00t-isaac"
+"c-nvidia-gr00t-isaac",
+"c-sunday",
+"c-wistron"
 ]
 }
 ],
@@ -26244,7 +26473,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.52
+"score": 0.51
 }
 },
 {
@@ -26856,7 +27085,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.34
+"score": 0.33
 }
 },
 {
@@ -26939,7 +27168,9 @@
 "d": "2026-11-06",
 "k": "news",
 "c": [
-"c-agility-robotics"
+"c-agility-robotics",
+"c-dusty-robotics",
+"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -26951,7 +27182,9 @@
 "c": [
 "c-agility-robotics",
 "c-amazon",
-"c-dexterity"
+"c-dexterity",
+"c-foundation",
+"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -26961,7 +27194,8 @@
 "d": "2026-09-15",
 "k": "news",
 "c": [
-"c-agility-robotics"
+"c-agility-robotics",
+"c-humanoid-skl-robotics"
 ]
 }
 ],
@@ -26976,7 +27210,7 @@
 "n30": 0,
 "n90": 3,
 "deals90": 0,
-"score": 0.96
+"score": 0.94
 }
 },
 {
@@ -27081,7 +27315,10 @@
 "c-amazon",
 "c-apptronik",
 "c-boston-dynamics",
-"c-limx-dynamics"
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-limx-dynamics",
+"c-waymo"
 ]
 },
 {
@@ -27093,8 +27330,12 @@
 "c": [
 "c-apptronik",
 "c-boston-dynamics",
+"c-deep-robotics",
 "c-google-deepmind",
-"c-sharpa"
+"c-humanoid-skl-robotics",
+"c-kawasaki-robotics-kawasaki-heavy-industries",
+"c-sharpa",
+"c-ubtech-robotics"
 ]
 }
 ],
@@ -27104,7 +27345,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.88
+"score": 0.86
 },
 "key_people": [
 {
@@ -27372,7 +27613,12 @@
 "k": "news",
 "c": [
 "c-boston-dynamics",
-"c-unitree-robotics"
+"c-diligent-robotics",
+"c-humanoid-skl-robotics",
+"c-sunday",
+"c-ubtech-robotics",
+"c-unitree-robotics",
+"c-waymo"
 ]
 },
 {
@@ -27393,8 +27639,11 @@
 "d": "2026-11-20",
 "k": "news",
 "c": [
+"c-astribot",
 "c-boston-dynamics",
-"c-dexterity"
+"c-dexterity",
+"c-humanoid-skl-robotics",
+"c-walden-robotics"
 ]
 },
 {
@@ -27407,7 +27656,10 @@
 "c-amazon",
 "c-apptronik",
 "c-boston-dynamics",
-"c-limx-dynamics"
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-limx-dynamics",
+"c-waymo"
 ]
 },
 {
@@ -27419,8 +27671,12 @@
 "c": [
 "c-apptronik",
 "c-boston-dynamics",
+"c-deep-robotics",
 "c-google-deepmind",
-"c-sharpa"
+"c-humanoid-skl-robotics",
+"c-kawasaki-robotics-kawasaki-heavy-industries",
+"c-sharpa",
+"c-ubtech-robotics"
 ]
 },
 {
@@ -27432,7 +27688,9 @@
 "c": [
 "c-boston-dynamics",
 "c-dexterity",
+"c-humanoid-skl-robotics",
 "c-physical-intelligence",
+"c-sanctuary-ai",
 "c-sharpa",
 "c-unitree-robotics"
 ]
@@ -27445,6 +27703,7 @@
 "k": "news",
 "c": [
 "c-boston-dynamics",
+"c-humanoid-skl-robotics",
 "c-unitree-robotics"
 ]
 },
@@ -27456,9 +27715,13 @@
 "k": "news",
 "c": [
 "c-amazon",
+"c-astribot",
 "c-boston-dynamics",
 "c-hugging-face-lerobot",
+"c-humanoid-skl-robotics",
 "c-limx-dynamics",
+"c-pickle-robot",
+"c-skydio",
 "c-unitree-robotics",
 "c-universal-robots-teradyne-robotics"
 ]
@@ -27475,7 +27738,7 @@
 "n30": 4,
 "n90": 8,
 "deals90": 0,
-"score": 3.86
+"score": 3.77
 }
 },
 {
@@ -28296,7 +28559,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.47
+"score": 0.46
 }
 },
 {
@@ -28826,8 +29089,11 @@
 "d": "2026-11-20",
 "k": "news",
 "c": [
+"c-astribot",
 "c-boston-dynamics",
-"c-dexterity"
+"c-dexterity",
+"c-humanoid-skl-robotics",
+"c-walden-robotics"
 ]
 },
 {
@@ -28839,7 +29105,9 @@
 "c": [
 "c-agility-robotics",
 "c-amazon",
-"c-dexterity"
+"c-dexterity",
+"c-foundation",
+"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -28851,7 +29119,9 @@
 "c": [
 "c-boston-dynamics",
 "c-dexterity",
+"c-humanoid-skl-robotics",
 "c-physical-intelligence",
+"c-sanctuary-ai",
 "c-sharpa",
 "c-unitree-robotics"
 ]
@@ -28863,7 +29133,7 @@
 "n30": 2,
 "n90": 4,
 "deals90": 0,
-"score": 2.07
+"score": 2.02
 },
 "key_people": [
 {
@@ -28995,8 +29265,12 @@
 "c": [
 "c-apptronik",
 "c-boston-dynamics",
+"c-deep-robotics",
 "c-google-deepmind",
-"c-sharpa"
+"c-humanoid-skl-robotics",
+"c-kawasaki-robotics-kawasaki-heavy-industries",
+"c-sharpa",
+"c-ubtech-robotics"
 ]
 }
 ],
@@ -29011,7 +29285,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.3
+"score": 0.29
 }
 },
 {
@@ -29128,9 +29402,12 @@
 "d": "2026-11-09",
 "k": "news",
 "c": [
+"c-humanoid-skl-robotics",
 "c-intrinsic",
 "c-nvidia",
-"c-nvidia-gr00t-isaac"
+"c-nvidia-gr00t-isaac",
+"c-sunday",
+"c-wistron"
 ]
 },
 {
@@ -29140,6 +29417,7 @@
 "d": "2026-09-16",
 "k": "news",
 "c": [
+"c-humanoid-skl-robotics",
 "c-nvidia",
 "c-nvidia-gr00t-isaac",
 "c-unitree-robotics"
@@ -29157,7 +29435,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.67
+"score": 0.66
 }
 },
 {
@@ -29243,7 +29521,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.35
+"score": 0.34
 }
 },
 {
@@ -29345,7 +29623,10 @@
 "c-amazon",
 "c-apptronik",
 "c-boston-dynamics",
-"c-limx-dynamics"
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-limx-dynamics",
+"c-waymo"
 ]
 },
 {
@@ -29378,7 +29659,9 @@
 "c": [
 "c-agility-robotics",
 "c-amazon",
-"c-dexterity"
+"c-dexterity",
+"c-foundation",
+"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -29389,9 +29672,13 @@
 "k": "news",
 "c": [
 "c-amazon",
+"c-astribot",
 "c-boston-dynamics",
 "c-hugging-face-lerobot",
+"c-humanoid-skl-robotics",
 "c-limx-dynamics",
+"c-pickle-robot",
+"c-skydio",
 "c-unitree-robotics",
 "c-universal-robots-teradyne-robotics"
 ]
@@ -29408,7 +29695,7 @@
 "n30": 2,
 "n90": 5,
 "deals90": 0,
-"score": 2.08
+"score": 2.04
 }
 },
 {
@@ -29511,6 +29798,7 @@
 "d": "2026-11-16",
 "k": "news",
 "c": [
+"c-humanoid-skl-robotics",
 "c-meta",
 "c-nvidia"
 ]
@@ -29527,7 +29815,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.62
+"score": 0.6
 }
 },
 {
@@ -30103,7 +30391,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.93
+"score": 0.91
 }
 },
 {
@@ -30342,7 +30630,12 @@
 "k": "news",
 "c": [
 "c-boston-dynamics",
-"c-unitree-robotics"
+"c-diligent-robotics",
+"c-humanoid-skl-robotics",
+"c-sunday",
+"c-ubtech-robotics",
+"c-unitree-robotics",
+"c-waymo"
 ]
 },
 {
@@ -30352,6 +30645,9 @@
 "d": "2026-10-23",
 "k": "news",
 "c": [
+"c-amd",
+"c-humanoid-skl-robotics",
+"c-persona-ai",
 "c-unitree-robotics"
 ]
 },
@@ -30362,7 +30658,10 @@
 "d": "2026-10-09",
 "k": "news",
 "c": [
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
 "c-kuka",
+"c-sanctuary-ai",
 "c-unitree-robotics"
 ]
 },
@@ -30375,7 +30674,9 @@
 "c": [
 "c-boston-dynamics",
 "c-dexterity",
+"c-humanoid-skl-robotics",
 "c-physical-intelligence",
+"c-sanctuary-ai",
 "c-sharpa",
 "c-unitree-robotics"
 ]
@@ -30388,6 +30689,7 @@
 "k": "news",
 "c": [
 "c-boston-dynamics",
+"c-humanoid-skl-robotics",
 "c-unitree-robotics"
 ]
 },
@@ -30399,9 +30701,13 @@
 "k": "news",
 "c": [
 "c-amazon",
+"c-astribot",
 "c-boston-dynamics",
 "c-hugging-face-lerobot",
+"c-humanoid-skl-robotics",
 "c-limx-dynamics",
+"c-pickle-robot",
+"c-skydio",
 "c-unitree-robotics",
 "c-universal-robots-teradyne-robotics"
 ]
@@ -30413,6 +30719,7 @@
 "d": "2026-09-16",
 "k": "news",
 "c": [
+"c-humanoid-skl-robotics",
 "c-nvidia",
 "c-nvidia-gr00t-isaac",
 "c-unitree-robotics"
@@ -30425,6 +30732,7 @@
 "d": "2026-09-11",
 "k": "news",
 "c": [
+"c-humanoid-skl-robotics",
 "c-unitree-robotics"
 ]
 }
@@ -30435,7 +30743,7 @@
 "n30": 1,
 "n90": 8,
 "deals90": 0,
-"score": 2.44
+"score": 2.39
 }
 },
 {
@@ -31245,7 +31553,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.4
+"score": 1.37
 }
 },
 {
@@ -31311,7 +31619,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.89
+"score": 0.87
 },
 "key_people": [
 {
@@ -31453,7 +31761,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.95
+"score": 0.93
 }
 },
 {
@@ -31581,8 +31889,12 @@
 "c": [
 "c-apptronik",
 "c-boston-dynamics",
+"c-deep-robotics",
 "c-google-deepmind",
-"c-sharpa"
+"c-humanoid-skl-robotics",
+"c-kawasaki-robotics-kawasaki-heavy-industries",
+"c-sharpa",
+"c-ubtech-robotics"
 ]
 },
 {
@@ -31594,7 +31906,9 @@
 "c": [
 "c-boston-dynamics",
 "c-dexterity",
+"c-humanoid-skl-robotics",
 "c-physical-intelligence",
+"c-sanctuary-ai",
 "c-sharpa",
 "c-unitree-robotics"
 ]
@@ -31606,7 +31920,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.52
+"score": 0.51
 }
 },
 {
@@ -32071,7 +32385,10 @@
 "d": "2026-10-09",
 "k": "news",
 "c": [
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
 "c-kuka",
+"c-sanctuary-ai",
 "c-unitree-robotics"
 ]
 }
@@ -32087,7 +32404,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.26
+"score": 0.25
 }
 },
 {
@@ -32196,9 +32513,13 @@
 "k": "news",
 "c": [
 "c-amazon",
+"c-astribot",
 "c-boston-dynamics",
 "c-hugging-face-lerobot",
+"c-humanoid-skl-robotics",
 "c-limx-dynamics",
+"c-pickle-robot",
+"c-skydio",
 "c-unitree-robotics",
 "c-universal-robots-teradyne-robotics"
 ]
@@ -32215,7 +32536,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.12
+"score": 1.09
 }
 },
 {
@@ -32495,7 +32816,10 @@
 "c-amazon",
 "c-apptronik",
 "c-boston-dynamics",
-"c-limx-dynamics"
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-limx-dynamics",
+"c-waymo"
 ]
 },
 {
@@ -32505,6 +32829,8 @@
 "d": "2026-10-30",
 "k": "news",
 "c": [
+"c-anybotics",
+"c-humanoid-skl-robotics",
 "c-limx-dynamics"
 ]
 },
@@ -32516,9 +32842,13 @@
 "k": "news",
 "c": [
 "c-amazon",
+"c-astribot",
 "c-boston-dynamics",
 "c-hugging-face-lerobot",
+"c-humanoid-skl-robotics",
 "c-limx-dynamics",
+"c-pickle-robot",
+"c-skydio",
 "c-unitree-robotics",
 "c-universal-robots-teradyne-robotics"
 ]
@@ -32530,7 +32860,7 @@
 "n30": 1,
 "n90": 3,
 "deals90": 0,
-"score": 1.18
+"score": 1.15
 },
 "key_people": [
 {
@@ -32849,14 +33179,47 @@
 }
 ],
 "founded": 2009,
-"news": [],
+"news": [
+{
+"t": "Video Friday: The Robot You’ll Want to Hug",
+"u": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-04",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-diligent-robotics",
+"c-humanoid-skl-robotics",
+"c-sunday",
+"c-ubtech-robotics",
+"c-unitree-robotics",
+"c-waymo"
+]
+},
+{
+"t": "Video Friday: NASA PROMISEs a New Moon Rover",
+"u": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-13",
+"k": "news",
+"c": [
+"c-amazon",
+"c-apptronik",
+"c-boston-dynamics",
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-limx-dynamics",
+"c-waymo"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 0
+"score": 1.47
 }
 },
 {
@@ -34277,14 +34640,44 @@
 }
 ],
 "founded": 2014,
-"news": [],
+"news": [
+{
+"t": "Why Skydio Built a Lopsided Drone",
+"u": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-15",
+"k": "news",
+"c": [
+"c-skydio"
+]
+},
+{
+"t": "Video Friday: Life’s Better With a Little Robot Goose",
+"u": "https://spectrum.ieee.org/video-friday-goose-household-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-25",
+"k": "news",
+"c": [
+"c-amazon",
+"c-astribot",
+"c-boston-dynamics",
+"c-hugging-face-lerobot",
+"c-humanoid-skl-robotics",
+"c-limx-dynamics",
+"c-pickle-robot",
+"c-skydio",
+"c-unitree-robotics",
+"c-universal-robots-teradyne-robotics"
+]
+}
+],
 "val_usd": 5200000000.0,
 "round_ym": "2026-11",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 2,
 "deals90": 0,
-"score": 0
+"score": 0.77
 },
 "key_people": [
 {
@@ -38757,14 +39150,34 @@
 }
 ],
 "founded": 2018,
-"news": [],
+"news": [
+{
+"t": "Video Friday: Life’s Better With a Little Robot Goose",
+"u": "https://spectrum.ieee.org/video-friday-goose-household-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-25",
+"k": "news",
+"c": [
+"c-amazon",
+"c-astribot",
+"c-boston-dynamics",
+"c-hugging-face-lerobot",
+"c-humanoid-skl-robotics",
+"c-limx-dynamics",
+"c-pickle-robot",
+"c-skydio",
+"c-unitree-robotics",
+"c-universal-robots-teradyne-robotics"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2024-11",
 "activity": {
 "n30": 0,
-"n90": 0,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.18
 }
 },
 {
@@ -39035,14 +39448,31 @@
 }
 ],
 "founded": 2017,
-"news": [],
+"news": [
+{
+"t": "Video Friday: The Robot You’ll Want to Hug",
+"u": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-04",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-diligent-robotics",
+"c-humanoid-skl-robotics",
+"c-sunday",
+"c-ubtech-robotics",
+"c-unitree-robotics",
+"c-waymo"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2026-01",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.91
 }
 },
 {
@@ -39241,14 +39671,29 @@
 }
 ],
 "founded": 2024,
-"news": [],
+"news": [
+{
+"t": "The Robot I Didn’t Expect to Build",
+"u": "https://spectrum.ieee.org/agility-robotics-digit-5-redesign",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-19",
+"k": "news",
+"c": [
+"c-agility-robotics",
+"c-amazon",
+"c-dexterity",
+"c-foundation",
+"c-humanoid-skl-robotics"
+]
+}
+],
 "val_usd": 3000000000.0,
 "round_ym": "2026-01",
 "activity": {
 "n30": 0,
-"n90": 0,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.31
 }
 },
 {
@@ -39357,14 +39802,28 @@
 }
 ],
 "founded": 2024,
-"news": [],
+"news": [
+{
+"t": "Video Friday: Quadruped Robot Solves Giant Rubik’s Cube by Itself",
+"u": "https://spectrum.ieee.org/video-friday-rubiks-cube-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-23",
+"k": "news",
+"c": [
+"c-amd",
+"c-humanoid-skl-robotics",
+"c-persona-ai",
+"c-unitree-robotics"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2026-08",
 "activity": {
 "n30": 0,
-"n90": 0,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.35
 }
 },
 {
@@ -39808,7 +40267,18 @@
 }
 }
 ],
-"news": [],
+"news": [
+{
+"t": "Serve Robotics launches new business to become the AWS for robots",
+"u": "https://techcrunch.com/2026/11/05/serve-robotics-launches-new-business-to-become-the-aws-for-robots/",
+"s": "TechCrunch Robotics",
+"d": "2026-11-05",
+"k": "news",
+"c": [
+"c-serve-robotics"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:SERV",
 "parent": "",
@@ -39818,9 +40288,9 @@
 "round_ym": "2026-01",
 "activity": {
 "n30": 0,
-"n90": 0,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.47
 }
 },
 {
@@ -42075,7 +42545,18 @@
 }
 }
 ],
-"news": [],
+"news": [
+{
+"t": "ALBEMARLE CORP filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000136/0000915913-26-000136-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-07",
+"k": "filing",
+"c": [
+"c-albemarle"
+]
+}
+],
 "ticker": {
 "tv": "NYSE:ALB",
 "parent": "",
@@ -42084,10 +42565,10 @@
 "val_usd": null,
 "round_ym": "2026-08",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.47
 }
 },
 {
@@ -44298,14 +44779,45 @@
 }
 }
 ],
-"news": [],
+"news": [
+{
+"t": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding",
+"u": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
+"s": "Crunchbase News",
+"d": "2026-12-03",
+"k": "funding",
+"c": [
+"c-anthropic"
+]
+},
+{
+"t": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO",
+"u": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/",
+"s": "Crunchbase News",
+"d": "2026-12-01",
+"k": "ipo",
+"c": [
+"c-anthropic"
+]
+},
+{
+"t": "Q&A: Mars Perseverance Rover Sets a Distance Record",
+"u": "https://spectrum.ieee.org/mars-rover-distance-record",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-13",
+"k": "news",
+"c": [
+"c-anthropic"
+]
+}
+],
 "val_usd": 965000000000.0,
 "round_ym": "2026-05",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 2,
+"n90": 3,
+"deals90": 2,
+"score": 5.5
 },
 "key_people": [
 {
@@ -46176,7 +46688,41 @@
 }
 ],
 "founded": 2012,
-"news": [],
+"news": [
+{
+"t": "Video Friday: The Robot You’ll Want to Hug",
+"u": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-04",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-diligent-robotics",
+"c-humanoid-skl-robotics",
+"c-sunday",
+"c-ubtech-robotics",
+"c-unitree-robotics",
+"c-waymo"
+]
+},
+{
+"t": "Video Friday: When Two Robots Become One",
+"u": "https://spectrum.ieee.org/video-friday-reconfigurable-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-16",
+"k": "news",
+"c": [
+"c-apptronik",
+"c-boston-dynamics",
+"c-deep-robotics",
+"c-google-deepmind",
+"c-humanoid-skl-robotics",
+"c-kawasaki-robotics-kawasaki-heavy-industries",
+"c-sharpa",
+"c-ubtech-robotics"
+]
+}
+],
 "ticker": {
 "tv": "HKEX:9880",
 "parent": "",
@@ -46185,10 +46731,10 @@
 "val_usd": null,
 "round_ym": "2025-11",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 2,
 "deals90": 0,
-"score": 0
+"score": 1.21
 }
 },
 {
@@ -46964,14 +47510,48 @@
 }
 ],
 "founded": 2022,
-"news": [],
+"news": [
+{
+"t": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
+"u": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-20",
+"k": "news",
+"c": [
+"c-astribot",
+"c-boston-dynamics",
+"c-dexterity",
+"c-humanoid-skl-robotics",
+"c-walden-robotics"
+]
+},
+{
+"t": "Video Friday: Life’s Better With a Little Robot Goose",
+"u": "https://spectrum.ieee.org/video-friday-goose-household-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-25",
+"k": "news",
+"c": [
+"c-amazon",
+"c-astribot",
+"c-boston-dynamics",
+"c-hugging-face-lerobot",
+"c-humanoid-skl-robotics",
+"c-limx-dynamics",
+"c-pickle-robot",
+"c-skydio",
+"c-unitree-robotics",
+"c-universal-robots-teradyne-robotics"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2026-06",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 2,
 "deals90": 0,
-"score": 0
+"score": 0.84
 }
 },
 {
@@ -48166,14 +48746,74 @@
 }
 ],
 "founded": 2017,
-"news": [],
+"news": [
+{
+"t": "Video Friday: NASA PROMISEs a New Moon Rover",
+"u": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-13",
+"k": "news",
+"c": [
+"c-amazon",
+"c-apptronik",
+"c-boston-dynamics",
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-limx-dynamics",
+"c-waymo"
+]
+},
+{
+"t": "Video Friday: When Two Robots Become One",
+"u": "https://spectrum.ieee.org/video-friday-reconfigurable-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-16",
+"k": "news",
+"c": [
+"c-apptronik",
+"c-boston-dynamics",
+"c-deep-robotics",
+"c-google-deepmind",
+"c-humanoid-skl-robotics",
+"c-kawasaki-robotics-kawasaki-heavy-industries",
+"c-sharpa",
+"c-ubtech-robotics"
+]
+},
+{
+"t": "Video Friday: Robot Decommissioning Takes a Fun Turn",
+"u": "https://spectrum.ieee.org/video-friday-reachy-mini-raps",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-09",
+"k": "news",
+"c": [
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-kuka",
+"c-sanctuary-ai",
+"c-unitree-robotics"
+]
+},
+{
+"t": "Video Friday: Two Birotors Make a Quadrotor",
+"u": "https://spectrum.ieee.org/video-friday-quadrotor-from-birotor",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-18",
+"k": "news",
+"c": [
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-nova"
+]
+}
+],
 "val_usd": 1500000000.0,
 "round_ym": "2025-12",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 4,
 "deals90": 0,
-"score": 0
+"score": 1.26
 }
 },
 {
@@ -48339,14 +48979,29 @@
 }
 ],
 "founded": 2026,
-"news": [],
+"news": [
+{
+"t": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
+"u": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-20",
+"k": "news",
+"c": [
+"c-astribot",
+"c-boston-dynamics",
+"c-dexterity",
+"c-humanoid-skl-robotics",
+"c-walden-robotics"
+]
+}
+],
 "val_usd": 1100000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.66
 },
 "key_people": [
 {
@@ -48571,14 +49226,25 @@
 "core_tech": "VFA model trained mainly with reinforcement learning in simulation and transferred to real robots, picking unseen objects at about 1,500 operations per hour.",
 "tier": "early",
 "region": "us",
-"news": [],
+"news": [
+{
+"t": "Eka is worth $1.45B thanks to a physical AI model that has experts raving",
+"u": "https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/",
+"s": "TechCrunch Robotics",
+"d": "2026-10-20",
+"k": "news",
+"c": [
+"c-eka-robotics"
+]
+}
+],
 "val_usd": 1450000000.0,
 "round_ym": "2026-10",
 "activity": {
 "n30": 0,
-"n90": 0,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.32
 },
 "key_people": [
 {
@@ -48728,14 +49394,46 @@
 }
 ],
 "founded": 2023,
-"news": [],
+"news": [
+{
+"t": "Video Friday: The Robot You’ll Want to Hug",
+"u": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-04",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-diligent-robotics",
+"c-humanoid-skl-robotics",
+"c-sunday",
+"c-ubtech-robotics",
+"c-unitree-robotics",
+"c-waymo"
+]
+},
+{
+"t": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
+"u": "https://spectrum.ieee.org/agentic-robotics",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-09",
+"k": "news",
+"c": [
+"c-humanoid-skl-robotics",
+"c-intrinsic",
+"c-nvidia",
+"c-nvidia-gr00t-isaac",
+"c-sunday",
+"c-wistron"
+]
+}
+],
 "val_usd": 1150000000.0,
 "round_ym": "2026-03",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 0
+"score": 1.42
 },
 "key_people": [
 {
@@ -49542,14 +50240,26 @@
 }
 ],
 "founded": 2018,
-"news": [],
+"news": [
+{
+"t": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
+"u": "https://spectrum.ieee.org/telesurgery-stroke",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-16",
+"k": "news",
+"c": [
+"c-nimble",
+"c-remedy-robotics"
+]
+}
+],
 "val_usd": 1000000000.0,
 "round_ym": "2024-10",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.6
 }
 },
 {
@@ -49948,14 +50658,26 @@
 "core_tech": "Combines robotics, machine learning and computer vision to analyse pre-op imaging, simulate cases and register images in real time, operating on site, remotely or autonomously.",
 "tier": "early",
 "region": "us",
-"news": [],
+"news": [
+{
+"t": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
+"u": "https://spectrum.ieee.org/telesurgery-stroke",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-16",
+"k": "news",
+"c": [
+"c-nimble",
+"c-remedy-robotics"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.6
 }
 },
 {
@@ -50669,14 +51391,27 @@
 }
 }
 ],
-"news": [],
+"news": [
+{
+"t": "Video Friday: Room-Scale Cable-Driven Home Robot Tidies Up",
+"u": "https://spectrum.ieee.org/video-friday-home-cable-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-06",
+"k": "news",
+"c": [
+"c-agility-robotics",
+"c-dusty-robotics",
+"c-humanoid-skl-robotics"
+]
+}
+],
 "val_usd": 250000000.0,
 "round_ym": "2022-05",
 "activity": {
 "n30": 0,
-"n90": 0,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.48
 }
 },
 {
@@ -53566,7 +54301,18 @@
 }
 ],
 "founded": 1968,
-"news": [],
+"news": [
+{
+"t": "Put the right intelligence in the right place",
+"u": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+"s": "The Robot Report",
+"d": "2026-12-04",
+"k": "news",
+"c": [
+"c-intel-intel-foundry"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:INTC",
 "parent": "",
@@ -53575,10 +54321,10 @@
 "val_usd": null,
 "round_ym": "2026-10",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.91
 }
 },
 {
@@ -54047,7 +54793,31 @@
 }
 ],
 "founded": 1969,
-"news": [],
+"news": [
+{
+"t": "AMD acquires robotics simulation developer Robotec.ai",
+"u": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+"s": "The Robot Report",
+"d": "2026-12-07",
+"k": "ma",
+"c": [
+"c-amd"
+]
+},
+{
+"t": "Video Friday: Quadruped Robot Solves Giant Rubik’s Cube by Itself",
+"u": "https://spectrum.ieee.org/video-friday-rubiks-cube-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-23",
+"k": "news",
+"c": [
+"c-amd",
+"c-humanoid-skl-robotics",
+"c-persona-ai",
+"c-unitree-robotics"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:AMD",
 "parent": "",
@@ -54056,10 +54826,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 2,
+"deals90": 1,
+"score": 3.28
 }
 },
 {
@@ -54279,7 +55049,18 @@
 }
 ],
 "founded": 1995,
-"news": [],
+"news": [
+{
+"t": "Marvell Technology, Inc. filed SEC Form 425",
+"u": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133996/0001104659-26-133996-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-03",
+"k": "ma",
+"c": [
+"c-marvell-technology"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:MRVL",
 "parent": "",
@@ -54288,10 +55069,10 @@
 "val_usd": null,
 "round_ym": "2026-12",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 2.67
 }
 },
 {
@@ -59563,14 +60344,27 @@
 }
 ],
 "founded": 2016,
-"news": [],
+"news": [
+{
+"t": "Video Friday: Spot Plays to Show Its Whole-Body Manipulation",
+"u": "https://spectrum.ieee.org/video-friday-whole-body-manipulation",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-30",
+"k": "news",
+"c": [
+"c-anybotics",
+"c-humanoid-skl-robotics",
+"c-limx-dynamics"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2025-09",
 "activity": {
 "n30": 0,
-"n90": 0,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.41
 }
 },
 {
@@ -60036,14 +60830,118 @@
 }
 ],
 "founded": 2024,
-"news": [],
+"news": [
+{
+"t": "Video Friday: The Robot You’ll Want to Hug",
+"u": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-04",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-diligent-robotics",
+"c-humanoid-skl-robotics",
+"c-sunday",
+"c-ubtech-robotics",
+"c-unitree-robotics",
+"c-waymo"
+]
+},
+{
+"t": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
+"u": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+"s": "The Robot Report",
+"d": "2026-12-03",
+"k": "news",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Top 10 robotics stories of November 2026",
+"u": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+"s": "The Robot Report",
+"d": "2026-12-01",
+"k": "news",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "How Generative Bionics built a humanoid robot in six months",
+"u": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
+"s": "The Robot Report",
+"d": "2026-12-01",
+"k": "news",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
+"u": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-20",
+"k": "news",
+"c": [
+"c-astribot",
+"c-boston-dynamics",
+"c-dexterity",
+"c-humanoid-skl-robotics",
+"c-walden-robotics"
+]
+},
+{
+"t": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
+"u": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-16",
+"k": "news",
+"c": [
+"c-humanoid-skl-robotics",
+"c-meta",
+"c-nvidia"
+]
+},
+{
+"t": "Video Friday: NASA PROMISEs a New Moon Rover",
+"u": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-13",
+"k": "news",
+"c": [
+"c-amazon",
+"c-apptronik",
+"c-boston-dynamics",
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-limx-dynamics",
+"c-waymo"
+]
+},
+{
+"t": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
+"u": "https://spectrum.ieee.org/agentic-robotics",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-09",
+"k": "news",
+"c": [
+"c-humanoid-skl-robotics",
+"c-intrinsic",
+"c-nvidia",
+"c-nvidia-gr00t-isaac",
+"c-sunday",
+"c-wistron"
+]
+}
+],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 8,
+"n90": 24,
 "deals90": 0,
-"score": 0
+"score": 10.19
 }
 },
 {
@@ -61224,7 +62122,20 @@
 "pid": "p-gaby-waisman"
 }
 ],
-"news": [],
+"news": [
+{
+"t": "Video Friday: Two Birotors Make a Quadrotor",
+"u": "https://spectrum.ieee.org/video-friday-quadrotor-from-birotor",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-09-18",
+"k": "news",
+"c": [
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-nova"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:NVMI",
 "parent": "",
@@ -61234,9 +62145,9 @@
 "round_ym": "2026-11",
 "activity": {
 "n30": 0,
-"n90": 0,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.15
 }
 },
 {
@@ -62908,7 +63819,25 @@
 "region": "jkt",
 "founders": [],
 "founded": 1968,
-"news": [],
+"news": [
+{
+"t": "Video Friday: When Two Robots Become One",
+"u": "https://spectrum.ieee.org/video-friday-reconfigurable-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-16",
+"k": "news",
+"c": [
+"c-apptronik",
+"c-boston-dynamics",
+"c-deep-robotics",
+"c-google-deepmind",
+"c-humanoid-skl-robotics",
+"c-kawasaki-robotics-kawasaki-heavy-industries",
+"c-sharpa",
+"c-ubtech-robotics"
+]
+}
+],
 "ticker": {
 "tv": "TSE:7012",
 "parent": "",
@@ -62918,9 +63847,9 @@
 "round_ym": "2026-10",
 "activity": {
 "n30": 0,
-"n90": 0,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.29
 }
 },
 {
@@ -63414,7 +64343,23 @@
 }
 ],
 "founded": 2001,
-"news": [],
+"news": [
+{
+"t": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
+"u": "https://spectrum.ieee.org/agentic-robotics",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-11-09",
+"k": "news",
+"c": [
+"c-humanoid-skl-robotics",
+"c-intrinsic",
+"c-nvidia",
+"c-nvidia-gr00t-isaac",
+"c-sunday",
+"c-wistron"
+]
+}
+],
 "ticker": {
 "tv": "TWSE:3231",
 "parent": "",
@@ -63423,10 +64368,10 @@
 "val_usd": null,
 "round_ym": "2026-07",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.51
 }
 },
 {
@@ -65273,14 +66218,45 @@
 }
 ],
 "founded": 2018,
-"news": [],
+"news": [
+{
+"t": "Video Friday: Robot Decommissioning Takes a Fun Turn",
+"u": "https://spectrum.ieee.org/video-friday-reachy-mini-raps",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-09",
+"k": "news",
+"c": [
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-kuka",
+"c-sanctuary-ai",
+"c-unitree-robotics"
+]
+},
+{
+"t": "Video Friday: Albatross Falls, Spins, Self-Rights, and Sails Away",
+"u": "https://spectrum.ieee.org/video-friday-bioinspired-robotics",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-10-02",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-dexterity",
+"c-humanoid-skl-robotics",
+"c-physical-intelligence",
+"c-sanctuary-ai",
+"c-sharpa",
+"c-unitree-robotics"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2026-05",
 "activity": {
 "n30": 0,
-"n90": 0,
+"n90": 2,
 "deals90": 0,
-"score": 0
+"score": 0.46
 }
 },
 {
