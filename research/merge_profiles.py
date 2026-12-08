@@ -11,6 +11,9 @@ for f in sorted(glob.glob('research/out/out_profile_*.json')):
     for r in rows:
         r = clean(r)
         if not r.get('id'): continue
+        if not r.get('sources'):  # unsourced text is not published
+            n['skipped_unsourced'] += 1
+            continue
         out[r['id']] = r
         n['products'] += bool(r.get('products')); n['core_tech'] += bool(r.get('core_tech'))
         n['financials'] += bool((r.get('financials') or {}).get('revenue')); n['website'] += bool(r.get('website'))

@@ -10871,6 +10871,12 @@
 "std": "Data: robot training data",
 "group": "models",
 "old_layer": "data",
+"core_tech": "Captures human motion with custom body sensors and iPhones instead of teleoperation. Custom capture hardware is built in Shenzhen.",
+"financials": {
+"period": "Jun 2026",
+"other": "Projected annual run rate $100M from signed contracts",
+"verify": "S"
+},
 "tier": "early",
 "region": "us",
 "founders": [
@@ -11002,6 +11008,12 @@
 "std": "Data: robot training data",
 "group": "models",
 "old_layer": "data",
+"core_tech": "End-to-end robot training data stack covering teleoperation rigs, wearable egocentric capture and annotation tooling. Co-founder worked on the low-cost GELLO teleoperation system.",
+"financials": {
+"period": "Jun 2026",
+"other": "About 20 customers incl. several frontier AI labs",
+"verify": "S"
+},
 "tier": "early",
 "region": "us",
 "founders": [
@@ -11124,6 +11136,10 @@
 "https://thenextweb.com/news/universal-robots-and-scale-ai-launch-the-ur-ai-trainer"
 ],
 [
+"Scale AI — Physical AI",
+"https://scale.com/physical-ai"
+],
+[
 "Wikipedia — Scale AI",
 "https://en.wikipedia.org/wiki/Scale_AI"
 ]
@@ -11134,6 +11150,11 @@
 "std": "Data: robot training data",
 "group": "models",
 "old_layer": "data",
+"core_tech": "Global collection network plus robotless egocentric capture and teleoperation rigs. Datasets are validated by internal policy fine-tuning and evaluation before delivery.",
+"financials": {
+"other": "1,000+ hours of demonstration data collected daily",
+"verify": "C"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -11242,6 +11263,11 @@
 "std": "Data: robot training data",
 "group": "models",
 "old_layer": "data",
+"core_tech": "Head-mounted cameras capture first-person video of factory workers in Southeast Asia to show hand-object interactions and task order at scale.",
+"financials": {
+"other": "Egocentric-100K: 100,000+ hours from 14,228 workers",
+"verify": "S"
+},
 "tier": "early",
 "region": "us",
 "founders": [
@@ -11334,6 +11360,10 @@
 "https://sacra.com/c/encord"
 ],
 [
+"Encord — homepage",
+"https://encord.com/"
+],
+[
 "UKTN — Encord founder Ulrik Stig Hansen interview (2022-04-08)",
 "https://www.uktech.news/news/founder-interviews/encord-founder-ulrik-stig-hansen-20220408"
 ],
@@ -11348,6 +11378,11 @@
 "std": "Data: robot training data",
 "group": "models",
 "old_layer": "data",
+"core_tech": "Multimodal data layer for physical AI with embedding-based search and model-in-the-loop curation. API and SDK first, data stays in the customer cloud.",
+"financials": {
+"other": "300+ AI teams as customers",
+"verify": "C"
+},
 "tier": "growth",
 "region": "other",
 "founders": [
@@ -11434,6 +11469,10 @@
 "https://www.therobotreport.com/foxglove-raises-40m-scale-data-platform-roboticists/"
 ],
 [
+"Foxglove — homepage",
+"https://foxglove.dev/"
+],
+[
 "TechCrunch — Foxglove raises $16M to build dev infrastructure for robots (2022-10-11)",
 "https://techcrunch.com/2022/10/11/foxglove-raises-16m-to-build-dev-infrastructure-for-robots/amp/"
 ]
@@ -11444,6 +11483,7 @@
 "std": "Software: data and MLOps tooling",
 "group": "models",
 "old_layer": "devtools",
+"core_tech": "Built around MCAP, its open-source robotics log format, with SDKs in C++, Python and Rust and cloud or on-prem storage.",
 "tier": "early",
 "region": "us",
 "founders": [
@@ -11633,6 +11673,10 @@
 [
 "Wikipedia — Roboflow",
 "https://en.wikipedia.org/wiki/Roboflow"
+],
+[
+"Roboflow — homepage",
+"https://roboflow.com/"
 ]
 ],
 "tags": [],
@@ -11641,6 +11685,11 @@
 "std": "Software: data and MLOps tooling",
 "group": "models",
 "old_layer": "devtools",
+"core_tech": "End-to-end computer vision tooling with cloud and edge inference, its own RF-DETR detector and widely used open-source libraries.",
+"financials": {
+"other": "2M+ developers. Used by over half the Fortune 100",
+"verify": "C"
+},
 "tier": "early",
 "region": "us",
 "founders": [
@@ -11723,6 +11772,10 @@
 "https://huggingface.co/lerobot"
 ],
 [
+"Hugging Face — LeRobot organization page",
+"https://huggingface.co/lerobot"
+],
+[
 "Wikipedia — Hugging Face",
 "https://en.wikipedia.org/wiki/Hugging_Face"
 ]
@@ -11733,6 +11786,11 @@
 "std": "Software: data and MLOps tooling",
 "group": "models",
 "old_layer": "devtools",
+"core_tech": "Standard open-source stack for recording, training and deploying robot policies with shared dataset format on the Hugging Face Hub.",
+"financials": {
+"other": "87 models and 196 datasets in the LeRobot org",
+"verify": "C"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -11861,6 +11919,10 @@
 [
 "Reuters via Yahoo Finance — World Labs raises $1B (Feb 18, 2026)",
 "https://finance.yahoo.com/news/ai-pioneer-fei-fei-lis-202957884.html"
+],
+[
+"World Labs — homepage",
+"https://www.worldlabs.ai/"
 ]
 ],
 "tags": [],
@@ -11869,6 +11931,7 @@
 "std": "Software: simulation and world models",
 "group": "models",
 "old_layer": "sim",
+"core_tech": "World models that reconstruct and generate explorable, editable 3D scenes from images, using Gaussian splats as the scene representation.",
 "tier": "other",
 "region": "us",
 "news": [],
@@ -11934,6 +11997,12 @@
 "std": "Software: simulation and world models",
 "group": "models",
 "old_layer": "sim",
+"core_tech": "Proprietary video generation models extended into general world models that simulate robot actions. Runs on CoreWeave GB300 NVL72 systems.",
+"financials": {
+"period": "Aug 2026",
+"other": "ARR ~$200M (Sacra estimate)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -12066,6 +12135,11 @@
 "std": "Software: simulation and world models",
 "group": "models",
 "old_layer": "sim",
+"core_tech": "Real-time generative world models with sub-30ms response, served by its own optimization stack across Nvidia GPUs, Google TPUs and AWS Trainium.",
+"financials": {
+"other": "Total funding over $450M (May 2026)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -12158,6 +12232,11 @@
 "std": "Software: simulation and world models",
 "group": "models",
 "old_layer": "sim",
+"core_tech": "Generates interactive video worlds from text, trained on real-world footage gathered by camera backpacks. Models optimized for AWS Trainium.",
+"financials": {
+"other": "$337M raised to date",
+"verify": "S"
+},
 "tier": "early",
 "region": "us",
 "founders": [
@@ -12269,6 +12348,13 @@
 "std": "Software: simulation and world models",
 "group": "models",
 "old_layer": "sim",
+"core_tech": "Physics-accurate simulation and validation toolchain for autonomous systems that integrates with ROS 2, AUTOSAR and Nvidia DRIVE.",
+"financials": {
+"period": "FY2025",
+"growth": "+100% YoY",
+"other": "ARR ~$830M (Sacra estimate)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -12451,7 +12537,7 @@
 "desc": "Safety scenario simulation with continuous regression testing",
 "status": "c",
 "status_label": "Closed round",
-"website": "",
+"website": "safeworld.ai",
 "stage": "seed",
 "stage_label": "Pre-seed / seed",
 "profile": {
@@ -12481,12 +12567,12 @@
 "https://theaiinsider.tech/2026/10/07/safeworld-emerges-from-stealth-with-12-2m-in-funding-to-build-robot-safety-simulation-software/"
 ],
 [
-"TechCrunch — Can SafeWorld convince people gen-AI robots won't hurt them (2026-10-05)",
-"https://techcrunch.com/2026/10/05/can-safeworld-convince-people-that-gen-ai-robots-wont-hurt-them/"
-],
-[
 "Robotics and Automation News — SafeWorld emerges from stealth with $12.2M (2026-10-05)",
 "https://roboticsandautomationnews.com/2026/10/05/safeworld-emerges-from-stealth-with-12-2-million-to-develop-robot-safety-simulation-technology/105530/"
+],
+[
+"TechCrunch — Can SafeWorld convince people gen-AI robots won't hurt them (2026-10-05)",
+"https://techcrunch.com/2026/10/05/can-safeworld-convince-people-that-gen-ai-robots-wont-hurt-them/"
 ]
 ],
 "tags": [],
@@ -12495,6 +12581,11 @@
 "std": "Services: testing, safety and certification",
 "group": "models",
 "old_layer": "eval",
+"core_tech": "Browser-built test scenarios from incidents, standards and robot logs, run across thousands of variations with reactive human motion, rerun after each software update.",
+"financials": {
+"other": "Seed funding $12.2M (Oct 2026)",
+"verify": "S"
+},
 "tier": "early",
 "region": "us",
 "founders": [
@@ -12619,6 +12710,10 @@
 "https://www.ycombinator.com/companies/robocurve"
 ],
 [
+"Y Combinator — Robocurve",
+"https://www.ycombinator.com/companies/robocurve"
+],
+[
 "Y Combinator — Robocurve company page",
 "https://www.ycombinator.com/companies/robocurve"
 ]
@@ -12629,6 +12724,7 @@
 "std": "Services: testing, safety and certification",
 "group": "models",
 "old_layer": "eval",
+"core_tech": "Scores robot models on reproducible tests run on physical hardware rather than in simulation or demo videos.",
 "tier": "early",
 "region": "us",
 "founders": [
@@ -12711,6 +12807,10 @@
 "https://www.therobotreport.com/fort-robotics-takes-safety-stack-public-via-spac-merger/"
 ],
 [
+"The Robot Report — FORT Robotics takes safety stack public via SPAC merger (2026-08)",
+"https://www.therobotreport.com/fort-robotics-takes-safety-stack-public-via-spac-merger/"
+],
+[
 "The Robot Report — FORT Robotics takes safety stack public via SPAC merger",
 "https://www.therobotreport.com/fort-robotics-takes-safety-stack-public-via-spac-merger/"
 ]
@@ -12721,6 +12821,13 @@
 "std": "Services: testing, safety and certification",
 "group": "models",
 "old_layer": "eval",
+"core_tech": "SIL 3 (IEC 61508) certified wireless safety stack backed by 25 patents, part of the Nvidia Halos for Robotics ecosystem.",
+"financials": {
+"period": "FY2025",
+"growth": "+62% YoY",
+"other": "Gross margin 66% · 19,500+ units deployed",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -12793,6 +12900,10 @@
 "https://www.calcalistech.com/tags/Foretellix"
 ],
 [
+"Foretellix — homepage",
+"https://www.foretellix.com/"
+],
+[
 "TechCrunch — Foretellix raises $85M (2023-12-05)",
 "https://techcrunch.com/2023/12/05/foretellix-raises-85m-to-build-and-test-scenarios-for-self-driving-systems"
 ]
@@ -12803,6 +12914,7 @@
 "std": "Services: testing, safety and certification",
 "group": "models",
 "old_layer": "eval",
+"core_tech": "Scenario-based verification and data automation for AI driving stacks: curates real drives, generates synthetic variations and measures coverage of corner cases.",
 "tier": "growth",
 "region": "other",
 "founders": [
@@ -15743,6 +15855,14 @@
 [
 "Google DeepMind — Gemini Robotics 2 brings whole-body intelligence (30 Jul 2026)",
 "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/"
+],
+[
+"DeepMind — Gemini Robotics",
+"https://deepmind.google/models/gemini-robotics/"
+],
+[
+"SEC EDGAR — Alphabet Q3 2026 earnings release (Exhibit 99.1)",
+"https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm"
 ]
 ],
 "tags": [],
@@ -15751,6 +15871,15 @@
 "std": "Corporate program",
 "group": "ecosystem",
 "old_layer": "bigtech",
+"core_tech": "Vision-language-action and embodied-reasoning models built on Gemini that run from bi-arm robots to humanoids, including on-device.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$127.6B (Alphabet)",
+"growth": "+25% YoY",
+"profit": "net income $26.5B",
+"other": "Google Cloud revenue $30.7B (+103%)",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "news": [
@@ -15823,6 +15952,10 @@
 [
 "Dataconomy — NVIDIA launches Newton 1.0 (2026-03-17)",
 "https://dataconomy.com/2026/03/17/nvidia-launches-newton-1-0-physics-engine-for-industrial-robot-training/"
+],
+[
+"SEC EDGAR — NVIDIA Q3 FY2027 results release",
+"https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm"
 ]
 ],
 "tags": [],
@@ -15831,6 +15964,15 @@
 "std": "Corporate program",
 "group": "ecosystem",
 "old_layer": "bigtech",
+"core_tech": "Full robotics stack from simulation and synthetic data to open robot foundation models and onboard compute.",
+"financials": {
+"period": "Q3 FY2027",
+"revenue": "$115.8B",
+"growth": "+103% YoY",
+"profit": "net income $65.3B",
+"other": "Edge Computing revenue $8.2B (+42%)",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "news": [
@@ -15918,6 +16060,10 @@
 [
 "The Rundown AI — Altman on humanoid robots (Sep 6, 2026)",
 "https://www.therundown.ai/news/openai-altman-humanoid-robots-hardware-training-data"
+],
+[
+"Semafor — OpenAI revenue set to top $40 billion (2026-08-14)",
+"https://semafor.com/article/08/14/2026/openai-revenue-set-to-top-40-billion"
 ]
 ],
 "tags": [],
@@ -15926,6 +16072,12 @@
 "std": "Corporate program",
 "group": "ecosystem",
 "old_layer": "bigtech",
+"core_tech": "Frontier large language and multimodal models, now collecting teleoperation data for robotics.",
+"financials": {
+"period": "Aug 2026",
+"other": "Annualized revenue set to top $40B",
+"verify": "S"
+},
 "tier": "listed",
 "region": "us",
 "news": [
@@ -15982,6 +16134,10 @@
 [
 "Amazon Science — homepage (Fauna Robotics job listing)",
 "https://amazon.science"
+],
+[
+"SEC EDGAR — Amazon Q3 2026 earnings release (Exhibit 99.1)",
+"https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000038/amzn-20260930xex991.htm"
 ]
 ],
 "tags": [],
@@ -15990,6 +16146,15 @@
 "std": "Corporate program",
 "group": "ecosystem",
 "old_layer": "bigtech",
+"core_tech": "Robot foundation models from the ex-Covariant FAR team, deployed across a fleet of over 1M warehouse robots.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$201.9B",
+"growth": "+12% YoY",
+"profit": "net income $20.7B",
+"other": "AWS sales $46.0B (+39%)",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "news": [
@@ -16081,7 +16246,7 @@
 "desc": "Humanoid platform strategy inside Superintelligence Labs",
 "status": "b",
 "status_label": "Big-tech program",
-"website": "",
+"website": "ai.meta.com",
 "stage": "big",
 "stage_label": "Big-tech program",
 "profile": {
@@ -16106,6 +16271,10 @@
 [
 "Engadget — Meta acquires Assured Robot Intelligence (May 2026)",
 "https://www.engadget.com/2162606/meta-acquires-assured-robot-intelligence-humanoid-ai/"
+],
+[
+"Meta Investor Relations — Meta Reports Third Quarter 2026 Results (2026-10-21)",
+"https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
 ]
 ],
 "tags": [],
@@ -16114,6 +16283,15 @@
 "std": "Corporate program",
 "group": "ecosystem",
 "old_layer": "bigtech",
+"core_tech": "Large-scale foundation models and AR/VR hardware, with a humanoid platform strategy inside Superintelligence Labs.",
+"financials": {
+"period": "Q3 2026",
+"revenue": "$64.6B",
+"growth": "+26% YoY",
+"profit": "net income $9.86B",
+"other": "Reality Labs operating loss $4.13B",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "news": [
@@ -16155,7 +16333,7 @@
 "desc": "First robotics model derived from Phi VLMs (VLA), with tactile input",
 "status": "b",
 "status_label": "Big-tech program",
-"website": "",
+"website": "microsoft.com",
 "stage": "big",
 "stage_label": "Big-tech program",
 "profile": {
@@ -16180,6 +16358,10 @@
 [
 "TechRadar — Microsoft unveils first robotics model (2026-01-25)",
 "https://www.techradar.com/pro/microsoft-unveils-first-robotics-model-targeted-at-boosting-physical-ai-in-a-bid-to-free-robots-from-the-production-line"
+],
+[
+"Microsoft Investor Relations — FY27 Q1 press release",
+"https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
 ]
 ],
 "tags": [],
@@ -16188,6 +16370,15 @@
 "std": "Corporate program",
 "group": "ecosystem",
 "old_layer": "bigtech",
+"core_tech": "Small Phi vision-language models extended into a vision-language-action model for robots.",
+"financials": {
+"period": "Q1 FY2027",
+"revenue": "$92.3B",
+"growth": "+19% YoY",
+"profit": "net income $36.6B",
+"other": "Azure revenue +48%",
+"verify": "V"
+},
 "tier": "listed",
 "region": "us",
 "news": [],
@@ -16217,7 +16408,7 @@
 "desc": "Data layer for robot foundation models (100k+ hours of human motion data)",
 "status": "c",
 "status_label": "Closed round",
-"website": "",
+"website": "config.inc",
 "stage": "seed",
 "stage_label": "Pre-seed / seed",
 "profile": {
@@ -16254,6 +16445,11 @@
 "std": "Data: robot training data",
 "group": "models",
 "old_layer": "data",
+"core_tech": "Conversion Engine maps human demonstrations to robot-ready trajectories for a given gripper and arm. Own 2B-parameter CFG-1 model.",
+"financials": {
+"other": "200,000+ hours of data in catalog",
+"verify": "S"
+},
 "tier": "early",
 "region": "us",
 "founders": [
@@ -16357,12 +16553,12 @@
 "https://www.therobotreport.com/general-intuition-raises-320m-uses-video-game-data-train-robots/"
 ],
 [
-"TechCrunch — General Intuition's $2.3B bet on video games (2026-06-25)",
-"https://techcrunch.com/2026/06/25/general-intuitions-2-3b-bet-that-video-games-can-train-ai-agents-for-the-real-world/"
-],
-[
 "The Robot Report — General Intuition raises $320M",
 "https://www.therobotreport.com/general-intuition-raises-320m-uses-video-game-data-train-robots/"
+],
+[
+"TechCrunch — General Intuition's $2.3B bet on video games (2026-06-25)",
+"https://techcrunch.com/2026/06/25/general-intuitions-2-3b-bet-that-video-games-can-train-ai-agents-for-the-real-world/"
 ]
 ],
 "tags": [],
@@ -16371,6 +16567,11 @@
 "std": "Software: simulation and world models",
 "group": "models",
 "old_layer": "sim",
+"core_tech": "Trains on billions of action-labelled gameplay clips from Medal, recording which buttons players press and when.",
+"financials": {
+"other": "Total funding $454M",
+"verify": "S"
+},
 "tier": "early",
 "region": "us",
 "founders": [
@@ -16903,7 +17104,9 @@
 "website": "mila.quebec",
 "stage": "gov",
 "stage_label": "Public research body",
-"profile": {},
+"profile": {
+"products": "Deep-learning research, graduate programs, Mila Ventures, industry partnerships, robotics research priority"
+},
 "sources": [
 [
 "Mila — Quebec government grants $36M to Mila (Feb 2026)",
@@ -16916,6 +17119,10 @@
 [
 "Mila — Mila and Inovia launch the Venture Scientist Fund (Jan 2026)",
 "https://mila.quebec/en/news/mila-and-inovia-capital-are-partnering-to-launch-the-venture-scientist-fund-propelling-canadas"
+],
+[
+"Mila — homepage",
+"https://mila.quebec/en"
 ]
 ],
 "tags": [],
@@ -16924,6 +17131,7 @@
 "std": "Research institute or public program",
 "group": "ecosystem",
 "old_layer": "research",
+"core_tech": "Academic deep-learning institute with 1,400+ researchers and 140+ affiliated professors across Quebec universities.",
 "tier": "other",
 "region": "other",
 "news": [],
@@ -16951,7 +17159,9 @@
 "website": "lawzero.org",
 "stage": "gov",
 "stage_label": "Public research body",
-"profile": {},
+"profile": {
+"products": "Scientist AI, a non-agentic safe-by-design AI system"
+},
 "sources": [
 [
 "PR Newswire via Kyodo — LawZero receives up to CAD 300M from Canada and Germany (2026-09-16)",
@@ -16960,6 +17170,10 @@
 [
 "LawZero — Yoshua Bengio launches LawZero (2025-06-03)",
 "https://lawzero.org/en/news/yoshua-bengio-launches-lawzero-new-nonprofit-advancing-safe-design-ai"
+],
+[
+"LawZero — homepage",
+"https://lawzero.org/en"
 ]
 ],
 "tags": [],
@@ -16968,6 +17182,11 @@
 "std": "Research institute or public program",
 "group": "ecosystem",
 "old_layer": "research",
+"core_tech": "Non-agentic model without hidden goals that gives interpretable, auditable, evidence-based predictions to act as a guardrail on AI agents.",
+"financials": {
+"other": "Up to $300M joint funding commitment from Canada and Germany (Sep 2026)",
+"verify": "C"
+},
 "tier": "other",
 "region": "other",
 "news": [],
@@ -18515,7 +18734,9 @@
 "website": "bitrobot.ai",
 "stage": "seed",
 "stage_label": "Pre-seed / seed",
-"profile": {},
+"profile": {
+"products": "BitRobot subnets for embodied-AI data and models, Earth Rovers sidewalk robots, FrodoBots-2K dataset"
+},
 "sources": [
 [
 "Chainwire — FrodoBots Lab raises $8M to launch BitRobot (Feb 13, 2025)",
@@ -18534,6 +18755,11 @@
 "std": "Crypto / decentralised physical infrastructure (DePIN)",
 "group": "ecosystem",
 "old_layer": "crypto",
+"core_tech": "Crypto-incentivised subnet network on Solana that rewards robot data collection and model contests.",
+"financials": {
+"other": "Total funding $8M (Feb 2025)",
+"verify": "C"
+},
 "tier": "early",
 "region": "other",
 "founders": [
@@ -18581,7 +18807,9 @@
 "website": "peaq.xyz",
 "stage": "undisc",
 "stage_label": "Undisclosed",
-"profile": {},
+"profile": {
+"products": "peaqOS machine economy stack, machine activation, machine financing and money markets, Robotic.sh"
+},
 "sources": [
 [
 "The Block — peaq raises $15M in pre-launch funding (2024-03-27)",
@@ -18590,6 +18818,10 @@
 [
 "Solana Compass — Doosan Robotics and peaq partner on physical AI (2026-09-17)",
 "https://solanacompass.com/news/doosan-robotics-and-peaq-partner-on-physical-ai-bringing-industrial-cobots"
+],
+[
+"peaq — homepage",
+"https://www.peaq.xyz/"
 ],
 [
 "The Block — DePIN layer 1 peaq raises $15M pre-launch (2024-03)",
@@ -18604,6 +18836,11 @@
 "std": "Crypto / decentralised physical infrastructure (DePIN)",
 "group": "ecosystem",
 "old_layer": "crypto",
+"core_tech": "Blockchain stack that gives machines on-chain identity and wallets so they can transact and become investable assets.",
+"financials": {
+"other": "48M+ machine transactions · 60+ apps",
+"verify": "C"
+},
 "tier": "other",
 "region": "other",
 "founders": [
@@ -18647,7 +18884,9 @@
 "website": "xmaquina.io",
 "stage": "seed",
 "stage_label": "Pre-seed / seed",
-"profile": {},
+"profile": {
+"products": "DEUS token, DAO with pre-IPO stakes in humanoid and physical AI companies"
+},
 "sources": [
 [
 "The AI Insider — Spain-based DAO XMAQUINA raises $10M (15 Jan 2026)",
@@ -18656,6 +18895,14 @@
 [
 "KuCoin News — XMAQUINA launches on-chain market for pre-IPO humanoid equity (25 May 2026)",
 "https://www.kucoin.com/news/flash/xmaquina-launches-on-chain-market-for-pre-ipo-humanoid-robot-equity"
+],
+[
+"XMAQUINA — homepage",
+"https://www.xmaquina.io/"
+],
+[
+"peaq — homepage",
+"https://www.peaq.xyz/"
 ]
 ],
 "tags": [
@@ -18666,6 +18913,11 @@
 "std": "Crypto / decentralised physical infrastructure (DePIN)",
 "group": "ecosystem",
 "old_layer": "crypto",
+"core_tech": "DAO governed by the DEUS token that pools capital into robotics equity and protocols.",
+"financials": {
+"other": "DAO treasury $35M+ (per peaq site)",
+"verify": "C"
+},
 "tier": "early",
 "region": "other",
 "news": [],
@@ -20714,7 +20966,9 @@
 "website": "moonshot.cn",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Kimi assistant, Kimi K2.5 and later open-weight models, API"
+},
 "sources": [
 [
 "TechCrunch — China's Moonshot AI raises $2B at $20B valuation as demand for open source AI skyrockets (2026-05-07)",
@@ -20735,6 +20989,12 @@
 "std": "Frontier model labs",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Open-weight large language models with long context and agentic capabilities, sold through API and the Kimi consumer app.",
+"financials": {
+"period": "Apr 2026",
+"other": "ARR over $200M",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -20786,7 +21046,9 @@
 "website": "z.ai",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "GLM models (GLM-5.3, GLM-5.3-Flash), API and cloud MaaS, AutoGLM agents, chat app"
+},
 "sources": [
 [
 "PR Newswire — China's AGI Pioneer and Leader Z.ai Listed on Hong Kong Stock Exchange (2026-01-08)",
@@ -20795,6 +21057,10 @@
 [
 "Caixin Global — China's Zhipu AI jumps in Hong Kong debut (2026-01-08)",
 "https://www.caixinglobal.com/2026-01-08/chinas-zhipu-ai-jumps-in-hong-kong-debut-102401610.html"
+],
+[
+"Caixin Global — Zhipu revenue rises nearly 400% as cloud business gains ground (2026-09-01)",
+"https://www.caixinglobal.com/2026-09-01/zhipu-revenue-rises-nearly-400-as-cloud-business-gains-ground-102480471.html"
 ]
 ],
 "tags": [],
@@ -20803,6 +21069,15 @@
 "std": "Frontier model labs",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Develops the GLM foundation model family in-house, with API services making up most of revenue.",
+"financials": {
+"period": "H1 2026",
+"revenue": "CNY 954M",
+"growth": "+399.7% YoY",
+"profit": "net loss CNY 2.1B",
+"other": "ARR $1.6B (Aug 2026) · API 86.5% of revenue",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -20854,11 +21129,17 @@
 "website": "minimax.io",
 "stage": "public",
 "stage_label": "Public",
-"profile": {},
+"profile": {
+"products": "M3 language models, Hailuo video, Speech models, MiniMax Code, open platform API"
+},
 "sources": [
 [
 "TechNode — MiHoYo-backed AI firm MiniMax jumps on Hong Kong debut, market value tops $11.5 billion (2026-01-09)",
 "https://technode.com/2026/01/09/mihoyo-backed-ai-firm-minimax-jumps-on-hong-kong-debut-market-value-tops-11-5-billion/"
+],
+[
+"MiniMax — MiniMax Announces First Half 2026 Financial Results (2026-08-26)",
+"https://www.minimax.io/news/minimax-announces-first-half-2026-financial-results-1787744160"
 ]
 ],
 "tags": [],
@@ -20867,6 +21148,15 @@
 "std": "Frontier model labs",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Full-stack multimodal foundation models across text, speech and video, with an open-weight H3 video model.",
+"financials": {
+"period": "H1 2026",
+"revenue": "$116.6M",
+"growth": "+283.1% YoY",
+"profit": "net loss $358.0M",
+"other": "gross margin 17.9% · cash $1.32B",
+"verify": "V"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -20919,7 +21209,9 @@
 "website": "deepseek.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "DeepSeek-V4 Pro and V4 Flash open-weight models, chat app, API"
+},
 "sources": [
 [
 "TrendForce — DeepSeek completes first funding round, raises over CNY 50 billion at valuation above CNY 330 billion (2026-06-17)",
@@ -20944,6 +21236,7 @@
 "std": "Open models and model platforms",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Mixture-of-experts models (V4 Pro 1.6T total, 49B active) with 1M-token context and a new cost-cutting sparse attention mechanism.",
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -20992,7 +21285,9 @@
 "website": "stepfun.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Step foundation models, multimodal and audio models, on-device AI for phones (Honor, Oppo, ZTE) and car cockpits"
+},
 "sources": [
 [
 "The Paper — 阶跃星辰完成超50亿元B+轮融资,印奇出任董事长 (2026-01-26)",
@@ -21000,6 +21295,10 @@
 ],
 [
 "Caixin Global — StepFun raises $717 million, outpacing newly listed AI rivals (2026-01-26)",
+"https://www.caixinglobal.com/2026-01-26/stepfun-raises-717-million-outpacing-newly-listed-ai-rivals-102408206.html"
+],
+[
+"Caixin Global — StepFun raises $717 million (2026-01-26)",
 "https://www.caixinglobal.com/2026-01-26/stepfun-raises-717-million-outpacing-newly-listed-ai-rivals-102408206.html"
 ]
 ],
@@ -21009,6 +21308,7 @@
 "std": "Frontier model labs",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "In-house multimodal foundation models integrated with device hardware. Released 29 models by end of 2025.",
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -21057,7 +21357,9 @@
 "website": "baichuan-ai.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Healthcare AI for diagnostic reasoning, medical records and patient consultation (AI doctor)"
+},
 "sources": [
 [
 "TMTPost — Sole Survivor: Inside Wang Xiaochuan's Lone Gamble on Healthcare AI (2026-07-28)",
@@ -21078,6 +21380,7 @@
 "std": "Frontier model labs",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Large language models specialised for medicine after exiting finance, education and consumer apps in 2025.",
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -21127,7 +21430,9 @@
 "website": "modelbest.cn",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "MiniCPM on-device models, SuperMate car cockpit, on-device AI for Samsung Galaxy AI China, robot partners"
+},
 "sources": [
 [
 "36Kr Japan — ModelBest valuation tops CNY 20 billion, supplies Samsung (2026-07-24)",
@@ -21148,6 +21453,7 @@
 "std": "Open models and model platforms",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Small-parameter models that run locally on phones, cars and robots without cloud compute.",
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -21208,10 +21514,20 @@
 "website": "qwen.ai",
 "stage": "big",
 "stage_label": "Big-tech program",
-"profile": {},
+"profile": {
+"products": "Qwen open-weight models (Qwen4-Max, Qwen3.8), Qwen app, Qwen Go! agent, Alibaba Cloud Model Studio"
+},
 "sources": [
 [
 "eWeek — Alibaba's Qwen Passes 3 Billion Downloads, Ahead of Meta and Google (2026-08-18)",
+"https://www.eweek.com/news/alibaba-qwen-3-billion-downloads-apac-china/"
+],
+[
+"Alibaba Cloud — Alibaba's Full-Stack AI Drives Continued Cloud Growth Acceleration (2026-11)",
+"https://www.alibabacloud.com/blog/alibabas-full-stack-ai-drives-continued-cloud-growth-acceleration-as-adoption-deepens_603826"
+],
+[
+"eWeek — Alibaba's Qwen Passes 3 Billion Downloads (2026-08-18)",
 "https://www.eweek.com/news/alibaba-qwen-3-billion-downloads-apac-china/"
 ]
 ],
@@ -21221,6 +21537,15 @@
 "std": "Open models and model platforms",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Broad open-weight model family under Apache 2.0, the most downloaded and fine-tuned base on Hugging Face.",
+"financials": {
+"period": "Sep 2026 quarter",
+"revenue": "AI Cloud revenue CNY 61.0B",
+"growth": "+53% YoY",
+"profit": "cloud adjusted EBITA CNY 8.8B",
+"other": "Qwen 3B+ cumulative downloads (Aug 2026)",
+"verify": "V"
+},
 "tier": "listed",
 "region": "cn",
 "news": [],
@@ -21253,7 +21578,9 @@
 "website": "seed.bytedance.com",
 "stage": "big",
 "stage_label": "Big-tech program",
-"profile": {},
+"profile": {
+"products": "Seed 2.0 models, Doubao chatbot, Dola, Seedance 2.0 video, Doubao-Seed-Code, Trae coding tool"
+},
 "sources": [
 [
 "KrASIA — ByteDance sets four AI priorities for 2026 (2026-06-09)",
@@ -21266,6 +21593,11 @@
 "std": "Frontier model labs",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "ByteDance's in-house foundation model team for language, video and coding, now building world models for embodied AI.",
+"financials": {
+"other": "Doubao DAU over 200M (early 2026)",
+"verify": "S"
+},
 "tier": "listed",
 "region": "cn",
 "founders": [
@@ -21313,7 +21645,9 @@
 "website": "manus.im",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Manus general-purpose AI agent for browsing, research, reports and tasks"
+},
 "sources": [
 [
 "Caixin Global — Manus cuts ties with Meta as Tencent emerges as top backer (2026-08-12)",
@@ -21338,6 +21672,7 @@
 "std": "AI agents and agent platforms",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Agent harness that orchestrates third-party models with browser and tool use to complete multi-step tasks autonomously.",
 "tier": "growth",
 "region": "other",
 "founders": [
@@ -21410,7 +21745,9 @@
 "website": "lovart.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Lovart AI design agent, LiblibAI image community, LibTV video platform"
+},
 "sources": [
 [
 "Tencent News — 三年改名八次后,字节前员工创办的演语科技估值涨到20亿美金 (2026-06-25)",
@@ -21435,6 +21772,13 @@
 "std": "AI agents and agent platforms",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Combines multiple third-party generative models into creator tools and a community rather than building its own foundation models.",
+"financials": {
+"period": "May 2026",
+"growth": "~3x YoY",
+"other": "Group ARR ~$300M",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -21494,7 +21838,9 @@
 "website": "",
 "stage": "early",
 "stage_label": "Series A–B",
-"profile": {},
+"profile": {
+"products": "AI agents for digital and physical environments (pre-product)"
+},
 "sources": [
 [
 "TechNode — Ex-Qwen chief's Pragmatik Labs raises funding at $5 billion valuation (2026-11-20)",
@@ -21507,6 +21853,7 @@
 "std": "AI agents and agent platforms",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Agent models led by former Qwen head Lin Junyang. No technical details disclosed.",
 "tier": "early",
 "region": "cn",
 "founders": [
@@ -21555,7 +21902,9 @@
 "website": "shengshu.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Vidu Q video generation, Motus world model, Motubrain robot control model"
+},
 "sources": [
 [
 "Dealroom — ShengShu raises record $500M Series C for China's world model push (2026-07-06)",
@@ -21564,6 +21913,10 @@
 [
 "Yicai Global — Chinese AI startup ShengShu bags $293 million in fundraiser led by Alibaba Cloud (2026-04-10)",
 "https://www2.yicaiglobal.com/news/chinese-ai-startup-shengshu-bags-usd293-million-in-latest-fundraiser-led-by-alibaba-cloud"
+],
+[
+"Dealroom — ShengShu raises record $500M Series C (2026-07-06)",
+"https://dealroom.co/news/137042-shengshu-raises-record-500m-series-c-for-chinas-world-model-push/"
 ]
 ],
 "tags": [],
@@ -21572,6 +21925,7 @@
 "std": "World models and simulation",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Video diffusion models extended into a unified world model for perception, prediction and action in robots.",
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -21618,10 +21972,16 @@
 "website": "tripo3d.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Tripo Studio text- and image-to-3D, P-series game-ready asset model, Project Eden world model"
+},
 "sources": [
 [
 "The Star — Gen-Z gamer builds China's latest AI unicorn (2026-06-02)",
+"https://www.thestar.com.my/business/business-news/2026/06/02/gen-z-gamer-builds-chinas-latest-ai-unicorn"
+],
+[
+"The Star (Bloomberg) — Gen-Z gamer builds China's latest AI unicorn (2026-06-02)",
 "https://www.thestar.com.my/business/business-news/2026/06/02/gen-z-gamer-builds-chinas-latest-ai-unicorn"
 ]
 ],
@@ -21631,6 +21991,11 @@
 "std": "World models and simulation",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Generative 3D models that output low-poly game-ready assets without manual cleanup.",
+"financials": {
+"other": "About 20M users",
+"verify": "S"
+},
 "tier": "growth",
 "region": "cn",
 "founders": [
@@ -27522,10 +27887,16 @@
 "website": "anthropic.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Claude models (Opus, Sonnet, Haiku), Claude apps, Claude Code, Claude API and enterprise platform"
+},
 "sources": [
 [
 "AP via ClickOnDetroit — Anthropic vaults to a $965 billion valuation with new funding as Claude demand surges (2026-05-28)",
+"https://www.clickondetroit.com/business/2026/05/28/anthropic-vaults-to-a-965-billion-valuation-with-new-funding-as-claude-demand-surges/"
+],
+[
+"AP via ClickOnDetroit — Anthropic vaults to a $965 billion valuation (2026-05-28)",
 "https://www.clickondetroit.com/business/2026/05/28/anthropic-vaults-to-a-965-billion-valuation-with-new-funding-as-claude-demand-surges/"
 ]
 ],
@@ -27535,6 +27906,12 @@
 "std": "Frontier model labs",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Frontier large language models trained with a safety focus, strong at coding and agentic work.",
+"financials": {
+"period": "May 2026",
+"other": "Annualized revenue $47B",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -27578,7 +27955,9 @@
 "website": "x.ai",
 "stage": "acq",
 "stage_label": "Acquired",
-"profile": {},
+"profile": {
+"products": "Grok chatbot and models, Grok API, X platform integration"
+},
 "sources": [
 [
 "Fortune — Elon Musk's SpaceX acquires xAI ahead of IPO (2026-02-02)",
@@ -27591,6 +27970,7 @@
 "std": "Frontier model labs",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Frontier models trained on its own large GPU clusters, distributed through X. Now a SpaceX subsidiary.",
 "tier": "other",
 "region": "us",
 "founders": [
@@ -27641,10 +28021,16 @@
 "website": "ssi.inc",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "No product. Research toward safe superintelligence"
+},
 "sources": [
 [
 "SiliconANGLE — SSI gains access to Nvidia Vera Rubin GPUs with Nvidia investment (2026-07-27)",
+"https://siliconangle.com/?p=798095"
+],
+[
+"SiliconANGLE — SSI gains access to Nvidia Vera Rubin GPUs (2026-07)",
 "https://siliconangle.com/?p=798095"
 ]
 ],
@@ -27654,6 +28040,11 @@
 "std": "Frontier model labs",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Undisclosed research program. Compute deal gives access to Nvidia Vera Rubin GPUs.",
+"financials": {
+"other": "Raised more than $7B",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -27736,11 +28127,17 @@
 "website": "thinkingmachines.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Tinker fine-tuning API, Inkling multimodal models (Inkling 2 Mini, Small), Interaction model"
+},
 "sources": [
 [
 "Crypto Briefing — Thinking Machines Lab seeks $40B valuation amid funding talks (2026-09-03)",
 "https://cryptobriefing.com/thinking-machines-lab-40b-valuation/"
+],
+[
+"Thinking Machines Lab — homepage",
+"https://thinkingmachines.ai/"
 ]
 ],
 "tags": [],
@@ -27749,6 +28146,7 @@
 "std": "Frontier model labs",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Multimodal models for human-AI collaboration plus managed infrastructure for customizing open models.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -27797,10 +28195,16 @@
 "website": "reflection.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Open-weight frontier models for enterprise and government (not yet released)"
+},
 "sources": [
 [
 "Crypto Briefing — Nvidia backs Reflection AI with $800M to lead in open-source AI (2026-07-29)",
+"https://cryptobriefing.com/nvidia-reflection-ai-800m-open-source/"
+],
+[
+"Crypto Briefing — Nvidia backs Reflection AI with $800M (2026-07)",
 "https://cryptobriefing.com/nvidia-reflection-ai-800m-open-source/"
 ]
 ],
@@ -27810,6 +28214,7 @@
 "std": "Open models and model platforms",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Reinforcement-learning research roots, now training US-built open-weight frontier models. Compute deal with SpaceX for Nvidia GB300 through 2029.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -27993,7 +28398,9 @@
 "website": "",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "AI scientist and autonomous labs for materials and physical sciences discovery"
+},
 "sources": [
 [
 "Dealroom — Periodic Labs eyes $7B valuation (2026-03-26)",
@@ -28010,6 +28417,7 @@
 "std": "Frontier model labs",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Autonomous robotic labs run thousands of experiments to generate proprietary data for its AI models, targeting superconductors and semiconductor R&D.",
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -28076,7 +28484,9 @@
 "website": "poolside.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Foundation models for software development, coding agents, enterprise deployment"
+},
 "sources": [
 [
 "Newcomer — Sources: Poolside strikes $6 billion deal (2026-08-20)",
@@ -28089,6 +28499,11 @@
 "std": "Frontier model labs",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Trains its own code-focused foundation models. Licensed them non-exclusively to Nvidia.",
+"financials": {
+"other": "Nvidia licensing deal $6B (Aug 2026)",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "news": [],
@@ -28116,7 +28531,9 @@
 "website": "sierra.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "AI customer-service agents, Ghostwriter agent builder, Horizon platform, Compliance Console, voice agents"
+},
 "sources": [
 [
 "CMSWire — Sierra hits $30B valuation on $1.75B Series F (2026-11-23)",
@@ -28129,6 +28546,13 @@
 "std": "AI agents and agent platforms",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Uses several models per agent with automatic model selection and charges per resolved outcome.",
+"financials": {
+"period": "Nov 2026",
+"growth": "ARR doubled $200M to $400M in 5 months",
+"other": "ARR over $400M",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -28173,10 +28597,16 @@
 "website": "cognition.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Devin autonomous coding agent, Windsurf IDE, Devin Auto-Triage, Security Swarm, Automations"
+},
 "sources": [
 [
 "SiliconANGLE — AI coding startup Cognition raises $2B at $48B valuation as revenue nears $900M (2026-09-08)",
+"https://siliconangle.com/2026/09/08/ai-coding-startup-cognition-raises-2b-at-48b-valuation-as-revenue-nears-900m/"
+],
+[
+"SiliconANGLE — Cognition raises $2B at $48B valuation as revenue nears $900M (2026-09-08)",
 "https://siliconangle.com/2026/09/08/ai-coding-startup-cognition-raises-2b-at-48b-valuation-as-revenue-nears-900m/"
 ]
 ],
@@ -28186,6 +28616,13 @@
 "std": "AI agents and agent platforms",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Agent lab that plans, writes, tests and deploys code in sandboxes, combining third-party and in-house models.",
+"financials": {
+"period": "Sep 2026",
+"growth": "from $492M in May 2026",
+"other": "Run-rate revenue close to $900M",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -28230,7 +28667,9 @@
 "website": "cursor.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Cursor AI code editor, coding agent, Composer model, enterprise plans"
+},
 "sources": [
 [
 "The Next Web — Cursor in talks for $2B at $50B valuation (2026-04-18)",
@@ -28247,6 +28686,13 @@
 "std": "AI agents and agent platforms",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "VS Code fork with its own Composer coding model plus lower-cost external models for multi-file edits and self-correcting agent loops.",
+"financials": {
+"period": "Feb 2026",
+"growth": "from $1B in Nov 2025",
+"other": "ARR $2B",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -28318,7 +28764,9 @@
 "website": "harvey.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Legal AI platform (Vault, Knowledge, Agents, Review Tables), Contract Intelligence, MCP connectors"
+},
 "sources": [
 [
 "Harvey — Harvey raises $550M at a $15.5B valuation (2026-09-09)",
@@ -28331,6 +28779,11 @@
 "std": "AI agents and agent platforms",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Legal agents and workflows on frontier models, plus its own post-trained open-weight model and a legal agent benchmark.",
+"financials": {
+"other": "Used by 80% of Am Law 100",
+"verify": "V"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -28388,7 +28841,9 @@
 "website": "decagon.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "AI customer-service agents for voice, chat and email, Agent Operating Procedures, testing and insights tools"
+},
 "sources": [
 [
 "Decagon — Series D announcement (2026-01-27)",
@@ -28401,6 +28856,11 @@
 "std": "AI agents and agent platforms",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Agent Operating Procedures (AOPs) let businesses define agent workflows in natural language.",
+"financials": {
+"other": "100+ new enterprise customers in fiscal year",
+"verify": "V"
+},
 "tier": "growth",
 "region": "us",
 "news": [],
@@ -28428,10 +28888,16 @@
 "website": "replit.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Replit Agent 4, cloud IDE, hosting, managed SQL database, App Storage, security scanner"
+},
 "sources": [
 [
 "SiliconANGLE — Vibe coding startup Replit closes $400M round at $9B valuation (2026-03-12)",
+"https://siliconangle.com/2026/03/12/vibe-coding-startup-replit-closes-400m-round-9b-valuation/"
+],
+[
+"SiliconANGLE — Replit closes $400M round at $9B valuation (2026-03-12)",
 "https://siliconangle.com/2026/03/12/vibe-coding-startup-replit-closes-400m-round-9b-valuation/"
 ]
 ],
@@ -28441,6 +28907,11 @@
 "std": "AI agents and agent platforms",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Agent that generates, runs and deploys full apps on Replit-managed cloud infrastructure from natural-language prompts.",
+"financials": {
+"other": "Used at 85% of Fortune 500",
+"verify": "S"
+},
 "tier": "growth",
 "region": "us",
 "news": [],
@@ -28468,7 +28939,9 @@
 "website": "perplexity.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Perplexity answer engine, Comet agentic browser, Comet Plus, Pro and Max subscriptions, API"
+},
 "sources": [
 [
 "Tech Times — Perplexity raises $200 million for Comet AI browser (2026-06-08)",
@@ -28481,6 +28954,7 @@
 "std": "AI agents and agent platforms",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Retrieval-augmented answer engine over live web search, extended into a browser agent that acts across pages.",
 "tier": "growth",
 "region": "us",
 "news": [],
@@ -28508,7 +28982,9 @@
 "website": "genspark.ai",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Genspark Super Agent, Claw, AI Workspace, AgentBase, Genspark for Business with Office plugins"
+},
 "sources": [
 [
 "Business Wire — Genspark extends Series B to $485M at $2.6B valuation (2026-06-17)",
@@ -28521,6 +28997,13 @@
 "std": "AI agents and agent platforms",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Orchestrates 70+ AI models to turn business objectives into finished deliverables.",
+"financials": {
+"period": "Q1 2026",
+"growth": "+$150M ARR in Q1 2026",
+"other": "ARR $250M",
+"verify": "V"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -28564,7 +29047,9 @@
 "website": "glean.com",
 "stage": "late",
 "stage_label": "Series C+ / growth",
-"profile": {},
+"profile": {
+"products": "Glean Assistant, Glean Agents, enterprise search, connectors, Glean Protect, APIs"
+},
 "sources": [
 [
 "Glean — Glean raises $150M Series F at $7.2B valuation (2025-06-10)",
@@ -28577,6 +29062,12 @@
 "std": "AI agents and agent platforms",
 "group": "models",
 "old_layer": "compute",
+"core_tech": "Enterprise knowledge graph over 100+ SaaS connectors that respects source permissions and grounds AI answers and agents.",
+"financials": {
+"period": "Jun 2025",
+"other": "ARR over $100M",
+"verify": "V"
+},
 "tier": "growth",
 "region": "us",
 "founders": [
@@ -66028,6 +66519,10 @@
 "https://thenextweb.com/news/universal-robots-and-scale-ai-launch-the-ur-ai-trainer"
 ],
 [
+"Scale AI — Physical AI",
+"https://scale.com/physical-ai"
+],
+[
 "Wikipedia — Scale AI",
 "https://en.wikipedia.org/wiki/Scale_AI"
 ],
@@ -66056,6 +66551,10 @@
 "https://sacra.com/c/encord"
 ],
 [
+"Encord — homepage",
+"https://encord.com/"
+],
+[
 "UKTN — Encord founder Ulrik Stig Hansen interview (2022-04-08)",
 "https://www.uktech.news/news/founder-interviews/encord-founder-ulrik-stig-hansen-20220408"
 ],
@@ -66070,6 +66569,10 @@
 [
 "The Robot Report — Foxglove raises $40M (12 Nov 2025)",
 "https://www.therobotreport.com/foxglove-raises-40m-scale-data-platform-roboticists/"
+],
+[
+"Foxglove — homepage",
+"https://foxglove.dev/"
 ],
 [
 "TechCrunch — Foxglove raises $16M to build dev infrastructure for robots (2022-10-11)",
@@ -66096,7 +66599,15 @@
 "https://en.wikipedia.org/wiki/Roboflow"
 ],
 [
+"Roboflow — homepage",
+"https://roboflow.com/"
+],
+[
 "Hugging Face — LeRobot organisation page (accessed Dec 2026)",
+"https://huggingface.co/lerobot"
+],
+[
+"Hugging Face — LeRobot organization page",
 "https://huggingface.co/lerobot"
 ],
 [
@@ -66118,6 +66629,10 @@
 [
 "Reuters via Yahoo Finance — World Labs raises $1B (Feb 18, 2026)",
 "https://finance.yahoo.com/news/ai-pioneer-fei-fei-lis-202957884.html"
+],
+[
+"World Labs — homepage",
+"https://www.worldlabs.ai/"
 ],
 [
 "TechCrunch — Runway raises $315M at $5.3B valuation (2026-02-10)",
@@ -66208,12 +66723,12 @@
 "https://theaiinsider.tech/2026/10/07/safeworld-emerges-from-stealth-with-12-2m-in-funding-to-build-robot-safety-simulation-software/"
 ],
 [
-"TechCrunch — Can SafeWorld convince people gen-AI robots won't hurt them (2026-10-05)",
-"https://techcrunch.com/2026/10/05/can-safeworld-convince-people-that-gen-ai-robots-wont-hurt-them/"
-],
-[
 "Robotics and Automation News — SafeWorld emerges from stealth with $12.2M (2026-10-05)",
 "https://roboticsandautomationnews.com/2026/10/05/safeworld-emerges-from-stealth-with-12-2-million-to-develop-robot-safety-simulation-technology/105530/"
+],
+[
+"TechCrunch — Can SafeWorld convince people gen-AI robots won't hurt them (2026-10-05)",
+"https://techcrunch.com/2026/10/05/can-safeworld-convince-people-that-gen-ai-robots-wont-hurt-them/"
 ],
 [
 "The AI Insider — Robocurve raises $10M seed (Sep 15, 2026)",
@@ -66221,6 +66736,10 @@
 ],
 [
 "Y Combinator — Robocurve company page (S26)",
+"https://www.ycombinator.com/companies/robocurve"
+],
+[
+"Y Combinator — Robocurve",
 "https://www.ycombinator.com/companies/robocurve"
 ],
 [
@@ -66236,6 +66755,10 @@
 "https://www.therobotreport.com/fort-robotics-takes-safety-stack-public-via-spac-merger/"
 ],
 [
+"The Robot Report — FORT Robotics takes safety stack public via SPAC merger (2026-08)",
+"https://www.therobotreport.com/fort-robotics-takes-safety-stack-public-via-spac-merger/"
+],
+[
 "The Robot Report — FORT Robotics takes safety stack public via SPAC merger",
 "https://www.therobotreport.com/fort-robotics-takes-safety-stack-public-via-spac-merger/"
 ],
@@ -66246,6 +66769,10 @@
 [
 "Calcalist — Foretellix tag page (incl. Jan 2026 layoffs)",
 "https://www.calcalistech.com/tags/Foretellix"
+],
+[
+"Foretellix — homepage",
+"https://www.foretellix.com/"
 ],
 [
 "TechCrunch — Foretellix raises $85M (2023-12-05)",
@@ -66644,6 +67171,14 @@
 "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/"
 ],
 [
+"DeepMind — Gemini Robotics",
+"https://deepmind.google/models/gemini-robotics/"
+],
+[
+"SEC EDGAR — Alphabet Q3 2026 earnings release (Exhibit 99.1)",
+"https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm"
+],
+[
 "The Robot Report — NVIDIA launches GR00T 2, Isaac Lab 3.0 at CoRL (2026-11-09)",
 "https://www.therobotreport.com/nvidia-launches-gr00t-2-isaac-lab-3-0-corl/"
 ],
@@ -66654,6 +67189,10 @@
 [
 "Dataconomy — NVIDIA launches Newton 1.0 (2026-03-17)",
 "https://dataconomy.com/2026/03/17/nvidia-launches-newton-1-0-physics-engine-for-industrial-robot-training/"
+],
+[
+"SEC EDGAR — NVIDIA Q3 FY2027 results release",
+"https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm"
 ],
 [
 "Fortune — OpenAI disbands robotics team as its general models start running robots (Nov 13, 2026)",
@@ -66672,8 +67211,16 @@
 "https://www.therundown.ai/news/openai-altman-humanoid-robots-hardware-training-data"
 ],
 [
+"Semafor — OpenAI revenue set to top $40 billion (2026-08-14)",
+"https://semafor.com/article/08/14/2026/openai-revenue-set-to-top-40-billion"
+],
+[
 "Amazon Science — homepage (Fauna Robotics job listing)",
 "https://amazon.science"
+],
+[
+"SEC EDGAR — Amazon Q3 2026 earnings release (Exhibit 99.1)",
+"https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000038/amzn-20260930xex991.htm"
 ],
 [
 "TechCrunch — Meta buys robotics startup to bolster humanoid AI ambitions (May 2026)",
@@ -66684,12 +67231,20 @@
 "https://www.engadget.com/2162606/meta-acquires-assured-robot-intelligence-humanoid-ai/"
 ],
 [
+"Meta Investor Relations — Meta Reports Third Quarter 2026 Results (2026-10-21)",
+"https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+],
+[
 "Microsoft Research — Rho-alpha announcement",
 "https://www.microsoft.com/en-us/research/?p=1159224"
 ],
 [
 "TechRadar — Microsoft unveils first robotics model (2026-01-25)",
 "https://www.techradar.com/pro/microsoft-unveils-first-robotics-model-targeted-at-boosting-physical-ai-in-a-bid-to-free-robots-from-the-production-line"
+],
+[
+"Microsoft Investor Relations — FY27 Q1 press release",
+"https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
 ],
 [
 "TechCrunch — Korea's biggest manufacturers back Config (11 May 2026)",
@@ -66712,12 +67267,12 @@
 "https://www.therobotreport.com/general-intuition-raises-320m-uses-video-game-data-train-robots/"
 ],
 [
-"TechCrunch — General Intuition's $2.3B bet on video games (2026-06-25)",
-"https://techcrunch.com/2026/06/25/general-intuitions-2-3b-bet-that-video-games-can-train-ai-agents-for-the-real-world/"
-],
-[
 "The Robot Report — General Intuition raises $320M",
 "https://www.therobotreport.com/general-intuition-raises-320m-uses-video-game-data-train-robots/"
+],
+[
+"TechCrunch — General Intuition's $2.3B bet on video games (2026-06-25)",
+"https://techcrunch.com/2026/06/25/general-intuitions-2-3b-bet-that-video-games-can-train-ai-agents-for-the-real-world/"
 ],
 [
 "Venture Kick — USD 16M for Mimic Robotics (2025-11-03)",
@@ -66784,12 +67339,20 @@
 "https://mila.quebec/en/news/mila-and-inovia-capital-are-partnering-to-launch-the-venture-scientist-fund-propelling-canadas"
 ],
 [
+"Mila — homepage",
+"https://mila.quebec/en"
+],
+[
 "PR Newswire via Kyodo — LawZero receives up to CAD 300M from Canada and Germany (2026-09-16)",
 "https://kyodonewsprwire.jp/release/202609176095"
 ],
 [
 "LawZero — Yoshua Bengio launches LawZero (2025-06-03)",
 "https://lawzero.org/en/news/yoshua-bengio-launches-lawzero-new-nonprofit-advancing-safe-design-ai"
+],
+[
+"LawZero — homepage",
+"https://lawzero.org/en"
 ],
 [
 "HKEXnews — Horizon Robotics 2026 interim results announcement (Aug 31, 2026)",
@@ -67084,6 +67647,10 @@
 "https://solanacompass.com/news/doosan-robotics-and-peaq-partner-on-physical-ai-bringing-industrial-cobots"
 ],
 [
+"peaq — homepage",
+"https://www.peaq.xyz/"
+],
+[
 "The Block — DePIN layer 1 peaq raises $15M pre-launch (2024-03)",
 "https://www.theblock.co/amp/post/285001/depin-layer-1-peaq-raises-15-million-in-pre-launch-funding"
 ],
@@ -67094,6 +67661,10 @@
 [
 "KuCoin News — XMAQUINA launches on-chain market for pre-IPO humanoid equity (25 May 2026)",
 "https://www.kucoin.com/news/flash/xmaquina-launches-on-chain-market-for-pre-ipo-humanoid-robot-equity"
+],
+[
+"XMAQUINA — homepage",
+"https://www.xmaquina.io/"
 ],
 [
 "Waymo — Waymo raises USD16 billion investment round (2026-02-02)",
@@ -67316,8 +67887,16 @@
 "https://www.caixinglobal.com/2026-01-08/chinas-zhipu-ai-jumps-in-hong-kong-debut-102401610.html"
 ],
 [
+"Caixin Global — Zhipu revenue rises nearly 400% as cloud business gains ground (2026-09-01)",
+"https://www.caixinglobal.com/2026-09-01/zhipu-revenue-rises-nearly-400-as-cloud-business-gains-ground-102480471.html"
+],
+[
 "TechNode — MiHoYo-backed AI firm MiniMax jumps on Hong Kong debut, market value tops $11.5 billion (2026-01-09)",
 "https://technode.com/2026/01/09/mihoyo-backed-ai-firm-minimax-jumps-on-hong-kong-debut-market-value-tops-11-5-billion/"
+],
+[
+"MiniMax — MiniMax Announces First Half 2026 Financial Results (2026-08-26)",
+"https://www.minimax.io/news/minimax-announces-first-half-2026-financial-results-1787744160"
 ],
 [
 "TrendForce — DeepSeek completes first funding round, raises over CNY 50 billion at valuation above CNY 330 billion (2026-06-17)",
@@ -67341,6 +67920,10 @@
 ],
 [
 "Caixin Global — StepFun raises $717 million, outpacing newly listed AI rivals (2026-01-26)",
+"https://www.caixinglobal.com/2026-01-26/stepfun-raises-717-million-outpacing-newly-listed-ai-rivals-102408206.html"
+],
+[
+"Caixin Global — StepFun raises $717 million (2026-01-26)",
 "https://www.caixinglobal.com/2026-01-26/stepfun-raises-717-million-outpacing-newly-listed-ai-rivals-102408206.html"
 ],
 [
@@ -67369,6 +67952,14 @@
 ],
 [
 "eWeek — Alibaba's Qwen Passes 3 Billion Downloads, Ahead of Meta and Google (2026-08-18)",
+"https://www.eweek.com/news/alibaba-qwen-3-billion-downloads-apac-china/"
+],
+[
+"Alibaba Cloud — Alibaba's Full-Stack AI Drives Continued Cloud Growth Acceleration (2026-11)",
+"https://www.alibabacloud.com/blog/alibabas-full-stack-ai-drives-continued-cloud-growth-acceleration-as-adoption-deepens_603826"
+],
+[
+"eWeek — Alibaba's Qwen Passes 3 Billion Downloads (2026-08-18)",
 "https://www.eweek.com/news/alibaba-qwen-3-billion-downloads-apac-china/"
 ],
 [
@@ -67420,7 +68011,15 @@
 "https://www2.yicaiglobal.com/news/chinese-ai-startup-shengshu-bags-usd293-million-in-latest-fundraiser-led-by-alibaba-cloud"
 ],
 [
+"Dealroom — ShengShu raises record $500M Series C (2026-07-06)",
+"https://dealroom.co/news/137042-shengshu-raises-record-500m-series-c-for-chinas-world-model-push/"
+],
+[
 "The Star — Gen-Z gamer builds China's latest AI unicorn (2026-06-02)",
+"https://www.thestar.com.my/business/business-news/2026/06/02/gen-z-gamer-builds-chinas-latest-ai-unicorn"
+],
+[
+"The Star (Bloomberg) — Gen-Z gamer builds China's latest AI unicorn (2026-06-02)",
 "https://www.thestar.com.my/business/business-news/2026/06/02/gen-z-gamer-builds-chinas-latest-ai-unicorn"
 ],
 [
@@ -68256,6 +68855,10 @@
 "https://www.clickondetroit.com/business/2026/05/28/anthropic-vaults-to-a-965-billion-valuation-with-new-funding-as-claude-demand-surges/"
 ],
 [
+"AP via ClickOnDetroit — Anthropic vaults to a $965 billion valuation (2026-05-28)",
+"https://www.clickondetroit.com/business/2026/05/28/anthropic-vaults-to-a-965-billion-valuation-with-new-funding-as-claude-demand-surges/"
+],
+[
 "Fortune — Elon Musk's SpaceX acquires xAI ahead of IPO (2026-02-02)",
 "https://fortune.com/2026/02/02/elon-musk-spacex-xai-ipo-trillion/"
 ],
@@ -68264,11 +68867,23 @@
 "https://siliconangle.com/?p=798095"
 ],
 [
+"SiliconANGLE — SSI gains access to Nvidia Vera Rubin GPUs (2026-07)",
+"https://siliconangle.com/?p=798095"
+],
+[
 "Crypto Briefing — Thinking Machines Lab seeks $40B valuation amid funding talks (2026-09-03)",
 "https://cryptobriefing.com/thinking-machines-lab-40b-valuation/"
 ],
 [
+"Thinking Machines Lab — homepage",
+"https://thinkingmachines.ai/"
+],
+[
 "Crypto Briefing — Nvidia backs Reflection AI with $800M to lead in open-source AI (2026-07-29)",
+"https://cryptobriefing.com/nvidia-reflection-ai-800m-open-source/"
+],
+[
+"Crypto Briefing — Nvidia backs Reflection AI with $800M (2026-07)",
 "https://cryptobriefing.com/nvidia-reflection-ai-800m-open-source/"
 ],
 [
@@ -68300,6 +68915,10 @@
 "https://siliconangle.com/2026/09/08/ai-coding-startup-cognition-raises-2b-at-48b-valuation-as-revenue-nears-900m/"
 ],
 [
+"SiliconANGLE — Cognition raises $2B at $48B valuation as revenue nears $900M (2026-09-08)",
+"https://siliconangle.com/2026/09/08/ai-coding-startup-cognition-raises-2b-at-48b-valuation-as-revenue-nears-900m/"
+],
+[
 "The Next Web — Cursor in talks for $2B at $50B valuation (2026-04-18)",
 "https://thenextweb.com/news/cursor-anysphere-2-billion-funding-50-billion-valuation-ai-coding"
 ],
@@ -68317,6 +68936,10 @@
 ],
 [
 "SiliconANGLE — Vibe coding startup Replit closes $400M round at $9B valuation (2026-03-12)",
+"https://siliconangle.com/2026/03/12/vibe-coding-startup-replit-closes-400m-round-9b-valuation/"
+],
+[
+"SiliconANGLE — Replit closes $400M round at $9B valuation (2026-03-12)",
 "https://siliconangle.com/2026/03/12/vibe-coding-startup-replit-closes-400m-round-9b-valuation/"
 ],
 [

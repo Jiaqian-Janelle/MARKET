@@ -1803,6 +1803,1278 @@
   ],
   "verify": "S"
  },
+ "c-mecka-ai": {
+  "id": "c-mecka-ai",
+  "name": "Mecka AI",
+  "website": "mecka.ai",
+  "products": "Human motion data collection for robot training, model integration and training services for robotics firms",
+  "core_tech": "Captures human motion with custom body sensors and iPhones instead of teleoperation. Custom capture hardware is built in Shenzhen.",
+  "financials": {
+   "period": "Jun 2026",
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "Projected annual run rate $100M from signed contracts"
+  },
+  "sources": [
+   [
+    "Fortune — Mecka AI raises $60M Series A for robotics training data (2026-06-01)",
+    "https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-xdof": {
+  "id": "c-xdof",
+  "name": "XDOF",
+  "website": "xdof.ai",
+  "products": "Robot data pipelines, teleoperation and collection tools, data cleaning and annotation, ABC manipulation dataset",
+  "core_tech": "End-to-end robot training data stack covering teleoperation rigs, wearable egocentric capture and annotation tooling. Co-founder worked on the low-cost GELLO teleoperation system.",
+  "financials": {
+   "period": "Jun 2026",
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "About 20 customers incl. several frontier AI labs"
+  },
+  "sources": [
+   [
+    "TechCrunch — Some AI labs are already paying XDOF to collect robot data (2026-06-17)",
+    "https://techcrunch.com/2026/06/17/collecting-robot-training-data-is-dirty-unglamorous-work-some-ai-labs-are-already-paying-xdof-to-do-it/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-scale-ai-physical-ai": {
+  "id": "c-scale-ai-physical-ai",
+  "name": "Scale AI (Physical AI)",
+  "website": "scale.com",
+  "products": "Physical AI Data Engine: robot data factories, teleoperated bimanual collection, Scale Harness egocentric capture, annotation, dataset validation",
+  "core_tech": "Global collection network plus robotless egocentric capture and teleoperation rigs. Datasets are validated by internal policy fine-tuning and evaluation before delivery.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "1,000+ hours of demonstration data collected daily"
+  },
+  "sources": [
+   [
+    "Scale AI — Physical AI",
+    "https://scale.com/physical-ai"
+   ]
+  ],
+  "verify": "C"
+ },
+ "c-build-ai": {
+  "id": "c-build-ai",
+  "name": "Build AI",
+  "website": "build.ai",
+  "products": "Egocentric factory-worker video datasets (open-source Egocentric-100K) for robot training",
+  "core_tech": "Head-mounted cameras capture first-person video of factory workers in Southeast Asia to show hand-object interactions and task order at scale.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "Egocentric-100K: 100,000+ hours from 14,228 workers"
+  },
+  "sources": [
+   [
+    "Mike Kalil — The teenager who built the world's largest human-labor dataset",
+    "https://mikekalil.com/blog/build-ai-ecocentric-100k-dataset/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-encord": {
+  "id": "c-encord",
+  "name": "Encord",
+  "website": "encord.com",
+  "products": "Multimodal annotation (video, LiDAR, audio), data curation and indexing, RLHF and evaluation, data agents, data collection services",
+  "core_tech": "Multimodal data layer for physical AI with embedding-based search and model-in-the-loop curation. API and SDK first, data stays in the customer cloud.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "300+ AI teams as customers"
+  },
+  "sources": [
+   [
+    "Encord — homepage",
+    "https://encord.com/"
+   ]
+  ],
+  "verify": "C"
+ },
+ "c-foxglove": {
+  "id": "c-foxglove",
+  "name": "Foxglove",
+  "website": "foxglove.dev",
+  "products": "Robotics observability platform: visualization, Foxlet recording upload, automations, semantic search, datasets, remote access",
+  "core_tech": "Built around MCAP, its open-source robotics log format, with SDKs in C++, Python and Rust and cloud or on-prem storage.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": null
+  },
+  "sources": [
+   [
+    "Foxglove — homepage",
+    "https://foxglove.dev/"
+   ]
+  ],
+  "verify": "C"
+ },
+ "c-roboflow": {
+  "id": "c-roboflow",
+  "name": "Roboflow",
+  "website": "roboflow.com",
+  "products": "Vision AI platform: annotate, train, deploy, workflows, inference, Universe dataset hub, RF-DETR models, supervision library",
+  "core_tech": "End-to-end computer vision tooling with cloud and edge inference, its own RF-DETR detector and widely used open-source libraries.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "2M+ developers. Used by over half the Fortune 100"
+  },
+  "sources": [
+   [
+    "Roboflow — homepage",
+    "https://roboflow.com/"
+   ]
+  ],
+  "verify": "C"
+ },
+ "c-hugging-face-lerobot": {
+  "id": "c-hugging-face-lerobot",
+  "name": "Hugging Face LeRobot",
+  "website": "huggingface.co",
+  "products": "LeRobot open-source library, robot policies (ACT, Diffusion, SmolVLA), datasets, SO-101 arm, LeLab GUI, EnvHub simulation",
+  "core_tech": "Standard open-source stack for recording, training and deploying robot policies with shared dataset format on the Hugging Face Hub.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "87 models and 196 datasets in the LeRobot org"
+  },
+  "sources": [
+   [
+    "Hugging Face — LeRobot organization page",
+    "https://huggingface.co/lerobot"
+   ]
+  ],
+  "verify": "C"
+ },
+ "c-world-labs": {
+  "id": "c-world-labs",
+  "name": "World Labs",
+  "website": "worldlabs.ai",
+  "products": "Marble world generator, Atlas world model, Viewfinder, Chisel, Splats to Mesh, Relight, developer API",
+  "core_tech": "World models that reconstruct and generate explorable, editable 3D scenes from images, using Gaussian splats as the scene representation.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": null
+  },
+  "sources": [
+   [
+    "World Labs — homepage",
+    "https://www.worldlabs.ai/"
+   ]
+  ],
+  "verify": "C"
+ },
+ "c-runway": {
+  "id": "c-runway",
+  "name": "Runway",
+  "website": "runwayml.com",
+  "products": "Gen-4.5 video model, Aleph editing, Act-One, GWM-1 world models (Worlds, Avatars, Robotics), Praxis-1 robot action model, Runway Agent",
+  "core_tech": "Proprietary video generation models extended into general world models that simulate robot actions. Runs on CoreWeave GB300 NVL72 systems.",
+  "financials": {
+   "period": "Aug 2026",
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "ARR ~$200M (Sacra estimate)"
+  },
+  "sources": [
+   [
+    "Sacra — Runway",
+    "https://www.sacra.com/c/runway"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-decart": {
+  "id": "c-decart",
+  "name": "Decart",
+  "website": "decart.ai",
+  "products": "Lucy real-time world model, Oasis physical-AI world model, DOS inference and training stack",
+  "core_tech": "Real-time generative world models with sub-30ms response, served by its own optimization stack across Nvidia GPUs, Google TPUs and AWS Trainium.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "Total funding over $450M (May 2026)"
+  },
+  "sources": [
+   [
+    "The Next Web — Decart raises $300M led by Radical Ventures (2026-05)",
+    "https://thenextweb.com/news/decart-300-million-radical-ventures-world-models"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-odyssey": {
+  "id": "c-odyssey",
+  "name": "Odyssey",
+  "website": "odyssey.systems",
+  "products": "Interactive video world models for game creation and robotics",
+  "core_tech": "Generates interactive video worlds from text, trained on real-world footage gathered by camera backpacks. Models optimized for AWS Trainium.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "$337M raised to date"
+  },
+  "sources": [
+   [
+    "TechCrunch — World model maker Odyssey nabs $1.45B valuation (2026-06-17)",
+    "https://techcrunch.com/2026/06/17/world-model-maker-odyssey-nabs-1-45b-valuation-backed-by-amazon-and-other-big-names/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-applied-intuition": {
+  "id": "c-applied-intuition",
+  "name": "Applied Intuition",
+  "website": "appliedintuition.com",
+  "products": "Simian scenario simulation, Spectral sensor simulation, Basis data management, Strata test analytics, vehicle OS and autonomy software",
+  "core_tech": "Physics-accurate simulation and validation toolchain for autonomous systems that integrates with ROS 2, AUTOSAR and Nvidia DRIVE.",
+  "financials": {
+   "period": "FY2025",
+   "revenue": null,
+   "growth": "+100% YoY",
+   "profit": null,
+   "other": "ARR ~$830M (Sacra estimate)"
+  },
+  "sources": [
+   [
+    "Sacra — Applied Intuition",
+    "https://sacra.com/c/applied-intuition/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-safeworld": {
+  "id": "c-safeworld",
+  "name": "SafeWorld",
+  "website": "safeworld.ai",
+  "products": "Robot safety testing and simulation platform",
+  "core_tech": "Browser-built test scenarios from incidents, standards and robot logs, run across thousands of variations with reactive human motion, rerun after each software update.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "Seed funding $12.2M (Oct 2026)"
+  },
+  "sources": [
+   [
+    "Robotics and Automation News — SafeWorld emerges from stealth with $12.2M (2026-10-05)",
+    "https://roboticsandautomationnews.com/2026/10/05/safeworld-emerges-from-stealth-with-12-2-million-to-develop-robot-safety-simulation-technology/105530/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-robocurve": {
+  "id": "c-robocurve",
+  "name": "Robocurve",
+  "website": "robocurve.org",
+  "products": "Inspect Robots open-source evaluation framework, independent real-robot benchmarks and audits",
+  "core_tech": "Scores robot models on reproducible tests run on physical hardware rather than in simulation or demo videos.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": null
+  },
+  "sources": [
+   [
+    "Y Combinator — Robocurve",
+    "https://www.ycombinator.com/companies/robocurve"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-fort-robotics": {
+  "id": "c-fort-robotics",
+  "name": "FORT Robotics",
+  "website": "fortrobotics.com",
+  "products": "Trust Layer safety platform, Wireless E-Stop Pro, safety controllers, FORT 2.61 software, Mapless AI teleoperation",
+  "core_tech": "SIL 3 (IEC 61508) certified wireless safety stack backed by 25 patents, part of the Nvidia Halos for Robotics ecosystem.",
+  "financials": {
+   "period": "FY2025",
+   "revenue": null,
+   "growth": "+62% YoY",
+   "profit": null,
+   "other": "Gross margin 66% · 19,500+ units deployed"
+  },
+  "sources": [
+   [
+    "The Robot Report — FORT Robotics takes safety stack public via SPAC merger (2026-08)",
+    "https://www.therobotreport.com/fort-robotics-takes-safety-stack-public-via-spac-merger/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-foretellix": {
+  "id": "c-foretellix",
+  "name": "Foretellix",
+  "website": "foretellix.com",
+  "products": "Foretify Toolchain, Foretify Evaluate, Foretify Generate",
+  "core_tech": "Scenario-based verification and data automation for AI driving stacks: curates real drives, generates synthetic variations and measures coverage of corner cases.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": null
+  },
+  "sources": [
+   [
+    "Foretellix — homepage",
+    "https://www.foretellix.com/"
+   ]
+  ],
+  "verify": "C"
+ },
+ "c-config": {
+  "id": "c-config",
+  "name": "Config",
+  "website": "config.inc",
+  "products": "Catalog of human and robot manipulation datasets, Loop collection-to-deployment platform, CFG-1 bimanual model",
+  "core_tech": "Conversion Engine maps human demonstrations to robot-ready trajectories for a given gripper and arm. Own 2B-parameter CFG-1 model.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "200,000+ hours of data in catalog"
+  },
+  "sources": [
+   [
+    "Sacra — Config",
+    "https://sacra.com/c/config"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-general-intuition": {
+  "id": "c-general-intuition",
+  "name": "General Intuition",
+  "website": null,
+  "products": "World models and action models for agents, API (planned)",
+  "core_tech": "Trains on billions of action-labelled gameplay clips from Medal, recording which buttons players press and when.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "Total funding $454M"
+  },
+  "sources": [
+   [
+    "The Robot Report — General Intuition raises $320M",
+    "https://www.therobotreport.com/general-intuition-raises-320m-uses-video-game-data-train-robots/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-moonshot-ai": {
+  "id": "c-moonshot-ai",
+  "name": "Moonshot AI (月之暗面)",
+  "website": "moonshot.cn",
+  "products": "Kimi assistant, Kimi K2.5 and later open-weight models, API",
+  "core_tech": "Open-weight large language models with long context and agentic capabilities, sold through API and the Kimi consumer app.",
+  "financials": {
+   "period": "Apr 2026",
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "ARR over $200M"
+  },
+  "sources": [
+   [
+    "TechNode — Kimi reaches $30 billion valuation after sixfold increase in half a year (2026-06-08)",
+    "https://technode.com/2026/06/08/kimi-reaches-30-billion-valuation-after-sixfold-increase-in-half-a-year/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-zhipu-ai-z-ai": {
+  "id": "c-zhipu-ai-z-ai",
+  "name": "Zhipu AI (Z.ai · 智谱)",
+  "website": "z.ai",
+  "products": "GLM models (GLM-5.3, GLM-5.3-Flash), API and cloud MaaS, AutoGLM agents, chat app",
+  "core_tech": "Develops the GLM foundation model family in-house, with API services making up most of revenue.",
+  "financials": {
+   "period": "H1 2026",
+   "revenue": "CNY 954M",
+   "growth": "+399.7% YoY",
+   "profit": "net loss CNY 2.1B",
+   "other": "ARR $1.6B (Aug 2026) · API 86.5% of revenue"
+  },
+  "sources": [
+   [
+    "Caixin Global — Zhipu revenue rises nearly 400% as cloud business gains ground (2026-09-01)",
+    "https://www.caixinglobal.com/2026-09-01/zhipu-revenue-rises-nearly-400-as-cloud-business-gains-ground-102480471.html"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-minimax": {
+  "id": "c-minimax",
+  "name": "MiniMax (稀宇科技)",
+  "website": "minimax.io",
+  "products": "M3 language models, Hailuo video, Speech models, MiniMax Code, open platform API",
+  "core_tech": "Full-stack multimodal foundation models across text, speech and video, with an open-weight H3 video model.",
+  "financials": {
+   "period": "H1 2026",
+   "revenue": "$116.6M",
+   "growth": "+283.1% YoY",
+   "profit": "net loss $358.0M",
+   "other": "gross margin 17.9% · cash $1.32B"
+  },
+  "sources": [
+   [
+    "MiniMax — MiniMax Announces First Half 2026 Financial Results (2026-08-26)",
+    "https://www.minimax.io/news/minimax-announces-first-half-2026-financial-results-1787744160"
+   ]
+  ],
+  "verify": "V"
+ },
+ "c-deepseek": {
+  "id": "c-deepseek",
+  "name": "DeepSeek (深度求索)",
+  "website": "deepseek.com",
+  "products": "DeepSeek-V4 Pro and V4 Flash open-weight models, chat app, API",
+  "core_tech": "Mixture-of-experts models (V4 Pro 1.6T total, 49B active) with 1M-token context and a new cost-cutting sparse attention mechanism.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": null
+  },
+  "sources": [
+   [
+    "Caixin Global — DeepSeek launches new AI model as funding rumors spread (2026-04-27)",
+    "https://www.caixinglobal.com/2026-04-27/deepseek-launches-new-ai-model-as-funding-rumors-spread-102438294.html"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-stepfun": {
+  "id": "c-stepfun",
+  "name": "StepFun (阶跃星辰)",
+  "website": "stepfun.com",
+  "products": "Step foundation models, multimodal and audio models, on-device AI for phones (Honor, Oppo, ZTE) and car cockpits",
+  "core_tech": "In-house multimodal foundation models integrated with device hardware. Released 29 models by end of 2025.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": null
+  },
+  "sources": [
+   [
+    "Caixin Global — StepFun raises $717 million (2026-01-26)",
+    "https://www.caixinglobal.com/2026-01-26/stepfun-raises-717-million-outpacing-newly-listed-ai-rivals-102408206.html"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-baichuan-ai": {
+  "id": "c-baichuan-ai",
+  "name": "Baichuan AI (百川智能)",
+  "website": "baichuan-ai.com",
+  "products": "Healthcare AI for diagnostic reasoning, medical records and patient consultation (AI doctor)",
+  "core_tech": "Large language models specialised for medicine after exiting finance, education and consumer apps in 2025.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": null
+  },
+  "sources": [
+   [
+    "TMTPost — Sole Survivor: Inside Wang Xiaochuan's Lone Gamble on Healthcare AI (2026-07-28)",
+    "https://www.tmtpost.com/8082100.html"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-modelbest": {
+  "id": "c-modelbest",
+  "name": "ModelBest (面壁智能)",
+  "website": "modelbest.cn",
+  "products": "MiniCPM on-device models, SuperMate car cockpit, on-device AI for Samsung Galaxy AI China, robot partners",
+  "core_tech": "Small-parameter models that run locally on phones, cars and robots without cloud compute.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": null
+  },
+  "sources": [
+   [
+    "36Kr Japan — ModelBest valuation tops CNY 20 billion, supplies Samsung (2026-07-24)",
+    "https://36kr.jp/499402/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-alibaba-qwen": {
+  "id": "c-alibaba-qwen",
+  "name": "Alibaba Qwen (通义千问)",
+  "website": "qwen.ai",
+  "products": "Qwen open-weight models (Qwen4-Max, Qwen3.8), Qwen app, Qwen Go! agent, Alibaba Cloud Model Studio",
+  "core_tech": "Broad open-weight model family under Apache 2.0, the most downloaded and fine-tuned base on Hugging Face.",
+  "financials": {
+   "period": "Sep 2026 quarter",
+   "revenue": "AI Cloud revenue CNY 61.0B",
+   "growth": "+53% YoY",
+   "profit": "cloud adjusted EBITA CNY 8.8B",
+   "other": "Qwen 3B+ cumulative downloads (Aug 2026)"
+  },
+  "sources": [
+   [
+    "Alibaba Cloud — Alibaba's Full-Stack AI Drives Continued Cloud Growth Acceleration (2026-11)",
+    "https://www.alibabacloud.com/blog/alibabas-full-stack-ai-drives-continued-cloud-growth-acceleration-as-adoption-deepens_603826"
+   ],
+   [
+    "eWeek — Alibaba's Qwen Passes 3 Billion Downloads (2026-08-18)",
+    "https://www.eweek.com/news/alibaba-qwen-3-billion-downloads-apac-china/"
+   ]
+  ],
+  "verify": "V"
+ },
+ "c-bytedance-seed-seed": {
+  "id": "c-bytedance-seed-seed",
+  "name": "ByteDance Seed (字节跳动 Seed)",
+  "website": "seed.bytedance.com",
+  "products": "Seed 2.0 models, Doubao chatbot, Dola, Seedance 2.0 video, Doubao-Seed-Code, Trae coding tool",
+  "core_tech": "ByteDance's in-house foundation model team for language, video and coding, now building world models for embodied AI.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "Doubao DAU over 200M (early 2026)"
+  },
+  "sources": [
+   [
+    "KrASIA — ByteDance sets four AI priorities for 2026 (2026-06-09)",
+    "https://kr-asia.com/bytedance-sets-four-ai-priorities-for-2026"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-manus-butterfly-effect": {
+  "id": "c-manus-butterfly-effect",
+  "name": "Manus (Butterfly Effect)",
+  "website": "manus.im",
+  "products": "Manus general-purpose AI agent for browsing, research, reports and tasks",
+  "core_tech": "Agent harness that orchestrates third-party models with browser and tool use to complete multi-step tasks autonomously.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": null
+  },
+  "sources": [
+   [
+    "Caixin Global — Manus cuts ties with Meta as Tencent emerges as top backer (2026-08-12)",
+    "https://www.caixinglobal.com/2026-08-12/manus-cuts-ties-with-meta-as-tencent-emerges-as-top-backer-102473415.html"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-evoken-lovart-liblibai": {
+  "id": "c-evoken-lovart-liblibai",
+  "name": "Evoken (演语科技 · Lovart / LiblibAI)",
+  "website": "lovart.ai",
+  "products": "Lovart AI design agent, LiblibAI image community, LibTV video platform",
+  "core_tech": "Combines multiple third-party generative models into creator tools and a community rather than building its own foundation models.",
+  "financials": {
+   "period": "May 2026",
+   "revenue": null,
+   "growth": "~3x YoY",
+   "profit": null,
+   "other": "Group ARR ~$300M"
+  },
+  "sources": [
+   [
+    "36Kr Japan — Lovart developer raises about $300M, valuation tops $2B (2026-07-23)",
+    "https://36kr.jp/499141/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-pragmatik-labs": {
+  "id": "c-pragmatik-labs",
+  "name": "Pragmatik Labs",
+  "website": null,
+  "products": "AI agents for digital and physical environments (pre-product)",
+  "core_tech": "Agent models led by former Qwen head Lin Junyang. No technical details disclosed.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": null
+  },
+  "sources": [
+   [
+    "TechNode — Ex-Qwen chief's Pragmatik Labs raises funding at $5 billion valuation (2026-11-20)",
+    "https://technode.com/2026/11/20/ex-qwen-chiefs-pragmatik-labs-raises-funding-at-5-billion-valuation/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-shengshu-technology": {
+  "id": "c-shengshu-technology",
+  "name": "ShengShu Technology (生数科技)",
+  "website": "shengshu.com",
+  "products": "Vidu Q video generation, Motus world model, Motubrain robot control model",
+  "core_tech": "Video diffusion models extended into a unified world model for perception, prediction and action in robots.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": null
+  },
+  "sources": [
+   [
+    "Dealroom — ShengShu raises record $500M Series C (2026-07-06)",
+    "https://dealroom.co/news/137042-shengshu-raises-record-500m-series-c-for-chinas-world-model-push/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-vast-vast-tripo": {
+  "id": "c-vast-vast-tripo",
+  "name": "Vast (VAST · Tripo)",
+  "website": "tripo3d.ai",
+  "products": "Tripo Studio text- and image-to-3D, P-series game-ready asset model, Project Eden world model",
+  "core_tech": "Generative 3D models that output low-poly game-ready assets without manual cleanup.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "About 20M users"
+  },
+  "sources": [
+   [
+    "The Star (Bloomberg) — Gen-Z gamer builds China's latest AI unicorn (2026-06-02)",
+    "https://www.thestar.com.my/business/business-news/2026/06/02/gen-z-gamer-builds-chinas-latest-ai-unicorn"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-anthropic": {
+  "id": "c-anthropic",
+  "name": "Anthropic",
+  "website": "anthropic.com",
+  "products": "Claude models (Opus, Sonnet, Haiku), Claude apps, Claude Code, Claude API and enterprise platform",
+  "core_tech": "Frontier large language models trained with a safety focus, strong at coding and agentic work.",
+  "financials": {
+   "period": "May 2026",
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "Annualized revenue $47B"
+  },
+  "sources": [
+   [
+    "AP via ClickOnDetroit — Anthropic vaults to a $965 billion valuation (2026-05-28)",
+    "https://www.clickondetroit.com/business/2026/05/28/anthropic-vaults-to-a-965-billion-valuation-with-new-funding-as-claude-demand-surges/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-xai": {
+  "id": "c-xai",
+  "name": "xAI",
+  "website": "x.ai",
+  "products": "Grok chatbot and models, Grok API, X platform integration",
+  "core_tech": "Frontier models trained on its own large GPU clusters, distributed through X. Now a SpaceX subsidiary.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": null
+  },
+  "sources": [
+   [
+    "Fortune — Elon Musk's SpaceX acquires xAI ahead of IPO (2026-02-02)",
+    "https://fortune.com/2026/02/02/elon-musk-spacex-xai-ipo-trillion/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-safe-superintelligence-ssi": {
+  "id": "c-safe-superintelligence-ssi",
+  "name": "Safe Superintelligence (SSI)",
+  "website": "ssi.inc",
+  "products": "No product. Research toward safe superintelligence",
+  "core_tech": "Undisclosed research program. Compute deal gives access to Nvidia Vera Rubin GPUs.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "Raised more than $7B"
+  },
+  "sources": [
+   [
+    "SiliconANGLE — SSI gains access to Nvidia Vera Rubin GPUs (2026-07)",
+    "https://siliconangle.com/?p=798095"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-thinking-machines-lab": {
+  "id": "c-thinking-machines-lab",
+  "name": "Thinking Machines Lab",
+  "website": "thinkingmachines.ai",
+  "products": "Tinker fine-tuning API, Inkling multimodal models (Inkling 2 Mini, Small), Interaction model",
+  "core_tech": "Multimodal models for human-AI collaboration plus managed infrastructure for customizing open models.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": null
+  },
+  "sources": [
+   [
+    "Thinking Machines Lab — homepage",
+    "https://thinkingmachines.ai/"
+   ]
+  ],
+  "verify": "C"
+ },
+ "c-reflection-ai": {
+  "id": "c-reflection-ai",
+  "name": "Reflection AI",
+  "website": "reflection.ai",
+  "products": "Open-weight frontier models for enterprise and government (not yet released)",
+  "core_tech": "Reinforcement-learning research roots, now training US-built open-weight frontier models. Compute deal with SpaceX for Nvidia GB300 through 2029.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": null
+  },
+  "sources": [
+   [
+    "Crypto Briefing — Nvidia backs Reflection AI with $800M (2026-07)",
+    "https://cryptobriefing.com/nvidia-reflection-ai-800m-open-source/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-periodic-labs": {
+  "id": "c-periodic-labs",
+  "name": "Periodic Labs",
+  "website": null,
+  "products": "AI scientist and autonomous labs for materials and physical sciences discovery",
+  "core_tech": "Autonomous robotic labs run thousands of experiments to generate proprietary data for its AI models, targeting superconductors and semiconductor R&D.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": null
+  },
+  "sources": [
+   [
+    "gentic.news via DEV — Periodic Labs hits $7.5B valuation, raises $500M (2026-05-08)",
+    "https://dev.to/gentic_news/periodic-labs-hits-75b-valuation-raises-500m-for-ai-science-4f5p"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-poolside": {
+  "id": "c-poolside",
+  "name": "Poolside",
+  "website": "poolside.ai",
+  "products": "Foundation models for software development, coding agents, enterprise deployment",
+  "core_tech": "Trains its own code-focused foundation models. Licensed them non-exclusively to Nvidia.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "Nvidia licensing deal $6B (Aug 2026)"
+  },
+  "sources": [
+   [
+    "Newcomer — Sources: Poolside strikes $6 billion deal (2026-08-20)",
+    "https://www.newcomer.co/p/sources-poolside-strikes-6-billion"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-sierra": {
+  "id": "c-sierra",
+  "name": "Sierra",
+  "website": "sierra.ai",
+  "products": "AI customer-service agents, Ghostwriter agent builder, Horizon platform, Compliance Console, voice agents",
+  "core_tech": "Uses several models per agent with automatic model selection and charges per resolved outcome.",
+  "financials": {
+   "period": "Nov 2026",
+   "revenue": null,
+   "growth": "ARR doubled $200M to $400M in 5 months",
+   "profit": null,
+   "other": "ARR over $400M"
+  },
+  "sources": [
+   [
+    "CMSWire — Sierra hits $30B valuation on $1.75B Series F (2026-11-23)",
+    "https://www.cmswire.com/contact-center/sierra-hits-30b-valuation-on-175b-series-f/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-cognition": {
+  "id": "c-cognition",
+  "name": "Cognition",
+  "website": "cognition.ai",
+  "products": "Devin autonomous coding agent, Windsurf IDE, Devin Auto-Triage, Security Swarm, Automations",
+  "core_tech": "Agent lab that plans, writes, tests and deploys code in sandboxes, combining third-party and in-house models.",
+  "financials": {
+   "period": "Sep 2026",
+   "revenue": null,
+   "growth": "from $492M in May 2026",
+   "profit": null,
+   "other": "Run-rate revenue close to $900M"
+  },
+  "sources": [
+   [
+    "SiliconANGLE — Cognition raises $2B at $48B valuation as revenue nears $900M (2026-09-08)",
+    "https://siliconangle.com/2026/09/08/ai-coding-startup-cognition-raises-2b-at-48b-valuation-as-revenue-nears-900m/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-anysphere-cursor": {
+  "id": "c-anysphere-cursor",
+  "name": "Anysphere (Cursor)",
+  "website": "cursor.com",
+  "products": "Cursor AI code editor, coding agent, Composer model, enterprise plans",
+  "core_tech": "VS Code fork with its own Composer coding model plus lower-cost external models for multi-file edits and self-correcting agent loops.",
+  "financials": {
+   "period": "Feb 2026",
+   "revenue": null,
+   "growth": "from $1B in Nov 2025",
+   "profit": null,
+   "other": "ARR $2B"
+  },
+  "sources": [
+   [
+    "The Next Web — Cursor in talks for $2B at $50B valuation (2026-04-18)",
+    "https://thenextweb.com/news/cursor-anysphere-2-billion-funding-50-billion-valuation-ai-coding"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-harvey": {
+  "id": "c-harvey",
+  "name": "Harvey",
+  "website": "harvey.ai",
+  "products": "Legal AI platform (Vault, Knowledge, Agents, Review Tables), Contract Intelligence, MCP connectors",
+  "core_tech": "Legal agents and workflows on frontier models, plus its own post-trained open-weight model and a legal agent benchmark.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "Used by 80% of Am Law 100"
+  },
+  "sources": [
+   [
+    "Harvey — Harvey raises $550M at a $15.5B valuation (2026-09-09)",
+    "https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence"
+   ]
+  ],
+  "verify": "V"
+ },
+ "c-decagon": {
+  "id": "c-decagon",
+  "name": "Decagon",
+  "website": "decagon.ai",
+  "products": "AI customer-service agents for voice, chat and email, Agent Operating Procedures, testing and insights tools",
+  "core_tech": "Agent Operating Procedures (AOPs) let businesses define agent workflows in natural language.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "100+ new enterprise customers in fiscal year"
+  },
+  "sources": [
+   [
+    "Decagon — Series D announcement (2026-01-27)",
+    "https://decagon.ai/resources/series-d-announcement"
+   ]
+  ],
+  "verify": "V"
+ },
+ "c-replit": {
+  "id": "c-replit",
+  "name": "Replit",
+  "website": "replit.com",
+  "products": "Replit Agent 4, cloud IDE, hosting, managed SQL database, App Storage, security scanner",
+  "core_tech": "Agent that generates, runs and deploys full apps on Replit-managed cloud infrastructure from natural-language prompts.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "Used at 85% of Fortune 500"
+  },
+  "sources": [
+   [
+    "SiliconANGLE — Replit closes $400M round at $9B valuation (2026-03-12)",
+    "https://siliconangle.com/2026/03/12/vibe-coding-startup-replit-closes-400m-round-9b-valuation/"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-perplexity": {
+  "id": "c-perplexity",
+  "name": "Perplexity",
+  "website": "perplexity.ai",
+  "products": "Perplexity answer engine, Comet agentic browser, Comet Plus, Pro and Max subscriptions, API",
+  "core_tech": "Retrieval-augmented answer engine over live web search, extended into a browser agent that acts across pages.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": null
+  },
+  "sources": [
+   [
+    "Tech Times — Perplexity raises $200 million for Comet AI browser (2026-06-08)",
+    "https://www.techtimes.com/articles/318028/20260608/perplexity-raises-200-million-comet-ai-browser-agent-economy-front-door.htm"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-genspark": {
+  "id": "c-genspark",
+  "name": "Genspark",
+  "website": "genspark.ai",
+  "products": "Genspark Super Agent, Claw, AI Workspace, AgentBase, Genspark for Business with Office plugins",
+  "core_tech": "Orchestrates 70+ AI models to turn business objectives into finished deliverables.",
+  "financials": {
+   "period": "Q1 2026",
+   "revenue": null,
+   "growth": "+$150M ARR in Q1 2026",
+   "profit": null,
+   "other": "ARR $250M"
+  },
+  "sources": [
+   [
+    "Business Wire — Genspark extends Series B to $485M at $2.6B valuation (2026-06-17)",
+    "https://www.businesswire.com/news/home/20260617758937/en/"
+   ]
+  ],
+  "verify": "V"
+ },
+ "c-glean": {
+  "id": "c-glean",
+  "name": "Glean",
+  "website": "glean.com",
+  "products": "Glean Assistant, Glean Agents, enterprise search, connectors, Glean Protect, APIs",
+  "core_tech": "Enterprise knowledge graph over 100+ SaaS connectors that respects source permissions and grounds AI answers and agents.",
+  "financials": {
+   "period": "Jun 2025",
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "ARR over $100M"
+  },
+  "sources": [
+   [
+    "Glean — Glean raises $150M Series F at $7.2B valuation (2025-06-10)",
+    "https://www.glean.com/blog/glean-series-f-announcement"
+   ]
+  ],
+  "verify": "V"
+ },
+ "c-google-deepmind": {
+  "id": "c-google-deepmind",
+  "name": "Google DeepMind",
+  "website": "deepmind.google",
+  "products": "Gemini Robotics 2.5 VLA, Gemini Robotics ER 2, On-Device 2, Genie 3, MuJoCo, Gemini models",
+  "core_tech": "Vision-language-action and embodied-reasoning models built on Gemini that run from bi-arm robots to humanoids, including on-device.",
+  "financials": {
+   "period": "Q3 2026",
+   "revenue": "$127.6B (Alphabet)",
+   "growth": "+25% YoY",
+   "profit": "net income $26.5B",
+   "other": "Google Cloud revenue $30.7B (+103%)"
+  },
+  "sources": [
+   [
+    "DeepMind — Gemini Robotics",
+    "https://deepmind.google/models/gemini-robotics/"
+   ],
+   [
+    "SEC EDGAR — Alphabet Q3 2026 earnings release (Exhibit 99.1)",
+    "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm"
+   ]
+  ],
+  "verify": "V"
+ },
+ "c-nvidia-gr00t-isaac": {
+  "id": "c-nvidia-gr00t-isaac",
+  "name": "NVIDIA GR00T / Isaac",
+  "website": "developer.nvidia.com",
+  "products": "Isaac GR00T robot foundation models, Isaac Sim, Isaac Lab, Cosmos world models, Jetson Thor, Halos safety",
+  "core_tech": "Full robotics stack from simulation and synthetic data to open robot foundation models and onboard compute.",
+  "financials": {
+   "period": "Q3 FY2027",
+   "revenue": "$115.8B",
+   "growth": "+103% YoY",
+   "profit": "net income $65.3B",
+   "other": "Edge Computing revenue $8.2B (+42%)"
+  },
+  "sources": [
+   [
+    "SEC EDGAR — NVIDIA Q3 FY2027 results release",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm"
+   ]
+  ],
+  "verify": "V"
+ },
+ "c-openai": {
+  "id": "c-openai",
+  "name": "OpenAI",
+  "website": "openai.com",
+  "products": "ChatGPT, GPT models, Codex, API, Sora, robotics research and teleoperation data lab",
+  "core_tech": "Frontier large language and multimodal models, now collecting teleoperation data for robotics.",
+  "financials": {
+   "period": "Aug 2026",
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "Annualized revenue set to top $40B"
+  },
+  "sources": [
+   [
+    "Semafor — OpenAI revenue set to top $40 billion (2026-08-14)",
+    "https://semafor.com/article/08/14/2026/openai-revenue-set-to-top-40-billion"
+   ]
+  ],
+  "verify": "S"
+ },
+ "c-amazon": {
+  "id": "c-amazon",
+  "name": "Amazon",
+  "website": "amazon.science",
+  "products": "Warehouse robots, Frontier AI and Robotics (FAR) team foundation models, AWS AI and Trainium chips",
+  "core_tech": "Robot foundation models from the ex-Covariant FAR team, deployed across a fleet of over 1M warehouse robots.",
+  "financials": {
+   "period": "Q3 2026",
+   "revenue": "$201.9B",
+   "growth": "+12% YoY",
+   "profit": "net income $20.7B",
+   "other": "AWS sales $46.0B (+39%)"
+  },
+  "sources": [
+   [
+    "SEC EDGAR — Amazon Q3 2026 earnings release (Exhibit 99.1)",
+    "https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000038/amzn-20260930xex991.htm"
+   ]
+  ],
+  "verify": "V"
+ },
+ "c-meta": {
+  "id": "c-meta",
+  "name": "Meta",
+  "website": "ai.meta.com",
+  "products": "Llama models, Meta AI assistant, humanoid robot platform research in Superintelligence Labs, Reality Labs devices",
+  "core_tech": "Large-scale foundation models and AR/VR hardware, with a humanoid platform strategy inside Superintelligence Labs.",
+  "financials": {
+   "period": "Q3 2026",
+   "revenue": "$64.6B",
+   "growth": "+26% YoY",
+   "profit": "net income $9.86B",
+   "other": "Reality Labs operating loss $4.13B"
+  },
+  "sources": [
+   [
+    "Meta Investor Relations — Meta Reports Third Quarter 2026 Results (2026-10-21)",
+    "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+   ]
+  ],
+  "verify": "V"
+ },
+ "c-microsoft": {
+  "id": "c-microsoft",
+  "name": "Microsoft",
+  "website": "microsoft.com",
+  "products": "Azure AI, Copilot, Phi small models, robotics VLA research model with tactile input",
+  "core_tech": "Small Phi vision-language models extended into a vision-language-action model for robots.",
+  "financials": {
+   "period": "Q1 FY2027",
+   "revenue": "$92.3B",
+   "growth": "+19% YoY",
+   "profit": "net income $36.6B",
+   "other": "Azure revenue +48%"
+  },
+  "sources": [
+   [
+    "Microsoft Investor Relations — FY27 Q1 press release",
+    "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+   ]
+  ],
+  "verify": "V"
+ },
+ "c-mila-quebec-ai-institute": {
+  "id": "c-mila-quebec-ai-institute",
+  "name": "Mila (Quebec AI Institute)",
+  "website": "mila.quebec",
+  "products": "Deep-learning research, graduate programs, Mila Ventures, industry partnerships, robotics research priority",
+  "core_tech": "Academic deep-learning institute with 1,400+ researchers and 140+ affiliated professors across Quebec universities.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": null
+  },
+  "sources": [
+   [
+    "Mila — homepage",
+    "https://mila.quebec/en"
+   ]
+  ],
+  "verify": "C"
+ },
+ "c-lawzero-yoshua-bengio": {
+  "id": "c-lawzero-yoshua-bengio",
+  "name": "LawZero (Yoshua Bengio)",
+  "website": "lawzero.org",
+  "products": "Scientist AI, a non-agentic safe-by-design AI system",
+  "core_tech": "Non-agentic model without hidden goals that gives interpretable, auditable, evidence-based predictions to act as a guardrail on AI agents.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "Up to $300M joint funding commitment from Canada and Germany (Sep 2026)"
+  },
+  "sources": [
+   [
+    "LawZero — homepage",
+    "https://lawzero.org/en"
+   ]
+  ],
+  "verify": "C"
+ },
+ "c-bitrobot-frodobots-lab": {
+  "id": "c-bitrobot-frodobots-lab",
+  "name": "BitRobot (FrodoBots Lab)",
+  "website": "bitrobot.ai",
+  "products": "BitRobot subnets for embodied-AI data and models, Earth Rovers sidewalk robots, FrodoBots-2K dataset",
+  "core_tech": "Crypto-incentivised subnet network on Solana that rewards robot data collection and model contests.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "Total funding $8M (Feb 2025)"
+  },
+  "sources": [
+   [
+    "Chainwire — FrodoBots Lab raises $8M to launch BitRobot (2025-02-13)",
+    "https://chainwire.org/2025/02/13/frodobots-lab-raises-8m-to-launch-bitrobot-a-crypto-network-of-subnets-for-embodied-ai-research/"
+   ]
+  ],
+  "verify": "C"
+ },
+ "c-peaq": {
+  "id": "c-peaq",
+  "name": "peaq",
+  "website": "peaq.xyz",
+  "products": "peaqOS machine economy stack, machine activation, machine financing and money markets, Robotic.sh",
+  "core_tech": "Blockchain stack that gives machines on-chain identity and wallets so they can transact and become investable assets.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "48M+ machine transactions · 60+ apps"
+  },
+  "sources": [
+   [
+    "peaq — homepage",
+    "https://www.peaq.xyz/"
+   ]
+  ],
+  "verify": "C"
+ },
+ "c-xmaquina": {
+  "id": "c-xmaquina",
+  "name": "XMAQUINA",
+  "website": "xmaquina.io",
+  "products": "DEUS token, DAO with pre-IPO stakes in humanoid and physical AI companies",
+  "core_tech": "DAO governed by the DEUS token that pools capital into robotics equity and protocols.",
+  "financials": {
+   "period": null,
+   "revenue": null,
+   "growth": null,
+   "profit": null,
+   "other": "DAO treasury $35M+ (per peaq site)"
+  },
+  "sources": [
+   [
+    "XMAQUINA — homepage",
+    "https://www.xmaquina.io/"
+   ],
+   [
+    "peaq — homepage",
+    "https://www.peaq.xyz/"
+   ]
+  ],
+  "verify": "C"
+ },
  "c-nvidia": {
   "id": "c-nvidia",
   "name": "NVIDIA",
