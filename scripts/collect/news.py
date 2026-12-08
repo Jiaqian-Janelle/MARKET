@@ -113,7 +113,7 @@ def run_rss(comps):
     return ev, cand
 
 
-GD = dict(fails=0, start=None, off=False)
+GD = dict(fails=0, start=None, off=False, blocked=False)
 GD_BUDGET_S, GD_MAX_FAILS = 15 * 60, 4   # stop GDELT after 15 minutes or 4 failures in a row
 
 
@@ -133,6 +133,7 @@ def gdelt(query, timespan='2d', n=50):
         if GD['fails'] >= GD_MAX_FAILS:
             print('gdelt: unreachable or rate-limited, stopping for today')
             GD['off'] = True
+            GD['blocked'] = True
         return []
     GD['fails'] = 0
     try:
@@ -168,11 +169,25 @@ GNEWS_TOPICS = ['robotics startup raises', 'humanoid robot funding', 'physical A
                 'robotics IPO', 'robotics startup shuts down']
 
 
+GN = dict(fails=0, start=None, off=False)
+GN_BUDGET_S, GN_MAX_FAILS = 8 * 60, 3   # stop Google News after 8 minutes or 3 failures in a row
+
+
 def _gnews(q):
-    raw = http_get(GNEWS + urllib.parse.urlencode(dict(q=q + ' when:2d', hl='en-US', gl='US', ceid='US:en')), timeout=20, tries=2)
+    if GN['start'] is None:
+        GN['start'] = time.time()
+    if GN['off'] or time.time() - GN['start'] > GN_BUDGET_S:
+        GN['off'] = True
+        return []
+    raw = http_get(GNEWS + urllib.parse.urlencode(dict(q=q + ' when:2d', hl='en-US', gl='US', ceid='US:en')), timeout=15, tries=1)
     time.sleep(1.5)
     if not raw:
+        GN['fails'] += 1
+        if GN['fails'] >= GN_MAX_FAILS:
+            print('gnews: unreachable or rate-limited, stopping for today')
+            GN['off'] = True
         return []
+    GN['fails'] = 0
     try:
         return parse_feed(raw)
     except ET.ParseError:
@@ -210,7 +225,7 @@ def run(use_gdelt=True):
         e2, c2 = run_gdelt(comps)
         ev += e2
         cand += c2
-        if GD['off']:  # GDELT blocked or rate-limited the runner today: fall back to Google News
+        if GD['blocked']:  # GDELT blocked or rate-limited the runner today: fall back to Google News
             try:
                 e3, c3 = run_gnews(comps)
                 ev += e3
