@@ -447,6 +447,21 @@ for pr in people.values():
             flow[(o, c['group'])] += 1
 PEOPLE = sorted(people.values(), key=lambda p: p['name'])
 
+# ---- verified deal records from the company database, merged into the Latest feed ----
+DEAL_RE = [('ma', re.compile(r'acqui|merger|takeover|majority stake', re.I)),
+           ('funding', re.compile(r'Series [A-H]|\bseed\b|\bround\b|\braise|\braised|financing|Pre-IPO|tranche|\bAngel', re.I)),
+           ('ipo', re.compile(r'\bIPO\b|de-SPAC|\bSPAC\b|listing on|listed on|began trading|debut', re.I))]
+rec_feed = []
+for c in companies:
+    if not c.get('round_ym') or not c.get('sources'): continue
+    txt = re.split(r' · |;', c['round'] or '')[0].strip()  # the latest event only
+    kind = 'ma' if c['status'] == 'x' else next((k for k, rx in DEAL_RE if rx.search(txt)), None)
+    if not kind or c['stage'] in ('big', 'gov'): continue
+    if c['tier'] == 'listed' and kind == 'funding': continue  # results lines of listed companies are not deals
+    rec_feed.append(dict(t=f"{re.sub(r'\s*\(.*?\)', '', c['name'])}: {txt.split(' · ')[0]}", u=c['sources'][0][1], s='Atlas record · ' + c['verify'],
+                         d=c['round_ym'], k=kind, c=[c['id']], rec=True))
+feed = sorted(feed + rec_feed, key=lambda r: r['d'], reverse=True)
+
 # ---- house style: no semicolons in published text ----
 LISTY = {'round', 'investors_raw', 'valuation', 'basis', 'core_what'}
 def _prose(t):

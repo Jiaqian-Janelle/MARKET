@@ -1319,6 +1319,17 @@
 ]
 },
 {
+"t": "CHAOS Industries: ~$750M round in talks",
+"u": "https://dealroom.co/news/info-1l231mb-drone-startup-chaos-industries-in-talks-for-8-25-billion-valuation/",
+"s": "Atlas record · S",
+"d": "2026-12",
+"k": "funding",
+"c": [
+"c-chaos-industries"
+],
+"rec": true
+},
+{
 "t": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
 "u": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
 "s": "The Robot Report",
@@ -1447,6 +1458,94 @@
 "c-amazon",
 "c-zipline"
 ]
+},
+{
+"t": "FORT Robotics: SPAC with Newbury Street II, ~$201M gross (no redemptions)",
+"u": "https://www.sec.gov/Archives/edgar/data/0002028027/000118518526005467/ntwo2425111626.htm",
+"s": "Atlas record · V",
+"d": "2026-11",
+"k": "ipo",
+"c": [
+"c-fort-robotics"
+],
+"rec": true
+},
+{
+"t": "Agility Robotics: De-SPAC with Churchill Capital XI, trading as AGLT since 5 Nov 2026",
+"u": "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026116898/ea031120401ex99-2.htm",
+"s": "Atlas record · V",
+"d": "2026-11",
+"k": "ipo",
+"c": [
+"c-agility-robotics"
+],
+"rec": true
+},
+{
+"t": "Path Robotics: $300M Series E",
+"u": "https://dealroom.co/news/171321-path-robotics-raises-300m-series-e-quadrupling-valuation-to-2-45b/",
+"s": "Atlas record · V",
+"d": "2026-11",
+"k": "funding",
+"c": [
+"c-path-robotics"
+],
+"rec": true
+},
+{
+"t": "Evoken: ~$200M new round",
+"u": "https://news.qq.com/rain/a/20260625A07M8I00",
+"s": "Atlas record · S",
+"d": "2026-11",
+"k": "funding",
+"c": [
+"c-evoken-lovart-liblibai"
+],
+"rec": true
+},
+{
+"t": "Sierra: $1.75B Series F",
+"u": "https://www.cmswire.com/contact-center/sierra-hits-30b-valuation-on-175b-series-f/",
+"s": "Atlas record · S",
+"d": "2026-11",
+"k": "funding",
+"c": [
+"c-sierra"
+],
+"rec": true
+},
+{
+"t": "Remedy Robotics: $62M Series B",
+"u": "https://www.medtechdive.com/news/remedy-robotics-raises-62m-capstans-mitral-replacement-robot-progresses/875061/",
+"s": "Atlas record · S",
+"d": "2026-11",
+"k": "funding",
+"c": [
+"c-remedy-robotics"
+],
+"rec": true
+},
+{
+"t": "YMTC: STAR IPO (parent seeks ¥33B) in inquiry stage, reported paused",
+"u": "https://finance.ifeng.com/c/8xCPQ1pxIJj",
+"s": "Atlas record · V",
+"d": "2026-11",
+"k": "ipo",
+"c": [
+"c-ymtc"
+],
+"rec": true
+},
+{
+"t": "AMD: Acquired World Labs (~$8.2B all-stock) and Taalas",
+"u": "https://ir.amd.com/news-events/press-releases/detail/1299/amd-acquire-world-labs-to-advance-the-future-of-ai-compute",
+"s": "Atlas record · V",
+"d": "2026-11",
+"k": "ma",
+"c": [
+"c-amd"
+],
+"rec": true
 },
 {
 "t": "Video Friday: Spot Plays to Show Its Whole-Body Manipulation",
@@ -1590,6 +1689,105 @@
 ]
 },
 {
+"t": "Lambda: Up to $4B pre-IPO round in talks",
+"u": "https://techcrunch.com/2026/10/06/ai-computing-startup-lambda-to-raise-4b-ahead-of-planned-ipo",
+"s": "Atlas record · V",
+"d": "2026-10",
+"k": "funding",
+"c": [
+"c-lambda"
+],
+"rec": true
+},
+{
+"t": "SafeWorld: $12.2M seed",
+"u": "https://techcrunch.com/2026/10/05/can-safeworld-convince-people-that-gen-ai-robots-wont-hurt-them/",
+"s": "Atlas record · V",
+"d": "2026-10",
+"k": "funding",
+"c": [
+"c-safeworld"
+],
+"rec": true
+},
+{
+"t": "Formic: $50M incl. Series B equity and debt",
+"u": "https://theaiinsider.tech/2026/10/23/formic-raises-50m-to-expand-from-factory-automation-into-general-purpose-robotics/",
+"s": "Atlas record · S",
+"d": "2026-10",
+"k": "funding",
+"c": [
+"c-formic"
+],
+"rec": true
+},
+{
+"t": "Neolix: ~$400M Series E",
+"u": "https://equalocean.com/news/2026102222319-neolix-raises-nearly-us-400-million-series-e-expand-autonomous-delivery-network",
+"s": "Atlas record · V",
+"d": "2026-10",
+"k": "funding",
+"c": [
+"c-neolix"
+],
+"rec": true
+},
+{
+"t": "Hithium: Hong Kong IPO in progress",
+"u": "https://stock.10jqka.com.cn/20261028/c681173100.shtml",
+"s": "Atlas record · V",
+"d": "2026-10",
+"k": "ipo",
+"c": [
+"c-hithium"
+],
+"rec": true
+},
+{
+"t": "Kairos Power: $643M private and DOE financing for Tennessee reactor",
+"u": "https://news.bgov.com/private-equity/nuclear-startup-kairos-raises-643-million-for-tennessee-project",
+"s": "Atlas record · V",
+"d": "2026-10",
+"k": "funding",
+"c": [
+"c-kairos-power"
+],
+"rec": true
+},
+{
+"t": "Eka Robotics: $150M Series A",
+"u": "https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/",
+"s": "Atlas record · V",
+"d": "2026-10",
+"k": "funding",
+"c": [
+"c-eka-robotics"
+],
+"rec": true
+},
+{
+"t": "ICON: $200M Series D",
+"u": "https://news.crunchbase.com/venture/sector-snapshot-2026-construction-robotics-funding-soars-bedrock/",
+"s": "Atlas record · S",
+"d": "2026-10",
+"k": "funding",
+"c": [
+"c-icon"
+],
+"rec": true
+},
+{
+"t": "Origin: $20M seed",
+"u": "https://news.crunchbase.com/venture/sector-snapshot-2026-construction-robotics-funding-soars-bedrock/",
+"s": "Atlas record · S",
+"d": "2026-10",
+"k": "funding",
+"c": [
+"c-origin"
+],
+"rec": true
+},
+{
 "t": "Video Friday: Life’s Better With a Little Robot Goose",
 "u": "https://spectrum.ieee.org/video-friday-goose-household-robots",
 "s": "IEEE Spectrum Robotics",
@@ -1645,6 +1843,1854 @@
 "c": [
 "c-unitree-robotics"
 ]
+},
+{
+"t": "SiMa.ai: $150M Series C",
+"u": "https://www.businesswire.com/news/home/20260928291227/en/SiMa.ai-Reaches-$1.45B-Valuation-with-$500-Million-in-Total-Funding-to-Scale-Physical-AI-in-Humanoids-Automotive-and-Drones",
+"s": "Atlas record · V",
+"d": "2026-09",
+"k": "funding",
+"c": [
+"c-sima-ai"
+],
+"rec": true
+},
+{
+"t": "World Labs: Acquired by AMD for ~$8.2B all-stock (announced Sep 2026, closed Nov 2026)",
+"u": "https://ir.amd.com/news-events/press-releases/detail/1299/amd-acquire-world-labs-to-advance-the-future-of-ai-compute",
+"s": "Atlas record · V",
+"d": "2026-09",
+"k": "ma",
+"c": [
+"c-world-labs"
+],
+"rec": true
+},
+{
+"t": "Robocurve: $10M seed",
+"u": "https://theaiinsider.tech/2026/09/15/robocurve-raises-10m-in-seed-funding-to-expand-independent-robotics-benchmarking/",
+"s": "Atlas record · S",
+"d": "2026-09",
+"k": "funding",
+"c": [
+"c-robocurve"
+],
+"rec": true
+},
+{
+"t": "D-Robotics: Series C $400M",
+"u": "https://36kr.jp/502659/",
+"s": "Atlas record · V",
+"d": "2026-09",
+"k": "funding",
+"c": [
+"c-d-robotics"
+],
+"rec": true
+},
+{
+"t": "PlusAI: SPAC merger with Texas Ventures Acquisition III",
+"u": "https://www.freightwaves.com/news/plusai-texas-ventures-spac-close",
+"s": "Atlas record · V",
+"d": "2026-09",
+"k": "ma",
+"c": [
+"c-plusai"
+],
+"rec": true
+},
+{
+"t": "PaXini: Series B++",
+"u": "https://www.caixinglobal.com/2026-03-07/robot-sensor-startup-paxini-raises-145-million-tops-14-billion-valuation-102420414.html",
+"s": "Atlas record · V",
+"d": "2026-09",
+"k": "funding",
+"c": [
+"c-paxini"
+],
+"rec": true
+},
+{
+"t": "Hai Robotics: Second HK IPO filing",
+"u": "https://finance.ifeng.com/c/8xq3cqYuzKM",
+"s": "Atlas record · V",
+"d": "2026-09",
+"k": "ipo",
+"c": [
+"c-hai-robotics"
+],
+"rec": true
+},
+{
+"t": "Thinking Machines Lab: Talks to raise at ~$40B valuation",
+"u": "https://cryptobriefing.com/thinking-machines-lab-40b-valuation/",
+"s": "Atlas record · S",
+"d": "2026-09",
+"k": "funding",
+"c": [
+"c-thinking-machines-lab"
+],
+"rec": true
+},
+{
+"t": "Cognition: $2B+ Series E",
+"u": "https://siliconangle.com/2026/09/08/ai-coding-startup-cognition-raises-2b-at-48b-valuation-as-revenue-nears-900m/",
+"s": "Atlas record · S",
+"d": "2026-09",
+"k": "funding",
+"c": [
+"c-cognition"
+],
+"rec": true
+},
+{
+"t": "Harvey: $550M round",
+"u": "https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence",
+"s": "Atlas record · V",
+"d": "2026-09",
+"k": "funding",
+"c": [
+"c-harvey"
+],
+"rec": true
+},
+{
+"t": "Locus Robotics: $41.6M Series G from existing investors",
+"u": "https://dealroom.co/news/148722-locus-robotics-adds-41-6m-to-series-g-from-existing-backers/",
+"s": "Atlas record · V",
+"d": "2026-09",
+"k": "funding",
+"c": [
+"c-locus-robotics"
+],
+"rec": true
+},
+{
+"t": "Lyte: $165M Series C",
+"u": "https://lyte.ai/news/series-c",
+"s": "Atlas record · V",
+"d": "2026-09",
+"k": "funding",
+"c": [
+"c-lyte"
+],
+"rec": true
+},
+{
+"t": "Enflame: STAR Market IPO",
+"u": "https://finance.eastmoney.com/a/202609113871709416.html",
+"s": "Atlas record · V",
+"d": "2026-09",
+"k": "ipo",
+"c": [
+"c-enflame"
+],
+"rec": true
+},
+{
+"t": "Crusoe: $3.9B Series F",
+"u": "https://techcrunch.com/2026/09/17/crusoe-raises-3-9b-to-build-massive-data-centers-and-small-modular-ai-factories/",
+"s": "Atlas record · V",
+"d": "2026-09",
+"k": "funding",
+"c": [
+"c-crusoe"
+],
+"rec": true
+},
+{
+"t": "Hadrian: $1.37B Series D",
+"u": "https://www.axios.com/2026/08/06/hadrian-series-d-defense-production",
+"s": "Atlas record · V",
+"d": "2026-08",
+"k": "funding",
+"c": [
+"c-hadrian"
+],
+"rec": true
+},
+{
+"t": "Unitree Robotics: IPO on Shanghai STAR Market",
+"u": "https://scmp.com/tech/tech-trends/article/3364499/unitree-robotics-surges-629-us66-billion-valuation-shanghai-share-debut",
+"s": "Atlas record · V",
+"d": "2026-08",
+"k": "ipo",
+"c": [
+"c-unitree-robotics"
+],
+"rec": true
+},
+{
+"t": "Gatik: $200M Series D",
+"u": "https://siliconangle.com/2026/08/25/gatik-raises-200m-to-grow-driverless-fleet-past-100-trucks-this-year/",
+"s": "Atlas record · S",
+"d": "2026-08",
+"k": "funding",
+"c": [
+"c-gatik"
+],
+"rec": true
+},
+{
+"t": "Neros Technologies: $250M Series C",
+"u": "https://dronexl.co/2026/08/18/neros-250m-series-c-army-million-drones/",
+"s": "Atlas record · S",
+"d": "2026-08",
+"k": "funding",
+"c": [
+"c-neros-technologies"
+],
+"rec": true
+},
+{
+"t": "WeLion New Energy: RMB2B Pre-IPO round at ~RMB20B pre-money",
+"u": "https://www.36kr.com/p/3927429415343753",
+"s": "Atlas record · V",
+"d": "2026-08",
+"k": "funding",
+"c": [
+"c-welion-new-energy"
+],
+"rec": true
+},
+{
+"t": "Form Energy: $750M Series G",
+"u": "https://techcrunch.com/2026/08/12/form-energy-raises-750m-to-build-more-100-hour-batteries-for-the-grid",
+"s": "Atlas record · V",
+"d": "2026-08",
+"k": "funding",
+"c": [
+"c-form-energy"
+],
+"rec": true
+},
+{
+"t": "XPENG Robotics: $900M+ first external round",
+"u": "https://cnevpost.com/2026/08/24/xpeng-carves-out-robotics-business/",
+"s": "Atlas record · V",
+"d": "2026-08",
+"k": "funding",
+"c": [
+"c-xpeng-robotics-dogotix"
+],
+"rec": true
+},
+{
+"t": "Current Robotics: Several hundred million RMB across seed, angel and Pre-A",
+"u": "https://cj.sina.com.cn/articles/view/1726276573/66e4e3dd02001ac5e",
+"s": "Atlas record · S",
+"d": "2026-08",
+"k": "funding",
+"c": [
+"c-current-robotics"
+],
+"rec": true
+},
+{
+"t": "Reframe Systems: $40M venture round",
+"u": "https://news.crunchbase.com/venture/sector-snapshot-2026-construction-robotics-funding-soars-bedrock/",
+"s": "Atlas record · S",
+"d": "2026-08",
+"k": "funding",
+"c": [
+"c-reframe-systems"
+],
+"rec": true
+},
+{
+"t": "Etched: $700M round",
+"u": "https://siliconangle.com/2026/08/18/inference-chip-startup-etched-raises-another-700m-at-21b-valuation/",
+"s": "Atlas record · V",
+"d": "2026-08",
+"k": "funding",
+"c": [
+"c-etched"
+],
+"rec": true
+},
+{
+"t": "AgiBot: Hong Kong IPO process started",
+"u": "https://www.caixinglobal.com/2026-07-24/agibot-begins-hong-kong-ipo-process-as-chinas-embodied-ai-startups-race-to-list-102467856.html",
+"s": "Atlas record · S",
+"d": "2026-07",
+"k": "ipo",
+"c": [
+"c-agibot"
+],
+"rec": true
+},
+{
+"t": "LimX Dynamics: Pre-IPO ~$200M",
+"u": "https://www.limxdynamics.com/ja/news/BK000064",
+"s": "Atlas record · V",
+"d": "2026-07",
+"k": "funding",
+"c": [
+"c-limx-dynamics"
+],
+"rec": true
+},
+{
+"t": "Momenta: HKEX IPO",
+"u": "https://kr-asia.com/momenta-makes-public-debut-in-hong-kong-puts-physical-ai-in-spotlight",
+"s": "Atlas record · V",
+"d": "2026-07",
+"k": "ipo",
+"c": [
+"c-momenta"
+],
+"rec": true
+},
+{
+"t": "Autel Robotics: STAR Market IPO tutoring registered with CSRC Shenzhen",
+"u": "https://finance.eastmoney.com/a/202607243820356416.html",
+"s": "Atlas record · S",
+"d": "2026-07",
+"k": "ipo",
+"c": [
+"c-autel-robotics"
+],
+"rec": true
+},
+{
+"t": "Moonshot AI: $3.5B round",
+"u": "https://techcrunch.com/2026/05/07/chinas-moonshot-ai-raises-2b-at-20b-valuation-as-demand-for-open-source-ai-skyrockets",
+"s": "Atlas record · S",
+"d": "2026-07",
+"k": "funding",
+"c": [
+"c-moonshot-ai"
+],
+"rec": true
+},
+{
+"t": "ModelBest: New round",
+"u": "https://36kr.jp/499402/",
+"s": "Atlas record · S",
+"d": "2026-07",
+"k": "funding",
+"c": [
+"c-modelbest"
+],
+"rec": true
+},
+{
+"t": "ShengShu Technology: $500M Series C",
+"u": "https://dealroom.co/news/137042-shengshu-raises-record-500m-series-c-for-chinas-world-model-push/",
+"s": "Atlas record · V",
+"d": "2026-07",
+"k": "funding",
+"c": [
+"c-shengshu-technology"
+],
+"rec": true
+},
+{
+"t": "Commonwealth Fusion Systems: $1B Series B",
+"u": "https://dealroom.co/news/142149-commonwealth-fusion-raises-1b-series-b-hitting-4b-total-for-a-fusion-rec/",
+"s": "Atlas record · S",
+"d": "2026-07",
+"k": "funding",
+"c": [
+"c-commonwealth-fusion-systems"
+],
+"rec": true
+},
+{
+"t": "Robot Era: RMB 1B late-stage round",
+"u": "https://dealroom.co/news/137033-robot-era-raises-147m-as-chinese-state-funds-pile-into-embodied-ai/",
+"s": "Atlas record · V",
+"d": "2026-07",
+"k": "funding",
+"c": [
+"c-robot-era"
+],
+"rec": true
+},
+{
+"t": "Atoms: $1.7B equity round plus bank debt",
+"u": "https://siliconangle.com/?p=794099",
+"s": "Atlas record · V",
+"d": "2026-07",
+"k": "funding",
+"c": [
+"c-atoms"
+],
+"rec": true
+},
+{
+"t": "Walden Robotics: $300M seed",
+"u": "https://dealroom.co/news/139076-walden-robotics-launches-from-stealth-with-record-300m-seed-at-1-1b-valu/",
+"s": "Atlas record · V",
+"d": "2026-07",
+"k": "funding",
+"c": [
+"c-walden-robotics"
+],
+"rec": true
+},
+{
+"t": "Terrafirma: $115M Series A",
+"u": "https://www.therobotreport.com/terrafirma-raises-115m-build-robotic-infrastructure-construction/",
+"s": "Atlas record · S",
+"d": "2026-07",
+"k": "funding",
+"c": [
+"c-terrafirma"
+],
+"rec": true
+},
+{
+"t": "Gritt: $26M Series A",
+"u": "https://techcrunch.com/2026/07/21/gritt-exits-stealth-with-34-million-for-robots-to-build-solar-plants-then-everything-else",
+"s": "Atlas record · V",
+"d": "2026-07",
+"k": "funding",
+"c": [
+"c-gritt"
+],
+"rec": true
+},
+{
+"t": "SambaNova Systems: $1B Series F first close",
+"u": "https://techcrunch.com/2026/07/08/sambanova-draws-1b-at-11b-valuation-in-series-f-first-close",
+"s": "Atlas record · S",
+"d": "2026-07",
+"k": "funding",
+"c": [
+"c-sambanova-systems"
+],
+"rec": true
+},
+{
+"t": "Together AI: $800M Series C",
+"u": "https://techcrunch.com/2026/07/01/neocloud-together-ai-raises-800m-leaps-to-8-3b-valuation",
+"s": "Atlas record · V",
+"d": "2026-07",
+"k": "funding",
+"c": [
+"c-together-ai"
+],
+"rec": true
+},
+{
+"t": "Aligned Data Centers: Acquired by AIP, MGX and BlackRock's GIP for ~$40B",
+"u": "https://gulfnews.com/technology/mgx-aip-and-blackrocks-gip-close-40-billion-aligned-data-centres-deal-1.500615442",
+"s": "Atlas record · S",
+"d": "2026-07",
+"k": "ma",
+"c": [
+"c-aligned-data-centers"
+],
+"rec": true
+},
+{
+"t": "General Intuition: $320M Series A",
+"u": "https://techcrunch.com/2026/06/25/general-intuitions-2-3b-bet-that-video-games-can-train-ai-agents-for-the-real-world/",
+"s": "Atlas record · V",
+"d": "2026-06",
+"k": "funding",
+"c": [
+"c-general-intuition"
+],
+"rec": true
+},
+{
+"t": "NEURA Robotics: Series C up to $1.4B",
+"u": "https://thenextweb.com/news/neura-robotics-1-4b-series-c-physical-ai",
+"s": "Atlas record · V",
+"d": "2026-06",
+"k": "funding",
+"c": [
+"c-neura-robotics"
+],
+"rec": true
+},
+{
+"t": "DeepSeek: CNY 50B+ (~$7.4B) first external round",
+"u": "https://www.trendforce.com/news/2026/06/17/news-deepseek-completes-first-funding-round-raises-over-cny-50-billion-at-valuation-above-cny-330-billion/",
+"s": "Atlas record · V",
+"d": "2026-06",
+"k": "funding",
+"c": [
+"c-deepseek"
+],
+"rec": true
+},
+{
+"t": "Vast: ~$200M round",
+"u": "https://www.thestar.com.my/business/business-news/2026/06/02/gen-z-gamer-builds-chinas-latest-ai-unicorn",
+"s": "Atlas record · S",
+"d": "2026-06",
+"k": "funding",
+"c": [
+"c-vast-vast-tripo"
+],
+"rec": true
+},
+{
+"t": "SEER Robotics: HK IPO",
+"u": "https://equalocean.com/news/2026081822120",
+"s": "Atlas record · V",
+"d": "2026-06",
+"k": "ipo",
+"c": [
+"c-seer-robotics"
+],
+"rec": true
+},
+{
+"t": "Helion Energy: $465M Series G",
+"u": "https://www.geekwire.com/2026/helion-hits-15-5b-valuation-with-465m-in-new-cash-to-commercialize-fusion-this-decade/",
+"s": "Atlas record · V",
+"d": "2026-06",
+"k": "funding",
+"c": [
+"c-helion-energy"
+],
+"rec": true
+},
+{
+"t": "Perplexity: ~$200M round",
+"u": "https://www.techtimes.com/articles/318028/20260608/perplexity-raises-200-million-comet-ai-browser-agent-economy-front-door.htm",
+"s": "Atlas record · S",
+"d": "2026-06",
+"k": "funding",
+"c": [
+"c-perplexity"
+],
+"rec": true
+},
+{
+"t": "Genspark: $100M Series B extension",
+"u": "https://www.businesswire.com/news/home/20260617758937/en/",
+"s": "Atlas record · V",
+"d": "2026-06",
+"k": "funding",
+"c": [
+"c-genspark"
+],
+"rec": true
+},
+{
+"t": "AI² Robotics: About RMB 5B (about $700M) round",
+"u": "https://dealroom.co/news/136693-ai2-robotics-raises-700m-becomes-greater-bay-areas-first-embodied-ai-uni",
+"s": "Atlas record · V",
+"d": "2026-06",
+"k": "funding",
+"c": [
+"c-ai-robotics"
+],
+"rec": true
+},
+{
+"t": "X Square Robot: Series C (fourth consecutive 2026 round)",
+"u": "https://www.aap.com.au/aapreleases/cision20260629ae94009/",
+"s": "Atlas record · V",
+"d": "2026-06",
+"k": "funding",
+"c": [
+"c-x-square-robot"
+],
+"rec": true
+},
+{
+"t": "GigaAI: RMB 1B Series B2",
+"u": "https://chinabizinsider.com/15-embodied-ai-unicorns-in-6-months-chinas-robot-race-hits-a-reality-check/",
+"s": "Atlas record · S",
+"d": "2026-06",
+"k": "funding",
+"c": [
+"c-gigaai"
+],
+"rec": true
+},
+{
+"t": "Standard Bots: $200M Series C",
+"u": "https://standardbots.com/articles/standard-bots-raises-200m-series-c-at-1b-valuation-as-americas-largest-manufacturer-of-ai-native-industrial-robots",
+"s": "Atlas record · V",
+"d": "2026-06",
+"k": "funding",
+"c": [
+"c-standard-bots"
+],
+"rec": true
+},
+{
+"t": "Physical Intelligence: Series C ~$1.05B at ~$11B",
+"u": "https://aiweekly.co/alerts/physical-intelligence-lines-up-1b-round-at-20b-nearly-doubling-may-valuation",
+"s": "Atlas record · V",
+"d": "2026-05",
+"k": "funding",
+"c": [
+"c-physical-intelligence"
+],
+"rec": true
+},
+{
+"t": "Anduril: $5B Series H",
+"u": "https://techcrunch.com/2026/05/13/anduril-raises-5b-doubles-valuation-to-61b/",
+"s": "Atlas record · V",
+"d": "2026-05",
+"k": "funding",
+"c": [
+"c-anduril"
+],
+"rec": true
+},
+{
+"t": "Config: $27M seed",
+"u": "https://techcrunch.com/2026/05/11/koreas-biggest-manufacturers-back-config-the-tsmc-of-robot-data/",
+"s": "Atlas record · V",
+"d": "2026-05",
+"k": "funding",
+"c": [
+"c-config"
+],
+"rec": true
+},
+{
+"t": "Fervo Energy: $1.89B IPO at $27 per share",
+"u": "https://fortune.com/2026/05/14/fervo-clean-energy-biggest-ipo-10b-valuation-powered-earths-heat-ai-hunger/",
+"s": "Atlas record · V",
+"d": "2026-05",
+"k": "ipo",
+"c": [
+"c-fervo-energy"
+],
+"rec": true
+},
+{
+"t": "Anthropic: $65B round",
+"u": "https://www.clickondetroit.com/business/2026/05/28/anthropic-vaults-to-a-965-billion-valuation-with-new-funding-as-claude-demand-surges/",
+"s": "Atlas record · S",
+"d": "2026-05",
+"k": "funding",
+"c": [
+"c-anthropic"
+],
+"rec": true
+},
+{
+"t": "Periodic Labs: ≥$500M round at $7.5B reported",
+"u": "https://dealroom.co/news/127042-periodic-labs-eyes-7b-valuation-fivefold-jump-in-six-months/",
+"s": "Atlas record · S",
+"d": "2026-05",
+"k": "funding",
+"c": [
+"c-periodic-labs"
+],
+"rec": true
+},
+{
+"t": "Leju Robotics: ChiNext IPO application accepted",
+"u": "https://www.tmtpost.com/7997435.html",
+"s": "Atlas record · V",
+"d": "2026-05",
+"k": "ipo",
+"c": [
+"c-leju-robotics"
+],
+"rec": true
+},
+{
+"t": "Tianji Robotics: RMB 1B across Series B and B+",
+"u": "https://chinabizinsider.com/15-embodied-ai-unicorns-in-6-months-chinas-robot-race-hits-a-reality-check/",
+"s": "Atlas record · S",
+"d": "2026-05",
+"k": "funding",
+"c": [
+"c-tianji-robotics"
+],
+"rec": true
+},
+{
+"t": "Cerebras Systems: $5.55B IPO at $185 per share",
+"u": "https://www.renaissancecapital.com/IPO-Center/News/119031/AI-chipmaker-Cerebras-Systems-prices-upsized-IPO-at-$185-above-the-upwardly",
+"s": "Atlas record · V",
+"d": "2026-05",
+"k": "ipo",
+"c": [
+"c-cerebras-systems"
+],
+"rec": true
+},
+{
+"t": "Firestorm Labs: $82M Series B",
+"u": "https://techcrunch.com/2026/04/29/firestorm-labs-raises-82m-to-take-drone-factories-into-the-field/",
+"s": "Atlas record · S",
+"d": "2026-04",
+"k": "funding",
+"c": [
+"c-firestorm-labs"
+],
+"rec": true
+},
+{
+"t": "Linkerbot: Series B+",
+"u": "https://e.vnexpress.net/news/world/china-robot-hand-building-unicorn-linkerbot-targets-6b-valuation-5069601.html",
+"s": "Atlas record · S",
+"d": "2026-04",
+"k": "funding",
+"c": [
+"c-linkerbot"
+],
+"rec": true
+},
+{
+"t": "Booster Robotics: Nearly 1B yuan round",
+"u": "https://www.huxiu.com/article/4851450.html",
+"s": "Atlas record · V",
+"d": "2026-04",
+"k": "funding",
+"c": [
+"c-booster-robotics"
+],
+"rec": true
+},
+{
+"t": "Nova Fusion: RMB700M Angel+",
+"u": "https://eu.36kr.com/en/p/3766057872687875",
+"s": "Atlas record · S",
+"d": "2026-04",
+"k": "funding",
+"c": [
+"c-nova-fusion"
+],
+"rec": true
+},
+{
+"t": "Galaxea AI: Nearly RMB 2B (about $291M) Series B+",
+"u": "https://www.caixinglobal.com/2026-04-02/robot-startup-galaxea-ai-raises-291-million-102430297.html",
+"s": "Atlas record · V",
+"d": "2026-04",
+"k": "funding",
+"c": [
+"c-galaxea-ai"
+],
+"rec": true
+},
+{
+"t": "EngineAI: $200M Series B",
+"u": "https://chinabizinsider.com/15-embodied-ai-unicorns-in-6-months-chinas-robot-race-hits-a-reality-check/",
+"s": "Atlas record · S",
+"d": "2026-04",
+"k": "funding",
+"c": [
+"c-engineai"
+],
+"rec": true
+},
+{
+"t": "Pudu Robotics: Nearly RMB 1B (about $150M) round",
+"u": "https://chinabizinsider.com/15-embodied-ai-unicorns-in-6-months-chinas-robot-race-hits-a-reality-check/",
+"s": "Atlas record · S",
+"d": "2026-04",
+"k": "funding",
+"c": [
+"c-pudu-robotics"
+],
+"rec": true
+},
+{
+"t": "Mind Robotics: $115M seed",
+"u": "https://www.marketscreener.com/news/rivian-spinout-mind-robotics-valued-at-3-4-billion-in-new-funding-round-ce7f5bdcdd8bf423",
+"s": "Atlas record · V",
+"d": "2026-03",
+"k": "funding",
+"c": [
+"c-mind-robotics"
+],
+"rec": true
+},
+{
+"t": "Shield AI: $1.5B Series G + $500M preferred",
+"u": "https://insideunmannedsystems.com/shield-to-acquire-echodyne-in-5-3-billion-deal-adding-radar-and-counter-uas-business/",
+"s": "Atlas record · V",
+"d": "2026-03",
+"k": "funding",
+"c": [
+"c-shield-ai"
+],
+"rec": true
+},
+{
+"t": "Saronic: $1.75B Series D",
+"u": "https://www.prnewswire.com/apac/news-releases/saronic-closes-1-75b-series-d-at-9-25b-valuation-to-accelerate-a-new-era-of-maritime-autonomy-302729324.html",
+"s": "Atlas record · V",
+"d": "2026-03",
+"k": "funding",
+"c": [
+"c-saronic"
+],
+"rec": true
+},
+{
+"t": "DeepRoute.ai: Confidential HKEX IPO filing reported",
+"u": "https://www.just-auto.com/news/deeproute-ai-considers-hong-kong-ipo/",
+"s": "Atlas record · S",
+"d": "2026-03",
+"k": "ipo",
+"c": [
+"c-deeproute-ai"
+],
+"rec": true
+},
+{
+"t": "Zhuoyu Technology: Pre-IPO round of ~RMB2B in talks",
+"u": "https://technode.com/2026/03/18/dji-car-tech-unit-spinout-zyt-is-raising-pre-ipo-funding-report-says/",
+"s": "Atlas record · S",
+"d": "2026-03",
+"k": "funding",
+"c": [
+"c-zhuoyu-technology"
+],
+"rec": true
+},
+{
+"t": "XAG: Hong Kong IPO application refiled",
+"u": "https://m.jiemian.com/article/14617403.html",
+"s": "Atlas record · V",
+"d": "2026-03",
+"k": "ipo",
+"c": [
+"c-xag"
+],
+"rec": true
+},
+{
+"t": "QCraft: $100M Series D",
+"u": "https://businesswire.com/news/home/20260322358063/en/QCraft-Closes-%24100-Million-New-Series-D-Financing-to-Advance-Physical-AI-for-Autonomous-Driving-and-Mobility",
+"s": "Atlas record · C",
+"d": "2026-03",
+"k": "funding",
+"c": [
+"c-qcraft"
+],
+"rec": true
+},
+{
+"t": "JAKA Robotics: Undisclosed equity round",
+"u": "https://news.10jqka.com.cn/20260330/c675637024.shtml",
+"s": "Atlas record · V",
+"d": "2026-03",
+"k": "funding",
+"c": [
+"c-jaka-robotics"
+],
+"rec": true
+},
+{
+"t": "Elite Robots: 600M yuan Series D+",
+"u": "https://news.pedaily.cn/202603/562059.shtml",
+"s": "Atlas record · S",
+"d": "2026-03",
+"k": "funding",
+"c": [
+"c-elite-robots"
+],
+"rec": true
+},
+{
+"t": "MagicLab: 500M yuan Series A",
+"u": "https://m.jiemian.com/article/14090359.html",
+"s": "Atlas record · S",
+"d": "2026-03",
+"k": "funding",
+"c": [
+"c-magiclab"
+],
+"rec": true
+},
+{
+"t": "Replit: $400M round",
+"u": "https://siliconangle.com/2026/03/12/vibe-coding-startup-replit-closes-400m-round-9b-valuation/",
+"s": "Atlas record · S",
+"d": "2026-03",
+"k": "funding",
+"c": [
+"c-replit"
+],
+"rec": true
+},
+{
+"t": "Galbot: RMB 2.5B (about $362M) strategic round",
+"u": "https://www.caixinglobal.com/2026-03-03/galbot-raises-362-million-in-fresh-funding-eyes-hong-kong-ipo-102418742.html",
+"s": "Atlas record · V",
+"d": "2026-03",
+"k": "funding",
+"c": [
+"c-galbot"
+],
+"rec": true
+},
+{
+"t": "Noetix Robotics: Nearly RMB 1B Series B",
+"u": "https://chinabizinsider.com/15-embodied-ai-unicorns-in-6-months-chinas-robot-race-hits-a-reality-check/",
+"s": "Atlas record · S",
+"d": "2026-03",
+"k": "funding",
+"c": [
+"c-noetix-robotics"
+],
+"rec": true
+},
+{
+"t": "Rokae: Hong Kong IPO application",
+"u": "https://www1.hkexnews.hk/app/sehk/2026/108386/a131532/sehk26033103937_c.pdf",
+"s": "Atlas record · V",
+"d": "2026-03",
+"k": "ipo",
+"c": [
+"c-rokae"
+],
+"rec": true
+},
+{
+"t": "Rhoda AI: $450M Series A",
+"u": "https://siliconangle.com/2026/03/10/rhoda-ai-raises-450m-build-foundational-robotics-models-learn-internet-videos/",
+"s": "Atlas record · V",
+"d": "2026-03",
+"k": "funding",
+"c": [
+"c-rhoda-ai"
+],
+"rec": true
+},
+{
+"t": "Sunday: $165M Series B",
+"u": "https://www.globenewswire.com/news-release/2026/03/12/3254877/0/en/p.html",
+"s": "Atlas record · V",
+"d": "2026-03",
+"k": "funding",
+"c": [
+"c-sunday"
+],
+"rec": true
+},
+{
+"t": "Ayar Labs: $500M Series E",
+"u": "https://www.insightpartners.com/ideas/ayar-labs-closes-500m-series-e-accelerates-volume-production-of-co-packaged-optics/",
+"s": "Atlas record · V",
+"d": "2026-03",
+"k": "funding",
+"c": [
+"c-ayar-labs"
+],
+"rec": true
+},
+{
+"t": "Encord: $60M Series C",
+"u": "https://encord.com/blog/encord-announces-60-million-series-c",
+"s": "Atlas record · V",
+"d": "2026-02",
+"k": "funding",
+"c": [
+"c-encord"
+],
+"rec": true
+},
+{
+"t": "Runway: $315M Series E",
+"u": "https://techcrunch.com/2026/02/10/ai-video-startup-runway-raises-315m-at-5-3b-valuation-eyes-more-capable-world-models/",
+"s": "Atlas record · V",
+"d": "2026-02",
+"k": "funding",
+"c": [
+"c-runway"
+],
+"rec": true
+},
+{
+"t": "Apptronik: $520M Series A extension",
+"u": "https://www.globenewswire.com/news-release/2026/02/11/3236352/0/en/Apptronik-Closes-Over-935-Million-Series-A-with-New-520-Million-Extension-Round.html",
+"s": "Atlas record · V",
+"d": "2026-02",
+"k": "funding",
+"c": [
+"c-apptronik"
+],
+"rec": true
+},
+{
+"t": "Inspire Robots: Series C1 + C2, several hundred million CNY",
+"u": "https://finance.eastmoney.com/a/202602253653896634.html",
+"s": "Atlas record · V",
+"d": "2026-02",
+"k": "funding",
+"c": [
+"c-inspire-robots"
+],
+"rec": true
+},
+{
+"t": "Zelos: $300M+ round",
+"u": "https://www.36kr.com/p/3697210914549632",
+"s": "Atlas record · V",
+"d": "2026-02",
+"k": "funding",
+"c": [
+"c-zelos"
+],
+"rec": true
+},
+{
+"t": "Machina Labs: $124M Series C",
+"u": "https://www.businesswire.com/news/home/20260204756837/en",
+"s": "Atlas record · V",
+"d": "2026-02",
+"k": "funding",
+"c": [
+"c-machina-labs"
+],
+"rec": true
+},
+{
+"t": "QingTao Energy: Series H",
+"u": "https://www.36kr.com/p/3927429415343753",
+"s": "Atlas record · S",
+"d": "2026-02",
+"k": "funding",
+"c": [
+"c-qingtao-energy"
+],
+"rec": true
+},
+{
+"t": "Heron Power: $140M Series B",
+"u": "https://www.globenewswire.com/news-release/2026/02/18/3240170/0/en/Heron-Power-Raises-140-Million",
+"s": "Atlas record · V",
+"d": "2026-02",
+"k": "funding",
+"c": [
+"c-heron-power"
+],
+"rec": true
+},
+{
+"t": "xAI: Acquired by SpaceX in all-stock deal",
+"u": "https://fortune.com/2026/02/02/elon-musk-spacex-xai-ipo-trillion/",
+"s": "Atlas record · S",
+"d": "2026-02",
+"k": "ma",
+"c": [
+"c-xai"
+],
+"rec": true
+},
+{
+"t": "Fox Robotics: Acquired by Symbotic",
+"u": "https://news.crunchbase.com/robotics/startup-venture-funding-surges-2026-data/",
+"s": "Atlas record · S",
+"d": "2026-02",
+"k": "ma",
+"c": [
+"c-fox-robotics"
+],
+"rec": true
+},
+{
+"t": "MatX: $500M Series B",
+"u": "https://techcrunch.com/2026/02/24/nvidia-challenger-ai-chip-startup-matx-raised-500m/",
+"s": "Atlas record · S",
+"d": "2026-02",
+"k": "funding",
+"c": [
+"c-matx"
+],
+"rec": true
+},
+{
+"t": "Positron AI: $230M Series B",
+"u": "https://techcrunch.com/2026/02/04/exclusive-positron-raises-230m-series-b-to-take-on-nvidias-ai-chips",
+"s": "Atlas record · V",
+"d": "2026-02",
+"k": "funding",
+"c": [
+"c-positron-ai"
+],
+"rec": true
+},
+{
+"t": "Celestial AI: Acquired by Marvell Technology",
+"u": "https://www.marvell.com/company/newsroom/marvell-completes-acquisition-of-celestial-ai.html",
+"s": "Atlas record · C",
+"d": "2026-02",
+"k": "ma",
+"c": [
+"c-celestial-ai"
+],
+"rec": true
+},
+{
+"t": "Vention: $110M Series D",
+"u": "https://www.newswire.ca/news-releases/vention-raises-110m-usd-150m-cad-to-accelerate-physical-ai-deployment-across-global-manufacturing-827298952.html",
+"s": "Atlas record · V",
+"d": "2026-01",
+"k": "funding",
+"c": [
+"c-vention"
+],
+"rec": true
+},
+{
+"t": "Zhipu AI: HK$4.17B Hong Kong IPO at HK$116.20",
+"u": "https://tools.prnewswire.com/en-us/live/20813/release/20260108EN59068",
+"s": "Atlas record · V",
+"d": "2026-01",
+"k": "ipo",
+"c": [
+"c-zhipu-ai-z-ai"
+],
+"rec": true
+},
+{
+"t": "MiniMax: HK$5.54B Hong Kong IPO at HK$165",
+"u": "https://technode.com/2026/01/09/mihoyo-backed-ai-firm-minimax-jumps-on-hong-kong-debut-market-value-tops-11-5-billion/",
+"s": "Atlas record · S",
+"d": "2026-01",
+"k": "ipo",
+"c": [
+"c-minimax"
+],
+"rec": true
+},
+{
+"t": "StepFun: CNY 5B+ (~$717M) Series B+",
+"u": "https://m.thepaper.cn/newsDetail_forward_32463044",
+"s": "Atlas record · V",
+"d": "2026-01",
+"k": "funding",
+"c": [
+"c-stepfun"
+],
+"rec": true
+},
+{
+"t": "Diligent Robotics: Acquired by Serve Robotics",
+"u": "https://techcrunch.com/2026/01/20/why-serve-robotics-is-acquiring-a-hospital-assistant-robot-company",
+"s": "Atlas record · V",
+"d": "2026-01",
+"k": "ma",
+"c": [
+"c-diligent-robotics"
+],
+"rec": true
+},
+{
+"t": "Foundation: ~$21M raised",
+"u": "https://www.humanoidsdaily.com/news/foundation-missed-payroll-pathak-4-6-million-loan",
+"s": "Atlas record · V",
+"d": "2026-01",
+"k": "funding",
+"c": [
+"c-foundation"
+],
+"rec": true
+},
+{
+"t": "Noveon Magnetics: $215M Series C",
+"u": "https://noveon.co/noveon-completes-series-c",
+"s": "Atlas record · C",
+"d": "2026-01",
+"k": "funding",
+"c": [
+"c-noveon-magnetics"
+],
+"rec": true
+},
+{
+"t": "Redwood Materials: $425M Series E final close",
+"u": "https://www.redwoodmaterials.com/news/redwood-materials-announces-final-close-of-425m-series-e/",
+"s": "Atlas record · V",
+"d": "2026-01",
+"k": "funding",
+"c": [
+"c-redwood-materials"
+],
+"rec": true
+},
+{
+"t": "Constellation Energy: Completed Calpine acquisition",
+"u": "https://www.constellationenergy.com/newsroom/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html",
+"s": "Atlas record · V",
+"d": "2026-01",
+"k": "ma",
+"c": [
+"c-constellation-energy"
+],
+"rec": true
+},
+{
+"t": "Decagon: $250M Series D",
+"u": "https://decagon.ai/resources/series-d-announcement",
+"s": "Atlas record · V",
+"d": "2026-01",
+"k": "funding",
+"c": [
+"c-decagon"
+],
+"rec": true
+},
+{
+"t": "Mytra: $120M Series C",
+"u": "https://fortune.com/2026/01/15/mytra-raises-120-million-series-c-scale-supply-chain-robotics/",
+"s": "Atlas record · V",
+"d": "2026-01",
+"k": "funding",
+"c": [
+"c-mytra"
+],
+"rec": true
+},
+{
+"t": "Biren Technology: Hong Kong IPO",
+"u": "https://www.scmp.com/business/banking-finance/article/3338447/biren-shares-soar-hong-kong-investors-seize-chinas-first-gpu-start-list",
+"s": "Atlas record · V",
+"d": "2026-01",
+"k": "ipo",
+"c": [
+"c-biren-technology"
+],
+"rec": true
+},
+{
+"t": "Iluvatar CoreX: Hong Kong IPO",
+"u": "https://acnnewswire.com/press-release/english/104507/iluvatar-corex-soars-by-31.54-in-trading-debut:-'genuine-leader'-of-domestic-ai-computing-power-chips-emerges",
+"s": "Atlas record · S",
+"d": "2026-01",
+"k": "ipo",
+"c": [
+"c-iluvatar-corex"
+],
+"rec": true
+},
+{
+"t": "Kunlunxin: Hong Kong IPO filed confidentially",
+"u": "https://www.trendforce.com/news/2026/05/08/news-baidu-chip-unit-kunlunxin-reportedly-launches-star-market-ipo-process-hk-listing-valuation-seen-near-hk100b/",
+"s": "Atlas record · V",
+"d": "2026-01",
+"k": "ipo",
+"c": [
+"c-kunlunxin"
+],
+"rec": true
+},
+{
+"t": "Radiant Industries: >$300M Series D",
+"u": "https://www.orrick.com/fr-FR/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding",
+"s": "Atlas record · S",
+"d": "2025-12",
+"k": "funding",
+"c": [
+"c-radiant-industries"
+],
+"rec": true
+},
+{
+"t": "Deep Robotics: IPO prospectus submitted",
+"u": "https://www.ainchina.com/blog/china-embodied-ai-13-billion-funding-boom-2026/",
+"s": "Atlas record · S",
+"d": "2025-12",
+"k": "ipo",
+"c": [
+"c-deep-robotics"
+],
+"rec": true
+},
+{
+"t": "Moore Threads: STAR Market IPO",
+"u": "https://english.sse.com.cn/news/newsrelease/voice/c/c_20260811_10828576.shtml",
+"s": "Atlas record · V",
+"d": "2025-12",
+"k": "ipo",
+"c": [
+"c-moore-threads"
+],
+"rec": true
+},
+{
+"t": "MetaX: STAR Market IPO",
+"u": "https://www.36kr.com/p/3599732469874944",
+"s": "Atlas record · V",
+"d": "2025-12",
+"k": "ipo",
+"c": [
+"c-metax"
+],
+"rec": true
+},
+{
+"t": "Sugon: Merger with Hygon terminated",
+"u": "https://news.10jqka.com.cn/20251211/c673117595.shtml",
+"s": "Atlas record · S",
+"d": "2025-12",
+"k": "ma",
+"c": [
+"c-sugon"
+],
+"rec": true
+},
+{
+"t": "Foxglove: $40M Series B",
+"u": "https://www.businesswire.com/news/home/20251112126106/en/Foxglove-Raises-%2440-Million-Series-B-to-Power-the-Future-of-Physical-AI",
+"s": "Atlas record · V",
+"d": "2025-11",
+"k": "funding",
+"c": [
+"c-foxglove"
+],
+"rec": true
+},
+{
+"t": "Mimic: $16M seed",
+"u": "https://www.venturekick.ch/USD-16-million-for-Mimic-Robotics-to-bring-physical-AI-to-industry",
+"s": "Atlas record · V",
+"d": "2025-11",
+"k": "funding",
+"c": [
+"c-mimic"
+],
+"rec": true
+},
+{
+"t": "X-energy: $700M Series D",
+"u": "https://x-energy.com/news/x-energy-closes-oversubscribed-700-million-series-d-financing-round-to-continue-expansion-to-meet-global-energy-demand/",
+"s": "Atlas record · V",
+"d": "2025-11",
+"k": "funding",
+"c": [
+"c-x-energy"
+],
+"rec": true
+},
+{
+"t": "Luma AI: $900M Series C",
+"u": "https://www.businesswire.com/news/home/20251119678010/en/Luma-AI-Raises-$900-Million-Series-C-Led-by-HUMAIN-And-Partners-on-2-Gigawatt-AI-Supercluster-in-Saudi-Arabia",
+"s": "Atlas record · V",
+"d": "2025-11",
+"k": "funding",
+"c": [
+"c-luma-ai"
+],
+"rec": true
+},
+{
+"t": "d-Matrix: $275M Series C",
+"u": "https://tools.prnewswire.com/en-us/live/20813/release/20251112EN21095",
+"s": "Atlas record · V",
+"d": "2025-11",
+"k": "funding",
+"c": [
+"c-d-matrix"
+],
+"rec": true
+},
+{
+"t": "ESWIN Materials: RMB4.6B STAR Market IPO",
+"u": "https://www.caixinglobal.com/2025-10-29/chinas-star-market-embraces-unprofitable-tech-with-146-billion-eswin-debut-102376695.html",
+"s": "Atlas record · V",
+"d": "2025-10",
+"k": "ipo",
+"c": [
+"c-eswin-materials"
+],
+"rec": true
+},
+{
+"t": "Base Power: $1B Series C",
+"u": "https://www.businesswire.com/news/home/20251008106005/en/Base-Power-Raises-$1-Billion-Series-C-to-Build-the-Future-of-American-Power",
+"s": "Atlas record · V",
+"d": "2025-10",
+"k": "funding",
+"c": [
+"c-base-power"
+],
+"rec": true
+},
+{
+"t": "Reflection AI: $2B round",
+"u": "https://cryptobriefing.com/nvidia-reflection-ai-800m-open-source/",
+"s": "Atlas record · S",
+"d": "2025-10",
+"k": "funding",
+"c": [
+"c-reflection-ai"
+],
+"rec": true
+},
+{
+"t": "Carbon Robotics: $20M Series D-2 extension",
+"u": "https://www.geekwire.com/2025/carbon-robotics-raises-20m-as-laserweeder-maker-plans-secretive-new-ai-robot-for-farms/",
+"s": "Atlas record · U",
+"d": "2025-10",
+"k": "funding",
+"c": [
+"c-carbon-robotics"
+],
+"rec": true
+},
+{
+"t": "Build AI: $15M total (incl. $5M seed",
+"u": "https://www.humanoidsdaily.com/news/build-ai-scales-to-100-000-hours-as-data-scaling-becomes-robotics-new-frontier",
+"s": "Atlas record · S",
+"d": "2025-09",
+"k": "funding",
+"c": [
+"c-build-ai"
+],
+"rec": true
+},
+{
+"t": "Dyna Robotics: $120M Series A",
+"u": "https://www.therobotreport.com/dyna-robotics-closes-120m-funding-round-to-scale-robotics-foundation-model/",
+"s": "Atlas record · V",
+"d": "2025-09",
+"k": "funding",
+"c": [
+"c-dyna-robotics"
+],
+"rec": true
+},
+{
+"t": "Figure AI: $1B+ Series C",
+"u": "https://sacra.com/c/figure-ai/",
+"s": "Atlas record · V",
+"d": "2025-09",
+"k": "funding",
+"c": [
+"c-figure-ai"
+],
+"rec": true
+},
+{
+"t": "Quicktron Robotics: Confidential HK IPO filing",
+"u": "https://thestandard.com.hk/finance/article/310546/alibaba-backed-quicktron-robotics-kick-starts-hk-listing",
+"s": "Atlas record · S",
+"d": "2025-09",
+"k": "ipo",
+"c": [
+"c-quicktron-robotics"
+],
+"rec": true
+},
+{
+"t": "MicroFactory: $1.5M pre-seed",
+"u": "https://news.crunchbase.com/venture/interesting-deals-september-2025-healthcare-robotics/",
+"s": "Atlas record · S",
+"d": "2025-09",
+"k": "funding",
+"c": [
+"c-microfactory"
+],
+"rec": true
+},
+{
+"t": "Mecka AI: $8M seed",
+"u": "https://dealroom.co/news/160699-mecka-raises-60m-series-b-to-turn-human-motion-into-robot-training-data/",
+"s": "Atlas record · V",
+"d": "2025-08",
+"k": "funding",
+"c": [
+"c-mecka-ai"
+],
+"rec": true
+},
+{
+"t": "Vulcan Elements: $65M Series A",
+"u": "https://www.defensenews.com/industry/2025/08/25/vulcan-elements-wins-pentagon-deals-as-65m-round-fuels-expansion/",
+"s": "Atlas record · V",
+"d": "2025-08",
+"k": "funding",
+"c": [
+"c-vulcan-elements"
+],
+"rec": true
+},
+{
+"t": "Nuro: $203M Series E",
+"u": "https://www.businesswire.com/news/home/20250821665495/en/Nuro-Closes-%24203-Million-Series-E-Financing-to-Advance-Its-AI-First-Self-Driving-Technology-and-Commercial-Partnerships",
+"s": "Atlas record · V",
+"d": "2025-08",
+"k": "funding",
+"c": [
+"c-nuro"
+],
+"rec": true
+},
+{
+"t": "Fourier: CNY 300M Series E+",
+"u": "https://stcn.com/article/detail/1485390.html",
+"s": "Atlas record · V",
+"d": "2025-08",
+"k": "funding",
+"c": [
+"c-fourier"
+],
+"rec": true
+},
+{
+"t": "Genesis AI: $105M seed",
+"u": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/",
+"s": "Atlas record · V",
+"d": "2025-07",
+"k": "funding",
+"c": [
+"c-genesis-ai"
+],
+"rec": true
+},
+{
+"t": "Bedrock Robotics: $80M seed + A",
+"u": "https://www.robotics247.com/article/bedrock-robotics-announces-600m-series-c-to-scale-autonomous-construction-equipment-across-u.s-sites",
+"s": "Atlas record · V",
+"d": "2025-07",
+"k": "funding",
+"c": [
+"c-bedrock-robotics"
+],
+"rec": true
+},
+{
+"t": "RealSense: $50M Series A",
+"u": "https://www.tomshardware.com/tech-industry/realsense-completes-spin-out-from-intel-gets-usd50-million-in-funding-from-intel-capital-and-mediatek",
+"s": "Atlas record · V",
+"d": "2025-07",
+"k": "funding",
+"c": [
+"c-realsense"
+],
+"rec": true
+},
+{
+"t": "Geek+: Hong Kong H-share IPO",
+"u": "https://ir.geekplus.com",
+"s": "Atlas record · C",
+"d": "2025-07",
+"k": "ipo",
+"c": [
+"c-geek"
+],
+"rec": true
+},
+{
+"t": "Applied Intuition: $600M Series F",
+"u": "https://www.appliedintuition.com/news/series-f",
+"s": "Atlas record · V",
+"d": "2025-06",
+"k": "funding",
+"c": [
+"c-applied-intuition"
+],
+"rec": true
+},
+{
+"t": "Coco Robotics: $80M Series B",
+"u": "https://techcrunch.com/2025/06/11/sam-altman-backed-coco-robotics-raises-80m/",
+"s": "Atlas record · V",
+"d": "2025-06",
+"k": "funding",
+"c": [
+"c-coco-robotics"
+],
+"rec": true
+},
+{
+"t": "TerraPower: $650M raise",
+"u": "https://www.terrapower.com/terrapower-announces-650-million-fundraise",
+"s": "Atlas record · V",
+"d": "2025-06",
+"k": "funding",
+"c": [
+"c-terrapower"
+],
+"rec": true
+},
+{
+"t": "Glean: $150M Series F",
+"u": "https://www.glean.com/blog/glean-series-f-announcement",
+"s": "Atlas record · V",
+"d": "2025-06",
+"k": "funding",
+"c": [
+"c-glean"
+],
+"rec": true
+},
+{
+"t": "Gecko Robotics: $125M Series D",
+"u": "https://www.therobotreport.com/gecko-robotics-reaches-unicorn-status-with-latest-funding/",
+"s": "Atlas record · V",
+"d": "2025-06",
+"k": "funding",
+"c": [
+"c-gecko-robotics"
+],
+"rec": true
+},
+{
+"t": "Rerun: $17M seed",
+"u": "https://www.globenewswire.com/news-release/2025/03/20/3046617/0/en/Rerun-Raises-17M-to-Build-the-Data-Infrastructure-Powering-the-Physical-AI-Revolution.html",
+"s": "Atlas record · V",
+"d": "2025-03",
+"k": "funding",
+"c": [
+"c-rerun"
+],
+"rec": true
+},
+{
+"t": "Viam: $30M Series C",
+"u": "https://www.viam.com/press-releases/viam-announces-30-million-series-c",
+"s": "Atlas record · V",
+"d": "2025-03",
+"k": "funding",
+"c": [
+"c-viam"
+],
+"rec": true
+},
+{
+"t": "Epirus: $250M Series D",
+"u": "https://www.epirusinc.com/press-releases/epirus-closes-250m-series-d-to-hyperscale-leonidas-production-capability-for-critical-asset-protection",
+"s": "Atlas record · V",
+"d": "2025-03",
+"k": "funding",
+"c": [
+"c-epirus"
+],
+"rec": true
+},
+{
+"t": "Chef Robotics: $43.1M Series A ($20.6M equity plus $22.5M equipment debt)",
+"u": "https://www.therobotreport.com/chef-robotics-brings-in-43m-to-deploy-more-food-assembly-robots/",
+"s": "Atlas record · V",
+"d": "2025-03",
+"k": "funding",
+"c": [
+"c-chef-robotics"
+],
+"rec": true
+},
+{
+"t": "BitRobot: $6M seed",
+"u": "https://chainwire.org/2025/02/13/frodobots-lab-raises-8m-to-launch-bitrobot-a-crypto-network-of-subnets-for-embodied-ai-research/",
+"s": "Atlas record · C",
+"d": "2025-02",
+"k": "funding",
+"c": [
+"c-bitrobot-frodobots-lab"
+],
+"rec": true
+},
+{
+"t": "Bonsai Robotics: $15M Series A",
+"u": "https://www.thepacker.com/news/packer-tech/bonsai-robotics-secures-15m-advance-ai-solutions-ag",
+"s": "Atlas record · V",
+"d": "2025-01",
+"k": "funding",
+"c": [
+"c-bonsai-robotics"
+],
+"rec": true
+},
+{
+"t": "Capstan Medical: $110M Series C",
+"u": "https://hitconsultant.net/2024/12/11/capstan-medical-raises-110m-to-advance-minimally-invasive-heart-valve-treatment",
+"s": "Atlas record · V",
+"d": "2024-12",
+"k": "funding",
+"c": [
+"c-capstan-medical"
+],
+"rec": true
+},
+{
+"t": "Roboflow: $40M Series B",
+"u": "https://roboflow.com/blog/series-b",
+"s": "Atlas record · V",
+"d": "2024-11",
+"k": "funding",
+"c": [
+"c-roboflow"
+],
+"rec": true
+},
+{
+"t": "Pickle Robot: $50M Series B",
+"u": "https://www.therobotreport.com/pickle-robot-gets-orders-over-30-unloading-systems-plus-50m-funding/",
+"s": "Atlas record · V",
+"d": "2024-11",
+"k": "funding",
+"c": [
+"c-pickle-robot"
+],
+"rec": true
+},
+{
+"t": "Simbe: $50M Series C",
+"u": "https://www.therobotreport.com/simbe-raises-50m-series-c-expands-retail-wholesale-inventory-robotics/",
+"s": "Atlas record · V",
+"d": "2024-10",
+"k": "funding",
+"c": [
+"c-simbe"
+],
+"rec": true
+},
+{
+"t": "Nimble: $106M Series C",
+"u": "https://www.businesswire.com/news/home/20241023998446/en/Nimble-Closes-106-Million-Series-C-Funding-Round-Scales-Fully-Autonomous-Fulfillment-with-FedEx",
+"s": "Atlas record · V",
+"d": "2024-10",
+"k": "funding",
+"c": [
+"c-nimble"
+],
+"rec": true
+},
+{
+"t": "Lightmatter: $400M Series D",
+"u": "https://techcrunch.com/2024/10/16/lightmatters-400m-d-round-has-ai-hyperscalers-hyped-for-photonic-datacenters",
+"s": "Atlas record · V",
+"d": "2024-10",
+"k": "funding",
+"c": [
+"c-lightmatter"
+],
+"rec": true
+},
+{
+"t": "Odyssey: Seed $9M",
+"u": "https://techcrunch.com/2026/06/17/world-model-maker-odyssey-nabs-1-45b-valuation-backed-by-amazon-and-other-big-names/",
+"s": "Atlas record · V",
+"d": "2024-07",
+"k": "funding",
+"c": [
+"c-odyssey"
+],
+"rec": true
+},
+{
+"t": "GrayMatter Robotics: $45M Series B",
+"u": "https://labusinessjournal.com/featured/graymatter-robotics-raises-45m/",
+"s": "Atlas record · S",
+"d": "2024-06",
+"k": "funding",
+"c": [
+"c-graymatter-robotics"
+],
+"rec": true
+},
+{
+"t": "Bright Machines: $106M Series C plus $20M J.P. Morgan debt",
+"u": "https://ca.finance.yahoo.com/news/ai-focused-manufacturing-startup-raises-130425700.html",
+"s": "Atlas record · S",
+"d": "2024-06",
+"k": "funding",
+"c": [
+"c-bright-machines"
+],
+"rec": true
+},
+{
+"t": "Collaborative Robotics: $100M Series B",
+"u": "https://robotics247.com/article/cobot_raises_100_million_series_b_capital",
+"s": "Atlas record · V",
+"d": "2024-04",
+"k": "funding",
+"c": [
+"c-collaborative-robotics"
+],
+"rec": true
+},
+{
+"t": "peaq: $15M pre-launch round",
+"u": "https://www.theblock.co/amp/post/285001/depin-layer-1-peaq-raises-15-million-in-pre-launch-funding",
+"s": "Atlas record · S",
+"d": "2024-03",
+"k": "funding",
+"c": [
+"c-peaq"
+],
+"rec": true
+},
+{
+"t": "1X Technologies: $100M Series B",
+"u": "https://www.thestar.com.my/tech/tech-news/2026/08/27/softbank-in-talks-to-buy-stake-in-1x-at-6-billion-valuation-the-information-reports",
+"s": "Atlas record · S",
+"d": "2024-01",
+"k": "funding",
+"c": [
+"c-1x-technologies"
+],
+"rec": true
+},
+{
+"t": "Foretellix: $85M Series C",
+"u": "https://techcrunch.com/2023/12/05/foretellix-raises-85m-to-build-and-test-scenarios-for-self-driving-systems",
+"s": "Atlas record · V",
+"d": "2023-12",
+"k": "funding",
+"c": [
+"c-foretellix"
+],
+"rec": true
+},
+{
+"t": "Noah Medical: $150M Series B",
+"u": "https://www.therobotreport.com/noah-medical-brings-in-150m-for-galaxy-system/",
+"s": "Atlas record · V",
+"d": "2023-04",
+"k": "funding",
+"c": [
+"c-noah-medical"
+],
+"rec": true
+},
+{
+"t": "KUKA: Wholly owned by Midea Group after squeeze-out",
+"u": "https://kuka.com/en-ch/company/press/news/2022/11/squeeze-out-completed",
+"s": "Atlas record · V",
+"d": "2022-11",
+"k": "ma",
+"c": [
+"c-kuka"
+],
+"rec": true
+},
+{
+"t": "Dusty Robotics: $45M Series B",
+"u": "https://techcrunch.com/?p=2319099",
+"s": "Atlas record · S",
+"d": "2022-05",
+"k": "funding",
+"c": [
+"c-dusty-robotics"
+],
+"rec": true
+},
+{
+"t": "Built Robotics: $64M Series C",
+"u": "https://www.therobotreport.com/built-robotics-digs-up-64m-for-construction-vehicle-autonomy-kits/",
+"s": "Atlas record · S",
+"d": "2022-04",
+"k": "funding",
+"c": [
+"c-built-robotics"
+],
+"rec": true
+},
+{
+"t": "Inceptio Technology: $270M Series B",
+"u": "https://english.shanghai.gov.cn/en-PressRelease/20260306/e0854662b0c642c981bae7c2d7f59886.html",
+"s": "Atlas record · S",
+"d": "2021-08",
+"k": "funding",
+"c": [
+"c-inceptio-technology"
+],
+"rec": true
 }
 ],
 "candidates": [

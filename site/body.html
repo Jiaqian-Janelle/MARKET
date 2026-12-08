@@ -129,12 +129,13 @@
 
 <section class="view" id="v-news" aria-label="Latest" hidden>
   <div class="prose"><h2>Latest</h2>
-  <p class="muted">Collected automatically every hour from SEC EDGAR filings, robotics news feeds and the GDELT global news index, and linked to the companies they name. Items are machine-collected and not individually reviewed. Each links to its original source.</p></div>
+  <p class="muted">Two streams in one list. Items marked "Atlas record" are deals from the company database, each checked against its source (the letter after it is the source level). All other items are collected automatically every hour from SEC EDGAR, robotics news feeds and the GDELT news index, linked to the companies they name and not individually reviewed. Every item links to its original source.</p></div>
   <div class="filters">
     <input type="search" id="n-q" placeholder="Search headlines and companies" aria-label="Search headlines">
     <select id="n-kind" aria-label="Type"><option value="">All types</option><option value="funding">Funding</option><option value="ma">M&amp;A</option><option value="ipo">IPO / listing</option><option value="shutdown">Shutdowns</option><option value="stake">Stakes</option><option value="filing">Filings</option><option value="news">Other news</option></select>
     <span class="count" id="n-count"></span>
   </div>
+  <p class="note" id="n-desc"></p>
   <div class="feed" id="n-list"></div>
 </section>
 

@@ -353,8 +353,12 @@ function feedItem(r, self) {
 }
 function renderNews() {
   const F = A.feed || [];
+  const KDESC = { '': 'Everything collected or recorded: news, filings and verified deals.', funding: 'Funding rounds: seed to late-stage rounds, pre-IPO rounds and strategic investments.', ma: 'M&A: acquisitions, mergers, majority stakes and their completion or termination.', ipo: 'IPO and listings: prospectus filings, approvals, SPAC mergers and first days of trading.', shutdown: 'Shutdowns: liquidations, insolvencies and wind-downs.', stake: 'Stakes: SEC 13D and 13G filings that show a large holder.', filing: 'Filings: SEC reports such as 8-K, 10-Q and 6-K by tracked companies.', news: 'Other news: products, partnerships, deployments and people.' };
+  const cnt = {}; F.forEach(r => cnt[r.k] = (cnt[r.k] || 0) + 1);
+  $('#n-kind').querySelectorAll('option').forEach(o => { const n = o.value ? (cnt[o.value] || 0) : F.length; o.textContent = o.textContent.replace(/\s*\(\d+\)$/, '') + ` (${n})`; });
   const draw = () => {
     const q = $('#n-q').value.trim().toLowerCase(), k = $('#n-kind').value;
+    $('#n-desc').textContent = KDESC[k] || '';
     const rows = F.filter(r => (!k || r.k === k) && (!q || (r.t + ' ' + r.s + ' ' + (r.c || []).map(x => byId[x] ? byId[x].name : '').join(' ')).toLowerCase().includes(q)));
     $('#n-count').textContent = rows.length + ' items';
     $('#n-list').innerHTML = rows.length ? rows.map(r => feedItem(r)).join('') : `<div class="empty"><b>${F.length ? 'Nothing matches these filters' : 'No items yet'}</b><span class="note">${F.length ? 'Clear the search or choose another type.' : 'The daily collection job fills this list after its first run.'}</span></div>`;
