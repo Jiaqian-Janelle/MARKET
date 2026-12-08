@@ -73,7 +73,7 @@ def build(A):
         cards.append(dict(key='atlas-data', label='Robot data market', tag='Who sells robot data', color='acc',
             main=dict(value=str(len(recs)), label='Companies and open datasets producing data for robot learning', source='Physical AI Atlas · robot data directory', url=ATLAS + '#robotdata'),
             viz=dict(type='bars', rows=[dict(k=SC.get(k, cats.get(k, k)), v=str(n), pct=round(n / cs[0][1] * 100), hi=i == 0) for i, (k, n) in enumerate(cs)]),
-            foot=[dict(k='Hours published by the open datasets and vendors', v=hrs(h), url=ATLAS + '#robotdata'),
+            foot=[dict(k='Hours published', v=hrs(h), url=ATLAS + '#robotdata'),
                   dict(k='Categories tracked', v=str(len(cnt)), url=ATLAS + '#robotdata')]))
 
     # 3. segment momentum and the latest deals
