@@ -695,6 +695,8 @@ function renderTalent() {
 // ---------- learn ----------
 function renderLearn() {
   document.querySelectorAll('.toc a[data-sec]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); if (location.hash !== '#learn') location.hash = '#learn'; setTimeout(() => document.getElementById(a.dataset.sec).scrollIntoView({ behavior: 'smooth', block: 'start' }), 30); }));
+  // highlight the section in view
+  if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) document.querySelectorAll('.toc a[data-sec]').forEach(a => a.classList.toggle('on', a.dataset.sec === e.target.id)); }), { rootMargin: '-30% 0px -60% 0px' }); document.querySelectorAll('.gsec').forEach(x => io.observe(x)); }
   // Altman Z
   let zm = 'z';
   const num = id => { const v = $('#' + id).value; return v === '' ? null : +v; };
