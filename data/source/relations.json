@@ -204,6 +204,1973 @@
    "Humanoid (SKL Robotics)",
    "partner",
    "Saudi partner of Humanoid, framework for up to 10,000 robots, Nov 2025 (non-binding)"
+  ],
+  [
+   "Ouster",
+   "NVIDIA",
+   "partner",
+   "Rev8 lidar qualified for the NVIDIA DRIVE Hyperion autonomous vehicle platform, May 2026",
+   "https://investors.ouster.com/news-releases/news-release-details/ouster-brings-rev8-native-color-lidar-nvidia-drive-hyperion"
+  ],
+  [
+   "Ouster",
+   "Serve Robotics",
+   "customer",
+   "Multi-year agreement to supply OS digital lidar for Serve delivery robots, Jan 2022",
+   "https://www.businesswire.com/news/home/20220120005327/en/Ouster-and-Serve-Robotics-Sign-Multi-Year-Strategic-Agreement-to-Support-Expansion-of-Autonomous-Delivery-Fleets"
+  ],
+  [
+   "Ouster",
+   "Komatsu",
+   "customer",
+   "Multimillion-dollar deal to supply lidar for Komatsu autonomous mining equipment, May 2025",
+   "https://www.komatsu.com/en/newsroom/2025/ouster-to-supply-lidar-sensors-for-komatsu-suite-of-autonomous-offerings/"
+  ],
+  [
+   "Harmonic Drive Systems",
+   "KODEN Holdings",
+   "stake",
+   "Largest shareholder with 35.23% of voting rights per HDS filing, Mar 2023",
+   "https://www2.jpx.co.jp/disc/63240/140120230619506183.pdf"
+  ],
+  [
+   "Harmonic Drive Systems",
+   "Nabtesco",
+   "stake",
+   "Held 20% of HDS as an affiliated company per HDS filing, Mar 2014",
+   "https://www2.jpx.co.jp/disc/63240/140120140613090618.pdf"
+  ],
+  [
+   "Hesai Group",
+   "Li Auto",
+   "customer",
+   "Exclusive lidar supplier for all models on Li Auto next-gen assisted driving platform, Nov 2025",
+   "https://www.prnewswire.com/news-releases/hesai-secures-exclusive-lidar-design-wins-for-li-autos-new-generation-assisted-driving-platform-302611349.html"
+  ],
+  [
+   "Hesai Group",
+   "Leapmotor",
+   "customer",
+   "AT128 lidar design win for a Leapmotor series production model, Nov 2023",
+   "https://hesaitech.com/hesai-announces-automotive-lidar-design-win-with-leapmotor-for-its-new-series-production-vehicle"
+  ],
+  [
+   "Hesai Group",
+   "NVIDIA",
+   "partner",
+   "Selected as lidar partner for NVIDIA DRIVE AGX Hyperion 10 L4 reference platform, Jan 2026",
+   "https://www.prnewswire.com/news-releases/hesai-selected-by-nvidia-as-lidar-partner-for-nvidia-drive-hyperion-10-to-enable-level-4-fleet-deployment-302653579.html"
+  ],
+  [
+   "Hesai Group",
+   "Baidu",
+   "stake",
+   "Baidu Holdings named a principal shareholder in Hesai IPO prospectus, Feb 2023",
+   "https://www.sec.gov/Archives/edgar/data/1861737/000110465923009861/tm2120356-22_f1a.htm"
+  ],
+  [
+   "Hesai Group",
+   "Bosch",
+   "stake",
+   "Bosch named a principal shareholder in Hesai IPO prospectus, Feb 2023",
+   "https://www.sec.gov/Archives/edgar/data/1861737/000110465923009861/tm2120356-22_f1a.htm"
+  ],
+  [
+   "Hesai Group",
+   "Xiaomi",
+   "stake",
+   "Xiaomi named a principal shareholder in Hesai IPO prospectus, Feb 2023",
+   "https://www.sec.gov/Archives/edgar/data/1861737/000110465923009861/tm2120356-22_f1a.htm"
+  ],
+  [
+   "Orbbec (奥比中光)",
+   "NVIDIA",
+   "partner",
+   "NVIDIA Preferred Partner integrating Gemini 330 cameras with Jetson Thor for humanoids, Aug 2025",
+   "https://www.orbbec.com/news/humanoid-robots-see-smarter-orbbec-3d-cameras-are-integrated-with-nvidia-jetson-thor/"
+  ],
+  [
+   "Orbbec (奥比中光)",
+   "Microsoft",
+   "partner",
+   "Builds time-of-flight 3D cameras on Microsoft Azure Depth Platform, May 2021",
+   "https://www.orbbec.com/news/orbbec-to-build-time-of-flight-3d-cameras-on-microsoft-azure-depth-platform/"
+  ],
+  [
+   "Orbbec (奥比中光)",
+   "Ant Group",
+   "partner",
+   "Co-launched LingBot-Depth perception model with Ant Group unit Robbyant, Feb 2026",
+   "https://www.orbbec.com/news/orbbec-and-robbyant-partner-to-launch-spatial-perception-ai-model-lingbot-depth/"
+  ],
+  [
+   "Orbbec (奥比中光)",
+   "Linkerbot (灵心巧手)",
+   "partner",
+   "Strategic partnership on eye-hand coordination for embodied AI, Aug 2026",
+   "https://www.orbbec.com/news/orbbec-and-linkerbot-forge-strategic-partnership-to-develop-eye-hand-coordination-solutions-for-embodied-ai/"
+  ],
+  [
+   "Orbbec (奥比中光)",
+   "HONOR",
+   "customer",
+   "HONOR first humanoid robot uses Orbbec Gemini 330 depth camera, Mar 2026",
+   "https://www.orbbec.com/news/honor-debuts-its-first-humanoid-robot-featuring-orbbecs-stereo-vision-3d-camera/"
+  ],
+  [
+   "FANUC",
+   "NVIDIA",
+   "partner",
+   "Pairs FANUC industrial robots with NVIDIA AI and simulation for physical AI, Mar 2026",
+   "https://www.fanucamerica.com/press-releases/fanuc-accelerates-physical-ai-in-industrial-robotics-leveraging-nvidia-technologies"
+  ],
+  [
+   "FANUC",
+   "Google",
+   "partner",
+   "Collaboration with Google to bring physical AI agents to FANUC robots, May 2026",
+   "https://www.fanucamerica.com/press-releases/fanuc-accelerates-physical-ai-through-collaboration-with-google-ai-agent-powered-by-google-operates-robots"
+  ],
+  [
+   "Aurora Innovation",
+   "Uber",
+   "stake",
+   "Uber invested $400M and took a 26% stake when selling its ATG unit to Aurora, Dec 2020",
+   "https://fortune.com/2020/12/07/uber-sells-self-driving-vehicle-unit-to-aurora"
+  ],
+  [
+   "Aurora Innovation",
+   "Uber",
+   "customer",
+   "Uber Freight is a launch customer of Aurora driverless trucking in Texas, May 2025",
+   "https://www.freightwaves.com/news/aurora-goes-driverless-with-partners-uber-freight-hirschbach"
+  ],
+  [
+   "Aurora Innovation",
+   "NVIDIA",
+   "partner",
+   "Long-term partnership to power the Aurora Driver with dual NVIDIA DRIVE Thor, Jan 2025",
+   "https://www.businesswire.com/news/home/20250106085383/en"
+  ],
+  [
+   "Aurora Innovation",
+   "Hirschbach Motor Lines",
+   "customer",
+   "Launch customer of Aurora driverless trucking between Dallas and Houston, May 2025",
+   "https://www.freightwaves.com/news/aurora-goes-driverless-with-partners-uber-freight-hirschbach"
+  ],
+  [
+   "Kodiak AI",
+   "Atlas Energy Solutions",
+   "customer",
+   "Ordered 100 Kodiak-equipped driverless trucks for Permian Basin hauling, Apr 2025",
+   "https://www.freightwaves.com/news/atlas-kodiak-driverless-truck-fleet"
+  ],
+  [
+   "Kodiak AI",
+   "Bosch",
+   "partner",
+   "Strategic agreement for Bosch to supply and co-develop production autonomous truck hardware, Jan 2026",
+   "https://kodiak.ai/news/kodiak-bosch-scale-autonomous-trucking-hardware"
+  ],
+  [
+   "Kodiak AI",
+   "Lightspeed Venture Partners",
+   "invest",
+   "Investor in Kodiak $125M Series B, Nov 2021",
+   "https://prnewswire.com/news-releases/kodiak-robotics-raises-125-million-in-oversubscribed-series-b-round-301420677.html"
+  ],
+  [
+   "Pony.ai (小马智行)",
+   "Uber",
+   "partner",
+   "Strategic partnership to offer Pony.ai robotaxis on Uber starting in the Middle East, May 2025",
+   "https://investor.uber.com/news-events/news/press-release-details/2025/PONY-AI-Inc--and-Uber-Announce-Strategic-Partnership-to-Advance-Autonomous-Mobility/default.aspx"
+  ],
+  [
+   "Pony.ai (小马智行)",
+   "BAIC",
+   "partner",
+   "Gen-7 BAIC Arcfox Alpha T5 robotaxi co-developed and in road testing in Beijing, Jul 2025",
+   "https://autotechinsight.spglobal.com/news/5283109/ponyais-gen-7-baic-robo-taxi-begins-road-testing-in-beijing"
+  ],
+  [
+   "WeRide (文远知行)",
+   "Uber",
+   "partner",
+   "Strategic partnership to put WeRide robotaxis on Uber starting in Abu Dhabi, Sep 2024",
+   "https://investor.uber.com/news-events/news/press-release-details/2024/WeRide-and-Uber-Partner-to-Bring-Autonomous-Vehicles-to-the-Uber-Platform-Beginning-in-the-United-Arab-Emirates/default.aspx"
+  ],
+  [
+   "WeRide (文远知行)",
+   "Uber",
+   "stake",
+   "Uber to increase its equity investment in WeRide by $100M, May 2025",
+   "https://techcrunch.com/2025/05/07/uber-invests-100m-in-weride-to-fuel-robotaxi-expansion-across-15-more-cities/"
+  ],
+  [
+   "WeRide (文远知行)",
+   "Nissan",
+   "invest",
+   "Renault-Nissan-Mitsubishi Alliance Ventures led a strategic round, its first China investment, Oct 2018",
+   "https://global.nissannews.com/en/releases/181031-01-e?lang=ja-JP"
+  ],
+  [
+   "WeRide (文远知行)",
+   "Grab",
+   "stake",
+   "Grab committed a strategic equity investment to deploy robotaxis in Southeast Asia, Aug 2025",
+   "https://www.grab.com/sg/press/others/weride-secures-strategic-equity-investment-from-grab-partners-to-deploy-robotaxis-and-autonomous-shuttles-in-southeast-asia/"
+  ],
+  [
+   "AeroVironment",
+   "US Air Force",
+   "customer",
+   "Air Force 704th Test Group to receive LOCUST X3 laser weapon under $12.9M award, Dec 2026",
+   "https://www.avinc.com/2026/12/07/av-receives-nearly-13-million-u-s-air-force-award-for-laser-weapon-system/"
+  ],
+  [
+   "Kratos Defense & Security Solutions",
+   "Airbus",
+   "customer",
+   "Airbus accepted Kratos EPOCH command and control to operate its satellites, Dec 2025",
+   "https://www.kratosdefense.com/newsroom/kratos-successfully-completes-first-factory-acceptance-test-of-epoch-command-and-control-system-with-airbus-software-defined-satellite"
+  ],
+  [
+   "Kratos Defense & Security Solutions",
+   "US Marine Corps",
+   "customer",
+   "Valkyrie is the airframe for the Marine Corps MUX TACAIR CCA with Northrop as prime, Jan 2026",
+   "https://www.kratosdefense.com/newsroom/northrop-grumman-to-rapidly-develop-marine-corps-cca-with-kratos-valkyrie-uas"
+  ],
+  [
+   "Kratos Defense & Security Solutions",
+   "US Navy",
+   "customer",
+   "Awarded Phase 1 of AN/SPY-1 radar organic sustainment for the US Navy, Oct 2025",
+   "https://www.kratosdefense.com/newsroom/kratos-awarded-phase-1-for-an-spy-1-organic-sustainment-capability-for-the-u-s-navy"
+  ],
+  [
+   "Red Cat Holdings",
+   "US Army",
+   "customer",
+   "Black Widow selected for production in US Army Short Range Reconnaissance program, Nov 2024",
+   "https://ir.redcatholdings.com/news-events/press-releases/detail/160/red-cat-announces-production-selection-for-u-s-army-short-range-reconnaissance-program"
+  ],
+  [
+   "Red Cat Holdings",
+   "Royal Australian Navy",
+   "customer",
+   "To supply FlightWave Edge 130 Blue drone systems to the Royal Australian Navy, Oct 2024",
+   "https://ir.redcatholdings.com/news-events/press-releases/detail/158/red-cat-to-supply-flightwave-edge-130-blue-systems-to-royal-australian-navy"
+  ],
+  [
+   "Autel Robotics (道通智能)",
+   "Autel Intelligent Technology (道通科技)",
+   "spinout",
+   "Drone maker spun out of Autel Intelligent Technology, now a separate affiliate with the same founder, Jul 2026",
+   "https://dronexl.co/2026/07/04/autel-intelligent-hong-kong-ipo-refiling-drones/"
+  ],
+  [
+   "Autel Robotics (道通智能)",
+   "Autel Intelligent Technology (道通科技)",
+   "customer",
+   "Autel Intelligent buys equipment from Autel Robotics with a RMB275M related-purchase cap for 2026, Jul 2026",
+   "https://finance.eastmoney.com/a/202607243820356416.html"
+  ],
+  [
+   "Aerospace CH UAV (航天彩虹)",
+   "China Academy of Aerospace Aerodynamics (航天气动院)",
+   "parent",
+   "Controlling shareholder, held 20.71% in 2022 and still named controlling shareholder in H1 report, Aug 2025",
+   "https://disc.static.szse.cn/disc/disk03/finalpage/2025-08-22/57c3adac-0c49-4dbc-928f-89e0f4a7d644.PDF"
+  ],
+  [
+   "Aerospace CH UAV (航天彩虹)",
+   "China Aerospace Science and Technology Corporation (CASC)",
+   "parent",
+   "Actual controller via the China Academy of Aerospace Aerodynamics, Nov 2021",
+   "https://disc.static.szse.cn/disc/disk02/finalpage/2021-11-15/26e35d73-519f-4067-bfc4-92c011a293ee.PDF"
+  ],
+  [
+   "Aerospace CH UAV (航天彩虹)",
+   "Taizhou Jintou Aerospace (台州金投航天)",
+   "stake",
+   "Second-largest shareholder with 14.99%, May 2022",
+   "https://disc.static.szse.cn/disc/disk03/finalpage/2022-05-06/5e97ee30-0fed-4785-b257-8b23bf513d17.PDF"
+  ],
+  [
+   "AVIC Chengdu UAS (中无人机)",
+   "Aviation Industry Corporation of China (AVIC)",
+   "parent",
+   "AVIC became controlling shareholder and actual controller on 5 Feb 2024, per H1 report, Aug 2024",
+   "https://static.cninfo.com.cn/finalpage/2024-08-31/1221083829.PDF"
+  ],
+  [
+   "AVIC Chengdu UAS (中无人机)",
+   "AVIC Chengdu Aircraft Design and Research Institute (成都所)",
+   "stake",
+   "Holds 110M shares (about 16%) acting in concert with AVIC, May 2026",
+   "https://paper.cnstock.com/html/2026-05/18/content_2218150.htm"
+  ],
+  [
+   "JOUAV (纵横股份)",
+   "Alibaba",
+   "partner",
+   "Signed as core drone ecosystem partner of Alibaba unit Amap (Gaode) for low-altitude services, Apr 2026",
+   "https://www.jouav.com/zh/news/%E7%BA%B5%E6%A8%AA%E8%82%A1%E4%BB%BD%E7%AD%BE%E7%BA%A6%E7%A9%BA%E4%B8%AD%E9%AB%98%E5%BE%B7%E4%BD%8E%E7%A9%BA%E7%94%9F%E6%80%81%EF%BC%8C%E5%8F%82%E7%BC%96%E3%80%8A%E7%A9%BA%E4%B8%AD.html"
+  ],
+  [
+   "EHang (亿航智能)",
+   "Changchun Jingyue Hi-tech Zone (长春净月高新区)",
+   "customer",
+   "Zone platform company agreed to order 41 EH216-S eVTOLs for a cold-region demo zone, Jun 2025",
+   "https://seekingalpha.com/pr/20142737-ehang-forges-strategic-partnership-with-changchun-jingyue-high-tech-zone-to-deploy-41-eh216-s"
+  ],
+  [
+   "Sanhua Intelligent Controls (三花智控)",
+   "Sanhua Holding Group (三花控股集团)",
+   "parent",
+   "Controlling shareholder, with concert parties held 40.16% before H-share dilution, Jul 2025",
+   "https://pdf.dfcfw.com/pdf/H2_AN202507231714298980_1.pdf"
+  ],
+  [
+   "Sanhua Intelligent Controls (三花智控)",
+   "Tesla",
+   "customer",
+   "Named as Tesla Optimus actuator assembly supplier (reported), Sanhua denied a RMB5B order rumour, Mar 2025",
+   "https://yicaiglobal.com/star50news/2025_03_056800594033476370453"
+  ],
+  [
+   "PROCEPT BioRobotics",
+   "Fidelity",
+   "stake",
+   "FMR LLC reported 4.65M shares or 8.3% of PROCEPT in a 13G/A, Dec 2025",
+   "https://www.sec.gov/Archives/edgar/data/0001588978/000031506626000040/primary_doc.xml"
+  ],
+  [
+   "China Northern Rare Earth (北方稀土)",
+   "Baotou Iron and Steel Group (包钢集团)",
+   "parent",
+   "Controlling shareholder with 36.84% before a further share purchase, Mar 2025",
+   "https://static.cninfo.com.cn/finalpage/2025-03-06/1222721479.PDF"
+  ],
+  [
+   "JL Mag Rare-Earth (金力永磁)",
+   "Jiangxi Ruide (江西锐德)",
+   "parent",
+   "Controlling shareholder (formerly Ruide Venture) with 28.01%, Sep 2026",
+   "https://stock.10jqka.com.cn/20260921/c680140931.shtml"
+  ],
+  [
+   "JL Mag Rare-Earth (金力永磁)",
+   "Goldwind (金风科技)",
+   "stake",
+   "Wind turbine maker held 8.3% at the Hong Kong listing, Dec 2021",
+   "https://www.thestandard.com.hk/finance/article/37181/Magnetic-attraction"
+  ],
+  [
+   "JL Mag Rare-Earth (金力永磁)",
+   "Goldwind (金风科技)",
+   "customer",
+   "Buys NdFeB magnets for wind turbines, Dec 2021",
+   "https://www.thestandard.com.hk/finance/article/37181/Magnetic-attraction"
+  ],
+  [
+   "JL Mag Rare-Earth (金力永磁)",
+   "Tesla",
+   "customer",
+   "Sells magnets directly to Tesla, per Hong Kong listing coverage, Dec 2021",
+   "https://www.thestandard.com.hk/finance/article/37181/Magnetic-attraction"
+  ],
+  [
+   "JL Mag Rare-Earth (金力永磁)",
+   "BYD",
+   "customer",
+   "Sells magnets directly to BYD, per Hong Kong listing coverage, Dec 2021",
+   "https://www.thestandard.com.hk/finance/article/37181/Magnetic-attraction"
+  ],
+  [
+   "JL Mag Rare-Earth (金力永磁)",
+   "Midea Group",
+   "customer",
+   "Supplies magnets for Midea inverter air-conditioner compressors, Dec 2021",
+   "https://www.thestandard.com.hk/finance/article/37181/Magnetic-attraction"
+  ],
+  [
+   "Ganfeng Lithium (赣锋锂业)",
+   "Tesla",
+   "customer",
+   "Three-year lithium hydroxide supply deal for Tesla battery suppliers, 2018-2020 and extendable, Sep 2018",
+   "https://www.bloomberg.com/news/articles/2018-09-21/chinese-lithium-giant-agrees-three-year-pact-to-supply-tesla"
+  ],
+  [
+   "Ganfeng Lithium (赣锋锂业)",
+   "BMW Group",
+   "customer",
+   "Long-term lithium supply contract for BMW battery cells from Australian mines, 2020-2024, Dec 2018",
+   "https://www.press.bmwgroup.com/global/article/detail/T0303684EN/securing-raw-material-supplies-for-battery-cells-bmw-group-signs-supply-contract-with-ganfeng-for"
+  ],
+  [
+   "Ganfeng Lithium (赣锋锂业)",
+   "Hyundai Motor Company",
+   "customer",
+   "Long-term battery-grade lithium hydroxide supply deal for 2024-2027, Jan 2024",
+   "https://www.ithome.com/0/746/040.htm"
+  ],
+  [
+   "Tianqi Lithium (天齐锂业)",
+   "Albemarle",
+   "partner",
+   "Co-owns Talison Lithium (Greenbushes mine) with Albemarle, which takes part of output, Jun 2022",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0630/10322528/2022063000162.pdf"
+  ],
+  [
+   "Huayou Cobalt (华友钴业)",
+   "LG Energy Solution",
+   "customer",
+   "Huayou unit to supply about 76,000t of NCM precursor to LGES in 2026-2030, Sep 2025",
+   "https://www.yicai.com/news/102849276.html"
+  ],
+  [
+   "Huayou Cobalt (华友钴业)",
+   "LG Energy Solution",
+   "partner",
+   "Battery recycling joint venture to supply recovered metals to LGES Nanjing plant, Jul 2022",
+   "https://amp.kedglobal.com/newsAmp/ked202207260017"
+  ],
+  [
+   "Huayou Cobalt (华友钴业)",
+   "EVE Energy (亿纬锂能)",
+   "customer",
+   "Unit Chengdu Bamo to supply about 127,800t of ultra-high-nickel cathode for EVE Hungary 2026-2035, Nov 2025",
+   "https://finance.eastmoney.com/a/202511253574306461.html"
+  ],
+  [
+   "Zijin Mining (紫金矿业)",
+   "Minxi Xinghang State-owned Assets Investment",
+   "stake",
+   "Largest shareholder with about 22.9% of shares, owned by Shanghang County government, Dec 2024",
+   "https://seg.etnet.com.hk/www/eng/stocks/realtime/quote_ci_brief.php?code=2899"
+  ],
+  [
+   "CMOC Group (洛阳钼业)",
+   "CATL (宁德时代)",
+   "stake",
+   "Took an indirect 24.68% stake for RMB26.75B, becoming second-largest shareholder, Nov 2022",
+   "https://www.caixinglobal.com/2022-11-02/catl-unit-to-take-25-stake-in-china-cobalt-giant-101959156.html"
+  ],
+  [
+   "CMOC Group (洛阳钼业)",
+   "CATL (宁德时代)",
+   "partner",
+   "CATL unit Brunp bought 25% of KFM Holding, owner of the Kisanfu copper-cobalt mine in DRC, Apr 2021",
+   "https://www.mining.com/web/catl-takes-stake-in-china-moly-cobalt-mine-for-137-5-mln/"
+  ],
+  [
+   "CMOC Group (洛阳钼业)",
+   "CATL (宁德时代)",
+   "customer",
+   "Product sales and procurement framework agreement for copper, cobalt and nickel, renewed Jul 2026",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0731/2026073101669.pdf"
+  ],
+  [
+   "CMOC Group (洛阳钼业)",
+   "Cathay Fortune",
+   "stake",
+   "Largest shareholder with about 23.5% of A shares, Jan 2026",
+   "https://www.etnet.com.hk/www/eng/stocks/realtime/quote_ci_brief.php?code=3993"
+  ],
+  [
+   "ESWIN Materials (奕斯伟材料)",
+   "ESWIN Group (奕斯伟集团)",
+   "stake",
+   "Single largest shareholder of the wafer maker, group chaired by BOE founder Wang Dongsheng, Feb 2026",
+   "https://www.stcn.com/article/detail/3648055.html"
+  ],
+  [
+   "China Hongqiao Group (中国宏桥)",
+   "Hongqiao Holdings",
+   "parent",
+   "Controlling shareholder raised its stake to 64.20% with on-market purchases, Jun 2024",
+   "https://tipranks.com/news/company-announcements/hongqiao-holdings-buys-more-shares-boosts-stake"
+  ],
+  [
+   "China Hongqiao Group (中国宏桥)",
+   "CITIC Group",
+   "stake",
+   "CITIC Trust subscribed new shares for about US$700M, becoming a major shareholder, Aug 2017",
+   "https://news.metal.com/newscontent/100754267-CITIC-Trust-Buys-into-China-Hongqiao-on-Optimism-over-Aluminum-Industry-"
+  ],
+  [
+   "CATL (宁德时代)",
+   "Stellantis",
+   "partner",
+   "50-50 JV to build an LFP battery plant of up to EUR4.1B in Zaragoza, Spain, Dec 2024",
+   "https://finance.yahoo.com/news/stellantis-catl-build-eur4-1b-144300124.html"
+  ],
+  [
+   "CATL (宁德时代)",
+   "Honda",
+   "customer",
+   "Agreed to supply Honda with EV batteries through 2027 and set up an R&D site in Japan, Feb 2019",
+   "https://asia.nikkei.com/Business/Business-deals/China-s-CATL-to-supply-Honda-with-EV-batteries-through-2027"
+  ],
+  [
+   "CATL (宁德时代)",
+   "Ford",
+   "customer",
+   "Ford named CATL as LFP cell supplier for Mustang Mach-E and F-150 Lightning, Jul 2022",
+   "https://www.reuters.com/business/autos-transportation/ford-announces-series-deals-accelerate-ev-push-2022-07-21/"
+  ],
+  [
+   "Hithium (海辰储能)",
+   "Global Power Generation (Naturgy)",
+   "customer",
+   "Supplies a 421MWh BESS for GPG's Fraser Coast project in Queensland, Australia, Aug 2026",
+   "https://en.hithium.com/newsroom/latest/details/466.html"
+  ],
+  [
+   "Hithium (海辰储能)",
+   "Solarpro Holding",
+   "customer",
+   "EPC and integrator Solarpro sourced 773MWh of Hithium BESS for the Tenevo park in Bulgaria, Dec 2026",
+   "https://en.hithium.com/newsroom/latest/details/537.html"
+  ],
+  [
+   "Sungrow Power Supply (阳光电源)",
+   "LEAG Clean Power",
+   "customer",
+   "Supplies PowerTitan 3.0 storage and EPC for the 1GW/4GWh GigaBattery Boxberg in Germany, Dec 2026",
+   "https://www.sungrowpower.com/en/leag-clean-power-and-sungrow-to-deliver-gigabattery-boxberg-1000"
+  ],
+  [
+   "LONGi Green Energy (隆基绿能)",
+   "OX2",
+   "customer",
+   "Supplies 176MWdc of BC Hi-MO 9 modules to OX2's Muswellbrook solar farm in NSW, Nov 2026",
+   "https://www.longi.com/en/news/bc-hi-mo-9-muswellbrook/"
+  ],
+  [
+   "LONGi Green Energy (隆基绿能)",
+   "Raystech",
+   "customer",
+   "Exclusive Australian distributor signed MOU targeting 2GW of module deliveries in 2027-2029, Oct 2026",
+   "https://www.longi.com/en/news/all-energy-australia-2026/"
+  ],
+  [
+   "CGN Power (中广核电力)",
+   "China General Nuclear Power Group (CGN)",
+   "parent",
+   "Controlling shareholder of CGN Power, itself supervised by SASAC, per company profile Dec 2026",
+   "http://en.cgnp.com.cn/encgnp/c100863/lm_tt_nopic.shtml"
+  ],
+  [
+   "Sieyuan Electric (思源电气)",
+   "Saudi Electricity Company",
+   "customer",
+   "EPC supply of seven 145kV mobile substations across seven Saudi regions (undated case study, seen Dec 2026)",
+   "https://www.sieyuan.com/cases/saudi-sec-145kv-mobile-substation-epc"
+  ],
+  [
+   "Sieyuan Electric (思源电气)",
+   "CFE (Comisión Federal de Electricidad)",
+   "customer",
+   "Supplied nine 420kV GIS voltage transformers for the CFE I20 SIN project (undated case study, seen Dec 2026)",
+   "https://www.sieyuan.com/cases/mexico-cfe-i20-420kv-ssvt"
+  ],
+  [
+   "Sieyuan Electric (思源电气)",
+   "Transmission Company of Nigeria",
+   "customer",
+   "132kV substation and cable EPC for Abuja Transmission Ring Lot 5, AFD-financed (undated case study, seen Dec 2026)",
+   "https://www.sieyuan.com/cases/abuja-lot5-132kv-substation-epc"
+  ],
+  [
+   "Albemarle",
+   "Tianqi Lithium (天齐锂业)",
+   "partner",
+   "Partners in Windfield, owner of Talison and the Greenbushes mine, Albemarle holds 49%, 10-K Feb 2026",
+   "https://www.sec.gov/Archives/edgar/data/915913/000091591326000018/alb-20251231.htm"
+  ],
+  [
+   "Entegris",
+   "TSMC (Taiwan Semiconductor Manufacturing Company)",
+   "customer",
+   "TSMC was 16% of Entegris net sales in 2025 and 2024, per FY2025 10-K filed Feb 2026",
+   "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm"
+  ],
+  [
+   "Entegris",
+   "Samsung Electronics",
+   "customer",
+   "Samsung Electronics was about 9% of Entegris net sales in 2021, per FY2021 10-K filed Feb 2022",
+   "https://www.sec.gov/Archives/edgar/data/1101302/000110130222000010/entg-20211231.htm"
+  ],
+  [
+   "Constellation Energy",
+   "Microsoft",
+   "customer",
+   "20-year PPA to restart Three Mile Island Unit 1 as the Crane Clean Energy Center, Sep 2024",
+   "https://www.orrick.com/zh-CN/News/2024/10/Microsoft-Signs-20-Year-PPA-with-Constellation"
+  ],
+  [
+   "Constellation Energy",
+   "Meta",
+   "customer",
+   "20-year PPA for the output of the Clinton nuclear plant in Illinois from 2027, Jun 2025",
+   "https://www.ans.org/news/article-7084/constellation-meta-sign-20year-deal-to-source-entire-illinois-nuclear-plants-power"
+  ],
+  [
+   "Constellation Energy",
+   "Exelon",
+   "spinout",
+   "Exelon completed the separation of Constellation as a standalone listed company, Feb 2022",
+   "https://investors.constellationenergy.com/news-releases/news-release-details/constellation-launches-largest-us-clean-energy-company-after"
+  ],
+  [
+   "NuScale Power",
+   "Fluor",
+   "stake",
+   "Long-time major shareholder agreed a controlled program to convert its Class B units, board seat retained, Nov 2025",
+   "https://www.fool.com/earnings/call-transcripts/2025/11/06/nuscale-smr-q3-2025-earnings-call-transcript/"
+  ],
+  [
+   "NuScale Power",
+   "Doosan Enerbility",
+   "partner",
+   "Manufactures NuScale power modules with capacity of up to 20 modules a year, Nov 2025",
+   "https://www.fool.com/earnings/call-transcripts/2025/11/06/nuscale-smr-q3-2025-earnings-call-transcript/"
+  ],
+  [
+   "Quanta Services",
+   "PG&E",
+   "customer",
+   "Named as a representative customer in Quanta's FY2024 10-K, Feb 2025",
+   "https://www.sec.gov/Archives/edgar/data/1050915/000105091525000005/pwr-20241231.htm"
+  ],
+  [
+   "Quanta Services",
+   "NextEra Energy",
+   "customer",
+   "Named as a representative customer in Quanta's FY2024 10-K, Feb 2025",
+   "https://www.sec.gov/Archives/edgar/data/1050915/000105091525000005/pwr-20241231.htm"
+  ],
+  [
+   "Quanta Services",
+   "Duke Energy",
+   "customer",
+   "Named as a representative customer in Quanta's FY2024 10-K, Feb 2025",
+   "https://www.sec.gov/Archives/edgar/data/1050915/000105091525000005/pwr-20241231.htm"
+  ],
+  [
+   "Quanta Services",
+   "Exelon",
+   "customer",
+   "Named as a representative customer in Quanta's FY2024 10-K, Feb 2025",
+   "https://www.sec.gov/Archives/edgar/data/1050915/000105091525000005/pwr-20241231.htm"
+  ],
+  [
+   "Fluence Energy",
+   "AES",
+   "stake",
+   "AES Grid Stability held 51.5M Class B-1 shares, about 28% of Fluence, at Sep 2025 (co-founder)",
+   "https://finviz.com/news/237876/fluence-energy-inc-reports-2025-financial-results-and-initiates-2026-guidance"
+  ],
+  [
+   "Fluence Energy",
+   "Siemens AG",
+   "stake",
+   "Siemens AG held 39.7M Class A shares, about 22% of Fluence, at Sep 2025 (co-founder)",
+   "https://finviz.com/news/237876/fluence-energy-inc-reports-2025-financial-results-and-initiates-2026-guidance"
+  ],
+  [
+   "Fluence Energy",
+   "Qatar Investment Authority",
+   "stake",
+   "QIA unit Qatar Holding held 14.7M Class A shares, about 8% of Fluence, at Sep 2025",
+   "https://finviz.com/news/237876/fluence-energy-inc-reports-2025-financial-results-and-initiates-2026-guidance"
+  ],
+  [
+   "Vertiv",
+   "NVIDIA",
+   "partner",
+   "Co-developing 800 VDC power platforms for NVIDIA Rubin Ultra AI factories, Oct 2025",
+   "https://investors.vertiv.com/news/news-details/2025/From-Vision-to-Readiness-Vertiv-Collaborates-with-NVIDIA-to-Advance-800-VDC-Platform-Designs-to-Power-the-Next-Generation-of-AI-Factories/default.aspx"
+  ],
+  [
+   "Perplexity",
+   "IVP",
+   "invest",
+   "Led a $500M round valuing Perplexity at $9B, Dec 2024",
+   "https://india.entrepreneur.com/news-and-trends/ivp-led-usd-500-mn-round-propels-perplexity-to-usd-9-bn/484608"
+  ],
+  [
+   "Perplexity",
+   "NVIDIA",
+   "invest",
+   "Named backer of Perplexity alongside SoftBank Vision Fund 2, NEA and IVP, Jul 2025",
+   "https://stocktwits.com/news-articles/markets/equity/perplexity-reportedly-boosts-valuation-to-18-b-following-fresh-funding-round-as-ai-frenzy-picks-up-steam/ch8kBYPR5pL"
+  ],
+  [
+   "Perplexity",
+   "SoftBank Vision Fund 2",
+   "invest",
+   "Named backer of Perplexity, investing in earlier rounds, Dec 2024",
+   "https://india.entrepreneur.com/news-and-trends/ivp-led-usd-500-mn-round-propels-perplexity-to-usd-9-bn/484608"
+  ],
+  [
+   "Perplexity",
+   "NEA",
+   "invest",
+   "New Enterprise Associates named as a Perplexity backer, Jul 2025",
+   "https://stocktwits.com/news-articles/markets/equity/perplexity-reportedly-boosts-valuation-to-18-b-following-fresh-funding-round-as-ai-frenzy-picks-up-steam/ch8kBYPR5pL"
+  ],
+  [
+   "Perplexity",
+   "Samsung Electronics",
+   "partner",
+   "Perplexity agent built into Galaxy AI on Galaxy S26 with Hey Plex wake word, Feb 2026",
+   "https://www.engadget.com/ai/samsung-is-adding-perplexity-to-galaxy-ai-for-its-upcoming-s26-series-203729539.html"
+  ],
+  [
+   "EngineAI (众擎机器人)",
+   "JD.com",
+   "invest",
+   "Led the A1 round, part of nearly RMB 1B raised across two rounds, Jul 2025",
+   "https://news.pedaily.cn/202507/552585.shtml"
+  ],
+  [
+   "EngineAI (众擎机器人)",
+   "CATL (宁德时代)",
+   "invest",
+   "CATL unit Puquan Capital joined the A1 round, Jul 2025",
+   "https://news.pedaily.cn/202507/552585.shtml"
+  ],
+  [
+   "EngineAI (众擎机器人)",
+   "XPeng Motors",
+   "invest",
+   "Xinghang Capital, set up with XPeng as cornerstone LP, invested in the Pre-A++ round, Jul 2025",
+   "https://news.pedaily.cn/202507/552585.shtml"
+  ],
+  [
+   "EngineAI (众擎机器人)",
+   "Huangpu River Capital",
+   "invest",
+   "Joined the A1 round then co-led the A2 round of a RMB 1B raise, Dec 2025",
+   "https://finance.eastmoney.com/a/202512083585457027.html"
+  ],
+  [
+   "EngineAI (众擎机器人)",
+   "Huakong Fund",
+   "invest",
+   "Joined the A1 round and co-led the A2 round as an existing shareholder, Dec 2025",
+   "https://finance.eastmoney.com/a/202512083585457027.html"
+  ],
+  [
+   "Astribot (星尘智能)",
+   "Ant Group",
+   "invest",
+   "Co-led the A and A+ rounds (Apr 2025) and the A++ round, Nov 2025",
+   "https://www.tmtpost.com/7769457.html"
+  ],
+  [
+   "Astribot (星尘智能)",
+   "Ningbo Ninghai Xingtaihe Fund",
+   "invest",
+   "Co-invested in a RMB 1B round led by Shenzhen Investment Holdings at a RMB 15B valuation, Oct 2026",
+   "https://finance.eastmoney.com/a/202610133894149868.html"
+  ],
+  [
+   "RoboSense (速腾聚创)",
+   "Cainiao",
+   "stake",
+   "Alibaba logistics arm Cainiao was the largest non-founder shareholder with about 11% at IPO, Dec 2023",
+   "https://www.thestandard.com.hk/section-news/section/2/259060/Robosense-in-%241b-IPO-drive"
+  ],
+  [
+   "RoboSense (速腾聚创)",
+   "Xiaomi",
+   "stake",
+   "Xiaomi unit named among pre-IPO shareholders at the Hong Kong listing, Dec 2023",
+   "https://www.thestandard.com.hk/section-news/section/2/259060/Robosense-in-%241b-IPO-drive"
+  ],
+  [
+   "RoboSense (速腾聚创)",
+   "Geely",
+   "customer",
+   "Geely named among main lidar customers in the Hong Kong listing filing, Jun 2023",
+   "https://cnevpost.com/2023/06/30/robosense-files-for-hk-listing/"
+  ],
+  [
+   "RoboSense (速腾聚创)",
+   "Great Wall Motor",
+   "customer",
+   "Great Wall Motor named among main lidar customers in the Hong Kong listing filing, Jun 2023",
+   "https://cnevpost.com/2023/06/30/robosense-files-for-hk-listing/"
+  ],
+  [
+   "RoboSense (速腾聚创)",
+   "XPeng Motors",
+   "customer",
+   "XPeng named among main lidar customers in the Hong Kong listing filing, Jun 2023",
+   "https://cnevpost.com/2023/06/30/robosense-files-for-hk-listing/"
+  ],
+  [
+   "Tianji Robotics",
+   "Shenzhen Everwin Precision (长盈精密)",
+   "parent",
+   "Subsidiary of Shenzhen-listed Everwin Precision (300115), spun from its automation unit, May 2026",
+   "https://equalocean.com/news/2026052521921-hillhouse-meituan-tencent-co-led-investment-tianji-intelligent-completed-1"
+  ],
+  [
+   "Tianji Robotics",
+   "Hillhouse",
+   "invest",
+   "GL Ventures co-led a RMB 1B Series B and B+ at RMB 8B post-money, May 2026",
+   "https://equalocean.com/news/2026052521921-hillhouse-meituan-tencent-co-led-investment-tianji-intelligent-completed-1"
+  ],
+  [
+   "Tianji Robotics",
+   "Meituan",
+   "invest",
+   "Meituan Strategic Investment co-led the RMB 1B Series B and B+, May 2026",
+   "https://equalocean.com/news/2026052521921-hillhouse-meituan-tencent-co-led-investment-tianji-intelligent-completed-1"
+  ],
+  [
+   "Tianji Robotics",
+   "Tencent",
+   "invest",
+   "Joined the RMB 1B Series B and B+ round, May 2026",
+   "https://equalocean.com/news/2026052521921-hillhouse-meituan-tencent-co-led-investment-tianji-intelligent-completed-1"
+  ],
+  [
+   "Pudu Robotics (普渡机器人)",
+   "Meituan",
+   "invest",
+   "Invested in the $78M Series C (May 2021) and the $155M Series C extension, Sep 2021",
+   "https://www.therobotreport.com/pudu-robotics-serves-up-155m-series-c-funding-round/"
+  ],
+  [
+   "Pudu Robotics (普渡机器人)",
+   "Sequoia Capital China",
+   "invest",
+   "Invested in the $78M Series C round, May 2021",
+   "https://www.therobotreport.com/pudutech-closes-78m-in-series-c-funding-for-autonomous-mobile-robots/"
+  ],
+  [
+   "Pudu Robotics (普渡机器人)",
+   "Tencent",
+   "invest",
+   "Tencent Investment unit joined the $78M Series C round, May 2021",
+   "https://www.therobotreport.com/pudutech-closes-78m-in-series-c-funding-for-autonomous-mobile-robots/"
+  ],
+  [
+   "Aescape",
+   "Valor Equity Partners",
+   "invest",
+   "Led Aescape's $83M strategic round, Mar 2025",
+   "https://www.therobotreport.com/aescape-raises-83m-brings-robotic-massages-more-locations/"
+  ],
+  [
+   "Aescape",
+   "Equinox",
+   "customer",
+   "Equinox expands Aescape robotic massage from NYC clubs to 60 locations nationwide, Mar 2025",
+   "https://www.therobotreport.com/aescape-raises-83m-brings-robotic-massages-more-locations/"
+  ],
+  [
+   "Aescape",
+   "Four Seasons Hotels and Resorts",
+   "customer",
+   "Hospitality partner deploying Aescape at select North American properties, Mar 2025",
+   "https://www.therobotreport.com/aescape-raises-83m-brings-robotic-massages-more-locations/"
+  ],
+  [
+   "Cambricon (寒武纪)",
+   "Beijing Zhongke Suanyuan Asset Management",
+   "stake",
+   "Second-largest shareholder with 15.57% at end-Jun 2026 (H1 report, Aug 2026)",
+   "https://eu.36kr.com/en/p/3929466054163584"
+  ],
+  [
+   "Cambricon (寒武纪)",
+   "ByteDance",
+   "customer",
+   "Largest internet-sector client, preordered about 200,000 chips (reported), Aug 2026",
+   "https://www.caixinglobal.com/2026-08-10/chinese-ai-chipmaker-cambricons-breakneck-growth-starts-to-slow-102472846.html"
+  ],
+  [
+   "Hygon Information Technology (海光信息)",
+   "Sugon (中科曙光)",
+   "stake",
+   "Largest shareholder (about 28%). Planned merger called off but supply-chain ties kept, Dec 2025",
+   "https://www.theregister.com/2025/12/11/hygon_sugon_merger_cancelled/"
+  ],
+  [
+   "Hygon Information Technology (海光信息)",
+   "AMD",
+   "partner",
+   "JV with THATIC licensing AMD Zen x86 IP for Chinese server CPUs, AMD held 30%, Jul 2018",
+   "https://www.theregister.com/2018/07/10/amd_china/"
+  ],
+  [
+   "NAURA Technology Group (北方华创)",
+   "Beijing Electronics Holding (北京电控)",
+   "parent",
+   "State-owned actual controller holding about 43% with Sevenstar Group, Nov 2023",
+   "https://www.cls.cn/detail/1519919"
+  ],
+  [
+   "NAURA Technology Group (北方华创)",
+   "SMIC (中芯国际)",
+   "customer",
+   "NAURA furnaces are over 60% of oxidation and diffusion tools on SMIC 28nm lines, Jan 2026",
+   "https://www.trendforce.com/news/2026/01/12/news-chinas-domestic-chip-equipment-adoption-beats-2025-target-at-35-led-by-naura-amec/"
+  ],
+  [
+   "AMEC (中微公司)",
+   "TSMC (Taiwan Semiconductor Manufacturing Company)",
+   "customer",
+   "One of five etch tool suppliers for TSMC 7nm production lines, Jul 2023",
+   "https://www.digitimes.com/news/a20230713PD202/china-amec-lam-research-lawsuit.html"
+  ],
+  [
+   "Hua Hong Semiconductor (华虹半导体)",
+   "Huahong Group (华虹集团)",
+   "parent",
+   "Holds 20.00% via Shanghai Hua Hong International at end-2025 (2025 annual report, Mar 2026)",
+   "https://static.cninfo.com.cn/finalpage/2026-03-27/1225039248.PDF"
+  ],
+  [
+   "Hua Hong Semiconductor (华虹半导体)",
+   "Shanghai Alliance Investment (上海联和投资)",
+   "stake",
+   "Holds 10.87% via Sino-Alliance International at end-2025 (annual report, Mar 2026)",
+   "https://static.cninfo.com.cn/finalpage/2026-03-27/1225039248.PDF"
+  ],
+  [
+   "Hua Hong Semiconductor (华虹半导体)",
+   "China Integrated Circuit Industry Investment Fund II",
+   "stake",
+   "Owns 29% of Hua Hong Manufacturing (Wuxi) plus A shares, vendor in Huali deal, Mar 2026",
+   "https://static.cninfo.com.cn/finalpage/2026-03-27/1225039248.PDF"
+  ],
+  [
+   "OmniVision (Will Semiconductor · 韦尔股份)",
+   "NVIDIA",
+   "partner",
+   "TheiaCel automotive sensors supported on NVIDIA DRIVE AGX Hyperion platform, Jan 2026",
+   "https://www.ovt.com/press-releases/omnivision-image-sensors-with-theiacel-technology-now-available-on-the-nvidia-drive-hyperion-platform/"
+  ],
+  [
+   "OmniVision (Will Semiconductor · 韦尔股份)",
+   "Qualcomm",
+   "partner",
+   "TheiaCel automotive sensor made compatible with Snapdragon Digital Chassis, Mar 2024",
+   "https://www.ovt.com/press-releases/omnivision-announces-automotive-image-sensor-with-theiacel-technology-now-compatible-with-qualcomms-snapdragon-digital-chassis/"
+  ],
+  [
+   "OmniVision (Will Semiconductor · 韦尔股份)",
+   "Dell Technologies",
+   "customer",
+   "Dell selected the OV02C sensor for Latitude laptop webcams, Jan 2022",
+   "https://www.ovt.com/press-releases/dell-selects-omnivisions-ov02c-for-the-most-superior-1080p-webcam-performance-in-next-generation-latitude-laptops/"
+  ],
+  [
+   "Zhongji Innolight (中际旭创)",
+   "CapitalG",
+   "invest",
+   "As Google Capital co-led InnoLight's $38M Series C, Sep 2014",
+   "https://www.techinasia.com/chinas-innolight-closes-massive-series-led-google-capital"
+  ],
+  [
+   "Inspur Electronic Information (浪潮信息)",
+   "NVIDIA",
+   "partner",
+   "US unit Aivres (formerly Inspur) is an Elite NVIDIA compute partner building Blackwell servers, Nov 2026",
+   "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/"
+  ],
+  [
+   "Sugon (中科曙光)",
+   "Institute of Computing Technology, Chinese Academy of Sciences",
+   "stake",
+   "Sugon is partially owned by an investment arm of CAS ICT, Dec 2025",
+   "https://www.caixinglobal.com/2025-12-10/chinese-chip-heavyweight-abandons-acquisition-of-server-firm-102391864.html"
+  ],
+  [
+   "Sugon (中科曙光)",
+   "Hygon Information Technology (海光信息)",
+   "partner",
+   "Merger called off but firms pledge closer collaboration on super-node computing, Dec 2025",
+   "https://www.theregister.com/2025/12/11/hygon_sugon_merger_cancelled/"
+  ],
+  [
+   "VNET Group (世纪互联)",
+   "Microsoft",
+   "partner",
+   "Microsoft's local operator for Azure and Microsoft 365 in China, agreement runs to 2027 (20-F, Apr 2023)",
+   "https://www.annualreports.com/HostedData/AnnualReportArchive/2/NASDAQ_VNET_2022.pdf"
+  ],
+  [
+   "VNET Group (世纪互联)",
+   "Alibaba Group",
+   "customer",
+   "MoU to deploy IDC services for Alibaba's expansion in Eastern China, Oct 2019",
+   "https://www.annualreports.com/HostedData/AnnualReportArchive/2/NASDAQ_VNET_2022.pdf"
+  ],
+  [
+   "VNET Group (世纪互联)",
+   "Blackstone",
+   "stake",
+   "Blackstone vehicle Vector Holdco held 7.0% of ordinary shares (20-F, Apr 2023)",
+   "https://www.annualreports.com/HostedData/AnnualReportArchive/2/NASDAQ_VNET_2022.pdf"
+  ],
+  [
+   "VNET Group (世纪互联)",
+   "GIC",
+   "stake",
+   "GIC Private Limited held 5.1% of ordinary shares (20-F, Apr 2023)",
+   "https://www.annualreports.com/HostedData/AnnualReportArchive/2/NASDAQ_VNET_2022.pdf"
+  ],
+  [
+   "Lam Research",
+   "Samsung Electronics",
+   "customer",
+   "Named among Lam's most significant customers in FY2023 to FY2025 (10-K, Aug 2025)",
+   "https://www.sec.gov/Archives/edgar/data/707549/000070754925000075/lrcx-20250629.htm"
+  ],
+  [
+   "Lam Research",
+   "TSMC (Taiwan Semiconductor Manufacturing Company)",
+   "customer",
+   "Named among Lam's most significant customers in FY2023 to FY2025 (10-K, Aug 2025)",
+   "https://www.sec.gov/Archives/edgar/data/707549/000070754925000075/lrcx-20250629.htm"
+  ],
+  [
+   "KLA",
+   "TSMC (Taiwan Semiconductor Manufacturing Company)",
+   "customer",
+   "Customer above 10% of KLA revenue in FY2025 (10-K, Aug 2025)",
+   "https://www.sec.gov/Archives/edgar/data/0000319201/000031920125000024/klac-20250630.htm"
+  ],
+  [
+   "KLA",
+   "Samsung Electronics",
+   "customer",
+   "Named customer above 10% of KLA total revenue (FY2025 10-K, Aug 2025)",
+   "https://www.sec.gov/Archives/edgar/data/0000319201/000031920125000024/klac-20250630.htm"
+  ],
+  [
+   "Synopsys",
+   "NVIDIA",
+   "stake",
+   "NVIDIA bought $2B of Synopsys stock at $414.79 a share in multiyear partnership, Dec 2025",
+   "https://nvidianews.nvidia.com/news/nvidia-and-synopsys-announce-strategic-partnership-to-revolutionize-engineering-and-design"
+  ],
+  [
+   "Synopsys",
+   "TSMC (Taiwan Semiconductor Manufacturing Company)",
+   "partner",
+   "Certified EDA flows and silicon-proven IP for TSMC A14 and A16 nodes, Apr 2026",
+   "https://news.synopsys.com/2026-04-22-Synopsys-Partners-with-TSMC-to-Power-Next-Generation-AI-Systems-with-Silicon-Proven-IP-and-Certified-EDA-Flows"
+  ],
+  [
+   "Cadence Design Systems",
+   "NVIDIA",
+   "customer",
+   "NVIDIA plans to buy 10 Cadence Millennium supercomputers built on GB200 NVL72, May 2025",
+   "https://blogs.nvidia.com/blog/cadence-millennium-nvidia-blackwell"
+  ],
+  [
+   "Cadence Design Systems",
+   "TSMC (Taiwan Semiconductor Manufacturing Company)",
+   "partner",
+   "Cadence design flows certified for TSMC N2P and A16 with 3D-IC collaboration, Apr 2025",
+   "https://businesswire.com/news/home/20250423996127/en"
+  ],
+  [
+   "Cadence Design Systems",
+   "Intel (Intel Foundry)",
+   "partner",
+   "Cadence flows and IP certified for Intel 18A plus EMIB 2.5D packaging reference flow, Jun 2024",
+   "https://www.businesswire.com/news/home/20240624027217/en"
+  ],
+  [
+   "Intel (Intel Foundry)",
+   "NVIDIA",
+   "stake",
+   "NVIDIA to buy $5B of Intel stock at $23.28 a share and co-develop x86 CPUs and RTX SoCs, Sep 2025",
+   "https://nvidianews.nvidia.com/news/nvidia-and-intel-to-develop-ai-infrastructure-and-personal-computing-products"
+  ],
+  [
+   "Intel (Intel Foundry)",
+   "SoftBank Group",
+   "stake",
+   "SoftBank agrees to invest $2B in Intel common stock at $23 a share, Aug 2025",
+   "https://newsroom.intel.com/corporate/softbank-group-and-intel-corporation-sign-2b-investment-agreement"
+  ],
+  [
+   "Intel (Intel Foundry)",
+   "US Department of Commerce",
+   "stake",
+   "US government buys 433.3M Intel shares for a 9.9% passive stake funded by CHIPS grants, Aug 2025",
+   "https://newsroom.intel.com/corporate/intel-and-trump-administration-reach-historic-agreement"
+  ],
+  [
+   "Intel (Intel Foundry)",
+   "Microsoft",
+   "customer",
+   "Microsoft picks a chip design to produce on Intel 18A at Intel Foundry Direct Connect, Feb 2024",
+   "https://newsroom.intel.com/intel-foundry/foundry-news-roadmaps-updates"
+  ],
+  [
+   "Amkor Technology",
+   "Apple",
+   "customer",
+   "Apple to be first and largest customer of Amkor's Peoria Arizona packaging campus, Nov 2023",
+   "https://www.apple.com/newsroom/2023/11/apple-announces-expanded-partnership-with-amkor-for-silicon-packaging/"
+  ],
+  [
+   "Amkor Technology",
+   "TSMC (Taiwan Semiconductor Manufacturing Company)",
+   "partner",
+   "MOU for Amkor to provide turnkey CoWoS and InFO packaging and test for TSMC in Arizona, Oct 2024",
+   "https://pr.tsmc.com/english/news/3174"
+  ],
+  [
+   "Amkor Technology",
+   "Intel (Intel Foundry)",
+   "partner",
+   "Strategic partnership for Amkor to provide Intel EMIB assembly capacity, Apr 2025",
+   "https://amkor.com/blog/amkor-intel-partnership-expands-us-emib-packaging-capacity/"
+  ],
+  [
+   "Amkor Technology",
+   "Kim family",
+   "stake",
+   "Founder James Kim's family and affiliates held about 58% of Amkor common stock, Jun 2023",
+   "https://www.sec.gov/Archives/edgar/data/1047127/000104712723000024/amkr-20230630.htm"
+  ],
+  [
+   "Micron Technology",
+   "NVIDIA",
+   "customer",
+   "Micron in high-volume production of HBM4 36GB 12H designed for NVIDIA Vera Rubin, Mar 2026",
+   "https://www.hpcwire.com/off-the-wire/micron-in-high-volume-production-of-hbm4-designed-for-nvidia-vera-rubin-pcie-gen6-ssd-and-socamm2/"
+  ],
+  [
+   "Micron Technology",
+   "AMD",
+   "customer",
+   "Micron HBM3E 36GB 12-high integrated into AMD Instinct MI350 Series GPUs, Jun 2025",
+   "https://www.globenewswire.com/news-release/2025/06/12/3098691/14450/en/Micron-HBM-Designed-into-Leading-AMD-AI-Platform.html"
+  ],
+  [
+   "Sandisk",
+   "Western Digital",
+   "spinout",
+   "Western Digital completes separation of its Flash business as Sandisk, listed on Nasdaq, Feb 2025",
+   "https://www.sandisk.com/en-in/company/newsroom/press-releases/2025/sandisk-celebrates-nasdaq-listing-after-completing-separation"
+  ],
+  [
+   "Sandisk",
+   "Kioxia",
+   "partner",
+   "Kioxia and Sandisk extend Yokkaichi and Kitakami NAND joint ventures through 2034, Jan 2026",
+   "https://www.kioxia.com/en-jp/about/news/2026/20260130-1.html"
+  ],
+  [
+   "Sandisk",
+   "SK hynix",
+   "partner",
+   "MOU with SK hynix to standardise High Bandwidth Flash memory for AI inference, Aug 2025",
+   "https://www.businesswire.com/news/home/20250806259749/en/Sandisk-to-Collaborate-with-SK-hynix-to-Drive-Standardization-of-High-Bandwidth-Flash-Memory-Technology"
+  ],
+  [
+   "Broadcom",
+   "OpenAI",
+   "customer",
+   "Broadcom to co-develop and deploy 10 GW of OpenAI-designed AI accelerators and racks, Oct 2025",
+   "https://investors.broadcom.com/news-releases/news-release-details/openai-and-broadcom-announce-strategic-collaboration-deploy-10"
+  ],
+  [
+   "Broadcom",
+   "Anthropic",
+   "customer",
+   "Anthropic named as buyer of $21B of Google TPU Ironwood racks from Broadcom, Dec 2025",
+   "https://the-decoder.com/anthropic-places-21-billion-order-for-google-chips-via-broadcom/"
+  ],
+  [
+   "Broadcom",
+   "Google",
+   "customer",
+   "Long-term agreement for Broadcom to develop and supply future Google TPU generations, Apr 2026",
+   "https://www.theregister.com/2026/04/07/broadcom_google_chip_deal_anthropic_customer/"
+  ],
+  [
+   "Broadcom",
+   "Meta",
+   "customer",
+   "Meta and Broadcom co-develop multiple MTIA chip generations with over 1 GW committed through 2029, Apr 2026",
+   "https://about.fb.com/news/2026/04/meta-partners-with-broadcom-to-co-develop-custom-ai-silicon/"
+  ],
+  [
+   "Texas Instruments",
+   "NVIDIA",
+   "partner",
+   "TI works with NVIDIA on power management for 800V HVDC data centre power distribution, May 2025",
+   "https://www.ti.com/about-ti/newsroom/news-releases/2025/ti-teams-with-nvidia-to-bring-efficient-power-distribution-to-ai-infrastructure.html"
+  ],
+  [
+   "Texas Instruments",
+   "Apple",
+   "customer",
+   "Apple named as customer backing TI's $60B US fab plan with TI chips in Apple products, Jun 2025",
+   "https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html"
+  ],
+  [
+   "Texas Instruments",
+   "SpaceX",
+   "customer",
+   "SpaceX named as customer using TI US-made chips in its $60B fab announcement, Jun 2025",
+   "https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html"
+  ],
+  [
+   "Arista Networks",
+   "Microsoft",
+   "customer",
+   "Microsoft is one of Arista's two largest customers and expected above 10% of 2025 revenue, Feb 2025",
+   "https://www.nextplatform.com/connect/2025/02/19/arista-can-ride-ai-up-past-10-billion-in-2026/1634525"
+  ],
+  [
+   "Arista Networks",
+   "Meta",
+   "customer",
+   "Meta Platforms is one of Arista's two largest customers and expected above 10% of 2025 revenue, Feb 2025",
+   "https://www.nextplatform.com/connect/2025/02/19/arista-can-ride-ai-up-past-10-billion-in-2026/1634525"
+  ],
+  [
+   "Arista Networks",
+   "NVIDIA",
+   "partner",
+   "Arista demos AI data centre management with EOS agents on NVIDIA BlueField-3 SuperNICs, May 2024",
+   "https://www.arista.com/en/company/news/press-release/19477-pr-20240529"
+  ],
+  [
+   "Astera Labs",
+   "NVIDIA",
+   "partner",
+   "Astera Labs named a custom AI silicon partner in the NVIDIA NVLink Fusion ecosystem, May 2025",
+   "https://nvidianews.nvidia.com/news/nvidia-nvlink-fusion-semi-custom-ai-infrastructure-partner-ecosystem"
+  ],
+  [
+   "Credo Technology",
+   "AMD",
+   "partner",
+   "Credo uses AMD programmable logic-based AI accelerators in memory wall demo, Oct 2026",
+   "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Breaks-the-Memory-Wall-Using-AMD-Programmable-Logic-Based-AI-Accelerators/default.aspx"
+  ],
+  [
+   "Super Micro Computer",
+   "xAI",
+   "customer",
+   "Supermicro liquid-cooled SuperCluster helped build the 100K GPU xAI Colossus, Oct 2024",
+   "https://www.supermicro.com/en/featured/xai-colossus"
+  ],
+  [
+   "Super Micro Computer",
+   "NVIDIA",
+   "partner",
+   "Supermicro Blackwell systems developed through close collaboration with NVIDIA, 2025",
+   "https://www.supermicro.com/en/accelerators/nvidia"
+  ],
+  [
+   "CoreWeave",
+   "OpenAI",
+   "customer",
+   "OpenAI contracts expanded by up to $6.5B to about $22.4B in total, Sep 2025",
+   "https://www.coreweave.com/news/coreweave-expands-agreement-with-openai-by-up-to-6-5b"
+  ],
+  [
+   "CoreWeave",
+   "Meta",
+   "customer",
+   "Meta signs AI compute agreement with CoreWeave worth up to $14.2B through 2031, Sep 2025",
+   "https://siliconangle.com/2025/09/30/meta-strikes-expanded-14-2b-ai-infrastructure-deal-coreweave/"
+  ],
+  [
+   "CoreWeave",
+   "Microsoft",
+   "customer",
+   "Microsoft made up 62% of CoreWeave 2024 revenue per its IPO filing, Mar 2025",
+   "https://fortune.com/2025/03/03/coreweave-ipo-s1-filing-nasdaq-ai-cloud-nvidia-microsoft/"
+  ],
+  [
+   "CoreWeave",
+   "NVIDIA",
+   "stake",
+   "NVIDIA invests $2B in CoreWeave Class A stock at $87.20 a share to add 5 GW by 2030, Jan 2026",
+   "https://nvidianews.nvidia.com/news/nvidia-and-coreweave-strengthen-collaboration-to-accelerate-buildout-of-ai-factories"
+  ],
+  [
+   "CoreWeave",
+   "NVIDIA",
+   "customer",
+   "NVIDIA commits $6.3B to buy unsold CoreWeave cloud capacity through 2032, Sep 2025",
+   "https://www.bnnbloomberg.ca/business/technology/2025/09/15/coreweave-nvidia-sign-us63-billion-cloud-computing-capacity-order/"
+  ],
+  [
+   "CoreWeave",
+   "Magnetar Capital",
+   "stake",
+   "Magnetar controlled about 7% of CoreWeave voting power per its IPO filing, Mar 2025",
+   "https://www.nbcphiladelphia.com/news/business/money-report/ai-cloud-provider-coreweave-files-for-ipo/4123704/?os=eelt2"
+  ],
+  [
+   "Siltronic",
+   "Wacker Chemie",
+   "stake",
+   "Largest shareholder with 30.8% before placing 7% in May 2026, leaving about 24%",
+   "https://www.wacker.com/cms/en-at/press-and-media/press/press-releases/2026/press-releases-detail-2026-313728.html"
+  ],
+  [
+   "Siltronic",
+   "Samsung Electronics",
+   "partner",
+   "Joint venture partner in Siltronic's 300 mm wafer fab in Singapore, per Apr 2026 investor presentation",
+   "https://www.siltronic.com/fileadmin/investorrelations/2026/Q1/20260429_SiltronicInvestorPresentation_.pdf"
+  ],
+  [
+   "Siltronic",
+   "Intel",
+   "customer",
+   "Intel supplier award to Siltronic shown in investor presentation, Apr 2025",
+   "https://www.siltronic.com/fileadmin/investorrelations/2026/Q1/20260429_SiltronicInvestorPresentation_.pdf"
+  ],
+  [
+   "Aurubis",
+   "Salzgitter",
+   "stake",
+   "Anchor shareholder with 29.99%, issued bonds exchangeable into about 7.6% of Aurubis, Oct 2025",
+   "https://www.mining.com/web/aurubis-shares-drop-as-salzgitters-stake-to-shrink-in-bond-deal"
+  ],
+  [
+   "Aurubis",
+   "Prysmian",
+   "customer",
+   "Largest-ever long-term copper wire rod supply contract between the two, Sep 2026",
+   "https://www.prysmian.com/en/media/press-releases/prysmian-and-aurubis-deepen-strategic-partnership-with-landmark-long-term-copper-agreement"
+  ],
+  [
+   "Aurubis",
+   "NKT",
+   "customer",
+   "Multi-year supply of low-carbon copper wire rod to NKT cable plants in Europe, Apr 2026",
+   "https://www.aurubis.com/medien/newsroom/newsroom-contenthub-page/News-2026/Aurubis-und-NKT-festigen-Partnerschaft"
+  ],
+  [
+   "Siemens Energy",
+   "Siemens",
+   "spinout",
+   "Spun off from Siemens AG with 55% of shares distributed to Siemens shareholders, Sep 2020",
+   "https://www.siemens.com/en-gb/company/investor-relations/siemens-energy-spin-off/"
+  ],
+  [
+   "Siemens Energy",
+   "Siemens",
+   "stake",
+   "Siemens cut its holding to 17.1% after moving 8% to Siemens Pension-Trust, Dec 2023",
+   "https://assets.new.siemens.com/siemens/assets/api/uuid:571e2ca3-46fb-4925-9dd4-8b79d5095f07/HQCOPR202312186840EN.pdf"
+  ],
+  [
+   "Siemens Energy",
+   "Amprion",
+   "customer",
+   "Siemens Energy and Dragados win about EUR 4B order for two 2 GW offshore grid converter platforms, Jan 2023",
+   "https://offshorewind.biz/2023/01/11/siemens-energy-consortium-nets-eur-4-billion-offshore-wind-power-grid-deal"
+  ],
+  [
+   "Siemens Energy",
+   "Dynamis",
+   "customer",
+   "Orders 119 SGT-400 gas turbine cores for 1.7 GW of hypermobile power for US data centres, Oct 2026",
+   "https://www.turbomachinerymag.com/view/siemens-energy-119-sgt-400-cores-dynamis-hypermobile-power"
+  ],
+  [
+   "Schneider Electric",
+   "NVIDIA",
+   "partner",
+   "Co-developing AI data centre reference designs for NVIDIA accelerated computing clusters, Mar 2024",
+   "https://www.se.com/ww/en/about-us/newsroom/news/press-releases/schneider-electric-collaborates-with-nvidia-on-designs-for-ai-data-centers-65f801c8595e3ff8cd0a80c8"
+  ],
+  [
+   "Schneider Electric",
+   "Switch",
+   "customer",
+   "USD 1.9B supply capacity agreement for prefabricated power modules and chillers, Nov 2025",
+   "https://www.switch.com/schneider-electric-and-switch-expand-partnership-with-1-9-billion-supply-capacity-agreement-to-power-ai-factories/"
+  ],
+  [
+   "Schneider Electric",
+   "Digital Realty",
+   "customer",
+   "USD 373M supply capacity agreement for UPS, switchgear and prefabricated skids, Nov 2025",
+   "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-and-digital-realty-announce-373m-supply-capacity-agreement-to-meet-rising-data-center-demand-691d192005c0c16f5902ca3c"
+  ],
+  [
+   "Prysmian",
+   "Amprion",
+   "customer",
+   "Contracts worth about EUR 5B for BalWin1, BalWin2 and DC34 cable links, Feb 2024",
+   "https://www.prysmian.com/en/media/press-releases/prysmian-signs-contracts-worth-in-aggregate-around-euro-5-billion-with-amprion"
+  ],
+  [
+   "Prysmian",
+   "TenneT",
+   "customer",
+   "IJmuiden Ver Alpha and Nederwiek 1 HVDC offshore cable projects worth about EUR 1.8B, 2023",
+   "https://nl.prysmian.com/en/news/offshore-energy-transmission-netherlands-hvdc"
+  ],
+  [
+   "Infineon Technologies",
+   "NVIDIA",
+   "partner",
+   "Jointly developing 800 V HVDC power delivery architecture for AI server racks, May 2025",
+   "https://www.businesswire.com/news/home/20250520961904/en"
+  ],
+  [
+   "STMicroelectronics",
+   "Amazon",
+   "customer",
+   "Multi-year multi-billion-dollar AWS supply deal with warrants for up to 24.8M ST shares, Feb 2026",
+   "https://live.euronext.com/en/products/equities/company-news/2026-02-09-stmicroelectronics-expands-strategic-engagement-amazon"
+  ],
+  [
+   "STMicroelectronics",
+   "Bpifrance",
+   "stake",
+   "Co-owns 50% of ST Holding, which holds about 27.5% of ST, per SEC filing",
+   "https://investors.st.com/node/12506/html"
+  ],
+  [
+   "STMicroelectronics",
+   "Italian Ministry of Economy and Finance",
+   "stake",
+   "Co-owns 50% of ST Holding, which holds about 27.5% of ST, per SEC filing",
+   "https://investors.st.com/node/12506/html"
+  ],
+  [
+   "NextSilicon",
+   "Playground Global",
+   "invest",
+   "Participated in USD 120M Series C led by Third Point Ventures, Jun 2021",
+   "https://www.calcalistech.com/ctech/articles/0,7340,L-3909860,00.html"
+  ],
+  [
+   "NextSilicon",
+   "StepStone Group",
+   "invest",
+   "Named among investors in USD 303M total funding at Maverick-2 launch, Oct 2024",
+   "https://www.businesswire.com/news/home/20241028935918/en/NextSilicon-Unveils-Maverick-2-Industry%E2%80%99s-First-Intelligent-Compute-Accelerator"
+  ],
+  [
+   "NextSilicon",
+   "Sandia National Laboratories",
+   "customer",
+   "Sandia National Laboratories to deploy Maverick-2 accelerators, Oct 2024",
+   "https://insidehpc.com/2024/10/move-over-von-neumann-sandia-to-deploy-nextsilicons-intelligent-compute-accelerator/"
+  ],
+  [
+   "Elbit Systems",
+   "Federmann Enterprises",
+   "stake",
+   "Controlling shareholder with 42.4% per Schedule 13D/A, Jul 2025",
+   "https://www.stocktitan.net/sec-filings/ESLT/schedule-13d-a-elbit-systems-ltd-sec-filing-894ff0ae117f.html"
+  ],
+  [
+   "Elbit Systems",
+   "Israel Ministry of Defense",
+   "customer",
+   "Two deals worth about NIS 1B for heavy air munitions and a raw materials plant, Jan 2025",
+   "https://www.mod.gov.il/en/press-releases/press-room/israel-mod-signs-two-major-deals-with-elbit-systems-totaling-approximately-nis-1-billion"
+  ],
+  [
+   "Elbit Systems",
+   "Lockheed Martin",
+   "partner",
+   "Teaming agreement on the Royal Navy Maritime Electronic Warfare Programme, Sep 2017",
+   "https://elbitsystems.com/news/elbit-systems-and-lockheed-martin-partner-maritime-electronic-warfare-programme-royal-navy"
+  ],
+  [
+   "Elbit Systems",
+   "Rheinmetall",
+   "partner",
+   "Rheinmetall Canada and Elbit team up for Canada's Joint Fires Modernization project, Jun 2022",
+   "https://elbitsystems.com/news/elbit-systems-and-rheinmetall-canada-team-canadas-joint-fire-modernization-project"
+  ],
+  [
+   "Tower Semiconductor",
+   "Intel",
+   "partner",
+   "Tower to invest up to USD 300M in tools at Intel's New Mexico fab for 65 nm BCD capacity, Sep 2023",
+   "https://www.intc.com/news-events/press-releases/detail/1643/intel-foundry-services-and-tower-semiconductor-announce-new"
+  ],
+  [
+   "Tower Semiconductor",
+   "NVIDIA",
+   "partner",
+   "Collaborating on silicon photonics for 1.6T data centre optical modules, Feb 2026",
+   "https://towersemi.com/2026/02/05/02052026/"
+  ],
+  [
+   "Tower Semiconductor",
+   "Coherent",
+   "customer",
+   "Coherent among lead customers as Tower starts 1.6T silicon photonics volume production, Nov 2024",
+   "https://towersemi.com/2024/11/19/11192024/"
+  ],
+  [
+   "Innoviz Technologies",
+   "Magna International",
+   "partner",
+   "Joint development and master supply agreement for LiDAR, Dec 2017, plus volume manufacturing deal Dec 2023",
+   "https://www.sec.gov/Archives/edgar/data/0001835654/000117891326000724/zk2634434.htm"
+  ],
+  [
+   "Innoviz Technologies",
+   "BMW",
+   "customer",
+   "Innoviz LiDAR supplied via Magna for BMW Level 3 vehicle platform, Feb 2018",
+   "https://www.sec.gov/Archives/edgar/data/0001835654/000117891326000724/zk2634434.htm"
+  ],
+  [
+   "Innoviz Technologies",
+   "Volkswagen Group",
+   "customer",
+   "Expanded deal to supply InnovizTwo LiDAR for VW ID. Buzz AD autonomous shuttles, May 2025",
+   "https://www.prnewswire.com/il/news-releases/innoviz-technologies-accelerates-delivery-of-newly-designed-lidar-platform-to-volkswagen-autonomous-mobility-to-equip-a-fleet-of-id-buzz-ad-shuttles-in-2025-302453790.html"
+  ],
+  [
+   "SK hynix",
+   "SK Square",
+   "stake",
+   "Largest shareholder of SK hynix with about 20%, 2026",
+   "https://www.koreaherald.com/article/10731345"
+  ],
+  [
+   "SK hynix",
+   "NVIDIA",
+   "customer",
+   "Main HBM3E supplier for NVIDIA Blackwell Ultra and reported about two-thirds of Rubin HBM4 demand, Jan 2026",
+   "https://www.trendforce.com/news/2026/01/05/news-sk-hynix-2026-outlook-hbm3e-remains-mainstream-hbm4-dual-strategy-amid-triple-market-headwinds/"
+  ],
+  [
+   "SK hynix",
+   "OpenAI",
+   "customer",
+   "Letter of intent to supply HBM for Stargate with demand up to 900,000 DRAM wafers a month, Oct 2025",
+   "https://eng.sk.com/news/sk-group-partners-with-openai-to-advance-global-ai-infrastructure"
+  ],
+  [
+   "SK hynix",
+   "TSMC (Taiwan Semiconductor Manufacturing Company)",
+   "partner",
+   "MOU to co-develop HBM4 base die and CoWoS integration, Apr 2024",
+   "https://www.trendforce.com/news/2024/04/19/news-sk-hynix-partners-with-tsmc-to-strengthen-hbm-technological-leadership/"
+  ],
+  [
+   "SK hynix",
+   "Sandisk",
+   "partner",
+   "MOU to standardise High Bandwidth Flash memory for AI inference, Aug 2025",
+   "https://www.sandisk.com/company/newsroom/press-releases/2025/2025-08-06-sandisk-to-collaborate-with-sk-hynix-to-drive-standardization-of-high-bandwidth-flash-memory-technology/"
+  ],
+  [
+   "Tokyo Electron",
+   "NVIDIA",
+   "partner",
+   "Expanded collaboration on agentic AI and robotics for its Epsira fab platform using NVIDIA tools, Jul 2026",
+   "https://biz.heraldcorp.com/article/10813926"
+  ],
+  [
+   "Tokyo Electron",
+   "Samsung Electronics",
+   "customer",
+   "Named major customer in securities report, about 287 billion yen of sales in FY ended Mar 2025",
+   "https://edinetdb.jp/company/E02652/main-customers"
+  ],
+  [
+   "Tokyo Electron",
+   "TSMC (Taiwan Semiconductor Manufacturing Company)",
+   "customer",
+   "Named major customer in securities report, about 281 billion yen of sales in FY ended Mar 2025",
+   "https://edinetdb.jp/company/E02652/main-customers"
+  ],
+  [
+   "Advantest",
+   "NVIDIA",
+   "customer",
+   "NVIDIA selected Advantest ACS RTDI for high-volume test of Blackwell and next-gen devices, Oct 2025",
+   "https://www.advantest.com/en/news/2025/2025100602.html"
+  ],
+  [
+   "Advantest",
+   "TSMC (Taiwan Semiconductor Manufacturing Company)",
+   "customer",
+   "TSMC gave Advantest its Excellent Performance Award for production support for a second year, Nov 2026",
+   "https://www.advantest.com/en/news/2026/20261126.html"
+  ],
+  [
+   "ASE Technology Holding",
+   "Infineon Technologies",
+   "customer",
+   "Bought Infineon backend sites in Cavite and Cheonan with long-term supply agreements, Feb 2024",
+   "https://www.eenewseurope.com/en/infineon-sells-two-backend-power-sites-to-ase/"
+  ],
+  [
+   "ASE Technology Holding",
+   "NVIDIA",
+   "customer",
+   "Packaging orders for NVIDIA CoWoS work, system integration and wafer test (reported), Jan 2026",
+   "https://www.trendforce.com/news/2026/01/14/news-ase-buys-nt2-8b-zhunan-facility-packaging-orders-reportedly-span-nvidia-amd-and-more/"
+  ],
+  [
+   "ASE Technology Holding",
+   "AMD",
+   "customer",
+   "Packaging orders for the AMD Venice server CPU (reported), Jan 2026",
+   "https://www.trendforce.com/news/2026/01/14/news-ase-buys-nt2-8b-zhunan-facility-packaging-orders-reportedly-span-nvidia-amd-and-more/"
+  ],
+  [
+   "ASE Technology Holding",
+   "TSMC (Taiwan Semiconductor Manufacturing Company)",
+   "partner",
+   "TSMC expanding CoWoS chip-on-wafer outsourcing to OSATs including ASE (reported), Aug 2026",
+   "https://www.trendforce.com/news/2026-08-05/news-tsmc-reportedly-expands-outsourcing-of-key-cowos-front-end-step-to-osats-amid-rising-nvidia-asic-demand/"
+  ],
+  [
+   "Kioxia",
+   "Toshiba",
+   "spinout",
+   "Former Toshiba memory business, sold to a Bain-led consortium in 2018 and listed Dec 2024",
+   "https://fortune.com/asia/2024/12/17/kioxia-shares-ipo-toshiba-bain-capital-japan-chips/"
+  ],
+  [
+   "Kioxia",
+   "Toshiba",
+   "stake",
+   "Toshiba held 14.06% after selling shares in Jul and Aug 2026",
+   "https://www.trendforce.com/news/2026-08-11/news-sk-hynix-linked-bcpe-pangea-cayman2-becomes-kioxias-largest-shareholder-influence-under-scrutiny"
+  ],
+  [
+   "Kioxia",
+   "Bain Capital",
+   "acquired",
+   "Bain-led consortium bought Kioxia from Toshiba in 2018 and exited its stake in Jun 2026",
+   "https://www.trendforce.com/news/2026-08-11/news-sk-hynix-linked-bcpe-pangea-cayman2-becomes-kioxias-largest-shareholder-influence-under-scrutiny"
+  ],
+  [
+   "Kioxia",
+   "SK hynix",
+   "stake",
+   "SK hynix-linked vehicle BCPE Pangea Cayman2 is largest holder at 14.19%, votes capped at 15% to 2028, Aug 2026",
+   "https://www.trendforce.com/news/2026-08-11/news-sk-hynix-linked-bcpe-pangea-cayman2-becomes-kioxias-largest-shareholder-influence-under-scrutiny"
+  ],
+  [
+   "Kioxia",
+   "Sandisk",
+   "partner",
+   "Yokkaichi and Kitakami flash JV extended to 2034 with Sandisk paying USD 1.165B, Jan 2026",
+   "https://www.kioxia.com/en-jp/about/news/2026/20260130-1.html"
+  ],
+  [
+   "Yaskawa Electric",
+   "NVIDIA",
+   "partner",
+   "Joins NVIDIA Cosmos Coalition and integrates NVIDIA physical AI stack in robots, Jul 2026",
+   "https://nvidianews.nvidia.com/news/japans-robotics-and-manufacturing-leaders-build-on-nvidia-cosmos-to-advance-physical-ai-frontier"
+  ],
+  [
+   "Yaskawa Electric",
+   "Fujitsu",
+   "partner",
+   "Fujitsu-led physical AI control platform with FANUC, Yaskawa and Kawasaki Heavy Industries, Jul 2026",
+   "https://itwire.com/business-it-news/data/fujitsu-to-explore-physical-ai-development-and-implementation-across-industries-with-fanuc-yaskawa-electric-and-kawasaki-heavy-industries-integrating-nvidia-technology"
+  ],
+  [
+   "Yaskawa Electric",
+   "SoftBank",
+   "partner",
+   "MOU with SoftBank Corp to combine AI-RAN and Yaskawa AI robotics for physical AI, Dec 2025",
+   "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251201_02/"
+  ],
+  [
+   "Kawasaki Robotics (Kawasaki Heavy Industries)",
+   "NVIDIA",
+   "partner",
+   "Kawasaki Heavy Industries joins NVIDIA Cosmos Coalition and applies NVIDIA physical AI, Jul 2026",
+   "https://nvidianews.nvidia.com/news/japans-robotics-and-manufacturing-leaders-build-on-nvidia-cosmos-to-advance-physical-ai-frontier"
+  ],
+  [
+   "Kawasaki Robotics (Kawasaki Heavy Industries)",
+   "Fujitsu",
+   "partner",
+   "Fujitsu-led physical AI control platform with FANUC, Yaskawa and Kawasaki Heavy Industries, Jul 2026",
+   "https://itwire.com/business-it-news/data/fujitsu-to-explore-physical-ai-development-and-implementation-across-industries-with-fanuc-yaskawa-electric-and-kawasaki-heavy-industries-integrating-nvidia-technology"
+  ],
+  [
+   "Doosan Robotics",
+   "NVIDIA",
+   "partner",
+   "AI robot tech co-developed with NVIDIA using Isaac Sim and cuRobo shown at Automatica, Jun 2025",
+   "https://www.doosanrobotics.com/en/about/promotion/news/view/95"
+  ],
+  [
+   "Doosan Robotics",
+   "Amazon",
+   "partner",
+   "Voice to Real cobot voice control co-developed with AWS, Jun 2025",
+   "https://www.doosanrobotics.com/en/about/promotion/news/view/95"
+  ],
+  [
+   "Doosan Robotics",
+   "LG Electronics",
+   "partner",
+   "MOU with LG Electronics and Seoul for robotic EV fast-charging solutions, Jul 2024",
+   "https://www.doosanrobotics.com/en/about/promotion/news/view/79"
+  ],
+  [
+   "Doosan Robotics",
+   "Doosan Enerbility",
+   "partner",
+   "End user for Doosan Robotics government physical AI welding project at its nuclear centre, Oct 2026",
+   "https://www.doosanrobotics.com/en/about/promotion/news/doosan-robotics-selected-government-funded-physical-ai-rd-projects"
+  ],
+  [
+   "Hanwha Aerospace",
+   "Hanwha Corporation",
+   "parent",
+   "Hanwha Corporation holds 32.2% and the Hanwha group 35.5% as of Dec 2025",
+   "https://www.hanwhaaerospace.com/eng/ir/stock-info.do"
+  ],
+  [
+   "Hanwha Aerospace",
+   "Government of Estonia",
+   "customer",
+   "Estonia orders three more Chunmoo multiple rocket launchers, May 2026",
+   "https://www.hanwhaaerospace.com/eng/media/newsroom/view.do?seq=629"
+  ],
+  [
+   "Quanta Computer",
+   "NVIDIA",
+   "partner",
+   "NVIDIA GB300 rack servers became Quanta's main product line, Vera Rubin to follow, Apr 2026",
+   "https://news.tvbs.com.tw/english/3177453"
+  ],
+  [
+   "Delta Electronics",
+   "NVIDIA",
+   "partner",
+   "800 VDC power racks, cooling and Omniverse digital twins shown with NVIDIA at GTC, Mar 2026",
+   "https://www.deltapowersolutions.com/en/mcis/news-2026-delta-exhibits-energy-saving-solutions-for-800-vdc-at-nvidia-gtc-2026.php"
+  ],
+  [
+   "Fujikura",
+   "Commonwealth Fusion Systems",
+   "customer",
+   "CFS orders over 10,000 km of HTS tape for ARC fusion plants, largest such order, Sep 2026",
+   "https://www.securities.io/cfs-orders-over-10-000-kilometers-of-superconducting-tape-from-fujikura/"
+  ],
+  [
+   "Fujikura",
+   "Proxima Fusion",
+   "partner",
+   "MOU to assess local HTS tape manufacturing in Germany for Proxima stellarators, Oct 2026",
+   "https://www.fujikura.co.jp/en/news/pressrelease/20261029proxima_fusionmou.html"
+  ],
+  [
+   "Sakura Internet",
+   "Sojitz",
+   "stake",
+   "Sojitz is largest shareholder with 14.79% as of Sep 2026",
+   "https://www.sakura.ad.jp/corporate/en/ir/stock/"
+  ],
+  [
+   "Sakura Internet",
+   "Preferred Networks",
+   "partner",
+   "Basic agreement with PFN and Rapidus on Japan-made AI infrastructure using MN-Core chips, Jan 2025",
+   "https://www.sakura.ad.jp/corporate/en/information/2025/01/08/1968218131/"
+  ],
+  [
+   "Sakura Internet",
+   "Rapidus",
+   "partner",
+   "Basic agreement with PFN and Rapidus on Japan-made AI infrastructure, Rapidus to make MN-Core, Jan 2025",
+   "https://www.sakura.ad.jp/corporate/en/information/2025/01/08/1968218131/"
+  ],
+  [
+   "Resonac",
+   "KLA",
+   "partner",
+   "KLA among ten members of Resonac-led US-JOINT packaging R&D consortium in Silicon Valley, Jul 2024",
+   "https://www.eenewseurope.com/en/ten-team-for-silicon-valley-packaging-rd-centre"
+  ],
+  [
+   "Resonac",
+   "Capital Group",
+   "stake",
+   "Capital Research and Management became largest shareholder with 14.78% of votes, Oct 2026",
+   "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261027/20261026556360.pdf"
+  ],
+  [
+   "Samsung SDI",
+   "Samsung Electronics",
+   "stake",
+   "Largest shareholder with 19.4% of Samsung SDI as of Dec 2025",
+   "https://www.samsungsdi.com/ir/stock-information/shareholders.html"
+  ],
+  [
+   "Samsung SDI",
+   "Stellantis",
+   "partner",
+   "StarPlus Energy battery JV picks Kokomo, Indiana for second US gigafactory, Oct 2023",
+   "https://news.samsungsdi.com/global/articleView?seq=36"
+  ],
+  [
+   "Samsung SDI",
+   "Tesla",
+   "customer",
+   "Tesla to buy about $2.1B of ESS batteries over three years (reported), Nov 2025",
+   "https://www.thestar.com.my/tech/tech-news/2025/11/03/tesla-to-buy-2-billion-of-ess-batteries-from-samsung-sdi-over-3-years-newspaper-says"
+  ],
+  [
+   "Doosan Enerbility",
+   "Doosan Corporation",
+   "parent",
+   "Holding company Doosan Corp and allies hold about 30.7% and control the company, Nov 2024",
+   "https://www.koreatimes.co.kr/business/companies/20241129/doosan-enerbilitys-bobcat-spin-off-plan-faces-growing-opposition"
+  ],
+  [
+   "Doosan Enerbility",
+   "xAI",
+   "customer",
+   "Contract to supply seven 380MW-class gas turbines to xAI, Mar 2026",
+   "https://view.asiae.co.kr/en/article/2026031009451915657"
+  ],
+  [
+   "Doosan Enerbility",
+   "X-energy",
+   "customer",
+   "Binding reservation to make reactor and steam generator vessels for 16 Xe-100 SMRs, Dec 2025",
+   "https://www.powermag.com/x-energy-doosan-lock-in-16-unit-xe-100-component-reservation-as-doosan-commits-to-new-smr-factory/"
+  ],
+  [
+   "Doosan Enerbility",
+   "TerraPower",
+   "customer",
+   "Order for reactor guard vessel and internal structures for Natrium SMR in Wyoming, Aug 2026",
+   "https://view.asiae.co.kr/en/article/2026081408424682376"
+  ],
+  [
+   "Doosan Enerbility",
+   "NuScale Power",
+   "customer",
+   "Contract to manufacture upper reactor pressure vessel module for NuScale SMR, Oct 2026",
+   "https://biz.heraldcorp.com/article/10919195"
+  ],
+  [
+   "LS Electric",
+   "LS Corp",
+   "parent",
+   "Holding company LS Corp is the largest shareholder with about 49%, Mar 2025",
+   "https://simplywall.st/news/article/public-companies-among-ls-electric-co-ltds-krx010120-largest"
+  ],
+  [
+   "LS Electric",
+   "GE Vernova",
+   "partner",
+   "VSC-HVDC joint venture agreed at CIGRE 2026 in Paris, Aug 2026",
+   "https://www.gevernova.com/news/press-releases/ge-vernova-establishes-vsc-hvdc-joint-venture-ls-electric"
+  ],
+  [
+   "LS Electric",
+   "Infineon Technologies",
+   "partner",
+   "MoU to co-develop DC power systems such as solid-state transformers for AI data centres, Jul 2026",
+   "https://koreatimes.co.kr/business/companies/20260713/ls-electric-infineon-team-up-to-power-ai-data-center-boom"
+  ],
+  [
+   "LS Electric",
+   "Bloom Energy",
+   "customer",
+   "About KRW48.6B switchboard order for a Bloom hyperscale data centre in Wyoming, Aug 2026",
+   "https://www.koreatimes.co.kr/business/companies/20260818/ls-electric-secures-major-deal-with-bloom-energy-to-power-us-data-centers"
+  ],
+  [
+   "EDGE Group",
+   "Government of Abu Dhabi",
+   "parent",
+   "Defence conglomerate launched and owned by the Abu Dhabi government, Nov 2019",
+   "https://www.khaleejtimes.com/uae/abu-dhabi/sheikh-mohamed-launches-uaes-largest-defence-conglomerate"
+  ],
+  [
+   "EDGE Group",
+   "Anduril",
+   "partner",
+   "EDGE-Anduril joint venture to build Omen autonomous aircraft in Abu Dhabi, Nov 2025",
+   "https://www.wam.ae/en/article/bmp3mlc-edge-group-anduril-industries-form-uae-us-joint"
+  ],
+  [
+   "ideaForge Technology",
+   "Indian Army",
+   "customer",
+   "Army awards Rs137 crore mini-drone contract after checks on Chinese parts, Jun 2025",
+   "https://www.thehindubusinessline.com/news/after-extensive-checks-on-chinese-parts-in-mini-drones-army-hands-over-137-cr-worth-contract-to-ideaforge/article69727823.ece"
+  ],
+  [
+   "Lynas Rare Earths",
+   "Japan Australia Rare Earths (JARE)",
+   "customer",
+   "Updated 12-year supply deal for up to 7,200 tpa NdPr to Japanese industry to 2038, Mar 2026",
+   "https://wcsecure.weblink.com.au/pdf/LYC/03126303.pdf"
+  ],
+  [
+   "Lynas Rare Earths",
+   "Noveon Magnetics",
+   "partner",
+   "MoU to support a scalable US rare earth permanent magnet supply chain, Oct 2025",
+   "https://wcsecure.weblink.com.au/pdf/LYC/03005309.pdf"
+  ],
+  [
+   "Lynas Rare Earths",
+   "BlackRock",
+   "stake",
+   "Substantial holder with about 66.4M shares per 2026 annual report, Aug 2026",
+   "https://wcsecure.weblink.com.au/pdf/LYC/03126303.pdf"
+  ],
+  [
+   "DroneShield",
+   "US Department of Defense",
+   "customer",
+   "DroneShield LLC named on $500M multiple-award JIATF-401 counter-UAS IDIQ, Sep 2026",
+   "https://www.army.mil/article/295771/jiatf_401_advances_domestic_shield_with_counter_uas_contract_awards"
+  ],
+  [
+   "DroneShield",
+   "Belgian Ministry of Defence",
+   "customer",
+   "EUR2.8M order for portable counter-drone systems under Belgium's anti-drone plan, Dec 2025",
+   "https://www.brusselstimes.com/belgium-news/1874946/belgium-signs-e2-8-million-deal-with-global-drone-defence-leader"
+  ],
+  [
+   "PLS Group (Pilbara Minerals)",
+   "POSCO",
+   "customer",
+   "Long-term spodumene offtake to POSCO JV Gwangyang hydroxide plant, PLS holds 18% of JV, 2024",
+   "https://www.pls.com/news-stories/pilbara-minerals-and-posco-celebrate-completion-of-joint-chemical-facility/"
   ]
  ]
 }

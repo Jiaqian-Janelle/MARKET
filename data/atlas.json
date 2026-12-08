@@ -46,8 +46,8 @@
 "events": 56,
 "companies": 480,
 "investors": 991,
-"corporates": 5,
-"edges": 1729
+"corporates": 90,
+"edges": 2010
 },
 "layers": [
 {
@@ -70103,21 +70103,23 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 5,
+"n": 6,
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
 "growth": 4,
-"listed": 1
+"listed": 2
 },
 "groups": {
 "machines": 3,
 "energy": 1,
-"models": 1
+"models": 1,
+"compute": 1
 },
 "regions": {
 "us": 4,
-"eu": 1
+"eu": 1,
+"cn": 1
 },
 "median_val": 5600000000.0,
 "labels": [
@@ -71301,21 +71303,21 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 14,
+"n": 16,
 "leads": 1,
-"lead_rate": 0.07,
+"lead_rate": 0.06,
 "tiers": {
-"growth": 10,
+"growth": 12,
 "listed": 3,
 "early": 1
 },
 "groups": {
-"machines": 3,
+"machines": 5,
 "models": 9,
 "semis": 2
 },
 "regions": {
-"cn": 12,
+"cn": 14,
 "other": 1,
 "eu": 1
 },
@@ -71336,20 +71338,20 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 9,
+"n": 10,
 "leads": 1,
-"lead_rate": 0.11,
+"lead_rate": 0.1,
 "tiers": {
-"growth": 6,
+"growth": 7,
 "early": 2,
 "listed": 1
 },
 "groups": {
-"machines": 7,
+"machines": 8,
 "semis": 2
 },
 "regions": {
-"cn": 8,
+"cn": 9,
 "us": 1
 },
 "median_val": null,
@@ -72869,23 +72871,24 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 3,
+"n": 5,
 "leads": 1,
-"lead_rate": 0.33,
+"lead_rate": 0.2,
 "tiers": {
-"growth": 3
+"growth": 5
 },
 "groups": {
 "semis": 1,
-"machines": 2
+"machines": 4
 },
 "regions": {
-"cn": 3
+"cn": 5
 },
 "median_val": 2800000000.0,
 "labels": [
 "Corporate strategic",
-"Growth-stage"
+"Growth-stage",
+"Autonomous machines specialist"
 ]
 }
 },
@@ -75730,21 +75733,23 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 1,
+"n": 2,
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"growth": 1
+"growth": 2
 },
 "groups": {
-"machines": 1
+"machines": 1,
+"semis": 1
 },
 "regions": {
-"us": 1
+"us": 1,
+"il": 1
 },
 "median_val": null,
 "labels": [
-"Generalist"
+"Growth-stage"
 ]
 }
 },
@@ -75919,20 +75924,20 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 5,
+"n": 6,
 "leads": 2,
-"lead_rate": 0.4,
+"lead_rate": 0.33,
 "tiers": {
-"growth": 5
+"growth": 6
 },
 "groups": {
-"machines": 2,
+"machines": 3,
 "energy": 1,
 "semis": 1,
 "compute": 1
 },
 "regions": {
-"us": 5
+"us": 6
 },
 "median_val": 8250000000.0,
 "labels": [
@@ -76117,22 +76122,23 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 2,
+"n": 3,
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
 "early": 1,
-"growth": 1
+"growth": 2
 },
 "groups": {
-"machines": 2
+"machines": 2,
+"models": 1
 },
 "regions": {
-"us": 2
+"us": 3
 },
-"median_val": null,
+"median_val": 20000000000.0,
 "labels": [
-"Autonomous machines specialist"
+"Growth-stage"
 ]
 }
 },
@@ -76445,21 +76451,22 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 1,
+"n": 2,
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"growth": 1
+"growth": 2
 },
 "groups": {
-"machines": 1
+"machines": 2
 },
 "regions": {
-"cn": 1
+"cn": 2
 },
 "median_val": null,
 "labels": [
-"Generalist"
+"Growth-stage",
+"Autonomous machines specialist"
 ]
 }
 },
@@ -77369,23 +77376,24 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 3,
+"n": 4,
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"growth": 3
+"growth": 4
 },
 "groups": {
 "models": 1,
-"machines": 2
+"machines": 3
 },
 "regions": {
-"cn": 3
+"cn": 4
 },
 "median_val": 50000000000.0,
 "labels": [
 "Corporate strategic",
-"Growth-stage"
+"Growth-stage",
+"Autonomous machines specialist"
 ]
 }
 },
@@ -77903,22 +77911,23 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 3,
+"n": 4,
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"growth": 3
+"growth": 4
 },
 "groups": {
 "models": 1,
-"machines": 2
+"machines": 3
 },
 "regions": {
-"cn": 3
+"cn": 4
 },
 "median_val": 3200000000.0,
 "labels": [
-"Growth-stage"
+"Growth-stage",
+"Autonomous machines specialist"
 ]
 }
 },
@@ -78531,21 +78540,22 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 1,
+"n": 2,
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"growth": 1
+"growth": 2
 },
 "groups": {
-"machines": 1
+"machines": 2
 },
 "regions": {
-"cn": 1
+"cn": 2
 },
 "median_val": null,
 "labels": [
-"Generalist"
+"Growth-stage",
+"Autonomous machines specialist"
 ]
 }
 },
@@ -78720,25 +78730,26 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 4,
+"n": 5,
 "leads": 1,
-"lead_rate": 0.25,
+"lead_rate": 0.2,
 "tiers": {
-"growth": 4
+"growth": 5
 },
 "groups": {
 "machines": 3,
-"energy": 1
+"energy": 1,
+"models": 1
 },
 "regions": {
 "cn": 2,
-"us": 1,
+"us": 2,
 "eu": 1
 },
 "median_val": 15500000000.0,
 "labels": [
 "Growth-stage",
-"Autonomous machines specialist"
+"Cross-stack"
 ]
 }
 },
@@ -79327,21 +79338,23 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 1,
+"n": 2,
 "leads": 1,
-"lead_rate": 1.0,
+"lead_rate": 0.5,
 "tiers": {
-"early": 1
+"early": 1,
+"growth": 1
 },
 "groups": {
-"machines": 1
+"machines": 2
 },
 "regions": {
-"cn": 1
+"cn": 2
 },
 "median_val": null,
 "labels": [
-"Generalist"
+"Leads rounds",
+"Autonomous machines specialist"
 ]
 }
 },
@@ -81702,21 +81715,21 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 11,
+"n": 12,
 "leads": 3,
-"lead_rate": 0.27,
+"lead_rate": 0.25,
 "tiers": {
 "growth": 10,
-"listed": 1
+"listed": 2
 },
 "groups": {
 "energy": 1,
 "models": 6,
 "semis": 2,
-"machines": 2
+"machines": 3
 },
 "regions": {
-"us": 5,
+"us": 6,
 "cn": 1,
 "eu": 5
 },
@@ -82814,17 +82827,17 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 2,
+"n": 3,
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"growth": 2
+"growth": 3
 },
 "groups": {
-"models": 2
+"models": 3
 },
 "regions": {
-"us": 1,
+"us": 2,
 "eu": 1
 },
 "median_val": 7200000000.0,
@@ -82843,21 +82856,22 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 1,
+"n": 2,
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"growth": 1
+"growth": 2
 },
 "groups": {
-"machines": 1
+"machines": 2
 },
 "regions": {
-"cn": 1
+"cn": 2
 },
 "median_val": 5000000000.0,
 "labels": [
-"Generalist"
+"Growth-stage",
+"Autonomous machines specialist"
 ]
 }
 },
@@ -85865,19 +85879,21 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 1,
+"n": 2,
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"listed": 1
+"listed": 1,
+"growth": 1
 },
 "groups": {
-"semis": 1
+"semis": 1,
+"machines": 1
 },
 "regions": {
-"cn": 1
+"cn": 2
 },
-"median_val": null,
+"median_val": 1500000000.0,
 "labels": [
 "Generalist"
 ]
@@ -87168,21 +87184,23 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 1,
+"n": 2,
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"growth": 1
+"growth": 2
 },
 "groups": {
-"compute": 1
+"compute": 1,
+"semis": 1
 },
 "regions": {
-"us": 1
+"us": 1,
+"il": 1
 },
 "median_val": 3750000000.0,
 "labels": [
-"Generalist"
+"Growth-stage"
 ]
 }
 },
@@ -89735,21 +89753,23 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 1,
+"n": 2,
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"growth": 1
+"growth": 1,
+"listed": 1
 },
 "groups": {
-"machines": 1
+"machines": 2
 },
 "regions": {
-"eu": 1
+"eu": 1,
+"cn": 1
 },
 "median_val": 8600000000.0,
 "labels": [
-"Generalist"
+"Autonomous machines specialist"
 ]
 }
 },
@@ -94741,6 +94761,346 @@
 {
 "id": "k-teradyne",
 "name": "Teradyne"
+},
+{
+"id": "k-komatsu",
+"name": "Komatsu"
+},
+{
+"id": "k-koden-holdings",
+"name": "KODEN Holdings"
+},
+{
+"id": "k-li-auto",
+"name": "Li Auto"
+},
+{
+"id": "k-leapmotor",
+"name": "Leapmotor"
+},
+{
+"id": "k-honor",
+"name": "HONOR"
+},
+{
+"id": "k-hirschbach-motor-lines",
+"name": "Hirschbach Motor Lines"
+},
+{
+"id": "k-atlas-energy-solutions",
+"name": "Atlas Energy Solutions"
+},
+{
+"id": "k-grab",
+"name": "Grab"
+},
+{
+"id": "k-us-air-force",
+"name": "US Air Force"
+},
+{
+"id": "k-us-marine-corps",
+"name": "US Marine Corps"
+},
+{
+"id": "k-us-navy",
+"name": "US Navy"
+},
+{
+"id": "k-us-army",
+"name": "US Army"
+},
+{
+"id": "k-royal-australian-navy",
+"name": "Royal Australian Navy"
+},
+{
+"id": "k-autel-intelligent-technology",
+"name": "Autel Intelligent Technology (道通科技)"
+},
+{
+"id": "k-china-academy-of-aerospace-aerodynamics",
+"name": "China Academy of Aerospace Aerodynamics (航天气动院)"
+},
+{
+"id": "k-china-aerospace-science-and-technology-corporation-casc",
+"name": "China Aerospace Science and Technology Corporation (CASC)"
+},
+{
+"id": "k-taizhou-jintou-aerospace",
+"name": "Taizhou Jintou Aerospace (台州金投航天)"
+},
+{
+"id": "k-aviation-industry-corporation-of-china-avic",
+"name": "Aviation Industry Corporation of China (AVIC)"
+},
+{
+"id": "k-avic-chengdu-aircraft-design-and-research-institute",
+"name": "AVIC Chengdu Aircraft Design and Research Institute (成都所)"
+},
+{
+"id": "k-changchun-jingyue-hi-tech-zone",
+"name": "Changchun Jingyue Hi-tech Zone (长春净月高新区)"
+},
+{
+"id": "k-sanhua-holding-group",
+"name": "Sanhua Holding Group (三花控股集团)"
+},
+{
+"id": "k-baotou-iron-and-steel-group",
+"name": "Baotou Iron and Steel Group (包钢集团)"
+},
+{
+"id": "k-jiangxi-ruide",
+"name": "Jiangxi Ruide (江西锐德)"
+},
+{
+"id": "k-goldwind",
+"name": "Goldwind (金风科技)"
+},
+{
+"id": "k-bmw-group",
+"name": "BMW Group"
+},
+{
+"id": "k-eve-energy",
+"name": "EVE Energy (亿纬锂能)"
+},
+{
+"id": "k-minxi-xinghang-state-owned-assets-investment",
+"name": "Minxi Xinghang State-owned Assets Investment"
+},
+{
+"id": "k-cathay-fortune",
+"name": "Cathay Fortune"
+},
+{
+"id": "k-eswin-group",
+"name": "ESWIN Group (奕斯伟集团)"
+},
+{
+"id": "k-hongqiao-holdings",
+"name": "Hongqiao Holdings"
+},
+{
+"id": "k-ford",
+"name": "Ford"
+},
+{
+"id": "k-global-power-generation-naturgy",
+"name": "Global Power Generation (Naturgy)"
+},
+{
+"id": "k-solarpro-holding",
+"name": "Solarpro Holding"
+},
+{
+"id": "k-leag-clean-power",
+"name": "LEAG Clean Power"
+},
+{
+"id": "k-ox2",
+"name": "OX2"
+},
+{
+"id": "k-raystech",
+"name": "Raystech"
+},
+{
+"id": "k-china-general-nuclear-power-group-cgn",
+"name": "China General Nuclear Power Group (CGN)"
+},
+{
+"id": "k-saudi-electricity-company",
+"name": "Saudi Electricity Company"
+},
+{
+"id": "k-cfe-comisi-n-federal-de-electricidad",
+"name": "CFE (Comisión Federal de Electricidad)"
+},
+{
+"id": "k-transmission-company-of-nigeria",
+"name": "Transmission Company of Nigeria"
+},
+{
+"id": "k-exelon",
+"name": "Exelon"
+},
+{
+"id": "k-fluor",
+"name": "Fluor"
+},
+{
+"id": "k-pg-e",
+"name": "PG&E"
+},
+{
+"id": "k-nextera-energy",
+"name": "NextEra Energy"
+},
+{
+"id": "k-duke-energy",
+"name": "Duke Energy"
+},
+{
+"id": "k-aes",
+"name": "AES"
+},
+{
+"id": "k-siemens-ag",
+"name": "Siemens AG"
+},
+{
+"id": "k-shenzhen-everwin-precision",
+"name": "Shenzhen Everwin Precision (长盈精密)"
+},
+{
+"id": "k-equinox",
+"name": "Equinox"
+},
+{
+"id": "k-four-seasons-hotels-and-resorts",
+"name": "Four Seasons Hotels and Resorts"
+},
+{
+"id": "k-beijing-zhongke-suanyuan-asset-management",
+"name": "Beijing Zhongke Suanyuan Asset Management"
+},
+{
+"id": "k-beijing-electronics-holding",
+"name": "Beijing Electronics Holding (北京电控)"
+},
+{
+"id": "k-huahong-group",
+"name": "Huahong Group (华虹集团)"
+},
+{
+"id": "k-shanghai-alliance-investment",
+"name": "Shanghai Alliance Investment (上海联和投资)"
+},
+{
+"id": "k-institute-of-computing-technology-chinese-academy-of-sciences",
+"name": "Institute of Computing Technology, Chinese Academy of Sciences"
+},
+{
+"id": "k-apple",
+"name": "Apple"
+},
+{
+"id": "k-kim-family",
+"name": "Kim family"
+},
+{
+"id": "k-western-digital",
+"name": "Western Digital"
+},
+{
+"id": "k-wacker-chemie",
+"name": "Wacker Chemie"
+},
+{
+"id": "k-salzgitter",
+"name": "Salzgitter"
+},
+{
+"id": "k-nkt",
+"name": "NKT"
+},
+{
+"id": "k-siemens",
+"name": "Siemens"
+},
+{
+"id": "k-amprion",
+"name": "Amprion"
+},
+{
+"id": "k-dynamis",
+"name": "Dynamis"
+},
+{
+"id": "k-switch",
+"name": "Switch"
+},
+{
+"id": "k-digital-realty",
+"name": "Digital Realty"
+},
+{
+"id": "k-tennet",
+"name": "TenneT"
+},
+{
+"id": "k-italian-ministry-of-economy-and-finance",
+"name": "Italian Ministry of Economy and Finance"
+},
+{
+"id": "k-sandia-national-laboratories",
+"name": "Sandia National Laboratories"
+},
+{
+"id": "k-federmann-enterprises",
+"name": "Federmann Enterprises"
+},
+{
+"id": "k-israel-ministry-of-defense",
+"name": "Israel Ministry of Defense"
+},
+{
+"id": "k-bmw",
+"name": "BMW"
+},
+{
+"id": "k-volkswagen-group",
+"name": "Volkswagen Group"
+},
+{
+"id": "k-sk-square",
+"name": "SK Square"
+},
+{
+"id": "k-toshiba",
+"name": "Toshiba"
+},
+{
+"id": "k-hanwha-corporation",
+"name": "Hanwha Corporation"
+},
+{
+"id": "k-government-of-estonia",
+"name": "Government of Estonia"
+},
+{
+"id": "k-sojitz",
+"name": "Sojitz"
+},
+{
+"id": "k-doosan-corporation",
+"name": "Doosan Corporation"
+},
+{
+"id": "k-ls-corp",
+"name": "LS Corp"
+},
+{
+"id": "k-government-of-abu-dhabi",
+"name": "Government of Abu Dhabi"
+},
+{
+"id": "k-indian-army",
+"name": "Indian Army"
+},
+{
+"id": "k-japan-australia-rare-earths-jare",
+"name": "Japan Australia Rare Earths (JARE)"
+},
+{
+"id": "k-belgian-ministry-of-defence",
+"name": "Belgian Ministry of Defence"
+},
+{
+"id": "k-posco",
+"name": "POSCO"
 }
 ],
 "edges": [
@@ -106846,6 +107206,1973 @@
 "type": "partner",
 "talks": false,
 "note": "Saudi partner of Humanoid, framework for up to 10,000 robots, Nov 2025 (non-binding)"
+},
+{
+"s": "c-nvidia",
+"t": "c-ouster",
+"type": "partner",
+"talks": false,
+"note": "Rev8 lidar qualified for the NVIDIA DRIVE Hyperion autonomous vehicle platform, May 2026"
+},
+{
+"s": "c-serve-robotics",
+"t": "c-ouster",
+"type": "customer",
+"talks": false,
+"note": "Multi-year agreement to supply OS digital lidar for Serve delivery robots, Jan 2022"
+},
+{
+"s": "k-komatsu",
+"t": "c-ouster",
+"type": "customer",
+"talks": false,
+"note": "Multimillion-dollar deal to supply lidar for Komatsu autonomous mining equipment, May 2025"
+},
+{
+"s": "k-koden-holdings",
+"t": "c-harmonic-drive-systems",
+"type": "stake",
+"talks": false,
+"note": "Largest shareholder with 35.23% of voting rights per HDS filing, Mar 2023"
+},
+{
+"s": "c-nabtesco",
+"t": "c-harmonic-drive-systems",
+"type": "stake",
+"talks": false,
+"note": "Held 20% of HDS as an affiliated company per HDS filing, Mar 2014"
+},
+{
+"s": "k-li-auto",
+"t": "c-hesai-group",
+"type": "customer",
+"talks": false,
+"note": "Exclusive lidar supplier for all models on Li Auto next-gen assisted driving platform, Nov 2025"
+},
+{
+"s": "k-leapmotor",
+"t": "c-hesai-group",
+"type": "customer",
+"talks": false,
+"note": "AT128 lidar design win for a Leapmotor series production model, Nov 2023"
+},
+{
+"s": "c-nvidia",
+"t": "c-hesai-group",
+"type": "partner",
+"talks": false,
+"note": "Selected as lidar partner for NVIDIA DRIVE AGX Hyperion 10 L4 reference platform, Jan 2026"
+},
+{
+"s": "i-baidu",
+"t": "c-hesai-group",
+"type": "stake",
+"talks": false,
+"note": "Baidu Holdings named a principal shareholder in Hesai IPO prospectus, Feb 2023"
+},
+{
+"s": "i-bosch",
+"t": "c-hesai-group",
+"type": "stake",
+"talks": false,
+"note": "Bosch named a principal shareholder in Hesai IPO prospectus, Feb 2023"
+},
+{
+"s": "i-xiaomi",
+"t": "c-hesai-group",
+"type": "stake",
+"talks": false,
+"note": "Xiaomi named a principal shareholder in Hesai IPO prospectus, Feb 2023"
+},
+{
+"s": "c-nvidia",
+"t": "c-orbbec",
+"type": "partner",
+"talks": false,
+"note": "NVIDIA Preferred Partner integrating Gemini 330 cameras with Jetson Thor for humanoids, Aug 2025"
+},
+{
+"s": "c-microsoft",
+"t": "c-orbbec",
+"type": "partner",
+"talks": false,
+"note": "Builds time-of-flight 3D cameras on Microsoft Azure Depth Platform, May 2021"
+},
+{
+"s": "i-ant-group",
+"t": "c-orbbec",
+"type": "partner",
+"talks": false,
+"note": "Co-launched LingBot-Depth perception model with Ant Group unit Robbyant, Feb 2026"
+},
+{
+"s": "c-linkerbot",
+"t": "c-orbbec",
+"type": "partner",
+"talks": false,
+"note": "Strategic partnership on eye-hand coordination for embodied AI, Aug 2026"
+},
+{
+"s": "k-honor",
+"t": "c-orbbec",
+"type": "customer",
+"talks": false,
+"note": "HONOR first humanoid robot uses Orbbec Gemini 330 depth camera, Mar 2026"
+},
+{
+"s": "c-nvidia",
+"t": "c-fanuc",
+"type": "partner",
+"talks": false,
+"note": "Pairs FANUC industrial robots with NVIDIA AI and simulation for physical AI, Mar 2026"
+},
+{
+"s": "i-google",
+"t": "c-fanuc",
+"type": "partner",
+"talks": false,
+"note": "Collaboration with Google to bring physical AI agents to FANUC robots, May 2026"
+},
+{
+"s": "i-uber",
+"t": "c-aurora-innovation",
+"type": "stake",
+"talks": false,
+"note": "Uber invested $400M and took a 26% stake when selling its ATG unit to Aurora, Dec 2020"
+},
+{
+"s": "i-uber",
+"t": "c-aurora-innovation",
+"type": "customer",
+"talks": false,
+"note": "Uber Freight is a launch customer of Aurora driverless trucking in Texas, May 2025"
+},
+{
+"s": "c-nvidia",
+"t": "c-aurora-innovation",
+"type": "partner",
+"talks": false,
+"note": "Long-term partnership to power the Aurora Driver with dual NVIDIA DRIVE Thor, Jan 2025"
+},
+{
+"s": "k-hirschbach-motor-lines",
+"t": "c-aurora-innovation",
+"type": "customer",
+"talks": false,
+"note": "Launch customer of Aurora driverless trucking between Dallas and Houston, May 2025"
+},
+{
+"s": "k-atlas-energy-solutions",
+"t": "c-kodiak-ai",
+"type": "customer",
+"talks": false,
+"note": "Ordered 100 Kodiak-equipped driverless trucks for Permian Basin hauling, Apr 2025"
+},
+{
+"s": "i-bosch",
+"t": "c-kodiak-ai",
+"type": "partner",
+"talks": false,
+"note": "Strategic agreement for Bosch to supply and co-develop production autonomous truck hardware, Jan 2026"
+},
+{
+"s": "i-lightspeed-venture-partners",
+"t": "c-kodiak-ai",
+"type": "invest",
+"talks": false,
+"note": "Investor in Kodiak $125M Series B, Nov 2021"
+},
+{
+"s": "i-uber",
+"t": "c-pony-ai",
+"type": "partner",
+"talks": false,
+"note": "Strategic partnership to offer Pony.ai robotaxis on Uber starting in the Middle East, May 2025"
+},
+{
+"s": "i-baic",
+"t": "c-pony-ai",
+"type": "partner",
+"talks": false,
+"note": "Gen-7 BAIC Arcfox Alpha T5 robotaxi co-developed and in road testing in Beijing, Jul 2025"
+},
+{
+"s": "i-uber",
+"t": "c-weride",
+"type": "partner",
+"talks": false,
+"note": "Strategic partnership to put WeRide robotaxis on Uber starting in Abu Dhabi, Sep 2024"
+},
+{
+"s": "i-uber",
+"t": "c-weride",
+"type": "stake",
+"talks": false,
+"note": "Uber to increase its equity investment in WeRide by $100M, May 2025"
+},
+{
+"s": "i-nissan",
+"t": "c-weride",
+"type": "invest",
+"talks": false,
+"note": "Renault-Nissan-Mitsubishi Alliance Ventures led a strategic round, its first China investment, Oct 2018"
+},
+{
+"s": "k-grab",
+"t": "c-weride",
+"type": "stake",
+"talks": false,
+"note": "Grab committed a strategic equity investment to deploy robotaxis in Southeast Asia, Aug 2025"
+},
+{
+"s": "k-us-air-force",
+"t": "c-aerovironment",
+"type": "customer",
+"talks": false,
+"note": "Air Force 704th Test Group to receive LOCUST X3 laser weapon under $12.9M award, Dec 2026"
+},
+{
+"s": "i-airbus",
+"t": "c-kratos-defense-security-solutions",
+"type": "customer",
+"talks": false,
+"note": "Airbus accepted Kratos EPOCH command and control to operate its satellites, Dec 2025"
+},
+{
+"s": "k-us-marine-corps",
+"t": "c-kratos-defense-security-solutions",
+"type": "customer",
+"talks": false,
+"note": "Valkyrie is the airframe for the Marine Corps MUX TACAIR CCA with Northrop as prime, Jan 2026"
+},
+{
+"s": "k-us-navy",
+"t": "c-kratos-defense-security-solutions",
+"type": "customer",
+"talks": false,
+"note": "Awarded Phase 1 of AN/SPY-1 radar organic sustainment for the US Navy, Oct 2025"
+},
+{
+"s": "k-us-army",
+"t": "c-red-cat-holdings",
+"type": "customer",
+"talks": false,
+"note": "Black Widow selected for production in US Army Short Range Reconnaissance program, Nov 2024"
+},
+{
+"s": "k-royal-australian-navy",
+"t": "c-red-cat-holdings",
+"type": "customer",
+"talks": false,
+"note": "To supply FlightWave Edge 130 Blue drone systems to the Royal Australian Navy, Oct 2024"
+},
+{
+"s": "k-autel-intelligent-technology",
+"t": "c-autel-robotics",
+"type": "spinout",
+"talks": false,
+"note": "Drone maker spun out of Autel Intelligent Technology, now a separate affiliate with the same founder, Jul 2026"
+},
+{
+"s": "k-autel-intelligent-technology",
+"t": "c-autel-robotics",
+"type": "customer",
+"talks": false,
+"note": "Autel Intelligent buys equipment from Autel Robotics with a RMB275M related-purchase cap for 2026, Jul 2026"
+},
+{
+"s": "k-china-academy-of-aerospace-aerodynamics",
+"t": "c-aerospace-ch-uav",
+"type": "parent",
+"talks": false,
+"note": "Controlling shareholder, held 20.71% in 2022 and still named controlling shareholder in H1 report, Aug 2025"
+},
+{
+"s": "k-china-aerospace-science-and-technology-corporation-casc",
+"t": "c-aerospace-ch-uav",
+"type": "parent",
+"talks": false,
+"note": "Actual controller via the China Academy of Aerospace Aerodynamics, Nov 2021"
+},
+{
+"s": "k-taizhou-jintou-aerospace",
+"t": "c-aerospace-ch-uav",
+"type": "stake",
+"talks": false,
+"note": "Second-largest shareholder with 14.99%, May 2022"
+},
+{
+"s": "k-aviation-industry-corporation-of-china-avic",
+"t": "c-avic-chengdu-uas",
+"type": "parent",
+"talks": false,
+"note": "AVIC became controlling shareholder and actual controller on 5 Feb 2024, per H1 report, Aug 2024"
+},
+{
+"s": "k-avic-chengdu-aircraft-design-and-research-institute",
+"t": "c-avic-chengdu-uas",
+"type": "stake",
+"talks": false,
+"note": "Holds 110M shares (about 16%) acting in concert with AVIC, May 2026"
+},
+{
+"s": "i-alibaba",
+"t": "c-jouav",
+"type": "partner",
+"talks": false,
+"note": "Signed as core drone ecosystem partner of Alibaba unit Amap (Gaode) for low-altitude services, Apr 2026"
+},
+{
+"s": "k-changchun-jingyue-hi-tech-zone",
+"t": "c-ehang",
+"type": "customer",
+"talks": false,
+"note": "Zone platform company agreed to order 41 EH216-S eVTOLs for a cold-region demo zone, Jun 2025"
+},
+{
+"s": "k-sanhua-holding-group",
+"t": "c-sanhua-intelligent-controls",
+"type": "parent",
+"talks": false,
+"note": "Controlling shareholder, with concert parties held 40.16% before H-share dilution, Jul 2025"
+},
+{
+"s": "i-tesla",
+"t": "c-sanhua-intelligent-controls",
+"type": "customer",
+"talks": false,
+"note": "Named as Tesla Optimus actuator assembly supplier (reported), Sanhua denied a RMB5B order rumour, Mar 2025"
+},
+{
+"s": "i-fidelity",
+"t": "c-procept-biorobotics",
+"type": "stake",
+"talks": false,
+"note": "FMR LLC reported 4.65M shares or 8.3% of PROCEPT in a 13G/A, Dec 2025"
+},
+{
+"s": "k-baotou-iron-and-steel-group",
+"t": "c-china-northern-rare-earth",
+"type": "parent",
+"talks": false,
+"note": "Controlling shareholder with 36.84% before a further share purchase, Mar 2025"
+},
+{
+"s": "k-jiangxi-ruide",
+"t": "c-jl-mag-rare-earth",
+"type": "parent",
+"talks": false,
+"note": "Controlling shareholder (formerly Ruide Venture) with 28.01%, Sep 2026"
+},
+{
+"s": "k-goldwind",
+"t": "c-jl-mag-rare-earth",
+"type": "stake",
+"talks": false,
+"note": "Wind turbine maker held 8.3% at the Hong Kong listing, Dec 2021"
+},
+{
+"s": "k-goldwind",
+"t": "c-jl-mag-rare-earth",
+"type": "customer",
+"talks": false,
+"note": "Buys NdFeB magnets for wind turbines, Dec 2021"
+},
+{
+"s": "i-tesla",
+"t": "c-jl-mag-rare-earth",
+"type": "customer",
+"talks": false,
+"note": "Sells magnets directly to Tesla, per Hong Kong listing coverage, Dec 2021"
+},
+{
+"s": "i-byd",
+"t": "c-jl-mag-rare-earth",
+"type": "customer",
+"talks": false,
+"note": "Sells magnets directly to BYD, per Hong Kong listing coverage, Dec 2021"
+},
+{
+"s": "k-midea-group",
+"t": "c-jl-mag-rare-earth",
+"type": "customer",
+"talks": false,
+"note": "Supplies magnets for Midea inverter air-conditioner compressors, Dec 2021"
+},
+{
+"s": "i-tesla",
+"t": "c-ganfeng-lithium",
+"type": "customer",
+"talks": false,
+"note": "Three-year lithium hydroxide supply deal for Tesla battery suppliers, 2018-2020 and extendable, Sep 2018"
+},
+{
+"s": "k-bmw-group",
+"t": "c-ganfeng-lithium",
+"type": "customer",
+"talks": false,
+"note": "Long-term lithium supply contract for BMW battery cells from Australian mines, 2020-2024, Dec 2018"
+},
+{
+"s": "i-hyundai-motor-company",
+"t": "c-ganfeng-lithium",
+"type": "customer",
+"talks": false,
+"note": "Long-term battery-grade lithium hydroxide supply deal for 2024-2027, Jan 2024"
+},
+{
+"s": "c-albemarle",
+"t": "c-tianqi-lithium",
+"type": "partner",
+"talks": false,
+"note": "Co-owns Talison Lithium (Greenbushes mine) with Albemarle, which takes part of output, Jun 2022"
+},
+{
+"s": "c-lg-energy-solution",
+"t": "c-huayou-cobalt",
+"type": "customer",
+"talks": false,
+"note": "Huayou unit to supply about 76,000t of NCM precursor to LGES in 2026-2030, Sep 2025"
+},
+{
+"s": "c-lg-energy-solution",
+"t": "c-huayou-cobalt",
+"type": "partner",
+"talks": false,
+"note": "Battery recycling joint venture to supply recovered metals to LGES Nanjing plant, Jul 2022"
+},
+{
+"s": "k-eve-energy",
+"t": "c-huayou-cobalt",
+"type": "customer",
+"talks": false,
+"note": "Unit Chengdu Bamo to supply about 127,800t of ultra-high-nickel cathode for EVE Hungary 2026-2035, Nov 2025"
+},
+{
+"s": "k-minxi-xinghang-state-owned-assets-investment",
+"t": "c-zijin-mining",
+"type": "stake",
+"talks": false,
+"note": "Largest shareholder with about 22.9% of shares, owned by Shanghang County government, Dec 2024"
+},
+{
+"s": "c-catl",
+"t": "c-cmoc-group",
+"type": "stake",
+"talks": false,
+"note": "Took an indirect 24.68% stake for RMB26.75B, becoming second-largest shareholder, Nov 2022"
+},
+{
+"s": "c-catl",
+"t": "c-cmoc-group",
+"type": "partner",
+"talks": false,
+"note": "CATL unit Brunp bought 25% of KFM Holding, owner of the Kisanfu copper-cobalt mine in DRC, Apr 2021"
+},
+{
+"s": "c-catl",
+"t": "c-cmoc-group",
+"type": "customer",
+"talks": false,
+"note": "Product sales and procurement framework agreement for copper, cobalt and nickel, renewed Jul 2026"
+},
+{
+"s": "k-cathay-fortune",
+"t": "c-cmoc-group",
+"type": "stake",
+"talks": false,
+"note": "Largest shareholder with about 23.5% of A shares, Jan 2026"
+},
+{
+"s": "k-eswin-group",
+"t": "c-eswin-materials",
+"type": "stake",
+"talks": false,
+"note": "Single largest shareholder of the wafer maker, group chaired by BOE founder Wang Dongsheng, Feb 2026"
+},
+{
+"s": "k-hongqiao-holdings",
+"t": "c-china-hongqiao-group",
+"type": "parent",
+"talks": false,
+"note": "Controlling shareholder raised its stake to 64.20% with on-market purchases, Jun 2024"
+},
+{
+"s": "i-citic-group",
+"t": "c-china-hongqiao-group",
+"type": "stake",
+"talks": false,
+"note": "CITIC Trust subscribed new shares for about US$700M, becoming a major shareholder, Aug 2017"
+},
+{
+"s": "i-stellantis",
+"t": "c-catl",
+"type": "partner",
+"talks": false,
+"note": "50-50 JV to build an LFP battery plant of up to EUR4.1B in Zaragoza, Spain, Dec 2024"
+},
+{
+"s": "i-honda",
+"t": "c-catl",
+"type": "customer",
+"talks": false,
+"note": "Agreed to supply Honda with EV batteries through 2027 and set up an R&D site in Japan, Feb 2019"
+},
+{
+"s": "k-ford",
+"t": "c-catl",
+"type": "customer",
+"talks": false,
+"note": "Ford named CATL as LFP cell supplier for Mustang Mach-E and F-150 Lightning, Jul 2022"
+},
+{
+"s": "k-global-power-generation-naturgy",
+"t": "c-hithium",
+"type": "customer",
+"talks": false,
+"note": "Supplies a 421MWh BESS for GPG's Fraser Coast project in Queensland, Australia, Aug 2026"
+},
+{
+"s": "k-solarpro-holding",
+"t": "c-hithium",
+"type": "customer",
+"talks": false,
+"note": "EPC and integrator Solarpro sourced 773MWh of Hithium BESS for the Tenevo park in Bulgaria, Dec 2026"
+},
+{
+"s": "k-leag-clean-power",
+"t": "c-sungrow-power-supply",
+"type": "customer",
+"talks": false,
+"note": "Supplies PowerTitan 3.0 storage and EPC for the 1GW/4GWh GigaBattery Boxberg in Germany, Dec 2026"
+},
+{
+"s": "k-ox2",
+"t": "c-longi-green-energy",
+"type": "customer",
+"talks": false,
+"note": "Supplies 176MWdc of BC Hi-MO 9 modules to OX2's Muswellbrook solar farm in NSW, Nov 2026"
+},
+{
+"s": "k-raystech",
+"t": "c-longi-green-energy",
+"type": "customer",
+"talks": false,
+"note": "Exclusive Australian distributor signed MOU targeting 2GW of module deliveries in 2027-2029, Oct 2026"
+},
+{
+"s": "k-china-general-nuclear-power-group-cgn",
+"t": "c-cgn-power",
+"type": "parent",
+"talks": false,
+"note": "Controlling shareholder of CGN Power, itself supervised by SASAC, per company profile Dec 2026"
+},
+{
+"s": "k-saudi-electricity-company",
+"t": "c-sieyuan-electric",
+"type": "customer",
+"talks": false,
+"note": "EPC supply of seven 145kV mobile substations across seven Saudi regions (undated case study, seen Dec 2026)"
+},
+{
+"s": "k-cfe-comisi-n-federal-de-electricidad",
+"t": "c-sieyuan-electric",
+"type": "customer",
+"talks": false,
+"note": "Supplied nine 420kV GIS voltage transformers for the CFE I20 SIN project (undated case study, seen Dec 2026)"
+},
+{
+"s": "k-transmission-company-of-nigeria",
+"t": "c-sieyuan-electric",
+"type": "customer",
+"talks": false,
+"note": "132kV substation and cable EPC for Abuja Transmission Ring Lot 5, AFD-financed (undated case study, seen Dec 2026)"
+},
+{
+"s": "c-tianqi-lithium",
+"t": "c-albemarle",
+"type": "partner",
+"talks": false,
+"note": "Partners in Windfield, owner of Talison and the Greenbushes mine, Albemarle holds 49%, 10-K Feb 2026"
+},
+{
+"s": "c-tsmc-taiwan-semiconductor-manufacturing-company",
+"t": "c-entegris",
+"type": "customer",
+"talks": false,
+"note": "TSMC was 16% of Entegris net sales in 2025 and 2024, per FY2025 10-K filed Feb 2026"
+},
+{
+"s": "c-samsung-electronics",
+"t": "c-entegris",
+"type": "customer",
+"talks": false,
+"note": "Samsung Electronics was about 9% of Entegris net sales in 2021, per FY2021 10-K filed Feb 2022"
+},
+{
+"s": "c-microsoft",
+"t": "c-constellation-energy",
+"type": "customer",
+"talks": false,
+"note": "20-year PPA to restart Three Mile Island Unit 1 as the Crane Clean Energy Center, Sep 2024"
+},
+{
+"s": "c-meta",
+"t": "c-constellation-energy",
+"type": "customer",
+"talks": false,
+"note": "20-year PPA for the output of the Clinton nuclear plant in Illinois from 2027, Jun 2025"
+},
+{
+"s": "k-exelon",
+"t": "c-constellation-energy",
+"type": "spinout",
+"talks": false,
+"note": "Exelon completed the separation of Constellation as a standalone listed company, Feb 2022"
+},
+{
+"s": "k-fluor",
+"t": "c-nuscale-power",
+"type": "stake",
+"talks": false,
+"note": "Long-time major shareholder agreed a controlled program to convert its Class B units, board seat retained, Nov 2025"
+},
+{
+"s": "c-doosan-enerbility",
+"t": "c-nuscale-power",
+"type": "partner",
+"talks": false,
+"note": "Manufactures NuScale power modules with capacity of up to 20 modules a year, Nov 2025"
+},
+{
+"s": "k-pg-e",
+"t": "c-quanta-services",
+"type": "customer",
+"talks": false,
+"note": "Named as a representative customer in Quanta's FY2024 10-K, Feb 2025"
+},
+{
+"s": "k-nextera-energy",
+"t": "c-quanta-services",
+"type": "customer",
+"talks": false,
+"note": "Named as a representative customer in Quanta's FY2024 10-K, Feb 2025"
+},
+{
+"s": "k-duke-energy",
+"t": "c-quanta-services",
+"type": "customer",
+"talks": false,
+"note": "Named as a representative customer in Quanta's FY2024 10-K, Feb 2025"
+},
+{
+"s": "k-exelon",
+"t": "c-quanta-services",
+"type": "customer",
+"talks": false,
+"note": "Named as a representative customer in Quanta's FY2024 10-K, Feb 2025"
+},
+{
+"s": "k-aes",
+"t": "c-fluence-energy",
+"type": "stake",
+"talks": false,
+"note": "AES Grid Stability held 51.5M Class B-1 shares, about 28% of Fluence, at Sep 2025 (co-founder)"
+},
+{
+"s": "k-siemens-ag",
+"t": "c-fluence-energy",
+"type": "stake",
+"talks": false,
+"note": "Siemens AG held 39.7M Class A shares, about 22% of Fluence, at Sep 2025 (co-founder)"
+},
+{
+"s": "i-qatar-investment-authority",
+"t": "c-fluence-energy",
+"type": "stake",
+"talks": false,
+"note": "QIA unit Qatar Holding held 14.7M Class A shares, about 8% of Fluence, at Sep 2025"
+},
+{
+"s": "c-nvidia",
+"t": "c-vertiv",
+"type": "partner",
+"talks": false,
+"note": "Co-developing 800 VDC power platforms for NVIDIA Rubin Ultra AI factories, Oct 2025"
+},
+{
+"s": "i-ivp",
+"t": "c-perplexity",
+"type": "invest",
+"talks": false,
+"note": "Led a $500M round valuing Perplexity at $9B, Dec 2024"
+},
+{
+"s": "c-nvidia",
+"t": "c-perplexity",
+"type": "invest",
+"talks": false,
+"note": "Named backer of Perplexity alongside SoftBank Vision Fund 2, NEA and IVP, Jul 2025"
+},
+{
+"s": "i-softbank-vision-fund-2",
+"t": "c-perplexity",
+"type": "invest",
+"talks": false,
+"note": "Named backer of Perplexity, investing in earlier rounds, Dec 2024"
+},
+{
+"s": "i-nea",
+"t": "c-perplexity",
+"type": "invest",
+"talks": false,
+"note": "New Enterprise Associates named as a Perplexity backer, Jul 2025"
+},
+{
+"s": "c-samsung-electronics",
+"t": "c-perplexity",
+"type": "partner",
+"talks": false,
+"note": "Perplexity agent built into Galaxy AI on Galaxy S26 with Hey Plex wake word, Feb 2026"
+},
+{
+"s": "i-jd-com",
+"t": "c-engineai",
+"type": "invest",
+"talks": false,
+"note": "Led the A1 round, part of nearly RMB 1B raised across two rounds, Jul 2025"
+},
+{
+"s": "c-catl",
+"t": "c-engineai",
+"type": "invest",
+"talks": false,
+"note": "CATL unit Puquan Capital joined the A1 round, Jul 2025"
+},
+{
+"s": "i-xpeng-motors",
+"t": "c-engineai",
+"type": "invest",
+"talks": false,
+"note": "Xinghang Capital, set up with XPeng as cornerstone LP, invested in the Pre-A++ round, Jul 2025"
+},
+{
+"s": "i-huangpu-river-capital",
+"t": "c-engineai",
+"type": "invest",
+"talks": false,
+"note": "Joined the A1 round then co-led the A2 round of a RMB 1B raise, Dec 2025"
+},
+{
+"s": "i-huakong-fund",
+"t": "c-engineai",
+"type": "invest",
+"talks": false,
+"note": "Joined the A1 round and co-led the A2 round as an existing shareholder, Dec 2025"
+},
+{
+"s": "i-ant-group",
+"t": "c-astribot",
+"type": "invest",
+"talks": false,
+"note": "Co-led the A and A+ rounds (Apr 2025) and the A++ round, Nov 2025"
+},
+{
+"s": "i-ningbo-ninghai-xingtaihe-fund",
+"t": "c-astribot",
+"type": "invest",
+"talks": false,
+"note": "Co-invested in a RMB 1B round led by Shenzhen Investment Holdings at a RMB 15B valuation, Oct 2026"
+},
+{
+"s": "i-cainiao",
+"t": "c-robosense",
+"type": "stake",
+"talks": false,
+"note": "Alibaba logistics arm Cainiao was the largest non-founder shareholder with about 11% at IPO, Dec 2023"
+},
+{
+"s": "i-xiaomi",
+"t": "c-robosense",
+"type": "stake",
+"talks": false,
+"note": "Xiaomi unit named among pre-IPO shareholders at the Hong Kong listing, Dec 2023"
+},
+{
+"s": "i-geely",
+"t": "c-robosense",
+"type": "customer",
+"talks": false,
+"note": "Geely named among main lidar customers in the Hong Kong listing filing, Jun 2023"
+},
+{
+"s": "i-great-wall-motor",
+"t": "c-robosense",
+"type": "customer",
+"talks": false,
+"note": "Great Wall Motor named among main lidar customers in the Hong Kong listing filing, Jun 2023"
+},
+{
+"s": "i-xpeng-motors",
+"t": "c-robosense",
+"type": "customer",
+"talks": false,
+"note": "XPeng named among main lidar customers in the Hong Kong listing filing, Jun 2023"
+},
+{
+"s": "k-shenzhen-everwin-precision",
+"t": "c-tianji-robotics",
+"type": "parent",
+"talks": false,
+"note": "Subsidiary of Shenzhen-listed Everwin Precision (300115), spun from its automation unit, May 2026"
+},
+{
+"s": "i-hillhouse",
+"t": "c-tianji-robotics",
+"type": "invest",
+"talks": false,
+"note": "GL Ventures co-led a RMB 1B Series B and B+ at RMB 8B post-money, May 2026"
+},
+{
+"s": "i-meituan",
+"t": "c-tianji-robotics",
+"type": "invest",
+"talks": false,
+"note": "Meituan Strategic Investment co-led the RMB 1B Series B and B+, May 2026"
+},
+{
+"s": "i-tencent",
+"t": "c-tianji-robotics",
+"type": "invest",
+"talks": false,
+"note": "Joined the RMB 1B Series B and B+ round, May 2026"
+},
+{
+"s": "i-meituan",
+"t": "c-pudu-robotics",
+"type": "invest",
+"talks": false,
+"note": "Invested in the $78M Series C (May 2021) and the $155M Series C extension, Sep 2021"
+},
+{
+"s": "i-sequoia-capital-china",
+"t": "c-pudu-robotics",
+"type": "invest",
+"talks": false,
+"note": "Invested in the $78M Series C round, May 2021"
+},
+{
+"s": "i-tencent",
+"t": "c-pudu-robotics",
+"type": "invest",
+"talks": false,
+"note": "Tencent Investment unit joined the $78M Series C round, May 2021"
+},
+{
+"s": "i-valor-equity-partners",
+"t": "c-aescape",
+"type": "invest",
+"talks": false,
+"note": "Led Aescape's $83M strategic round, Mar 2025"
+},
+{
+"s": "k-equinox",
+"t": "c-aescape",
+"type": "customer",
+"talks": false,
+"note": "Equinox expands Aescape robotic massage from NYC clubs to 60 locations nationwide, Mar 2025"
+},
+{
+"s": "k-four-seasons-hotels-and-resorts",
+"t": "c-aescape",
+"type": "customer",
+"talks": false,
+"note": "Hospitality partner deploying Aescape at select North American properties, Mar 2025"
+},
+{
+"s": "k-beijing-zhongke-suanyuan-asset-management",
+"t": "c-cambricon",
+"type": "stake",
+"talks": false,
+"note": "Second-largest shareholder with 15.57% at end-Jun 2026 (H1 report, Aug 2026)"
+},
+{
+"s": "i-bytedance",
+"t": "c-cambricon",
+"type": "customer",
+"talks": false,
+"note": "Largest internet-sector client, preordered about 200,000 chips (reported), Aug 2026"
+},
+{
+"s": "c-sugon",
+"t": "c-hygon-information-technology",
+"type": "stake",
+"talks": false,
+"note": "Largest shareholder (about 28%). Planned merger called off but supply-chain ties kept, Dec 2025"
+},
+{
+"s": "c-amd",
+"t": "c-hygon-information-technology",
+"type": "partner",
+"talks": false,
+"note": "JV with THATIC licensing AMD Zen x86 IP for Chinese server CPUs, AMD held 30%, Jul 2018"
+},
+{
+"s": "k-beijing-electronics-holding",
+"t": "c-naura-technology-group",
+"type": "parent",
+"talks": false,
+"note": "State-owned actual controller holding about 43% with Sevenstar Group, Nov 2023"
+},
+{
+"s": "c-smic",
+"t": "c-naura-technology-group",
+"type": "customer",
+"talks": false,
+"note": "NAURA furnaces are over 60% of oxidation and diffusion tools on SMIC 28nm lines, Jan 2026"
+},
+{
+"s": "c-tsmc-taiwan-semiconductor-manufacturing-company",
+"t": "c-amec",
+"type": "customer",
+"talks": false,
+"note": "One of five etch tool suppliers for TSMC 7nm production lines, Jul 2023"
+},
+{
+"s": "k-huahong-group",
+"t": "c-hua-hong-semiconductor",
+"type": "parent",
+"talks": false,
+"note": "Holds 20.00% via Shanghai Hua Hong International at end-2025 (2025 annual report, Mar 2026)"
+},
+{
+"s": "k-shanghai-alliance-investment",
+"t": "c-hua-hong-semiconductor",
+"type": "stake",
+"talks": false,
+"note": "Holds 10.87% via Sino-Alliance International at end-2025 (annual report, Mar 2026)"
+},
+{
+"s": "i-china-integrated-circuit-industry-investment-fund-ii",
+"t": "c-hua-hong-semiconductor",
+"type": "stake",
+"talks": false,
+"note": "Owns 29% of Hua Hong Manufacturing (Wuxi) plus A shares, vendor in Huali deal, Mar 2026"
+},
+{
+"s": "c-nvidia",
+"t": "c-omnivision-will-semiconductor",
+"type": "partner",
+"talks": false,
+"note": "TheiaCel automotive sensors supported on NVIDIA DRIVE AGX Hyperion platform, Jan 2026"
+},
+{
+"s": "c-qualcomm",
+"t": "c-omnivision-will-semiconductor",
+"type": "partner",
+"talks": false,
+"note": "TheiaCel automotive sensor made compatible with Snapdragon Digital Chassis, Mar 2024"
+},
+{
+"s": "i-dell-technologies",
+"t": "c-omnivision-will-semiconductor",
+"type": "customer",
+"talks": false,
+"note": "Dell selected the OV02C sensor for Latitude laptop webcams, Jan 2022"
+},
+{
+"s": "i-capitalg",
+"t": "c-zhongji-innolight",
+"type": "invest",
+"talks": false,
+"note": "As Google Capital co-led InnoLight's $38M Series C, Sep 2014"
+},
+{
+"s": "c-nvidia",
+"t": "c-inspur-electronic-information",
+"type": "partner",
+"talks": false,
+"note": "US unit Aivres (formerly Inspur) is an Elite NVIDIA compute partner building Blackwell servers, Nov 2026"
+},
+{
+"s": "k-institute-of-computing-technology-chinese-academy-of-sciences",
+"t": "c-sugon",
+"type": "stake",
+"talks": false,
+"note": "Sugon is partially owned by an investment arm of CAS ICT, Dec 2025"
+},
+{
+"s": "c-hygon-information-technology",
+"t": "c-sugon",
+"type": "partner",
+"talks": false,
+"note": "Merger called off but firms pledge closer collaboration on super-node computing, Dec 2025"
+},
+{
+"s": "c-microsoft",
+"t": "c-vnet-group",
+"type": "partner",
+"talks": false,
+"note": "Microsoft's local operator for Azure and Microsoft 365 in China, agreement runs to 2027 (20-F, Apr 2023)"
+},
+{
+"s": "i-alibaba-group",
+"t": "c-vnet-group",
+"type": "customer",
+"talks": false,
+"note": "MoU to deploy IDC services for Alibaba's expansion in Eastern China, Oct 2019"
+},
+{
+"s": "i-blackstone",
+"t": "c-vnet-group",
+"type": "stake",
+"talks": false,
+"note": "Blackstone vehicle Vector Holdco held 7.0% of ordinary shares (20-F, Apr 2023)"
+},
+{
+"s": "i-gic",
+"t": "c-vnet-group",
+"type": "stake",
+"talks": false,
+"note": "GIC Private Limited held 5.1% of ordinary shares (20-F, Apr 2023)"
+},
+{
+"s": "c-samsung-electronics",
+"t": "c-lam-research",
+"type": "customer",
+"talks": false,
+"note": "Named among Lam's most significant customers in FY2023 to FY2025 (10-K, Aug 2025)"
+},
+{
+"s": "c-tsmc-taiwan-semiconductor-manufacturing-company",
+"t": "c-lam-research",
+"type": "customer",
+"talks": false,
+"note": "Named among Lam's most significant customers in FY2023 to FY2025 (10-K, Aug 2025)"
+},
+{
+"s": "c-tsmc-taiwan-semiconductor-manufacturing-company",
+"t": "c-kla",
+"type": "customer",
+"talks": false,
+"note": "Customer above 10% of KLA revenue in FY2025 (10-K, Aug 2025)"
+},
+{
+"s": "c-samsung-electronics",
+"t": "c-kla",
+"type": "customer",
+"talks": false,
+"note": "Named customer above 10% of KLA total revenue (FY2025 10-K, Aug 2025)"
+},
+{
+"s": "c-nvidia",
+"t": "c-synopsys",
+"type": "stake",
+"talks": false,
+"note": "NVIDIA bought $2B of Synopsys stock at $414.79 a share in multiyear partnership, Dec 2025"
+},
+{
+"s": "c-tsmc-taiwan-semiconductor-manufacturing-company",
+"t": "c-synopsys",
+"type": "partner",
+"talks": false,
+"note": "Certified EDA flows and silicon-proven IP for TSMC A14 and A16 nodes, Apr 2026"
+},
+{
+"s": "c-nvidia",
+"t": "c-cadence-design-systems",
+"type": "customer",
+"talks": false,
+"note": "NVIDIA plans to buy 10 Cadence Millennium supercomputers built on GB200 NVL72, May 2025"
+},
+{
+"s": "c-tsmc-taiwan-semiconductor-manufacturing-company",
+"t": "c-cadence-design-systems",
+"type": "partner",
+"talks": false,
+"note": "Cadence design flows certified for TSMC N2P and A16 with 3D-IC collaboration, Apr 2025"
+},
+{
+"s": "c-intel-intel-foundry",
+"t": "c-cadence-design-systems",
+"type": "partner",
+"talks": false,
+"note": "Cadence flows and IP certified for Intel 18A plus EMIB 2.5D packaging reference flow, Jun 2024"
+},
+{
+"s": "c-nvidia",
+"t": "c-intel-intel-foundry",
+"type": "stake",
+"talks": false,
+"note": "NVIDIA to buy $5B of Intel stock at $23.28 a share and co-develop x86 CPUs and RTX SoCs, Sep 2025"
+},
+{
+"s": "i-softbank-group",
+"t": "c-intel-intel-foundry",
+"type": "stake",
+"talks": false,
+"note": "SoftBank agrees to invest $2B in Intel common stock at $23 a share, Aug 2025"
+},
+{
+"s": "i-us-department-of-commerce",
+"t": "c-intel-intel-foundry",
+"type": "stake",
+"talks": false,
+"note": "US government buys 433.3M Intel shares for a 9.9% passive stake funded by CHIPS grants, Aug 2025"
+},
+{
+"s": "c-microsoft",
+"t": "c-intel-intel-foundry",
+"type": "customer",
+"talks": false,
+"note": "Microsoft picks a chip design to produce on Intel 18A at Intel Foundry Direct Connect, Feb 2024"
+},
+{
+"s": "k-apple",
+"t": "c-amkor-technology",
+"type": "customer",
+"talks": false,
+"note": "Apple to be first and largest customer of Amkor's Peoria Arizona packaging campus, Nov 2023"
+},
+{
+"s": "c-tsmc-taiwan-semiconductor-manufacturing-company",
+"t": "c-amkor-technology",
+"type": "partner",
+"talks": false,
+"note": "MOU for Amkor to provide turnkey CoWoS and InFO packaging and test for TSMC in Arizona, Oct 2024"
+},
+{
+"s": "c-intel-intel-foundry",
+"t": "c-amkor-technology",
+"type": "partner",
+"talks": false,
+"note": "Strategic partnership for Amkor to provide Intel EMIB assembly capacity, Apr 2025"
+},
+{
+"s": "k-kim-family",
+"t": "c-amkor-technology",
+"type": "stake",
+"talks": false,
+"note": "Founder James Kim's family and affiliates held about 58% of Amkor common stock, Jun 2023"
+},
+{
+"s": "c-nvidia",
+"t": "c-micron-technology",
+"type": "customer",
+"talks": false,
+"note": "Micron in high-volume production of HBM4 36GB 12H designed for NVIDIA Vera Rubin, Mar 2026"
+},
+{
+"s": "c-amd",
+"t": "c-micron-technology",
+"type": "customer",
+"talks": false,
+"note": "Micron HBM3E 36GB 12-high integrated into AMD Instinct MI350 Series GPUs, Jun 2025"
+},
+{
+"s": "k-western-digital",
+"t": "c-sandisk",
+"type": "spinout",
+"talks": false,
+"note": "Western Digital completes separation of its Flash business as Sandisk, listed on Nasdaq, Feb 2025"
+},
+{
+"s": "c-kioxia",
+"t": "c-sandisk",
+"type": "partner",
+"talks": false,
+"note": "Kioxia and Sandisk extend Yokkaichi and Kitakami NAND joint ventures through 2034, Jan 2026"
+},
+{
+"s": "c-sk-hynix",
+"t": "c-sandisk",
+"type": "partner",
+"talks": false,
+"note": "MOU with SK hynix to standardise High Bandwidth Flash memory for AI inference, Aug 2025"
+},
+{
+"s": "c-openai",
+"t": "c-broadcom",
+"type": "customer",
+"talks": false,
+"note": "Broadcom to co-develop and deploy 10 GW of OpenAI-designed AI accelerators and racks, Oct 2025"
+},
+{
+"s": "c-anthropic",
+"t": "c-broadcom",
+"type": "customer",
+"talks": false,
+"note": "Anthropic named as buyer of $21B of Google TPU Ironwood racks from Broadcom, Dec 2025"
+},
+{
+"s": "i-google",
+"t": "c-broadcom",
+"type": "customer",
+"talks": false,
+"note": "Long-term agreement for Broadcom to develop and supply future Google TPU generations, Apr 2026"
+},
+{
+"s": "c-meta",
+"t": "c-broadcom",
+"type": "customer",
+"talks": false,
+"note": "Meta and Broadcom co-develop multiple MTIA chip generations with over 1 GW committed through 2029, Apr 2026"
+},
+{
+"s": "c-nvidia",
+"t": "c-texas-instruments",
+"type": "partner",
+"talks": false,
+"note": "TI works with NVIDIA on power management for 800V HVDC data centre power distribution, May 2025"
+},
+{
+"s": "k-apple",
+"t": "c-texas-instruments",
+"type": "customer",
+"talks": false,
+"note": "Apple named as customer backing TI's $60B US fab plan with TI chips in Apple products, Jun 2025"
+},
+{
+"s": "i-spacex",
+"t": "c-texas-instruments",
+"type": "customer",
+"talks": false,
+"note": "SpaceX named as customer using TI US-made chips in its $60B fab announcement, Jun 2025"
+},
+{
+"s": "c-microsoft",
+"t": "c-arista-networks",
+"type": "customer",
+"talks": false,
+"note": "Microsoft is one of Arista's two largest customers and expected above 10% of 2025 revenue, Feb 2025"
+},
+{
+"s": "c-meta",
+"t": "c-arista-networks",
+"type": "customer",
+"talks": false,
+"note": "Meta Platforms is one of Arista's two largest customers and expected above 10% of 2025 revenue, Feb 2025"
+},
+{
+"s": "c-nvidia",
+"t": "c-arista-networks",
+"type": "partner",
+"talks": false,
+"note": "Arista demos AI data centre management with EOS agents on NVIDIA BlueField-3 SuperNICs, May 2024"
+},
+{
+"s": "c-nvidia",
+"t": "c-astera-labs",
+"type": "partner",
+"talks": false,
+"note": "Astera Labs named a custom AI silicon partner in the NVIDIA NVLink Fusion ecosystem, May 2025"
+},
+{
+"s": "c-amd",
+"t": "c-credo-technology",
+"type": "partner",
+"talks": false,
+"note": "Credo uses AMD programmable logic-based AI accelerators in memory wall demo, Oct 2026"
+},
+{
+"s": "c-xai",
+"t": "c-super-micro-computer",
+"type": "customer",
+"talks": false,
+"note": "Supermicro liquid-cooled SuperCluster helped build the 100K GPU xAI Colossus, Oct 2024"
+},
+{
+"s": "c-nvidia",
+"t": "c-super-micro-computer",
+"type": "partner",
+"talks": false,
+"note": "Supermicro Blackwell systems developed through close collaboration with NVIDIA, 2025"
+},
+{
+"s": "c-openai",
+"t": "c-coreweave",
+"type": "customer",
+"talks": false,
+"note": "OpenAI contracts expanded by up to $6.5B to about $22.4B in total, Sep 2025"
+},
+{
+"s": "c-meta",
+"t": "c-coreweave",
+"type": "customer",
+"talks": false,
+"note": "Meta signs AI compute agreement with CoreWeave worth up to $14.2B through 2031, Sep 2025"
+},
+{
+"s": "c-microsoft",
+"t": "c-coreweave",
+"type": "customer",
+"talks": false,
+"note": "Microsoft made up 62% of CoreWeave 2024 revenue per its IPO filing, Mar 2025"
+},
+{
+"s": "c-nvidia",
+"t": "c-coreweave",
+"type": "stake",
+"talks": false,
+"note": "NVIDIA invests $2B in CoreWeave Class A stock at $87.20 a share to add 5 GW by 2030, Jan 2026"
+},
+{
+"s": "c-nvidia",
+"t": "c-coreweave",
+"type": "customer",
+"talks": false,
+"note": "NVIDIA commits $6.3B to buy unsold CoreWeave cloud capacity through 2032, Sep 2025"
+},
+{
+"s": "i-magnetar-capital",
+"t": "c-coreweave",
+"type": "stake",
+"talks": false,
+"note": "Magnetar controlled about 7% of CoreWeave voting power per its IPO filing, Mar 2025"
+},
+{
+"s": "k-wacker-chemie",
+"t": "c-siltronic",
+"type": "stake",
+"talks": false,
+"note": "Largest shareholder with 30.8% before placing 7% in May 2026, leaving about 24%"
+},
+{
+"s": "c-samsung-electronics",
+"t": "c-siltronic",
+"type": "partner",
+"talks": false,
+"note": "Joint venture partner in Siltronic's 300 mm wafer fab in Singapore, per Apr 2026 investor presentation"
+},
+{
+"s": "i-intel",
+"t": "c-siltronic",
+"type": "customer",
+"talks": false,
+"note": "Intel supplier award to Siltronic shown in investor presentation, Apr 2025"
+},
+{
+"s": "k-salzgitter",
+"t": "c-aurubis",
+"type": "stake",
+"talks": false,
+"note": "Anchor shareholder with 29.99%, issued bonds exchangeable into about 7.6% of Aurubis, Oct 2025"
+},
+{
+"s": "c-prysmian",
+"t": "c-aurubis",
+"type": "customer",
+"talks": false,
+"note": "Largest-ever long-term copper wire rod supply contract between the two, Sep 2026"
+},
+{
+"s": "k-nkt",
+"t": "c-aurubis",
+"type": "customer",
+"talks": false,
+"note": "Multi-year supply of low-carbon copper wire rod to NKT cable plants in Europe, Apr 2026"
+},
+{
+"s": "k-siemens",
+"t": "c-siemens-energy",
+"type": "spinout",
+"talks": false,
+"note": "Spun off from Siemens AG with 55% of shares distributed to Siemens shareholders, Sep 2020"
+},
+{
+"s": "k-siemens",
+"t": "c-siemens-energy",
+"type": "stake",
+"talks": false,
+"note": "Siemens cut its holding to 17.1% after moving 8% to Siemens Pension-Trust, Dec 2023"
+},
+{
+"s": "k-amprion",
+"t": "c-siemens-energy",
+"type": "customer",
+"talks": false,
+"note": "Siemens Energy and Dragados win about EUR 4B order for two 2 GW offshore grid converter platforms, Jan 2023"
+},
+{
+"s": "k-dynamis",
+"t": "c-siemens-energy",
+"type": "customer",
+"talks": false,
+"note": "Orders 119 SGT-400 gas turbine cores for 1.7 GW of hypermobile power for US data centres, Oct 2026"
+},
+{
+"s": "c-nvidia",
+"t": "c-schneider-electric",
+"type": "partner",
+"talks": false,
+"note": "Co-developing AI data centre reference designs for NVIDIA accelerated computing clusters, Mar 2024"
+},
+{
+"s": "k-switch",
+"t": "c-schneider-electric",
+"type": "customer",
+"talks": false,
+"note": "USD 1.9B supply capacity agreement for prefabricated power modules and chillers, Nov 2025"
+},
+{
+"s": "k-digital-realty",
+"t": "c-schneider-electric",
+"type": "customer",
+"talks": false,
+"note": "USD 373M supply capacity agreement for UPS, switchgear and prefabricated skids, Nov 2025"
+},
+{
+"s": "k-amprion",
+"t": "c-prysmian",
+"type": "customer",
+"talks": false,
+"note": "Contracts worth about EUR 5B for BalWin1, BalWin2 and DC34 cable links, Feb 2024"
+},
+{
+"s": "k-tennet",
+"t": "c-prysmian",
+"type": "customer",
+"talks": false,
+"note": "IJmuiden Ver Alpha and Nederwiek 1 HVDC offshore cable projects worth about EUR 1.8B, 2023"
+},
+{
+"s": "c-nvidia",
+"t": "c-infineon-technologies",
+"type": "partner",
+"talks": false,
+"note": "Jointly developing 800 V HVDC power delivery architecture for AI server racks, May 2025"
+},
+{
+"s": "c-amazon",
+"t": "c-stmicroelectronics",
+"type": "customer",
+"talks": false,
+"note": "Multi-year multi-billion-dollar AWS supply deal with warrants for up to 24.8M ST shares, Feb 2026"
+},
+{
+"s": "i-bpifrance",
+"t": "c-stmicroelectronics",
+"type": "stake",
+"talks": false,
+"note": "Co-owns 50% of ST Holding, which holds about 27.5% of ST, per SEC filing"
+},
+{
+"s": "k-italian-ministry-of-economy-and-finance",
+"t": "c-stmicroelectronics",
+"type": "stake",
+"talks": false,
+"note": "Co-owns 50% of ST Holding, which holds about 27.5% of ST, per SEC filing"
+},
+{
+"s": "i-playground-global",
+"t": "c-nextsilicon",
+"type": "invest",
+"talks": false,
+"note": "Participated in USD 120M Series C led by Third Point Ventures, Jun 2021"
+},
+{
+"s": "i-stepstone-group",
+"t": "c-nextsilicon",
+"type": "invest",
+"talks": false,
+"note": "Named among investors in USD 303M total funding at Maverick-2 launch, Oct 2024"
+},
+{
+"s": "k-sandia-national-laboratories",
+"t": "c-nextsilicon",
+"type": "customer",
+"talks": false,
+"note": "Sandia National Laboratories to deploy Maverick-2 accelerators, Oct 2024"
+},
+{
+"s": "k-federmann-enterprises",
+"t": "c-elbit-systems",
+"type": "stake",
+"talks": false,
+"note": "Controlling shareholder with 42.4% per Schedule 13D/A, Jul 2025"
+},
+{
+"s": "k-israel-ministry-of-defense",
+"t": "c-elbit-systems",
+"type": "customer",
+"talks": false,
+"note": "Two deals worth about NIS 1B for heavy air munitions and a raw materials plant, Jan 2025"
+},
+{
+"s": "i-lockheed-martin",
+"t": "c-elbit-systems",
+"type": "partner",
+"talks": false,
+"note": "Teaming agreement on the Royal Navy Maritime Electronic Warfare Programme, Sep 2017"
+},
+{
+"s": "i-rheinmetall",
+"t": "c-elbit-systems",
+"type": "partner",
+"talks": false,
+"note": "Rheinmetall Canada and Elbit team up for Canada's Joint Fires Modernization project, Jun 2022"
+},
+{
+"s": "i-intel",
+"t": "c-tower-semiconductor",
+"type": "partner",
+"talks": false,
+"note": "Tower to invest up to USD 300M in tools at Intel's New Mexico fab for 65 nm BCD capacity, Sep 2023"
+},
+{
+"s": "c-nvidia",
+"t": "c-tower-semiconductor",
+"type": "partner",
+"talks": false,
+"note": "Collaborating on silicon photonics for 1.6T data centre optical modules, Feb 2026"
+},
+{
+"s": "c-coherent",
+"t": "c-tower-semiconductor",
+"type": "customer",
+"talks": false,
+"note": "Coherent among lead customers as Tower starts 1.6T silicon photonics volume production, Nov 2024"
+},
+{
+"s": "i-magna-international",
+"t": "c-innoviz-technologies",
+"type": "partner",
+"talks": false,
+"note": "Joint development and master supply agreement for LiDAR, Dec 2017, plus volume manufacturing deal Dec 2023"
+},
+{
+"s": "k-bmw",
+"t": "c-innoviz-technologies",
+"type": "customer",
+"talks": false,
+"note": "Innoviz LiDAR supplied via Magna for BMW Level 3 vehicle platform, Feb 2018"
+},
+{
+"s": "k-volkswagen-group",
+"t": "c-innoviz-technologies",
+"type": "customer",
+"talks": false,
+"note": "Expanded deal to supply InnovizTwo LiDAR for VW ID. Buzz AD autonomous shuttles, May 2025"
+},
+{
+"s": "k-sk-square",
+"t": "c-sk-hynix",
+"type": "stake",
+"talks": false,
+"note": "Largest shareholder of SK hynix with about 20%, 2026"
+},
+{
+"s": "c-nvidia",
+"t": "c-sk-hynix",
+"type": "customer",
+"talks": false,
+"note": "Main HBM3E supplier for NVIDIA Blackwell Ultra and reported about two-thirds of Rubin HBM4 demand, Jan 2026"
+},
+{
+"s": "c-openai",
+"t": "c-sk-hynix",
+"type": "customer",
+"talks": false,
+"note": "Letter of intent to supply HBM for Stargate with demand up to 900,000 DRAM wafers a month, Oct 2025"
+},
+{
+"s": "c-tsmc-taiwan-semiconductor-manufacturing-company",
+"t": "c-sk-hynix",
+"type": "partner",
+"talks": false,
+"note": "MOU to co-develop HBM4 base die and CoWoS integration, Apr 2024"
+},
+{
+"s": "c-sandisk",
+"t": "c-sk-hynix",
+"type": "partner",
+"talks": false,
+"note": "MOU to standardise High Bandwidth Flash memory for AI inference, Aug 2025"
+},
+{
+"s": "c-nvidia",
+"t": "c-tokyo-electron",
+"type": "partner",
+"talks": false,
+"note": "Expanded collaboration on agentic AI and robotics for its Epsira fab platform using NVIDIA tools, Jul 2026"
+},
+{
+"s": "c-samsung-electronics",
+"t": "c-tokyo-electron",
+"type": "customer",
+"talks": false,
+"note": "Named major customer in securities report, about 287 billion yen of sales in FY ended Mar 2025"
+},
+{
+"s": "c-tsmc-taiwan-semiconductor-manufacturing-company",
+"t": "c-tokyo-electron",
+"type": "customer",
+"talks": false,
+"note": "Named major customer in securities report, about 281 billion yen of sales in FY ended Mar 2025"
+},
+{
+"s": "c-nvidia",
+"t": "c-advantest",
+"type": "customer",
+"talks": false,
+"note": "NVIDIA selected Advantest ACS RTDI for high-volume test of Blackwell and next-gen devices, Oct 2025"
+},
+{
+"s": "c-tsmc-taiwan-semiconductor-manufacturing-company",
+"t": "c-advantest",
+"type": "customer",
+"talks": false,
+"note": "TSMC gave Advantest its Excellent Performance Award for production support for a second year, Nov 2026"
+},
+{
+"s": "c-infineon-technologies",
+"t": "c-ase-technology-holding",
+"type": "customer",
+"talks": false,
+"note": "Bought Infineon backend sites in Cavite and Cheonan with long-term supply agreements, Feb 2024"
+},
+{
+"s": "c-nvidia",
+"t": "c-ase-technology-holding",
+"type": "customer",
+"talks": false,
+"note": "Packaging orders for NVIDIA CoWoS work, system integration and wafer test (reported), Jan 2026"
+},
+{
+"s": "c-amd",
+"t": "c-ase-technology-holding",
+"type": "customer",
+"talks": false,
+"note": "Packaging orders for the AMD Venice server CPU (reported), Jan 2026"
+},
+{
+"s": "c-tsmc-taiwan-semiconductor-manufacturing-company",
+"t": "c-ase-technology-holding",
+"type": "partner",
+"talks": false,
+"note": "TSMC expanding CoWoS chip-on-wafer outsourcing to OSATs including ASE (reported), Aug 2026"
+},
+{
+"s": "k-toshiba",
+"t": "c-kioxia",
+"type": "spinout",
+"talks": false,
+"note": "Former Toshiba memory business, sold to a Bain-led consortium in 2018 and listed Dec 2024"
+},
+{
+"s": "k-toshiba",
+"t": "c-kioxia",
+"type": "stake",
+"talks": false,
+"note": "Toshiba held 14.06% after selling shares in Jul and Aug 2026"
+},
+{
+"s": "i-bain-capital",
+"t": "c-kioxia",
+"type": "acquired",
+"talks": false,
+"note": "Bain-led consortium bought Kioxia from Toshiba in 2018 and exited its stake in Jun 2026"
+},
+{
+"s": "c-sk-hynix",
+"t": "c-kioxia",
+"type": "stake",
+"talks": false,
+"note": "SK hynix-linked vehicle BCPE Pangea Cayman2 is largest holder at 14.19%, votes capped at 15% to 2028, Aug 2026"
+},
+{
+"s": "c-sandisk",
+"t": "c-kioxia",
+"type": "partner",
+"talks": false,
+"note": "Yokkaichi and Kitakami flash JV extended to 2034 with Sandisk paying USD 1.165B, Jan 2026"
+},
+{
+"s": "c-nvidia",
+"t": "c-yaskawa-electric",
+"type": "partner",
+"talks": false,
+"note": "Joins NVIDIA Cosmos Coalition and integrates NVIDIA physical AI stack in robots, Jul 2026"
+},
+{
+"s": "i-fujitsu",
+"t": "c-yaskawa-electric",
+"type": "partner",
+"talks": false,
+"note": "Fujitsu-led physical AI control platform with FANUC, Yaskawa and Kawasaki Heavy Industries, Jul 2026"
+},
+{
+"s": "i-softbank",
+"t": "c-yaskawa-electric",
+"type": "partner",
+"talks": false,
+"note": "MOU with SoftBank Corp to combine AI-RAN and Yaskawa AI robotics for physical AI, Dec 2025"
+},
+{
+"s": "c-nvidia",
+"t": "c-kawasaki-robotics-kawasaki-heavy-industries",
+"type": "partner",
+"talks": false,
+"note": "Kawasaki Heavy Industries joins NVIDIA Cosmos Coalition and applies NVIDIA physical AI, Jul 2026"
+},
+{
+"s": "i-fujitsu",
+"t": "c-kawasaki-robotics-kawasaki-heavy-industries",
+"type": "partner",
+"talks": false,
+"note": "Fujitsu-led physical AI control platform with FANUC, Yaskawa and Kawasaki Heavy Industries, Jul 2026"
+},
+{
+"s": "c-nvidia",
+"t": "c-doosan-robotics",
+"type": "partner",
+"talks": false,
+"note": "AI robot tech co-developed with NVIDIA using Isaac Sim and cuRobo shown at Automatica, Jun 2025"
+},
+{
+"s": "c-amazon",
+"t": "c-doosan-robotics",
+"type": "partner",
+"talks": false,
+"note": "Voice to Real cobot voice control co-developed with AWS, Jun 2025"
+},
+{
+"s": "i-lg-electronics",
+"t": "c-doosan-robotics",
+"type": "partner",
+"talks": false,
+"note": "MOU with LG Electronics and Seoul for robotic EV fast-charging solutions, Jul 2024"
+},
+{
+"s": "c-doosan-enerbility",
+"t": "c-doosan-robotics",
+"type": "partner",
+"talks": false,
+"note": "End user for Doosan Robotics government physical AI welding project at its nuclear centre, Oct 2026"
+},
+{
+"s": "k-hanwha-corporation",
+"t": "c-hanwha-aerospace",
+"type": "parent",
+"talks": false,
+"note": "Hanwha Corporation holds 32.2% and the Hanwha group 35.5% as of Dec 2025"
+},
+{
+"s": "k-government-of-estonia",
+"t": "c-hanwha-aerospace",
+"type": "customer",
+"talks": false,
+"note": "Estonia orders three more Chunmoo multiple rocket launchers, May 2026"
+},
+{
+"s": "c-nvidia",
+"t": "c-quanta-computer",
+"type": "partner",
+"talks": false,
+"note": "NVIDIA GB300 rack servers became Quanta's main product line, Vera Rubin to follow, Apr 2026"
+},
+{
+"s": "c-nvidia",
+"t": "c-delta-electronics",
+"type": "partner",
+"talks": false,
+"note": "800 VDC power racks, cooling and Omniverse digital twins shown with NVIDIA at GTC, Mar 2026"
+},
+{
+"s": "c-commonwealth-fusion-systems",
+"t": "c-fujikura",
+"type": "customer",
+"talks": false,
+"note": "CFS orders over 10,000 km of HTS tape for ARC fusion plants, largest such order, Sep 2026"
+},
+{
+"s": "c-proxima-fusion",
+"t": "c-fujikura",
+"type": "partner",
+"talks": false,
+"note": "MOU to assess local HTS tape manufacturing in Germany for Proxima stellarators, Oct 2026"
+},
+{
+"s": "k-sojitz",
+"t": "c-sakura-internet",
+"type": "stake",
+"talks": false,
+"note": "Sojitz is largest shareholder with 14.79% as of Sep 2026"
+},
+{
+"s": "c-preferred-networks",
+"t": "c-sakura-internet",
+"type": "partner",
+"talks": false,
+"note": "Basic agreement with PFN and Rapidus on Japan-made AI infrastructure using MN-Core chips, Jan 2025"
+},
+{
+"s": "c-rapidus",
+"t": "c-sakura-internet",
+"type": "partner",
+"talks": false,
+"note": "Basic agreement with PFN and Rapidus on Japan-made AI infrastructure, Rapidus to make MN-Core, Jan 2025"
+},
+{
+"s": "c-kla",
+"t": "c-resonac",
+"type": "partner",
+"talks": false,
+"note": "KLA among ten members of Resonac-led US-JOINT packaging R&D consortium in Silicon Valley, Jul 2024"
+},
+{
+"s": "i-capital-group",
+"t": "c-resonac",
+"type": "stake",
+"talks": false,
+"note": "Capital Research and Management became largest shareholder with 14.78% of votes, Oct 2026"
+},
+{
+"s": "c-samsung-electronics",
+"t": "c-samsung-sdi",
+"type": "stake",
+"talks": false,
+"note": "Largest shareholder with 19.4% of Samsung SDI as of Dec 2025"
+},
+{
+"s": "i-stellantis",
+"t": "c-samsung-sdi",
+"type": "partner",
+"talks": false,
+"note": "StarPlus Energy battery JV picks Kokomo, Indiana for second US gigafactory, Oct 2023"
+},
+{
+"s": "i-tesla",
+"t": "c-samsung-sdi",
+"type": "customer",
+"talks": false,
+"note": "Tesla to buy about $2.1B of ESS batteries over three years (reported), Nov 2025"
+},
+{
+"s": "k-doosan-corporation",
+"t": "c-doosan-enerbility",
+"type": "parent",
+"talks": false,
+"note": "Holding company Doosan Corp and allies hold about 30.7% and control the company, Nov 2024"
+},
+{
+"s": "c-xai",
+"t": "c-doosan-enerbility",
+"type": "customer",
+"talks": false,
+"note": "Contract to supply seven 380MW-class gas turbines to xAI, Mar 2026"
+},
+{
+"s": "c-x-energy",
+"t": "c-doosan-enerbility",
+"type": "customer",
+"talks": false,
+"note": "Binding reservation to make reactor and steam generator vessels for 16 Xe-100 SMRs, Dec 2025"
+},
+{
+"s": "c-terrapower",
+"t": "c-doosan-enerbility",
+"type": "customer",
+"talks": false,
+"note": "Order for reactor guard vessel and internal structures for Natrium SMR in Wyoming, Aug 2026"
+},
+{
+"s": "c-nuscale-power",
+"t": "c-doosan-enerbility",
+"type": "customer",
+"talks": false,
+"note": "Contract to manufacture upper reactor pressure vessel module for NuScale SMR, Oct 2026"
+},
+{
+"s": "k-ls-corp",
+"t": "c-ls-electric",
+"type": "parent",
+"talks": false,
+"note": "Holding company LS Corp is the largest shareholder with about 49%, Mar 2025"
+},
+{
+"s": "c-ge-vernova",
+"t": "c-ls-electric",
+"type": "partner",
+"talks": false,
+"note": "VSC-HVDC joint venture agreed at CIGRE 2026 in Paris, Aug 2026"
+},
+{
+"s": "c-infineon-technologies",
+"t": "c-ls-electric",
+"type": "partner",
+"talks": false,
+"note": "MoU to co-develop DC power systems such as solid-state transformers for AI data centres, Jul 2026"
+},
+{
+"s": "c-bloom-energy",
+"t": "c-ls-electric",
+"type": "customer",
+"talks": false,
+"note": "About KRW48.6B switchboard order for a Bloom hyperscale data centre in Wyoming, Aug 2026"
+},
+{
+"s": "k-government-of-abu-dhabi",
+"t": "c-edge-group",
+"type": "parent",
+"talks": false,
+"note": "Defence conglomerate launched and owned by the Abu Dhabi government, Nov 2019"
+},
+{
+"s": "c-anduril",
+"t": "c-edge-group",
+"type": "partner",
+"talks": false,
+"note": "EDGE-Anduril joint venture to build Omen autonomous aircraft in Abu Dhabi, Nov 2025"
+},
+{
+"s": "k-indian-army",
+"t": "c-ideaforge-technology",
+"type": "customer",
+"talks": false,
+"note": "Army awards Rs137 crore mini-drone contract after checks on Chinese parts, Jun 2025"
+},
+{
+"s": "k-japan-australia-rare-earths-jare",
+"t": "c-lynas-rare-earths",
+"type": "customer",
+"talks": false,
+"note": "Updated 12-year supply deal for up to 7,200 tpa NdPr to Japanese industry to 2038, Mar 2026"
+},
+{
+"s": "c-noveon-magnetics",
+"t": "c-lynas-rare-earths",
+"type": "partner",
+"talks": false,
+"note": "MoU to support a scalable US rare earth permanent magnet supply chain, Oct 2025"
+},
+{
+"s": "i-blackrock",
+"t": "c-lynas-rare-earths",
+"type": "stake",
+"talks": false,
+"note": "Substantial holder with about 66.4M shares per 2026 annual report, Aug 2026"
+},
+{
+"s": "i-us-department-of-defense",
+"t": "c-droneshield",
+"type": "customer",
+"talks": false,
+"note": "DroneShield LLC named on $500M multiple-award JIATF-401 counter-UAS IDIQ, Sep 2026"
+},
+{
+"s": "k-belgian-ministry-of-defence",
+"t": "c-droneshield",
+"type": "customer",
+"talks": false,
+"note": "EUR2.8M order for portable counter-drone systems under Belgium's anti-drone plan, Dec 2025"
+},
+{
+"s": "k-posco",
+"t": "c-pls-group-pilbara-minerals",
+"type": "customer",
+"talks": false,
+"note": "Long-term spodumene offtake to POSCO JV Gwangyang hydroxide plant, PLS holds 18% of JV, 2024"
 }
 ],
 "sources": [
