@@ -1,0 +1,2571 @@
+{
+ "c-anthropic": [
+  {
+   "name": "Rahul Patil",
+   "role": "Chief Technology Officer",
+   "background": [
+    "bigtech",
+    "industry"
+   ],
+   "prior": [
+    "Stripe",
+    "AWS",
+    "Microsoft",
+    "Oracle Cloud Infrastructure"
+   ],
+   "education": [],
+   "note": "Former CTO of Stripe. Leads engineering across inference, product, infrastructure, compute and security at Anthropic",
+   "sources": [
+    [
+     "Anthropic — Rahul Patil joins Anthropic",
+     "https://www.anthropic.com/news/rahul-patil-joins-anthropic"
+    ],
+    [
+     "Anthropic — Leadership",
+     "https://www.anthropic.com/company/leadership"
+    ]
+   ]
+  },
+  {
+   "name": "Jared Kaplan",
+   "role": "Co-founder and Chief Science Officer",
+   "background": [
+    "academia"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Heads Anthropic's technical research, including foundational AI safety work",
+   "sources": [
+    [
+     "Anthropic — Leadership",
+     "https://www.anthropic.com/company/leadership"
+    ]
+   ]
+  },
+  {
+   "name": "Sam McCandlish",
+   "role": "Co-founder and Chief Architect",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Former Anthropic CTO. Leads large-scale model training including pretraining, research productivity and RL infrastructure",
+   "sources": [
+    [
+     "Anthropic — Leadership",
+     "https://www.anthropic.com/company/leadership"
+    ],
+    [
+     "Anthropic — Rahul Patil joins Anthropic",
+     "https://www.anthropic.com/news/rahul-patil-joins-anthropic"
+    ]
+   ]
+  },
+  {
+   "name": "Chris Olah",
+   "role": "Co-founder and Interpretability Research Lead",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads interpretability research and is known for foundational work in mechanistic interpretability",
+   "sources": [
+    [
+     "Anthropic — Leadership",
+     "https://www.anthropic.com/company/leadership"
+    ]
+   ]
+  }
+ ],
+ "c-anduril": [
+  {
+   "name": "Burhan Muzaffar",
+   "role": "VP of Vehicle Autonomy and Head of Robotics",
+   "background": [
+    "industry",
+    "startup"
+   ],
+   "prior": [
+    "Aurora",
+    "Hitachi Vantara",
+    "United Launch Alliance",
+    "Ball Aerospace"
+   ],
+   "education": [],
+   "note": "Joined Anduril in 2023 from Aurora, where he was senior director of engineering",
+   "sources": [
+    [
+     "ExecutiveBiz — Burhan Muzaffar named vehicle autonomy VP, robotics head at Anduril (2023-08-29)",
+     "https://www.executivebiz.com/articles/burhan-muzaffar-named-vehicle-autonomy-vp-robotics-head-at-anduril-2"
+    ]
+   ]
+  }
+ ],
+ "c-crusoe": [
+  {
+   "name": "Nitin Perumbeti",
+   "role": "Chief Technology Officer",
+   "background": [
+    "repeat_founder",
+    "finance"
+   ],
+   "prior": [
+    "Bright.com (acquired by LinkedIn)",
+    "Polychain Capital"
+   ],
+   "education": [
+    "BS Electrical Engineering and Computer Science, MIT"
+   ],
+   "note": "Co-founded the NLP job-matching platform Bright.com, which LinkedIn acquired in 2014",
+   "sources": [
+    [
+     "Crusoe — Meet the team",
+     "https://crusoe.ai/leadership/index.html"
+    ]
+   ]
+  },
+  {
+   "name": "Kyle Sosnowski",
+   "role": "SVP, Software Engineering",
+   "background": [
+    "bigtech",
+    "repeat_founder"
+   ],
+   "prior": [
+    "LinkedIn",
+    "Curated"
+   ],
+   "education": [
+    "BFA, Southern Illinois University"
+   ],
+   "note": "Leads the Crusoe Cloud engineering organization. Earlier built machine-learning recruiting applications at LinkedIn",
+   "sources": [
+    [
+     "Crusoe — Meet the team",
+     "https://crusoe.ai/leadership/index.html"
+    ]
+   ]
+  },
+  {
+   "name": "Erwan Menard",
+   "role": "SVP, Product Management",
+   "background": [
+    "bigtech",
+    "repeat_founder"
+   ],
+   "prior": [
+    "Google Cloud",
+    "Elastifile",
+    "Alcatel",
+    "Hewlett-Packard"
+   ],
+   "education": [
+    "MS, Telecom SudParis"
+   ],
+   "note": "Previously ran product management for Cloud AI at Google Cloud covering Vertex AI and Gemini Enterprise",
+   "sources": [
+    [
+     "Crusoe — Meet the team",
+     "https://crusoe.ai/leadership/index.html"
+    ]
+   ]
+  },
+  {
+   "name": "Chris Dolan",
+   "role": "Chief Data Center Officer",
+   "background": [
+    "repeat_founder",
+    "industry"
+   ],
+   "prior": [
+    "365 Main"
+   ],
+   "education": [
+    "Bachelor of Architecture, The Catholic University of America"
+   ],
+   "note": "Co-founded and ran 365 Main, later acquired by Digital Realty Trust",
+   "sources": [
+    [
+     "Crusoe — Meet the team",
+     "https://crusoe.ai/leadership/index.html"
+    ]
+   ]
+  }
+ ],
+ "c-shield-ai": [
+  {
+   "name": "Nathan Michael",
+   "role": "Chief Technology Officer",
+   "background": [
+    "academia"
+   ],
+   "prior": [
+    "Carnegie Mellon University Robotics Institute"
+   ],
+   "education": [],
+   "note": "Leads development of the Hivemind mission autonomy software. Directed the Resilient Intelligent Systems Lab at CMU",
+   "sources": [
+    [
+     "Shield AI — Company leadership",
+     "https://shield.ai/company"
+    ]
+   ]
+  },
+  {
+   "name": "Armor Harris",
+   "role": "SVP, Aircraft",
+   "background": [
+    "industry"
+   ],
+   "prior": [
+    "SpaceX"
+   ],
+   "education": [
+    "BS Mechanical Engineering, Boston University"
+   ],
+   "note": "Responsible engineer for SpaceX Merlin 1D and Merlin Vacuum engines and later led Starlink satellite and ground network engineering",
+   "sources": [
+    [
+     "Shield AI — Company leadership",
+     "https://shield.ai/company"
+    ]
+   ]
+  },
+  {
+   "name": "Christian Gutierrez",
+   "role": "SVP, Hivemind",
+   "background": [
+    "military",
+    "industry"
+   ],
+   "prior": [
+    "US Air Force",
+    "Lockheed Martin"
+   ],
+   "education": [
+    "BS Mathematics and Computer Science, University of Houston"
+   ],
+   "note": "Former Lockheed Martin flight software and GNC engineer. Leads integration of Hivemind Pilot across platforms",
+   "sources": [
+    [
+     "Shield AI — Company leadership",
+     "https://shield.ai/company"
+    ]
+   ]
+  },
+  {
+   "name": "Ignacio Sanz-Pastor",
+   "role": "General Manager, Aechelon",
+   "background": [
+    "repeat_founder"
+   ],
+   "prior": [
+    "Aechelon Technology"
+   ],
+   "education": [],
+   "note": "Co-founded the simulation company Aechelon Technology in 1998 and ran it until Shield AI acquired it in 2026",
+   "sources": [
+    [
+     "Shield AI — Company leadership",
+     "https://shield.ai/company"
+    ]
+   ]
+  }
+ ],
+ "c-thinking-machines-lab": [
+  {
+   "name": "Soumith Chintala",
+   "role": "Chief Technology Officer",
+   "background": [
+    "bigtech",
+    "academia"
+   ],
+   "prior": [
+    "Meta",
+    "New York University"
+   ],
+   "education": [
+    "NYU",
+    "VIT Vellore"
+   ],
+   "note": "Co-created PyTorch during 11 years at Meta. Named CTO in January 2026 after Barret Zoph left",
+   "sources": [
+    [
+     "TechCrunch — Mira Murati's startup Thinking Machines Lab is losing two of its co-founders to OpenAI (2026-01-14)",
+     "https://techcrunch.com/2026/01/14/mira-muratis-startup-thinking-machines-lab-is-losing-two-of-its-co-founders-to-openai"
+    ],
+    [
+     "Soumith Chintala — personal site",
+     "https://soumith.ch/"
+    ]
+   ]
+  },
+  {
+   "name": "John Schulman",
+   "role": "Co-founder",
+   "background": [
+    "bigtech"
+   ],
+   "prior": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "education": [],
+   "note": "Co-founded OpenAI and helped architect ChatGPT. Named chief scientist at the February 2025 launch of Thinking Machines Lab",
+   "sources": [
+    [
+     "Contrary Research — Thinking Machines Lab",
+     "https://research.contrary.com/reports/thinking-machines-lab"
+    ],
+    [
+     "TechCrunch — Mira Murati's startup Thinking Machines Lab is losing two of its co-founders to OpenAI (2026-01-14)",
+     "https://techcrunch.com/2026/01/14/mira-muratis-startup-thinking-machines-lab-is-losing-two-of-its-co-founders-to-openai"
+    ]
+   ]
+  }
+ ],
+ "c-cognition": [
+  {
+   "name": "Walden Yan",
+   "role": "Co-founder and Chief Product Officer",
+   "background": [
+    "startup"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Wrote Cognition's published work on agent architecture and context engineering, including Don't Build Multi-Agents (2025)",
+   "sources": [
+    [
+     "Latent Space wiki — Cognition",
+     "https://latent.space/wiki/cognition-6249c527/"
+    ]
+   ]
+  }
+ ],
+ "c-moonshot-ai": [
+  {
+   "name": "Zhang Yutao",
+   "role": "Co-founder and CTO",
+   "background": [
+    "repeat_founder"
+   ],
+   "prior": [
+    "Recurrent AI"
+   ],
+   "education": [
+    "Tsinghua University"
+   ],
+   "note": "Co-founded Recurrent AI with Yang Zhilin before leaving with him in 2023 to start Moonshot AI",
+   "sources": [
+    [
+     "Caixin Global — In profile: the rock music aficionado behind China's Moonshot AI (2026-09-09)",
+     "https://www.caixinglobal.com/2026-09-09/in-profile-the-rock-music-aficionado-behind-chinas-moonshot-ai-102483285.html"
+    ],
+    [
+     "The Wire China — Who is Moonshot AI (2025-09-28)",
+     "https://thewirechina.com/2025/09/28/who-is-moonshot-ai/"
+    ]
+   ]
+  },
+  {
+   "name": "Zhou Xinyu",
+   "role": "Co-founder, model training lead",
+   "background": [
+    "startup"
+   ],
+   "prior": [],
+   "education": [
+    "Tsinghua University"
+   ],
+   "note": "Responsible for model training at Moonshot AI",
+   "sources": [
+    [
+     "Caixin Global — In profile: the rock music aficionado behind China's Moonshot AI (2026-09-09)",
+     "https://www.caixinglobal.com/2026-09-09/in-profile-the-rock-music-aficionado-behind-chinas-moonshot-ai-102483285.html"
+    ],
+    [
+     "The Wire China — Who is Moonshot AI (2025-09-28)",
+     "https://thewirechina.com/2025/09/28/who-is-moonshot-ai/"
+    ]
+   ]
+  }
+ ],
+ "c-helion-energy": [
+  {
+   "name": "Chris Pihl",
+   "role": "Co-founder and CTO",
+   "background": [
+    "startup"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Co-founder and chief technology officer of the fusion developer",
+   "sources": [
+    [
+     "Helion — About",
+     "https://www.helionenergy.com/about/"
+    ]
+   ]
+  },
+  {
+   "name": "George Votroubek",
+   "role": "Co-founder and Chief Scientist",
+   "background": [
+    "startup"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Co-founder and chief scientist of the fusion developer",
+   "sources": [
+    [
+     "Helion — About",
+     "https://www.helionenergy.com/about/"
+    ]
+   ]
+  }
+ ],
+ "c-perplexity": [
+  {
+   "name": "Denis Yarats",
+   "role": "Co-founder and CTO",
+   "background": [
+    "bigtech",
+    "academia"
+   ],
+   "prior": [
+    "Meta AI (FAIR)",
+    "Quora",
+    "Microsoft (Bing)",
+    "Yandex"
+   ],
+   "education": [
+    "PhD Computer Science, New York University",
+    "BS Applied Mathematics, Belarusian State University"
+   ],
+   "note": "Research scientist at Facebook AI Research 2016 to 2022. Co-authored the DrQ image augmentation method for deep reinforcement learning (ICLR 2021)",
+   "sources": [
+    [
+     "Wikipedia — Denis Yarats",
+     "https://en.wikipedia.org/wiki/Denis_Yarats"
+    ]
+   ]
+  },
+  {
+   "name": "Alexandr Yarats",
+   "role": "Head of Search",
+   "background": [
+    "bigtech"
+   ],
+   "prior": [
+    "Google",
+    "Yandex"
+   ],
+   "education": [
+    "Yandex School of Data Analysis"
+   ],
+   "note": "Leads Perplexity's internal retrieval system covering web crawling, the retrieval engine and ranking. Previously on the Google Assistant and Bard team",
+   "sources": [
+    [
+     "Unite.AI — Alexandr Yarats, Head of Search at Perplexity, interview series",
+     "https://www.unite.ai/alexandr-yarats-head-of-search-at-perplexity-interview-series/"
+    ]
+   ]
+  }
+ ],
+ "c-harvey": [
+  {
+   "name": "Adam Sadovsky",
+   "role": "Chief Research Officer",
+   "background": [
+    "bigtech"
+   ],
+   "prior": [
+    "Microsoft AI",
+    "Google DeepMind",
+    "Google"
+   ],
+   "education": [],
+   "note": "Co-led post-training at Microsoft AI and helped build MAI-Thinking-1. Earlier co-led post-training at Google DeepMind and worked on Gemini 1.0 to 2.5. Joined Harvey in September 2026",
+   "sources": [
+    [
+     "Harvey — Harvey appoints Adam Sadovsky as Chief Research Officer (2026-09-16)",
+     "https://www.harvey.ai/blog/harvey-appoints-adam-sadovsky-as-chief-research-officer"
+    ]
+   ]
+  }
+ ],
+ "c-applied-intuition": [
+  {
+   "name": "Malhar Patel",
+   "role": "Deputy CTO",
+   "background": [
+    "startup"
+   ],
+   "prior": [],
+   "education": [
+    "Electrical Engineering and Computer Science, UC Berkeley"
+   ],
+   "note": "Joined in 2019 as a new graduate. Led infrastructure and built the data and ML platform behind Applied Intuition's autonomy programs",
+   "sources": [
+    [
+     "Applied Intuition — The Long Game: From New Grad to Deputy CTO",
+     "https://www.appliedintuition.com/blog/malhar-patel"
+    ]
+   ]
+  }
+ ],
+ "c-lambda": [
+  {
+   "name": "Dave Ward",
+   "role": "President, Product and Engineering",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads product and engineering at Lambda",
+   "sources": [
+    [
+     "Lambda — Leadership",
+     "https://lambda.com/leadership"
+    ]
+   ]
+  },
+  {
+   "name": "Steve Stewart",
+   "role": "Chief Infrastructure Officer",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads infrastructure at Lambda",
+   "sources": [
+    [
+     "Lambda — Leadership",
+     "https://lambda.com/leadership"
+    ]
+   ]
+  }
+ ],
+ "c-replit": [
+  {
+   "name": "Michele Catasta",
+   "role": "President and Head of AI",
+   "background": [
+    "bigtech",
+    "academia",
+    "repeat_founder"
+   ],
+   "prior": [
+    "Google X",
+    "Google Labs",
+    "Stanford University",
+    "Sindice"
+   ],
+   "education": [
+    "PhD Computer Science, EPFL"
+   ],
+   "note": "Contributed to Google's PaLM and PaLM 2 and led the initial launch of Replit Agent. Joined Replit in June 2023 as VP of AI",
+   "sources": [
+    [
+     "AI Engineer — Michele Catasta speaker profile",
+     "https://www.ai.engineer/speakers/michele-catasta"
+    ]
+   ]
+  }
+ ],
+ "c-together-ai": [
+  {
+   "name": "Tri Dao",
+   "role": "Founder and Chief Scientist",
+   "background": [
+    "academia"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Chief scientist of Together AI",
+   "sources": [
+    [
+     "Together AI — About",
+     "https://www.together.ai/about"
+    ]
+   ]
+  },
+  {
+   "name": "Dan Fu",
+   "role": "VP of Kernels",
+   "background": [
+    "academia"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads kernel work at Together AI",
+   "sources": [
+    [
+     "Together AI — About",
+     "https://www.together.ai/about"
+    ]
+   ]
+  },
+  {
+   "name": "Max Ryabinin",
+   "role": "VP of Model Shaping",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads model shaping at Together AI",
+   "sources": [
+    [
+     "Together AI — About",
+     "https://www.together.ai/about"
+    ]
+   ]
+  },
+  {
+   "name": "Mahadev Konar",
+   "role": "SVP of Engineering Infrastructure",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads engineering infrastructure at Together AI",
+   "sources": [
+    [
+     "Together AI — About",
+     "https://www.together.ai/about"
+    ]
+   ]
+  }
+ ],
+ "c-saronic": [
+  {
+   "name": "Vibhav Altekar",
+   "role": "Co-founder and CTO",
+   "background": [
+    "startup",
+    "bigtech"
+   ],
+   "prior": [
+    "Anduril",
+    "Twitter",
+    "Juicero",
+    "8VC"
+   ],
+   "education": [
+    "Electrical Engineering, UC Davis"
+   ],
+   "note": "One of the earliest engineers at Anduril. Leads Saronic's autonomous systems and software architecture",
+   "sources": [
+    [
+     "Saronic — Team",
+     "https://www.saronic.com/team"
+    ]
+   ]
+  },
+  {
+   "name": "Doug Lambert",
+   "role": "Co-founder and COO",
+   "background": [
+    "industry"
+   ],
+   "prior": [
+    "Terradepth",
+    "Liquid Robotics"
+   ],
+   "education": [
+    "BS Electrical Engineering, Lehigh University",
+    "Master of Engineering Management, Dartmouth"
+   ],
+   "note": "Oversees R&D, engineering and production. Previously head of engineering at Liquid Robotics and VP of engineering at Terradepth",
+   "sources": [
+    [
+     "Saronic — Team",
+     "https://www.saronic.com/team"
+    ]
+   ]
+  },
+  {
+   "name": "Goutham Subramanian",
+   "role": "VP of Software",
+   "background": [
+    "startup",
+    "repeat_founder"
+   ],
+   "prior": [
+    "Anduril"
+   ],
+   "education": [
+    "BS Electrical Engineering, NC State"
+   ],
+   "note": "Leads the software department and hardware-software co-design. Former engineering lead at Anduril",
+   "sources": [
+    [
+     "Saronic — Team",
+     "https://www.saronic.com/team"
+    ]
+   ]
+  },
+  {
+   "name": "John Morgan",
+   "role": "Head of Manufacturing",
+   "background": [
+    "industry"
+   ],
+   "prior": [
+    "SpaceX"
+   ],
+   "education": [],
+   "note": "Spent nine years at SpaceX leading production teams including the Raptor engine production line",
+   "sources": [
+    [
+     "Saronic — Team",
+     "https://www.saronic.com/team"
+    ]
+   ]
+  }
+ ],
+ "c-sambanova-systems": [
+  {
+   "name": "Kunle Olukotun",
+   "role": "Co-founder and Chief Technologist",
+   "background": [
+    "academia",
+    "repeat_founder"
+   ],
+   "prior": [
+    "Stanford University",
+    "Afara Websystems (acquired by Sun Microsystems)"
+   ],
+   "education": [
+    "PhD Computer Engineering, University of Michigan"
+   ],
+   "note": "Pioneer of multicore processor design who led the Stanford Hydra chip multiprocessor. His Afara Websystems built the Niagara processor behind Sun and Oracle SPARC servers",
+   "sources": [
+    [
+     "Stanford Computer Science — Kunle Olukotun",
+     "https://www.cs.stanford.edu/people/oyekunle-olukotun"
+    ]
+   ]
+  },
+  {
+   "name": "Rich Heaton",
+   "role": "EVP of Software",
+   "background": [
+    "bigtech",
+    "industry"
+   ],
+   "prior": [
+    "AWS",
+    "Cisco"
+   ],
+   "education": [],
+   "note": "Founded and grew the AWS Neuron SDK organization, the ML acceleration stack for Trainium and Inferentia. Joined SambaNova in June 2026",
+   "sources": [
+    [
+     "SambaNova — SambaNova names engineering and finance leaders to accelerate growth",
+     "https://sambanova.ai/press/sambanova-names-engineering-and-finance-leaders-to-accelerate-growth"
+    ]
+   ]
+  }
+ ],
+ "c-etched": [
+  {
+   "name": "Mark Ross",
+   "role": "CTO",
+   "background": [
+    "industry",
+    "repeat_founder"
+   ],
+   "prior": [
+    "Cypress Semiconductor",
+    "Cisco",
+    "Striiv",
+    "Sun Microsystems"
+   ],
+   "education": [
+    "Electrical Engineering degrees, Stanford University"
+   ],
+   "note": "Former CTO of Cypress Semiconductor who began his career as an architect at Sun Microsystems",
+   "sources": [
+    [
+     "Why You Should Join — Etched",
+     "https://whyyoushouldjoin.substack.com/p/etched"
+    ]
+   ]
+  },
+  {
+   "name": "Ajat Hukkoo",
+   "role": "VP Hardware Engineering",
+   "background": [
+    "industry"
+   ],
+   "prior": [
+    "Intel",
+    "Broadcom"
+   ],
+   "education": [
+    "BTech Electrical Engineering, IIT Bombay"
+   ],
+   "note": "Previously led engineering for Intel's Custom Silicon Group",
+   "sources": [
+    [
+     "Why You Should Join — Etched",
+     "https://whyyoushouldjoin.substack.com/p/etched"
+    ]
+   ]
+  },
+  {
+   "name": "Saptadeep Pal",
+   "role": "Chief Architect",
+   "background": [
+    "startup",
+    "industry"
+   ],
+   "prior": [
+    "Auradine",
+    "Nvidia"
+   ],
+   "education": [
+    "PhD Electrical Engineering, UCLA",
+    "BTech, IIT Patna"
+   ],
+   "note": "Co-founded Auradine and did chip architecture research at Nvidia",
+   "sources": [
+    [
+     "Why You Should Join — Etched",
+     "https://whyyoushouldjoin.substack.com/p/etched"
+    ]
+   ]
+  },
+  {
+   "name": "Prasad Bolisetty",
+   "role": "Director of Software",
+   "background": [
+    "industry"
+   ],
+   "prior": [
+    "Intel",
+    "Soft Machines",
+    "Broadcom"
+   ],
+   "education": [
+    "BE Electronics and Communication Engineering, Andhra University"
+   ],
+   "note": "Previously software engineering manager at Intel and director of software at Soft Machines",
+   "sources": [
+    [
+     "Why You Should Join — Etched",
+     "https://whyyoushouldjoin.substack.com/p/etched"
+    ]
+   ]
+  }
+ ],
+ "c-glean": [
+  {
+   "name": "Tamar Yehoshua",
+   "role": "President, Product and Technology",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Glean's first President of Product and Technology, overseeing product and engineering for its enterprise AI platform",
+   "sources": [
+    [
+     "Glean — Glean Appoints Tamar Yehoshua as President, Product and Technology",
+     "https://www.glean.com/press/glean-appoints-tamar-yehoshua-as-president-product-and-technology-to-accelerate-delivery-of-enterprise-ai-platform"
+    ]
+   ]
+  },
+  {
+   "name": "Malik Ismail",
+   "role": "Head of Applied AI",
+   "background": [
+    "bigtech",
+    "industry"
+   ],
+   "prior": [
+    "X, the Moonshot Factory",
+    "Emerson Collective",
+    "Boston Consulting Group",
+    "Cisco"
+   ],
+   "education": [
+    "MBA and MS, Stanford University",
+    "BASc Engineering Science, University of Toronto"
+   ],
+   "note": "Leads forward-deployed, AI outcomes and AI success teams and co-authored the launch post for Glean Transform (Aug 2026)",
+   "sources": [
+    [
+     "Glean — Malik Ismail author page",
+     "https://www.glean.com/authors/malik-ismail"
+    ]
+   ]
+  }
+ ],
+ "c-neura-robotics": [
+  {
+   "name": "Oliver Wolst",
+   "role": "CTO",
+   "background": [
+    "industry"
+   ],
+   "prior": [
+    "Bosch"
+   ],
+   "education": [
+    "PhD, physics"
+   ],
+   "note": "Previously global president of Bosch's automotive semiconductor integrated circuits division. Named CTO in January 2025 to lead the cognitive robotics technology roadmap",
+   "sources": [
+    [
+     "Robotics 24/7 — NEURA Robotics names Dr. Oliver Wolst, former Bosch manager, CTO",
+     "https://www.robotics247.com/article/neura_robotics_names_dr_oliver_wolst_former_bosch_manager_cto"
+    ]
+   ]
+  }
+ ],
+ "c-1x-technologies": [
+  {
+   "name": "Mohi Khansari",
+   "role": "Head of Robot Learning",
+   "background": [
+    "bigtech"
+   ],
+   "prior": [
+    "Everyday Robots (Google X)"
+   ],
+   "education": [],
+   "note": "Chief architect of Redwood AI, the vision-language transformer behind NEO's mobile manipulation. Appointed Head of Robot Learning in January 2026",
+   "sources": [
+    [
+     "Humanoids Daily — Eric Jang steps down as VP of AI at 1X Technologies",
+     "https://www.humanoidsdaily.com/news/eric-jang-steps-down-as-vp-of-ai-at-1x-technologies"
+    ]
+   ]
+  },
+  {
+   "name": "Sam Sinha",
+   "role": "Founding AI Researcher and Head of World Models, 1X World Model Lab",
+   "background": [
+    "startup"
+   ],
+   "prior": [
+    "Luma AI"
+   ],
+   "education": [],
+   "note": "Founding research scientist at Luma AI who worked on image and video generation including Uni-1. Leads 1X's effort to pretrain its own video foundation models",
+   "sources": [
+    [
+     "1X — 1X World Model Lab",
+     "https://1x.tech/discover/1x-world-model-lab"
+    ]
+   ]
+  }
+ ],
+ "c-nuro": [
+  {
+   "name": "Jack Guo",
+   "role": "VP of Engineering, AI Platform",
+   "background": [
+    "other"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads engineering for Nuro's AI platform",
+   "sources": [
+    [
+     "Nuro — Company",
+     "https://nuro.ai/company"
+    ]
+   ]
+  },
+  {
+   "name": "Tilo Schwarz",
+   "role": "VP of Engineering, Nuro Driver",
+   "background": [
+    "other"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads engineering for the Nuro Driver autonomy system",
+   "sources": [
+    [
+     "Nuro — Company",
+     "https://nuro.ai/company"
+    ]
+   ]
+  },
+  {
+   "name": "Matt Renna",
+   "role": "VP of Engineering, Vehicle Platform and Hardware",
+   "background": [
+    "other"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads vehicle platform and hardware engineering",
+   "sources": [
+    [
+     "Nuro — Company",
+     "https://nuro.ai/company"
+    ]
+   ]
+  },
+  {
+   "name": "Robert Kim",
+   "role": "Head of Autonomous Vehicle Hardware Engineering",
+   "background": [
+    "other"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Nearly nine years at Nuro across its product iterations as of October 2025",
+   "sources": [
+    [
+     "Nuro — Meet the Nurons: Robert Kim, Head of AV Hardware Engineering",
+     "https://www.nuro.ai/blog/meet-the-nurons-robert-kim-head-of-av-hardware-engineering"
+    ]
+   ]
+  }
+ ],
+ "c-redwood-materials": [
+  {
+   "name": "Colin Campbell",
+   "role": "CTO",
+   "background": [
+    "industry"
+   ],
+   "prior": [
+    "Tesla"
+   ],
+   "education": [],
+   "note": "Longtime Tesla engineering veteran who became Redwood CTO in August 2023 and pushed for the San Francisco R&D center",
+   "sources": [
+    [
+     "TechCrunch — Redwood Materials preps for expansion spree with new R&D center in San Francisco",
+     "https://techcrunch.com/2025/04/02/redwood-materials-preps-for-expansion-spree-with-new-rd-center-in-san-francisco"
+    ]
+   ]
+  }
+ ],
+ "c-apptronik": [
+  {
+   "name": "Chirag Shah",
+   "role": "VP of Software",
+   "background": [
+    "bigtech"
+   ],
+   "prior": [
+    "Amazon"
+   ],
+   "education": [],
+   "note": "Led Amazon teams building multimodal AI experiences for Kindle, Scribe and Echo. Joined in April 2026",
+   "sources": [
+    [
+     "Apptronik — Apptronik Accelerates Commercialization with Key Executive Hires",
+     "https://apptronik.com/news-collection/apptronik-accelerates-commercialization-with-key-executive-hires"
+    ]
+   ]
+  },
+  {
+   "name": "Dan Chu",
+   "role": "Chief Product Officer",
+   "background": [
+    "bigtech",
+    "industry"
+   ],
+   "prior": [
+    "Waymo",
+    "23andMe"
+   ],
+   "education": [],
+   "note": "As Waymo's Chief Product Officer helped launch its fully autonomous ride-hailing service",
+   "sources": [
+    [
+     "Apptronik — Apptronik Accelerates Commercialization with Key Executive Hires",
+     "https://apptronik.com/news-collection/apptronik-accelerates-commercialization-with-key-executive-hires"
+    ]
+   ]
+  }
+ ],
+ "c-runway": [
+  {
+   "name": "Kamil Sindi",
+   "role": "CTO",
+   "background": [
+    "other"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Named CTO in February 2026. Has spoken on WorldPrompt and memory management for GWM Worlds 2 interactive world models",
+   "sources": [
+    [
+     "Runway — New Leaders to Support Our Next Phase of Growth",
+     "https://runway.com/news/new-leaders-to-support-next-phase-of-growth"
+    ],
+    [
+     "Latent Space — Kamil Sindi",
+     "https://latent.space/wiki/kamil-sindi/"
+    ]
+   ]
+  }
+ ],
+ "c-skydio": [
+  {
+   "name": "Ryan Reading",
+   "role": "SVP, Software Engineering",
+   "background": [
+    "industry",
+    "bigtech"
+   ],
+   "prior": [
+    "Samsara",
+    "Cisco Meraki"
+   ],
+   "education": [],
+   "note": "Over 18 years in enterprise IoT, cloud and network security",
+   "sources": [
+    [
+     "Skydio — About",
+     "https://www.skydio.com/about"
+    ]
+   ]
+  },
+  {
+   "name": "Juraj Kabzan",
+   "role": "VP, Autonomy",
+   "background": [
+    "industry"
+   ],
+   "prior": [
+    "Ford",
+    "Motional",
+    "nuTonomy"
+   ],
+   "education": [],
+   "note": "Leads robotics software for Skydio's flying robots after ADAS, ML and motion planning work on autonomous driving",
+   "sources": [
+    [
+     "Skydio — About",
+     "https://www.skydio.com/about"
+    ]
+   ]
+  },
+  {
+   "name": "Ben Thompson",
+   "role": "VP, Hardware",
+   "background": [
+    "industry"
+   ],
+   "prior": [
+    "Tesla",
+    "Northrop Grumman"
+   ],
+   "education": [],
+   "note": "Managed Model S and X electrical integration and Autopilot mechanical engineering at Tesla",
+   "sources": [
+    [
+     "Skydio — About",
+     "https://www.skydio.com/about"
+    ]
+   ]
+  },
+  {
+   "name": "CJ Johnston",
+   "role": "VP, Hardware Ops",
+   "background": [
+    "industry",
+    "bigtech"
+   ],
+   "prior": [
+    "Honda",
+    "Apple",
+    "3D Robotics"
+   ],
+   "education": [],
+   "note": "Over 20 years in robotics and consumer electronics hardware",
+   "sources": [
+    [
+     "Skydio — About",
+     "https://www.skydio.com/about"
+    ]
+   ]
+  }
+ ],
+ "c-xpeng-robotics-dogotix": [
+  {
+   "name": "Jacky Gu",
+   "role": "Vice President",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Presented the IRON humanoid's capabilities at XPENG AI Day and outlined 2027 commercial launch plans",
+   "sources": [
+    [
+     "TechNode — XPENG's IRON humanoid robot eyes 2027 sales at an EV-like price",
+     "https://technode.com/2026/12/02/xpengs-iron-humanoid-robot-eyes-2027-sales-at-an-ev-like-price/"
+    ]
+   ]
+  }
+ ],
+ "c-decagon": [
+  {
+   "name": "Sunny Rekhi",
+   "role": "Forward Deployed Engineering CTO",
+   "background": [
+    "repeat_founder"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Previously co-founded and sold his own startup. Builds the Engineering Lead, Strategic Deals team that owns technical delivery for large enterprise deployments",
+   "sources": [
+    [
+     "Decagon — How I found founder-level ownership again at Decagon",
+     "https://decagon.ai/blog/how-i-found-founder-level-ownership-again-at-decagon"
+    ]
+   ]
+  }
+ ],
+ "c-lightmatter": [
+  {
+   "name": "Ritesh Jain",
+   "role": "SVP, Engineering and Operations",
+   "background": [
+    "other"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads engineering and operations for Lightmatter's photonic interconnect products",
+   "sources": [
+    [
+     "Lightmatter — About",
+     "https://lightmatter.co/about/"
+    ]
+   ]
+  },
+  {
+   "name": "Kaushik Patel",
+   "role": "VP, Photonics and Silicon Engineering",
+   "background": [
+    "other"
+   ],
+   "prior": [],
+   "education": [
+    "PhD"
+   ],
+   "note": "Leads photonics and silicon engineering",
+   "sources": [
+    [
+     "Lightmatter — About",
+     "https://lightmatter.co/about/"
+    ]
+   ]
+  },
+  {
+   "name": "Roy Kim",
+   "role": "VP, Product",
+   "background": [
+    "other"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads product for Lightmatter's photonic computing and interconnect line",
+   "sources": [
+    [
+     "Lightmatter — About",
+     "https://lightmatter.co/about/"
+    ]
+   ]
+  },
+  {
+   "name": "Bijan Nowroozi",
+   "role": "Head of Ecosystem Development",
+   "background": [
+    "industry",
+    "repeat_founder"
+   ],
+   "prior": [
+    "Open Compute Project Foundation",
+    "JVCKENWOOD",
+    "Samsung",
+    "Nortel"
+   ],
+   "education": [
+    "Physics degree, University of Texas at Austin"
+   ],
+   "note": "Former CTO of the OCP Foundation who guided open hardware and data center specifications. Aligns Lightmatter photonics with AI system architectures and co-packaged optics standards",
+   "sources": [
+    [
+     "Lightmatter — Bijan Nowroozi",
+     "https://lightmatter.co/person/bijan-nowroozi/"
+    ]
+   ]
+  }
+ ],
+ "c-bedrock-robotics": [
+  {
+   "name": "Matthieu Guilbert",
+   "role": "Head of Robotics",
+   "background": [
+    "other"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads robotics for Bedrock's autonomous construction equipment",
+   "sources": [
+    [
+     "Bedrock Robotics — About",
+     "https://bedrockrobotics.com/about"
+    ]
+   ]
+  },
+  {
+   "name": "Vincent Gonguet",
+   "role": "Head of Product",
+   "background": [
+    "other"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads product for the autonomy kit for excavators",
+   "sources": [
+    [
+     "Bedrock Robotics — About",
+     "https://bedrockrobotics.com/about"
+    ]
+   ]
+  }
+ ],
+ "c-decart": [
+  {
+   "name": "Kfir Aberman",
+   "role": "Founding member and head of San Francisco R&D",
+   "background": [
+    "bigtech"
+   ],
+   "prior": [
+    "Google",
+    "Snap"
+   ],
+   "education": [],
+   "note": "Former senior research scientist at Google and principal research scientist at Snap. Leads Decart's San Francisco R&D center and US hiring",
+   "sources": [
+    [
+     "Contrary Research — Decart",
+     "https://research.contrary.com/company/decart"
+    ]
+   ]
+  }
+ ],
+ "c-ayar-labs": [
+  {
+   "name": "Sankara Venkateswaran",
+   "role": "VP of Silicon Engineering",
+   "background": [
+    "bigtech"
+   ],
+   "prior": [
+    "Intel",
+    "Qualcomm",
+    "Atheros"
+   ],
+   "education": [],
+   "note": "Previously VP of Foundational Networking Silicon Engineering at Intel",
+   "sources": [
+    [
+     "Ayar Labs — Leadership",
+     "https://ayarlabs.com/leadership/"
+    ]
+   ]
+  },
+  {
+   "name": "Vivek Khanzodé",
+   "role": "VP of Systems Engineering",
+   "background": [
+    "industry"
+   ],
+   "prior": [
+    "Marvell"
+   ],
+   "education": [
+    "MS Electrical Engineering, Clemson University"
+   ],
+   "note": "Spent 28 years at Marvell, most recently VP of Systems Engineering in Custom Compute Solutions. Joined July 2025",
+   "sources": [
+    [
+     "Ayar Labs — Leadership",
+     "https://ayarlabs.com/leadership/"
+    ]
+   ]
+  }
+ ],
+ "c-mind-robotics": [
+  {
+   "name": "Doug Field",
+   "role": "President",
+   "background": [
+    "industry",
+    "bigtech"
+   ],
+   "prior": [
+    "Ford",
+    "Apple",
+    "Tesla",
+    "Segway"
+   ],
+   "education": [],
+   "note": "Led Tesla Model 3 engineering and Apple's Project Titan before Ford EV strategy. Oversees product, engineering and operations at Mind Robotics",
+   "sources": [
+    [
+     "TechCrunch — Rivian spinoff Mind Robotics hires former Ford EV chief Doug Field",
+     "https://techcrunch.com/2026/10/13/rivian-spinoff-mind-robotics-hires-former-ford-ev-chief-doug-field/"
+    ]
+   ]
+  }
+ ],
+ "c-genesis-ai": [
+  {
+   "name": "Pally Kumar",
+   "role": "Head of Operations",
+   "background": [
+    "industry",
+    "bigtech"
+   ],
+   "prior": [
+    "Tesla",
+    "Amazon",
+    "Lyft",
+    "Cobot"
+   ],
+   "education": [],
+   "note": "Manufacturing and operations leader hired in May 2026 to scale Genesis's data collection and manufacturing of physical components",
+   "sources": [
+    [
+     "Humanoids Daily — Genesis AI bolsters leadership with former X and Tesla execs ahead of hardware reveal",
+     "https://www.humanoidsdaily.com/news/genesis-ai-bolsters-leadership-with-former-x-and-tesla-execs-ahead-of-hardware-reveal"
+    ]
+   ]
+  }
+ ],
+ "c-path-robotics": [
+  {
+   "name": "Andrew Lien",
+   "role": "VP of Product",
+   "background": [
+    "other"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads product for Path's autonomous welding systems",
+   "sources": [
+    [
+     "Path Robotics — About",
+     "https://www.path-robotics.com/about"
+    ]
+   ]
+  },
+  {
+   "name": "Matthew Randle",
+   "role": "CISO and VP of Product Reliability Engineering",
+   "background": [
+    "other"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads security and product reliability engineering for deployed welding cells",
+   "sources": [
+    [
+     "Path Robotics — About",
+     "https://www.path-robotics.com/about"
+    ]
+   ]
+  }
+ ],
+ "c-general-intuition": [
+  {
+   "name": "Anthony Hu",
+   "role": "Researcher, equal-contribution lead author of MIRA",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Co-led MIRA, a 5B-parameter diffusion transformer world model that simulates four-player Rocket League in real time",
+   "sources": [
+    [
+     "General Intuition — MIRA blog post",
+     "https://mira-wm.com/blog-post/"
+    ]
+   ]
+  },
+  {
+   "name": "Chris Mulder",
+   "role": "Researcher, equal-contribution lead author of MIRA",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Co-led MIRA, trained on about 10,000 match-hours of bot self-play footage and actions",
+   "sources": [
+    [
+     "General Intuition — MIRA blog post",
+     "https://mira-wm.com/blog-post/"
+    ]
+   ]
+  }
+ ],
+ "c-limx-dynamics": [
+  {
+   "name": "Jia Pan (潘佳)",
+   "role": "Chief Scientist",
+   "background": [
+    "academia"
+   ],
+   "prior": [
+    "University of Hong Kong",
+    "UC Berkeley"
+   ],
+   "education": [
+    "BS, Tsinghua University",
+    "PhD, University of North Carolina at Chapel Hill"
+   ],
+   "note": "Developed the Flexible Collision Library (FCL) and contributed to the TrajOpt and ITOMP trajectory optimisation algorithms",
+   "sources": [
+    [
+     "LimX Dynamics — LimX Dynamics welcomes Li Zhang as COO and Dr. Jia Pan as Chief Scientist",
+     "https://www.limxdynamics.com/en/news/BK000030"
+    ]
+   ]
+  }
+ ],
+ "c-fieldai": [
+  {
+   "name": "Sebastian Scherer",
+   "role": "Director of Fieldable Embodied AI",
+   "background": [
+    "academia"
+   ],
+   "prior": [
+    "Carnegie Mellon University Robotics Institute"
+   ],
+   "education": [],
+   "note": "Associate Research Professor at the CMU Robotics Institute while leading fieldable embodied AI at FieldAI",
+   "sources": [
+    [
+     "FieldAI — Team",
+     "https://www.fieldai.com/team"
+    ]
+   ]
+  },
+  {
+   "name": "Eric Krotkov",
+   "role": "Lead, strategy and business development, FieldAI Federal",
+   "background": [
+    "government",
+    "academia",
+    "industry"
+   ],
+   "prior": [
+    "Toyota Research Institute",
+    "DARPA",
+    "Carnegie Mellon University"
+   ],
+   "education": [],
+   "note": "Former Chief Science Officer at Toyota Research Institute and DARPA program manager who was Chief Judge of the DARPA Robotics Challenge",
+   "sources": [
+    [
+     "FieldAI — Team",
+     "https://www.fieldai.com/team"
+    ]
+   ]
+  }
+ ],
+ "c-generalist-ai": [
+  {
+   "name": "Kamyar Ghasemipour",
+   "role": "Founding member of technical staff",
+   "background": [
+    "bigtech"
+   ],
+   "prior": [
+    "Google DeepMind"
+   ],
+   "education": [],
+   "note": "Joined from DeepMind where he was a student researcher in robotics",
+   "sources": [
+    [
+     "TechCrunch — A key DeepMind robotics researcher left Google and Nvidia has already backed his stealth startup",
+     "https://techcrunch.com/2025/03/19/a-key-deepmind-robotics-researcher-left-google-and-nvidia-has-already-backed-his-stealth-startup/"
+    ]
+   ]
+  }
+ ],
+ "c-manus-butterfly-effect": [
+  {
+   "name": "Yichao 'Peak' Ji (季逸超)",
+   "role": "Chief Scientist",
+   "background": [
+    "repeat_founder",
+    "startup"
+   ],
+   "prior": [
+    "Peak Labs"
+   ],
+   "education": [],
+   "note": "Co-founder described as the technical core of the team who leads product and infrastructure development. Earlier built the Mammoth browser and the Magi search engine",
+   "sources": [
+    [
+     "MIT Technology Review — Yichao 'Peak' Ji, Innovators Under 35",
+     "https://www.technologyreview.com/2025/09/08/1122642/ji-peak-yichao-innovator-manus-app-ai/"
+    ]
+   ]
+  }
+ ],
+ "c-locus-robotics": [
+  {
+   "name": "Sean Johnson",
+   "role": "Chief Technology Officer",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Heads technology for Locus's warehouse autonomous mobile robot fleet",
+   "sources": [
+    [
+     "Locus Robotics — Leadership",
+     "https://locusrobotics.com/company/leadership"
+    ]
+   ]
+  }
+ ],
+ "c-d-matrix": [
+  {
+   "name": "Gopal Hegde",
+   "role": "Senior Vice President of Hardware Engineering",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads hardware engineering for d-Matrix's datacenter inference silicon",
+   "sources": [
+    [
+     "d-Matrix — About",
+     "https://www.d-matrix.ai/about/"
+    ]
+   ]
+  },
+  {
+   "name": "Vid Jain",
+   "role": "Vice President of Developer and Cloud Engineering",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads developer tooling and cloud engineering",
+   "sources": [
+    [
+     "d-Matrix — About",
+     "https://www.d-matrix.ai/about/"
+    ]
+   ]
+  },
+  {
+   "name": "Sree Ganesan",
+   "role": "Vice President of Product and Customer Engineering",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads product and customer engineering",
+   "sources": [
+    [
+     "d-Matrix — About",
+     "https://www.d-matrix.ai/about/"
+    ]
+   ]
+  }
+ ],
+ "c-form-energy": [
+  {
+   "name": "Christopher Reynolds",
+   "role": "Vice President, Core Technology",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads core technology for the iron-air battery",
+   "sources": [
+    [
+     "Form Energy — About",
+     "https://formenergy.com/about/"
+    ]
+   ]
+  },
+  {
+   "name": "Tobias Schmieg",
+   "role": "Vice President, Product Engineering",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads product engineering for the iron-air battery system",
+   "sources": [
+    [
+     "Form Energy — About",
+     "https://formenergy.com/about/"
+    ]
+   ]
+  }
+ ],
+ "c-rhoda-ai": [
+  {
+   "name": "Eric Ryan Chan",
+   "role": "Chief Science Officer",
+   "background": [
+    "academia",
+    "startup"
+   ],
+   "prior": [
+    "Stanford University",
+    "World Labs"
+   ],
+   "education": [],
+   "note": "Computer vision and generative modelling researcher who was a generative model architect at World Labs",
+   "sources": [
+    [
+     "TechNode Global — Temasek-backed Rhoda AI raises $450M Series A",
+     "https://technode.global/2026/03/11/temasek-backed-rhoda-ai-raises-450m-series-a-funding-to-accelerate-robotics-development/"
+    ]
+   ]
+  }
+ ],
+ "c-dexterity": [
+  {
+   "name": "Keshav Prasad",
+   "role": "Senior Vice President of Product Development and Operations",
+   "background": [
+    "industry",
+    "startup"
+   ],
+   "prior": [
+    "Applied Materials"
+   ],
+   "education": [],
+   "note": "Led engineering, applications development and field operations at Applied Materials before scaling Mech manufacturing at Dexterity",
+   "sources": [
+    [
+     "Dexterity — Physical AI hard truths part 1",
+     "https://www.dexterity.ai/blog/physical-ai-hardtruths-part-1"
+    ]
+   ]
+  }
+ ],
+ "c-lyte": [
+  {
+   "name": "Arman Hajati",
+   "role": "Chief Technology Officer",
+   "background": [
+    "bigtech"
+   ],
+   "prior": [
+    "Apple"
+   ],
+   "education": [
+    "University of Tehran"
+   ],
+   "note": "Co-founder who was a Lead System Architect and senior engineering manager at Apple working on integrated sensing systems",
+   "sources": [
+    [
+     "Calcalist CTech — Lyte founders profile",
+     "https://www.calcalistech.com/ctechnews/article/ryathqfb11e"
+    ]
+   ]
+  },
+  {
+   "name": "Yuval Gerson",
+   "role": "Engineering Fellow and Vice President",
+   "background": [
+    "bigtech",
+    "startup"
+   ],
+   "prior": [
+    "PrimeSense",
+    "Apple"
+   ],
+   "education": [],
+   "note": "Co-founder who came from PrimeSense and was a MEMS system architect at Apple",
+   "sources": [
+    [
+     "Calcalist CTech — Lyte founders profile",
+     "https://www.calcalistech.com/ctechnews/article/ryathqfb11e"
+    ]
+   ]
+  }
+ ],
+ "c-pudu-robotics": [
+  {
+   "name": "Guo Cong (郭璁)",
+   "role": "Chief Technology Officer",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Presented the MT1 Vac cleaning robot and T300 industrial delivery robot on CCTV at the 2026 Shenzhen maker conference",
+   "sources": [
+    [
+     "DoNews — CCTV report on Pudu Robotics at the Shenzhen maker conference",
+     "https://www.donews.com/news/detail/4/6616536.html"
+    ]
+   ]
+  }
+ ],
+ "c-odyssey": [
+  {
+   "name": "Fabian Güra",
+   "role": "VP, Foundation Models",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads Odyssey's interactive world model foundation models",
+   "sources": [
+    [
+     "Odyssey — About",
+     "https://odyssey.systems/about"
+    ]
+   ]
+  },
+  {
+   "name": "Phil Waymouth",
+   "role": "Head of Technical Strategy",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads technical strategy",
+   "sources": [
+    [
+     "Odyssey — About",
+     "https://odyssey.systems/about"
+    ]
+   ]
+  }
+ ],
+ "c-eka-robotics": [
+  {
+   "name": "Pulkit Agrawal",
+   "role": "Co-founder",
+   "background": [
+    "academia"
+   ],
+   "prior": [
+    "MIT"
+   ],
+   "education": [],
+   "note": "MIT professor who leads the Improbable AI Lab",
+   "sources": [
+    [
+     "SiliconANGLE — Eka Robotics nets $150M at a $1.45B valuation for robot hands that sense force",
+     "https://siliconangle.com/2026/10/20/eka-robotics-nets-150m-at-a-1-45b-valuation-for-robot-hands-that-sense-force/"
+    ]
+   ]
+  },
+  {
+   "name": "Tuomas Haarnoja",
+   "role": "Co-founder",
+   "background": [
+    "bigtech"
+   ],
+   "prior": [
+    "Google DeepMind"
+   ],
+   "education": [],
+   "note": "His DeepMind team trained small humanoid robots to play soccer",
+   "sources": [
+    [
+     "SiliconANGLE — Eka Robotics nets $150M at a $1.45B valuation for robot hands that sense force",
+     "https://siliconangle.com/2026/10/20/eka-robotics-nets-150m-at-a-1-45b-valuation-for-robot-hands-that-sense-force/"
+    ]
+   ]
+  }
+ ],
+ "c-gecko-robotics": [
+  {
+   "name": "Edward Bryner",
+   "role": "Chief Technology Officer",
+   "background": [
+    "startup"
+   ],
+   "prior": [],
+   "education": [
+    "Johns Hopkins University"
+   ],
+   "note": "Joined Gecko as a founding engineer in 2016 and was promoted to CTO in November 2025",
+   "sources": [
+    [
+     "Silicon Valley Investclub — Edward Bryner, Gecko Robotics",
+     "https://siliconvalleyinvestclub.com/companies/geckorobotics/team/edward-bryner/"
+    ]
+   ]
+  }
+ ],
+ "c-sunday": [
+  {
+   "name": "Perry Jia",
+   "role": "Head of Data Operations",
+   "background": [
+    "bigtech"
+   ],
+   "prior": [
+    "Tesla"
+   ],
+   "education": [],
+   "note": "Led data engine programs for Tesla Optimus and Autopilot over almost six years before joining Sunday",
+   "sources": [
+    [
+     "Electrek — Tesla is bleeding AI talent to a small new robotics startup",
+     "https://electrek.co/2025/11/24/tesla-bleeding-ai-talent-small-new-robotics-start-up/"
+    ]
+   ]
+  }
+ ],
+ "c-walden-robotics": [
+  {
+   "name": "Andy Marchese",
+   "role": "Founding Head of Hardware",
+   "background": [
+    "bigtech"
+   ],
+   "prior": [
+    "Amazon Robotics"
+   ],
+   "education": [],
+   "note": "Spent more than a decade at Amazon Robotics",
+   "sources": [
+    [
+     "i-SCOOP — Walden Robotics",
+     "https://www.i-scoop.eu/walden-robotics/"
+    ]
+   ]
+  },
+  {
+   "name": "Joe Romano",
+   "role": "Head of Software",
+   "background": [
+    "industry"
+   ],
+   "prior": [
+    "Berkshire Grey",
+    "Kiva Systems"
+   ],
+   "education": [],
+   "note": "Worked on warehouse robotics at Kiva Systems before its acquisition by Amazon and later at Berkshire Grey",
+   "sources": [
+    [
+     "i-SCOOP — Walden Robotics",
+     "https://www.i-scoop.eu/walden-robotics/"
+    ]
+   ]
+  },
+  {
+   "name": "Dave Johnson",
+   "role": "Chief Product Officer",
+   "background": [
+    "repeat_founder",
+    "industry"
+   ],
+   "prior": [
+    "Draper",
+    "Dexai Robotics"
+   ],
+   "education": [],
+   "note": "Came from Dexai Robotics, a Cambridge startup sold to Sony",
+   "sources": [
+    [
+     "i-SCOOP — Walden Robotics",
+     "https://www.i-scoop.eu/walden-robotics/"
+    ]
+   ]
+  }
+ ],
+ "c-vast-vast-tripo": [
+  {
+   "name": "Liang Ding (丁亮)",
+   "role": "Chief Technology Officer",
+   "background": [
+    "industry"
+   ],
+   "prior": [
+    "SenseTime"
+   ],
+   "education": [
+    "Tsinghua University"
+   ],
+   "note": "Spent nine years at SenseTime and works on 3D generation, computer vision and model compression",
+   "sources": [
+    [
+     "KrASIA — Vast's Tripo AI brings generative AI to 3D modeling",
+     "https://kr-asia.com/vasts-tripo-ai-brings-generative-ai-to-3d-modeling"
+    ],
+    [
+     "ACM SIGGRAPH History Archive — Ding Liang",
+     "https://history.siggraph.org/?p=189385"
+    ]
+   ]
+  },
+  {
+   "name": "Yanpei Cao (曹炎培)",
+   "role": "Chief Scientist",
+   "background": [
+    "bigtech",
+    "repeat_founder"
+   ],
+   "prior": [
+    "Tencent",
+    "Owlii"
+   ],
+   "education": [
+    "PhD, Tsinghua University"
+   ],
+   "note": "Co-founder who leads research on Tripo's P and H series 3D foundation models and the Project Eden world model",
+   "sources": [
+    [
+     "KrASIA — Vast's Tripo AI brings generative AI to 3D modeling",
+     "https://kr-asia.com/vasts-tripo-ai-brings-generative-ai-to-3d-modeling"
+    ],
+    [
+     "Unite.AI — Yanpei Cao, Co-Founder and Chief Scientist of Tripo AI",
+     "https://www.unite.ai/yanpei-cao-co-founder-and-chief-scientist-of-tripo-ai-interview-series/"
+    ]
+   ]
+  }
+ ],
+ "c-standard-bots": [
+  {
+   "name": "Leif Jentoft",
+   "role": "Head of Applied AI",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads applied AI",
+   "sources": [
+    [
+     "Standard Bots — About",
+     "https://standardbots.com/about"
+    ]
+   ]
+  },
+  {
+   "name": "Lee Gross",
+   "role": "Head of Software",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads software engineering",
+   "sources": [
+    [
+     "Standard Bots — About",
+     "https://standardbots.com/about"
+    ]
+   ]
+  },
+  {
+   "name": "Robert Irwin",
+   "role": "Head of Hardware",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads hardware engineering",
+   "sources": [
+    [
+     "Standard Bots — About",
+     "https://standardbots.com/about"
+    ]
+   ]
+  },
+  {
+   "name": "Lars Bach",
+   "role": "Head of System Architecture",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads system architecture",
+   "sources": [
+    [
+     "Standard Bots — About",
+     "https://standardbots.com/about"
+    ]
+   ]
+  }
+ ],
+ "c-positron-ai": [
+  {
+   "name": "Thomas Sohmers",
+   "role": "Co-founder and CTO",
+   "background": [
+    "startup"
+   ],
+   "prior": [
+    "Groq"
+   ],
+   "education": [],
+   "note": "Was Director of Technology Strategy at Groq before Positron. Now also chairman of the board",
+   "sources": [
+    [
+     "VentureBeat — Positron believes it has found the secret to take on Nvidia in AI inference chips",
+     "https://venturebeat.com/ai/positron-believes-it-has-found-the-secret-to-take-on-nvidia-in-ai-inference-chips-heres-how-it-could-benefit-enterprises"
+    ],
+    [
+     "Positron AI — About",
+     "https://positron.ai/about"
+    ]
+   ]
+  }
+ ],
+ "c-plusai": [
+  {
+   "name": "Hao Zheng",
+   "role": "Co-Founder and CTO",
+   "background": [
+    "bigtech",
+    "repeat_founder"
+   ],
+   "prior": [
+    "Yahoo",
+    "Zynga",
+    "Ztelic"
+   ],
+   "education": [
+    "MS, University of Wisconsin-Madison"
+   ],
+   "note": "Was a Distinguished Architect and head of the Beijing Research Lab at Yahoo after it acquired his startup Ztelic",
+   "sources": [
+    [
+     "PlusAI — Company",
+     "https://www.plus.ai/company"
+    ]
+   ]
+  },
+  {
+   "name": "Tim Daly",
+   "role": "Co-Founder and Chief Architect",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Holds 41 granted patents in autonomous driving and AI and received a KDD award",
+   "sources": [
+    [
+     "PlusAI — Company",
+     "https://www.plus.ai/company"
+    ]
+   ]
+  }
+ ],
+ "c-fort-robotics": [
+  {
+   "name": "Nathan Bivans",
+   "role": "Founding CTO",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Listed as Founding CTO on the leadership page, which does not name him a co-founder",
+   "sources": [
+    [
+     "FORT Robotics — About",
+     "https://www.fortrobotics.com/about"
+    ]
+   ]
+  },
+  {
+   "name": "Scott Sheaf",
+   "role": "SVP of Engineering",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads engineering",
+   "sources": [
+    [
+     "FORT Robotics — About",
+     "https://www.fortrobotics.com/about"
+    ]
+   ]
+  }
+ ],
+ "c-collaborative-robotics": [
+  {
+   "name": "Michael Vogelsong",
+   "role": "Lead, AI foundation models team",
+   "background": [
+    "bigtech"
+   ],
+   "prior": [
+    "Amazon"
+   ],
+   "education": [],
+   "note": "Joined after the Series B to lead the new AI foundation models team",
+   "sources": [
+    [
+     "Collaborative Robotics — Team",
+     "https://www.co.bot/team"
+    ]
+   ]
+  }
+ ],
+ "c-foretellix": [
+  {
+   "name": "Ron Grosberg",
+   "role": "VP R&D",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads research and development for the Foretellix scenario-based AV testing and validation toolchain",
+   "sources": [
+    [
+     "Foretellix — Our Story (management team)",
+     "https://www.foretellix.com/about/"
+    ]
+   ]
+  },
+  {
+   "name": "Sharon Rosenberg",
+   "role": "Solution Architect and Chief Methodologist",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Owns the verification methodology behind the Foretellix coverage-driven testing approach",
+   "sources": [
+    [
+     "Foretellix — Our Story (management team)",
+     "https://www.foretellix.com/about/"
+    ]
+   ]
+  }
+ ],
+ "c-epirus": [
+  {
+   "name": "Mike Hiatt",
+   "role": "Chief Technology Officer",
+   "background": [
+    "industry"
+   ],
+   "prior": [
+    "Raytheon Technologies"
+   ],
+   "education": [
+    "BS Electrical Engineering and Physics, Cal Poly San Luis Obispo",
+    "MS Electrical Engineering, University of Southern California"
+   ],
+   "note": "Joined in 2019 and worked on every version of the Epirus high-power microwave products, including the Army IFPC-HPM contract. Previously a chief engineer on fighter fire-control radars at Raytheon",
+   "sources": [
+    [
+     "Epirus — Mike Hiatt",
+     "https://www.epirusinc.com/team/mike-hiatt"
+    ],
+    [
+     "Epirus — Leadership",
+     "https://epirusinc.com/leadership"
+    ]
+   ]
+  },
+  {
+   "name": "Kelly Cerier",
+   "role": "Vice President, Engineering",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Listed on the Epirus executive team as head of engineering",
+   "sources": [
+    [
+     "Epirus — Leadership",
+     "https://epirusinc.com/leadership"
+    ]
+   ]
+  }
+ ],
+ "c-firestorm-labs": [
+  {
+   "name": "Ian Muceus",
+   "role": "CTO and co-founder",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Holds more than a dozen patents in 3D printing and leads the xCell containerized drone factory work",
+   "sources": [
+    [
+     "TechCrunch — Firestorm Labs raises $82M to take drone factories into the field",
+     "https://techcrunch.com/2026/04/29/firestorm-labs-raises-82m-to-take-drone-factories-into-the-field/"
+    ]
+   ]
+  }
+ ],
+ "c-gatik": [
+  {
+   "name": "Arjun Narang",
+   "role": "CTO and co-founder",
+   "background": [
+    "startup"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Named a 2023 Rising Star by Automotive News and a 2022 Self-Driving Industry Power Player by Business Insider",
+   "sources": [
+    [
+     "Gatik — About",
+     "https://archive.gatik.ai/about/"
+    ]
+   ]
+  },
+  {
+   "name": "Apeksha Kumavat",
+   "role": "Chief Engineer and co-founder",
+   "background": [
+    "startup"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Named to the Inc. 2022 Female Founders 100 and the Automotive News Rising Stars 2022 list",
+   "sources": [
+    [
+     "Gatik — About",
+     "https://archive.gatik.ai/about/"
+    ]
+   ]
+  }
+ ],
+ "c-agibot": [
+  {
+   "name": "Yao Maoqing (姚卯青)",
+   "role": "Co-president and partner, autonomous driving engineering",
+   "background": [
+    "bigtech",
+    "industry"
+   ],
+   "prior": [
+    "Waymo",
+    "NIO"
+   ],
+   "education": [],
+   "note": "Part of the AgiBot core management team listed in August 2026 and brings autonomous driving engineering experience from Waymo and NIO",
+   "sources": [
+    [
+     "Tencent News — 智元机器人的百亿人才局",
+     "https://news.qq.com/rain/a/20260805A05QTR00"
+    ]
+   ]
+  },
+  {
+   "name": "Wang Chuang (王闯)",
+   "role": "Partner, mass production",
+   "background": [
+    "industry"
+   ],
+   "prior": [
+    "DJI Livox"
+   ],
+   "education": [],
+   "note": "Founding team member of the DJI Livox lidar product line who now leads AgiBot mass production",
+   "sources": [
+    [
+     "Tencent News — 智元机器人的百亿人才局",
+     "https://news.qq.com/rain/a/20260805A05QTR00"
+    ]
+   ]
+  },
+  {
+   "name": "Luo Jianlan (罗剑岚)",
+   "role": "Chief scientist (role adjusted internally in August 2026, new position not disclosed)",
+   "background": [
+    "academia",
+    "bigtech"
+   ],
+   "prior": [
+    "UC Berkeley BAIR",
+    "Google X",
+    "DeepMind"
+   ],
+   "education": [
+    "PhD, UC Berkeley"
+   ],
+   "note": "Led the AgiBot embodied AI research center and developed SERL and HIL-SERL. Dropped from the partner list in August 2026 but the company said he has not left",
+   "sources": [
+    [
+     "Tencent News — 智元机器人的百亿人才局",
+     "https://news.qq.com/rain/a/20260805A05QTR00"
+    ]
+   ]
+  }
+ ],
+ "c-deeproute-ai": [
+  {
+   "name": "Ruan Chong (阮翀)",
+   "role": "Chief Scientist",
+   "background": [
+    "bigtech"
+   ],
+   "prior": [
+    "DeepSeek"
+   ],
+   "education": [
+    "Institute of Computational Linguistics, Peking University (2018)"
+   ],
+   "note": "Worked on DeepSeek-VL, VL2 and the Janus multimodal models and is an author of the DeepSeek-R1 paper in Nature. Presented the DeepRoute foundation model roadmap at the 2026 Beijing Auto Show",
+   "sources": [
+    [
+     "IT之家 — 元戎启行首席科学家阮翀",
+     "https://www.ithome.com/0/938/325.htm"
+    ]
+   ]
+  },
+  {
+   "name": "Liu Xuan (刘轩)",
+   "role": "Technology partner and Vice President",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Gave the DeepRoute keynote on its driver-assistance work with Qualcomm at the 2026 Qualcomm Automotive summit",
+   "sources": [
+    [
+     "新浪财经 — 2026高通汽车峰会 元戎分享双平台量产突破",
+     "https://cj.sina.com.cn/articles/view/6367828723/17b8d5af302003cdo2"
+    ]
+   ]
+  }
+ ],
+ "c-vention": [
+  {
+   "name": "François Giguère",
+   "role": "Chief Technology Officer",
+   "background": [
+    "industry"
+   ],
+   "prior": [
+    "GE"
+   ],
+   "education": [
+    "Engineering degrees, McGill University and Queen's University"
+   ],
+   "note": "Leads automation, software, robotics and R&D at Vention after serving as Head of Automation. Started at GE as a power electronics designer",
+   "sources": [
+    [
+     "Vention — About",
+     "https://vention.com/about"
+    ]
+   ]
+  }
+ ],
+ "c-realsense": [
+  {
+   "name": "Guy Halperin",
+   "role": "Vice President, Head of R&D",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Part of the founding executive team at the July 2025 spin out from Intel. Cognex completed its acquisition of RealSense in December 2026",
+   "sources": [
+    [
+     "Intel Capital — RealSense completes spin out from Intel, raises $50 million",
+     "https://www.intelcapital.com/realsense-completes-spin-out-from-intel-raises-50-million-to-accelerate-ai-powered-vision-for-robotics-and-biometrics/"
+    ],
+    [
+     "RealSense — A letter from the CEOs of Cognex and RealSense",
+     "https://www.realsenseai.com/news-insights/news/a-letter-from-the-ceos-of-cognex-and-realsense/"
+    ]
+   ]
+  },
+  {
+   "name": "Eyal Rond",
+   "role": "Vice President, AI and Computer Vision",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads AI and computer vision for the RealSense depth camera line as part of the spin out executive team",
+   "sources": [
+    [
+     "Intel Capital — RealSense completes spin out from Intel, raises $50 million",
+     "https://www.intelcapital.com/realsense-completes-spin-out-from-intel-raises-50-million-to-accelerate-ai-powered-vision-for-robotics-and-biometrics/"
+    ]
+   ]
+  },
+  {
+   "name": "Ilan Ofek",
+   "role": "Vice President, New Product Introduction and Manufacturing",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Leads new product introduction and manufacturing for RealSense stereo depth cameras",
+   "sources": [
+    [
+     "Intel Capital — RealSense completes spin out from Intel, raises $50 million",
+     "https://www.intelcapital.com/realsense-completes-spin-out-from-intel-raises-50-million-to-accelerate-ai-powered-vision-for-robotics-and-biometrics/"
+    ]
+   ]
+  }
+ ],
+ "c-zhuoyu-technology": [
+  {
+   "name": "Chen Xiaozhi (陈晓智)",
+   "role": "Chief AI Technology Officer",
+   "background": [
+    "industry"
+   ],
+   "prior": [],
+   "education": [],
+   "note": "Spoke for Zhuoyu on end-to-end driver assistance at the China EV100 Forum in March 2025, comparing its approach with Tesla FSD on Chinese roads",
+   "sources": [
+    [
+     "IT之家 — 卓驭科技AI首席技术官陈晓智谈特斯拉FSD",
+     "https://www.ithome.com/0/841/818.htm"
+    ]
+   ]
+  }
+ ]
+}
