@@ -51,7 +51,7 @@ function boot(data) {
   renderHero(); renderNews(); renderTerminal(); renderAnalysis(); renderPredict(); renderRobotData(); renderTalent(); renderLearn(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
   route();  // show the right view first, so the graph is only fitted when it is visible
   initGraph();
-  window.addEventListener('hashchange', route);
+  window.addEventListener('hashchange', () => { route(); if (location.hash === '#about') window.scrollTo(0, 0); });
   Analytics.banner();
 }
 
@@ -905,6 +905,7 @@ function renderPro() {
   });
 }
 function renderAbout() {
+  $('#src-n').textContent = A.sources.length.toLocaleString('en-US');
   $('#src-list').innerHTML = A.sources.map(s => `<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('');
   $('#an-state').textContent = CFG.analytics ? 'Analytics is configured on this deployment and runs only after you allow it.' : 'Analytics is switched off on this deployment: nothing about your visit is recorded.';
 }

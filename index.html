@@ -22,7 +22,6 @@
     <a href="#robotdata" data-v="robotdata" hidden>Robot data</a>
     <a href="#learn" data-v="learn">Learn</a>
     <a href="#pro" data-v="pro">Pro</a>
-    <a href="#about" data-v="about">Method</a>
   </nav>
   <a class="gh" data-repo href="#" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 .25l2.3 4.7 5.2.75-3.75 3.65.9 5.15L8 12.07 3.35 14.5l.9-5.15L.5 5.7l5.2-.75z"/></svg><span class="gh-t">Star on GitHub</span></a>
 </div></header>
@@ -428,28 +427,35 @@
   </div>
 </section>
 
-<section class="view" id="v-about" aria-label="Method" hidden>
+<section class="view" id="v-about" aria-label="Method and sources" hidden>
   <div class="prose">
-    <h2>Method</h2>
-    <p><b>What is in the Atlas.</b> Companies that build, power, fund or deploy intelligent agents and machines, in seven groups: materials, energy and power, semiconductors, compute infrastructure, AI models and agents, autonomous machines (robots, humanoids, autonomous driving, defence autonomy and drones) and the ecosystem around them. Coverage starts with the United States and China and extends to other regions in phases.</p>
-    <p><b>Three tiers.</b> Listed companies and big-tech programs are tracked through exchange filings and quotes. Private growth companies (Series C and later) are tracked through rounds, valuations and listing preparation. Early-stage companies (seed to Series B) are tracked through their founders, lead investors, Form D filings and technical output. Founder profiles record prior employers, education and whether a founder has started a company before.</p>
-    <p><b>Update cycle.</b> Every hour, a scheduled job reads the SEC latest-filings feed and the robotics news feeds. Once a day it also reads the SEC EDGAR daily filing index (Form D private raises, S-1/F-1 listings, 8-K, 10-Q, merger filings), robotics news feeds (The Robot Report, TechCrunch Robotics, IEEE Spectrum, Robotics 24/7, Crunchbase News) and the GDELT news index, links each item to the tracked companies it names, and stores it with its source, publication time and collection time. Items that look relevant but name no tracked company are kept as candidates for new entries. Company profiles, rounds and relationships are revised from this stream. "Updated" shows the last collection run and "reviewed" shows the last full source check.</p>
-    <p><b>Share prices.</b> Quotes and charts for listed companies (or their listed parents) are embedded from TradingView and are subject to its terms and exchange delays. The Atlas does not store or redistribute price data.</p>
-    <p><b>Selection.</b> The Atlas lists the leading companies of each industry: market leaders, the most-funded startups and recent unicorns, each checked against its sources. Smaller companies are added as they raise or appear in filings.</p>
-    <p><b>Source check.</b> Every company was re-checked in December 2026 by opening its sources. V: confirmed by a primary source or two independent sources. S: one secondary source. C: the company's own statement only. B: basic listing facts only (exchange, ticker, business line). Each company page shows its level, the audit note and the pages that were opened.</p>
-    <p><b>How relationships are drawn.</b> An investor edge means the investor appears in a cited funding announcement. "Led" means a source names it as lead. Acquisition, spin-out, ownership and stake edges come from cited announcements, and pending deals are marked in the note. Investor names are normalised (for example NVentures is merged into NVIDIA).</p>
-    <p><b>Status labels.</b> Closed round, in talks, unverified (only secondary or aggregator sources found), acquired, public, shut down, big-tech program, research or public body. Valuations are in US dollars unless a currency is given.</p>
-    <p><b>Gaps.</b> Many seed rounds list only some investors, and round sizes are often undisclosed. Absence of an edge means "not found in our sources", not "did not invest".</p>
-    <p><b>Privacy.</b> <span id="an-state"></span> When analytics is enabled, it records only anonymous events (which views, filters, companies and investors are opened, and Pro interest), never names, emails or cross-site identifiers, and only after you allow it. Your watchlist stays in your own browser.</p>
-    <p><b>Maintainer.</b> Compiled and maintained by <a href="https://repererobotics.com/" target="_blank" rel="noopener">Repère Robotics</a>.</p>
-    <p><b>Contribute.</b> Spot an error or a missing company? Open a pull request or an issue on <a data-repo href="#" target="_blank" rel="noopener">GitHub</a>. Data is CC BY 4.0 and code is MIT.</p>
-    <h3>Sources</h3>
+    <h2>Method and sources</h2>
+    <p class="muted">How the Atlas is built, and how far to trust each entry.</p>
+    <h3>Coverage</h3>
+    <p>Companies that build, power, fund or deploy intelligent machines and agents, in seven groups: materials, energy and power, semiconductors, compute infrastructure, AI models and agents, autonomous machines, and the ecosystem around them. The Atlas lists market leaders, the most-funded start-ups and recent unicorns, starting with the United States and China. Smaller companies are added as they raise or appear in filings.</p>
+    <p>Listed companies are tracked through exchange filings, private growth companies (Series C and later) through rounds and valuations, and early-stage companies through founders, lead investors and Form D filings. SEC filings and robotics news are read every hour, the full EDGAR daily index and the GDELT news index once a day. "Updated" shows the last collection run and "reviewed" the last full source check.</p>
+    <h3>Source check</h3>
+    <dl class="lv">
+      <dt>V</dt><dd>Confirmed by a primary source or two independent sources</dd>
+      <dt>S</dt><dd>One secondary source</dd>
+      <dt>C</dt><dd>The company's own statement only</dd>
+      <dt>B</dt><dd>Basic listing facts only: exchange, ticker, business line</dd>
+    </dl>
+    <p>Every company was re-checked in December 2026 by opening its sources. Each company page shows its level, the audit note and the pages that were opened.</p>
+    <h3>Relationships, labels and gaps</h3>
+    <p>An investor link means the investor appears in a cited funding announcement, and "led" means a source names it as lead. Acquisition, spin-out, ownership, stake, customer and partner links also come from cited announcements, with pending deals marked. Investor names are merged across their venture arms (NVentures counts as NVIDIA).</p>
+    <p>Rounds are marked closed, in talks or unverified (secondary or aggregator sources only). Companies are marked acquired, public, shut down, big-tech program, or research or public body. Values are in US dollars unless a currency is given.</p>
+    <p>Many seed rounds name only some investors, and round sizes are often undisclosed. A missing link means "not found in our sources", not "did not invest".</p>
+    <h3>Prices, privacy and licence</h3>
+    <p>Share prices are embedded from TradingView, subject to its terms and exchange delays. The Atlas does not store or redistribute price data.</p>
+    <p><span id="an-state"></span> When analytics is on, it records only anonymous events (views, filters, companies and investors opened, and Pro interest), never names, emails or cross-site identifiers, and only after you allow it. Your watchlist stays in your own browser.</p>
+    <p>Maintained by <a href="https://repererobotics.com/" target="_blank" rel="noopener">Repère Robotics</a>. Data is CC BY 4.0 and code is MIT. To correct an entry or add a company, open an issue or pull request on <a data-repo href="#" target="_blank" rel="noopener">GitHub</a>.</p>
   </div>
-  <ol class="srcs" id="src-list"></ol>
+  <details class="srcbox"><summary>Sources (<span id="src-n"></span>)</summary><ol class="srcs" id="src-list"></ol></details>
 </section>
 
 </div></main>
-<footer><div class="wrap">Physical AI Atlas · by <a href="https://repererobotics.com/" target="_blank" rel="noopener">Repère Robotics</a> · open data (CC BY 4.0) · not investment advice · figures as reported by the linked sources.</div></footer>
+<footer><div class="wrap">Physical AI Atlas · by <a href="https://repererobotics.com/" target="_blank" rel="noopener">Repère Robotics</a> · <a href="#about">Method and sources</a> · open data (CC BY 4.0) · not investment advice · figures as reported by the linked sources.</div></footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script><script src="https://cdn.jsdelivr.net/npm/d3-sankey@0.12.3/dist/d3-sankey.min.js"></script>
 <script src="assets/app.js"></script>
