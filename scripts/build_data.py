@@ -445,6 +445,14 @@ for pr in people.values():
         if c['tier'] not in ('early', 'growth'): continue
         for o in pr['orgs'][:3]:
             flow[(o, c['group'])] += 1
+_pl = ROOT / 'data' / 'source' / 'people_links.json'
+PLINKS = json.loads(_pl.read_text()) if _pl.exists() else {}
+for pid, pr in people.items():
+    if PLINKS.get(pid): pr['links'] = PLINKS[pid]
+for c in companies:
+    for f in (c.get('founders') or []) + (c.get('key_people') or []):
+        pid = 'p-' + slug(re.sub(r'\s*\(.*?\)', '', f['name']))
+        if PLINKS.get(pid): f['links'] = PLINKS[pid]
 PEOPLE = sorted(people.values(), key=lambda p: p['name'])
 
 # ---- verified deal records from the company database, merged into the Latest feed ----

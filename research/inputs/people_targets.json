@@ -1,0 +1,5168 @@
+[
+{
+"id": "p-aj-meyer",
+"name": "AJ Meyer",
+"role": "CEO, founder",
+"company": "Pickle Robot",
+"company_website": "picklerobot.com",
+"orgs": [
+"Leaf Labs"
+],
+"schools": [
+"MIT"
+]
+},
+{
+"id": "p-aadeel-akhtar",
+"name": "Aadeel Akhtar",
+"role": "Founder and CEO",
+"company": "Psyonic",
+"company_website": "psyonic.io",
+"orgs": [],
+"schools": [
+"Loyola University Chicago",
+"UIUC"
+]
+},
+{
+"id": "p-abhinav-gupta",
+"name": "Abhinav Gupta",
+"role": "Co-founder and President",
+"company": "Skild AI",
+"company_website": "skild.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-adam-bry",
+"name": "Adam Bry",
+"role": "Co-founder and CEO",
+"company": "Skydio",
+"company_website": "skydio.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-adam-sadovsky",
+"name": "Adam Sadovsky",
+"role": "Chief Research Officer",
+"company": "Harvey",
+"company_website": "harvey.ai",
+"orgs": [
+"Microsoft",
+"Google DeepMind",
+"Google"
+],
+"schools": []
+},
+{
+"id": "p-adrian-macneil",
+"name": "Adrian Macneil",
+"role": "Co-founder and CEO",
+"company": "Foxglove",
+"company_website": "foxglove.dev",
+"orgs": [
+"Cruise",
+"Coinbase"
+],
+"schools": []
+},
+{
+"id": "p-aicha-evans",
+"name": "Aicha Evans",
+"role": "CEO",
+"company": "Zoox",
+"company_website": "zoox.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-ajat-hukkoo",
+"name": "Ajat Hukkoo",
+"role": "VP Hardware Engineering",
+"company": "Etched",
+"company_website": "etched.com",
+"orgs": [
+"Intel",
+"Broadcom"
+],
+"schools": [
+"BTech Electrical Engineering"
+]
+},
+{
+"id": "p-ajay-gummalla",
+"name": "Ajay Gummalla",
+"role": "Co-founder",
+"company": "Bedrock Robotics",
+"company_website": "bedrockrobotics.com",
+"orgs": [
+"Waymo"
+],
+"schools": []
+},
+{
+"id": "p-alejandro-matamala",
+"name": "Alejandro Matamala",
+"role": "Co-founder and Chief Design Officer",
+"company": "Runway",
+"company_website": "runwayml.com",
+"orgs": [],
+"schools": [
+"NYU"
+]
+},
+{
+"id": "p-alex-zhou",
+"name": "Alex Zhou",
+"role": "CEO, founder",
+"company": "Linkerbot (灵心巧手)",
+"company_website": "linkerbot.cn",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-alexander-shpunt",
+"name": "Alexander Shpunt",
+"role": "CEO, founder",
+"company": "Lyte",
+"company_website": "lyte.ai",
+"orgs": [
+"Apple",
+"PrimeSense"
+],
+"schools": []
+},
+{
+"id": "p-alexandr-wang",
+"name": "Alexandr Wang",
+"role": "Co-founder (CEO until June 2025)",
+"company": "Scale AI (Physical AI)",
+"company_website": "scale.com",
+"orgs": [
+"Quora",
+"Meta"
+],
+"schools": []
+},
+{
+"id": "p-alexandr-yarats",
+"name": "Alexandr Yarats",
+"role": "Head of Search",
+"company": "Perplexity",
+"company_website": "perplexity.ai",
+"orgs": [
+"Google",
+"Yandex"
+],
+"schools": [
+"Yandex School of Data Analysis"
+]
+},
+{
+"id": "p-alexandre-lebrun",
+"name": "Alexandre LeBrun",
+"role": "CEO, founder",
+"company": "AMI Labs",
+"company_website": "",
+"orgs": [
+"Nabla",
+"Meta"
+],
+"schools": []
+},
+{
+"id": "p-ali-agha",
+"name": "Ali Agha",
+"role": "Co-founder and CEO",
+"company": "FieldAI",
+"company_website": "fieldai.com",
+"orgs": [
+"NASA JPL",
+"Qualcomm Research"
+],
+"schools": [
+"MIT"
+]
+},
+{
+"id": "p-ali-kashani",
+"name": "Ali Kashani",
+"role": "CEO",
+"company": "Serve Robotics",
+"company_website": "serverobotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-aman-sanger",
+"name": "Aman Sanger",
+"role": "Co-founder",
+"company": "Anysphere (Cursor)",
+"company_website": "cursor.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-amit-jain",
+"name": "Amit Jain",
+"role": "CEO, founder",
+"company": "Luma AI",
+"company_website": "lumalabs.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-an-ziwei",
+"name": "An Ziwei",
+"role": "COO · Board secretary, founder",
+"company": "Leju Robotics (乐聚机器人)",
+"company_website": "lejurobot.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-anastasis-germanidis",
+"name": "Anastasis Germanidis",
+"role": "Co-founder and CTO",
+"company": "Runway",
+"company_website": "runwayml.com",
+"orgs": [],
+"schools": [
+"NYU"
+]
+},
+{
+"id": "p-andrea-thomaz",
+"name": "Andrea Thomaz",
+"role": "CEO, founder",
+"company": "Diligent Robotics",
+"company_website": "diligentrobots.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-andrew-barry",
+"name": "Andrew Barry",
+"role": "Co-founder and CTO",
+"company": "Generalist AI",
+"company_website": "generalistai.com",
+"orgs": [
+"Boston Dynamics"
+],
+"schools": []
+},
+{
+"id": "p-andrew-feldman",
+"name": "Andrew Feldman",
+"role": "CEO",
+"company": "Cerebras Systems",
+"company_website": "cerebras.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-andrew-liang",
+"name": "Andrew Liang",
+"role": "Co-founder",
+"company": "Built Robotics",
+"company_website": "builtrobotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-andrew-lien",
+"name": "Andrew Lien",
+"role": "VP of Product",
+"company": "Path Robotics",
+"company_website": "path-robotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-andrew-reiter",
+"name": "Andrew Reiter",
+"role": "Co-founder",
+"company": "Shield AI",
+"company_website": "shield.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-andrew-schaap",
+"name": "Andrew Schaap",
+"role": "CEO, founder",
+"company": "Aligned Data Centers",
+"company_website": "aligneddc.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-andy-lonsberry",
+"name": "Andy Lonsberry",
+"role": "Co-founder and CEO",
+"company": "Path Robotics",
+"company_website": "path-robotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-andy-lowery",
+"name": "Andy Lowery",
+"role": "CEO, founder",
+"company": "Epirus",
+"company_website": "epirusinc.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-andy-marchese",
+"name": "Andy Marchese",
+"role": "Founding Head of Hardware",
+"company": "Walden Robotics",
+"company_website": "waldenrobotics.com",
+"orgs": [
+"Amazon"
+],
+"schools": []
+},
+{
+"id": "p-andy-zeng",
+"name": "Andy Zeng",
+"role": "Co-founder and Chief Scientist",
+"company": "Generalist AI",
+"company_website": "generalistai.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-anirudh-devgan",
+"name": "Anirudh Devgan",
+"role": "CEO",
+"company": "Cadence Design Systems",
+"company_website": "cadence.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-anthony-hu",
+"name": "Anthony Hu",
+"role": "Researcher, equal-contribution lead author of MIRA",
+"company": "General Intuition",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-apeksha-kumavat",
+"name": "Apeksha Kumavat",
+"role": "Chief Engineer and co-founder",
+"company": "Gatik",
+"company_website": "gatik.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-ariana-eisenstein",
+"name": "Ariana Eisenstein",
+"role": "Co-founder",
+"company": "Pickle Robot",
+"company_website": "picklerobot.com",
+"orgs": [
+"Leaf Labs"
+],
+"schools": [
+"MIT"
+]
+},
+{
+"id": "p-ariyan-kabir",
+"name": "Ariyan Kabir",
+"role": "CEO, founder",
+"company": "GrayMatter Robotics",
+"company_website": "graymatter-robotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-arjun-narang",
+"name": "Arjun Narang",
+"role": "CTO and co-founder",
+"company": "Gatik",
+"company_website": "gatik.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-arjun-sethi",
+"name": "Arjun Sethi",
+"role": "Co-founder",
+"company": "Foundation",
+"company_website": "foundation.bot",
+"orgs": [
+"Tribe Capital",
+"Kraken"
+],
+"schools": []
+},
+{
+"id": "p-arman-hajati",
+"name": "Arman Hajati",
+"role": "Chief Technology Officer",
+"company": "Lyte",
+"company_website": "lyte.ai",
+"orgs": [
+"Apple"
+],
+"schools": [
+"University of Tehran"
+]
+},
+{
+"id": "p-armor-harris",
+"name": "Armor Harris",
+"role": "SVP, Aircraft",
+"company": "Shield AI",
+"company_website": "shield.ai",
+"orgs": [
+"SpaceX"
+],
+"schools": [
+"Boston University"
+]
+},
+{
+"id": "p-arvind-jain",
+"name": "Arvind Jain",
+"role": "CEO, founder",
+"company": "Glean",
+"company_website": "glean.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-axel-meier",
+"name": "Axel Meier",
+"role": "Interim CEO",
+"company": "Fluence Energy",
+"company_website": "fluenceenergy.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-bai-peng",
+"name": "Bai Peng (白鹏)",
+"role": "President and Executive Chairman",
+"company": "Hua Hong Semiconductor (华虹半导体)",
+"company_website": "huahong.com.cn",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-barbara-humpton",
+"name": "Barbara Humpton",
+"role": "CEO",
+"company": "USA Rare Earth",
+"company_website": "usare.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-ben-thompson",
+"name": "Ben Thompson",
+"role": "VP, Hardware",
+"company": "Skydio",
+"company_website": "skydio.com",
+"orgs": [
+"Tesla",
+"Northrop Grumman"
+],
+"schools": []
+},
+{
+"id": "p-bernt-ivind-b-rnich",
+"name": "Bernt Øivind Børnich",
+"role": "Founder and CEO",
+"company": "1X Technologies",
+"company_website": "1x.tech",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-bijan-nowroozi",
+"name": "Bijan Nowroozi",
+"role": "Head of Ecosystem Development",
+"company": "Lightmatter",
+"company_website": "lightmatter.co",
+"orgs": [
+"JVCKENWOOD",
+"Samsung",
+"Nortel"
+],
+"schools": [
+"University of Texas at Austin"
+]
+},
+{
+"id": "p-bill-brennan",
+"name": "Bill Brennan",
+"role": "CEO",
+"company": "Credo Technology",
+"company_website": "credosemi.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-bo-marr",
+"name": "Bo Marr",
+"role": "Co-founder and CTO",
+"company": "CHAOS Industries",
+"company_website": "chaos.industries",
+"orgs": [
+"Epirus",
+"Raytheon"
+],
+"schools": []
+},
+{
+"id": "p-bob-mumgaard",
+"name": "Bob Mumgaard",
+"role": "Co-founder & CEO",
+"company": "Commonwealth Fusion Systems",
+"company_website": "cfs.energy",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-boris-sofman",
+"name": "Boris Sofman",
+"role": "Co-founder and CEO",
+"company": "Bedrock Robotics",
+"company_website": "bedrockrobotics.com",
+"orgs": [
+"Waymo"
+],
+"schools": []
+},
+{
+"id": "p-brad-bogolea",
+"name": "Brad Bogolea",
+"role": "CEO, founder",
+"company": "Simbe",
+"company_website": "simbe.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-brad-dwyer",
+"name": "Brad Dwyer",
+"role": "Co-founder",
+"company": "Roboflow",
+"company_website": "roboflow.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-brad-porter",
+"name": "Brad Porter",
+"role": "CEO, founder",
+"company": "Collaborative Robotics",
+"company_website": "co.bot",
+"orgs": [
+"Amazon"
+],
+"schools": []
+},
+{
+"id": "p-brad-squicciarini",
+"name": "Brad Squicciarini",
+"role": "Co-founder",
+"company": "Coco Robotics",
+"company_website": "cocodelivery.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-brandon-tseng",
+"name": "Brandon Tseng",
+"role": "Co-founder and President",
+"company": "Shield AI",
+"company_website": "shield.ai",
+"orgs": [
+"US Navy SEALs"
+],
+"schools": []
+},
+{
+"id": "p-bret-taylor",
+"name": "Bret Taylor",
+"role": "Co-founder",
+"company": "Sierra",
+"company_website": "sierra.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-brett-adcock",
+"name": "Brett Adcock",
+"role": "Founder and CEO",
+"company": "Figure AI",
+"company_website": "figure.ai",
+"orgs": [
+"Archer Aviation",
+"Vettery",
+"Hark"
+],
+"schools": []
+},
+{
+"id": "p-brian-schimpf",
+"name": "Brian Schimpf",
+"role": "Co-founder and CEO",
+"company": "Anduril",
+"company_website": "anduril.com",
+"orgs": [
+"Palantir"
+],
+"schools": []
+},
+{
+"id": "p-burhan-muzaffar",
+"name": "Burhan Muzaffar",
+"role": "VP of Vehicle Autonomy and Head of Robotics",
+"company": "Anduril",
+"company_website": "anduril.com",
+"orgs": [
+"Aurora",
+"Hitachi Vantara",
+"United Launch Alliance"
+],
+"schools": []
+},
+{
+"id": "p-cj-johnston",
+"name": "CJ Johnston",
+"role": "VP, Hardware Ops",
+"company": "Skydio",
+"company_website": "skydio.com",
+"orgs": [
+"Honda",
+"Apple",
+"3D Robotics"
+],
+"schools": []
+},
+{
+"id": "p-cai-yingpeng",
+"name": "Cai Yingpeng (蔡颖鹏)",
+"role": "Founder and CEO",
+"company": "Inspire Robots (因时机器人)",
+"company_website": "inspire-robots.com",
+"orgs": [
+"Earlier ODM custom-robot company"
+],
+"schools": [
+"Beihang"
+]
+},
+{
+"id": "p-cao-xudong",
+"name": "Cao Xudong",
+"role": "CEO",
+"company": "Momenta (魔门塔)",
+"company_website": "momenta.cn",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-cao-yunan",
+"name": "Cao Yunan (曹宇男)",
+"role": "CEO, founder",
+"company": "Elite Robots (艾利特机器人)",
+"company_website": "eliterobots.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-ce-zhang",
+"name": "Ce Zhang",
+"role": "CTO, founder",
+"company": "Together AI",
+"company_website": "together.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-chad-mccoy",
+"name": "Chad McCoy",
+"role": "Co-founder",
+"company": "Firestorm Labs",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-chang-lin",
+"name": "Chang Lin",
+"role": "President, founder",
+"company": "Leju Robotics (乐聚机器人)",
+"company_website": "lejurobot.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-charles-liang",
+"name": "Charles Liang",
+"role": "CEO",
+"company": "Super Micro Computer",
+"company_website": "supermicro.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-chase-lochmiller",
+"name": "Chase Lochmiller",
+"role": "CEO, founder",
+"company": "Crusoe",
+"company_website": "crusoe.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-chelsea-finn",
+"name": "Chelsea Finn",
+"role": "Co-founder",
+"company": "Physical Intelligence",
+"company_website": "pi.website",
+"orgs": [
+"Stanford"
+],
+"schools": []
+},
+{
+"id": "p-chen-chunyu",
+"name": "Chen Chunyu (陈春玉)",
+"role": "Co-founder & CTO",
+"company": "MagicLab (魔法原子)",
+"company_website": "magiclab.top",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-chen-jianyu",
+"name": "Chen Jianyu",
+"role": "Founder · CEO",
+"company": "Robot Era (星动纪元)",
+"company_website": "robotera.com",
+"orgs": [],
+"schools": [
+"Tsinghua",
+"UC Berkeley"
+]
+},
+{
+"id": "p-chen-jinghe",
+"name": "Chen Jinghe",
+"role": "Chairman",
+"company": "Zijin Mining (紫金矿业)",
+"company_website": "zjky.cn",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-chen-liquan",
+"name": "Chen Liquan",
+"role": "Co-founder",
+"company": "WeLion New Energy (卫蓝新能源)",
+"company_website": "solidstatelion.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-chen-mian",
+"name": "Chen Mian",
+"role": "CEO, founder",
+"company": "Evoken (演语科技 · Lovart / LiblibAI)",
+"company_website": "lovart.ai",
+"orgs": [
+"ByteDance",
+"Dingdong Maicai",
+"Didi"
+],
+"schools": [
+"Southeast University"
+]
+},
+{
+"id": "p-chen-nanxiang",
+"name": "Chen Nanxiang",
+"role": "Chairman and CEO, founder",
+"company": "YMTC (长江存储)",
+"company_website": "ymtc.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-chen-tianshi",
+"name": "Chen Tianshi",
+"role": "Chairman and CEO",
+"company": "Cambricon (寒武纪)",
+"company_website": "cambricon.com",
+"orgs": [],
+"schools": [
+"USTC"
+]
+},
+{
+"id": "p-chen-weiliang",
+"name": "Chen Weiliang",
+"role": "Chairman and CEO",
+"company": "MetaX (沐曦股份)",
+"company_website": "metax-tech.com",
+"orgs": [
+"AMD"
+],
+"schools": [
+"Tsinghua"
+]
+},
+{
+"id": "p-chen-xi",
+"name": "Chen Xi (陈曦)",
+"role": "Head of company (runs operations since 2019), founder",
+"company": "Tianji Robotics",
+"company_website": "",
+"orgs": [
+"Changying Precision"
+],
+"schools": [
+"Cambridge"
+]
+},
+{
+"id": "p-chen-xiaozhi",
+"name": "Chen Xiaozhi (陈晓智)",
+"role": "Chief AI Technology Officer",
+"company": "Zhuoyu Technology (卓驭科技)",
+"company_website": "zyt.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-chen-yilun",
+"name": "Chen Yilun (陈亦伦)",
+"role": "Founder and CEO",
+"company": "TARS Robotics (它石智航)",
+"company_website": "",
+"orgs": [
+"Huawei",
+"DJI"
+],
+"schools": []
+},
+{
+"id": "p-chen-yuqi",
+"name": "Chen Yuqi (陈宇奇)",
+"role": "Founder & CEO",
+"company": "Hai Robotics (海柔创新)",
+"company_website": "hairobotics.com",
+"orgs": [],
+"schools": [
+"Hong Kong PolyU"
+]
+},
+{
+"id": "p-cheng-chi",
+"name": "Cheng Chi",
+"role": "Co-founder",
+"company": "Sunday",
+"company_website": "sunday.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-cheng-hao",
+"name": "Cheng Hao (程昊)",
+"role": "Founder & CEO",
+"company": "Booster Robotics (加速进化)",
+"company_website": "booster.tech",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-chirag-shah",
+"name": "Chirag Shah",
+"role": "VP of Software",
+"company": "Apptronik",
+"company_website": "apptronik.com",
+"orgs": [
+"Amazon"
+],
+"schools": []
+},
+{
+"id": "p-chris-dolan",
+"name": "Chris Dolan",
+"role": "Chief Data Center Officer",
+"company": "Crusoe",
+"company_website": "crusoe.ai",
+"orgs": [
+"365 Main"
+],
+"schools": [
+"The Catholic University of America"
+]
+},
+{
+"id": "p-chris-levesque",
+"name": "Chris Levesque",
+"role": "President & CEO, founder",
+"company": "TerraPower",
+"company_website": "terrapower.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-chris-mulder",
+"name": "Chris Mulder",
+"role": "Researcher, equal-contribution lead author of MIRA",
+"company": "General Intuition",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-chris-olah",
+"name": "Chris Olah",
+"role": "Co-founder and Interpretability Research Lead",
+"company": "Anthropic",
+"company_website": "anthropic.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-chris-pihl",
+"name": "Chris Pihl",
+"role": "Co-founder and CTO",
+"company": "Helion Energy",
+"company_website": "helionenergy.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-chris-power",
+"name": "Chris Power",
+"role": "Founder and CEO",
+"company": "Hadrian",
+"company_website": "hadrian.co",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-chris-urmson",
+"name": "Chris Urmson",
+"role": "CEO",
+"company": "Aurora Innovation",
+"company_website": "aurora.tech",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-chris-zhu",
+"name": "Chris Zhu",
+"role": "Co-founder",
+"company": "Etched",
+"company_website": "etched.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-christian-gutierrez",
+"name": "Christian Gutierrez",
+"role": "SVP, Hivemind",
+"company": "Shield AI",
+"company_website": "shield.ai",
+"orgs": [
+"US Air Force",
+"Lockheed Martin"
+],
+"schools": [
+"University of Houston"
+]
+},
+{
+"id": "p-christopher-reynolds",
+"name": "Christopher Reynolds",
+"role": "Vice President, Core Technology",
+"company": "Form Energy",
+"company_website": "formenergy.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-cl-ment-delangue",
+"name": "Clément Delangue",
+"role": "Co-founder and CEO",
+"company": "Hugging Face LeRobot",
+"company_website": "huggingface.co",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-colin-campbell",
+"name": "Colin Campbell",
+"role": "CTO",
+"company": "Redwood Materials",
+"company_website": "redwoodmaterials.com",
+"orgs": [
+"Tesla"
+],
+"schools": []
+},
+{
+"id": "p-crist-bal-valenzuela",
+"name": "Cristóbal Valenzuela",
+"role": "Co-founder and CEO",
+"company": "Runway",
+"company_website": "runwayml.com",
+"orgs": [],
+"schools": [
+"NYU"
+]
+},
+{
+"id": "p-dan-chu",
+"name": "Dan Chu",
+"role": "Chief Product Officer",
+"company": "Apptronik",
+"company_website": "apptronik.com",
+"orgs": [
+"Waymo",
+"23andMe"
+],
+"schools": []
+},
+{
+"id": "p-dan-fu",
+"name": "Dan Fu",
+"role": "VP of Kernels",
+"company": "Together AI",
+"company_website": "together.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-dan-magy",
+"name": "Dan Magy",
+"role": "Co-founder and CEO",
+"company": "Firestorm Labs",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-dan-paluska",
+"name": "Dan Paluska",
+"role": "Co-founder",
+"company": "Pickle Robot",
+"company_website": "picklerobot.com",
+"orgs": [
+"Leaf Labs"
+],
+"schools": [
+"MIT"
+]
+},
+{
+"id": "p-daniel-gross",
+"name": "Daniel Gross",
+"role": "Co-founder",
+"company": "Safe Superintelligence (SSI)",
+"company_website": "ssi.inc",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-daniel-levy",
+"name": "Daniel Levy",
+"role": "Co-founder",
+"company": "Safe Superintelligence (SSI)",
+"company_website": "ssi.inc",
+"orgs": [
+"OpenAI"
+],
+"schools": []
+},
+{
+"id": "p-dario-amodei",
+"name": "Dario Amodei",
+"role": "CEO, founder",
+"company": "Anthropic",
+"company_website": "anthropic.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-dave-ferguson",
+"name": "Dave Ferguson",
+"role": "Co-founder and President",
+"company": "Nuro",
+"company_website": "nuro.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-dave-johnson",
+"name": "Dave Johnson",
+"role": "Chief Product Officer",
+"company": "Walden Robotics",
+"company_website": "waldenrobotics.com",
+"orgs": [
+"Draper",
+"Dexai Robotics"
+],
+"schools": []
+},
+{
+"id": "p-dave-reeder",
+"name": "Dave Reeder",
+"role": "CEO",
+"company": "Entegris",
+"company_website": "entegris.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-dave-rosa",
+"name": "Dave Rosa",
+"role": "CEO",
+"company": "Intuitive Surgical",
+"company_website": "intuitive.com",
+"orgs": [
+"Intuitive"
+],
+"schools": []
+},
+{
+"id": "p-dave-ward",
+"name": "Dave Ward",
+"role": "President, Product and Engineering",
+"company": "Lambda",
+"company_website": "lambda.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-david-fan",
+"name": "David Fan",
+"role": "Co-founder and CTO",
+"company": "FieldAI",
+"company_website": "fieldai.com",
+"orgs": [
+"NASA JPL"
+],
+"schools": [
+"Georgia Tech"
+]
+},
+{
+"id": "p-david-goeckeler",
+"name": "David Goeckeler",
+"role": "CEO",
+"company": "Sandisk",
+"company_website": "sandisk.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-david-kirtley",
+"name": "David Kirtley",
+"role": "Co-founder & CEO",
+"company": "Helion Energy",
+"company_website": "helionenergy.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-david-li",
+"name": "David Li",
+"role": "Presumed co-founder",
+"company": "Sharpa",
+"company_website": "sharpa.com",
+"orgs": [
+"Hesai Technology"
+],
+"schools": [
+"Tsinghua",
+"UIUC"
+]
+},
+{
+"id": "p-david-liu",
+"name": "David Liu",
+"role": "Co-founder and CEO",
+"company": "PlusAI",
+"company_website": "plus.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-david-reger",
+"name": "David Reger",
+"role": "Founder and CEO",
+"company": "NEURA Robotics",
+"company_website": "neura-robotics.com",
+"orgs": [
+"Mabi AG"
+],
+"schools": []
+},
+{
+"id": "p-dean-leitersdorf",
+"name": "Dean Leitersdorf",
+"role": "Co-founder and CEO",
+"company": "Decart",
+"company_website": "decart.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-deepak-pathak",
+"name": "Deepak Pathak",
+"role": "Co-founder and CEO",
+"company": "Skild AI",
+"company_website": "skild.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-deng-taihua",
+"name": "Deng Taihua",
+"role": "Co-founder and CEO",
+"company": "AgiBot",
+"company_website": "agibot.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-denis-yarats",
+"name": "Denis Yarats",
+"role": "Co-founder and CTO",
+"company": "Perplexity",
+"company_website": "perplexity.ai",
+"orgs": [
+"Meta",
+"Quora",
+"Microsoft"
+],
+"schools": [
+"Belarusian State University",
+"NYU"
+]
+},
+{
+"id": "p-ding-wenchao",
+"name": "Ding Wenchao (丁文超)",
+"role": "Chief scientist, founder",
+"company": "TARS Robotics (它石智航)",
+"company_website": "",
+"orgs": [
+"Huawei"
+],
+"schools": []
+},
+{
+"id": "p-ding-zhao",
+"name": "Ding Zhao",
+"role": "Co-founder",
+"company": "SafeWorld",
+"company_website": "safeworld.ai",
+"orgs": [
+"Google DeepMind"
+],
+"schools": []
+},
+{
+"id": "p-dino-mavrookas",
+"name": "Dino Mavrookas",
+"role": "Co-founder and CEO",
+"company": "Saronic",
+"company_website": "saronic.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-don-burnette",
+"name": "Don Burnette",
+"role": "CEO",
+"company": "Kodiak AI",
+"company_website": "kodiak.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-dong-boyu",
+"name": "Dong Boyu (董博宇)",
+"role": "President",
+"company": "NAURA Technology Group (北方华创)",
+"company_website": "naura.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-dong-zengping",
+"name": "Dong Zengping",
+"role": "Founder, Chairman and General Manager",
+"company": "Sieyuan Electric (思源电气)",
+"company_website": "sieyuan.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-doug-bernauer",
+"name": "Doug Bernauer",
+"role": "Founder & CEO",
+"company": "Radiant Industries",
+"company_website": "radiantnuclear.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-doug-field",
+"name": "Doug Field",
+"role": "President",
+"company": "Mind Robotics",
+"company_website": "mindrobotics.com",
+"orgs": [
+"Ford",
+"Apple",
+"Tesla"
+],
+"schools": []
+},
+{
+"id": "p-doug-lambert",
+"name": "Doug Lambert",
+"role": "Co-founder and COO",
+"company": "Saronic",
+"company_website": "saronic.com",
+"orgs": [
+"Terradepth",
+"Liquid Robotics"
+],
+"schools": [
+"Lehigh University"
+]
+},
+{
+"id": "p-drew-baglino",
+"name": "Drew Baglino",
+"role": "Founder & CEO",
+"company": "Heron Power",
+"company_website": "heronpower.com",
+"orgs": [
+"Tesla"
+],
+"schools": []
+},
+{
+"id": "p-du-lijun",
+"name": "Du Lijun",
+"role": "President, founder",
+"company": "SiCarrier (新凯来)",
+"company_website": "sicarrier.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-eddy-xu",
+"name": "Eddy Xu",
+"role": "Founder",
+"company": "Build AI",
+"company_website": "build.ai",
+"orgs": [
+"Omega Robotics"
+],
+"schools": [
+"Columbia"
+]
+},
+{
+"id": "p-edward-bryner",
+"name": "Edward Bryner",
+"role": "Chief Technology Officer",
+"company": "Gecko Robotics",
+"company_website": "",
+"orgs": [],
+"schools": [
+"Johns Hopkins University"
+]
+},
+{
+"id": "p-edward-mehr",
+"name": "Edward Mehr",
+"role": "CEO, founder",
+"company": "Machina Labs",
+"company_website": "machinalabs.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-ekin-dogus-cubuk",
+"name": "Ekin Dogus Cubuk",
+"role": "Co-founder",
+"company": "Periodic Labs",
+"company_website": "",
+"orgs": [
+"Google DeepMind"
+],
+"schools": []
+},
+{
+"id": "p-eliot-horowitz",
+"name": "Eliot Horowitz",
+"role": "Founder and CEO",
+"company": "Viam",
+"company_website": "viam.com",
+"orgs": [
+"MongoDB"
+],
+"schools": []
+},
+{
+"id": "p-eloi-alonso",
+"name": "Eloi Alonso",
+"role": "Co-founder",
+"company": "General Intuition",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-elon-musk",
+"name": "Elon Musk",
+"role": "CEO, founder",
+"company": "xAI",
+"company_website": "x.ai",
+"orgs": [
+"SpaceX",
+"Tesla"
+],
+"schools": []
+},
+{
+"id": "p-elvis-nava",
+"name": "Elvis Nava",
+"role": "Co-founder and CTO",
+"company": "Mimic",
+"company_website": "mimicrobotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-emil-ernerfeldt",
+"name": "Emil Ernerfeldt",
+"role": "Co-founder and CTO",
+"company": "Rerun",
+"company_website": "rerun.io",
+"orgs": [
+"egui"
+],
+"schools": []
+},
+{
+"id": "p-eric-demarco",
+"name": "Eric DeMarco",
+"role": "CEO",
+"company": "Kratos Defense & Security Solutions",
+"company_website": "kratosdefense.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-eric-jing",
+"name": "Eric Jing",
+"role": "CEO, founder",
+"company": "Genspark",
+"company_website": "genspark.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-eric-krotkov",
+"name": "Eric Krotkov",
+"role": "Lead, strategy and business development, FieldAI Federal",
+"company": "FieldAI",
+"company_website": "fieldai.com",
+"orgs": [
+"DARPA"
+],
+"schools": []
+},
+{
+"id": "p-eric-landau",
+"name": "Eric Landau",
+"role": "Co-founder and CTO",
+"company": "Encord",
+"company_website": "encord.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-eric-ryan-chan",
+"name": "Eric Ryan Chan",
+"role": "Chief Science Officer",
+"company": "Rhoda AI",
+"company_website": "",
+"orgs": [
+"World Labs"
+],
+"schools": []
+},
+{
+"id": "p-erwan-menard",
+"name": "Erwan Menard",
+"role": "SVP, Product Management",
+"company": "Crusoe",
+"company_website": "crusoe.ai",
+"orgs": [
+"Google",
+"Elastifile",
+"Alcatel"
+],
+"schools": []
+},
+{
+"id": "p-etienne-lacroix",
+"name": "Etienne Lacroix",
+"role": "Co-founder and CEO",
+"company": "Vention",
+"company_website": "vention.io",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-evan-beard",
+"name": "Evan Beard",
+"role": "CEO, founder",
+"company": "Standard Bots",
+"company_website": "standardbots.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-eyal-rond",
+"name": "Eyal Rond",
+"role": "Vice President, AI and Computer Vision",
+"company": "RealSense",
+"company_website": "realsenseai.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-fabian-g-ra",
+"name": "Fabian Güra",
+"role": "VP, Foundation Models",
+"company": "Odyssey",
+"company_website": "odyssey.systems",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-fang-bing",
+"name": "Fang Bing (房冰)",
+"role": "Co-founder",
+"company": "Hai Robotics (海柔创新)",
+"company_website": "hairobotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-frank-wang-tao",
+"name": "Frank Wang Tao (汪滔)",
+"role": "Founder and CEO",
+"company": "DJI (大疆创新)",
+"company_website": "dji.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-fran-ois-gigu-re",
+"name": "François Giguère",
+"role": "Chief Technology Officer",
+"company": "Vention",
+"company_website": "vention.io",
+"orgs": [
+"GE"
+],
+"schools": [
+"McGill University and Queen's University"
+]
+},
+{
+"id": "p-fred-shentu",
+"name": "Fred Shentu",
+"role": "Co-founder and CTO",
+"company": "XDOF",
+"company_website": "xdof.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-gabe-pereyra",
+"name": "Gabe Pereyra",
+"role": "Co-founder",
+"company": "Harvey",
+"company_website": "harvey.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-gan-pin",
+"name": "Gan Pin",
+"role": "Chairman, founder",
+"company": "SMEE (上海微电子)",
+"company_website": "smee.com.cn",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-gao-guangrong",
+"name": "Gao Guangrong",
+"role": "Founder and Chairman",
+"company": "Eoptolink (新易盛)",
+"company_website": "eoptolink.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-gao-jiyang",
+"name": "Gao Jiyang",
+"role": "Co-founder · CEO",
+"company": "Galaxea AI (星海图)",
+"company_website": "galaxea-ai.com",
+"orgs": [],
+"schools": [
+"Tsinghua",
+"USC"
+]
+},
+{
+"id": "p-gary-dickerson",
+"name": "Gary Dickerson",
+"role": "CEO",
+"company": "Applied Materials",
+"company_website": "appliedmaterials.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-gautam-narang",
+"name": "Gautam Narang",
+"role": "Co-founder and CEO",
+"company": "Gatik",
+"company_website": "gatik.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-gavin-uberti",
+"name": "Gavin Uberti",
+"role": "CEO, founder",
+"company": "Etched",
+"company_website": "etched.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-george-votroubek",
+"name": "George Votroubek",
+"role": "Co-founder and Chief Scientist",
+"company": "Helion Energy",
+"company_website": "helionenergy.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-gerald-yin",
+"name": "Gerald Yin (尹志尧)",
+"role": "Chairman and CEO",
+"company": "AMEC (中微公司)",
+"company_website": "amec-inc.com",
+"orgs": [
+"Lam Research",
+"Applied Materials"
+],
+"schools": []
+},
+{
+"id": "p-gil-amid",
+"name": "Gil Amid",
+"role": "Co-founder",
+"company": "Foretellix",
+"company_website": "foretellix.com",
+"orgs": [
+"Intel",
+"Cadence Design Systems"
+],
+"schools": []
+},
+{
+"id": "p-giordano-albertazzi",
+"name": "Giordano Albertazzi",
+"role": "CEO",
+"company": "Vertiv",
+"company_website": "vertiv.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-gong-jiaqin",
+"name": "Gong Jiaqin (龚槚钦)",
+"role": "Co-founder",
+"company": "XAG (极飞科技)",
+"company_website": "xa.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-gopal-hegde",
+"name": "Gopal Hegde",
+"role": "Senior Vice President of Hardware Engineering",
+"company": "d-Matrix",
+"company_website": "d-matrix.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-goutham-subramanian",
+"name": "Goutham Subramanian",
+"role": "VP of Software",
+"company": "Saronic",
+"company_website": "saronic.com",
+"orgs": [
+"Anduril"
+],
+"schools": []
+},
+{
+"id": "p-gu-jie",
+"name": "Gu Jie",
+"role": "Founder · CEO",
+"company": "Fourier (傅利叶)",
+"company_website": "fftai.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-gu-shitao",
+"name": "Gu Shitao (顾诗韬)",
+"role": "Co-founder",
+"company": "MagicLab (魔法原子)",
+"company_website": "magiclab.top",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-guo-cong",
+"name": "Guo Cong (郭璁)",
+"role": "Chief Technology Officer",
+"company": "Pudu Robotics (普渡机器人)",
+"company_website": "pudurobotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-guo-houyang",
+"name": "Guo Houyang",
+"role": "Founder",
+"company": "Nova Fusion (诺瓦聚变)",
+"company_website": "",
+"orgs": [
+"ENN Group",
+"Energy Singularity"
+],
+"schools": []
+},
+{
+"id": "p-guo-yandong",
+"name": "Guo Yandong",
+"role": "Founder · CEO",
+"company": "AI² Robotics (智平方)",
+"company_website": "",
+"orgs": [
+"Microsoft",
+"XPeng",
+"OPPO"
+],
+"schools": []
+},
+{
+"id": "p-guy-halperin",
+"name": "Guy Halperin",
+"role": "Vice President, Head of R&D",
+"company": "RealSense",
+"company_website": "realsenseai.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-han-fengtao",
+"name": "Han Fengtao",
+"role": "Founder",
+"company": "Spirit AI (千寻智能)",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-hao-zheng",
+"name": "Hao Zheng",
+"role": "Co-Founder and CTO",
+"company": "PlusAI",
+"company_website": "plus.ai",
+"orgs": [
+"Yahoo",
+"Zynga",
+"Ztelic"
+],
+"schools": [
+"University of Wisconsin-Madison"
+]
+},
+{
+"id": "p-haviv-ilan",
+"name": "Haviv Ilan",
+"role": "CEO",
+"company": "Texas Instruments",
+"company_website": "ti.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-he-xiaopeng",
+"name": "He Xiaopeng",
+"role": "CEO, founder",
+"company": "XPENG Robotics (Dogotix · 小鹏机器人)",
+"company_website": "xpeng.com",
+"orgs": [
+"XPeng Motors"
+],
+"schools": []
+},
+{
+"id": "p-hock-tan",
+"name": "Hock Tan",
+"role": "CEO",
+"company": "Broadcom",
+"company_website": "broadcom.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-hu-debo",
+"name": "Hu Debo (胡德波)",
+"role": "Co-founder & CEO",
+"company": "Kepler Robotics (开普勒机器人)",
+"company_website": "gotokepler.com",
+"orgs": [
+"Huawei",
+"ZTE"
+],
+"schools": []
+},
+{
+"id": "p-hu-meixiao",
+"name": "Hu Meixiao (胡梅晓)",
+"role": "Chairman",
+"company": "Aerospace CH UAV (航天彩虹)",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-huang-guan",
+"name": "Huang Guan (黄冠)",
+"role": "Founder and CEO",
+"company": "GigaAI (极佳科技)",
+"company_website": "",
+"orgs": [
+"Horizon Robotics",
+"Jianzhi Robotics",
+"Microsoft"
+],
+"schools": [
+"Tsinghua"
+]
+},
+{
+"id": "p-huazhi-hu",
+"name": "Huazhi Hu",
+"role": "Founder, Chairman and CEO",
+"company": "EHang (亿航智能)",
+"company_website": "ehang.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-hyungmok-son",
+"name": "Hyungmok Son",
+"role": "Co-founder and CTO",
+"company": "Config",
+"company_website": "config.inc",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-ian-muceus",
+"name": "Ian Muceus",
+"role": "Co-founder and CTO",
+"company": "Firestorm Labs",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-ignacio-sanz-pastor",
+"name": "Ignacio Sanz-Pastor",
+"role": "General Manager, Aechelon",
+"company": "Shield AI",
+"company_website": "shield.ai",
+"orgs": [
+"Aechelon Technology"
+],
+"schools": []
+},
+{
+"id": "p-igor-kulakov",
+"name": "Igor Kulakov",
+"role": "CEO, founder",
+"company": "MicroFactory",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-ilan-ofek",
+"name": "Ilan Ofek",
+"role": "Vice President, New Product Introduction and Manufacturing",
+"company": "RealSense",
+"company_website": "realsenseai.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-ilya-sutskever",
+"name": "Ilya Sutskever",
+"role": "Co-founder",
+"company": "Safe Superintelligence (SSI)",
+"company_website": "ssi.inc",
+"orgs": [
+"OpenAI"
+],
+"schools": []
+},
+{
+"id": "p-ioannis-antonoglou",
+"name": "Ioannis Antonoglou",
+"role": "Co-founder",
+"company": "Reflection AI",
+"company_website": "reflection.ai",
+"orgs": [
+"Google DeepMind"
+],
+"schools": []
+},
+{
+"id": "p-j-clay-sell",
+"name": "J. Clay Sell",
+"role": "CEO, founder",
+"company": "X-energy",
+"company_website": "x-energy.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-jb-straubel",
+"name": "JB Straubel",
+"role": "Founder & CEO",
+"company": "Redwood Materials",
+"company_website": "redwoodmaterials.com",
+"orgs": [
+"Tesla"
+],
+"schools": []
+},
+{
+"id": "p-jack-bang",
+"name": "Jack Bang",
+"role": "Co-founder and COO",
+"company": "Config",
+"company_website": "config.inc",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-jack-guo",
+"name": "Jack Guo",
+"role": "VP of Engineering, AI Platform",
+"company": "Nuro",
+"company_website": "nuro.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-jack-norbeck",
+"name": "Jack Norbeck",
+"role": "Co-founder",
+"company": "Fervo Energy",
+"company_website": "fervoenergy.com",
+"orgs": [],
+"schools": [
+"Stanford"
+]
+},
+{
+"id": "p-jacky-gu",
+"name": "Jacky Gu",
+"role": "Vice President",
+"company": "XPENG Robotics (Dogotix · 小鹏机器人)",
+"company_website": "xpeng.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-jacob-dewitte",
+"name": "Jacob DeWitte",
+"role": "CEO",
+"company": "Oklo",
+"company_website": "oklo.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-jagdeep-singh",
+"name": "Jagdeep Singh",
+"role": "CEO, founder",
+"company": "Rhoda AI",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-jake-loosararian",
+"name": "Jake Loosararian",
+"role": "CEO, founder",
+"company": "Gecko Robotics",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-james-peng",
+"name": "James Peng",
+"role": "CEO",
+"company": "Pony.ai (小马智行)",
+"company_website": "pony.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-james-yu",
+"name": "James Yu",
+"role": "Co-founder, Chairman and CEO",
+"company": "QCraft (轻舟智航)",
+"company_website": "qcraft.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-jared-kaplan",
+"name": "Jared Kaplan",
+"role": "Co-founder and Chief Science Officer",
+"company": "Anthropic",
+"company_website": "anthropic.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-jason-chong",
+"name": "Jason Chong",
+"role": "Co-founder",
+"company": "Mecka AI",
+"company_website": "mecka.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-jason-wang",
+"name": "Jason Wang",
+"role": "Co-founder and CEO",
+"company": "Hithium (海辰储能)",
+"company_website": "hithium.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-jay-chooi",
+"name": "Jay Chooi",
+"role": "Founder and CEO",
+"company": "Robocurve",
+"company_website": "robocurve.org",
+"orgs": [
+"MATS",
+"Amazon"
+],
+"schools": [
+"Harvard"
+]
+},
+{
+"id": "p-jayshree-ullal",
+"name": "Jayshree Ullal",
+"role": "CEO",
+"company": "Arista Networks",
+"company_website": "arista.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-jeff-bezos",
+"name": "Jeff Bezos",
+"role": "Co-founder and co-CEO",
+"company": "Project Prometheus",
+"company_website": "",
+"orgs": [
+"Amazon"
+],
+"schools": []
+},
+{
+"id": "p-jeff-cardenas",
+"name": "Jeff Cardenas",
+"role": "Co-founder and CEO",
+"company": "Apptronik",
+"company_website": "apptronik.com",
+"orgs": [
+"Human Centered Robotics Lab, UT Austin"
+],
+"schools": []
+},
+{
+"id": "p-jeff-hawke",
+"name": "Jeff Hawke",
+"role": "Co-founder and CTO",
+"company": "Odyssey",
+"company_website": "odyssey.systems",
+"orgs": [
+"Wayve"
+],
+"schools": []
+},
+{
+"id": "p-jeff-thompson",
+"name": "Jeff Thompson",
+"role": "CEO",
+"company": "Red Cat Holdings",
+"company_website": "redcat.red",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-jeff-wu",
+"name": "Jeff Wu (Wu Zuyu)",
+"role": "Founder and President",
+"company": "Hithium (海辰储能)",
+"company_website": "hithium.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-jerry-pratt",
+"name": "Jerry Pratt",
+"role": "CTO, founder",
+"company": "Persona AI",
+"company_website": "personainc.ai",
+"orgs": [
+"Figure AI"
+],
+"schools": []
+},
+{
+"id": "p-ji-yichao",
+"name": "Ji Yichao",
+"role": "Co-founder",
+"company": "Manus (Butterfly Effect)",
+"company_website": "manus.im",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-jia-pan",
+"name": "Jia Pan (潘佳)",
+"role": "Chief Scientist",
+"company": "LimX Dynamics (逐际动力)",
+"company_website": "limxdynamics.com",
+"orgs": [
+"UC Berkeley"
+],
+"schools": [
+"Tsinghua",
+"University of North Carolina at Chapel Hill"
+]
+},
+{
+"id": "p-jian-zhang",
+"name": "Jian Zhang",
+"role": "CEO, founder",
+"company": "Noah Medical",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-jiang-daxin",
+"name": "Jiang Daxin",
+"role": "CEO, founder",
+"company": "StepFun (阶跃星辰)",
+"company_website": "stepfun.com",
+"orgs": [
+"Microsoft"
+],
+"schools": []
+},
+{
+"id": "p-jiang-zheyuan",
+"name": "Jiang Zheyuan (姜哲源)",
+"role": "Founder and chairman",
+"company": "Noetix Robotics (松延动力)",
+"company_website": "",
+"orgs": [],
+"schools": [
+"Tsinghua"
+]
+},
+{
+"id": "p-jiao-guofang",
+"name": "Jiao Guofang",
+"role": "Co-founder",
+"company": "Biren Technology (壁仞科技)",
+"company_website": "birentech.com",
+"orgs": [
+"Huawei"
+],
+"schools": []
+},
+{
+"id": "p-jide-akinyode",
+"name": "Jide Akinyode",
+"role": "COO, founder",
+"company": "Persona AI",
+"company_website": "personainc.ai",
+"orgs": [
+"Nauticus Robotics"
+],
+"schools": []
+},
+{
+"id": "p-jim-anderson",
+"name": "Jim Anderson",
+"role": "CEO",
+"company": "Coherent",
+"company_website": "coherent.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-jim-burke",
+"name": "Jim Burke",
+"role": "President & CEO",
+"company": "Vistra",
+"company_website": "vistracorp.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-jitendra-mohan",
+"name": "Jitendra Mohan",
+"role": "CEO",
+"company": "Astera Labs",
+"company_website": "asteralabs.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-joe-dominguez",
+"name": "Joe Dominguez",
+"role": "President & CEO",
+"company": "Constellation Energy",
+"company_website": "constellationenergy.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-joe-romano",
+"name": "Joe Romano",
+"role": "Head of Software",
+"company": "Walden Robotics",
+"company_website": "waldenrobotics.com",
+"orgs": [
+"Berkshire Grey",
+"Kiva Systems"
+],
+"schools": []
+},
+{
+"id": "p-john-hopkins",
+"name": "John Hopkins",
+"role": "President & CEO",
+"company": "NuScale Power",
+"company_website": "nuscalepower.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-john-maslin",
+"name": "John Maslin",
+"role": "Founder and CEO",
+"company": "Vulcan Elements",
+"company_website": "vulcanelements.com",
+"orgs": [
+"US Navy",
+"Nuclear propulsion lab"
+],
+"schools": [
+"Harvard"
+]
+},
+{
+"id": "p-john-morgan",
+"name": "John Morgan",
+"role": "Head of Manufacturing",
+"company": "Saronic",
+"company_website": "saronic.com",
+"orgs": [
+"SpaceX"
+],
+"schools": []
+},
+{
+"id": "p-john-schulman",
+"name": "John Schulman",
+"role": "Co-founder",
+"company": "Thinking Machines Lab",
+"company_website": "thinkingmachines.ai",
+"orgs": [
+"OpenAI",
+"Anthropic"
+],
+"schools": []
+},
+{
+"id": "p-john-tenet",
+"name": "John Tenet",
+"role": "Co-founder and CEO",
+"company": "CHAOS Industries",
+"company_website": "chaos.industries",
+"orgs": [
+"Epirus",
+"8VC"
+],
+"schools": []
+},
+{
+"id": "p-jonathan-jia",
+"name": "Jonathan Jia",
+"role": "Co-founder and CTO",
+"company": "Build AI",
+"company_website": "build.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-joseph-nelson",
+"name": "Joseph Nelson",
+"role": "Co-founder and CEO",
+"company": "Roboflow",
+"company_website": "roboflow.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-josh-gao",
+"name": "Josh Gao",
+"role": "Co-founder and CEO",
+"company": "Mecka AI",
+"company_website": "mecka.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-josh-sheng-chen",
+"name": "Josh Sheng Chen",
+"role": "Founder and Executive Chairperson",
+"company": "VNET Group (世纪互联)",
+"company_website": "vnet.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-julien-chaumond",
+"name": "Julien Chaumond",
+"role": "Co-founder and CTO",
+"company": "Hugging Face LeRobot",
+"company_website": "huggingface.co",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-juraj-kabzan",
+"name": "Juraj Kabzan",
+"role": "VP, Autonomy",
+"company": "Skydio",
+"company_website": "skydio.com",
+"orgs": [
+"Ford",
+"Motional",
+"nuTonomy"
+],
+"schools": []
+},
+{
+"id": "p-justin-lopas",
+"name": "Justin Lopas",
+"role": "Co-founder & COO",
+"company": "Base Power",
+"company_website": "basepowercompany.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-kr-sridhar",
+"name": "KR Sridhar",
+"role": "Founder, Chairman & CEO",
+"company": "Bloom Energy",
+"company_website": "bloomenergy.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-kam-ghaffarian",
+"name": "Kam Ghaffarian",
+"role": "Founder & Executive Chairman",
+"company": "X-energy",
+"company_website": "x-energy.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-kamil-sindi",
+"name": "Kamil Sindi",
+"role": "CTO",
+"company": "Runway",
+"company_website": "runwayml.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-kamyar-ghasemipour",
+"name": "Kamyar Ghasemipour",
+"role": "Founding member of technical staff",
+"company": "Generalist AI",
+"company_website": "generalistai.com",
+"orgs": [
+"Google DeepMind"
+],
+"schools": []
+},
+{
+"id": "p-karol-hausman",
+"name": "Karol Hausman",
+"role": "Co-founder and CEO",
+"company": "Physical Intelligence",
+"company_website": "pi.website",
+"orgs": [
+"Google DeepMind"
+],
+"schools": []
+},
+{
+"id": "p-kaushik-patel",
+"name": "Kaushik Patel",
+"role": "VP, Photonics and Silicon Engineering",
+"company": "Lightmatter",
+"company_website": "lightmatter.co",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-keenan-wyrobek",
+"name": "Keenan Wyrobek",
+"role": "Co-founder",
+"company": "Zipline",
+"company_website": "flyzipline.com",
+"orgs": [
+"Romotive"
+],
+"schools": []
+},
+{
+"id": "p-keller-rinaudo-cliffton",
+"name": "Keller Rinaudo Cliffton",
+"role": "Co-founder and CEO",
+"company": "Zipline",
+"company_website": "flyzipline.com",
+"orgs": [
+"Romotive"
+],
+"schools": []
+},
+{
+"id": "p-kelly-cerier",
+"name": "Kelly Cerier",
+"role": "Vice President, Engineering",
+"company": "Epirus",
+"company_website": "epirusinc.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-kent-masters",
+"name": "Kent Masters",
+"role": "CEO",
+"company": "Albemarle",
+"company_website": "albemarle.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-keshav-prasad",
+"name": "Keshav Prasad",
+"role": "Senior Vice President of Product Development and Operations",
+"company": "Dexterity",
+"company_website": "dexterity.ai",
+"orgs": [
+"Applied Materials"
+],
+"schools": []
+},
+{
+"id": "p-kevin-engel",
+"name": "Kevin Engel",
+"role": "CEO",
+"company": "Amkor Technology",
+"company_website": "amkor.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-kevin-peterson",
+"name": "Kevin Peterson",
+"role": "Co-founder",
+"company": "Bedrock Robotics",
+"company_website": "bedrockrobotics.com",
+"orgs": [
+"Waymo"
+],
+"schools": []
+},
+{
+"id": "p-kfir-aberman",
+"name": "Kfir Aberman",
+"role": "Founding member and head of San Francisco R&D",
+"company": "Decart",
+"company_website": "decart.ai",
+"orgs": [
+"Google",
+"Snap"
+],
+"schools": []
+},
+{
+"id": "p-kong-qi",
+"name": "Kong Qi (孔旗)",
+"role": "Co-founder and CEO",
+"company": "Zelos (九识智能)",
+"company_website": "",
+"orgs": [
+"JD.com",
+"Baidu"
+],
+"schools": [
+"Purdue",
+"Shanghai Jiao Tong"
+]
+},
+{
+"id": "p-krishna-rangasayee",
+"name": "Krishna Rangasayee",
+"role": "Founder and CEO",
+"company": "SiMa.ai",
+"company_website": "sima.ai",
+"orgs": [
+"Groq",
+"Xilinx",
+"Altera"
+],
+"schools": []
+},
+{
+"id": "p-kunle-olukotun",
+"name": "Kunle Olukotun",
+"role": "Co-founder and Chief Technologist",
+"company": "SambaNova Systems",
+"company_website": "sambanova.ai",
+"orgs": [
+"Afara Websystems"
+],
+"schools": [
+"University of Michigan"
+]
+},
+{
+"id": "p-kyle-sosnowski",
+"name": "Kyle Sosnowski",
+"role": "SVP, Software Engineering",
+"company": "Crusoe",
+"company_website": "crusoe.ai",
+"orgs": [
+"LinkedIn",
+"Curated"
+],
+"schools": [
+"Southern Illinois University"
+]
+},
+{
+"id": "p-kyle-vogt",
+"name": "Kyle Vogt",
+"role": "CEO, founder",
+"company": "The Bot Company",
+"company_website": "bot.co",
+"orgs": [
+"Cruise",
+"Justin.tv"
+],
+"schools": []
+},
+{
+"id": "p-kyle-wong",
+"name": "Kyle Wong",
+"role": "Co-founder and CEO",
+"company": "SafeWorld",
+"company_website": "safeworld.ai",
+"orgs": [
+"Pixlee",
+"StartX"
+],
+"schools": []
+},
+{
+"id": "p-lai-jie",
+"name": "Lai Jie (来杰)",
+"role": "Founder and CEO",
+"company": "Astribot (星尘智能)",
+"company_website": "astribot.com",
+"orgs": [
+"Tencent"
+],
+"schools": []
+},
+{
+"id": "p-larry-wood",
+"name": "Larry Wood",
+"role": "CEO",
+"company": "PROCEPT BioRobotics",
+"company_website": "procept-biorobotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-lars-bach",
+"name": "Lars Bach",
+"role": "Head of System Architecture",
+"company": "Standard Bots",
+"company_website": "standardbots.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-lee-gross",
+"name": "Lee Gross",
+"role": "Head of Software",
+"company": "Standard Bots",
+"company_website": "standardbots.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-leif-jentoft",
+"name": "Leif Jentoft",
+"role": "Head of Applied AI",
+"company": "Standard Bots",
+"company_website": "standardbots.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-leng-xiaokun",
+"name": "Leng Xiaokun",
+"role": "Founder · Chairman",
+"company": "Leju Robotics (乐聚机器人)",
+"company_website": "lejurobot.com",
+"orgs": [],
+"schools": [
+"Harbin Institute of Technology"
+]
+},
+{
+"id": "p-li-chao",
+"name": "Li Chao",
+"role": "Co-founder",
+"company": "Deep Robotics (云深处)",
+"company_website": "deeprobotics.cn",
+"orgs": [
+"Hangzhou Nanjiang Robotics"
+],
+"schools": []
+},
+{
+"id": "p-li-dahai",
+"name": "Li Dahai",
+"role": "CEO, founder",
+"company": "ModelBest (面壁智能)",
+"company_website": "modelbest.cn",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-li-hong",
+"name": "Li Hong",
+"role": "Co-founder",
+"company": "WeLion New Energy (卫蓝新能源)",
+"company_website": "solidstatelion.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-li-hongbo",
+"name": "Li Hongbo",
+"role": "Co-founder · CTO",
+"company": "Geek+ (极智嘉)",
+"company_website": "geekplus.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-li-hongjing",
+"name": "Li Hongjing (李红京)",
+"role": "Co-founder and controlling shareholder",
+"company": "Autel Robotics (道通智能)",
+"company_website": "autelrobotics.com",
+"orgs": [
+"Autel Intelligent Technology"
+],
+"schools": []
+},
+{
+"id": "p-li-mingyang",
+"name": "Li Mingyang (李明洋)",
+"role": "CEO, founder",
+"company": "JAKA Robotics (节卡机器人)",
+"company_website": "jaka.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-li-yunpeng",
+"name": "Li Yunpeng",
+"role": "Founder",
+"company": "Iluvatar CoreX (天数智芯)",
+"company_website": "iluvatar.com",
+"orgs": [
+"Oracle"
+],
+"schools": []
+},
+{
+"id": "p-li-zhenyu",
+"name": "Li Zhenyu (李震宇)",
+"role": "Founder and chairman",
+"company": "TARS Robotics (它石智航)",
+"company_website": "",
+"orgs": [
+"Baidu"
+],
+"schools": []
+},
+{
+"id": "p-liam-fedus",
+"name": "Liam Fedus",
+"role": "Co-founder",
+"company": "Periodic Labs",
+"company_website": "",
+"orgs": [
+"OpenAI"
+],
+"schools": []
+},
+{
+"id": "p-liang-ding",
+"name": "Liang Ding (丁亮)",
+"role": "Chief Technology Officer",
+"company": "Vast (VAST · Tripo)",
+"company_website": "tripo3d.ai",
+"orgs": [
+"SenseTime"
+],
+"schools": [
+"Tsinghua"
+]
+},
+{
+"id": "p-liang-mong-song",
+"name": "Liang Mong Song",
+"role": "Co-CEO",
+"company": "SMIC (中芯国际)",
+"company_website": "smics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-liang-wenfeng",
+"name": "Liang Wenfeng",
+"role": "CEO, founder",
+"company": "DeepSeek (深度求索)",
+"company_website": "deepseek.com",
+"orgs": [
+"High-Flyer"
+],
+"schools": []
+},
+{
+"id": "p-lin-junyang",
+"name": "Lin Junyang",
+"role": "Founder",
+"company": "Pragmatik Labs",
+"company_website": "",
+"orgs": [
+"Alibaba"
+],
+"schools": []
+},
+{
+"id": "p-lindon-gao",
+"name": "Lindon Gao",
+"role": "Co-founder and CEO",
+"company": "Dyna Robotics",
+"company_website": "dyna.co",
+"orgs": [
+"Caper AI"
+],
+"schools": []
+},
+{
+"id": "p-lingjie-xu",
+"name": "Lingjie Xu",
+"role": "Co-founder",
+"company": "Biren Technology (壁仞科技)",
+"company_website": "birentech.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-lior-susan",
+"name": "Lior Susan",
+"role": "CEO, founder",
+"company": "Bright Machines",
+"company_website": "brightmachines.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-lip-bu-tan",
+"name": "Lip-Bu Tan",
+"role": "CEO",
+"company": "Intel (Intel Foundry)",
+"company_website": "intel.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-lisa-su",
+"name": "Lisa Su",
+"role": "CEO",
+"company": "AMD",
+"company_website": "amd.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-liu-peichao",
+"name": "Liu Peichao (刘培超)",
+"role": "Founder and chairman",
+"company": "Dobot (越疆)",
+"company_website": "dobot-robots.com",
+"orgs": [
+"Medical device company"
+],
+"schools": [
+"Shandong University"
+]
+},
+{
+"id": "p-liu-sheng",
+"name": "Liu Sheng",
+"role": "President",
+"company": "Zhongji Innolight (中际旭创)",
+"company_website": "innolight.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-liu-xuan",
+"name": "Liu Xuan (刘轩)",
+"role": "Technology partner and Vice President",
+"company": "DeepRoute.ai (元戎启行)",
+"company_website": "deeproute.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-liu-zhiyuan",
+"name": "Liu Zhiyuan",
+"role": "Key person, founder",
+"company": "ModelBest (面壁智能)",
+"company_website": "modelbest.cn",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-lucy-guo",
+"name": "Lucy Guo",
+"role": "Co-founder",
+"company": "Scale AI (Physical AI)",
+"company_website": "scale.com",
+"orgs": [
+"Quora"
+],
+"schools": []
+},
+{
+"id": "p-luke-holoubek",
+"name": "Luke Holoubek",
+"role": "Co-founder",
+"company": "The Bot Company",
+"company_website": "bot.co",
+"orgs": [
+"Cruise"
+],
+"schools": []
+},
+{
+"id": "p-luo-jianlan",
+"name": "Luo Jianlan (罗剑岚)",
+"role": "Chief scientist (role adjusted internally in August 2026, new position not disclosed)",
+"company": "AgiBot",
+"company_website": "agibot.com",
+"orgs": [
+"UC Berkeley BAIR",
+"Google",
+"Google DeepMind"
+],
+"schools": [
+"UC Berkeley"
+]
+},
+{
+"id": "p-ma-zheren",
+"name": "Ma Zheren (Julian Ma)",
+"role": "Founder and CEO",
+"company": "Inceptio Technology (嬴彻科技)",
+"company_website": "inceptio.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-maggie-nixon",
+"name": "Maggie Nixon",
+"role": "CEO, founder",
+"company": "Capstan Medical",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-mahadev-konar",
+"name": "Mahadev Konar",
+"role": "SVP of Engineering Infrastructure",
+"company": "Together AI",
+"company_website": "together.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-malhar-patel",
+"name": "Malhar Patel",
+"role": "Deputy CTO",
+"company": "Applied Intuition",
+"company_website": "appliedintuition.com",
+"orgs": [],
+"schools": [
+"UC Berkeley"
+]
+},
+{
+"id": "p-malik-ismail",
+"name": "Malik Ismail",
+"role": "Head of Applied AI",
+"company": "Glean",
+"company_website": "glean.com",
+"orgs": [
+"X, the Moonshot Factory",
+"Emerson Collective",
+"Boston Consulting Group"
+],
+"schools": [
+"Stanford",
+"University of Toronto"
+]
+},
+{
+"id": "p-mark-ross",
+"name": "Mark Ross",
+"role": "CTO",
+"company": "Etched",
+"company_website": "etched.com",
+"orgs": [
+"Cypress Semiconductor",
+"Cisco",
+"Striiv"
+],
+"schools": [
+"Stanford"
+]
+},
+{
+"id": "p-mark-wade",
+"name": "Mark Wade",
+"role": "CEO, founder",
+"company": "Ayar Labs",
+"company_website": "ayarlabs.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-matt-murphy",
+"name": "Matt Murphy",
+"role": "CEO",
+"company": "Marvell Technology",
+"company_website": "marvell.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-matt-renna",
+"name": "Matt Renna",
+"role": "VP of Engineering, Vehicle Platform and Hardware",
+"company": "Nuro",
+"company_website": "nuro.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-matthew-randle",
+"name": "Matthew Randle",
+"role": "CISO and VP of Product Reliability Engineering",
+"company": "Path Robotics",
+"company_website": "path-robotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-matthieu-guilbert",
+"name": "Matthieu Guilbert",
+"role": "Head of Robotics",
+"company": "Bedrock Robotics",
+"company_website": "bedrockrobotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-max-ryabinin",
+"name": "Max Ryabinin",
+"role": "VP of Model Shaping",
+"company": "Together AI",
+"company_website": "together.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-max-windisch",
+"name": "Max Windisch",
+"role": "Co-founder and CTO",
+"company": "Vention",
+"company_website": "vention.io",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-maxwell-lee",
+"name": "Maxwell Lee",
+"role": "Co-founder",
+"company": "Autel Robotics (道通智能)",
+"company_website": "autelrobotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-michael-balaban",
+"name": "Michael Balaban",
+"role": "Co-founder and CTO",
+"company": "Lambda",
+"company_website": "lambda.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-michael-cho",
+"name": "Michael Cho",
+"role": "Co-founder",
+"company": "BitRobot (FrodoBots Lab)",
+"company_website": "bitrobot.ai",
+"orgs": [
+"FrodoBots Lab"
+],
+"schools": []
+},
+{
+"id": "p-michael-intrator",
+"name": "Michael Intrator",
+"role": "CEO",
+"company": "CoreWeave",
+"company_website": "coreweave.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-michael-truell",
+"name": "Michael Truell",
+"role": "Co-founder",
+"company": "Anysphere (Cursor)",
+"company_website": "cursor.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-michael-vogelsong",
+"name": "Michael Vogelsong",
+"role": "Lead, AI foundation models team",
+"company": "Collaborative Robotics",
+"company_website": "co.bot",
+"orgs": [
+"Amazon"
+],
+"schools": []
+},
+{
+"id": "p-michele-catasta",
+"name": "Michele Catasta",
+"role": "President and Head of AI",
+"company": "Replit",
+"company_website": "replit.com",
+"orgs": [
+"Google",
+"Sindice"
+],
+"schools": [
+"EPFL"
+]
+},
+{
+"id": "p-mike-gunter",
+"name": "Mike Gunter",
+"role": "Co-founder",
+"company": "MatX",
+"company_website": "matx.com",
+"orgs": [
+"Google"
+],
+"schools": []
+},
+{
+"id": "p-mike-hiatt",
+"name": "Mike Hiatt",
+"role": "Chief Technology Officer",
+"company": "Epirus",
+"company_website": "epirusinc.com",
+"orgs": [
+"Raytheon Technologies"
+],
+"schools": [
+"USC"
+]
+},
+{
+"id": "p-mike-laufer",
+"name": "Mike Laufer",
+"role": "Co-founder & CEO",
+"company": "Kairos Power",
+"company_website": "kairospower.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-mike-leblanc",
+"name": "Mike LeBlanc",
+"role": "Co-founder",
+"company": "Foundation",
+"company_website": "foundation.bot",
+"orgs": [
+"Cobalt Robotics",
+"US Marine Corps"
+],
+"schools": []
+},
+{
+"id": "p-minjoon-seo",
+"name": "Minjoon Seo",
+"role": "Co-founder and CEO",
+"company": "Config",
+"company_website": "config.inc",
+"orgs": [
+"TwelveLabs",
+"Meta"
+],
+"schools": []
+},
+{
+"id": "p-mira-murati",
+"name": "Mira Murati",
+"role": "CEO, founder",
+"company": "Thinking Machines Lab",
+"company_website": "thinkingmachines.ai",
+"orgs": [
+"OpenAI"
+],
+"schools": []
+},
+{
+"id": "p-misha-laskin",
+"name": "Misha Laskin",
+"role": "CEO, founder",
+"company": "Reflection AI",
+"company_website": "reflection.ai",
+"orgs": [
+"Google DeepMind"
+],
+"schools": []
+},
+{
+"id": "p-mitesh-agrawal",
+"name": "Mitesh Agrawal",
+"role": "CEO, founder",
+"company": "Positron AI",
+"company_website": "positron.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-mogen-cheng",
+"name": "Mogen Cheng",
+"role": "Co-founder",
+"company": "Mecka AI",
+"company_website": "mecka.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-mohi-khansari",
+"name": "Mohi Khansari",
+"role": "Head of Robot Learning",
+"company": "1X Technologies",
+"company_website": "1x.tech",
+"orgs": [
+"Everyday Robots"
+],
+"schools": []
+},
+{
+"id": "p-moshe-shalev",
+"name": "Moshe Shalev",
+"role": "Co-founder",
+"company": "Decart",
+"company_website": "decart.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-nan-cewen",
+"name": "Nan Cewen",
+"role": "Founder",
+"company": "QingTao Energy (清陶能源)",
+"company_website": "jsqingtao.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-nathan-bivans",
+"name": "Nathan Bivans",
+"role": "Founding CTO",
+"company": "FORT Robotics",
+"company_website": "fortrobotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-nathan-michael",
+"name": "Nathan Michael",
+"role": "Chief Technology Officer",
+"company": "Shield AI",
+"company_website": "shield.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-nemo-jin",
+"name": "Nemo Jin",
+"role": "Co-founder and COO",
+"company": "XDOF",
+"company_website": "xdof.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-nic-radford",
+"name": "Nic Radford",
+"role": "CEO, founder",
+"company": "Persona AI",
+"company_website": "personainc.ai",
+"orgs": [
+"Nauticus Robotics",
+"NASA"
+],
+"schools": []
+},
+{
+"id": "p-nick-harris",
+"name": "Nick Harris",
+"role": "CEO, founder",
+"company": "Lightmatter",
+"company_website": "lightmatter.co",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-nikolaus-west",
+"name": "Nikolaus West",
+"role": "Co-founder and CEO",
+"company": "Rerun",
+"company_website": "rerun.io",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-nitin-perumbeti",
+"name": "Nitin Perumbeti",
+"role": "Chief Technology Officer",
+"company": "Crusoe",
+"company_website": "crusoe.ai",
+"orgs": [
+"Bright.com",
+"Polychain Capital"
+],
+"schools": [
+"MIT"
+]
+},
+{
+"id": "p-noah-mcguinness",
+"name": "Noah McGuinness",
+"role": "CTO, founder",
+"company": "Terrafirma",
+"company_website": "",
+"orgs": [
+"SpaceX"
+],
+"schools": []
+},
+{
+"id": "p-noah-ready-campbell",
+"name": "Noah Ready-Campbell",
+"role": "CEO, founder",
+"company": "Built Robotics",
+"company_website": "builtrobotics.com",
+"orgs": [
+"Google",
+"Twice"
+],
+"schools": []
+},
+{
+"id": "p-noah-schochet",
+"name": "Noah Schochet",
+"role": "CEO, founder",
+"company": "Terrafirma",
+"company_website": "",
+"orgs": [
+"SpaceX"
+],
+"schools": []
+},
+{
+"id": "p-oliver-cameron",
+"name": "Oliver Cameron",
+"role": "Co-founder and CEO",
+"company": "Odyssey",
+"company_website": "odyssey.systems",
+"orgs": [
+"Voyage",
+"Cruise"
+],
+"schools": []
+},
+{
+"id": "p-oliver-wolst",
+"name": "Oliver Wolst",
+"role": "CTO",
+"company": "NEURA Robotics",
+"company_website": "neura-robotics.com",
+"orgs": [
+"Bosch"
+],
+"schools": []
+},
+{
+"id": "p-ouyang-jian",
+"name": "Ouyang Jian",
+"role": "CEO, founder",
+"company": "Kunlunxin (昆仑芯)",
+"company_website": "kunlunxin.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-pally-kumar",
+"name": "Pally Kumar",
+"role": "Head of Operations",
+"company": "Genesis AI",
+"company_website": "genesis.ai",
+"orgs": [
+"Tesla",
+"Amazon",
+"Lyft"
+],
+"schools": []
+},
+{
+"id": "p-palmer-luckey",
+"name": "Palmer Luckey",
+"role": "Co-founder",
+"company": "Anduril",
+"company_website": "anduril.com",
+"orgs": [
+"Oculus",
+"Meta"
+],
+"schools": []
+},
+{
+"id": "p-paril-jain",
+"name": "Paril Jain",
+"role": "CTO, founder",
+"company": "The Bot Company",
+"company_website": "bot.co",
+"orgs": [
+"Tesla"
+],
+"schools": []
+},
+{
+"id": "p-paul-mikesell",
+"name": "Paul Mikesell",
+"role": "CEO, founder",
+"company": "Carbon Robotics",
+"company_website": "",
+"orgs": [
+"Isilon Systems"
+],
+"schools": []
+},
+{
+"id": "p-peng-bin",
+"name": "Peng Bin (彭斌)",
+"role": "Founder, Chairman and President",
+"company": "XAG (极飞科技)",
+"company_website": "xa.com",
+"orgs": [
+"Microsoft"
+],
+"schools": [
+"Xidian"
+]
+},
+{
+"id": "p-peng-li",
+"name": "Peng Li",
+"role": "Co-founder",
+"company": "MetaX (沐曦股份)",
+"company_website": "metax-tech.com",
+"orgs": [
+"AMD"
+],
+"schools": []
+},
+{
+"id": "p-peng-zhihui",
+"name": "Peng Zhihui",
+"role": "Co-founder and CTO",
+"company": "AgiBot",
+"company_website": "agibot.com",
+"orgs": [
+"Huawei"
+],
+"schools": [
+"UESTC"
+]
+},
+{
+"id": "p-percy-liang",
+"name": "Percy Liang",
+"role": "Co-founder",
+"company": "Together AI",
+"company_website": "together.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-perry-jia",
+"name": "Perry Jia",
+"role": "Head of Data Operations",
+"company": "Sunday",
+"company_website": "sunday.ai",
+"orgs": [
+"Tesla"
+],
+"schools": []
+},
+{
+"id": "p-pete-florence",
+"name": "Pete Florence",
+"role": "Co-founder and CEO",
+"company": "Generalist AI",
+"company_website": "generalistai.com",
+"orgs": [
+"Google DeepMind"
+],
+"schools": []
+},
+{
+"id": "p-peter-clark",
+"name": "Peter Clark",
+"role": "Interim CEO, founder",
+"company": "Ai2 (Allen Institute for AI)",
+"company_website": "allenai.org",
+"orgs": [
+"Ai2"
+],
+"schools": []
+},
+{
+"id": "p-peter-ludwig",
+"name": "Peter Ludwig",
+"role": "Co-founder",
+"company": "Applied Intuition",
+"company_website": "appliedintuition.com",
+"orgs": [
+"Google"
+],
+"schools": [
+"University of Michigan"
+]
+},
+{
+"id": "p-phil-waymouth",
+"name": "Phil Waymouth",
+"role": "Head of Technical Strategy",
+"company": "Odyssey",
+"company_website": "odyssey.systems",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-philipp-wu",
+"name": "Philipp Wu",
+"role": "Co-founder and CEO",
+"company": "XDOF",
+"company_website": "xdof.ai",
+"orgs": [
+"UC Berkeley"
+],
+"schools": [
+"UC Berkeley"
+]
+},
+{
+"id": "p-pim-de-witte",
+"name": "Pim de Witte",
+"role": "Co-founder and CEO",
+"company": "General Intuition",
+"company_website": "",
+"orgs": [
+"Medal",
+"Doctors Without Borders"
+],
+"schools": []
+},
+{
+"id": "p-piotr-kulik",
+"name": "Piotr Kulik",
+"role": "Co-founder and CTO",
+"company": "Vulcan Elements",
+"company_website": "vulcanelements.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-prasad-bolisetty",
+"name": "Prasad Bolisetty",
+"role": "Director of Software",
+"company": "Etched",
+"company_website": "etched.com",
+"orgs": [
+"Intel",
+"Soft Machines",
+"Broadcom"
+],
+"schools": [
+"Andhra University"
+]
+},
+{
+"id": "p-pulkit-agrawal",
+"name": "Pulkit Agrawal",
+"role": "Co-founder",
+"company": "Eka Robotics",
+"company_website": "",
+"orgs": [
+"MIT"
+],
+"schools": []
+},
+{
+"id": "p-qasar-younis",
+"name": "Qasar Younis",
+"role": "Co-founder and CEO",
+"company": "Applied Intuition",
+"company_website": "appliedintuition.com",
+"orgs": [
+"Y Combinator",
+"Google",
+"TalkBin"
+],
+"schools": [
+"Harvard",
+"Kettering University"
+]
+},
+{
+"id": "p-qiu-chunchao",
+"name": "Qiu Chunchao (邱纯潮)",
+"role": "CEO",
+"company": "RoboSense (速腾聚创)",
+"company_website": "robosense.ai",
+"orgs": [
+"RoboSense"
+],
+"schools": []
+},
+{
+"id": "p-rj-scaringe",
+"name": "RJ Scaringe",
+"role": "Founder and Chairman",
+"company": "Mind Robotics",
+"company_website": "mindrobotics.com",
+"orgs": [
+"Rivian"
+],
+"schools": []
+},
+{
+"id": "p-rahul-patil",
+"name": "Rahul Patil",
+"role": "Chief Technology Officer",
+"company": "Anthropic",
+"company_website": "anthropic.com",
+"orgs": [
+"Stripe",
+"Amazon",
+"Microsoft"
+],
+"schools": []
+},
+{
+"id": "p-rajat-bhageria",
+"name": "Rajat Bhageria",
+"role": "CEO, founder",
+"company": "Chef Robotics",
+"company_website": "chefrobotics.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-reiner-pope",
+"name": "Reiner Pope",
+"role": "CEO, founder",
+"company": "MatX",
+"company_website": "matx.com",
+"orgs": [
+"Google"
+],
+"schools": []
+},
+{
+"id": "p-ren-bin",
+"name": "Ren Bin (任斌)",
+"role": "Founder, Chairman and CEO",
+"company": "JOUAV (纵横股份)",
+"company_website": "jouav.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-rich-heaton",
+"name": "Rich Heaton",
+"role": "EVP of Software",
+"company": "SambaNova Systems",
+"company_website": "sambanova.ai",
+"orgs": [
+"Amazon",
+"Cisco"
+],
+"schools": []
+},
+{
+"id": "p-rick-cohen",
+"name": "Rick Cohen",
+"role": "Chairman and CEO",
+"company": "Symbotic",
+"company_website": "symbotic.com",
+"orgs": [
+"C&S Wholesale Grocers"
+],
+"schools": []
+},
+{
+"id": "p-rick-faulk",
+"name": "Rick Faulk",
+"role": "CEO, founder",
+"company": "Locus Robotics",
+"company_website": "locusrobotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-rick-wallace",
+"name": "Rick Wallace",
+"role": "CEO",
+"company": "KLA",
+"company_website": "kla.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-ritesh-jain",
+"name": "Ritesh Jain",
+"role": "SVP, Engineering and Operations",
+"company": "Lightmatter",
+"company_website": "lightmatter.co",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-robert-irwin",
+"name": "Robert Irwin",
+"role": "Head of Hardware",
+"company": "Standard Bots",
+"company_website": "standardbots.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-robert-kim",
+"name": "Robert Kim",
+"role": "Head of Autonomous Vehicle Hardware Engineering",
+"company": "Nuro",
+"company_website": "nuro.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-robert-wachen",
+"name": "Robert Wachen",
+"role": "COO, founder",
+"company": "Etched",
+"company_website": "etched.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-rodrigo-liang",
+"name": "Rodrigo Liang",
+"role": "CEO, founder",
+"company": "SambaNova Systems",
+"company_website": "sambanova.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-roman-shtylman",
+"name": "Roman Shtylman",
+"role": "Co-founder",
+"company": "Foxglove",
+"company_website": "foxglove.dev",
+"orgs": [
+"Cruise",
+"Coinbase"
+],
+"schools": []
+},
+{
+"id": "p-ron-grosberg",
+"name": "Ron Grosberg",
+"role": "VP R&D",
+"company": "Foretellix",
+"company_website": "foretellix.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-roy-kim",
+"name": "Roy Kim",
+"role": "VP, Product",
+"company": "Lightmatter",
+"company_website": "lightmatter.co",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-ruan-chong",
+"name": "Ruan Chong (阮翀)",
+"role": "Chief Scientist",
+"company": "DeepRoute.ai (元戎启行)",
+"company_website": "deeproute.ai",
+"orgs": [
+"DeepSeek"
+],
+"schools": [
+"Peking University"
+]
+},
+{
+"id": "p-russ-tedrake",
+"name": "Russ Tedrake",
+"role": "CEO, founder",
+"company": "Walden Robotics",
+"company_website": "waldenrobotics.com",
+"orgs": [
+"MIT"
+],
+"schools": []
+},
+{
+"id": "p-ryan-oksenhorn",
+"name": "Ryan Oksenhorn",
+"role": "Co-founder",
+"company": "Zipline",
+"company_website": "flyzipline.com",
+"orgs": [
+"Romotive"
+],
+"schools": []
+},
+{
+"id": "p-ryan-reading",
+"name": "Ryan Reading",
+"role": "SVP, Software Engineering",
+"company": "Skydio",
+"company_website": "skydio.com",
+"orgs": [
+"Samsara",
+"Cisco Meraki"
+],
+"schools": []
+},
+{
+"id": "p-ryan-tseng",
+"name": "Ryan Tseng",
+"role": "Co-founder (CEO until March 2025)",
+"company": "Shield AI",
+"company_website": "shield.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-sam-mccandlish",
+"name": "Sam McCandlish",
+"role": "Co-founder and Chief Architect",
+"company": "Anthropic",
+"company_website": "anthropic.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-sam-sinha",
+"name": "Sam Sinha",
+"role": "Founding AI Researcher and Head of World Models, 1X World Model Lab",
+"company": "1X Technologies",
+"company_website": "1x.tech",
+"orgs": [
+"Luma AI"
+],
+"schools": []
+},
+{
+"id": "p-saman-farid",
+"name": "Saman Farid",
+"role": "Founder and CEO",
+"company": "Formic",
+"company_website": "formic.co",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-samir-menon",
+"name": "Samir Menon",
+"role": "Founder and CEO",
+"company": "Dexterity",
+"company_website": "dexterity.ai",
+"orgs": [
+"Stanford"
+],
+"schools": [
+"Stanford"
+]
+},
+{
+"id": "p-samuel-reeves",
+"name": "Samuel Reeves",
+"role": "Founder and CEO",
+"company": "FORT Robotics",
+"company_website": "fortrobotics.com",
+"orgs": [
+"Humanistic Robotics"
+],
+"schools": []
+},
+{
+"id": "p-sanjay-mehrotra",
+"name": "Sanjay Mehrotra",
+"role": "CEO",
+"company": "Micron Technology",
+"company_website": "micron.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-sankaet-pathak",
+"name": "Sankaet Pathak",
+"role": "CEO, founder",
+"company": "Foundation",
+"company_website": "foundation.bot",
+"orgs": [
+"Synapse"
+],
+"schools": []
+},
+{
+"id": "p-sankara-venkateswaran",
+"name": "Sankara Venkateswaran",
+"role": "VP of Silicon Engineering",
+"company": "Ayar Labs",
+"company_website": "ayarlabs.com",
+"orgs": [
+"Intel",
+"Qualcomm",
+"Atheros"
+],
+"schools": []
+},
+{
+"id": "p-saptadeep-pal",
+"name": "Saptadeep Pal",
+"role": "Chief Architect",
+"company": "Etched",
+"company_website": "etched.com",
+"orgs": [
+"Auradine",
+"NVIDIA"
+],
+"schools": [
+"BTech"
+]
+},
+{
+"id": "p-sassine-ghazi",
+"name": "Sassine Ghazi",
+"role": "CEO",
+"company": "Synopsys",
+"company_website": "synopsys.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-scott-dunn",
+"name": "Scott Dunn",
+"role": "CEO, founder",
+"company": "Noveon Magnetics",
+"company_website": "noveon.co",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-scott-sheaf",
+"name": "Scott Sheaf",
+"role": "SVP of Engineering",
+"company": "FORT Robotics",
+"company_website": "fortrobotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-scott-strazik",
+"name": "Scott Strazik",
+"role": "CEO",
+"company": "GE Vernova",
+"company_website": "gevernova.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-scott-wu",
+"name": "Scott Wu",
+"role": "CEO, founder",
+"company": "Cognition",
+"company_website": "cognition.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-sean-johnson",
+"name": "Sean Johnson",
+"role": "Chief Technology Officer",
+"company": "Locus Robotics",
+"company_website": "locusrobotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-sebastian-scherer",
+"name": "Sebastian Scherer",
+"role": "Director of Fieldable Embodied AI",
+"company": "FieldAI",
+"company_website": "fieldai.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-sergey-levine",
+"name": "Sergey Levine",
+"role": "Co-founder",
+"company": "Physical Intelligence",
+"company_website": "pi.website",
+"orgs": [
+"UC Berkeley"
+],
+"schools": []
+},
+{
+"id": "p-sha-chaoqun",
+"name": "Sha Chaoqun",
+"role": "General Manager",
+"company": "Hygon Information Technology (海光信息)",
+"company_website": "hygon.cn",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-sharon-rosenberg",
+"name": "Sharon Rosenberg",
+"role": "Solution Architect and Chief Methodologist",
+"company": "Foretellix",
+"company_website": "foretellix.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-shayegan-omidshafiei",
+"name": "Shayegan Omidshafiei",
+"role": "Co-founder, President and Chief Scientist",
+"company": "FieldAI",
+"company_website": "fieldai.com",
+"orgs": [
+"Google DeepMind"
+],
+"schools": [
+"MIT"
+]
+},
+{
+"id": "p-sid-sheth",
+"name": "Sid Sheth",
+"role": "CEO, founder",
+"company": "d-Matrix",
+"company_website": "d-matrix.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-simo-rachidi",
+"name": "Simo Rachidi",
+"role": "Co-founder",
+"company": "SafeWorld",
+"company_website": "safeworld.ai",
+"orgs": [
+"Salesforce Einstein"
+],
+"schools": []
+},
+{
+"id": "p-simon-kalouche",
+"name": "Simon Kalouche",
+"role": "CEO, founder",
+"company": "Nimble",
+"company_website": "nimble.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-simon-song",
+"name": "Simon Song",
+"role": "CEO, founder",
+"company": "Vast (VAST · Tripo)",
+"company_website": "tripo3d.ai",
+"orgs": [
+"SenseTime"
+],
+"schools": []
+},
+{
+"id": "p-soren-monroe-anderson",
+"name": "Soren Monroe-Anderson",
+"role": "Co-founder and CEO",
+"company": "Neros Technologies",
+"company_website": "neros.tech",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-soumith-chintala",
+"name": "Soumith Chintala",
+"role": "Chief Technology Officer",
+"company": "Thinking Machines Lab",
+"company_website": "thinkingmachines.ai",
+"orgs": [
+"Meta"
+],
+"schools": [
+"NYU"
+]
+},
+{
+"id": "p-sree-ganesan",
+"name": "Sree Ganesan",
+"role": "Vice President of Product and Customer Engineering",
+"company": "d-Matrix",
+"company_website": "d-matrix.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-stefan-weirich",
+"name": "Stefan Weirich",
+"role": "Co-founder and CEO",
+"company": "Mimic",
+"company_website": "mimicrobotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-stephan-daniel-gravert",
+"name": "Stephan-Daniel Gravert",
+"role": "Co-founder and CPO",
+"company": "Mimic",
+"company_website": "mimicrobotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-stephen-balaban",
+"name": "Stephen Balaban",
+"role": "Co-founder and CEO",
+"company": "Lambda",
+"company_website": "lambda.com",
+"orgs": [
+"Perceptio"
+],
+"schools": [
+"University of Michigan"
+]
+},
+{
+"id": "p-steve-stewart",
+"name": "Steve Stewart",
+"role": "Chief Infrastructure Officer",
+"company": "Lambda",
+"company_website": "lambda.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-sualeh-asif",
+"name": "Sualeh Asif",
+"role": "Co-founder",
+"company": "Anysphere (Cursor)",
+"company_website": "cursor.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-sudeep-bhoja",
+"name": "Sudeep Bhoja",
+"role": "CTO, founder",
+"company": "d-Matrix",
+"company_website": "d-matrix.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-sun-kai",
+"name": "Sun Kai",
+"role": "Co-founder",
+"company": "Sharpa",
+"company_website": "sharpa.com",
+"orgs": [
+"Hesai Technology"
+],
+"schools": [
+"Stanford"
+]
+},
+{
+"id": "p-sunny-rekhi",
+"name": "Sunny Rekhi",
+"role": "Forward Deployed Engineering CTO",
+"company": "Decagon",
+"company_website": "decagon.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-tamar-yehoshua",
+"name": "Tamar Yehoshua",
+"role": "President, Product and Technology",
+"company": "Glean",
+"company_website": "glean.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-tekedra-mawakana",
+"name": "Tekedra Mawakana",
+"role": "Co-CEO",
+"company": "Waymo",
+"company_website": "waymo.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-tessa-lau",
+"name": "Tessa Lau",
+"role": "CEO, founder",
+"company": "Dusty Robotics",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-thomas-sohmers",
+"name": "Thomas Sohmers",
+"role": "Co-founder and CTO",
+"company": "Positron AI",
+"company_website": "positron.ai",
+"orgs": [
+"Groq"
+],
+"schools": []
+},
+{
+"id": "p-thomas-wolf",
+"name": "Thomas Wolf",
+"role": "Co-founder and CSO",
+"company": "Hugging Face LeRobot",
+"company_website": "huggingface.co",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-th-ophile-gervet",
+"name": "Théophile Gervet",
+"role": "Co-founder and President",
+"company": "Genesis AI",
+"company_website": "genesis.ai",
+"orgs": [],
+"schools": [
+"Carnegie Mellon"
+]
+},
+{
+"id": "p-till-wendler",
+"name": "Till Wendler",
+"role": "Co-founder",
+"company": "peaq",
+"company_website": "peaq.xyz",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-tilo-schwarz",
+"name": "Tilo Schwarz",
+"role": "VP of Engineering, Nuro Driver",
+"company": "Nuro",
+"company_website": "nuro.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-tim-archer",
+"name": "Tim Archer",
+"role": "CEO",
+"company": "Lam Research",
+"company_website": "lamresearch.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-tim-daly",
+"name": "Tim Daly",
+"role": "Co-Founder and Chief Architect",
+"company": "PlusAI",
+"company_website": "plus.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-tim-latimer",
+"name": "Tim Latimer",
+"role": "Co-founder & CEO",
+"company": "Fervo Energy",
+"company_website": "fervoenergy.com",
+"orgs": [
+"BHP"
+],
+"schools": [
+"Stanford"
+]
+},
+{
+"id": "p-tobias-schmieg",
+"name": "Tobias Schmieg",
+"role": "Vice President, Product Engineering",
+"company": "Form Energy",
+"company_website": "formenergy.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-tony-han",
+"name": "Tony Han",
+"role": "CEO",
+"company": "WeRide (文远知行)",
+"company_website": "weride.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-tony-zhao",
+"name": "Tony Zhao",
+"role": "CEO, founder",
+"company": "Sunday",
+"company_website": "sunday.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-trae-stephens",
+"name": "Trae Stephens",
+"role": "Co-founder and Chairman",
+"company": "Anduril",
+"company_website": "anduril.com",
+"orgs": [
+"Founders Fund",
+"Palantir"
+],
+"schools": []
+},
+{
+"id": "p-travis-kalanick",
+"name": "Travis Kalanick",
+"role": "CEO, founder",
+"company": "Atoms",
+"company_website": "atoms.co",
+"orgs": [
+"Uber",
+"City Storage Systems"
+],
+"schools": []
+},
+{
+"id": "p-tri-dao",
+"name": "Tri Dao",
+"role": "Founder and Chief Scientist",
+"company": "Together AI",
+"company_website": "together.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-tuo-hua",
+"name": "Tuo Hua (庹华)",
+"role": "Founder, chairman and general manager",
+"company": "Rokae (珞石机器人)",
+"company_website": "rokae.com",
+"orgs": [
+"Ericsson",
+"Beijing Peiteng Technology"
+],
+"schools": [
+"Harbin Institute of Technology",
+"Harbin University of Science and Technology"
+]
+},
+{
+"id": "p-tuomas-haarnoja",
+"name": "Tuomas Haarnoja",
+"role": "Co-founder",
+"company": "Eka Robotics",
+"company_website": "",
+"orgs": [
+"Google DeepMind"
+],
+"schools": []
+},
+{
+"id": "p-tyler-niday",
+"name": "Tyler Niday",
+"role": "CEO, founder",
+"company": "Bonsai Robotics",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-tzu-yin-chiu",
+"name": "Tzu-Yin Chiu",
+"role": "CEO",
+"company": "National Silicon Industry Group (沪硅产业)",
+"company_website": "nsig.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-ulrik-stig-hansen",
+"name": "Ulrik Stig Hansen",
+"role": "Co-founder and CEO",
+"company": "Encord",
+"company_website": "encord.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-vibhav-altekar",
+"name": "Vibhav Altekar",
+"role": "Co-founder and CTO",
+"company": "Saronic",
+"company_website": "saronic.com",
+"orgs": [
+"Anduril",
+"Twitter",
+"Juicero"
+],
+"schools": []
+},
+{
+"id": "p-vid-jain",
+"name": "Vid Jain",
+"role": "Vice President of Developer and Cloud Engineering",
+"company": "d-Matrix",
+"company_website": "d-matrix.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-vik-bajaj",
+"name": "Vik Bajaj",
+"role": "Co-founder and co-CEO",
+"company": "Project Prometheus",
+"company_website": "",
+"orgs": [
+"Google"
+],
+"schools": []
+},
+{
+"id": "p-vincent-gonguet",
+"name": "Vincent Gonguet",
+"role": "Head of Product",
+"company": "Bedrock Robotics",
+"company_website": "bedrockrobotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-vincent-micheli",
+"name": "Vincent Micheli",
+"role": "Co-founder",
+"company": "General Intuition",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-vipul-ved-prakash",
+"name": "Vipul Ved Prakash",
+"role": "CEO, founder",
+"company": "Together AI",
+"company_website": "together.ai",
+"orgs": [
+"Topsy"
+],
+"schools": []
+},
+{
+"id": "p-vivek-khanzod",
+"name": "Vivek Khanzodé",
+"role": "VP of Systems Engineering",
+"company": "Ayar Labs",
+"company_website": "ayarlabs.com",
+"orgs": [
+"Marvell"
+],
+"schools": [
+"Clemson University"
+]
+},
+{
+"id": "p-vivian-chu",
+"name": "Vivian Chu",
+"role": "Co-founder",
+"company": "Diligent Robotics",
+"company_website": "diligentrobots.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-wahid-nawabi",
+"name": "Wahid Nawabi",
+"role": "CEO",
+"company": "AeroVironment",
+"company_website": "avinc.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-walden-yan",
+"name": "Walden Yan",
+"role": "Co-founder and Chief Product Officer",
+"company": "Cognition",
+"company_website": "cognition.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-wang-chuang",
+"name": "Wang Chuang (王闯)",
+"role": "Partner, mass production",
+"company": "AgiBot",
+"company_website": "agibot.com",
+"orgs": [
+"DJI"
+],
+"schools": []
+},
+{
+"id": "p-wang-cong",
+"name": "Wang Cong (王丛)",
+"role": "CEO, founder",
+"company": "D-Robotics",
+"company_website": "d-robotics.cc",
+"orgs": [
+"Horizon Robotics",
+"Alibaba",
+"Wenyin Internet"
+],
+"schools": [
+"Beijing University of Technology",
+"Wright State University"
+]
+},
+{
+"id": "p-wang-dongsheng",
+"name": "Wang Dongsheng",
+"role": "Chairman of parent ESWIN",
+"company": "ESWIN Materials (奕斯伟材料)",
+"company_website": "eswin.com",
+"orgs": [
+"BOE Technology"
+],
+"schools": []
+},
+{
+"id": "p-wang-he",
+"name": "Wang He",
+"role": "Founder · CTO",
+"company": "Galbot (银河通用)",
+"company_website": "galbot.com",
+"orgs": [],
+"schools": [
+"Stanford"
+]
+},
+{
+"id": "p-wang-qian",
+"name": "Wang Qian",
+"role": "Founder · CEO",
+"company": "X Square Robot (自变量机器人)",
+"company_website": "x2robot.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-wang-xiaochuan",
+"name": "Wang Xiaochuan",
+"role": "CEO, founder",
+"company": "Baichuan AI (百川智能)",
+"company_website": "baichuan-ai.com",
+"orgs": [
+"Sogou"
+],
+"schools": []
+},
+{
+"id": "p-will-zhang",
+"name": "Will Zhang",
+"role": "Founder and CEO",
+"company": "LimX Dynamics (逐际动力)",
+"company_website": "limxdynamics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-winston-weinberg",
+"name": "Winston Weinberg",
+"role": "CEO, founder",
+"company": "Harvey",
+"company_website": "harvey.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-wu-changzheng",
+"name": "Wu Changzheng (吴长征)",
+"role": "Co-founder (left Feb 2026)",
+"company": "MagicLab (魔法原子)",
+"company_website": "magiclab.top",
+"orgs": [
+"Xiaomi"
+],
+"schools": []
+},
+{
+"id": "p-wu-yonghui",
+"name": "Wu Yonghui",
+"role": "Head of Seed",
+"company": "ByteDance Seed (字节跳动 Seed)",
+"company_website": "seed.bytedance.com",
+"orgs": [
+"ByteDance"
+],
+"schools": []
+},
+{
+"id": "p-xiang-shaoqing",
+"name": "Xiang Shaoqing",
+"role": "Co-founder",
+"company": "Sharpa",
+"company_website": "sharpa.com",
+"orgs": [
+"Hesai Technology",
+"Apple"
+],
+"schools": [
+"Stanford",
+"Tsinghua"
+]
+},
+{
+"id": "p-xiao-hong",
+"name": "Xiao Hong",
+"role": "Co-founder",
+"company": "Manus (Butterfly Effect)",
+"company_website": "manus.im",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-xu-huazhe",
+"name": "Xu Huazhe",
+"role": "Co-founder · Chief Scientist",
+"company": "Galaxea AI (星海图)",
+"company_website": "galaxea-ai.com",
+"orgs": [],
+"schools": [
+"UC Berkeley"
+]
+},
+{
+"id": "p-xu-jincheng",
+"name": "Xu Jincheng (许晋诚)",
+"role": "Founder & CEO",
+"company": "PaXini (帕西尼感知科技)",
+"company_website": "paxini.com",
+"orgs": [],
+"schools": [
+"Waseda"
+]
+},
+{
+"id": "p-xu-shengdong",
+"name": "Xu Shengdong (徐圣东)",
+"role": "Co-founder",
+"company": "Hai Robotics (海柔创新)",
+"company_website": "hairobotics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-yan-junjie",
+"name": "Yan Junjie",
+"role": "CEO",
+"company": "MiniMax (稀宇科技)",
+"company_website": "minimax.io",
+"orgs": [
+"SenseTime"
+],
+"schools": []
+},
+{
+"id": "p-yang-hua",
+"name": "Yang Hua (杨华)",
+"role": "Founder",
+"company": "Kepler Robotics (开普勒机器人)",
+"company_website": "gotokepler.com",
+"orgs": [
+"Pure Rice Technology"
+],
+"schools": []
+},
+{
+"id": "p-yang-jian",
+"name": "Yang Jian",
+"role": "Co-founder",
+"company": "MetaX (沐曦股份)",
+"company_website": "metax-tech.com",
+"orgs": [
+"AMD"
+],
+"schools": []
+},
+{
+"id": "p-yang-zhilin",
+"name": "Yang Zhilin",
+"role": "CEO, founder",
+"company": "Moonshot AI (月之暗面)",
+"company_website": "moonshot.cn",
+"orgs": [
+"Meta",
+"Google"
+],
+"schools": []
+},
+{
+"id": "p-yann-lecun",
+"name": "Yann LeCun",
+"role": "Co-founder and Chairman",
+"company": "AMI Labs",
+"company_website": "",
+"orgs": [
+"Meta",
+"Nabla"
+],
+"schools": []
+},
+{
+"id": "p-yanpei-cao",
+"name": "Yanpei Cao (曹炎培)",
+"role": "Chief Scientist",
+"company": "Vast (VAST · Tripo)",
+"company_website": "tripo3d.ai",
+"orgs": [
+"Tencent",
+"Owlii"
+],
+"schools": [
+"Tsinghua"
+]
+},
+{
+"id": "p-yao-maoqing",
+"name": "Yao Maoqing (姚卯青)",
+"role": "Co-president and partner, autonomous driving engineering",
+"company": "AgiBot",
+"company_website": "agibot.com",
+"orgs": [
+"Waymo",
+"NIO"
+],
+"schools": []
+},
+{
+"id": "p-ye-yangsheng",
+"name": "Ye Yangsheng (叶杨笙)",
+"role": "Co-founder, head of product R&D",
+"company": "SEER Robotics (仙工智能)",
+"company_website": "seer-group.com",
+"orgs": [],
+"schools": [
+"Zhejiang University"
+]
+},
+{
+"id": "p-yichao-peak-ji",
+"name": "Yichao 'Peak' Ji (季逸超)",
+"role": "Chief Scientist",
+"company": "Manus (Butterfly Effect)",
+"company_website": "manus.im",
+"orgs": [
+"Peak Labs"
+],
+"schools": []
+},
+{
+"id": "p-yoav-hollander",
+"name": "Yoav Hollander",
+"role": "Co-founder",
+"company": "Foretellix",
+"company_website": "foretellix.com",
+"orgs": [
+"Intel",
+"Cadence Design Systems"
+],
+"schools": []
+},
+{
+"id": "p-york-yang",
+"name": "York Yang",
+"role": "Co-founder",
+"company": "Dyna Robotics",
+"company_website": "dyna.co",
+"orgs": [
+"Caper AI"
+],
+"schools": []
+},
+{
+"id": "p-yu-enyuan",
+"name": "Yu Enyuan",
+"role": "Founder and CEO",
+"company": "Neolix (新石器)",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-yu-huigen",
+"name": "Yu Huigen",
+"role": "Chairman and CEO, founder",
+"company": "WeLion New Energy (卫蓝新能源)",
+"company_website": "solidstatelion.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-yuval-gerson",
+"name": "Yuval Gerson",
+"role": "Engineering Fellow and Vice President",
+"company": "Lyte",
+"company_website": "lyte.ai",
+"orgs": [
+"PrimeSense",
+"Apple"
+],
+"schools": []
+},
+{
+"id": "p-zach-dell",
+"name": "Zach Dell",
+"role": "Co-founder & CEO",
+"company": "Base Power",
+"company_website": "basepowercompany.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-zach-rash",
+"name": "Zach Rash",
+"role": "CEO, founder",
+"company": "Coco Robotics",
+"company_website": "cocodelivery.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-zhang-jianzhong",
+"name": "Zhang Jianzhong",
+"role": "CEO",
+"company": "Moore Threads (摩尔线程)",
+"company_website": "mthreads.com",
+"orgs": [
+"NVIDIA"
+],
+"schools": []
+},
+{
+"id": "p-zhang-peng",
+"name": "Zhang Peng",
+"role": "CEO",
+"company": "Zhipu AI (Z.ai · 智谱)",
+"company_website": "z.ai",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-zhang-shipu",
+"name": "Zhang Shipu (张世璞)",
+"role": "Co-founder and CEO",
+"company": "Noetix Robotics (松延动力)",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-zhang-tao",
+"name": "Zhang Tao",
+"role": "Co-founder",
+"company": "Manus (Butterfly Effect)",
+"company_website": "manus.im",
+"orgs": [
+"Leiphone"
+],
+"schools": [
+"HKUST"
+]
+},
+{
+"id": "p-zhang-wen",
+"name": "Zhang Wen",
+"role": "Chairman and CEO",
+"company": "Biren Technology (壁仞科技)",
+"company_website": "birentech.com",
+"orgs": [
+"SenseTime"
+],
+"schools": []
+},
+{
+"id": "p-zhang-yalin",
+"name": "Zhang Yalin",
+"role": "Co-founder",
+"company": "Enflame (燧原科技)",
+"company_website": "enflame-tech.com",
+"orgs": [
+"AMD"
+],
+"schools": []
+},
+{
+"id": "p-zhang-yutao",
+"name": "Zhang Yutao",
+"role": "Co-founder and CTO",
+"company": "Moonshot AI (月之暗面)",
+"company_website": "moonshot.cn",
+"orgs": [
+"Recurrent AI"
+],
+"schools": [
+"Tsinghua"
+]
+},
+{
+"id": "p-zhao-haijun",
+"name": "Zhao Haijun",
+"role": "Co-CEO",
+"company": "SMIC (中芯国际)",
+"company_website": "smics.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-zhao-lidong",
+"name": "Zhao Lidong",
+"role": "Chairman and CEO",
+"company": "Enflame (燧原科技)",
+"company_website": "enflame-tech.com",
+"orgs": [
+"AMD"
+],
+"schools": [
+"Tsinghua"
+]
+},
+{
+"id": "p-zhao-tongyang",
+"name": "Zhao Tongyang (赵同阳)",
+"role": "Founder and CEO",
+"company": "EngineAI (众擎机器人)",
+"company_website": "engineai.com.cn",
+"orgs": [
+"Pengxing Intelligence"
+],
+"schools": []
+},
+{
+"id": "p-zhao-xing",
+"name": "Zhao Xing",
+"role": "Co-founder · Chief Scientist",
+"company": "Galaxea AI (星海图)",
+"company_website": "galaxea-ai.com",
+"orgs": [],
+"schools": [
+"MIT"
+]
+},
+{
+"id": "p-zhao-yue",
+"name": "Zhao Yue (赵越)",
+"role": "Founder, Chairman & CEO",
+"company": "SEER Robotics (仙工智能)",
+"company_website": "seer-group.com",
+"orgs": [
+"Xianzhi Robotics"
+],
+"schools": [
+"Zhejiang University"
+]
+},
+{
+"id": "p-zheng-li",
+"name": "Zheng Li (郑力)",
+"role": "Director and CEO",
+"company": "JCET Group (长电科技)",
+"company_website": "jcetglobal.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-zheng-yong",
+"name": "Zheng Yong",
+"role": "Founder · Chairman · CEO",
+"company": "Geek+ (极智嘉)",
+"company_website": "geekplus.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-zhou-jian",
+"name": "Zhou Jian",
+"role": "Founder · Chairman · CEO",
+"company": "UBTech Robotics (优必选)",
+"company_website": "ubtrobot.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-zhou-qing",
+"name": "Zhou Qing (周清)",
+"role": "Co-founder",
+"company": "Zelos (九识智能)",
+"company_website": "",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-zhou-xian",
+"name": "Zhou Xian",
+"role": "Co-founder and CEO",
+"company": "Genesis AI",
+"company_website": "genesis.ai",
+"orgs": [],
+"schools": [
+"Carnegie Mellon"
+]
+},
+{
+"id": "p-zhou-xinyu",
+"name": "Zhou Xinyu",
+"role": "Co-founder, model training lead",
+"company": "Moonshot AI (月之暗面)",
+"company_website": "moonshot.cn",
+"orgs": [],
+"schools": [
+"Tsinghua"
+]
+},
+{
+"id": "p-zhu-jun",
+"name": "Zhu Jun",
+"role": "Founder",
+"company": "ShengShu Technology (生数科技)",
+"company_website": "shengshu.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-zhu-qiuguo",
+"name": "Zhu Qiuguo (朱秋国)",
+"role": "Founder, chairman and general manager",
+"company": "Deep Robotics (云深处)",
+"company_website": "deeprobotics.cn",
+"orgs": [],
+"schools": [
+"Zhejiang University"
+]
+},
+{
+"id": "p-zhu-yichen",
+"name": "Zhu Yichen",
+"role": "Founder · CEO",
+"company": "Current Robotics (元流)",
+"company_website": "",
+"orgs": [
+"Midea"
+],
+"schools": [
+"University of Toronto"
+]
+},
+{
+"id": "p-zhu-yiming",
+"name": "Zhu Yiming (朱一明)",
+"role": "Chairman",
+"company": "CXMT (长鑫科技)",
+"company_website": "cxmt.com",
+"orgs": [],
+"schools": []
+},
+{
+"id": "p-ziv-binyamini",
+"name": "Ziv Binyamini",
+"role": "Co-founder and CEO",
+"company": "Foretellix",
+"company_website": "foretellix.com",
+"orgs": [
+"Intel",
+"Cadence Design Systems"
+],
+"schools": []
+}
+]

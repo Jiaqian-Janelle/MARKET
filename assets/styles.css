@@ -334,3 +334,20 @@ ol.mini{margin:0;padding-left:1.2em;font-size:13px;display:grid;gap:3px}
 .guide .tbl-wrap{background:var(--sunk)}
 .guide p b{color:var(--fg)}
 .toc a.on{color:var(--fg);background:var(--sunk);box-shadow:inset 3px 0 0 var(--accent)}
+
+/* people */
+.prow{display:flex;gap:10px;align-items:flex-start}
+.prow>div{min-width:0;display:block}
+.prow>div>.taglist,.prow>div>.note{margin-top:3px}
+.prow>div>.taglist{display:flex}
+.av{position:relative;flex:none;border-radius:50%;overflow:hidden;background:color-mix(in srgb,var(--accent) 22%,var(--sunk));display:inline-grid;place-items:center;border:1px solid var(--line2)}
+.av b{color:var(--accent);font-weight:700;letter-spacing:.02em}
+.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
+a.pname{color:var(--fg);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 60%,transparent)}
+a.pname:hover{color:var(--accent)}
+.netlink{font-size:11.5px;color:var(--muted);text-decoration:none;border:1px solid var(--line2);border-radius:999px;padding:0 7px;margin-left:4px}
+.netlink:hover{color:var(--fg)}
+.plinks{display:flex;flex-wrap:wrap;gap:6px}
+.plinks a{font-size:12px;color:var(--accent);text-decoration:none;border:1px solid var(--line2);border-radius:999px;padding:2px 9px}
+#tl-rows .prow{align-items:center}
+.netlink{display:inline-block}

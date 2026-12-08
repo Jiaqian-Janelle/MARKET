@@ -337,6 +337,23 @@ ol.mini{margin:0;padding-left:1.2em;font-size:13px;display:grid;gap:3px}
 .guide .tbl-wrap{background:var(--sunk)}
 .guide p b{color:var(--fg)}
 .toc a.on{color:var(--fg);background:var(--sunk);box-shadow:inset 3px 0 0 var(--accent)}
+
+/* people */
+.prow{display:flex;gap:10px;align-items:flex-start}
+.prow>div{min-width:0;display:block}
+.prow>div>.taglist,.prow>div>.note{margin-top:3px}
+.prow>div>.taglist{display:flex}
+.av{position:relative;flex:none;border-radius:50%;overflow:hidden;background:color-mix(in srgb,var(--accent) 22%,var(--sunk));display:inline-grid;place-items:center;border:1px solid var(--line2)}
+.av b{color:var(--accent);font-weight:700;letter-spacing:.02em}
+.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
+a.pname{color:var(--fg);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 60%,transparent)}
+a.pname:hover{color:var(--accent)}
+.netlink{font-size:11.5px;color:var(--muted);text-decoration:none;border:1px solid var(--line2);border-radius:999px;padding:0 7px;margin-left:4px}
+.netlink:hover{color:var(--fg)}
+.plinks{display:flex;flex-wrap:wrap;gap:6px}
+.plinks a{font-size:12px;color:var(--accent);text-decoration:none;border:1px solid var(--line2);border-radius:999px;padding:2px 9px}
+#tl-rows .prow{align-items:center}
+.netlink{display:inline-block}
 </style>
 <header class="bar"><div class="wrap">
   <a class="brand" href="#terminal" aria-label="Physical AI Atlas home">
@@ -849,6 +866,23 @@ function renderHero() {
   document.querySelectorAll('[data-repo]').forEach(a => a.href = CFG.repo);
 }
 
+// ---------- people: avatar and links ----------
+const initials = n => (n || '').replace(/\s*\(.*?\)/, '').split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase() || '?';
+const personHref = l => l ? (l.homepage || l.bio || l.scholar || l.linkedin || l.x || l.github || '') : '';
+function avatar(name, links, size) {
+  const sz = size || 36, ini = esc(initials(name));
+  const ph = links && links.photo;
+  return `<span class="av" style="width:${sz}px;height:${sz}px;font-size:${Math.round(sz * .38)}px">${ph ? `<img src="${esc(ph)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<b>${ini}</b></span>`;
+}
+function personName(name, links, pid) {
+  const href = personHref(links);
+  return href ? `<a class="pname" href="${esc(href)}" target="_blank" rel="noopener" title="Open their page">${esc(name)} ↗</a>` : `<span class="pname">${esc(name)}</span>`;
+}
+function linkIcons(l) {
+  if (!l) return '';
+  const L = [['homepage', 'Website'], ['bio', 'Company bio'], ['scholar', 'Scholar'], ['linkedin', 'LinkedIn'], ['x', 'X'], ['github', 'GitHub']].filter(([k]) => l[k]);
+  return L.length ? `<div class="plinks">${L.map(([k, t]) => `<a href="${esc(l[k])}" target="_blank" rel="noopener" class="ext">${t} ↗</a>`).join('')}</div>` : '';
+}
 // ---------- detail panel ----------
 function neighbours(id) {
   return (adj[id] || []).map(e => ({ e, other: byId[e.s === id ? e.t : e.s], out: e.s === id }));
@@ -888,8 +922,8 @@ function showDetail(id, from) {
       </dl>`;
     if (n.ticker) h += `<div class="block"><h4>Share price${n.ticker.parent ? ' · ' + esc(n.ticker.parent) : ''}</h4>${LIVE ? '<div class="tvq" data-tv="' + esc(n.ticker.tv) + '"></div>' : ''}<div class="note"><span class="mono">${esc(n.ticker.tv)}</span> · <a href="https://www.tradingview.com/symbols/${esc(n.ticker.tv.replace(':', '-'))}/" target="_blank" rel="noopener">Open chart ↗</a></div></div>`;
     if ((n.news || []).length) h += `<div class="block"><h4>Recent coverage (${n.news.length})</h4><div class="feed mini">${n.news.map(r => feedItem(r, id)).join('')}</div><p class="note">Collected automatically and not individually reviewed.</p></div>`;
-    if ((n.founders || []).length) h += `<div class="block"><h4>${n.tier === 'listed' ? 'Leadership' : 'Founders'}${n.founded ? ' · founded ' + esc(n.founded) : ''}</h4>${n.founders.map(f => `<div class="fd"><b><a href="#talent" data-person="${esc(f.pid || '')}" class="plink">${esc(f.name)}</a></b>${f.role ? ` <span class="note">${esc(f.role)}</span>` : ''}<div class="taglist">${(f.background || []).map(b => `<span class="tag">${esc(BG_NAME[b] || b)}</span>`).join('')}</div>${(f.prior || []).length ? `<div class="note">Before: ${esc(f.prior.join(', '))}</div>` : ''}${(f.education || []).length ? `<div class="note">${esc(f.education.join(', '))}</div>` : ''}${f.note ? `<div class="note">${esc(f.note)}</div>` : ''}</div>`).join('')}</div>`;
-    if ((n.key_people || []).length) h += `<div class="block"><h4>Key technical people</h4>${n.key_people.map(f => `<div class="fd"><b><a href="#talent" data-person="${esc(f.pid || '')}" class="plink">${esc(f.name)}</a></b>${f.role ? ` <span class="note">${esc(f.role)}</span>` : ''}${(f.orgs || []).length ? `<div class="note">Before: ${esc(f.orgs.join(', '))}</div>` : ''}${(f.schools || []).length || f.degree ? `<div class="note">${esc([f.degree, (f.schools || []).join(', ')].filter(Boolean).join(' · '))}</div>` : ''}${f.note ? `<div class="note">${esc(f.note)}</div>` : ''}</div>`).join('')}</div>`;
+    if ((n.founders || []).length) h += `<div class="block"><h4>${n.tier === 'listed' ? 'Leadership' : 'Founders'}${n.founded ? ' · founded ' + esc(n.founded) : ''}</h4>${n.founders.map(f => `<div class="fd prow">${avatar(f.name, f.links)}<div><b>${personName(f.name, f.links)}</b>${f.role ? ` <span class="note">${esc(f.role)}</span>` : ''} <a href="#talent" data-person="${esc(f.pid || '')}" class="netlink" title="Show in the talent network">network</a><div class="taglist">${(f.background || []).map(b => `<span class="tag">${esc(BG_NAME[b] || b)}</span>`).join('')}</div>${(f.prior || []).length ? `<div class="note">Before: ${esc(f.prior.join(', '))}</div>` : ''}${(f.education || []).length ? `<div class="note">${esc(f.education.join(', '))}</div>` : ''}${f.note ? `<div class="note">${esc(f.note)}</div>` : ''}</div></div>`).join('')}</div>`;
+    if ((n.key_people || []).length) h += `<div class="block"><h4>Key technical people</h4>${n.key_people.map(f => `<div class="fd prow">${avatar(f.name, f.links)}<div><b>${personName(f.name, f.links)}</b>${f.role ? ` <span class="note">${esc(f.role)}</span>` : ''} <a href="#talent" data-person="${esc(f.pid || '')}" class="netlink" title="Show in the talent network">network</a>${(f.orgs || []).length ? `<div class="note">Before: ${esc(f.orgs.join(', '))}</div>` : ''}${(f.schools || []).length || f.degree ? `<div class="note">${esc([f.degree, (f.schools || []).join(', ')].filter(Boolean).join(' · '))}</div>` : ''}${f.note ? `<div class="note">${esc(f.note)}</div>` : ''}</div></div>`).join('')}</div>`;
     if (funders.length) h += `<div class="block"><h4>Funded by (${funders.length})</h4><div class="taglist">${funders.sort((a, b) => (b.e.type === 'lead') - (a.e.type === 'lead')).map(x => chip(x.other, x.e.type === 'lead' ? 'lead' : '')).join('')}</div><p class="note">Highlighted = led a round.</p></div>`;
     if (corp.length) h += `<div class="block"><h4>Corporate links</h4>${corp.map(x => `<div>${esc(x.out ? (x.e.type === 'acquired' ? 'Acquired' : x.e.type === 'spinout' ? 'Spun out' : x.e.type === 'parent' ? 'Owns' : x.e.type === 'partner' ? 'Partner of' : 'Holds a stake in') : EDGE_LABEL[x.e.type])} ${chip(x.other)} <span class="note">${esc(x.e.note || '')}</span></div>`).join('')}</div>`;
     if (invested.length) h += `<div class="block"><h4>Invests in (${invested.length})</h4><div class="taglist">${invested.map(x => chip(x.other, x.e.type === 'lead' ? 'lead' : '')).join('')}</div></div>`;
@@ -931,7 +965,7 @@ function showDetail(id, from) {
   Analytics.track(n.type === 'company' ? 'view_company' : n.type === 'investor' ? 'view_investor' : 'view_corporate', { id, layer: n.layer || '' });
 }
 document.addEventListener('click', e => {
-  if (e.target.closest('a.ext')) return;
+  if (e.target.closest('a.ext, a.pname')) return;
   const o = e.target.closest('[data-open]');
   if (o) { const id = o.dataset.open; if (location.hash !== '#explore') { location.hash = '#explore'; } setTimeout(() => { G.focus(id); showDetail(id, 'graph'); }, 30); return; }
   const f = e.target.closest('[data-focus]');
@@ -1433,7 +1467,7 @@ function renderTalent() {
   G.talRedraw = drawFlow;
   // table
   function rowsHtml(list) {
-    return list.map(p => `<tr data-person="${esc(p.id)}"><td><b>${esc(p.name)}</b></td><td>${p.roles.map(r => `${esc(r.role || '')} · ${byId[r.c] ? `<button class="linkish" data-open="${esc(r.c)}">${esc(short(byId[r.c].name))}</button>` : ''}`).join('<br>')}</td><td>${p.background.map(b => `<span class="tag">${esc(BG_NAME[b] || b)}</span>`).join(' ')}</td><td>${esc(p.orgs.slice(0, 3).join(', ') || '—')}</td><td>${esc([p.degree, p.schools.join(', ')].filter(Boolean).join(' · ') || '—')}</td></tr>`).join('');
+    return list.map(p => `<tr data-person="${esc(p.id)}"><td><div class="prow">${avatar(p.name, p.links, 30)}<b>${personName(p.name, p.links)}</b></div></td><td>${p.roles.map(r => `${esc(r.role || '')} · ${byId[r.c] ? `<button class="linkish" data-open="${esc(r.c)}">${esc(short(byId[r.c].name))}</button>` : ''}`).join('<br>')}</td><td>${p.background.map(b => `<span class="tag">${esc(BG_NAME[b] || b)}</span>`).join(' ')}</td><td>${esc(p.orgs.slice(0, 3).join(', ') || '—')}</td><td>${esc([p.degree, p.schools.join(', ')].filter(Boolean).join(' · ') || '—')}</td></tr>`).join('');
   }
   function draw() {
     const q = $('#tl-q').value.trim().toLowerCase(), b = $('#tl-bg').value, g = $('#tl-grp').value, r = $('#tl-reg').value;
@@ -1448,7 +1482,7 @@ function renderTalent() {
     const mine = new Set(p.roles.map(r => r.c));
     const peers = P.filter(x => x.id !== pid && (x.roles.some(r => mine.has(r.c)) || x.orgs.some(o => p.orgs.includes(o)) || x.schools.some(sc => p.schools.includes(sc))));
     const why = x => [x.roles.some(r => mine.has(r.c)) ? 'same company' : '', x.orgs.filter(o => p.orgs.includes(o)).join(', '), x.schools.filter(sc => p.schools.includes(sc)).join(', ')].filter(Boolean).join(' · ');
-    $('#tl-card').innerHTML = `<div class="eyebrow">${esc(p.background.map(b => BG_NAME[b] || b).join(' · '))}</div><h3>${esc(p.name)}</h3>
+    $('#tl-card').innerHTML = `<div class="eyebrow">${esc(p.background.map(b => BG_NAME[b] || b).join(' · '))}</div><div class="prow">${avatar(p.name, p.links, 56)}<h3>${personName(p.name, p.links)}</h3></div>${linkIcons(p.links)}
       <dl class="kv"><dt>Now</dt><dd>${p.roles.map(r => `${esc(r.role || '')} · ${byId[r.c] ? chip(byId[r.c]) : ''}`).join('<br>')}</dd>
       ${p.orgs.length ? `<dt>Before</dt><dd>${esc(p.orgs.join(', '))}</dd>` : ''}
       ${p.schools.length || p.degree ? `<dt>Education</dt><dd>${esc([p.degree, p.schools.join(', ')].filter(Boolean).join(' · '))}</dd>` : ''}</dl>
@@ -1456,7 +1490,7 @@ function renderTalent() {
       ${peers.length ? `<div class="block"><h4>Connected people (${peers.length})</h4>${peers.slice(0, 14).map(x => `<div><button class="linkish" data-person="${esc(x.id)}">${esc(x.name)}</button> <span class="note">${esc(why(x))}</span></div>`).join('')}</div>` : ''}`;
     Analytics.track('view_person', { id: pid });
   }
-  document.addEventListener('click', e => { const t = e.target.closest('[data-person]'); if (!t || e.target.closest('[data-open]')) return; card(t.dataset.person); if (innerWidth < 1000) $('#tl-card').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  document.addEventListener('click', e => { const t = e.target.closest('[data-person]'); if (!t || e.target.closest('[data-open]') || e.target.closest('a.pname, a.ext')) return; card(t.dataset.person); if (innerWidth < 1000) $('#tl-card').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
   draw(); drawFlow();
 }
 
