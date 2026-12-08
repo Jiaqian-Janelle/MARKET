@@ -1,0 +1,2322 @@
+{
+ "as_of": "2026-12-08T01:12:16Z",
+ "companies": {
+  "c-aerovironment": {
+   "cik": 1368622,
+   "fetched": "2026-12-08T01:11:53Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926078906/0001104659-26-078906-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1368622&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Days sales outstanding up more than 20%",
+     "l-fin"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001104659-26-078906",
+    "cfo": -78404000,
+    "currency": "USD",
+    "dso": 58.3763,
+    "dso_prev": 45.3531,
+    "fy_end": "2026-04-30",
+    "net_income": null,
+    "op_margin": -0.1573,
+    "rev_growth": 1.4089,
+    "revenue": 1976845000
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-08-01",
+    "revenue": 480490000,
+    "yoy": 0.05677449436521842
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:AVAV"
+  },
+  "c-albemarle": {
+   "cik": 915913,
+   "fetched": "2026-12-08T01:11:56Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000018/0000915913-26-000018-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=915913&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0000915913-26-000018",
+    "accruals": -0.1087,
+    "cfo": 1282267000,
+    "currency": "USD",
+    "dso": 42.1232,
+    "dso_prev": 50.377,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.13,
+    "net_income": -510628000,
+    "op_margin": -0.0714,
+    "rev_growth": -0.0437,
+    "revenue": 5142733000,
+    "z2": 3.1166,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 1553097000,
+    "yoy": 0.18753827908694487
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NYSE:ALB"
+  },
+  "c-alibaba-qwen": {
+   "cik": 1577552,
+   "fetched": "2026-12-08T01:11:55Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526231755/0001193125-26-231755-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1577552&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001193125-26-231755",
+    "accruals": 0.0151,
+    "cash_conversion": 0.7357,
+    "cfo": 11049000000,
+    "currency": "USD",
+    "dso": 88.5931,
+    "dso_prev": 82.868,
+    "fy_end": "2026-03-31",
+    "gross_margin": 0.3981,
+    "net_income": 15018000000,
+    "op_margin": 0.049,
+    "rev_growth": 0.0809,
+    "revenue": 148401000000
+   },
+   "quarter": null,
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NYSE:BABA"
+  },
+  "c-amazon": {
+   "cik": 1018724,
+   "fetched": "2026-12-08T01:11:48Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001018724-26-000004",
+    "accruals": -0.0857,
+    "cash_conversion": 1.7962,
+    "cfo": 139514000000,
+    "currency": "USD",
+    "dso": 34.4822,
+    "dso_prev": 31.7256,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.5029,
+    "net_income": 77670000000,
+    "op_margin": 0.1116,
+    "rev_growth": 0.1238,
+    "revenue": 716924000000,
+    "z2": 2.8048,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 201944000000,
+    "yoy": 0.1208587492853932
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:AMZN"
+  },
+  "c-amd": {
+   "cik": 2488,
+   "fetched": "2026-12-08T01:12:09Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2488&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0000002488-26-000018",
+    "accruals": -0.0462,
+    "cash_conversion": 1.7783,
+    "cfo": 7709000000,
+    "currency": "USD",
+    "dso": 66.5428,
+    "dso_prev": 87.651,
+    "fy_end": "2025-12-27",
+    "gross_margin": 0.4952,
+    "net_income": 4335000000,
+    "op_margin": 0.1066,
+    "rev_growth": 0.3434,
+    "revenue": 34639000000,
+    "z2": 6.8479,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-26",
+    "revenue": 13377000000,
+    "yoy": 0.4467878001297858
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:AMD"
+  },
+  "c-amkor-technology": {
+   "cik": 1047127,
+   "fetched": "2026-12-08T01:12:07Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/0001047127-26-000014-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1047127&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Days sales outstanding up more than 20%",
+     "l-fin"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001047127-26-000014",
+    "accruals": -0.0957,
+    "cash_conversion": 2.9303,
+    "cfo": 1095606000,
+    "currency": "USD",
+    "dso": 73.7198,
+    "dso_prev": 60.9526,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.1399,
+    "net_income": 373895000,
+    "op_margin": 0.0697,
+    "rev_growth": 0.0618,
+    "revenue": 6707981000,
+    "z2": 4.4837,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 1990557000,
+    "yoy": 0.0018062696530594113
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:AMKR"
+  },
+  "c-applied-materials": {
+   "cik": 6951,
+   "fetched": "2026-12-08T01:12:05Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=6951&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001628280-25-056742",
+    "accruals": -0.0272,
+    "cash_conversion": 1.1372,
+    "cfo": 7958000000,
+    "currency": "USD",
+    "dso": 66.7134,
+    "dso_prev": 70.2977,
+    "fy_end": "2025-10-26",
+    "gross_margin": 0.4867,
+    "net_income": 6998000000,
+    "op_margin": 0.2922,
+    "rev_growth": 0.0439,
+    "revenue": 28368000000,
+    "z2": 10.172,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-07-26",
+    "revenue": 9115000000,
+    "yoy": 0.2482881402355519
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:AMAT"
+  },
+  "c-arista-networks": {
+   "cik": 1596532,
+   "fetched": "2026-12-08T01:12:10Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/0001596532-26-000013-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1596532&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Days sales outstanding up more than 20%",
+     "l-fin"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001596532-26-000013",
+    "accruals": -0.0514,
+    "cash_conversion": 1.2451,
+    "cfo": 4371900000,
+    "currency": "USD",
+    "dso": 76.4758,
+    "dso_prev": 59.4426,
+    "fy_end": "2025-12-31",
+    "net_income": 3511400000,
+    "op_margin": 0.4282,
+    "rev_growth": 0.286,
+    "revenue": 9005700000,
+    "z2": 8.4648,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 3657600000,
+    "yoy": 0.5845427370792358
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NYSE:ANET"
+  },
+  "c-arm-holdings": {
+   "cik": 1973239,
+   "fetched": "2026-12-08T01:12:13Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/0001973239-26-000097-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1973239&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001973239-26-000097",
+    "accruals": -0.0632,
+    "cash_conversion": 1.6858,
+    "cfo": 1524000000,
+    "currency": "USD",
+    "dso": 96.4431,
+    "dso_prev": 100.8373,
+    "fy_end": "2026-03-31",
+    "gross_margin": 0.9754,
+    "m_score": -2.5821,
+    "net_income": 904000000,
+    "op_margin": 0.1829,
+    "rev_growth": 0.2279,
+    "revenue": 4920000000,
+    "z2": 8.7039,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 1443000000,
+    "yoy": 0.27136563876651976
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:ARM"
+  },
+  "c-asml": {
+   "cik": 937966,
+   "fetched": "2026-12-08T01:12:13Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/0001628280-26-011378-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=937966&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001628280-26-011378",
+    "accruals": -0.0615,
+    "cash_conversion": 1.3173,
+    "cfo": 12658500000,
+    "currency": "EUR",
+    "dso": 33.7767,
+    "dso_prev": 57.8245,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.5283,
+    "m_score": -3.0154,
+    "net_income": 9609400000,
+    "op_margin": 0.346,
+    "rev_growth": 0.1558,
+    "revenue": 32667300000,
+    "z2": 4.1251,
+    "z2_zone": "safe"
+   },
+   "quarter": null,
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:ASML"
+  },
+  "c-astera-labs": {
+   "cik": 1736297,
+   "fetched": "2026-12-08T01:12:11Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000010/0001736297-26-000010-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1736297&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001736297-26-000010",
+    "accruals": -0.0775,
+    "cash_conversion": 1.4571,
+    "cfo": 319306000,
+    "currency": "USD",
+    "dso": 35.6221,
+    "dso_prev": 35.7466,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.7569,
+    "net_income": 219134000,
+    "op_margin": 0.2034,
+    "rev_growth": 1.1513,
+    "revenue": 852525000,
+    "z2": 14.559,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 584899000,
+    "yoy": 1.5366973869673641
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:ALAB"
+  },
+  "c-aurora-innovation": {
+   "cik": 1828108,
+   "fetched": "2026-12-08T01:11:51Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1828108/000182810826000016/0001828108-26-000016-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1828108&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001828108-26-000016",
+    "accruals": -0.1049,
+    "cfo": -581000000,
+    "currency": "USD",
+    "fy_end": "2025-12-31",
+    "gross_margin": -4.6667,
+    "net_income": -816000000,
+    "op_margin": -300.3333,
+    "revenue": 3000000,
+    "z2": 4.6624,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 3000000,
+    "yoy": 2.0
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:AUR"
+  },
+  "c-bloom-energy": {
+   "cik": 1664703,
+   "fetched": "2026-12-08T01:12:03Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/0001628280-26-006516-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1664703&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001628280-26-006516",
+    "cfo": 113949000,
+    "currency": "USD",
+    "dso": 67.7981,
+    "dso_prev": 85.044,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.2823,
+    "net_income": null,
+    "op_margin": 0.0364,
+    "rev_growth": 0.3887,
+    "revenue": 2001614000,
+    "z2": 2.0143,
+    "z2_zone": "grey"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 1231028000,
+    "yoy": 1.3981173940401028
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NYSE:BE"
+  },
+  "c-broadcom": {
+   "cik": 1730168,
+   "fetched": "2026-12-08T01:12:09Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730168&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001730168-25-000121",
+    "cfo": 27537000000,
+    "currency": "USD",
+    "dso": 40.8209,
+    "dso_prev": 31.253,
+    "fy_end": "2025-11-02",
+    "gross_margin": 0.6777,
+    "net_income": null,
+    "op_margin": 0.3989,
+    "rev_growth": 0.2387,
+    "revenue": 63887000000
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-08-02",
+    "revenue": 29591000000,
+    "yoy": 0.8550025075225678
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:AVGO"
+  },
+  "c-cadence-design-systems": {
+   "cik": 813672,
+   "fetched": "2026-12-08T01:12:07Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/0000813672-26-000016-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=813672&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Days sales outstanding up more than 20%",
+     "l-fin"
+    ]
+   ],
+   "metrics": {
+    "accn": "0000813672-26-000016",
+    "accruals": -0.0648,
+    "cash_conversion": 1.559,
+    "cfo": 1728781000,
+    "currency": "USD",
+    "dso": 65.1158,
+    "dso_prev": 53.513,
+    "fy_end": "2025-12-31",
+    "net_income": 1108888000,
+    "op_margin": 0.2817,
+    "rev_growth": 0.1412,
+    "revenue": 5296759000,
+    "z2": 6.4564,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 1633311000,
+    "yoy": 0.21994670004884842
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:CDNS"
+  },
+  "c-coherent": {
+   "cik": 820318,
+   "fetched": "2026-12-08T01:12:11Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/0000820318-26-000020-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=820318&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Operating cash flow below half of net income",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0000820318-26-000020",
+    "accruals": 0.0437,
+    "cash_conversion": 0.0988,
+    "cfo": 79514000,
+    "currency": "USD",
+    "dso": 68.8795,
+    "dso_prev": 60.5631,
+    "fy_end": "2026-06-30",
+    "gross_margin": 0.375,
+    "m_score": -2.0044,
+    "net_income": 804998000,
+    "rev_growth": 0.2251,
+    "revenue": 7118181000
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 2370324000,
+    "yoy": 0.4988977967317112
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NYSE:COHR"
+  },
+  "c-constellation-energy": {
+   "cik": 1868275,
+   "fetched": "2026-12-08T01:11:59Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000032/0001868275-26-000032-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1868275&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001868275-26-000032",
+    "accruals": -0.0348,
+    "cash_conversion": 1.8271,
+    "cfo": 4237000000,
+    "currency": "USD",
+    "dso": 68.7063,
+    "dso_prev": 71.5603,
+    "fy_end": "2025-12-31",
+    "net_income": 2319000000,
+    "op_margin": 0.1362,
+    "rev_growth": 0.1951,
+    "revenue": 22663000000,
+    "z2": 1.5361,
+    "z2_zone": "grey"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-06-30",
+    "revenue": 5843000000,
+    "yoy": 0.13214493315248976
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:CEG"
+  },
+  "c-coreweave": {
+   "cik": 1769628,
+   "fetched": "2026-12-08T01:12:12Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/0001769628-26-000104-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Days sales outstanding up more than 20%",
+     "l-fin"
+    ],
+    [
+     "Altman Z'' in the distress zone (below 1.1)",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001769628-26-000104",
+    "accruals": -0.1259,
+    "cfo": 3058000000,
+    "currency": "USD",
+    "dso": 225.4307,
+    "dso_prev": 79.4804,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.7168,
+    "net_income": -1167000000,
+    "op_margin": -0.009,
+    "rev_growth": 1.6794,
+    "revenue": 5131000000,
+    "z2": -1.296,
+    "z2_zone": "distress"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 3661000000,
+    "yoy": 1.6820512820512818
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:CRWV"
+  },
+  "c-credo-technology": {
+   "cik": 1807794,
+   "fetched": "2026-12-08T01:12:11Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/0001628280-26-043303-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1807794&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Beneish M-score above -1.78: earnings deserve a closer look",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001628280-26-043303",
+    "accruals": 0.0051,
+    "cash_conversion": 0.9831,
+    "cfo": 464292000,
+    "currency": "USD",
+    "dso": 63.8017,
+    "dso_prev": 135.499,
+    "fy_end": "2026-05-02",
+    "gross_margin": 0.6804,
+    "m_score": -0.5046,
+    "net_income": 472279000,
+    "op_margin": 0.3333,
+    "rev_growth": 2.0568,
+    "revenue": 1335116000,
+    "z2": 16.3497,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-10-31",
+    "revenue": 540189000,
+    "yoy": 1.0154275502094938
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:CRDO"
+  },
+  "c-ehang": {
+   "cik": 1759783,
+   "fetched": "2026-12-08T01:11:54Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1759783/000119312526226608/0001193125-26-226608-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1759783&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Days sales outstanding up more than 20%",
+     "l-fin"
+    ],
+    [
+     "Altman Z'' in the distress zone (below 1.1)",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001193125-26-226608",
+    "accruals": -0.055,
+    "cfo": -25668000,
+    "currency": "USD",
+    "dso": 97.5186,
+    "dso_prev": 46.5559,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.6152,
+    "net_income": -39465000,
+    "op_margin": -0.7577,
+    "rev_growth": -0.0436,
+    "revenue": 59770000,
+    "z2": -1.0274,
+    "z2_zone": "distress"
+   },
+   "quarter": null,
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:EH"
+  },
+  "c-elbit-systems": {
+   "cik": 1027664,
+   "fetched": "2026-12-08T01:12:15Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/0001027664-26-000005-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1027664&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001027664-26-000005",
+    "accruals": -0.0207,
+    "cash_conversion": 1.4567,
+    "cfo": 778378000,
+    "currency": "USD",
+    "fy_end": "2025-12-31",
+    "net_income": 534339000,
+    "revenue": null,
+    "z2": 2.5871,
+    "z2_zone": "grey"
+   },
+   "quarter": null,
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:ESLT"
+  },
+  "c-entegris": {
+   "cik": 1101302,
+   "fetched": "2026-12-08T01:11:58Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/0001101302-26-000012-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1101302&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001101302-26-000012",
+    "accruals": -0.0549,
+    "cash_conversion": 2.9516,
+    "cfo": 695400000,
+    "currency": "USD",
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.4442,
+    "net_income": 235600000,
+    "op_margin": 0.1426,
+    "rev_growth": -0.0138,
+    "revenue": 3196600000
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-26",
+    "revenue": 1005700000,
+    "yoy": 0.24606616280510463
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:ENTG"
+  },
+  "c-fluence-energy": {
+   "cik": 1868941,
+   "fetched": "2026-12-08T01:12:02Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000057/0001868941-26-000057-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1868941&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001868941-26-000057",
+    "accruals": 0.0648,
+    "cfo": -370827000,
+    "currency": "USD",
+    "dso": 46.7315,
+    "dso_prev": 44.0065,
+    "fy_end": "2026-09-30",
+    "gross_margin": 0.0281,
+    "net_income": -205654000,
+    "rev_growth": 0.0315,
+    "revenue": 2334064000
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-06-30",
+    "revenue": 649848000,
+    "yoy": 0.07852681927794825
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:FLNC"
+  },
+  "c-freeport-mcmoran": {
+   "cik": 831259,
+   "fetched": "2026-12-08T01:11:57Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/0000831259-26-000012-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=831259&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0000831259-26-000012",
+    "cfo": 5610000000,
+    "currency": "USD",
+    "dso": 14.1589,
+    "dso_prev": 8.3821,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.2608,
+    "net_income": null,
+    "op_margin": 0.2588,
+    "rev_growth": 0.0007,
+    "revenue": 25186000000,
+    "z2": 2.4313,
+    "z2_zone": "grey"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 7425000000,
+    "yoy": 0.08886933567971833
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NYSE:FCX"
+  },
+  "c-ge-vernova": {
+   "cik": 1996810,
+   "fetched": "2026-12-08T01:12:00Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/0001996810-26-000015-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1996810&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Altman Z'' in the distress zone (below 1.1)",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001996810-26-000015",
+    "accruals": -0.0018,
+    "cash_conversion": 1.0211,
+    "cfo": 4987000000,
+    "currency": "USD",
+    "dso": 93.9922,
+    "dso_prev": 85.4331,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.1979,
+    "net_income": 4884000000,
+    "op_margin": 0.0365,
+    "rev_growth": 0.0897,
+    "revenue": 38068000000,
+    "z2": 0.6191,
+    "z2_zone": "distress"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 12642000000,
+    "yoy": 0.26813120674089674
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NYSE:GEV"
+  },
+  "c-google-deepmind": {
+   "cik": 1652044,
+   "fetched": "2026-12-08T01:11:47Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/0001652044-26-000018-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001652044-26-000018",
+    "accruals": -0.0623,
+    "cash_conversion": 1.2462,
+    "cfo": 164713000000,
+    "currency": "USD",
+    "fy_end": "2025-12-31",
+    "net_income": 132170000000,
+    "revenue": null,
+    "z2": 6.7918,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2025-03-31",
+    "revenue": 90234000000,
+    "yoy": 0.12037646357665222
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:GOOGL"
+  },
+  "c-hesai-group": {
+   "cik": 1861737,
+   "fetched": "2026-12-08T01:11:50Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1861737/000110465926048025/0001104659-26-048025-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1861737&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Operating cash flow below half of net income",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001104659-26-048025",
+    "accruals": 0.0375,
+    "cash_conversion": 0.2684,
+    "cfo": 16732000,
+    "currency": "USD",
+    "dso": 152.1715,
+    "dso_prev": 134.4311,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.4179,
+    "net_income": 62330000,
+    "op_margin": 0.0557,
+    "rev_growth": 0.5214,
+    "revenue": 432937000,
+    "z2": 6.3391,
+    "z2_zone": "safe"
+   },
+   "quarter": null,
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:HSAI"
+  },
+  "c-innoviz-technologies": {
+   "cik": 1835654,
+   "fetched": "2026-12-08T01:12:16Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1835654/000117891326000724/0001178913-26-000724-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835654&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Altman Z'' in the distress zone (below 1.1)",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001178913-26-000724",
+    "accruals": -0.147,
+    "cfo": -47918000,
+    "currency": "USD",
+    "dso": 66.1107,
+    "dso_prev": 90.889,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.2343,
+    "net_income": -67795000,
+    "op_margin": -1.2295,
+    "rev_growth": 1.27,
+    "revenue": 55089000,
+    "z2": -17.9436,
+    "z2_zone": "distress"
+   },
+   "quarter": null,
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:INVZ"
+  },
+  "c-intel-intel-foundry": {
+   "cik": 50863,
+   "fetched": "2026-12-08T01:12:07Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/0000050863-26-000011-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=50863&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0000050863-26-000011",
+    "accruals": -0.0489,
+    "cfo": 9697000000,
+    "currency": "USD",
+    "dso": 26.5119,
+    "dso_prev": 23.9067,
+    "fy_end": "2025-12-27",
+    "gross_margin": 0.3477,
+    "net_income": -267000000,
+    "op_margin": -0.0419,
+    "rev_growth": -0.0047,
+    "revenue": 52853000000,
+    "z2": 2.9164,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-26",
+    "revenue": 16513000000,
+    "yoy": 0.20947777045338012
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:INTC"
+  },
+  "c-intrinsic": {
+   "cik": 1652044,
+   "fetched": "2026-12-08T01:11:47Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/0001652044-26-000018-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001652044-26-000018",
+    "accruals": -0.0623,
+    "cash_conversion": 1.2462,
+    "cfo": 164713000000,
+    "currency": "USD",
+    "fy_end": "2025-12-31",
+    "net_income": 132170000000,
+    "revenue": null,
+    "z2": 6.7918,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2025-03-31",
+    "revenue": 90234000000,
+    "yoy": 0.12037646357665222
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:GOOGL"
+  },
+  "c-intuitive-surgical": {
+   "cik": 1035267,
+   "fetched": "2026-12-08T01:12:04Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/0001035267-26-000010-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1035267&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001035267-26-000010",
+    "accruals": -0.0089,
+    "cash_conversion": 1.0611,
+    "cfo": 3030500000,
+    "currency": "USD",
+    "dso": 55.3881,
+    "dso_prev": 53.5519,
+    "fy_end": "2025-12-31",
+    "net_income": 2856000000,
+    "op_margin": 0.2927,
+    "rev_growth": 0.2051,
+    "revenue": 10064700000,
+    "z2": 12.0128,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 3048700000,
+    "yoy": 0.21699732545606953
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:ISRG"
+  },
+  "c-jabil": {
+   "cik": 898293,
+   "fetched": "2026-12-08T01:11:51Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/0001628280-26-067038-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=898293&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001628280-26-067038",
+    "accruals": -0.0418,
+    "cash_conversion": 1.9213,
+    "cfo": 2002000000,
+    "currency": "USD",
+    "fy_end": "2026-08-31",
+    "gross_margin": 0.0923,
+    "net_income": 1042000000,
+    "op_margin": 0.0474,
+    "rev_growth": 0.2064,
+    "revenue": 35954000000,
+    "z2": 1.3245,
+    "z2_zone": "grey"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-05-31",
+    "revenue": 8751000000,
+    "yoy": 0.11791006642820645
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NYSE:JBL"
+  },
+  "c-kla": {
+   "cik": 319201,
+   "fetched": "2026-12-08T01:12:06Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/0000319201-26-000027-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=319201&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0000319201-26-000027",
+    "accruals": 0.0404,
+    "cash_conversion": 0.8576,
+    "cfo": 4143079000,
+    "currency": "USD",
+    "dso": 77.6584,
+    "dso_prev": 67.9761,
+    "fy_end": "2026-06-30",
+    "gross_margin": 0.613,
+    "m_score": -2.0743,
+    "net_income": 4830771000,
+    "rev_growth": 0.1171,
+    "revenue": 13579476000
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 4136015000,
+    "yoy": 0.28860022880671554
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:KLAC"
+  },
+  "c-kodiak-ai": {
+   "cik": 1853138,
+   "fetched": "2026-12-08T01:11:52Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1853138/000162828026016910/0001628280-26-016910-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1853138&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Revenue fell more than 20% year over year",
+     "l-fin"
+    ],
+    [
+     "Days sales outstanding up more than 20%",
+     "l-fin"
+    ],
+    [
+     "Altman Z'' in the distress zone (below 1.1)",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001628280-26-016910",
+    "accruals": -5.0376,
+    "cfo": -94442000,
+    "currency": "USD",
+    "dso": 84.497,
+    "dso_prev": 31.2864,
+    "fy_end": "2025-12-31",
+    "net_income": -585525000,
+    "op_margin": -29.6616,
+    "rev_growth": -0.7457,
+    "revenue": 3797000,
+    "z2": -19.473,
+    "z2_zone": "distress"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 2969000,
+    "yoy": 2.8558441558441556
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:KDK"
+  },
+  "c-kratos-defense-security-solutions": {
+   "cik": 1069258,
+   "fetched": "2026-12-08T01:11:54Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000013/0001069258-26-000013-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1069258&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Operating cash flow below half of net income",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001069258-26-000013",
+    "accruals": 0.029,
+    "cash_conversion": -1.9136,
+    "cfo": -42100000,
+    "currency": "USD",
+    "dso": 44.7171,
+    "dso_prev": 37.7431,
+    "fy_end": "2025-12-28",
+    "net_income": 22000000,
+    "op_margin": 0.019,
+    "rev_growth": 0.1853,
+    "revenue": 1346800000,
+    "z2": 6.2038,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-27",
+    "revenue": 471800000,
+    "yoy": 0.3573072497123131
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:KTOS"
+  },
+  "c-lam-research": {
+   "cik": 707549,
+   "fetched": "2026-12-08T01:12:05Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/0000707549-26-000037-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=707549&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Days sales outstanding up more than 20%",
+     "l-fin"
+    ]
+   ],
+   "metrics": {
+    "accn": "0000707549-26-000037",
+    "accruals": 0.0627,
+    "cash_conversion": 0.8062,
+    "cfo": 5857657000,
+    "currency": "USD",
+    "dso": 83.8897,
+    "dso_prev": 66.8813,
+    "fy_end": "2026-06-28",
+    "net_income": 7265396000,
+    "op_margin": 0.3529,
+    "rev_growth": 0.2602,
+    "revenue": 23232690000,
+    "z2": 11.0651,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-27",
+    "revenue": 8219418000,
+    "yoy": 0.5437924349941297
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:LRCX"
+  },
+  "c-marvell-technology": {
+   "cik": 1835632,
+   "fetched": "2026-12-08T01:12:09Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/0001835632-26-000011-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835632&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Days sales outstanding up more than 20%",
+     "l-fin"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001835632-26-000011",
+    "accruals": 0.0433,
+    "cash_conversion": 0.6556,
+    "cfo": 1750500000,
+    "currency": "USD",
+    "dso": 97.3945,
+    "dso_prev": 65.0852,
+    "fy_end": "2026-01-31",
+    "gross_margin": 0.5102,
+    "net_income": 2670100000,
+    "op_margin": 0.1614,
+    "rev_growth": 0.4209,
+    "revenue": 8194600000,
+    "z2": 3.4344,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-10-31",
+    "revenue": 3155200000,
+    "yoy": 0.5209448059773438
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:MRVL"
+  },
+  "c-meta": {
+   "cik": 1326801,
+   "fetched": "2026-12-08T01:11:49Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/0001628280-26-003942-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001628280-26-003942",
+    "accruals": -0.1724,
+    "cash_conversion": 1.9154,
+    "cfo": 115800000000,
+    "currency": "USD",
+    "dso": 35.905,
+    "dso_prev": 37.7068,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.82,
+    "net_income": 60458000000,
+    "op_margin": 0.4144,
+    "rev_growth": 0.2217,
+    "revenue": 200966000000,
+    "z2": 5.3402,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 64601000000,
+    "yoy": 0.2607041099098395
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:META"
+  },
+  "c-micron-technology": {
+   "cik": 723125,
+   "fetched": "2026-12-08T01:12:08Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Days sales outstanding up more than 20%",
+     "l-fin"
+    ]
+   ],
+   "metrics": {
+    "accn": "0000723125-26-000023",
+    "accruals": -0.0338,
+    "cash_conversion": 1.0554,
+    "cfo": 89675000000,
+    "currency": "USD",
+    "dso": 87.1283,
+    "dso_prev": 69.9474,
+    "fy_end": "2026-09-03",
+    "gross_margin": 0.8072,
+    "net_income": 84969000000,
+    "op_margin": 0.7459,
+    "rev_growth": 2.5633,
+    "revenue": 133188000000,
+    "z2": 10.2581,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-05-28",
+    "revenue": 41456000000,
+    "yoy": 3.457155144608107
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:MU"
+  },
+  "c-micropolis-holding-micropolis-robotics": {
+   "cik": 1993431,
+   "fetched": "2026-12-08T01:12:16Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1993431/000121390025040772/0001213900-25-040772-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1993431&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Altman Z'' in the distress zone (below 1.1)",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001213900-25-040772",
+    "accruals": -0.9011,
+    "cfo": -3656207,
+    "currency": "USD",
+    "dso": 132.6223,
+    "fy_end": "2024-12-31",
+    "gross_margin": 0.5602,
+    "net_income": -6071463,
+    "op_margin": -162.3186,
+    "revenue": 35415,
+    "z2": -45.6253,
+    "z2_zone": "distress"
+   },
+   "quarter": null,
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NYSE American:MCRP"
+  },
+  "c-microsoft": {
+   "cik": 789019,
+   "fetched": "2026-12-08T01:11:49Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001193125-26-323660",
+    "accruals": -0.0714,
+    "cash_conversion": 1.3677,
+    "cfo": 182935000000,
+    "currency": "USD",
+    "dso": 88.958,
+    "dso_prev": 90.5685,
+    "fy_end": "2026-06-30",
+    "net_income": 133749000000,
+    "op_margin": 0.4678,
+    "rev_growth": 0.1779,
+    "revenue": 331839000000,
+    "z2": 4.593,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 92279000000,
+    "yoy": 0.18804475171552526
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:MSFT"
+  },
+  "c-mobileye": {
+   "cik": 1910139,
+   "fetched": "2026-12-08T01:12:14Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/0001104659-26-014300-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1910139&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001104659-26-014300",
+    "accruals": -0.0793,
+    "cfo": 602000000,
+    "currency": "USD",
+    "dso": 25.2455,
+    "dso_prev": 46.7836,
+    "fy_end": "2025-12-27",
+    "gross_margin": 0.4773,
+    "net_income": -392000000,
+    "op_margin": -0.2323,
+    "rev_growth": 0.1451,
+    "revenue": 1894000000,
+    "z2": 20.368,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-26",
+    "revenue": 492000000,
+    "yoy": -0.023809523809523836
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:MBLY"
+  },
+  "c-mp-materials": {
+   "cik": 1801368,
+   "fetched": "2026-12-08T01:11:49Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/0001801368-26-000008-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1801368&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001801368-26-000008",
+    "accruals": 0.0226,
+    "cfo": -155755000,
+    "currency": "USD",
+    "dso": 23.8117,
+    "dso_prev": 33.3837,
+    "fy_end": "2025-12-31",
+    "net_income": -85874000,
+    "op_margin": -0.6655,
+    "rev_growth": 0.101,
+    "revenue": 224441000,
+    "z2": 4.5188,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 147655000,
+    "yoy": 1.7571751349130769
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NYSE:MP"
+  },
+  "c-nebius-group": {
+   "cik": 1513845,
+   "fetched": "2026-12-08T01:12:13Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/0001104659-26-052948-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1513845&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Days sales outstanding up more than 20%",
+     "l-fin"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001104659-26-052948",
+    "accruals": -0.0378,
+    "cash_conversion": 4.6642,
+    "cfo": 384800000,
+    "currency": "USD",
+    "dso": 496.2429,
+    "dso_prev": 44.6776,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.6863,
+    "net_income": 82500000,
+    "op_margin": -1.1546,
+    "rev_growth": 4.7902,
+    "revenue": 529800000,
+    "z2": 2.8305,
+    "z2_zone": "safe"
+   },
+   "quarter": null,
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:NBIS"
+  },
+  "c-nova": {
+   "cik": 1109345,
+   "fetched": "2026-12-08T01:12:16Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1109345/000117891326000504/0001178913-26-000504-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1109345&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001178913-26-000504",
+    "accruals": 0.0073,
+    "cash_conversion": 0.9475,
+    "cfo": 245613000,
+    "currency": "USD",
+    "dso": 62.9747,
+    "dso_prev": 75.6267,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.5737,
+    "net_income": 259223000,
+    "op_margin": 0.2878,
+    "rev_growth": 0.3096,
+    "revenue": 880577000,
+    "z2": 6.8065,
+    "z2_zone": "safe"
+   },
+   "quarter": null,
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:NVMI"
+  },
+  "c-nuscale-power": {
+   "cik": 1822966,
+   "fetched": "2026-12-08T01:12:01Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000018/0001822966-26-000018-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1822966&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "High accruals: profit well ahead of cash (above 10% of assets)",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001822966-26-000018",
+    "accruals": 0.1061,
+    "cfo": -459610000,
+    "currency": "USD",
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.3631,
+    "net_income": -355794000,
+    "op_margin": -21.9057,
+    "rev_growth": -0.1502,
+    "revenue": 31479000,
+    "z2": 3.6683,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 281000,
+    "yoy": -0.9659063334142198
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NYSE:SMR"
+  },
+  "c-nvidia": {
+   "cik": 1045810,
+   "fetched": "2026-12-08T01:11:45Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "High accruals: profit well ahead of cash (above 10% of assets)",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001045810-26-000021",
+    "accruals": 0.109,
+    "cash_conversion": 0.8555,
+    "cfo": 102718000000,
+    "currency": "USD",
+    "fy_end": "2026-01-25",
+    "net_income": 120067000000,
+    "revenue": null,
+    "z2": 12.8537,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2020-01-26",
+    "revenue": 3105000000,
+    "yoy": 0.40816326530612246
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:NVDA"
+  },
+  "c-nvidia-gr00t-isaac": {
+   "cik": 1045810,
+   "fetched": "2026-12-08T01:11:45Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "High accruals: profit well ahead of cash (above 10% of assets)",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001045810-26-000021",
+    "accruals": 0.109,
+    "cash_conversion": 0.8555,
+    "cfo": 102718000000,
+    "currency": "USD",
+    "fy_end": "2026-01-25",
+    "net_income": 120067000000,
+    "revenue": null,
+    "z2": 12.8537,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2020-01-26",
+    "revenue": 3105000000,
+    "yoy": 0.40816326530612246
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:NVDA"
+  },
+  "c-nxp-semiconductors": {
+   "cik": 1413447,
+   "fetched": "2026-12-08T01:12:14Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000008/0001413447-26-000008-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1413447&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001413447-26-000008",
+    "accruals": -0.0314,
+    "cash_conversion": 1.3953,
+    "cfo": 2820000000,
+    "currency": "USD",
+    "dso": 31.386,
+    "dso_prev": 29.8621,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.5474,
+    "m_score": -2.58,
+    "net_income": 2021000000,
+    "op_margin": 0.2483,
+    "rev_growth": -0.0274,
+    "revenue": 12269000000,
+    "z2": 2.247,
+    "z2_zone": "grey"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-27",
+    "revenue": 3786000000,
+    "yoy": 0.19319256224393322
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:NXPI"
+  },
+  "c-oklo": {
+   "cik": 1849056,
+   "fetched": "2026-12-08T01:12:01Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026018698/0001628280-26-018698-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1849056&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001628280-26-018698",
+    "accruals": -0.026,
+    "cfo": -82174000,
+    "currency": "USD",
+    "fy_end": "2025-12-31",
+    "net_income": -105663000,
+    "revenue": null,
+    "z2": 33.8126,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 1861000
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NYSE:OKLO"
+  },
+  "c-ouster": {
+   "cik": 1816581,
+   "fetched": "2026-12-08T01:11:47Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026013313/0001628280-26-013313-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1816581&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Altman Z'' in the distress zone (below 1.1)",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001628280-26-013313",
+    "accruals": -0.0653,
+    "cfo": -39956000,
+    "currency": "USD",
+    "dso": 59.804,
+    "dso_prev": 58.9415,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.4926,
+    "net_income": -60377000,
+    "op_margin": -0.4369,
+    "rev_growth": 0.5246,
+    "revenue": 169384000,
+    "z2": -3.4701,
+    "z2_zone": "distress"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 59325000,
+    "yoy": 0.5009487666034156
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NYSE:OUST"
+  },
+  "c-pony-ai": {
+   "cik": 1969302,
+   "fetched": "2026-12-08T01:11:52Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926046406/0001104659-26-046406-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1969302&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001104659-26-046406",
+    "accruals": 0.0216,
+    "cfo": -164955000,
+    "currency": "USD",
+    "dso": 95.8885,
+    "dso_prev": 138.9214,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.1573,
+    "net_income": -133969000,
+    "op_margin": -2.8984,
+    "rev_growth": 0.1996,
+    "revenue": 90001000,
+    "z2": 17.3782,
+    "z2_zone": "safe"
+   },
+   "quarter": null,
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:PONY"
+  },
+  "c-procept-biorobotics": {
+   "cik": 1588978,
+   "fetched": "2026-12-08T01:11:55Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/0001588978-26-000009-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1588978&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001588978-26-000009",
+    "accruals": -0.0894,
+    "cfo": -48985000,
+    "currency": "USD",
+    "dso": 98.9747,
+    "dso_prev": 135.7519,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.637,
+    "m_score": -2.8574,
+    "net_income": -95572000,
+    "op_margin": -0.3371,
+    "rev_growth": 0.3722,
+    "revenue": 308054000,
+    "z2": 2.1768,
+    "z2_zone": "grey"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 98291000,
+    "yoy": 0.17958164820526368
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:PRCT"
+  },
+  "c-qualcomm": {
+   "cik": 804328,
+   "fetched": "2026-12-08T01:11:46Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/0000804328-26-000128-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=804328&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0000804328-26-000128",
+    "accruals": 0.0448,
+    "cash_conversion": 0.8178,
+    "cfo": 11145000000,
+    "currency": "USD",
+    "dso": 22.6093,
+    "dso_prev": 23.5316,
+    "fy_end": "2026-09-27",
+    "gross_margin": 0.531,
+    "m_score": -2.1448,
+    "net_income": 13628000000,
+    "op_margin": 0.2008,
+    "rev_growth": -0.0263,
+    "revenue": 43120000000
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-06-28",
+    "revenue": 9947000000,
+    "yoy": -0.04032802701398941
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:QCOM"
+  },
+  "c-quanta-services": {
+   "cik": 1050915,
+   "fetched": "2026-12-08T01:12:02Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1050915/000105091526000006/0001050915-26-000006-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1050915&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001050915-26-000006",
+    "accruals": -0.0551,
+    "cash_conversion": 2.1684,
+    "cfo": 2229970000,
+    "currency": "USD",
+    "dso": 87.7533,
+    "dso_prev": 79.7283,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.1501,
+    "net_income": 1028378000,
+    "op_margin": 0.0566,
+    "rev_growth": 0.2031,
+    "revenue": 28479697000,
+    "z2": 2.21,
+    "z2_zone": "grey"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 12014877000,
+    "yoy": 0.574398459628944
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NYSE:PWR"
+  },
+  "c-red-cat-holdings": {
+   "cik": 748268,
+   "fetched": "2026-12-08T01:11:54Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/748268/000162828026019861/0001628280-26-019861-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=748268&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Days sales outstanding up more than 20%",
+     "l-fin"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001628280-26-019861",
+    "cfo": null,
+    "currency": "USD",
+    "dso": 234.3926,
+    "dso_prev": 89.2463,
+    "fy_end": "2025-12-31",
+    "net_income": -72075000,
+    "op_margin": -1.6351,
+    "rev_growth": 1.2835,
+    "revenue": 40729000,
+    "z2": 10.3741,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 11769000,
+    "yoy": 0.22009122952519178
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:RCAT"
+  },
+  "c-sandisk": {
+   "cik": 2023554,
+   "fetched": "2026-12-08T01:12:08Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/0001628280-26-057406-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2023554&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Days sales outstanding up more than 20%",
+     "l-fin"
+    ],
+    [
+     "Beneish M-score above -1.78: earnings deserve a closer look",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001628280-26-057406",
+    "accruals": -0.0134,
+    "cash_conversion": 1.0208,
+    "cfo": 11671000000,
+    "currency": "USD",
+    "dso": 84.8686,
+    "dso_prev": 53.0007,
+    "fy_end": "2026-07-03",
+    "gross_margin": 0.7147,
+    "m_score": -0.7133,
+    "net_income": 11433000000,
+    "op_margin": 0.6119,
+    "rev_growth": 1.753,
+    "revenue": 20248000000,
+    "z2": 9.6351,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-10-02",
+    "revenue": 11031000000,
+    "yoy": 3.77946273830156
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:SNDK"
+  },
+  "c-serve-robotics": {
+   "cik": 1832483,
+   "fetched": "2026-12-08T01:11:56Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1832483/000183248326000010/0001832483-26-000010-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1832483&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Days sales outstanding up more than 20%",
+     "l-fin"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001832483-26-000010",
+    "accruals": -0.0833,
+    "cfo": -80241000,
+    "currency": "USD",
+    "dso": 117.169,
+    "dso_prev": 17.5152,
+    "fy_end": "2025-12-31",
+    "net_income": -101361000,
+    "op_margin": -42.5383,
+    "rev_growth": 0.4622,
+    "revenue": 2651000,
+    "z2": 21.8054,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 2835000,
+    "yoy": 3.1266375545851526
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:SERV"
+  },
+  "c-stmicroelectronics": {
+   "cik": 932787,
+   "fetched": "2026-12-08T01:12:14Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/0000932787-26-000009-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=932787&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0000932787-26-000009",
+    "accruals": -0.0802,
+    "cash_conversion": 12.9639,
+    "cfo": 2152000000,
+    "currency": "USD",
+    "dso": 53.9767,
+    "dso_prev": 48.111,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.3389,
+    "m_score": -2.6841,
+    "net_income": 166000000,
+    "op_margin": 0.0148,
+    "rev_growth": -0.1107,
+    "revenue": 11800000000,
+    "z2": 6.7091,
+    "z2_zone": "safe"
+   },
+   "quarter": null,
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NYSE:STM"
+  },
+  "c-super-micro-computer": {
+   "cik": 1375365,
+   "fetched": "2026-12-08T01:12:12Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/0001375365-26-000022-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1375365&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Operating cash flow below half of net income",
+     "l-red"
+    ],
+    [
+     "High accruals: profit well ahead of cash (above 10% of assets)",
+     "l-red"
+    ],
+    [
+     "Days sales outstanding up more than 20%",
+     "l-fin"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001375365-26-000022",
+    "accruals": 0.4113,
+    "cash_conversion": -3.0531,
+    "cfo": -6809886000,
+    "currency": "USD",
+    "dso": 57.235,
+    "dso_prev": 36.6119,
+    "fy_end": "2026-06-30",
+    "gross_margin": 0.1082,
+    "net_income": 2230453000,
+    "op_margin": 0.0709,
+    "rev_growth": 0.7779,
+    "revenue": 39063072000,
+    "z2": 6.7254,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 19945832000,
+    "yoy": 2.9750232672152483
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:SMCI"
+  },
+  "c-symbotic": {
+   "cik": 1837240,
+   "fetched": "2026-12-08T01:12:03Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/0001837240-26-000049-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1837240&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Altman Z'' in the distress zone (below 1.1)",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001837240-26-000049",
+    "accruals": -0.2075,
+    "cash_conversion": 24.6687,
+    "cfo": 680166000,
+    "currency": "USD",
+    "dso": 17.4856,
+    "dso_prev": 30.3292,
+    "fy_end": "2026-09-26",
+    "gross_margin": 0.2211,
+    "m_score": -3.4871,
+    "net_income": 27572000,
+    "op_margin": 0.0357,
+    "rev_growth": 0.2483,
+    "revenue": 2804909000,
+    "z2": 0.6125,
+    "z2_zone": "distress"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-06-27",
+    "revenue": 720838000,
+    "yoy": 0.2173829335558104
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:SYM"
+  },
+  "c-synopsys": {
+   "cik": 883241,
+   "fetched": "2026-12-08T01:12:06Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/0000883241-25-000028-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=883241&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Days sales outstanding up more than 20%",
+     "l-fin"
+    ]
+   ],
+   "metrics": {
+    "accn": "0000883241-25-000028",
+    "accruals": -0.0061,
+    "cash_conversion": 1.1399,
+    "cfo": 1518608000,
+    "currency": "USD",
+    "dso": 77.8944,
+    "dso_prev": 55.6646,
+    "fy_end": "2025-10-31",
+    "gross_margin": 0.7698,
+    "net_income": 1332220000,
+    "op_margin": 0.1297,
+    "rev_growth": 0.1512,
+    "revenue": 7054178000,
+    "z2": 2.6311,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-07-31",
+    "revenue": 2476822000,
+    "yoy": 0.42367610736565364
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:SNPS"
+  },
+  "c-talen-energy": {
+   "cik": 1622536,
+   "fetched": "2026-12-08T01:12:00Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000017/0001622536-26-000017-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1622536&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Altman Z'' in the distress zone (below 1.1)",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001622536-26-000017",
+    "accruals": -0.1085,
+    "cfo": 704000000,
+    "currency": "USD",
+    "dso": 23.193,
+    "dso_prev": 15.305,
+    "fy_end": "2025-12-31",
+    "net_income": -219000000,
+    "op_margin": -0.0357,
+    "rev_growth": 0.5997,
+    "revenue": 2518000000,
+    "z2": 0.0584,
+    "z2_zone": "distress"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 1663000000,
+    "yoy": 1.3859397417503585
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:TLN"
+  },
+  "c-tesla-optimus": {
+   "cik": 1318605,
+   "fetched": "2026-12-08T01:11:48Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/0001628280-26-003952-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1318605&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001628280-26-003952",
+    "accruals": -0.0843,
+    "cash_conversion": 3.8869,
+    "cfo": 14747000000,
+    "currency": "USD",
+    "dso": 17.6135,
+    "dso_prev": 16.507,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.1803,
+    "net_income": 3794000000,
+    "op_margin": 0.0459,
+    "rev_growth": -0.0293,
+    "revenue": 94827000000,
+    "z2": 4.4627,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 28046000000,
+    "yoy": -0.0017440825769710067
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:TSLA"
+  },
+  "c-texas-instruments": {
+   "cik": 97476,
+   "fetched": "2026-12-08T01:12:10Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/0000097476-26-000059-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=97476&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0000097476-26-000059",
+    "accruals": -0.0614,
+    "cash_conversion": 1.4303,
+    "cfo": 7153000000,
+    "currency": "USD",
+    "dso": 40.5212,
+    "dso_prev": 40.1148,
+    "fy_end": "2025-12-31",
+    "net_income": 5001000000,
+    "op_margin": 0.3406,
+    "rev_growth": 0.1305,
+    "revenue": 17682000000,
+    "z2": 9.036,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 6055000000,
+    "yoy": 0.27688738928722056
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:TXN"
+  },
+  "c-tower-semiconductor": {
+   "cik": 928876,
+   "fetched": "2026-12-08T01:12:15Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/0001178913-26-002318-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=928876&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Beneish M-score above -1.78: earnings deserve a closer look",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001178913-26-002318",
+    "accruals": -0.0547,
+    "cash_conversion": 1.7938,
+    "cfo": 395482000,
+    "currency": "USD",
+    "dso": 51.9251,
+    "dso_prev": 53.8639,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.2323,
+    "m_score": -1.369,
+    "net_income": 220470000,
+    "op_margin": 0.124,
+    "rev_growth": 0.0905,
+    "revenue": 1566104000,
+    "z2": 11.4651,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2024-06-30",
+    "revenue": 351181000,
+    "yoy": -0.016825731891341067
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:TSEM"
+  },
+  "c-universal-robots-teradyne-robotics": {
+   "cik": 97210,
+   "fetched": "2026-12-08T01:11:51Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/97210/000119312526059002/0001193125-26-059002-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=97210&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001193125-26-059002",
+    "accruals": -0.0305,
+    "cash_conversion": 1.2173,
+    "cfo": 674415000,
+    "currency": "USD",
+    "fy_end": "2025-12-31",
+    "net_income": 554047000,
+    "revenue": null,
+    "z2": 5.0473,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2020-12-31",
+    "revenue": 758968000,
+    "yoy": 0.15934927060261206
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:TER"
+  },
+  "c-usa-rare-earth": {
+   "cik": 1970622,
+   "fetched": "2026-12-08T01:11:56Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/0001970622-26-000021-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1970622&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001970622-26-000021",
+    "accruals": -0.6507,
+    "cfo": -48985000,
+    "currency": "USD",
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.1187,
+    "net_income": -297559000,
+    "op_margin": -36.2161,
+    "revenue": 1643000
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 3002000
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:USAR"
+  },
+  "c-vertiv": {
+   "cik": 1674101,
+   "fetched": "2026-12-08T01:12:03Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/0001674101-26-000008-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1674101&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001674101-26-000008",
+    "accruals": -0.0732,
+    "cash_conversion": 1.586,
+    "cfo": 2113800000,
+    "currency": "USD",
+    "dso": 110.9283,
+    "dso_prev": 107.6394,
+    "fy_end": "2025-12-31",
+    "gross_margin": 0.3632,
+    "m_score": -2.4382,
+    "net_income": 1332800000,
+    "op_margin": 0.1789,
+    "rev_growth": 0.2769,
+    "revenue": 10229900000,
+    "z2": 3.0774,
+    "z2_zone": "safe"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 4312800000,
+    "yoy": 0.6117796546827117
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NYSE:VRT"
+  },
+  "c-vistra": {
+   "cik": 1692819,
+   "fetched": "2026-12-08T01:11:59Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/0001692819-26-000006-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1692819&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Altman Z'' in the distress zone (below 1.1)",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001692819-26-000006",
+    "accruals": -0.0788,
+    "cash_conversion": 4.3114,
+    "cfo": 4070000000,
+    "currency": "USD",
+    "dso": 48.2142,
+    "dso_prev": 49.0096,
+    "fy_end": "2025-12-31",
+    "net_income": 944000000,
+    "op_margin": 0.1084,
+    "rev_growth": 0.1914,
+    "revenue": 17586000000,
+    "z2": 0.0382,
+    "z2_zone": "distress"
+   },
+   "quarter": {
+    "currency": "USD",
+    "end": "2026-09-30",
+    "revenue": 5992000000,
+    "yoy": 0.2540812055253243
+   },
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NYSE:VST"
+  },
+  "c-vnet-group": {
+   "cik": 1508475,
+   "fetched": "2026-12-08T01:12:04Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1508475/000110465926044361/0001104659-26-044361-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1508475&type=10-K&dateb=&owner=include&count=40",
+   "flags": [
+    [
+     "Altman Z'' in the distress zone (below 1.1)",
+     "l-red"
+    ]
+   ],
+   "metrics": {
+    "accn": "0001104659-26-044361",
+    "accruals": -0.0574,
+    "cfo": 274351000,
+    "currency": "USD",
+    "fy_end": "2025-12-31",
+    "net_income": -36013000,
+    "revenue": null,
+    "z2": -0.6609,
+    "z2_zone": "distress"
+   },
+   "quarter": null,
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:VNET"
+  },
+  "c-weride": {
+   "cik": 1867729,
+   "fetched": "2026-12-08T01:11:52Z",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1867729/000119312525062519/0001193125-25-062519-index.htm",
+   "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1867729&type=10-K&dateb=&owner=include&count=40",
+   "flags": [],
+   "metrics": {
+    "accn": "0001193125-25-062519",
+    "accruals": -0.289,
+    "cfo": -593595000,
+    "currency": "CNY",
+    "dso": 255.3112,
+    "dso_prev": 242.4586,
+    "fy_end": "2024-12-31",
+    "gross_margin": 0.3066,
+    "net_income": -2516808000,
+    "op_margin": -6.0509,
+    "rev_growth": -0.1013,
+    "revenue": 361134000,
+    "z2": 12.0045,
+    "z2_zone": "safe"
+   },
+   "quarter": null,
+   "source": "SEC EDGAR XBRL companyfacts",
+   "ticker": "NASDAQ:WRD"
+  }
+ }
+}
