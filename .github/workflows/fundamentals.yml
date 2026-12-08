@@ -4,6 +4,7 @@ name: audit-screen
 on:
   schedule:
     - cron: '47 12 * * *'   # daily; new 10-K, 10-Q and 20-F data appears within a day of filing
+    - cron: '53 19 * * *'   # backup: GitHub drops scheduled runs under load; a re-run only refreshes the same figures
   workflow_dispatch: {}
 permissions:
   contents: write

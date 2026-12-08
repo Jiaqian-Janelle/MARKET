@@ -67,7 +67,7 @@ def run(days_back=5):
             continue
         q = (day.month - 1) // 3 + 1
         url = f'https://www.sec.gov/Archives/edgar/daily-index/{day.year}/QTR{q}/form.{day:%Y%m%d}.idx'
-        raw = http_get(url, ua=ua, pause=2)
+        raw = http_get(url, ua=ua, pause=2, tries=4)
         if raw is False:  # SEC unreachable: retry this day next run, unless it has failed for a week
             if (today - day).days <= 7:
                 break

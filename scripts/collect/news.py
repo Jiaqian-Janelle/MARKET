@@ -5,7 +5,7 @@
   GDELT -> one query per tracked company over the last 2 days (queries in collect_config.json), plus one
            discovery query for robotics funding news.
 """
-import datetime as dt, email.utils, json, os, sys, time, urllib.parse
+import datetime as dt, email.utils, json, os, re, sys, time, urllib.parse
 import xml.etree.ElementTree as ET
 sys.path.insert(0, os.path.dirname(__file__))
 from common import (CONF, EVENTS, CANDS, http_get, load_companies, match_companies, classify, looks_relevant,
@@ -24,9 +24,20 @@ def _t(el, *names):
     return ''
 
 
+def _lenient(raw):
+    # some feeds (e.g. Robotics 24/7) ship bare '&' and control characters; repair them before giving up
+    s = raw.decode('utf-8', 'replace') if isinstance(raw, bytes) else raw
+    s = re.sub(r'&(?!(?:[a-zA-Z][a-zA-Z0-9]{1,31}|#[0-9]{1,7}|#x[0-9a-fA-F]{1,6});)', '&amp;', s)
+    s = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', s)
+    return s.encode('utf-8')
+
+
 def parse_feed(raw):
     items = []
-    root = ET.fromstring(raw)
+    try:
+        root = ET.fromstring(raw)
+    except ET.ParseError:
+        root = ET.fromstring(_lenient(raw))
     atom = '{http://www.w3.org/2005/Atom}'
     for it in root.iter('item'):
         items.append(dict(title=_t(it, 'title'), url=_t(it, 'link'), date=_t(it, 'pubDate'), summary=_t(it, 'description')))
@@ -92,7 +103,7 @@ def gdelt(query, timespan='2d', n=50):
         GD['off'] = True
         return []
     qs = urllib.parse.urlencode(dict(query=query, mode='ArtList', format='json', maxrecords=n, timespan=timespan, sort='DateDesc'))
-    raw = http_get(GDELT + qs, timeout=20, tries=1)
+    raw = http_get(GDELT + qs, timeout=20, tries=2)
     time.sleep(5.5)  # GDELT asks for at most one request every 5 seconds
     if not raw:
         GD['fails'] += 1

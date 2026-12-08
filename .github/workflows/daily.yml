@@ -1,9 +1,11 @@
-# schedule re-registered 2026-12-08 after the repository move
+# schedule: three daily attempts (2026-12-08)
 name: daily-collect
 # Collects SEC filings and news every day, rebuilds data/atlas.json and the site, and commits the result.
 on:
   schedule:
     - cron: '17 11 * * *'   # 11:17 UTC daily, after EDGAR publishes the previous day's index
+    - cron: '23 15 * * *'   # backups: GitHub drops scheduled runs under load; re-runs are safe (records dedupe by id,
+    - cron: '37 21 * * *'   # EDGAR resumes from data/collect_state.json)
   workflow_dispatch: {}       # "Run workflow" button in the Actions tab
 permissions:
   contents: write

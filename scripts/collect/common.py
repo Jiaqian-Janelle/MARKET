@@ -38,9 +38,19 @@ def http_get(url, ua=UA_DEFAULT, timeout=30, tries=3, pause=5):
             if e.code == 404:
                 return None
             last = e
+            if e.code in (403, 429) or e.code >= 500:
+                # rate limits and gateway errors on shared runner IPs clear after a while: honour Retry-After, else back off longer
+                try:
+                    wait = int(e.headers.get('Retry-After') or 0)
+                except (TypeError, ValueError):
+                    wait = 0
+                if i < tries - 1:
+                    time.sleep(min(max(wait, 20 * (i + 1)), 120))
+                continue
         except Exception as e:  # network errors: retry
             last = e
-        time.sleep(pause * (i + 1))
+        if i < tries - 1:
+            time.sleep(pause * (i + 1))
     print(f'  ! giving up on {url}: {last}')
     return False  # network failure (None means 404 / no file)
 
