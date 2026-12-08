@@ -29,6 +29,13 @@ def clean(v):
 
 
 recs, seen, problems = [], {}, collections.defaultdict(list)
+# start from the records already in the repository, so a local run adds to them instead of replacing them
+_base = REPO / 'expansion.json'
+if _base.exists():
+    for r in json.loads(_base.read_text()):
+        seen[nk(r['name'])] = 'existing'
+        recs.append(r)
+_by = {nk(r['name']): i for i, r in enumerate(recs)}
 for f in sorted(glob.glob('research/out/out_*.json')):
     if 'founders_' in f or 'update_' in f:
         continue
@@ -45,7 +52,7 @@ for f in sorted(glob.glob('research/out/out_*.json')):
         if k in core_k:
             problems[f].append(f"already in core: {r['name']}")
             continue
-        if k in seen:
+        if k in seen and seen[k] != 'existing':
             problems[f].append(f"duplicate of {seen[k]}: {r['name']}")
             continue
         if r.get('industry') not in IND:
@@ -63,8 +70,12 @@ for f in sorted(glob.glob('research/out/out_*.json')):
         if all('wikipedia.org' in (x[1] if len(x) > 1 else '') for x in r['sources']):
             r['verify'] = 'B'
             r['wiki_only'] = True
+        if seen.get(k) == 'existing':
+            recs[_by[k]] = r  # a fresh record replaces the stored one
+            problems[f].append(f"refreshed existing: {r['name']}")
+        else:
+            recs.append(r)
         seen[k] = f.rsplit('/', 1)[-1]
-        recs.append(r)
 
 # refreshed records replace earlier ones by name
 up = 'research/out/out_update_wiki.json'
@@ -79,6 +90,8 @@ if pathlib.Path(up).exists():
             problems['update'].append('refreshed ' + r['name'])
 (REPO / 'expansion.json').write_text(json.dumps(recs, ensure_ascii=False, indent=1))
 fo = {}
+if (REPO / 'founders.json').exists():
+    fo = json.loads((REPO / 'founders.json').read_text())
 for fe in ['research/out/out_founders_existing.json', 'research/out/out_founders_cn.json']:
     if not pathlib.Path(fe).exists():
         continue

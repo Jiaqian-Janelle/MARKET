@@ -43,10 +43,10 @@
 "refreshed": "2026-12-07T21:37:09Z",
 "reviewed": "2026-12-06",
 "events": 39,
-"companies": 343,
-"investors": 726,
+"companies": 344,
+"investors": 728,
 "corporates": 4,
-"edges": 1246
+"edges": 1248
 },
 "layers": [
 {
@@ -1192,10 +1192,10 @@
 "name": "Research institutes and public programs",
 "desc": "",
 "group": "ecosystem",
-"count": 3,
+"count": 4,
 "us": 0,
 "stages": {
-"gov": 3
+"gov": 4
 },
 "top_investors": [
 [
@@ -4315,6 +4315,26 @@
 ]
 },
 {
+"id": "p-andreas-geiger",
+"name": "Andreas Geiger",
+"roles": [
+{
+"c": "c-ke-sai",
+"role": "CEO, founder",
+"kind": "founder"
+}
+],
+"orgs": [],
+"schools": [],
+"degree": null,
+"background": [
+"academia"
+],
+"notes": [
+"Autonomous-driving vision researcher, co-creator of the KITTI benchmark"
+]
+},
+{
 "id": "p-andrew-barry",
 "name": "Andrew Barry",
 "roles": [
@@ -4809,6 +4829,44 @@
 ],
 "notes": [
 "Managed Model S and X electrical integration and Autopilot mechanical engineering at Tesla"
+]
+},
+{
+"id": "p-bernhard-jaeger",
+"name": "Bernhard Jaeger",
+"roles": [
+{
+"c": "c-ke-sai",
+"role": "Co-founder",
+"kind": "founder"
+}
+],
+"orgs": [],
+"schools": [],
+"degree": null,
+"background": [
+"academia"
+],
+"notes": []
+},
+{
+"id": "p-bernhard-sch-lkopf",
+"name": "Bernhard Schölkopf",
+"roles": [
+{
+"c": "c-ke-sai",
+"role": "Co-founder",
+"kind": "founder"
+}
+],
+"orgs": [],
+"schools": [],
+"degree": null,
+"background": [
+"academia"
+],
+"notes": [
+"Pioneer of kernel methods and causal machine learning"
 ]
 },
 {
@@ -6038,6 +6096,24 @@
 "notes": [
 "Consulted for Leaf Labs"
 ]
+},
+{
+"id": "p-daniel-dauner",
+"name": "Daniel Dauner",
+"roles": [
+{
+"c": "c-ke-sai",
+"role": "Co-founder",
+"kind": "founder"
+}
+],
+"orgs": [],
+"schools": [],
+"degree": null,
+"background": [
+"academia"
+],
+"notes": []
 },
 {
 "id": "p-daniel-gross",
@@ -8975,6 +9051,26 @@
 ],
 "notes": [
 "Former Google DeepMind robotics researcher"
+]
+},
+{
+"id": "p-kashyap-chitta",
+"name": "Kashyap Chitta",
+"roles": [
+{
+"c": "c-ke-sai",
+"role": "CTO, founder",
+"kind": "founder"
+}
+],
+"orgs": [],
+"schools": [],
+"degree": null,
+"background": [
+"academia"
+],
+"notes": [
+"End-to-end autonomous driving researcher"
 ]
 },
 {
@@ -16721,7 +16817,7 @@
 "verify": "C"
 },
 "tier": "growth",
-"region": "other",
+"region": "eu",
 "founders": [
 {
 "name": "Ulrik Stig Hansen",
@@ -16928,7 +17024,7 @@
 "group": "models",
 "old_layer": "devtools",
 "tier": "early",
-"region": "other",
+"region": "eu",
 "founders": [
 {
 "name": "Nikolaus West",
@@ -17929,7 +18025,7 @@
 "group": "models",
 "old_layer": "sim",
 "tier": "early",
-"region": "other",
+"region": "eu",
 "founders": [
 {
 "name": "Yann LeCun",
@@ -18417,7 +18513,7 @@
 "old_layer": "eval",
 "core_tech": "Scenario-based verification and data automation for AI driving stacks: curates real drives, generates synthetic variations and measures coverage of corner cases.",
 "tier": "growth",
-"region": "other",
+"region": "il",
 "founders": [
 {
 "name": "Ziv Binyamini",
@@ -23265,7 +23361,7 @@
 "verify": "S"
 },
 "tier": "early",
-"region": "other",
+"region": "eu",
 "founders": [
 {
 "name": "Stefan Weirich",
@@ -23395,7 +23491,7 @@
 "group": "ecosystem",
 "old_layer": "research",
 "tier": "other",
-"region": "other",
+"region": "eu",
 "news": [],
 "val_usd": null,
 "round_ym": null,
@@ -24134,7 +24230,7 @@
 "verify": "S"
 },
 "tier": "listed",
-"region": "other",
+"region": "jkt",
 "news": [],
 "ticker": {
 "tv": "TSE:6324",
@@ -24264,7 +24360,7 @@
 "verify": "S"
 },
 "tier": "listed",
-"region": "other",
+"region": "jkt",
 "news": [],
 "ticker": {
 "tv": "TSE:6268",
@@ -24332,7 +24428,7 @@
 "verify": "S"
 },
 "tier": "listed",
-"region": "other",
+"region": "eu",
 "news": [],
 "ticker": {
 "tv": "XETR:SHA0",
@@ -24996,7 +25092,7 @@
 "verify": "S"
 },
 "tier": "listed",
-"region": "other",
+"region": "jkt",
 "news": [],
 "ticker": {
 "tv": "TWSE:2317",
@@ -25064,7 +25160,7 @@
 "verify": "S"
 },
 "tier": "listed",
-"region": "other",
+"region": "jkt",
 "news": [],
 "ticker": {
 "tv": "TSE:6954",
@@ -25140,7 +25236,7 @@
 "verify": "S"
 },
 "tier": "other",
-"region": "other",
+"region": "eu",
 "news": [],
 "ticker": {
 "tv": "SIX:ABBN",
@@ -25202,7 +25298,7 @@
 "verify": "S"
 },
 "tier": "other",
-"region": "other",
+"region": "eu",
 "news": [
 {
 "t": "Video Friday: Robot Decommissioning Takes a Fun Turn",
@@ -25278,7 +25374,7 @@
 "verify": "S"
 },
 "tier": "other",
-"region": "other",
+"region": "eu",
 "news": [
 {
 "t": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
@@ -25445,7 +25541,7 @@
 "verify": "S"
 },
 "tier": "growth",
-"region": "other",
+"region": "eu",
 "founders": [
 {
 "name": "David Reger",
@@ -25863,7 +25959,7 @@
 "verify": "C"
 },
 "tier": "early",
-"region": "other",
+"region": "eu",
 "news": [],
 "val_usd": null,
 "round_ym": "2025-01",
@@ -32523,6 +32619,130 @@
 "news": [],
 "val_usd": null,
 "round_ym": "2026-02",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-ke-sai",
+"name": "KE:SAI",
+"layer": "research_public",
+"hq": "Tübingen, Germany and Paris, France",
+"us": false,
+"round": "Launched May 2026 by Kyutai and ELLIS Institute Tübingen · initial funding from Kyutai",
+"valuation": "—",
+"investors_raw": "Kyutai, ELLIS Institute Tübingen",
+"desc": "Non-profit open-science lab for physical AI. Builds compact, data-efficient world models for robot learning in simulation. First milestone is a fully open self-driving stack, then manufacturing and medical robotics.",
+"status": "r",
+"status_label": "Research / public body",
+"website": "kesai.eu",
+"stage": "gov",
+"stage_label": "Public research body",
+"profile": {},
+"sources": [
+[
+"KE:SAI — Kyutai and ELLIS Tübingen launch KE:SAI (2026-05-20)",
+"https://kesai.eu/blog/2026-05-20-kesai-launch/"
+]
+],
+"tags": [],
+"verify": "C",
+"audit_note": "",
+"std": "Research institutes and public programs",
+"group": "ecosystem",
+"old_layer": "compute",
+"tier": "other",
+"region": "eu",
+"founders": [
+{
+"name": "Andreas Geiger",
+"role": "CEO",
+"background": [
+"academia"
+],
+"prior": [
+"University of Tübingen"
+],
+"education": [],
+"note": "Autonomous-driving vision researcher, co-creator of the KITTI benchmark",
+"schools": [],
+"degree": null,
+"orgs": [],
+"pid": "p-andreas-geiger"
+},
+{
+"name": "Kashyap Chitta",
+"role": "CTO",
+"background": [
+"academia"
+],
+"prior": [
+"University of Tübingen"
+],
+"education": [],
+"note": "End-to-end autonomous driving researcher",
+"schools": [],
+"degree": null,
+"orgs": [],
+"pid": "p-kashyap-chitta"
+},
+{
+"name": "Bernhard Schölkopf",
+"role": "Co-founder",
+"background": [
+"academia"
+],
+"prior": [
+"Max Planck Institute for Intelligent Systems",
+"ELLIS Institute Tübingen"
+],
+"education": [],
+"note": "Pioneer of kernel methods and causal machine learning",
+"schools": [],
+"degree": null,
+"orgs": [],
+"pid": "p-bernhard-sch-lkopf"
+},
+{
+"name": "Bernhard Jaeger",
+"role": "Co-founder",
+"background": [
+"academia"
+],
+"prior": [
+"University of Tübingen"
+],
+"education": [],
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": [],
+"pid": "p-bernhard-jaeger"
+},
+{
+"name": "Daniel Dauner",
+"role": "Co-founder",
+"background": [
+"academia"
+],
+"prior": [
+"University of Tübingen"
+],
+"education": [],
+"note": "",
+"schools": [],
+"degree": null,
+"orgs": [],
+"pid": "p-daniel-dauner"
+}
+],
+"founded": 2026,
+"news": [],
+"val_usd": null,
+"round_ym": "2026-05",
 "activity": {
 "n30": 0,
 "n90": 0,
@@ -47727,7 +47947,7 @@
 },
 "regions": {
 "us": 9,
-"other": 1,
+"eu": 1,
 "cn": 2
 },
 "median_val": 1450000000.0,
@@ -48132,7 +48352,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1,
+"eu": 1,
 "us": 2
 },
 "median_val": 7200000000.0,
@@ -48163,7 +48383,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1,
+"eu": 1,
 "us": 4
 },
 "median_val": 9000000000.0,
@@ -48194,7 +48414,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1,
+"eu": 1,
 "us": 1
 },
 "median_val": 600000000.0,
@@ -48222,7 +48442,7 @@
 "models": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -48249,7 +48469,7 @@
 "models": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -48276,7 +48496,7 @@
 "models": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -48303,7 +48523,7 @@
 "models": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -48419,7 +48639,7 @@
 "models": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -48446,7 +48666,7 @@
 "models": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -48473,7 +48693,7 @@
 "models": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -48500,7 +48720,7 @@
 "models": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -48820,7 +49040,8 @@
 },
 "regions": {
 "us": 4,
-"other": 2
+"eu": 1,
+"il": 1
 },
 "median_val": 3500000000.0,
 "labels": [
@@ -49310,7 +49531,7 @@
 "models": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": 3500000000.0,
 "labels": [
@@ -49337,7 +49558,7 @@
 "models": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": 3500000000.0,
 "labels": [
@@ -49364,7 +49585,7 @@
 "models": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": 3500000000.0,
 "labels": [
@@ -49393,7 +49614,8 @@
 "ecosystem": 1
 },
 "regions": {
-"other": 2
+"eu": 1,
+"other": 1
 },
 "median_val": 3500000000.0,
 "labels": [
@@ -49422,7 +49644,7 @@
 "machines": 4
 },
 "regions": {
-"other": 1,
+"eu": 1,
 "us": 4
 },
 "median_val": 3500000000.0,
@@ -49455,7 +49677,8 @@
 "semis": 2
 },
 "regions": {
-"other": 2,
+"eu": 1,
+"il": 1,
 "us": 5,
 "cn": 4
 },
@@ -49486,7 +49709,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1,
+"eu": 1,
 "us": 1
 },
 "median_val": 3500000000.0,
@@ -49514,7 +49737,7 @@
 "models": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": 3500000000.0,
 "labels": [
@@ -49542,7 +49765,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1,
+"eu": 1,
 "us": 1
 },
 "median_val": 3500000000.0,
@@ -49570,7 +49793,7 @@
 "models": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": 3500000000.0,
 "labels": [
@@ -49904,7 +50127,7 @@
 "models": 1
 },
 "regions": {
-"other": 1
+"il": 1
 },
 "median_val": null,
 "labels": [
@@ -49931,7 +50154,7 @@
 "models": 1
 },
 "regions": {
-"other": 1
+"il": 1
 },
 "median_val": null,
 "labels": [
@@ -52405,7 +52628,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -52432,7 +52655,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -52459,7 +52682,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -52486,7 +52709,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -52513,7 +52736,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -52540,7 +52763,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -52567,7 +52790,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -52594,7 +52817,7 @@
 "ecosystem": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -52621,7 +52844,7 @@
 "ecosystem": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -53500,7 +53723,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": 7000000000.0,
 "labels": [
@@ -53527,7 +53750,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": 7000000000.0,
 "labels": [
@@ -53554,7 +53777,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": 7000000000.0,
 "labels": [
@@ -53581,7 +53804,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": 7000000000.0,
 "labels": [
@@ -53608,7 +53831,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": 7000000000.0,
 "labels": [
@@ -53635,7 +53858,7 @@
 "machines": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": 7000000000.0,
 "labels": [
@@ -54269,7 +54492,8 @@
 "ecosystem": 2
 },
 "regions": {
-"other": 2
+"other": 1,
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -54351,7 +54575,7 @@
 "ecosystem": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -54378,7 +54602,7 @@
 "ecosystem": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -54405,7 +54629,7 @@
 "ecosystem": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -54432,7 +54656,7 @@
 "ecosystem": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -54459,7 +54683,7 @@
 "ecosystem": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -54486,7 +54710,7 @@
 "ecosystem": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -54513,7 +54737,7 @@
 "ecosystem": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -54540,7 +54764,7 @@
 "ecosystem": 1
 },
 "regions": {
-"other": 1
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -60462,6 +60686,60 @@
 },
 "regions": {
 "us": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-kyutai",
+"name": "Kyutai",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"eu": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-ellis-institute-t-bingen",
+"name": "ELLIS Institute Tübingen",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"ecosystem": 1
+},
+"regions": {
+"eu": 1
 },
 "median_val": null,
 "labels": [
@@ -72064,6 +72342,20 @@
 "note": ""
 },
 {
+"s": "i-kyutai",
+"t": "c-ke-sai",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-ellis-institute-t-bingen",
+"t": "c-ke-sai",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
 "s": "i-nio-capital",
 "t": "c-welion-new-energy",
 "type": "invest",
@@ -78469,6 +78761,10 @@
 [
 "The Robot Report — Machina Labs raises $124M",
 "https://www.therobotreport.com/machina-labs-raises-124m-to-launch-large-scale-intelligent-u-s-factory/"
+],
+[
+"KE:SAI — Kyutai and ELLIS Tübingen launch KE:SAI (2026-05-20)",
+"https://kesai.eu/blog/2026-05-20-kesai-launch/"
 ],
 [
 "SMM — China Northern Rare Earth: Net Profit Forecast to Increase 135% to 139% YoY in First Three Quarters (2026-10-13)",

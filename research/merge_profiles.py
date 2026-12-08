@@ -5,6 +5,10 @@ def clean(v):
     if isinstance(v, dict): return {k: clean(x) for k, x in v.items()}
     return v
 out, n = {}, collections.Counter()
+try:  # keep the profiles already in the repository and update them
+    out = json.load(open('data/source/profiles.json'))
+except FileNotFoundError:
+    pass
 for f in sorted(glob.glob('research/out/out_profile_*.json')):
     try: rows = json.load(open(f))
     except Exception as e: print('unreadable', f, e); continue

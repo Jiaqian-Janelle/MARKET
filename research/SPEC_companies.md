@@ -1,6 +1,6 @@
 # Research spec: Physical AI Atlas expansion (as of 7 December 2026)
 
-You are adding companies to an open market database of "intelligent agents and machines": materials, energy and power, semiconductors, compute infrastructure, AI models and agents, autonomous machines (robots, humanoids, autonomous driving, defence autonomy and drones). Regions in scope now: United States and China.
+You are adding companies to an open market database of "intelligent agents and machines": materials, energy and power, semiconductors, compute infrastructure, AI models and agents, autonomous machines (robots, humanoids, autonomous driving, defence autonomy and drones). Regions: United States (us), China (cn), Europe and UK (eu), Japan, Korea and Taiwan (jkt), Israel (il), Middle East (me), other (Canada, Singapore, India, Australia and the rest).
 
 ## Rules
 - Today is 7 December 2026. Use web search and open the pages you cite. Prefer primary sources (company releases, exchange filings, SEC) and reputable outlets (Reuters, Bloomberg, FT, TechCrunch, The Information, Caixin, 36Kr, The Robot Report, Crunchbase News, Dealroom).
@@ -17,7 +17,7 @@ Write a JSON array to the output path given in your task. One object per company
 {
   "name": "Company name (中文名 in parentheses for Chinese companies)",
   "industry": "<one taxonomy key from the list below>",
-  "region": "us" | "cn",
+  "region": "us" | "cn" | "eu" | "jkt" | "il" | "me" | "other",
   "hq": "City, State/Country",
   "founded": 2021,
   "listed": false,

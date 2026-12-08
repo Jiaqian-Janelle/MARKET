@@ -3844,6 +3844,98 @@
   "verify": "V"
  },
  {
+  "name": "KE:SAI",
+  "industry": "research_public",
+  "region": "eu",
+  "hq": "Tübingen, Germany and Paris, France",
+  "founded": 2026,
+  "listed": false,
+  "ticker": null,
+  "stage": "gov",
+  "status": "r",
+  "round": "Launched May 2026 by Kyutai and ELLIS Institute Tübingen · initial funding from Kyutai",
+  "round_date": "2026-05",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Kyutai",
+   "ELLIS Institute Tübingen"
+  ],
+  "desc": "Non-profit open-science lab for physical AI. Builds compact, data-efficient world models for robot learning in simulation. First milestone is a fully open self-driving stack, then manufacturing and medical robotics.",
+  "website": "kesai.eu",
+  "founders": [
+   {
+    "name": "Andreas Geiger",
+    "role": "CEO",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "University of Tübingen"
+    ],
+    "education": [],
+    "note": "Autonomous-driving vision researcher, co-creator of the KITTI benchmark"
+   },
+   {
+    "name": "Kashyap Chitta",
+    "role": "CTO",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "University of Tübingen"
+    ],
+    "education": [],
+    "note": "End-to-end autonomous driving researcher"
+   },
+   {
+    "name": "Bernhard Schölkopf",
+    "role": "Co-founder",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "Max Planck Institute for Intelligent Systems",
+     "ELLIS Institute Tübingen"
+    ],
+    "education": [],
+    "note": "Pioneer of kernel methods and causal machine learning"
+   },
+   {
+    "name": "Bernhard Jaeger",
+    "role": "Co-founder",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "University of Tübingen"
+    ],
+    "education": [],
+    "note": ""
+   },
+   {
+    "name": "Daniel Dauner",
+    "role": "Co-founder",
+    "background": [
+     "academia"
+    ],
+    "prior": [
+     "University of Tübingen"
+    ],
+    "education": [],
+    "note": ""
+   }
+  ],
+  "sources": [
+   [
+    "KE:SAI — Kyutai and ELLIS Tübingen launch KE:SAI (2026-05-20)",
+    "https://kesai.eu/blog/2026-05-20-kesai-launch/"
+   ]
+  ],
+  "verify": "C"
+ },
+ {
   "name": "China Northern Rare Earth (北方稀土)",
   "industry": "rare_earth_magnets",
   "region": "cn",

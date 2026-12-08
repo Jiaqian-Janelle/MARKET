@@ -509,7 +509,7 @@ function renderTerminal() {
 }
 
 const TIER_NAME = { listed: 'Listed and big tech', growth: 'Private growth', early: 'Early stage', other: 'Other' };
-const REGION_NAME = { us: 'United States', cn: 'China', other: 'Other' };
+const REGION_NAME = { us: 'United States', cn: 'China', eu: 'Europe and UK', jkt: 'Japan, Korea, Taiwan', il: 'Israel', me: 'Middle East', other: 'Other' };
 const BG_NAME = { academia: 'Academia', bigtech: 'Big tech', startup: 'Startup operator', repeat_founder: 'Repeat founder', industry: 'Industry', military: 'Military', finance: 'Finance', government: 'Government', other: 'Other' };
 // ---------- analysis ----------
 const pct = x => (x * 100).toFixed(x < 0.1 ? 1 : 0) + '%';

@@ -292,13 +292,18 @@ for c in companies:
 # ---- tiers, regions, founders ----
 TIER = {'public': 'listed', 'pipeline': 'growth', 'big': 'listed', 'late': 'growth', 'seed': 'early', 'early': 'early'}
 CN = re.compile(r'China|Beijing|Shanghai|Shenzhen|Hangzhou|Suzhou|Nanjing|Guangzhou|Hong Kong|Hefei|Wuhan|Chengdu|Xi.an|Dongguan|Ningbo|Changzhou|Tianjin|Changsha|Chongqing|Jinan|Qingdao|Xiamen|Wuxi|Foshan|Zhuhai')
+EU = re.compile(r'Germany|France|Paris|Berlin|Munich|London|United Kingdom|\bUK\b|England|Scotland|Switzerland|Zurich|Geneva|Lausanne|Netherlands|Amsterdam|Eindhoven|Sweden|Stockholm|Denmark|Odense|Copenhagen|Norway|Oslo|Finland|Helsinki|Spain|Madrid|Barcelona|Italy|Milan|Turin|Belgium|Austria|Vienna|Poland|Ireland|Dublin|Estonia|Portugal|Lisbon|Czech|Prague|Augsburg|Metzingen|Herzogenaurach|Tübingen|Tubingen|Cambridge, UK|Oxford')
+JKT = re.compile(r'Japan|Tokyo|Osaka|Kyoto|Yamanashi|Nagoya|Korea|Seoul|Taiwan|Taipei|Hsinchu')
+IL = re.compile(r'Israel|Tel Aviv|Haifa|Jerusalem')
+ME = re.compile(r'UAE|Abu Dhabi|Dubai|Saudi|Riyadh|Qatar|Doha|Bahrain|Kuwait|Oman')
 FOUNDERS = {}
 fe = pathlib.Path(__file__).resolve().parents[1] / 'data' / 'source' / 'founders.json'
 if fe.exists():
     FOUNDERS = json.loads(fe.read_text())
 for c in companies:
     c['tier'] = TIER.get(c['stage'], 'other')
-    c['region'] = 'us' if c['us'] else 'cn' if CN.search(c['hq'] or '') else 'other'
+    hq = c['hq'] or ''
+    c['region'] = 'us' if c['us'] else 'cn' if CN.search(hq) else 'jkt' if JKT.search(hq) else 'eu' if EU.search(hq) else 'il' if IL.search(hq) else 'me' if ME.search(hq) else 'other'
     f = FOUNDERS.get(c['id']) or FOUNDERS.get(c['name']) or EXP_FOUNDERS.get(c['name'])
     if f:
         import founder_norm as FN
