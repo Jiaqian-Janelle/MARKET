@@ -48,7 +48,7 @@ function boot(data) {
   A.investors.forEach(i => { i.type = 'investor'; byId[i.id] = i; });
   A.corporates.forEach(k => { k.type = 'corporate'; byId[k.id] = k; });
   A.edges.forEach(e => { (adj[e.s] = adj[e.s] || []).push(e); (adj[e.t] = adj[e.t] || []).push(e); });
-  renderHero(); renderNews(); renderTerminal(); renderAnalysis(); renderPredict(); renderTalent(); renderLearn(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
+  renderHero(); renderNews(); renderTerminal(); renderAnalysis(); renderPredict(); renderRobotData(); renderTalent(); renderLearn(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
   route();  // show the right view first, so the graph is only fitted when it is visible
   initGraph();
   window.addEventListener('hashchange', route);
@@ -56,10 +56,10 @@ function boot(data) {
 }
 
 // ---------- routing ----------
-const VIEWS = ['terminal', 'analysis', 'predict', 'talent', 'learn', 'explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
+const VIEWS = ['terminal', 'analysis', 'predict', 'robotdata', 'talent', 'learn', 'explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
 function route() {
   let v = (location.hash || '#terminal').slice(1);
-  if (!VIEWS.includes(v)) v = 'terminal';
+  if (!VIEWS.includes(v) || (v === 'robotdata' && !A.robotdata)) v = 'terminal';
   VIEWS.forEach(x => { const el = document.getElementById('v-' + x); if (el) el.hidden = x !== v; });
   document.querySelectorAll('nav.tabs a').forEach(a => a.setAttribute('aria-current', a.dataset.v === v ? 'page' : 'false'));
   if (v === 'explore' && G.svg) G.resize();
@@ -67,6 +67,30 @@ function route() {
   if (v === 'analysis' && G.anaRedraw) G.anaRedraw();
   if (v === 'talent' && G.talRedraw) G.talRedraw();
   Analytics.track('view', { view: v });
+}
+
+// ---------- robot data directory (public subset of the private census) ----------
+function renderRobotData() {
+  const R = A.robotdata; if (!R) return;
+  document.querySelector('nav.tabs a[data-v="robotdata"]').hidden = false;
+  const L = R.records || [], CAT = R.categories || {};
+  $('#rd-asof').textContent = R.as_of || '';
+  const fmtN = n => n == null ? '—' : n >= 1e6 ? (n / 1e6).toFixed(1) + 'M' : n >= 1e4 ? Math.round(n / 1e3) + 'k' : n >= 1e3 ? (n / 1e3).toFixed(1) + 'k' : String(n);
+  const hrs = L.reduce((a, r) => a + (r.hours || 0), 0), open = L.filter(r => r.license).length;
+  $('#rd-kpis').innerHTML = [[L.length, 'companies and datasets'], [Object.keys(CAT).length, 'categories'], [new Set(L.map(r => r.region)).size, 'regions'], [fmtN(hrs), 'hours published'], [open, 'with a stated licence'], [L.filter(r => r.funding).length, 'with disclosed funding']].map(([v, k]) => `<div class="kpi"><div class="v mono">${esc(v)}</div><div class="k">${esc(k)}</div></div>`).join('');
+  const byCat = Object.keys(CAT).map(k => { const rs = L.filter(r => r.category === k); return [k, rs.length, rs.reduce((a, r) => a + (r.hours || 0), 0)]; }).sort((a, b) => b[1] - a[1]);
+  const mx = Math.max(...byCat.map(x => x[1]), 1);
+  $('#rd-mix').innerHTML = byCat.map(([k, n, h]) => `<div class="mbar"><span class="bl">${esc(CAT[k])}</span><span class="bt"><i style="width:${n / mx * 100}%"></i></span><span class="bv">${n}</span></div><div class="note" style="margin:-4px 0 2px">${h ? fmtN(h) + ' hours published' : 'no hours published'}</div>`).join('');
+  $('#rd-cta').innerHTML = R.access ? `<a class="btn primary" href="${esc(R.access)}" target="_blank" rel="noopener">Request access</a> <span class="note">Access is granted case by case.</span>` : '<span class="note">Access is granted case by case. Contact the maintainer through the homepage linked below.</span>';
+  $('#rd-cat').innerHTML = '<option value="">All categories</option>' + Object.entries(CAT).map(([k, n]) => `<option value="${esc(k)}">${esc(n)}</option>`).join('');
+  $('#rd-reg').innerHTML = '<option value="">All regions</option>' + [...new Set(L.map(r => r.region).filter(Boolean))].sort().map(r => `<option>${esc(r)}</option>`).join('');
+  const draw = () => {
+    const q = $('#rd-q').value.toLowerCase(), c = $('#rd-cat').value, g = $('#rd-reg').value;
+    const rows = L.filter(r => (!c || r.category === c) && (!g || r.region === g) && (!q || (r.name + ' ' + (r.one_line || '')).toLowerCase().includes(q))).sort((a, b) => (b.hours || 0) - (a.hours || 0) || a.name.localeCompare(b.name));
+    $('#rd-count').textContent = rows.length + ' shown';
+    $('#rd-rows').innerHTML = rows.map(r => `<tr><td><span class="cname">${r.website ? `<a href="${esc(r.website)}" target="_blank" rel="noopener">${esc(r.name)}</a>` : esc(r.name)}</span>${r.one_line ? `<div class="note">${esc(r.one_line)}</div>` : ''}</td><td>${esc(CAT[r.category] || r.category)}</td><td>${esc(r.region || '')}</td><td class="n">${fmtN(r.hours)}</td><td class="n">${fmtN(r.episodes)}</td><td>${esc(r.license || '—')}</td><td>${esc(r.funding || '—')}</td><td>${(r.sources || []).slice(0, 3).map((u, i) => `<a href="${esc(u.url)}" target="_blank" rel="noopener" title="${esc(u.title || '')}">[${i + 1}]</a>`).join(' ')}</td></tr>`).join('');
+  };
+  ['#rd-q', '#rd-cat', '#rd-reg'].forEach(s => $(s).addEventListener('input', draw)); draw();
 }
 
 // ---------- hero ----------

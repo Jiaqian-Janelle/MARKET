@@ -513,6 +513,15 @@ out = dict(verify_labels=AD.VERIFY_LABEL, groups=[dict(key=k, name=n) for k, n i
            layers=lay, feed=feed, candidates=cand_out, questions=QS, people=PEOPLE, talent_flow=[[o, g, n] for (o, g), n in flow.most_common()], stages=STAGES, status=STATUS, companies=companies,
            investors=list(inv.values()), corporates=list(corps.values()), edges=edges,
            sources=[[t.replace(';', ','), u] for t, u in dict.fromkeys(tuple(x) for c in companies for x in c['sources'])])
+# Robot data directory: public subset exported from the private census (absent until released)
+_rd = ROOT / 'data' / 'robot_data_public.json'
+if _rd.exists():
+    import sys as _s; _s.path.insert(0, str(ROOT / 'scripts')); import check_robot_data as _crd
+    _rdd = json.loads(_rd.read_text())
+    _bad = _crd.check(_rdd)
+    if _bad:
+        raise SystemExit('robot_data_public.json failed the public gate:\n' + '\n'.join(_bad))
+    out['robotdata'] = _rdd
 (ROOT / 'data').mkdir(exist_ok=True)
 json.dump(out, open(ROOT / 'data' / 'atlas.json', 'w'), ensure_ascii=False, indent=0)
 print(out['meta'])
