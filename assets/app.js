@@ -104,24 +104,24 @@ function linkIcons(l) {
 }
 // ---------- audit screen helpers ----------
 const fmtMoney = (v, cur) => { if (v == null) return '—'; if (!cur || cur === 'USD') return (v < 0 ? '−' : '') + fmtUSD(Math.abs(v)); const a = Math.abs(v); return (v < 0 ? '−' : '') + cur + ' ' + (a >= 1e9 ? (a / 1e9).toFixed(1) + 'B' : (a / 1e6).toFixed(0) + 'M'); };
-const fpct = v => v == null ? '—' : (v * 100).toFixed(1) + '%';
+const fpct = v => v == null ? '—' : (v < 0 ? '−' : '') + Math.abs(v * 100).toFixed(1) + '%';
 const AUDIT_ROWS = [
   ['rev_growth', 'Revenue growth', fpct, v => v < -0.2 ? 'flag' : v < 0 ? 'watch' : 'ok', 'l-fin'],
   ['gross_margin', 'Gross margin', fpct, () => 'info', 'l-fin'],
   ['op_margin', 'Operating margin', fpct, v => v < 0 ? 'watch' : 'ok', 'l-fin'],
-  ['cash_conversion', 'Cash conversion (CFO / net income)', v => v == null ? '—' : v.toFixed(2) + '×', v => v < 0.5 ? 'flag' : v < 0.8 ? 'watch' : 'ok', 'l-red'],
+  ['cash_conversion', 'Cash conversion (CFO / net income)', (v, m) => v == null ? '—' : m.net_income <= 0 ? 'n/m, net loss' : (v < 0 ? '−' : '') + Math.abs(v).toFixed(2) + '×', (v, m) => m.net_income <= 0 ? 'info' : v < 0.5 ? 'flag' : v < 0.8 ? 'watch' : 'ok', 'l-red'],
   ['accruals', 'Accruals ratio', fpct, v => v > 0.1 ? 'flag' : v > 0.05 ? 'watch' : 'ok', 'l-red'],
   ['dso', 'Days sales outstanding', v => v == null ? '—' : Math.round(v) + ' days', (v, m) => m.dso_prev && v / m.dso_prev > 1.2 && v > 45 ? 'flag' : 'ok', 'l-fin'],
-  ['z2', "Altman Z'' (book equity)", v => v == null ? '—' : v.toFixed(2), v => v < 1.1 ? 'flag' : v < 2.6 ? 'watch' : 'ok', 'l-red'],
-  ['m_score', 'Beneish M-score', v => v == null ? '—' : v.toFixed(2), v => v > -1.78 ? 'flag' : v > -2.22 ? 'watch' : 'ok', 'l-red'],
+  ['z2', "Altman Z'' (book equity)", v => v == null ? '—' : (v < 0 ? '−' : '') + Math.abs(v).toFixed(2), v => v < 1.1 ? 'flag' : v < 2.6 ? 'watch' : 'ok', 'l-red'],
+  ['m_score', 'Beneish M-score', v => v == null ? '—' : (v < 0 ? '−' : '') + Math.abs(v).toFixed(2), v => v > -1.78 ? 'flag' : v > -2.22 ? 'watch' : 'ok', 'l-red'],
 ];
 const STATUS_TXT = { ok: 'OK', watch: 'Watch', flag: 'Flag', info: '' };
 function auditBlock(a, compact) {
   const m = a.metrics || {};
-  const rows = AUDIT_ROWS.filter(([k]) => m[k] != null).map(([k, label, f, st, sec]) => { const s = st(m[k], m); return `<tr><td>${esc(label)}${k === 'dso' && m.dso_prev ? ` <span class="note">prior year ${Math.round(m.dso_prev)}</span>` : ''}</td><td class="num mono">${esc(f(m[k]))}</td><td>${s !== 'info' ? `<span class="st st-${s}">${STATUS_TXT[s]}</span>` : ''}</td><td><a href="#learn" class="howto" data-learn="${sec}">how to read</a></td></tr>`; }).join('');
+  const rows = AUDIT_ROWS.filter(([k]) => m[k] != null).map(([k, label, f, st, sec]) => { const s = st(m[k], m); return `<tr><td><a href="#learn" class="howto" data-learn="${sec}" title="How to read this">${esc(label)}</a>${k === 'dso' && m.dso_prev ? ` <span class="note">prior year ${Math.round(m.dso_prev)}</span>` : ''}</td><td class="num"><span class="mono">${esc(f(m[k], m))}</span>${s !== 'info' ? ` <span class="st st-${s}">${STATUS_TXT[s]}</span>` : ''}</td></tr>`; }).join('');
   const q = a.quarter;
   return `<div class="note">Fiscal year ending ${esc(m.fy_end)} · revenue ${esc(fmtMoney(m.revenue, m.currency))} · net income ${esc(fmtMoney(m.net_income, m.currency))} · operating cash flow ${esc(fmtMoney(m.cfo, m.currency))}${q ? ` · latest quarter (${esc(q.end)}) ${esc(fmtMoney(q.revenue, q.currency))}${q.yoy != null ? ', ' + (q.yoy >= 0 ? '+' : '') + fpct(q.yoy) + ' YoY' : ''}` : ''}</div>
-    <div class="tbl-wrap"><table class="dense audit"><thead><tr><th>Check</th><th class="num">Value</th><th>Status</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>
+    <div class="tbl-wrap"><table class="dense audit"><thead><tr><th>Check · click to learn</th><th class="num">Value</th></tr></thead><tbody>${rows}</tbody></table></div>
     ${(a.flags || []).length ? `<ul class="flaglist">${a.flags.map(([t]) => `<li>${esc(t)}</li>`).join('')}</ul>` : '<p class="note">No red flags on these screens.</p>'}
     <p class="note">Computed from the company's SEC XBRL filings. ${a.filing ? `<a href="${esc(a.filing)}" target="_blank" rel="noopener">Annual report filing ↗</a> · ` : ''}<a href="${esc(a.filings)}" target="_blank" rel="noopener">All filings ↗</a>. Screens rank what to investigate. They are not conclusions.</p>`;
 }
@@ -743,19 +743,21 @@ function renderLearn() {
   document.querySelectorAll('.toc a[data-sec]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); if (location.hash !== '#learn') location.hash = '#learn'; setTimeout(() => document.getElementById(a.dataset.sec).scrollIntoView({ behavior: 'smooth', block: 'start' }), 30); }));
   // live examples from the data
   const AU = A.companies.filter(c => c.audit && c.audit.metrics);
+  const uniqT = L => { const m = new Map(); L.forEach(c => { const o = m.get(c.audit.ticker); if (!o || c.name.length < o.name.length) m.set(c.audit.ticker, c); }); return [...m.values()]; };
   const asof = A.meta.audit_as_of ? ' · SEC data as of ' + A.meta.audit_as_of.slice(0, 10) : '';
   const live = (id, title, body) => { const el = document.getElementById(id); if (el) el.innerHTML = `<div class="lv-head"><span class="lv-dot"></span>Live in the Atlas · ${esc(title)}<span class="note">${esc(asof)}</span></div>${body}`; };
   const ipo = (A.feed || []).filter(r => r.k === 'ipo').slice(0, 8);
   live('live-ipo', 'listings and filings', ipo.length ? `<ul class="lv-list">${ipo.map(r => `<li><span class="mono note">${esc(r.d)}</span> <a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a></li>`).join('')}</ul>` : '<p class="note">No listings recorded yet.</p>');
   if (AU.length) {
-    const cc = AU.filter(c => c.audit.metrics.cash_conversion != null).sort((a, b) => a.audit.metrics.cash_conversion - b.audit.metrics.cash_conversion).slice(0, 6);
-    live('live-fin', 'weakest cash conversion', `<table class="dense lv"><thead><tr><th>Company</th><th class="num">Net income</th><th class="num">Operating cash flow</th><th class="num">CFO / NI</th></tr></thead><tbody>${cc.map(c => { const m = c.audit.metrics; return `<tr data-open="${esc(c.id)}"><td>${esc(short(c.name))}</td><td class="num mono">${esc(fmtMoney(m.net_income, m.currency))}</td><td class="num mono">${esc(fmtMoney(m.cfo, m.currency))}</td><td class="num mono">${m.cash_conversion.toFixed(2)}×</td></tr>`; }).join('')}</tbody></table>`);
-    const qq = AU.filter(c => c.audit.quarter && c.audit.quarter.yoy != null).sort((a, b) => b.audit.quarter.yoy - a.audit.quarter.yoy);
+    const cc = AU.filter(c => c.audit.metrics.cash_conversion != null && c.audit.metrics.net_income > 0).sort((a, b) => a.audit.metrics.cash_conversion - b.audit.metrics.cash_conversion).slice(0, 6);
+    live('live-fin', 'weakest cash conversion', `<table class="dense lv"><thead><tr><th>Company</th><th class="num">Net income</th><th class="num">Operating cash flow</th><th class="num">CFO / NI</th></tr></thead><tbody>${cc.map(c => { const m = c.audit.metrics; return `<tr data-open="${esc(c.id)}"><td>${esc(short(c.name))}</td><td class="num mono">${esc(fmtMoney(m.net_income, m.currency))}</td><td class="num mono">${esc(fmtMoney(m.cfo, m.currency))}</td><td class="num mono">${(m.cash_conversion < 0 ? '−' : '') + Math.abs(m.cash_conversion).toFixed(2)}×</td></tr>`; }).join('')}</tbody></table>`);
+    const qq = uniqT(AU).filter(c => c.audit.quarter && c.audit.quarter.yoy != null).sort((a, b) => b.audit.quarter.yoy - a.audit.quarter.yoy);
     const qrow = c => { const q = c.audit.quarter; return `<tr data-open="${esc(c.id)}"><td>${esc(short(c.name))}</td><td class="mono">${esc(q.end)}</td><td class="num mono">${esc(fmtMoney(q.revenue, q.currency))}</td><td class="num mono">${q.yoy >= 0 ? '+' : ''}${fpct(q.yoy)}</td></tr>`; };
     live('live-q', 'latest quarter, fastest and slowest growth', `<table class="dense lv"><thead><tr><th>Company</th><th>Quarter end</th><th class="num">Revenue</th><th class="num">YoY</th></tr></thead><tbody>${[...qq.slice(0, 4), ...qq.slice(-3)].map(qrow).join('')}</tbody></table>`);
-    const fl = AU.filter(c => (c.audit.flags || []).length).sort((a, b) => b.audit.flags.length - a.audit.flags.length).slice(0, 10);
-    live('live-red', `${fl.length} of ${AU.length} screened companies flagged`, fl.length ? `<table class="dense lv"><thead><tr><th>Company</th><th>Flags</th></tr></thead><tbody>${fl.map(c => `<tr data-open="${esc(c.id)}"><td>${esc(short(c.name))}</td><td>${c.audit.flags.map(f => esc(f[0])).join('<br>')}</td></tr>`).join('')}</tbody></table>` : '<p class="note">No company is flagged on the current screens.</p>');
-    $('#ad-pick').innerHTML = AU.slice().sort((a, b) => a.name.localeCompare(b.name)).map(c => `<option value="${esc(c.id)}">${esc(short(c.name))} · ${esc(c.audit.ticker)}</option>`).join('');
+    const uniq = uniqT(AU);
+    const flAll = uniq.filter(c => (c.audit.flags || []).length).sort((a, b) => b.audit.flags.length - a.audit.flags.length), fl = flAll.slice(0, 10);
+    live('live-red', `${flAll.length} of ${uniq.length} screened companies flagged · most flags first`, fl.length ? `<table class="dense lv"><thead><tr><th>Company</th><th>Flags</th></tr></thead><tbody>${fl.map(c => `<tr data-open="${esc(c.id)}"><td>${esc(short(c.name))}</td><td>${c.audit.flags.map(f => esc(f[0])).join('<br>')}</td></tr>`).join('')}</tbody></table>` : '<p class="note">No company is flagged on the current screens.</p>');
+    $('#ad-pick').innerHTML = uniqT(AU).sort((a, b) => a.name.localeCompare(b.name)).map(c => `<option value="${esc(c.id)}">${esc(short(c.name))} · ${esc(c.audit.ticker)}</option>`).join('');
     const pick = () => { const c = byId[$('#ad-pick').value]; $('#ad-out').innerHTML = c ? auditBlock(c.audit) : ''; };
     $('#ad-pick').addEventListener('change', pick); pick();
   } else {

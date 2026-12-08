@@ -159,7 +159,7 @@ def checks(fy):
             M = -4.84 + 0.92 * dsri + 0.528 * gmi + 0.404 * aqi + 0.892 * sgi + 0.115 * depi - 0.172 * sgai + 4.679 * tata - 0.327 * lvgi
             m['m_score'] = M
             if M > -1.78:
-                flags.append(['Beneish M-score above -1.78: earnings deserve a closer look', 'l-red'])
+                flags.append(['Beneish M-score above −1.78: earnings deserve a closer look', 'l-red'])
     except (KeyError, ZeroDivisionError, TypeError):
         pass
     for k, v in list(m.items()):
