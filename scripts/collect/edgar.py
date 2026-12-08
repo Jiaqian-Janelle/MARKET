@@ -7,7 +7,7 @@ Reads the official daily form index (one file per business day) and keeps:
 SEC requires a User-Agent with a contact address: set the SEC_USER_AGENT secret, e.g.
   "Physical AI Atlas atlas-data@yourdomain.com". Without it the collector is skipped.
 """
-import datetime as dt, os, re, sys
+import json, datetime as dt, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from common import (CONF, EVENTS, CANDS, http_get, load_companies, norm, record, save, load_state, save_state,
                     looks_relevant, now_utc, iso)
@@ -68,10 +68,24 @@ def run(days_back=5):
         q = (day.month - 1) // 3 + 1
         url = f'https://www.sec.gov/Archives/edgar/daily-index/{day.year}/QTR{q}/form.{day:%Y%m%d}.idx'
         raw = http_get(url, ua=ua, pause=2, tries=4)
-        if raw is False:  # SEC unreachable: retry this day next run, unless it has failed for a week
-            if (today - day).days <= 7:
+        if raw is False:  # SEC answers 403 both for blocks and for files not published yet: check the directory listing
+            fname = f'form.{day:%Y%m%d}.idx'
+            listing = http_get(f'https://www.sec.gov/Archives/edgar/daily-index/{day.year}/QTR{q}/index.json', ua=ua, pause=2, tries=2)
+            listed = None
+            if listing:
+                try:
+                    listed = any(i.get('name') == fname for i in json.loads(listing)['directory']['item'])
+                except (ValueError, KeyError, TypeError):
+                    listed = None
+            if listed is False and (today - day).days >= 4:
+                print(f'edgar: {day} has no index on SEC (holiday or closure) - skipped')
+            elif (today - day).days <= 7:
+                why = {True: 'listed by SEC but the download was refused', False: 'not published by SEC yet',
+                       None: 'directory listing unavailable'}[listed]
+                print(f'edgar: {day} {why}; will retry next run')
                 break
-            print(f'edgar: {day} skipped after a week of failures')
+            else:
+                print(f'edgar: {day} skipped after a week of failures')
         if raw:
             rows = parse_index(raw.decode('latin-1'))
             pub = f'{day:%Y-%m-%d}T00:00:00Z'

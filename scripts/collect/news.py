@@ -5,13 +5,13 @@
   GDELT -> one query per tracked company over the last 2 days (queries in collect_config.json), plus one
            discovery query for robotics funding news.
 """
-import datetime as dt, email.utils, json, os, re, sys, time, urllib.parse
+import datetime as dt, email.utils, html, json, os, re, sys, time, urllib.parse
 import xml.etree.ElementTree as ET
 sys.path.insert(0, os.path.dirname(__file__))
 from common import (CONF, EVENTS, CANDS, http_get, load_companies, match_companies, classify, looks_relevant,
                     record, save, iso, load_state, save_state, now_utc)
 
-NAME_RSS, NAME_GDELT = 'rss/1', 'gdelt/1'
+NAME_RSS, NAME_GDELT, NAME_GNEWS = 'rss/1', 'gdelt/1', 'gnews/1'
 GDELT = 'https://api.gdeltproject.org/api/v2/doc/doc?'
 DISCOVERY_Q = '("humanoid" OR "robotics startup" OR "robot startup" OR "physical AI" OR "embodied AI") (raises OR funding OR "Series A" OR "Series B" OR "seed round" OR acquires)'
 
@@ -32,12 +32,35 @@ def _lenient(raw):
     return s.encode('utf-8')
 
 
+def _regex_items(raw):
+    # last resort for feeds that no XML parser accepts: pull <item> blocks out with regular expressions
+    s = raw.decode('utf-8', 'replace') if isinstance(raw, bytes) else raw
+    out = []
+
+    def field(block, tag):
+        m = re.search(rf'<{tag}[^>]*>(.*?)</{tag}>', block, re.S | re.I)
+        if not m:
+            return ''
+        v = re.sub(r'^\s*<!\[CDATA\[(.*?)\]\]>\s*$', r'\1', m.group(1), flags=re.S)
+        v = re.sub(r'<[^>]+>', ' ', v)
+        return html.unescape(re.sub(r'\s+', ' ', v)).strip()
+    for b in re.findall(r'<item\b.*?</item>', s, re.S | re.I):
+        out.append(dict(title=field(b, 'title'), url=field(b, 'link'), date=field(b, 'pubDate'), summary=field(b, 'description')[:600]))
+    return [i for i in out if i['title'] and i['url']]
+
+
 def parse_feed(raw):
     items = []
     try:
         root = ET.fromstring(raw)
     except ET.ParseError:
-        root = ET.fromstring(_lenient(raw))
+        try:
+            root = ET.fromstring(_lenient(raw))
+        except ET.ParseError:
+            items = _regex_items(raw)
+            if not items:
+                raise
+            return items
     atom = '{http://www.w3.org/2005/Atom}'
     for it in root.iter('item'):
         items.append(dict(title=_t(it, 'title'), url=_t(it, 'link'), date=_t(it, 'pubDate'), summary=_t(it, 'description')))
@@ -139,6 +162,47 @@ def run_gdelt(comps):
     return ev, cand
 
 
+GNEWS = 'https://news.google.com/rss/search?'
+GNEWS_TOPICS = ['robotics startup raises', 'humanoid robot funding', 'physical AI startup funding',
+                'AI chip startup raises', 'autonomous driving startup funding', 'robotics acquisition',
+                'robotics IPO', 'robotics startup shuts down']
+
+
+def _gnews(q):
+    raw = http_get(GNEWS + urllib.parse.urlencode(dict(q=q + ' when:2d', hl='en-US', gl='US', ceid='US:en')), timeout=20, tries=2)
+    time.sleep(1.5)
+    if not raw:
+        return []
+    try:
+        return parse_feed(raw)
+    except ET.ParseError:
+        return []
+
+
+def run_gnews(comps, batch=10):
+    """Fallback news source when GDELT rate-limits the runner: Google News RSS, company names OR'd in batches."""
+    ev, cand, n = [], [], 0
+    groups = [[c for c in comps if c.get('ctx')], [c for c in comps if not c.get('ctx')]]
+    ctx = ' (robot OR robotics OR humanoid OR "physical AI" OR autonomous)'
+    queries = []
+    for g, suffix in zip(groups, (ctx, '')):
+        for i in range(0, len(g), batch):
+            queries.append('(' + ' OR '.join(f'"{c["base"]}"' for c in g[i:i + batch]) + ')' + suffix)
+    for q in queries + GNEWS_TOPICS:
+        for it in _gnews(q):
+            title = re.sub(r'\s+-\s+[^-]+$', '', it['title'])  # Google appends " - Publisher"
+            hits = match_companies(title, comps)
+            r = record(url=it['url'], title=title, source='Google News', collector=NAME_GNEWS,
+                       published=to_iso(it['date']), companies=hits)
+            n += 1
+            if hits:
+                ev.append(r)
+            elif r['kind'] in ('funding', 'ma', 'ipo', 'shutdown') and looks_relevant(title):
+                cand.append(r)
+    print(f'gnews: {len(queries) + len(GNEWS_TOPICS)} queries, {n} items, {len(ev)} matched, {len(cand)} candidates')
+    return ev, cand
+
+
 def run(use_gdelt=True):
     comps = load_companies()
     ev, cand = run_rss(comps)
@@ -146,6 +210,13 @@ def run(use_gdelt=True):
         e2, c2 = run_gdelt(comps)
         ev += e2
         cand += c2
+        if GD['off']:  # GDELT blocked or rate-limited the runner today: fall back to Google News
+            try:
+                e3, c3 = run_gnews(comps)
+                ev += e3
+                cand += c3
+            except Exception as e:
+                print(f'gnews: FAILED {e!r}')
     n1, n2 = save(ev, EVENTS), save(cand, CANDS)
     st = load_state()
     st['news_last_run'] = iso(now_utc())
