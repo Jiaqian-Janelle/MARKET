@@ -1,5 +1,5 @@
 {
- "_doc": "Verified official dataset links (project page, Hugging Face, GitHub or ModelScope) and licences for open datasets in the robot data directory. Merged into robot_data_public.json at build time (scripts/build_data.py), so a re-export of the public file does not drop them. Public facts only. Checked 2026-12-08.",
+ "_doc": "Verified official dataset links (project page, Hugging Face, GitHub or ModelScope) and licences for open datasets in the robot data directory. Merged into robot_data_public.json at build time (scripts/build_data.py), so a re-export of the public file does not drop them. Public facts only. Checked 2026-12-08. A 'figures' entry overrides hours and episodes with a newer published figure and its source, until the private census carries the same figure.",
  "links": {
   "open-x-embodiment": {
    "open_url": "https://github.com/google-deepmind/open_x_embodiment",
@@ -90,13 +90,27 @@
    ]
   },
   "airoa-moma": {
-   "open_url": "https://huggingface.co/datasets/airoa-org/airoa-moma",
+   "open_url": "https://huggingface.co/datasets/airoa-org/airoa-moma-5k",
    "sources": [
     {
      "title": "AIRoA MoMa Dataset paper",
      "url": "https://arxiv.org/abs/2509.25032"
+    },
+    {
+     "title": "AIRoA MoMa 5k on Hugging Face",
+     "url": "https://huggingface.co/datasets/airoa-org/airoa-moma-5k"
     }
-   ]
+   ],
+   "figures": {
+    "hours": 5025,
+    "episodes": 1184259,
+    "sources": [
+     {
+      "title": "AIRoA MoMa 5k release, fleet-scale platform paper (section 5.3)",
+      "url": "https://arxiv.org/pdf/2611.40310"
+     }
+    ]
+   }
   },
   "gr00t-x-embodiment-sim": {
    "open_url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim",
@@ -155,7 +169,17 @@
      "title": "HubEgo-100K paper and datasheet (Hub Labs)",
      "url": "https://arxiv.org/abs/2611.21938"
     }
-   ]
+   ],
+   "figures": {
+    "hours": 20113,
+    "episodes": 124991,
+    "sources": [
+     {
+      "title": "HubEgo-100K releases 1 and 2, summary of the Hugging Face card",
+      "url": "https://blog.pebblous.ai/blog/hubego-100k-egocentric-work-video/en/"
+     }
+    ]
+   }
   },
   "open-aoe": {
    "open_url": "https://huggingface.co/datasets/inclusionAI/OpenAoE-2000h",

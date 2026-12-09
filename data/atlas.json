@@ -116973,11 +116973,19 @@
 {
 "title": "AIRoA MoMa Dataset paper",
 "url": "https://arxiv.org/abs/2509.25032"
+},
+{
+"title": "AIRoA MoMa 5k on Hugging Face",
+"url": "https://huggingface.co/datasets/airoa-org/airoa-moma-5k"
+},
+{
+"title": "AIRoA MoMa 5k release, fleet-scale platform paper (section 5.3)",
+"url": "https://arxiv.org/pdf/2611.40310"
 }
 ],
-"hours": 94,
-"episodes": 25000,
-"open_url": "https://huggingface.co/datasets/airoa-org/airoa-moma"
+"hours": 5025,
+"episodes": 1184259,
+"open_url": "https://huggingface.co/datasets/airoa-org/airoa-moma-5k"
 },
 {
 "id": "gr00t-x-embodiment-sim",
@@ -117110,10 +117118,14 @@
 {
 "title": "HubEgo-100K paper and datasheet (Hub Labs)",
 "url": "https://arxiv.org/abs/2611.21938"
+},
+{
+"title": "HubEgo-100K releases 1 and 2, summary of the Hugging Face card",
+"url": "https://blog.pebblous.ai/blog/hubego-100k-egocentric-work-video/en/"
 }
 ],
-"hours": 10124,
-"episodes": 72754,
+"hours": 20113,
+"episodes": 124991,
 "open_url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K",
 "license": "CC BY 4.0"
 },

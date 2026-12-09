@@ -527,7 +527,13 @@ if _rd.exists():
             _x = _links.get(_r['id'])
             if not _x:
                 continue
-            _r['open_url'] = _r.get('open_url') or _x['open_url']
+            _r['open_url'] = _x['open_url'] if _x.get('figures') else (_r.get('open_url') or _x['open_url'])
+            _f = _x.get('figures')
+            if _f and (_f.get('hours') or 0) > (_r.get('hours') or 0):  # newer, larger published release with its own source
+                for _k in ('hours', 'episodes'):
+                    if _f.get(_k) is not None:
+                        _r[_k] = _f[_k]
+                _x = dict(_x, sources=_x.get('sources', []) + _f.get('sources', []))
             if _x.get('license') and not _r.get('license'):
                 _r['license'] = _x['license']
             _have = {s['url'] for s in _r.get('sources', [])}
