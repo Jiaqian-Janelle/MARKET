@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-09",
 "audit_as_of": "2026-12-09T04:23:18Z",
-"refreshed": "2026-12-09T11:59:44Z",
+"refreshed": "2026-12-09T12:06:51Z",
 "reviewed": "2026-12-06",
-"events": 122,
+"events": 123,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,16 @@
 }
 ],
 "feed": [
+{
+"t": "Constellation Energy Corp filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/0001868275-26-000125-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-constellation-energy"
+]
+},
 {
 "t": "Rokae Robotics (HKEX IPO 5 Months Prior, HK$14B Market Cap) Accelerates A-Share Listing Push",
 "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oVDVITmxLbjFzREt1b1g0LUNEZjZWcUswY3M2NE9LVVdMSnlkTGhqbGZmS2RxTHRtZ3FTX1VKU3B6WTJHaDA0dmtvV3dST3VueGtV?oc=5",
@@ -44075,7 +44085,18 @@
 }
 }
 ],
-"news": [],
+"news": [
+{
+"t": "Constellation Energy Corp filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/0001868275-26-000125-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-constellation-energy"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:CEG",
 "parent": "",
@@ -44084,10 +44105,10 @@
 "val_usd": null,
 "round_ym": "2026-01",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.5
 }
 },
 {
