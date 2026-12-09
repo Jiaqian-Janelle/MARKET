@@ -53,6 +53,18 @@ def _regex_items(raw):
     return [i for i in out if i['title'] and i['url']]
 
 
+def _discover_feed(page, base):
+    s = page.decode('utf-8', 'replace')
+    for tag in re.findall(r'<link\b[^>]*>', s, re.I):
+        if re.search(r'rel=["\']?alternate', tag, re.I) and re.search(r'type=["\']?application/(rss|atom)\+xml', tag, re.I):
+            m = re.search(r'href=["\']([^"\']+)', tag, re.I)
+            if m:
+                url = urllib.parse.urljoin(base, html.unescape(m.group(1)))
+                if url.rstrip('/') != base.rstrip('/'):
+                    return url
+    return None
+
+
 def _snippet(raw, e):
     # show what the source sent around the parse error, so a format change can be diagnosed from the run log
     s = raw.decode('utf-8', 'replace') if isinstance(raw, bytes) else raw
@@ -109,6 +121,13 @@ def run_rss(comps):
         if not raw:
             print(f"rss: {f['name']} unavailable")
             continue
+        if re.match(rb'\s*(<!--.*?-->\s*)*<!doctype html|\s*<html', raw[:2000], re.I | re.S):
+            # the feed URL now serves a web page: follow the page's own <link rel="alternate"> feed if it has one
+            feed = _discover_feed(raw, f['url'])
+            print(f"rss: {f['name']} {f['url']} returned a web page; feed link on it: {feed or 'none'}")
+            raw = http_get(feed) if feed else None
+            if not raw:
+                continue
         try:
             items = parse_feed(raw)
         except ET.ParseError as e:
