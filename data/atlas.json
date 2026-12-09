@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-09",
 "audit_as_of": "2026-12-09T04:23:18Z",
-"refreshed": "2026-12-09T06:07:05Z",
+"refreshed": "2026-12-09T06:22:20Z",
 "reviewed": "2026-12-06",
-"events": 106,
+"events": 107,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1595,6 +1595,16 @@
 "k": "ipo",
 "c": [
 "c-fort-robotics"
+]
+},
+{
+"t": "Diese Aktie steigt : +56 % in einer Woche und Armee - Aufträge aus Korea !",
+"u": "https://www.boersennews.de/nachrichten/partner/mediafeed/diese-aktie-steigt-56-in-einer-woche-und-armee-auftraege-aus-korea/5381293/",
+"s": "boersennews.de",
+"d": "2026-12-07",
+"k": "news",
+"c": [
+"c-runway"
 ]
 },
 {
@@ -24377,14 +24387,25 @@
 }
 ],
 "founded": 2018,
-"news": [],
+"news": [
+{
+"t": "Diese Aktie steigt : +56 % in einer Woche und Armee - Aufträge aus Korea !",
+"u": "https://www.boersennews.de/nachrichten/partner/mediafeed/diese-aktie-steigt-56-in-einer-woche-und-armee-auftraege-aus-korea/5381293/",
+"s": "boersennews.de",
+"d": "2026-12-07",
+"k": "news",
+"c": [
+"c-runway"
+]
+}
+],
 "val_usd": 5300000000.0,
 "round_ym": "2026-02",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.95
 },
 "key_people": [
 {
