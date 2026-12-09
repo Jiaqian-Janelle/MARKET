@@ -145,20 +145,20 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "91",
+      "v": "100",
       "pct": 100,
       "hi": true
      },
      {
       "k": "Chips",
-      "v": "68",
-      "pct": 75,
+      "v": "86",
+      "pct": 86,
       "hi": false
      },
      {
       "k": "AI models",
-      "v": "36",
-      "pct": 40,
+      "v": "51",
+      "pct": 51,
       "hi": false
      },
      {
@@ -170,26 +170,26 @@
      {
       "k": "Materials",
       "v": "1",
-      "pct": 2,
+      "pct": 1,
       "hi": false
      }
     ]
    },
    "foot": [
     {
-     "k": "DroneShield Books ~190 FY26 Orders as RfRecon Sells 43% of Debut Run…",
+     "k": "Rokae Robotics (HKEX IPO 5 Months Prior, HK$14B Market Cap)…",
      "v": "Listing · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTWFqNXBWSGViTWRhdzJTd0VSMEY0RHlXbVB6cElyM1g3U3J0LVV3NE5mWW9ZTktXUmFiZjlaNWFvOEVaMF9XSW10RkhjNHM2QVdmcUxEUEdXS28yOTVxNWtBWHRGUDhmMVVYOVZOREdEdTdXUGVjVG0wb2xVcWVVWWEzMEJqVEY5VVBORWJ3bzlpWmxLVGFwaW0waHgtWEFNTHBCM0RJS2o3Y01mR3h6OVp0Ri1CbmRCbEVYMXhvOXlvQldkcmJVNDZZQnVTaHBwUGk3TVU3Y3BmX1hxU1Vz?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oVDVITmxLbjFzREt1b1g0LUNEZjZWcUswY3M2NE9LVVdMSnlkTGhqbGZmS2RxTHRtZ3FTX1VKU3B6WTJHaDA0dmtvV3dST3VueGtV?oc=5"
     },
     {
-     "k": "AMD Acquires Robotec.ai to Add Robotics and Autonomous Vehicle…",
+     "k": "AMD Buys Warsaw Start-Up Robotec.ai to Take On Nvidia in Robot…",
      "v": "M&A · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ1NlOERXTHVxVnRsaGNZVzQyMUxOUHVmRW1LdklHYi1yLVlEZXhJTWFGcDNOYV83UWNwYkdDLV9pUjBrVUdSTUNnemtyS0kyYXJiU1doUjNqWXJySDN3YlFrQlBhLTZDQkExVTNyVHZxOGFmb1lTTERHa2ZUa2JXcGNYMXBnYzBJSFdwa2NCRkJUY2R20gGaAUFVX3lxTE9OLXpnMk1HU3BvZWQxSlpLcTNYRDg3d2dwaE91OFdHR0ROZk5FMGhtUlFqRnZoQ2VYZXZKNjhtTDRpUjZUT19iZzVlMERMU1ZZY3pXRW1tczNjbTd3RndQMGJZcUprVGU3RTZKanNvV2RISkJVWGs5RGR3TVBsN2VaYTZsLVd0VUZTZlp3R3NBbEtRbjFZbG5jRVE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80RnpOcEh1VDV4RXFqQmhDZFVzNTZ5R3VRUnR6X3RNMklzbF9teWJVWThvTjZsYlliSWhaWmZNS3NOYWU5d2tPb0xsQnBiT2hlS3NqZXM4QkJTeXBGelkwcU9uSXlTWUg4?oc=5"
     },
     {
-     "k": "NTWO: Newbury Street II amends merger deal with Fort Robotics",
+     "k": "AMD acquires Robotec.ai, challenges Nvidia's full-stack robotics…",
      "v": "M&A · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX2tOUHdBUmhLTTk3alVVS0RUZjdjT2VzUXhTb3BsNFJ2aGk5ck1JemxPM2RKeENrbVp6Nkp0RlJ5N21fVExUSk80cXRwaUM3VkEyaW5tam5za3R5Y1IzUVh0a1NPWEZnVzl5YlJxTzZzS1hiN08weXpXYVE0alZiUXNRRVU5RFZZX0tjT1h2NXdjQ1p1cG40blBCVm5HY3lL?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSEx5VU1yUnNpblNaRE9sb1ptSVJuN0tyeGw3YjdOOFB5Q0FGZENGbVFYdUU1R2NqckVDZUNYcmtUOHRIVUcyS3JRQVRGbEprcExqTzlGOEZac1pJajB6TDB5M0VLTmN0SC1LcWx6b2wxa1BqMFJnNW9yZ0JSODFCRTdodVZkUUhPWmw3OU9SQXA?oc=5"
     }
    ]
   }

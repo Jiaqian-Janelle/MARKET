@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-09",
 "audit_as_of": "2026-12-09T04:23:18Z",
-"refreshed": "2026-12-09T06:22:20Z",
+"refreshed": "2026-12-09T11:59:44Z",
 "reviewed": "2026-12-06",
-"events": 107,
+"events": 122,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,108 @@
 ],
 "feed": [
 {
+"t": "Rokae Robotics (HKEX IPO 5 Months Prior, HK$14B Market Cap) Accelerates A-Share Listing Push",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oVDVITmxLbjFzREt1b1g0LUNEZjZWcUswY3M2NE9LVVdMSnlkTGhqbGZmS2RxTHRtZ3FTX1VKU3B6WTJHaDA0dmtvV3dST3VueGtV?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ipo",
+"c": [
+"c-rokae"
+]
+},
+{
+"t": "AMD Buys Warsaw Start-Up Robotec.ai to Take On Nvidia in Robot Simulation",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80RnpOcEh1VDV4RXFqQmhDZFVzNTZ5R3VRUnR6X3RNMklzbF9teWJVWThvTjZsYlliSWhaWmZNS3NOYWU5d2tPb0xsQnBiT2hlS3NqZXM4QkJTeXBGelkwcU9uSXlTWUg4?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ma",
+"c": [
+"c-amd",
+"c-nvidia"
+]
+},
+{
+"t": "AMD acquires Robotec.ai, challenges Nvidia's full-stack robotics system",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSEx5VU1yUnNpblNaRE9sb1ptSVJuN0tyeGw3YjdOOFB5Q0FGZENGbVFYdUU1R2NqckVDZUNYcmtUOHRIVUcyS3JRQVRGbEprcExqTzlGOEZac1pJajB6TDB5M0VLTmN0SC1LcWx6b2wxa1BqMFJnNW9yZ0JSODFCRTdodVZkUUhPWmw3OU9SQXA?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ma",
+"c": [
+"c-amd",
+"c-nvidia"
+]
+},
+{
+"t": "Mecka raises $126 million to scale AI robotics training data",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RYnBaNWp6V0tQLW9LakFFZkl4dVZUMkQ2cjU4ZGU4Yk9iRVQwc2VGY2U4amJ0UnRPNmNKR0gxY1dDdXdxODFLUUZUZU16dlFxU01IRzlCbTM2WG5mQXFnZV9aVWoydkhIOG5r?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "funding",
+"c": [
+"c-scale-ai-physical-ai"
+]
+},
+{
+"t": "DeepSeek reportedly takes small stake in months-old robotics startup, widening its embodied AI bets",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEwtNi1scDduMWZoSG9WVWlvbzRUX3ptMWxKUkk0Yy00cUl1aTMyMTYtTEIzM2haemF1YmJleExUMXJyb1hWNEsyNzlYMjN3Qklkb0t1NENBUUVfX3ZNa2hZNUNKZ1NGTUt4V0dsdEtoWHU1MmZhN3d4WVNPVHRnSTRtcVVCenZCVkE?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ma",
+"c": [
+"c-deepseek"
+]
+},
+{
+"t": "Geekplus Gino 1 Humanoid Robot Ships in Batches Less Than Five Months After Debut | Corporate",
+"u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRjJ2YnJYU2w2S2RxMVJMZFFFSHU5VWJ3VkxheTRObFFDOGd2ZGJQSHVfX1E4X2wwTDYtcm8zUWJGTGRLMDU1LW1GbWZ5WU8xdzBjdzlSY0dlX3FzczBEVGp2M3VwUkh2X19GZVFjeVd0a0x0bWVLMXExb2o0UUE2QjhSN3UweERrWlZWRGZKQ2pTdTlYN3RQUDB4ZmdWb3FjeXo3T0UzVWNCa1A0UzFVQmpTbVRDQjN3MXFIMGlOOEJJdVFSakVFU1dQQkNlbmFJSWU5eDdlRUEtS3Aza3U3T1JRN2t5c2x3OUJGRnFNbTJ2Z1k?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "[Video] China’s military humanoid robot makes debut at Zhuhai air show",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVlZWSUU4M2k5TjVGRHRLT3Y1WFhhbXVZU1J3bG84ZzRwWGpLemNkWlc4MjRsOXRLNHNTRmFHNE5sUmMtZjVWR3RsbE0tQ2V4MWFJTW1wNUg2b0FvSXRnNFEtMEdmUmYyOGd5WFV4aGxZSjEyZndGMzZYbzNaaExKQ0hneFBtMnZzN3hLb01lMFVlaTY2VHI5aFcxOEE4aHo3dTlkcHhrcw?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "AMD Acquires Robotec.ai to Expand Physical AI and Robotics Simulation Capabilities",
+"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS2hLU3NCYTY4YTN1TTMycGRxQjhVYlJDTEVZTWp0LWlHcUhGQ20xTC1lem9WYS1EMjMtWkF1M0h5LVVkRm1kUTlzLWV4QmF2bDA3M3I0NTc0MFR4U1BCa090YjhRV0F1c2d4R1hhakdKT0dOblNWSUhFY1ZoWWxxRHc3dUlveFViY3Jjb2tiWk80eXRpb1UzWE8tT3IzTU8tSUJxZTMxLVVqQjN4dUZXV1Z0YXE2bWJ4MTlYeWE0TFZOS3ZuVHlSRkVaMVBlYWxCSlVj?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ma",
+"c": [
+"c-amd"
+]
+},
+{
+"t": "AMD Acquires Robotics Simulation Firm Robotec.ai",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TUXRxQ2d0NmlNVHhRVEQzTkZvQzYyS2JCNWVUNF9WZzhoS05nVS1EM2JCTHpjY25aXzlXN3FSUl8ySjVWUmhFTmp4U3FrbnlFMTZmTk5HZDI2M0lzckZ0RnhDQ25wWjg?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ma",
+"c": [
+"c-amd"
+]
+},
+{
+"t": "Mecka AI announces $126M Series C. Robots, show your work.",
+"u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9FNll5eXJRcThzTVhtTmowMko0ZWctRVF2dWF4MXc3SUNrWG9HMVowVmtTbmlRWmptdG9yNjk4RjNCQQ?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "funding",
+"c": [
+"c-mecka-ai"
+]
+},
+{
 "t": "Why biomechanical accuracy matters more than photorealism in humanoid training",
 "u": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
 "s": "The Robot Report",
@@ -1270,6 +1372,16 @@
 "k": "news",
 "c": [
 "c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Anthropic is building robots in-house, a job posting revealed. It took the listing down after we asked.",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1RmSnFjTHNlWGEtNy1NSXZnLVNlbFVRdWVtczYyZkdMSjFUTkpsQUpBalBzRV9Mc1l2MnVoazN1WVl5S0FjcTc0QkY4NTBPZ2dHZDV5TU00UjhUWDFZc3NST2JKaEFRUUFPMnZVRnJETlNiSGJJZGQ3SGFVTFJMSnNvOWRxMnRUSFpKMksyVnpCOVk2MjhtU3BDcTlTMVFuRE5KaHFMYlY?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
+"k": "ipo",
+"c": [
+"c-anthropic"
 ]
 },
 {
@@ -1543,6 +1655,16 @@
 "s": "Google News",
 "d": "2026-12-07",
 "k": "ma",
+"c": [
+"c-fort-robotics"
+]
+},
+{
+"t": "FORT Robotics Announces New Board Members Ahead of Public Listing",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS2pWZzZ1M0ppZEdLb3ZxczBlT24tT2FvQ0pTX0J6T0Y1U041SUhOYzZEdHNqZVV1OGQxOFJtNXN1eGlETERhZE5VaDhHMVhhanBCUEw0eS1MSGVrMmlGeDBoRFdRRXRVRlAwa0NQOHVWSXYtRUkxMHZGTjRHSjJRR1FVNnVuM3BsRG1qLXN6b3Vxako4S0t2akxjM2E5ckpLMUFFY09oejVtNUZJ?oc=5",
+"s": "Google News",
+"d": "2026-12-07",
+"k": "ipo",
 "c": [
 "c-fort-robotics"
 ]
@@ -2972,6 +3094,16 @@
 "rec": true
 },
 {
+"t": "Acumino Raises $11.7 Million Seed Round and Joins Google DeepMind’s European Robotics Accelerator",
+"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMHVaaFV5c2FjVDZOZmptbkpjNVpWa3RlWVVXZGI0QXhnMkdUdWNMM3FPYWYxSUktQWNROUNJYXFlMGh0UThieWpZeGZjQTRKVEJabjlmWlpDeE4wZWdubVJMbExQa0I3ekd2M0VJX09mb1lGcWVVd0wtRTlTbUNEUXBzc1FBYjdITENpWWtSRFJaeF83WHpKdFNEMjBwSmhsRkRXTHBiZ2kxVjJpcjM5LVVlT3ZIeFBrQ1V3R1V6T1FuSUdZdmM3aWlsY0ZOMVU?oc=5",
+"s": "Google News",
+"d": "2026-07-14",
+"k": "funding",
+"c": [
+"c-google-deepmind"
+]
+},
+{
 "t": "AgiBot: Hong Kong IPO process started",
 "u": "https://www.caixinglobal.com/2026-07-24/agibot-begins-hong-kong-ipo-process-as-chinas-embodied-ai-startups-race-to-list-102467856.html",
 "s": "Atlas record · S",
@@ -3432,6 +3564,27 @@
 "c-sarvam-ai"
 ],
 "rec": true
+},
+{
+"t": "Meta Expands into Physical AI with Acquisition of Robotics AI Startup",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQlhPdjF4YTJKMjhHdkJ1M2FvYk1zeVROYUstRmVFTkI1TkZTU2RYYWhmZlJSYzJ4Zzd0NE9wVWpSREN4YlFnZi01NC1qaGEyeXIzMy0yTUlLT0hyOXpaYzFvUHBqY3ZDbEpNRUpCSTBlVUtLUWZiTEk4VUNpY1lSOWhWc1BnXzYwcFRVLVc3NGM4MnZEYzFmVm9JeGdhdXlVaU9ZM1RDQ3k4TlRxM2ZESjBqS1Y1Z1VubW94Rm1KNEc?oc=5",
+"s": "Google News",
+"d": "2026-05-06",
+"k": "ma",
+"c": [
+"c-meta"
+]
+},
+{
+"t": "Meta buys robotics startup to bolster its humanoid AI ambitions",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUJmZHFfZ2R5UmJ1cHc5dEdrWEFJWjNTYkRpUk5tdjRSQnZGaWNITWlMZVdrWHVsc3RPUzNzTXNqUmdMS210MmozTWhkSFRwdjVYUTdydmVyeVFFMEd1WVRQVVZCbFdxYkdza1VFajdnNWlEVkRfQ2lTZ09rNTNKa1VKS1RiV3lkVWd0ZGZXSll3REs5WWlDMVBWSDFLbkU?oc=5",
+"s": "Google News",
+"d": "2026-05-01",
+"k": "ma",
+"c": [
+"c-humanoid-skl-robotics",
+"c-meta"
+]
 },
 {
 "t": "Physical Intelligence: Series C ~$1.05B at ~$11B",
@@ -5114,6 +5267,22 @@
 }
 ],
 "candidates": [
+{
+"t": "Robotics startup Microagi in talks to raise over $100 million at $1.1 billion valuation",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFFtWXA0R3FmaHBBWTA5S1FGVlpycS1HYm5WampreGdsZ1luNkRPVWtBOV9CZVVmT24wbE5CTDVNTzdkRlNxTVNHbEgtaUotRm8wSVRaajhWWHV0VGNVQzZqX3FIY0ZVWW9ZSWViZEFOS3NYMHg2eWpNaEtidG9xMTk4Y2Z4eW1l?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "funding",
+"c": []
+},
+{
+"t": "Lei Jun-Backed Robotics Company Revives A-Share IPO Plan",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzNxOTNSVTlCRGtid0ZlSTBaLW0xalZ6VFVsX2xLQnRDOWR6OHVGUXFkWVBXdy1IeDVTQ3U1Y191bU5FZ0VFak4yLUgyZ0NrQWg4aFhLWVlQUjN3c3ctVXplVV8xVF9jVFA4QUlWMkNYenVqazhnY0lfR0xCTFBkbmlkaXB1NE9lekZMRC1lTnBQUElvRlJTOFFuMm04Sjc3cUltbVVwRnVMSWRYYVZxZVhnczh6RDVhdHc?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ipo",
+"c": []
+},
 {
 "t": "Uber Faces Valuation Pressure From Debt and Robotaxi Costs",
 "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4ZjFSR1g1TFlxaXhRRHNVU0tjYVZIT05abmVDekZCOWNSUExkSnlINklWb3JudEZuUHJnalhSTlpsQ1c3eVlsNE1OX2FyVVJoUDdBbVJEZ0dUR3V1TXhXbGxRcG12X082NS13?oc=5",
@@ -22271,6 +22440,28 @@
 "region": "us",
 "news": [
 {
+"t": "AMD Buys Warsaw Start-Up Robotec.ai to Take On Nvidia in Robot Simulation",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80RnpOcEh1VDV4RXFqQmhDZFVzNTZ5R3VRUnR6X3RNMklzbF9teWJVWThvTjZsYlliSWhaWmZNS3NOYWU5d2tPb0xsQnBiT2hlS3NqZXM4QkJTeXBGelkwcU9uSXlTWUg4?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ma",
+"c": [
+"c-amd",
+"c-nvidia"
+]
+},
+{
+"t": "AMD acquires Robotec.ai, challenges Nvidia's full-stack robotics system",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSEx5VU1yUnNpblNaRE9sb1ptSVJuN0tyeGw3YjdOOFB5Q0FGZENGbVFYdUU1R2NqckVDZUNYcmtUOHRIVUcyS3JRQVRGbEprcExqTzlGOEZac1pJajB6TDB5M0VLTmN0SC1LcWx6b2wxa1BqMFJnNW9yZ0JSODFCRTdodVZkUUhPWmw3OU9SQXA?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ma",
+"c": [
+"c-amd",
+"c-nvidia"
+]
+},
+{
 "t": "newsroomamerica . com",
 "u": "https://newsroomamerica.com/?before=128249",
 "s": "newsroomamerica.com",
@@ -22333,27 +22524,6 @@
 "c": [
 "c-nvidia"
 ]
-},
-{
-"t": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
-"u": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
-"s": "The Robot Report",
-"d": "2026-12-02",
-"k": "news",
-"c": [
-"c-nvidia",
-"c-safeworld"
-]
-},
-{
-"t": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
-"u": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
-"s": "The Robot Report",
-"d": "2026-11-30",
-"k": "news",
-"c": [
-"c-nvidia"
-]
 }
 ],
 "ticker": {
@@ -22364,10 +22534,10 @@
 "val_usd": null,
 "round_ym": "2025-08",
 "activity": {
-"n30": 11,
-"n90": 17,
-"deals90": 5,
-"score": 18.99
+"n30": 13,
+"n90": 19,
+"deals90": 7,
+"score": 24.99
 }
 },
 {
@@ -23135,6 +23305,16 @@
 "founded": 2025,
 "news": [
 {
+"t": "Mecka AI announces $126M Series C. Robots, show your work.",
+"u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9FNll5eXJRcThzTVhtTmowMko0ZWctRVF2dWF4MXc3SUNrWG9HMVowVmtTbmlRWmptdG9yNjk4RjNCQQ?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "funding",
+"c": [
+"c-mecka-ai"
+]
+},
+{
 "t": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
 "u": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
 "s": "TechCrunch Robotics",
@@ -23149,10 +23329,10 @@
 "val_usd": 500000000.0,
 "round_ym": "2025-08",
 "activity": {
-"n30": 1,
-"n90": 1,
-"deals90": 1,
-"score": 1.85
+"n30": 2,
+"n90": 2,
+"deals90": 2,
+"score": 4.85
 }
 },
 {
@@ -23417,14 +23597,25 @@
 }
 ],
 "founded": 2016,
-"news": [],
+"news": [
+{
+"t": "Mecka raises $126 million to scale AI robotics training data",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RYnBaNWp6V0tQLW9LakFFZkl4dVZUMkQ2cjU4ZGU4Yk9iRVQwc2VGY2U4amJ0UnRPNmNKR0gxY1dDdXdxODFLUUZUZU16dlFxU01IRzlCbTM2WG5mQXFnZV9aVWoydkhIOG5r?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "funding",
+"c": [
+"c-scale-ai-physical-ai"
+]
+}
+],
 "val_usd": 29000000000.0,
 "round_ym": "2025-06",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 3.0
 }
 },
 {
@@ -25392,6 +25583,16 @@
 },
 {
 "t": "FORT Robotics Announces New Board Members Ahead of Public Listing",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS2pWZzZ1M0ppZEdLb3ZxczBlT24tT2FvQ0pTX0J6T0Y1U041SUhOYzZEdHNqZVV1OGQxOFJtNXN1eGlETERhZE5VaDhHMVhhanBCUEw0eS1MSGVrMmlGeDBoRFdRRXRVRlAwa0NQOHVWSXYtRUkxMHZGTjRHSjJRR1FVNnVuM3BsRG1qLXN6b3Vxako4S0t2akxjM2E5ckpLMUFFY09oejVtNUZJ?oc=5",
+"s": "Google News",
+"d": "2026-12-07",
+"k": "ipo",
+"c": [
+"c-fort-robotics"
+]
+},
+{
+"t": "FORT Robotics Announces New Board Members Ahead of Public Listing",
 "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUy1jaFE4SWtMMXA3OFU2ODY0TGRRNEFpbkl5OXZnQ29Ycm5tc0p2QjdqN2FrV01Vb051VjJHSTZ0NHl0LTFCY1J2YmtLRnB6cnNfOXI1emVZblRJWkU4N3FmUE1wSGRQVjNmX2ZyVnR1TW9xMWpVQk42MmF2THMyemhKRDI4WGQ3STZmc3d3Z2RWaG1vS1VIaHhsNG9PWVQ1eFltX3ktWlE1OXhDSDNvLVBnSnZQUEpNd3dtXzRKWnBNUWR0NHR5dWhFbmozVDkwTjdReXJn0gHbAUFVX3lxTE5DUmY2N1NkZmFULU1Id1NVWnVPNzFPMzVKQ19nNUFURDVBemkxcXl1N2lNZmRVd3pJRVotX0w0VkFsVlhlT1I5aHA1V1gzRmZTYWFta3ltTFNmOWJRZUp6bFlpaGUxaHlmYm5tQWUtQ1JrQ3YzZ0RRdXprb09nTnFiX0hUTFJpUDhVd1ppRHJmam1YZGtqSVBNNko0SGJIVmltVGVsc0VqSXRweFJBV0FPSG92czVOVmt5d1dSc0IxQXAxanltajNoWjNfSjVzX2ZWZnRPX1dVejIzMA?oc=5",
 "s": "Google News",
 "d": "2026-12-07",
@@ -25434,10 +25635,10 @@
 "val_usd": 556600000.0,
 "round_ym": "2026-11",
 "activity": {
-"n30": 6,
-"n90": 6,
-"deals90": 6,
-"score": 17.25
+"n30": 7,
+"n90": 7,
+"deals90": 7,
+"score": 20.12
 },
 "key_people": [
 {
@@ -30131,6 +30332,16 @@
 "c-sharpa",
 "c-ubtech-robotics"
 ]
+},
+{
+"t": "Acumino Raises $11.7 Million Seed Round and Joins Google DeepMind’s European Robotics Accelerator",
+"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMHVaaFV5c2FjVDZOZmptbkpjNVpWa3RlWVVXZGI0QXhnMkdUdWNMM3FPYWYxSUktQWNROUNJYXFlMGh0UThieWpZeGZjQTRKVEJabjlmWlpDeE4wZWdubVJMbExQa0I3ekd2M0VJX09mb1lGcWVVd0wtRTlTbUNEUXBzc1FBYjdITENpWWtSRFJaeF83WHpKdFNEMjBwSmhsRkRXTHBiZ2kxVjJpcjM5LVVlT3ZIeFBrQ1V3R1V6T1FuSUdZdmM3aWlsY0ZOMVU?oc=5",
+"s": "Google News",
+"d": "2026-07-14",
+"k": "funding",
+"c": [
+"c-google-deepmind"
+]
 }
 ],
 "ticker": {
@@ -30660,6 +30871,27 @@
 "c-humanoid-skl-robotics",
 "c-meta",
 "c-nvidia"
+]
+},
+{
+"t": "Meta Expands into Physical AI with Acquisition of Robotics AI Startup",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQlhPdjF4YTJKMjhHdkJ1M2FvYk1zeVROYUstRmVFTkI1TkZTU2RYYWhmZlJSYzJ4Zzd0NE9wVWpSREN4YlFnZi01NC1qaGEyeXIzMy0yTUlLT0hyOXpaYzFvUHBqY3ZDbEpNRUpCSTBlVUtLUWZiTEk4VUNpY1lSOWhWc1BnXzYwcFRVLVc3NGM4MnZEYzFmVm9JeGdhdXlVaU9ZM1RDQ3k4TlRxM2ZESjBqS1Y1Z1VubW94Rm1KNEc?oc=5",
+"s": "Google News",
+"d": "2026-05-06",
+"k": "ma",
+"c": [
+"c-meta"
+]
+},
+{
+"t": "Meta buys robotics startup to bolster its humanoid AI ambitions",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUJmZHFfZ2R5UmJ1cHc5dEdrWEFJWjNTYkRpUk5tdjRSQnZGaWNITWlMZVdrWHVsc3RPUzNzTXNqUmdMS210MmozTWhkSFRwdjVYUTdydmVyeVFFMEd1WVRQVVZCbFdxYkdza1VFajdnNWlEVkRfQ2lTZ09rNTNKa1VKS1RiV3lkVWd0ZGZXSll3REs5WWlDMVBWSDFLbkU?oc=5",
+"s": "Google News",
+"d": "2026-05-01",
+"k": "ma",
+"c": [
+"c-humanoid-skl-robotics",
+"c-meta"
 ]
 }
 ],
@@ -37745,6 +37977,16 @@
 "founded": 2023,
 "news": [
 {
+"t": "DeepSeek reportedly takes small stake in months-old robotics startup, widening its embodied AI bets",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEwtNi1scDduMWZoSG9WVWlvbzRUX3ptMWxKUkk0Yy00cUl1aTMyMTYtTEIzM2haemF1YmJleExUMXJyb1hWNEsyNzlYMjN3Qklkb0t1NENBUUVfX3ZNa2hZNUNKZ1NGTUt4V0dsdEtoWHU1MmZhN3d4WVNPVHRnSTRtcVVCenZCVkE?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ma",
+"c": [
+"c-deepseek"
+]
+},
+{
 "t": "DeepSeek takes stake in Shanghai robotics startup",
 "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZnlQZnU1dGNOekpzbDR6LUlOZ2tLY09VOW5aYjA4ZnFqOUIyTUhrQnZSOEVXWU5ua0toZGNHWEVRYXVWMG1YLTd4QkZoWkZBRnZUS29uc1pFM253TnpMTy02Umh1Q3k4WXRrc1l5SlVkYXRIcld6MEhKclVWdm5XNXg1NjROWlpxckE?oc=5",
 "s": "Google News",
@@ -37758,10 +38000,10 @@
 "val_usd": 50000000000.0,
 "round_ym": "2026-06",
 "activity": {
-"n30": 1,
-"n90": 1,
-"deals90": 1,
-"score": 2.93
+"n30": 2,
+"n90": 2,
+"deals90": 2,
+"score": 5.93
 }
 },
 {
@@ -45747,6 +45989,16 @@
 ],
 "news": [
 {
+"t": "Anthropic is building robots in-house, a job posting revealed. It took the listing down after we asked.",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1RmSnFjTHNlWGEtNy1NSXZnLVNlbFVRdWVtczYyZkdMSjFUTkpsQUpBalBzRV9Mc1l2MnVoazN1WVl5S0FjcTc0QkY4NTBPZ2dHZDV5TU00UjhUWDFZc3NST2JKaEFRUUFPMnZVRnJETlNiSGJJZGQ3SGFVTFJMSnNvOWRxMnRUSFpKMksyVnpCOVk2MjhtU3BDcTlTMVFuRE5KaHFMYlY?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
+"k": "ipo",
+"c": [
+"c-anthropic"
+]
+},
+{
 "t": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding",
 "u": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
 "s": "Crunchbase News",
@@ -45780,10 +46032,10 @@
 "val_usd": 965000000000.0,
 "round_ym": "2026-05",
 "activity": {
-"n30": 2,
-"n90": 3,
-"deals90": 2,
-"score": 5.37
+"n30": 3,
+"n90": 4,
+"deals90": 3,
+"score": 8.3
 },
 "key_people": [
 {
@@ -49296,14 +49548,25 @@
 }
 ],
 "founded": 2014,
-"news": [],
+"news": [
+{
+"t": "Rokae Robotics (HKEX IPO 5 Months Prior, HK$14B Market Cap) Accelerates A-Share Listing Push",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oVDVITmxLbjFzREt1b1g0LUNEZjZWcUswY3M2NE9LVVdMSnlkTGhqbGZmS2RxTHRtZ3FTX1VKU3B6WTJHaDA0dmtvV3dST3VueGtV?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ipo",
+"c": [
+"c-rokae"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2026-03",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 3.0
 }
 },
 {
@@ -55772,6 +56035,48 @@
 "founded": 1969,
 "news": [
 {
+"t": "AMD Buys Warsaw Start-Up Robotec.ai to Take On Nvidia in Robot Simulation",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80RnpOcEh1VDV4RXFqQmhDZFVzNTZ5R3VRUnR6X3RNMklzbF9teWJVWThvTjZsYlliSWhaWmZNS3NOYWU5d2tPb0xsQnBiT2hlS3NqZXM4QkJTeXBGelkwcU9uSXlTWUg4?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ma",
+"c": [
+"c-amd",
+"c-nvidia"
+]
+},
+{
+"t": "AMD acquires Robotec.ai, challenges Nvidia's full-stack robotics system",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSEx5VU1yUnNpblNaRE9sb1ptSVJuN0tyeGw3YjdOOFB5Q0FGZENGbVFYdUU1R2NqckVDZUNYcmtUOHRIVUcyS3JRQVRGbEprcExqTzlGOEZac1pJajB6TDB5M0VLTmN0SC1LcWx6b2wxa1BqMFJnNW9yZ0JSODFCRTdodVZkUUhPWmw3OU9SQXA?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ma",
+"c": [
+"c-amd",
+"c-nvidia"
+]
+},
+{
+"t": "AMD Acquires Robotec.ai to Expand Physical AI and Robotics Simulation Capabilities",
+"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS2hLU3NCYTY4YTN1TTMycGRxQjhVYlJDTEVZTWp0LWlHcUhGQ20xTC1lem9WYS1EMjMtWkF1M0h5LVVkRm1kUTlzLWV4QmF2bDA3M3I0NTc0MFR4U1BCa090YjhRV0F1c2d4R1hhakdKT0dOblNWSUhFY1ZoWWxxRHc3dUlveFViY3Jjb2tiWk80eXRpb1UzWE8tT3IzTU8tSUJxZTMxLVVqQjN4dUZXV1Z0YXE2bWJ4MTlYeWE0TFZOS3ZuVHlSRkVaMVBlYWxCSlVj?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ma",
+"c": [
+"c-amd"
+]
+},
+{
+"t": "AMD Acquires Robotics Simulation Firm Robotec.ai",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TUXRxQ2d0NmlNVHhRVEQzTkZvQzYyS2JCNWVUNF9WZzhoS05nVS1EM2JCTHpjY25aXzlXN3FSUl8ySjVWUmhFTmp4U3FrbnlFMTZmTk5HZDI2M0lzckZ0RnhDQ25wWjg?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ma",
+"c": [
+"c-amd"
+]
+},
+{
 "t": "AMD Acquires Robotec.ai to Add Robotics and Autonomous Vehicle Simulation to Its Physical AI Portfolio",
 "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ1NlOERXTHVxVnRsaGNZVzQyMUxOUHVmRW1LdklHYi1yLVlEZXhJTWFGcDNOYV83UWNwYkdDLV9pUjBrVUdSTUNnemtyS0kyYXJiU1doUjNqWXJySDN3YlFrQlBhLTZDQkExVTNyVHZxOGFmb1lTTERHa2ZUa2JXcGNYMXBnYzBJSFdwa2NCRkJUY2R20gGaAUFVX3lxTE9OLXpnMk1HU3BvZWQxSlpLcTNYRDg3d2dwaE91OFdHR0ROZk5FMGhtUlFqRnZoQ2VYZXZKNjhtTDRpUjZUT19iZzVlMERMU1ZZY3pXRW1tczNjbTd3RndQMGJZcUprVGU3RTZKanNvV2RISkJVWGs5RGR3TVBsN2VaYTZsLVd0VUZTZlp3R3NBbEtRbjFZbG5jRVE?oc=5",
 "s": "Google News",
@@ -55812,49 +56117,6 @@
 "c-amd",
 "c-nvidia"
 ]
-},
-{
-"t": "AMD Acquires Poland-Based Robot Simulation Firm Robotec.ai to Strengthen Physical AI Foundation",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nX3N6S2ZUc3o5bkRld3NNSFNXYXQ3dk4zT0huY1B2eUxnVV9oTHoyT3JiYWhmcVd2eEEzR0lTcFVCU1d4SkFDWUZvZ2dnT3dEbWlrNHR5SWhOUTV0eWNtb0hFbFBiS0R3Q05Pa1hZNUhXcVhVX2c?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd",
-"c-foundation"
-]
-},
-{
-"t": "AMD buys Warsaw robot-simulation startup Robotec.ai after World Labs",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQmtVUTlNbXlST2FtcDJBWEtlLWNYekJQbERIMXd2TjRPcEh2b1dIUi1sYTVJZkhGdnZjbHhzODFLQjZjN29UaXhMUkwxckhsUk1vQjE0SnIyeF9GQTdmQ3ZCdnJ0elBLdTJvLW1iLTY5QzR3T216cTlJbHlWR3VHdHgzOU5iNzZTd0FkdlJ4TThqZw?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd",
-"c-world-labs"
-]
-},
-{
-"t": "AMD acquires Robotec.ai, bringing robot simulation in-house as it takes on NVIDIA in physical AI",
-"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PdFJmblh2SWx5MXFrZjh6WGstV0dfRExCbnF5MzVYM3pEeXNzeUhacGFiLTl6R1BzbFEyVU04Y2lRV2xuaHJxOGRjOE9OQVBWODVkM1VyVldmbm5Ib1JwQmpMVU05R05vMG1KLW5VbUp6bzBiN1JmaHlnNjk?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd",
-"c-nvidia"
-]
-},
-{
-"t": "Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
-"u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNRnFHajI2NlhhbTRfNHBIX3JkVEhLTkN2U1V5TlpwU2gyZW93WWtoU0dzT094cmlhVEZPcDhwZWxyWUIzY2pQLXBXbkJuV21McVoxRE1QS3hwWFRSNmthZGVkbUxGTFhianlXR1EzX3BTbWFwNzUwNWlzN0h0VVNuV1l3ZXlPVWtCd2s0aEFJZ1RtanIybHJ6YlNvN25qWE9KVHZVWTY1Q3h4WVBkWUFJZG9zbVRiSDZ1M2pnS0kxdHZETzhVSHlKY2dQa0MxMG5XMWh3MWxmajcySktrX3EybzlEdWtYWldHbERoZzlDRDZFbm93R2s2cmF5Zlh5dGZ4Z3YxeDc0MDVRcVRnYnc?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd"
-]
 }
 ],
 "ticker": {
@@ -55865,10 +56127,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 12,
-"n90": 13,
-"deals90": 12,
-"score": 35.25
+"n30": 16,
+"n90": 17,
+"deals90": 16,
+"score": 47.25
 }
 },
 {
@@ -61871,6 +62133,26 @@
 "founded": 2024,
 "news": [
 {
+"t": "Geekplus Gino 1 Humanoid Robot Ships in Batches Less Than Five Months After Debut | Corporate",
+"u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRjJ2YnJYU2w2S2RxMVJMZFFFSHU5VWJ3VkxheTRObFFDOGd2ZGJQSHVfX1E4X2wwTDYtcm8zUWJGTGRLMDU1LW1GbWZ5WU8xdzBjdzlSY0dlX3FzczBEVGp2M3VwUkh2X19GZVFjeVd0a0x0bWVLMXExb2o0UUE2QjhSN3UweERrWlZWRGZKQ2pTdTlYN3RQUDB4ZmdWb3FjeXo3T0UzVWNCa1A0UzFVQmpTbVRDQjN3MXFIMGlOOEJJdVFSakVFU1dQQkNlbmFJSWU5eDdlRUEtS3Aza3U3T1JRN2t5c2x3OUJGRnFNbTJ2Z1k?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "[Video] China’s military humanoid robot makes debut at Zhuhai air show",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVlZWSUU4M2k5TjVGRHRLT3Y1WFhhbXVZU1J3bG84ZzRwWGpLemNkWlc4MjRsOXRLNHNTRmFHNE5sUmMtZjVWR3RsbE0tQ2V4MWFJTW1wNUg2b0FvSXRnNFEtMEdmUmYyOGd5WFV4aGxZSjEyZndGMzZYbzNaaExKQ0hneFBtMnZzN3hLb01lMFVlaTY2VHI5aFcxOEE4aHo3dTlkcHhrcw?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
 "t": "Why biomechanical accuracy matters more than photorealism in humanoid training",
 "u": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
 "s": "The Robot Report",
@@ -61935,35 +62217,15 @@
 "c-unitree-robotics",
 "c-waymo"
 ]
-},
-{
-"t": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
-"u": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
-"s": "The Robot Report",
-"d": "2026-12-03",
-"k": "news",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Top 10 robotics stories of November 2026",
-"u": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
-"s": "The Robot Report",
-"d": "2026-12-01",
-"k": "news",
-"c": [
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 14,
-"n90": 31,
-"deals90": 6,
-"score": 25.8
+"n30": 16,
+"n90": 33,
+"deals90": 8,
+"score": 31.8
 }
 },
 {
