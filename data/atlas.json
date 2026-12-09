@@ -39,11 +39,11 @@
 ],
 "meta": {
 "title": "Physical AI Atlas",
-"as_of": "2026-12-08",
+"as_of": "2026-12-09",
 "audit_as_of": "2026-12-09T04:23:18Z",
-"refreshed": "2026-12-08T22:35:48Z",
+"refreshed": "2026-12-09T06:07:05Z",
 "reviewed": "2026-12-06",
-"events": 102,
+"events": 106,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,46 @@
 }
 ],
 "feed": [
+{
+"t": "Why biomechanical accuracy matters more than photorealism in humanoid training",
+"u": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+"s": "The Robot Report",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Firestorm Labs, Inc. filed SEC Form D",
+"u": "https://www.sec.gov/Archives/edgar/data/1964095/000196409526000003/0001964095-26-000003-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-08",
+"k": "funding",
+"c": [
+"c-firestorm-labs"
+]
+},
+{
+"t": "SYNOPSYS INC filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/0001193125-26-491035-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-08",
+"k": "filing",
+"c": [
+"c-synopsys"
+]
+},
+{
+"t": "AeroVironment Inc filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/0001104659-26-135575-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-08",
+"k": "filing",
+"c": [
+"c-aerovironment"
+]
+},
 {
 "t": "DroneShield Books ~190 FY26 Orders as RfRecon Sells 43% of Debut Run - ad-hoc-news.de",
 "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTWFqNXBWSGViTWRhdzJTd0VSMEY0RHlXbVB6cElyM1g3U3J0LVV3NE5mWW9ZTktXUmFiZjlaNWFvOEVaMF9XSW10RkhjNHM2QVdmcUxEUEdXS28yOTVxNWtBWHRGUDhmMVVYOVZOREdEdTdXUGVjVG0wb2xVcWVVWWEzMEJqVEY5VVBORWJ3bzlpWmxLVGFwaW0waHgtWEFNTHBCM0RJS2o3Y01mR3h6OVp0Ri1CbmRCbEVYMXhvOXlvQldkcmJVNDZZQnVTaHBwUGk3TVU3Y3BmX1hxU1Vz?oc=5",
@@ -22317,7 +22357,7 @@
 "n30": 11,
 "n90": 17,
 "deals90": 5,
-"score": 19.43
+"score": 18.99
 }
 },
 {
@@ -22460,7 +22500,7 @@
 "n30": 0,
 "n90": 3,
 "deals90": 3,
-"score": 1.57
+"score": 1.53
 }
 },
 {
@@ -22959,7 +22999,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.0
+"score": 0.98
 }
 },
 {
@@ -23102,7 +23142,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 1.89
+"score": 1.85
 }
 },
 {
@@ -23249,7 +23289,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 1.89
+"score": 1.85
 }
 },
 {
@@ -23621,7 +23661,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.98
+"score": 0.95
 }
 },
 {
@@ -24118,7 +24158,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.03
+"score": 1.01
 }
 },
 {
@@ -24200,7 +24240,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 3.0
+"score": 2.93
 }
 },
 {
@@ -25121,7 +25161,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.87
+"score": 0.85
 }
 },
 {
@@ -25376,7 +25416,7 @@
 "n30": 6,
 "n90": 6,
 "deals90": 6,
-"score": 17.66
+"score": 17.25
 },
 "key_people": [
 {
@@ -26362,7 +26402,7 @@
 "n30": 7,
 "n90": 7,
 "deals90": 7,
-"score": 13.01
+"score": 12.72
 },
 "key_people": [
 {
@@ -27030,7 +27070,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 2,
-"score": 2.15
+"score": 2.1
 }
 },
 {
@@ -27238,7 +27278,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.51
+"score": 0.5
 }
 },
 {
@@ -27529,7 +27569,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.93
+"score": 2.86
 },
 "key_people": [
 {
@@ -27861,7 +27901,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.33
+"score": 0.32
 }
 },
 {
@@ -27986,7 +28026,7 @@
 "n30": 0,
 "n90": 3,
 "deals90": 0,
-"score": 0.94
+"score": 0.91
 }
 },
 {
@@ -28121,7 +28161,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.86
+"score": 0.84
 },
 "key_people": [
 {
@@ -28514,7 +28554,7 @@
 "n30": 4,
 "n90": 8,
 "deals90": 0,
-"score": 3.77
+"score": 3.68
 }
 },
 {
@@ -29335,7 +29375,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.46
+"score": 0.45
 }
 },
 {
@@ -29717,7 +29757,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.93
+"score": 2.86
 },
 "key_people": [
 {
@@ -29931,7 +29971,7 @@
 "n30": 3,
 "n90": 5,
 "deals90": 1,
-"score": 3.87
+"score": 3.78
 },
 "key_people": [
 {
@@ -30233,7 +30273,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.66
+"score": 0.64
 }
 },
 {
@@ -30319,7 +30359,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.34
+"score": 0.33
 }
 },
 {
@@ -30493,7 +30533,7 @@
 "n30": 2,
 "n90": 5,
 "deals90": 0,
-"score": 2.04
+"score": 1.99
 }
 },
 {
@@ -30613,7 +30653,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.6
+"score": 0.59
 }
 },
 {
@@ -31189,7 +31229,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.91
+"score": 0.89
 }
 },
 {
@@ -31541,7 +31581,7 @@
 "n30": 1,
 "n90": 8,
 "deals90": 0,
-"score": 2.39
+"score": 2.33
 }
 },
 {
@@ -32351,7 +32391,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.37
+"score": 1.34
 }
 },
 {
@@ -32427,7 +32467,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.87
+"score": 3.78
 },
 "key_people": [
 {
@@ -32569,7 +32609,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.93
+"score": 0.91
 }
 },
 {
@@ -32728,7 +32768,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.51
+"score": 0.49
 }
 },
 {
@@ -33212,7 +33252,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.25
+"score": 0.24
 }
 },
 {
@@ -33344,7 +33384,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.09
+"score": 1.07
 }
 },
 {
@@ -33668,7 +33708,7 @@
 "n30": 1,
 "n90": 3,
 "deals90": 0,
-"score": 1.15
+"score": 1.12
 },
 "key_people": [
 {
@@ -34037,7 +34077,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 1,
-"score": 4.34
+"score": 4.24
 }
 },
 {
@@ -35495,7 +35535,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.77
+"score": 0.75
 },
 "key_people": [
 {
@@ -35999,14 +36039,25 @@
 "pid": "p-ian-muceus"
 }
 ],
-"news": [],
+"news": [
+{
+"t": "Firestorm Labs, Inc. filed SEC Form D",
+"u": "https://www.sec.gov/Archives/edgar/data/1964095/000196409526000003/0001964095-26-000003-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-08",
+"k": "funding",
+"c": [
+"c-firestorm-labs"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2026-04",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 2.93
 },
 "key_people": [
 {
@@ -36142,7 +36193,18 @@
 }
 ],
 "founded": 1971,
-"news": [],
+"news": [
+{
+"t": "AeroVironment Inc filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/0001104659-26-135575-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-08",
+"k": "filing",
+"c": [
+"c-aerovironment"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:AVAV",
 "parent": "",
@@ -36151,10 +36213,10 @@
 "val_usd": null,
 "round_ym": "2026-09",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.47
 }
 },
 {
@@ -36489,7 +36551,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 1.8
+"score": 1.76
 }
 },
 {
@@ -37678,7 +37740,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 3.0
+"score": 2.93
 }
 },
 {
@@ -40312,7 +40374,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.91
+"score": 0.89
 }
 },
 {
@@ -40544,7 +40606,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 1,
-"score": 3.31
+"score": 3.24
 }
 },
 {
@@ -40674,7 +40736,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.35
+"score": 0.34
 }
 },
 {
@@ -41162,7 +41224,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.47
+"score": 0.46
 }
 },
 {
@@ -43451,7 +43513,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.47
+"score": 1.43
 }
 },
 {
@@ -45700,7 +45762,7 @@
 "n30": 2,
 "n90": 3,
 "deals90": 2,
-"score": 5.5
+"score": 5.37
 },
 "key_people": [
 {
@@ -47617,7 +47679,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.21
+"score": 1.18
 }
 },
 {
@@ -48434,7 +48496,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.84
+"score": 0.82
 }
 },
 {
@@ -49696,7 +49758,7 @@
 "n30": 1,
 "n90": 4,
 "deals90": 0,
-"score": 1.26
+"score": 1.23
 }
 },
 {
@@ -49884,7 +49946,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.66
+"score": 0.64
 },
 "key_people": [
 {
@@ -50127,7 +50189,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.32
+"score": 0.31
 },
 "key_people": [
 {
@@ -50316,7 +50378,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 1.42
+"score": 1.39
 },
 "key_people": [
 {
@@ -51142,7 +51204,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.6
+"score": 0.59
 }
 },
 {
@@ -51560,7 +51622,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.6
+"score": 0.59
 }
 },
 {
@@ -52294,7 +52356,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.48
+"score": 0.47
 }
 },
 {
@@ -54957,7 +55019,18 @@
 }
 ],
 "founded": 1986,
-"news": [],
+"news": [
+{
+"t": "SYNOPSYS INC filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/0001193125-26-491035-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-08",
+"k": "filing",
+"c": [
+"c-synopsys"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:SNPS",
 "parent": "",
@@ -54966,10 +55039,10 @@
 "val_usd": null,
 "round_ym": "2026-08",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.47
 }
 },
 {
@@ -55207,7 +55280,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.91
+"score": 0.89
 }
 },
 {
@@ -55774,7 +55847,7 @@
 "n30": 12,
 "n90": 13,
 "deals90": 12,
-"score": 36.07
+"score": 35.25
 }
 },
 {
@@ -56017,7 +56090,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.67
+"score": 2.61
 }
 },
 {
@@ -61309,7 +61382,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.41
+"score": 0.4
 }
 },
 {
@@ -61777,6 +61850,16 @@
 "founded": 2024,
 "news": [
 {
+"t": "Why biomechanical accuracy matters more than photorealism in humanoid training",
+"u": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+"s": "The Robot Report",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
 "t": "Airshow China: Robot wolves and humanoid soldiers make debut",
 "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOTRRdHJhZ1BVSFFmV214TjFGSGphT2xfNWh4eWtCZk9fTXplZldoVkRVWEJ4anVmZmpaaEhFVFo4bGEtWjlVUU1McXpVMjZCTTR2ZEdVT19oVnJnUzNlYzJLa0hXQ0x5MDhvRHhkQXdVSmtQdEJVS1JhdzJWOUJrLWJ4WGU1NkxrN0szbWo5STJyVUthZlBkNzBRSnlhaU4zalc0VWlXQ25vUnpZODB4WUoyZDNRdWVHU1pYcXpBcFlSdw?oc=5",
 "s": "Google News",
@@ -61851,25 +61934,15 @@
 "c": [
 "c-humanoid-skl-robotics"
 ]
-},
-{
-"t": "How Generative Bionics built a humanoid robot in six months",
-"u": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
-"s": "The Robot Report",
-"d": "2026-12-01",
-"k": "news",
-"c": [
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 13,
-"n90": 30,
+"n30": 14,
+"n90": 31,
 "deals90": 6,
-"score": 25.38
+"score": 25.8
 }
 },
 {
@@ -65310,7 +65383,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.51
+"score": 0.5
 }
 },
 {
@@ -67195,7 +67268,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.46
+"score": 0.45
 }
 },
 {
@@ -67835,7 +67908,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 3.0
+"score": 2.93
 }
 },
 {
