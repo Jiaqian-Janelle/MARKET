@@ -46,7 +46,23 @@ def _regex_items(raw):
         return html.unescape(re.sub(r'\s+', ' ', v)).strip()
     for b in re.findall(r'<item\b.*?</item>', s, re.S | re.I):
         out.append(dict(title=field(b, 'title'), url=field(b, 'link'), date=field(b, 'pubDate'), summary=field(b, 'description')[:600]))
+    for b in re.findall(r'<entry\b.*?</entry>', s, re.S | re.I):  # Atom feeds
+        link = re.search(r'<link\b[^>]*href=["\']([^"\']+)', b, re.I)
+        out.append(dict(title=field(b, 'title'), url=html.unescape(link.group(1)) if link else field(b, 'link'),
+                        date=field(b, 'updated') or field(b, 'published'), summary=(field(b, 'summary') or field(b, 'content'))[:600]))
     return [i for i in out if i['title'] and i['url']]
+
+
+def _snippet(raw, e):
+    # show what the source sent around the parse error, so a format change can be diagnosed from the run log
+    s = raw.decode('utf-8', 'replace') if isinstance(raw, bytes) else raw
+    head = re.sub(r'\s+', ' ', s[:120])
+    try:
+        line, col = e.position
+        at = s.splitlines()[line - 1][max(0, col - 60):col + 60]
+    except Exception:
+        at = ''
+    return f'{len(s)} chars, starts {head!r}, near error {at!r}'
 
 
 def parse_feed(raw):
@@ -96,7 +112,7 @@ def run_rss(comps):
         try:
             items = parse_feed(raw)
         except ET.ParseError as e:
-            print(f"rss: {f['name']} parse error {e}")
+            print(f"rss: {f['name']} parse error {e}; {_snippet(raw, e)}")
             continue
         for it in items:
             if not it['url'] or not it['title']:
