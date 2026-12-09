@@ -84,11 +84,50 @@ function renderRobotData() {
   $('#rd-cta').innerHTML = R.access ? `<a class="btn primary" href="${esc(R.access)}" target="_blank" rel="noopener">Request access</a> <span class="note">Access is granted case by case.</span>` : '<span class="note">Access is granted case by case. Contact the maintainer through the homepage linked below.</span>';
   $('#rd-cat').innerHTML = '<option value="">All categories</option>' + Object.entries(CAT).map(([k, n]) => `<option value="${esc(k)}">${esc(n)}</option>`).join('');
   $('#rd-reg').innerHTML = '<option value="">All regions</option>' + [...new Set(L.map(r => r.region).filter(Boolean))].sort().map(r => `<option>${esc(r)}</option>`).join('');
+  // ---- landscape map, category overview and open datasets (public facts only) ----
+  const REG_C = { 'US': '#338ced', 'China': '#e76624', 'Europe and UK': '#00a888', 'Global': '#9887ef', 'Middle East': '#d28e05', 'Other': '#e24d8b', 'Not stated': '#8E9AA6' };
+  const regC = g => REG_C[g] || '#8E9AA6';
+  const CAT_D = {
+    teleop_factory: 'Operators drive real robots to record demonstrations, sold as data or as a collection service.',
+    egocentric_human: 'First-person video of people doing real tasks, recorded with head- or chest-mounted cameras.',
+    wearable_mocap: 'Gloves, wristbands and motion-capture rigs that record hand and body motion.',
+    sim_synthetic: 'Simulated scenes and generated trajectories used alongside or instead of real data.',
+    platform_annotation: 'Software to store, label, curate and manage robot and sensor data.',
+    cn_data_factory: 'Large company-run or state-backed collection centres in China.',
+    inhouse_lab: 'Robot developers collecting their own data at scale for their own models.',
+    open_dataset: 'Datasets anyone can download, under the licence each one states.',
+    marketplace: 'Exchanges where robot data is listed, bought and sold.',
+  };
+  const link = r => r.open_url || r.website || ((r.sources || [])[0] || {}).url || '';
+  const byHours = (a, b) => (b.hours || 0) - (a.hours || 0) || (b.episodes || 0) - (a.episodes || 0) || a.name.localeCompare(b.name);
+  const regs = [...new Set(L.map(r => r.region || 'Not stated'))].sort((a, b) => L.filter(r => r.region === b).length - L.filter(r => r.region === a).length);
+  $('#rd-legend').innerHTML = regs.map(g => `<span><i style="background:${regC(g)}"></i>${esc(g)} · ${L.filter(r => (r.region || 'Not stated') === g).length}</span>`).join('');
+  $('#rd-map').innerHTML = byCat.map(([k, n, h]) => {
+    const rs = L.filter(r => r.category === k).sort(byHours);
+    return `<div class="rd-cat"><h3>${esc(CAT[k])}<span>${n}${h ? ' · ' + fmtN(h) + ' h' : ''}</span></h3><p class="d">${esc(CAT_D[k] || '')}</p><div class="rd-chips">${rs.map(r => {
+      const u = link(r), lbl = `${esc(r.name)}${r.hours ? ` <small>${fmtN(r.hours)} h</small>` : ''}`;
+      const tip = esc(r.name + ' · ' + (r.region || 'Not stated') + (r.one_line ? ' · ' + r.one_line : ''));
+      return u ? `<a class="rd-chip" href="${esc(u)}" target="_blank" rel="noopener" title="${tip}"><i style="background:${regC(r.region)}"></i>${r.hours || r.episodes ? '<b>' + lbl + '</b>' : lbl}</a>`
+               : `<span class="rd-chip" title="${tip}"><i style="background:${regC(r.region)}"></i>${lbl}</span>`;
+    }).join('')}</div></div>`;
+  }).join('');
+  $('#rd-ov').innerHTML = byCat.map(([k, n, h]) => {
+    const rs = L.filter(r => r.category === k), top = rs.filter(r => r.hours || r.episodes).sort(byHours).slice(0, 4);
+    const rc = {}; rs.forEach(r => { const g = r.region || 'Not stated'; rc[g] = (rc[g] || 0) + 1; });
+    const lic = rs.filter(r => r.license).length, fund = rs.filter(r => r.funding).length;
+    return `<div class="rd-ovc"><h3>${esc(CAT[k])}</h3><div class="rd-st"><span><b>${n}</b> listed</span>${h ? `<span><b>${fmtN(h)}</b> hours published</span>` : ''}${lic ? `<span><b>${lic}</b> with a licence</span>` : ''}${fund ? `<span><b>${fund}</b> with funding disclosed</span>` : ''}</div>`
+      + (top.length ? `<ol>${top.map(r => `<li>${link(r) ? `<a href="${esc(link(r))}" target="_blank" rel="noopener">${esc(r.name)}</a>` : esc(r.name)} · ${r.hours ? fmtN(r.hours) + ' h' : fmtN(r.episodes) + ' episodes'}</li>`).join('')}</ol>` : `<p class="rd-inc">Includes ${rs.slice().sort((a, b) => a.name.localeCompare(b.name)).slice(0, 8).map(r => link(r) ? `<a href="${esc(link(r))}" target="_blank" rel="noopener">${esc(r.name)}</a>` : esc(r.name)).join(', ')}${rs.length > 8 ? ` and ${rs.length - 8} more` : ''}. No scale figures published.</p>`)
+      + `<div class="rg">${Object.entries(rc).sort((a, b) => b[1] - a[1]).map(([g, c]) => `${esc(g)} ${c}`).join(' · ')}</div></div>`;
+  }).join('');
+  $('#rd-open').innerHTML = L.filter(r => r.category === 'open_dataset').sort(byHours).map(r => {
+    const u = r.open_url || link(r); let host = ''; try { host = new URL(u).hostname.replace(/^www\./, ''); } catch (e) { }
+    return `<tr><td><span class="cname">${esc(r.name)}</span>${r.one_line ? `<div class="note">${esc(r.one_line)}</div>` : ''}</td><td class="rd-dl">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host || 'Open')} ↗</a>` : '—'}</td><td class="n">${fmtN(r.hours)}</td><td class="n">${fmtN(r.episodes)}</td><td>${esc(r.license || 'See dataset page')}</td><td>${esc(r.region || '')}</td></tr>`;
+  }).join('');
   const draw = () => {
     const q = $('#rd-q').value.toLowerCase(), c = $('#rd-cat').value, g = $('#rd-reg').value;
     const rows = L.filter(r => (!c || r.category === c) && (!g || r.region === g) && (!q || (r.name + ' ' + (r.one_line || '')).toLowerCase().includes(q))).sort((a, b) => (b.hours || 0) - (a.hours || 0) || a.name.localeCompare(b.name));
     $('#rd-count').textContent = rows.length + ' shown';
-    $('#rd-rows').innerHTML = rows.map(r => `<tr><td><span class="cname">${r.website ? `<a href="${esc(r.website)}" target="_blank" rel="noopener">${esc(r.name)}</a>` : esc(r.name)}</span>${r.one_line ? `<div class="note">${esc(r.one_line)}</div>` : ''}</td><td>${esc(CAT[r.category] || r.category)}</td><td>${esc(r.region || '')}</td><td class="n">${fmtN(r.hours)}</td><td class="n">${fmtN(r.episodes)}</td><td>${esc(r.license || '—')}</td><td>${esc(r.funding || '—')}</td><td>${(r.sources || []).slice(0, 3).map((u, i) => `<a href="${esc(u.url)}" target="_blank" rel="noopener" title="${esc(u.title || '')}">[${i + 1}]</a>`).join(' ')}</td></tr>`).join('');
+    $('#rd-rows').innerHTML = rows.map(r => `<tr><td><span class="cname">${r.website ? `<a href="${esc(r.website)}" target="_blank" rel="noopener">${esc(r.name)}</a>` : esc(r.name)}</span>${r.one_line ? `<div class="note">${esc(r.one_line)}</div>` : ''}</td><td>${esc(CAT[r.category] || r.category)}</td><td>${esc(r.region || '')}</td><td class="n">${fmtN(r.hours)}</td><td class="n">${fmtN(r.episodes)}</td><td>${esc(r.license || '—')}</td><td>${esc(r.funding || '—')}</td><td class="rd-links">${r.open_url ? `<a href="${esc(r.open_url)}" target="_blank" rel="noopener">Data ↗</a>` : ''}${(r.sources || []).slice(0, 3).map((u, i) => `<a href="${esc(u.url)}" target="_blank" rel="noopener" title="${esc(u.title || '')}">[${i + 1}]</a>`).join(' ')}</td></tr>`).join('');
   };
   ['#rd-q', '#rd-cat', '#rd-reg'].forEach(s => $(s).addEventListener('input', draw)); draw();
 }

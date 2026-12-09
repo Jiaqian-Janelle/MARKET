@@ -1,0 +1,189 @@
+{
+ "_doc": "Verified official dataset links (project page, Hugging Face, GitHub or ModelScope) and licences for open datasets in the robot data directory. Merged into robot_data_public.json at build time (scripts/build_data.py), so a re-export of the public file does not drop them. Public facts only. Checked 2026-12-08.",
+ "links": {
+  "open-x-embodiment": {
+   "open_url": "https://github.com/google-deepmind/open_x_embodiment",
+   "sources": [
+    {
+     "title": "Open X-Embodiment, official repository and download instructions",
+     "url": "https://github.com/google-deepmind/open_x_embodiment"
+    }
+   ]
+  },
+  "droid": {
+   "open_url": "https://droid-dataset.github.io/droid/the-droid-dataset",
+   "license": "CC BY 4.0",
+   "sources": [
+    {
+     "title": "DROID, dataset access and download",
+     "url": "https://droid-dataset.github.io/droid/the-droid-dataset"
+    },
+    {
+     "title": "3DROID paper, states the DROID licence (CC BY 4.0)",
+     "url": "https://arxiv.org/pdf/2610.01744"
+    }
+   ]
+  },
+  "agibot-world-beta": {
+   "open_url": "https://huggingface.co/datasets/agibot-world/AgiBotWorld-Beta",
+   "sources": []
+  },
+  "abc-130k": {
+   "open_url": "https://huggingface.co/datasets/XDOF/ABC-130k",
+   "license": "Apache 2.0",
+   "sources": [
+    {
+     "title": "ABC-130k on Hugging Face (XDOF)",
+     "url": "https://huggingface.co/datasets/XDOF/ABC-130k"
+    }
+   ]
+  },
+  "robomind-2-0": {
+   "open_url": "https://www.modelscope.cn/collections/X-Humanoid/RoboMIND20",
+   "sources": [
+    {
+     "title": "RoboMIND 2.0 project page",
+     "url": "https://log2r.github.io/RoboMIND2.0"
+    },
+    {
+     "title": "RoboMIND 2.0 paper, names the ModelScope release",
+     "url": "https://arxiv.org/abs/2512.24653"
+    }
+   ]
+  },
+  "galaxea-open-world": {
+   "open_url": "https://huggingface.co/datasets/OpenGalaxea/Galaxea-Open-World-Dataset",
+   "license": "CC BY-NC-SA 4.0",
+   "sources": [
+    {
+     "title": "Galaxea Open-World Dataset and G0, official repository",
+     "url": "https://github.com/OpenGalaxea/GalaxeaVLA"
+    }
+   ]
+  },
+  "yubi": {
+   "open_url": "https://yubi.airoa.io/",
+   "sources": [
+    {
+     "title": "YUBI paper (AIRoA, Toyota, AIST)",
+     "url": "https://arxiv.org/abs/2606.10244"
+    }
+   ]
+  },
+  "vtouch": {
+   "open_url": "https://ai.atomgit.com/openloong/visuo-tactile",
+   "sources": [
+    {
+     "title": "CGTN, Baihu-VTouch released (Jan 28, 2026)",
+     "url": "https://news.cgtn.com/news/2026-01-28/China-releases-60-000-minute-vision-and-touch-robotics-dataset-1KixPpOxXZm/p.html"
+    }
+   ]
+  },
+  "humanoid-everyday": {
+   "open_url": "https://huggingface.co/datasets/USC-PSI-Lab/humanoid-everyday",
+   "license": "Apache 2.0",
+   "sources": [
+    {
+     "title": "Humanoid Everyday project page (USC, Toyota Research Institute)",
+     "url": "https://humanoideveryday.github.io"
+    }
+   ]
+  },
+  "airoa-moma": {
+   "open_url": "https://huggingface.co/datasets/airoa-org/airoa-moma",
+   "sources": [
+    {
+     "title": "AIRoA MoMa Dataset paper",
+     "url": "https://arxiv.org/abs/2509.25032"
+    }
+   ]
+  },
+  "gr00t-x-embodiment-sim": {
+   "open_url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim",
+   "sources": []
+  },
+  "ego4d": {
+   "open_url": "https://ego4d-data.org/",
+   "sources": [
+    {
+     "title": "Ego4D and Ego-Exo4D, official repository and downloader",
+     "url": "https://github.com/facebookresearch/Ego4d"
+    }
+   ]
+  },
+  "ego-exo4d": {
+   "open_url": "https://ego-exo4d-data.org/",
+   "sources": [
+    {
+     "title": "Meta AI, Ego-Exo4D v2 release",
+     "url": "https://ai.meta.com/blog/ego-exo4d-video-learning-perception/"
+    }
+   ]
+  },
+  "egodex-apple": {
+   "open_url": "https://github.com/apple/ml-egodex",
+   "sources": [
+    {
+     "title": "EgoDex paper (Apple)",
+     "url": "https://arxiv.org/abs/2505.11709"
+    }
+   ]
+  },
+  "egoverse": {
+   "open_url": "https://egoverse.ai/",
+   "sources": [
+    {
+     "title": "EgoVerse, RSS 2026 proceedings",
+     "url": "https://roboticsproceedings.org/rss22/p092.html"
+    }
+   ]
+  },
+  "egocentric-100k": {
+   "open_url": "https://huggingface.co/datasets/builddotai/Egocentric-100K",
+   "sources": [
+    {
+     "title": "Egocentric-100K on Hugging Face (Build AI)",
+     "url": "https://huggingface.co/datasets/builddotai/Egocentric-100K"
+    }
+   ]
+  },
+  "hubego-100k": {
+   "open_url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K",
+   "license": "CC BY 4.0",
+   "sources": [
+    {
+     "title": "HubEgo-100K paper and datasheet (Hub Labs)",
+     "url": "https://arxiv.org/abs/2611.21938"
+    }
+   ]
+  },
+  "open-aoe": {
+   "open_url": "https://huggingface.co/datasets/inclusionAI/OpenAoE-2000h",
+   "sources": [
+    {
+     "title": "Open-AoE paper",
+     "url": "https://arxiv.org/abs/2607.14183"
+    }
+   ]
+  },
+  "lumine-2-gameplay": {
+   "open_url": "https://huggingface.co/datasets/LumineResearch/Lumine2-data",
+   "license": "CC BY 4.0",
+   "sources": [
+    {
+     "title": "Lumine 2, official repository",
+     "url": "https://github.com/LumineResearch/Lumine2"
+    }
+   ]
+  },
+  "emg-1-encord": {
+   "open_url": "https://encord.com/data-labs/introducing-emg-1/",
+   "sources": [
+    {
+     "title": "Encord, Introducing EMG-1 (Oct 20, 2026)",
+     "url": "https://encord.com/data-labs/introducing-emg-1/"
+    }
+   ]
+  }
+ }
+}

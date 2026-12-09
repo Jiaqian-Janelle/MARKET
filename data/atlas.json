@@ -116777,9 +116777,14 @@
 {
 "title": "Open X-Embodiment project",
 "url": "https://robotics-transformer-x.github.io/"
+},
+{
+"title": "Open X-Embodiment, official repository and download instructions",
+"url": "https://github.com/google-deepmind/open_x_embodiment"
 }
 ],
-"episodes": 1000000
+"episodes": 1000000,
+"open_url": "https://github.com/google-deepmind/open_x_embodiment"
 },
 {
 "id": "droid",
@@ -116791,10 +116796,20 @@
 {
 "title": "DROID dataset",
 "url": "https://droid-dataset.github.io/"
+},
+{
+"title": "DROID, dataset access and download",
+"url": "https://droid-dataset.github.io/droid/the-droid-dataset"
+},
+{
+"title": "3DROID paper, states the DROID licence (CC BY 4.0)",
+"url": "https://arxiv.org/pdf/2610.01744"
 }
 ],
 "hours": 350,
-"episodes": 76000
+"episodes": 76000,
+"open_url": "https://droid-dataset.github.io/droid/the-droid-dataset",
+"license": "CC BY 4.0"
 },
 {
 "id": "agibot-world-beta",
@@ -116810,7 +116825,8 @@
 ],
 "hours": 2976,
 "episodes": 1000000,
-"license": "CC BY-NC-SA 4.0"
+"license": "CC BY-NC-SA 4.0",
+"open_url": "https://huggingface.co/datasets/agibot-world/AgiBotWorld-Beta"
 },
 {
 "id": "abc-130k",
@@ -116822,10 +116838,16 @@
 {
 "title": "Scalable Behavior Cloning with Open Data (arXiv 2606.27375)",
 "url": "https://arxiv.org/pdf/2606.27375"
+},
+{
+"title": "ABC-130k on Hugging Face (XDOF)",
+"url": "https://huggingface.co/datasets/XDOF/ABC-130k"
 }
 ],
 "hours": 3553,
-"episodes": 134806
+"episodes": 134806,
+"open_url": "https://huggingface.co/datasets/XDOF/ABC-130k",
+"license": "Apache 2.0"
 },
 {
 "id": "robomind-2-0",
@@ -116838,9 +116860,18 @@
 "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
 "url": "https://arxiv.org/pdf/2611.13610",
 "date": "2026-11"
+},
+{
+"title": "RoboMIND 2.0 project page",
+"url": "https://log2r.github.io/RoboMIND2.0"
+},
+{
+"title": "RoboMIND 2.0 paper, names the ModelScope release",
+"url": "https://arxiv.org/abs/2512.24653"
 }
 ],
-"episodes": 310000
+"episodes": 310000,
+"open_url": "https://www.modelscope.cn/collections/X-Humanoid/RoboMIND20"
 },
 {
 "id": "galaxea-open-world",
@@ -116853,10 +116884,16 @@
 "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
 "url": "https://arxiv.org/pdf/2611.13610",
 "date": "2026-11"
+},
+{
+"title": "Galaxea Open-World Dataset and G0, official repository",
+"url": "https://github.com/OpenGalaxea/GalaxeaVLA"
 }
 ],
 "hours": 500,
-"episodes": 100000
+"episodes": 100000,
+"open_url": "https://huggingface.co/datasets/OpenGalaxea/Galaxea-Open-World-Dataset",
+"license": "CC BY-NC-SA 4.0"
 },
 {
 "id": "yubi",
@@ -116869,10 +116906,15 @@
 "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
 "url": "https://arxiv.org/pdf/2611.13610",
 "date": "2026-11"
+},
+{
+"title": "YUBI paper (AIRoA, Toyota, AIST)",
+"url": "https://arxiv.org/abs/2606.10244"
 }
 ],
 "hours": 8400,
-"episodes": 1200000
+"episodes": 1200000,
+"open_url": "https://yubi.airoa.io/"
 },
 {
 "id": "vtouch",
@@ -116885,10 +116927,15 @@
 "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
 "url": "https://arxiv.org/pdf/2611.13610",
 "date": "2026-11"
+},
+{
+"title": "CGTN, Baihu-VTouch released (Jan 28, 2026)",
+"url": "https://news.cgtn.com/news/2026-01-28/China-releases-60-000-minute-vision-and-touch-robotics-dataset-1KixPpOxXZm/p.html"
 }
 ],
 "hours": 1000,
-"episodes": 120000
+"episodes": 120000,
+"open_url": "https://ai.atomgit.com/openloong/visuo-tactile"
 },
 {
 "id": "humanoid-everyday",
@@ -116901,9 +116948,15 @@
 "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
 "url": "https://arxiv.org/pdf/2611.13610",
 "date": "2026-11"
+},
+{
+"title": "Humanoid Everyday project page (USC, Toyota Research Institute)",
+"url": "https://humanoideveryday.github.io"
 }
 ],
-"episodes": 10300
+"episodes": 10300,
+"open_url": "https://huggingface.co/datasets/USC-PSI-Lab/humanoid-everyday",
+"license": "Apache 2.0"
 },
 {
 "id": "airoa-moma",
@@ -116916,10 +116969,15 @@
 "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
 "url": "https://arxiv.org/pdf/2611.13610",
 "date": "2026-11"
+},
+{
+"title": "AIRoA MoMa Dataset paper",
+"url": "https://arxiv.org/abs/2509.25032"
 }
 ],
 "hours": 94,
-"episodes": 25000
+"episodes": 25000,
+"open_url": "https://huggingface.co/datasets/airoa-org/airoa-moma"
 },
 {
 "id": "gr00t-x-embodiment-sim",
@@ -116933,7 +116991,8 @@
 "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim"
 }
 ],
-"license": "CC BY 4.0"
+"license": "CC BY 4.0",
+"open_url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim"
 },
 {
 "id": "ego4d",
@@ -116946,10 +117005,15 @@
 "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
 "url": "https://arxiv.org/pdf/2611.13610",
 "date": "2026-11"
+},
+{
+"title": "Ego4D and Ego-Exo4D, official repository and downloader",
+"url": "https://github.com/facebookresearch/Ego4d"
 }
 ],
 "hours": 3700,
-"license": "Licence agreement"
+"license": "Licence agreement",
+"open_url": "https://ego4d-data.org/"
 },
 {
 "id": "ego-exo4d",
@@ -116962,10 +117026,15 @@
 "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
 "url": "https://arxiv.org/pdf/2611.13610",
 "date": "2026-11"
+},
+{
+"title": "Meta AI, Ego-Exo4D v2 release",
+"url": "https://ai.meta.com/blog/ego-exo4d-video-learning-perception/"
 }
 ],
 "hours": 1286,
-"license": "Licence agreement"
+"license": "Licence agreement",
+"open_url": "https://ego-exo4d-data.org/"
 },
 {
 "id": "egodex-apple",
@@ -116977,10 +117046,15 @@
 {
 "title": "EgoDex licence explained",
 "url": "https://www.cloudpano.com/blog/egodex-license-explained"
+},
+{
+"title": "EgoDex paper (Apple)",
+"url": "https://arxiv.org/abs/2505.11709"
 }
 ],
 "hours": 829,
-"license": "CC BY-NC-ND"
+"license": "CC BY-NC-ND",
+"open_url": "https://github.com/apple/ml-egodex"
 },
 {
 "id": "egoverse",
@@ -116992,9 +117066,14 @@
 {
 "title": "EgoVerse (arXiv 2604.07607)",
 "url": "https://arxiv.org/abs/2604.07607"
+},
+{
+"title": "EgoVerse, RSS 2026 proceedings",
+"url": "https://roboticsproceedings.org/rss22/p092.html"
 }
 ],
-"hours": 1362
+"hours": 1362,
+"open_url": "https://egoverse.ai/"
 },
 {
 "id": "egocentric-100k",
@@ -117006,10 +117085,15 @@
 {
 "title": "Humanoids Daily, Build AI scales to 100,000 hours",
 "url": "https://www.humanoidsdaily.com/news/build-ai-scales-to-100-000-hours-as-data-scaling-becomes-robotics-new-frontier"
+},
+{
+"title": "Egocentric-100K on Hugging Face (Build AI)",
+"url": "https://huggingface.co/datasets/builddotai/Egocentric-100K"
 }
 ],
 "hours": 100405,
-"license": "Apache 2.0"
+"license": "Apache 2.0",
+"open_url": "https://huggingface.co/datasets/builddotai/Egocentric-100K"
 },
 {
 "id": "hubego-100k",
@@ -117022,10 +117106,16 @@
 "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
 "url": "https://arxiv.org/pdf/2611.13610",
 "date": "2026-11"
+},
+{
+"title": "HubEgo-100K paper and datasheet (Hub Labs)",
+"url": "https://arxiv.org/abs/2611.21938"
 }
 ],
 "hours": 10124,
-"episodes": 72754
+"episodes": 72754,
+"open_url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K",
+"license": "CC BY 4.0"
 },
 {
 "id": "open-aoe",
@@ -117038,9 +117128,14 @@
 "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
 "url": "https://arxiv.org/pdf/2611.13610",
 "date": "2026-11"
+},
+{
+"title": "Open-AoE paper",
+"url": "https://arxiv.org/abs/2607.14183"
 }
 ],
-"hours": 2000
+"hours": 2000,
+"open_url": "https://huggingface.co/datasets/inclusionAI/OpenAoE-2000h"
 },
 {
 "id": "lumine-2-gameplay",
@@ -117052,9 +117147,15 @@
 {
 "title": "Lumine 2 (arXiv 2612.02332)",
 "url": "https://arxiv.org/html/2612.02332"
+},
+{
+"title": "Lumine 2, official repository",
+"url": "https://github.com/LumineResearch/Lumine2"
 }
 ],
-"hours": 8788
+"hours": 8788,
+"open_url": "https://huggingface.co/datasets/LumineResearch/Lumine2-data",
+"license": "CC BY 4.0"
 },
 {
 "id": "emg-1-encord",
@@ -117067,9 +117168,14 @@
 "title": "robottraining.jobs, Robot training data vendors (Nov 2026)",
 "url": "https://robottraining.jobs/research/robot-training-data-vendors/2026-11",
 "date": "2026-11"
+},
+{
+"title": "Encord, Introducing EMG-1 (Oct 20, 2026)",
+"url": "https://encord.com/data-labs/introducing-emg-1/"
 }
 ],
-"hours": 300
+"hours": 300,
+"open_url": "https://encord.com/data-labs/introducing-emg-1/"
 }
 ]
 }

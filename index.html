@@ -187,14 +187,21 @@
   <h2>Who produces data for robot learning</h2>
   <p class="muted">Companies and datasets that collect, generate, label or host data used to train robot models: teleoperation and data factories, egocentric human video, wearables and motion capture, simulation and synthetic data, platforms and annotation, and Chinese data training grounds. Figures are as published by each company or dataset card.</p></div>
   <div class="kpis small" id="rd-kpis"></div>
+  <div class="panel rd-map-p"><div class="p-head"><h2>Landscape map</h2><span class="note">every company and dataset in the directory, grouped by what it supplies · colour = region · click a name to open it</span></div>
+    <div class="rd-legend" id="rd-legend"></div>
+    <div class="rd-map" id="rd-map"></div></div>
+  <div class="panel rd-ov-p"><div class="p-head"><h2>Overview by category</h2><span class="note">published facts only · largest by published hours</span></div>
+    <div class="rd-ov" id="rd-ov"></div></div>
+  <div class="panel rd-open-p"><div class="p-head"><h2>Open datasets</h2><span class="note">direct links to each dataset's official page, Hugging Face, GitHub or ModelScope · check each licence before use</span></div>
+    <div class="tbl-wrap"><table><thead><tr><th>Dataset</th><th>Get the data</th><th class="num">Hours</th><th class="num">Episodes</th><th>Licence</th><th>Region</th></tr></thead><tbody id="rd-open"></tbody></table></div></div>
   <div class="t-grid two">
   <div class="panel" style="padding:14px"><div class="p-head"><h2>By category</h2><span class="note">companies and datasets, hours published</span></div><div class="bars" id="rd-mix"></div></div>
-  <div class="panel" style="padding:14px"><div class="p-head"><h2>Data quality and behaviour analysis</h2><span class="note">private edition</span></div>
-    <p class="take">The directory lists who sells data and how much. The private edition answers what it is worth: a ten-dimension quality score with evidence for every vendor and dataset, cost per usable hour, how each data type reaches pretraining and fine-tuning, and how much robot behaviour can actually be extracted from it, with worked examples.</p>
+  <div class="panel" style="padding:14px"><div class="p-head"><h2>Private edition</h2><span class="note">by request</span></div>
+    <p class="take">This directory covers who supplies robot data and what each has published. Our own assessment of vendors and datasets is kept in a private edition and shared case by case.</p>
     <p id="rd-cta"></p></div>
   </div>
   <div class="filters"><input type="search" id="rd-q" placeholder="Search companies and datasets" aria-label="Search"><select id="rd-cat" aria-label="Category"></select><select id="rd-reg" aria-label="Region"></select><span class="count" id="rd-count"></span></div>
-  <div class="tbl-wrap"><table><thead><tr><th>Company or dataset</th><th>Category</th><th>Region</th><th class="num">Hours</th><th class="num">Episodes</th><th>Licence</th><th>Funding</th><th>Sources</th></tr></thead><tbody id="rd-rows"></tbody></table></div>
+  <div class="tbl-wrap"><table><thead><tr><th>Company or dataset</th><th>Category</th><th>Region</th><th class="num">Hours</th><th class="num">Episodes</th><th>Licence</th><th>Funding</th><th>Links</th></tr></thead><tbody id="rd-rows"></tbody></table></div>
 </section>
 
 <section class="view" id="v-talent" aria-label="Talent" hidden>

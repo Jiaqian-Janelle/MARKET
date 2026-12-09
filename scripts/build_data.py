@@ -519,6 +519,19 @@ _rd = ROOT / 'data' / 'robot_data_public.json'
 if _rd.exists():
     import sys as _s; _s.path.insert(0, str(ROOT / 'scripts')); import check_robot_data as _crd
     _rdd = json.loads(_rd.read_text())
+    # verified official links for open datasets, kept outside the exported file so a re-export does not drop them
+    _rl = ROOT / 'data' / 'source' / 'robot_data_links.json'
+    if _rl.exists():
+        _links = json.loads(_rl.read_text()).get('links', {})
+        for _r in _rdd.get('records', []):
+            _x = _links.get(_r['id'])
+            if not _x:
+                continue
+            _r['open_url'] = _r.get('open_url') or _x['open_url']
+            if _x.get('license') and not _r.get('license'):
+                _r['license'] = _x['license']
+            _have = {s['url'] for s in _r.get('sources', [])}
+            _r['sources'] = _r.get('sources', []) + [s for s in _x.get('sources', []) if s['url'] not in _have]
     _bad = _crd.check(_rdd)
     if _bad:
         raise SystemExit('robot_data_public.json failed the public gate:\n' + '\n'.join(_bad))
