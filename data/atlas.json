@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-09",
 "audit_as_of": "2026-12-09T04:23:18Z",
-"refreshed": "2026-12-09T12:06:51Z",
+"refreshed": "2026-12-09T21:39:39Z",
 "reviewed": "2026-12-06",
-"events": 123,
+"events": 127,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,46 @@
 }
 ],
 "feed": [
+{
+"t": "Broadcom Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-broadcom"
+]
+},
+{
+"t": "X-Energy, Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000012/0002088896-26-000012-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-x-energy"
+]
+},
+{
+"t": "MICROSOFT CORP filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/0001193125-26-492053-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-microsoft"
+]
+},
+{
+"t": "CoreWeave, Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/0001769628-26-000490-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-coreweave"
+]
+},
 {
 "t": "Constellation Energy Corp filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/0001868275-26-000125-index.htm",
@@ -31011,7 +31051,18 @@
 },
 "tier": "listed",
 "region": "us",
-"news": [],
+"news": [
+{
+"t": "MICROSOFT CORP filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/0001193125-26-492053-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-microsoft"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:MSFT",
 "parent": "",
@@ -31020,10 +31071,10 @@
 "val_usd": null,
 "round_ym": "2026-01",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.5
 }
 },
 {
@@ -44807,14 +44858,25 @@
 }
 }
 ],
-"news": [],
+"news": [
+{
+"t": "X-Energy, Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000012/0002088896-26-000012-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-x-energy"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2025-11",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.5
 }
 },
 {
@@ -56249,7 +56311,18 @@
 }
 }
 ],
-"news": [],
+"news": [
+{
+"t": "Broadcom Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-broadcom"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:AVGO",
 "parent": "",
@@ -56258,10 +56331,10 @@
 "val_usd": null,
 "round_ym": "2026-09",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.5
 }
 },
 {
@@ -58421,7 +58494,18 @@
 }
 ],
 "founded": 2017,
-"news": [],
+"news": [
+{
+"t": "CoreWeave, Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/0001769628-26-000490-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-coreweave"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:CRWV",
 "parent": "",
@@ -58430,10 +58514,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.5
 }
 },
 {
