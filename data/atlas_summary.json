@@ -145,26 +145,26 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "114",
+      "v": "117",
       "pct": 100,
       "hi": true
      },
      {
       "k": "Chips",
       "v": "92",
-      "pct": 81,
+      "pct": 79,
       "hi": false
      },
      {
       "k": "AI models",
-      "v": "55",
-      "pct": 49,
+      "v": "58",
+      "pct": 50,
       "hi": false
      },
      {
       "k": "Ecosystem",
       "v": "5",
-      "pct": 5,
+      "pct": 4,
       "hi": false
      },
      {
@@ -177,19 +177,19 @@
    },
    "foot": [
     {
+     "k": "Drone Swarm Start-Up Auterion Triples Valuation To $1.75 Billion - FT",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc19keGJ1OGRWeEFJcFhndld2UW1wbFp0WU1YWFBfdV9aaTdMaUpFbjJkcHZva2FCNTltOGpXNF9oTi1SQzB0elBHeEg0WjI4SlZlM0VkLWNHa0VLaUlDWU9DNGp5c2xtQV9QM1BDYWJWSkNwSmg5aFg0TTl1NlowTUJ0dkhfc0JZVFlKaC1lMlZXd2ROQVpvWC1venVwTVVXYjZjQVZ3NExlMmxmZWczRVVSeHBsY1h1NWhLeTNwYjJHOG1zM0lOZUs2enQ2UlRha2c?oc=5"
+    },
+    {
+     "k": "Anthropic job listing signals development of custom-built robots",
+     "v": "Listing · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IVlQ3RXNwMndCX1h3VEhFdS1rZWJrd0JOMjUtWkVpZ3Qwd1BXdmgxU0ZUazFfbjkxZ1dMSzFMVjRHdHZ0NFlkZnRtNnFFSkZjT3J3VzBYb3J2Z1ZEcXcyY01XUmY2T0FYR0I1Tk1Ic0NOcG9kLTFFZGVn0gGOAUFVX3lxTE5QN2NBTjBqcUJDMWE5YloxU2VVVWpQNnZwTWZzenNnM0wzaFd5QV9jQTBYM2NFa3VlN09wLXBhN092RHFRQW5HY2E5OERSenNQa1hNV2h6a1ZRX3dwM1pDYzhESXFjRzEwRDBVdXNVRTZ2c3AydV8xUDZvWE96T0VQZDJONVVIa2UwYXBmLXc?oc=5"
+    },
+    {
      "k": "South Korea's Rainbow Robotics Jumps 7% as Samsung Partnership…",
      "v": "Funding · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92dzFWTFJyWGpoZTRkTVpiclhfX2FkZ3l0WnlnVFRJbEVrS0sxYVlWeUN5SUNwcVdONDJRR2lzOVZIakZsZUlRODVyRHNFZWVoeWVGMlVxS0RnOXpCX3Y4TDdBZkowcm5XUnBVdHBxbHQwWmpCT2c?oc=5"
-    },
-    {
-     "k": "Path Robotics Columbus Raises $300M at $2.45B Valuation",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHREQWNsWVgydXhhUXozTWtZYU5aRFhZZkthcGItS0g4YjczUnByQmF4aFhYSFNCS0NaSVloRXdzQTQ0UlE4cjVCQUw1aWQ4NVRTOFhzZEhsUXE2QXZuNWEzejhxcENUR1Uyd0ZqUGNnQ0VueUlmd1JMcExSYXd6RTBFdHJhaG1IYmppSW0taHdicGIzR2huWU1fakp3RVh3U0E?oc=5"
-    },
-    {
-     "k": "Path Robotics Raises $300 Million at $2.45 Billion Valuation in…",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWGQ3QVVzbWNWSjhWbFhOQVJfZWZoaVdpSTdfZ0xROWJnbnM1MVFaTEtPc1RnTFNoMlAxN2Z1clZDT01PM2gxQWs1LVQ3YzNWVzNQd2VRbGpJNUV3OUJmcVhfZTFVM1REbExPY3JsVGgtT25KaHMtQ1RvcVVqSU5zWmJURjhwZjFLeGs0YllhTUY0QnhmaUs0WTdPYw?oc=5"
     }
    ]
   }

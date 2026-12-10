@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-10",
 "audit_as_of": "2026-12-10T03:46:43Z",
-"refreshed": "2026-12-10T01:45:47Z",
+"refreshed": "2026-12-10T06:01:41Z",
 "reviewed": "2026-12-06",
-"events": 138,
+"events": 140,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,26 @@
 }
 ],
 "feed": [
+{
+"t": "Drone Swarm Start-Up Auterion Triples Valuation To $1.75 Billion - FT",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc19keGJ1OGRWeEFJcFhndld2UW1wbFp0WU1YWFBfdV9aaTdMaUpFbjJkcHZva2FCNTltOGpXNF9oTi1SQzB0elBHeEg0WjI4SlZlM0VkLWNHa0VLaUlDWU9DNGp5c2xtQV9QM1BDYWJWSkNwSmg5aFg0TTl1NlowTUJ0dkhfc0JZVFlKaC1lMlZXd2ROQVpvWC1venVwTVVXYjZjQVZ3NExlMmxmZWczRVVSeHBsY1h1NWhLeTNwYjJHOG1zM0lOZUs2enQ2UlRha2c?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "funding",
+"c": [
+"c-auterion"
+]
+},
+{
+"t": "Anthropic job listing signals development of custom-built robots",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IVlQ3RXNwMndCX1h3VEhFdS1rZWJrd0JOMjUtWkVpZ3Qwd1BXdmgxU0ZUazFfbjkxZ1dMSzFMVjRHdHZ0NFlkZnRtNnFFSkZjT3J3VzBYb3J2Z1ZEcXcyY01XUmY2T0FYR0I1Tk1Ic0NOcG9kLTFFZGVn0gGOAUFVX3lxTE5QN2NBTjBqcUJDMWE5YloxU2VVVWpQNnZwTWZzenNnM0wzaFd5QV9jQTBYM2NFa3VlN09wLXBhN092RHFRQW5HY2E5OERSenNQa1hNV2h6a1ZRX3dwM1pDYzhESXFjRzEwRDBVdXNVRTZ2c3AydV8xUDZvWE96T0VQZDJONVVIa2UwYXBmLXc?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "ipo",
+"c": [
+"c-anthropic"
+]
+},
 {
 "t": "South Korea's Rainbow Robotics Jumps 7% as Samsung Partnership Structure Clarifies, Price Target Raised to approximately $520",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92dzFWTFJyWGpoZTRkTVpiclhfX2FkZ3l0WnlnVFRJbEVrS0sxYVlWeUN5SUNwcVdONDJRR2lzOVZIakZsZUlRODVyRHNFZWVoeWVGMlVxS0RnOXpCX3Y4TDdBZkowcm5XUnBVdHBxbHQwWmpCT2c?oc=5",
@@ -46274,6 +46294,16 @@
 ],
 "news": [
 {
+"t": "Anthropic job listing signals development of custom-built robots",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IVlQ3RXNwMndCX1h3VEhFdS1rZWJrd0JOMjUtWkVpZ3Qwd1BXdmgxU0ZUazFfbjkxZ1dMSzFMVjRHdHZ0NFlkZnRtNnFFSkZjT3J3VzBYb3J2Z1ZEcXcyY01XUmY2T0FYR0I1Tk1Ic0NOcG9kLTFFZGVn0gGOAUFVX3lxTE5QN2NBTjBqcUJDMWE5YloxU2VVVWpQNnZwTWZzenNnM0wzaFd5QV9jQTBYM2NFa3VlN09wLXBhN092RHFRQW5HY2E5OERSenNQa1hNV2h6a1ZRX3dwM1pDYzhESXFjRzEwRDBVdXNVRTZ2c3AydV8xUDZvWE96T0VQZDJONVVIa2UwYXBmLXc?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "ipo",
+"c": [
+"c-anthropic"
+]
+},
+{
 "t": "Anthropic is building robots in-house, a job posting revealed. It took the listing down after we asked.",
 "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1RmSnFjTHNlWGEtNy1NSXZnLVNlbFVRdWVtczYyZkdMSjFUTkpsQUpBalBzRV9Mc1l2MnVoazN1WVl5S0FjcTc0QkY4NTBPZ2dHZDV5TU00UjhUWDFZc3NST2JKaEFRUUFPMnZVRnJETlNiSGJJZGQ3SGFVTFJMSnNvOWRxMnRUSFpKMksyVnpCOVk2MjhtU3BDcTlTMVFuRE5KaHFMYlY?oc=5",
 "s": "Google News",
@@ -46317,10 +46347,10 @@
 "val_usd": 965000000000.0,
 "round_ym": "2026-05",
 "activity": {
-"n30": 3,
-"n90": 4,
-"deals90": 3,
-"score": 8.12
+"n30": 4,
+"n90": 5,
+"deals90": 4,
+"score": 11.12
 },
 "key_people": [
 {
@@ -62655,14 +62685,25 @@
 "pid": "p-lorenz-meier"
 }
 ],
-"news": [],
+"news": [
+{
+"t": "Drone Swarm Start-Up Auterion Triples Valuation To $1.75 Billion - FT",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc19keGJ1OGRWeEFJcFhndld2UW1wbFp0WU1YWFBfdV9aaTdMaUpFbjJkcHZva2FCNTltOGpXNF9oTi1SQzB0elBHeEg0WjI4SlZlM0VkLWNHa0VLaUlDWU9DNGp5c2xtQV9QM1BDYWJWSkNwSmg5aFg0TTl1NlowTUJ0dkhfc0JZVFlKaC1lMlZXd2ROQVpvWC1venVwTVVXYjZjQVZ3NExlMmxmZWczRVVSeHBsY1h1NWhLeTNwYjJHOG1zM0lOZUs2enQ2UlRha2c?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "funding",
+"c": [
+"c-auterion"
+]
+}
+],
 "val_usd": 600000000.0,
 "round_ym": "2025-09",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 3.0
 }
 },
 {
