@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-10",
 "audit_as_of": "2026-12-10T08:37:36Z",
-"refreshed": "2026-12-10T12:08:36Z",
+"refreshed": "2026-12-10T12:10:04Z",
 "reviewed": "2026-12-06",
-"events": 149,
+"events": 150,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1383,6 +1383,16 @@
 "k": "news",
 "c": [
 "c-ouster"
+]
+},
+{
+"t": "NVIDIA CORP filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-nvidia"
 ]
 },
 {
@@ -22753,6 +22763,16 @@
 "region": "us",
 "news": [
 {
+"t": "NVIDIA CORP filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-nvidia"
+]
+},
+{
 "t": "AMD Buys Warsaw Start-Up Robotec.ai to Take On Nvidia in Robot Simulation",
 "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80RnpOcEh1VDV4RXFqQmhDZFVzNTZ5R3VRUnR6X3RNMklzbF9teWJVWThvTjZsYlliSWhaWmZNS3NOYWU5d2tPb0xsQnBiT2hlS3NqZXM4QkJTeXBGelkwcU9uSXlTWUg4?oc=5",
 "s": "Google News",
@@ -22827,16 +22847,6 @@
 "c-encord",
 "c-nvidia"
 ]
-},
-{
-"t": "Prediction : 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
-"u": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/",
-"s": "fool.com",
-"d": "2026-12-06",
-"k": "news",
-"c": [
-"c-nvidia"
-]
 }
 ],
 "ticker": {
@@ -22847,10 +22857,10 @@
 "val_usd": null,
 "round_ym": "2025-08",
 "activity": {
-"n30": 12,
-"n90": 19,
+"n30": 13,
+"n90": 20,
 "deals90": 7,
-"score": 24.41
+"score": 25.88
 }
 },
 {
