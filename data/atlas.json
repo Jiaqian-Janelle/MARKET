@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-10",
 "audit_as_of": "2026-12-10T08:37:36Z",
-"refreshed": "2026-12-10T10:04:44Z",
+"refreshed": "2026-12-10T12:08:36Z",
 "reviewed": "2026-12-06",
-"events": 147,
+"events": 149,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,26 @@
 }
 ],
 "feed": [
+{
+"t": "Auterion raises $150M at a reported $1.75B valuation to unify military drones on one open platform",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelBsMVo3RWlCOWtFaFV6VFAtTS1GamZMU1hlTm1fUjdwbUdKV19ycWd6UmVWOVhndFIzVjdtRGVHZzZQRjl2dDZfY1RxNk9uTHFFMnhFQ1BFWGg4cHozNDJyR2NPVUVZRWxPa3FxMUxEbjRxMXhweEZXQ3BzS0ZmUE5ncFBvMlk1blJMck5OMDhHZEhvMGNRaHJWNzRSelNfTnlyNTQtclpqcmhGM2prWElaQ2VFS283bEYxRTMzVDRGUnM?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "funding",
+"c": [
+"c-auterion"
+]
+},
+{
+"t": "Robotics funding hit $4.05 billion in November as humanoid prices remain opaque",
+"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeHpla1gzMnUtZVR1NVFjNWpUZ0sxNmZ5YXJuTGtscmtXNy1nS1hXNnNEcmpoMXBiTGVfbEVQd2YyTG5zZnVBYWRMYmRhSVUyZjhVeGN6MVBrRlprMHdrOXZFZi04ZXAtRldiT2FKdHNhUUtpcXphRXdmM0RtN3NmQU9NUV9CVFJWVDFiNXVoV3laUWIyR2puaE5OWEhGaDkza2xWOFlwdkxUeG1PSHZ2Q2dPVzVKWUc3TGg3aG8ybXB2U0JZQXo0MXc4OGZ5a2Ut?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "funding",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
 {
 "t": "Black Forest Labs Acquires Robotics Firm to Challenge China",
 "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcWVTSWI3NWEyWkxxLVlfUWxtNmo3M0JiSG40d051UTdMVEFPVkVncjc4NVBIbzJrZmJHN1ozd2MyeHpsNXpwdEtzNFljYWtqOEN5X1hsTC03bmprclpZWTZOZzVzcTdhaHNXaVRqcDFoM0RiX190TlZZa3pybkplWWRuaXFGd2c5VDdEM0JPbUhUYmNRam5N?oc=5",
@@ -62638,6 +62658,16 @@
 "founded": 2024,
 "news": [
 {
+"t": "Robotics funding hit $4.05 billion in November as humanoid prices remain opaque",
+"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeHpla1gzMnUtZVR1NVFjNWpUZ0sxNmZ5YXJuTGtscmtXNy1nS1hXNnNEcmpoMXBiTGVfbEVQd2YyTG5zZnVBYWRMYmRhSVUyZjhVeGN6MVBrRlprMHdrOXZFZi04ZXAtRldiT2FKdHNhUUtpcXphRXdmM0RtN3NmQU9NUV9CVFJWVDFiNXVoV3laUWIyR2puaE5OWEhGaDkza2xWOFlwdkxUeG1PSHZ2Q2dPVzVKWUc3TGg3aG8ybXB2U0JZQXo0MXc4OGZ5a2Ut?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "funding",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
 "t": "Geekplus Gino 1 Humanoid Robot Ships in Batches Less Than Five Months After Debut | Corporate",
 "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRjJ2YnJYU2w2S2RxMVJMZFFFSHU5VWJ3VkxheTRObFFDOGd2ZGJQSHVfX1E4X2wwTDYtcm8zUWJGTGRLMDU1LW1GbWZ5WU8xdzBjdzlSY0dlX3FzczBEVGp2M3VwUkh2X19GZVFjeVd0a0x0bWVLMXExb2o0UUE2QjhSN3UweERrWlZWRGZKQ2pTdTlYN3RQUDB4ZmdWb3FjeXo3T0UzVWNCa1A0UzFVQmpTbVRDQjN3MXFIMGlOOEJJdVFSakVFU1dQQkNlbmFJSWU5eDdlRUEtS3Aza3U3T1JRN2t5c2x3OUJGRnFNbTJ2Z1k?oc=5",
 "s": "Google News",
@@ -62706,31 +62736,15 @@
 "c": [
 "c-humanoid-skl-robotics"
 ]
-},
-{
-"t": "Video Friday: The Robot You’ll Want to Hug",
-"u": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-12-04",
-"k": "news",
-"c": [
-"c-boston-dynamics",
-"c-diligent-robotics",
-"c-humanoid-skl-robotics",
-"c-sunday",
-"c-ubtech-robotics",
-"c-unitree-robotics",
-"c-waymo"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 15,
-"n90": 33,
-"deals90": 8,
-"score": 31.08
+"n30": 16,
+"n90": 34,
+"deals90": 9,
+"score": 34.08
 }
 },
 {
@@ -62845,6 +62859,16 @@
 ],
 "news": [
 {
+"t": "Auterion raises $150M at a reported $1.75B valuation to unify military drones on one open platform",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelBsMVo3RWlCOWtFaFV6VFAtTS1GamZMU1hlTm1fUjdwbUdKV19ycWd6UmVWOVhndFIzVjdtRGVHZzZQRjl2dDZfY1RxNk9uTHFFMnhFQ1BFWGg4cHozNDJyR2NPVUVZRWxPa3FxMUxEbjRxMXhweEZXQ3BzS0ZmUE5ncFBvMlk1blJMck5OMDhHZEhvMGNRaHJWNzRSelNfTnlyNTQtclpqcmhGM2prWElaQ2VFS283bEYxRTMzVDRGUnM?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "funding",
+"c": [
+"c-auterion"
+]
+},
+{
 "t": "Auterion raises $150M Series C to tackle vendor lock-in in autonomous defence systems",
 "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTDk1SHVzb2h6SHltN01PYlZ1cktSUC1kY3dIZDBCUDdiOXZ1YlhmUHJERHBFMlVDSEhmQVZlOFRsMVdKeENHMlFrSDJzdU9QVkJITk0wQjM0R05BblJ6aDN3Yzd3cUg5OWhBUlFUTUM3YVlVYThLVUFOc1lBM0FieW1Eb1VvOWFaT1dxV1hpc3FlWUVQRG9uMEhtNU5OeGN3UXROSWs5MzlrMmV5bXJUMWlR?oc=5",
 "s": "Google News",
@@ -62878,10 +62902,10 @@
 "val_usd": 600000000.0,
 "round_ym": "2025-09",
 "activity": {
-"n30": 3,
-"n90": 3,
-"deals90": 3,
-"score": 9.0
+"n30": 4,
+"n90": 4,
+"deals90": 4,
+"score": 12.0
 }
 },
 {
