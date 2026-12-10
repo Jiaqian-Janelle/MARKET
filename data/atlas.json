@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-10",
 "audit_as_of": "2026-12-10T08:37:36Z",
-"refreshed": "2026-12-10T12:10:04Z",
+"refreshed": "2026-12-10T12:17:25Z",
 "reviewed": "2026-12-06",
-"events": 150,
+"events": 152,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1293,6 +1293,17 @@
 ]
 },
 {
+"t": "Black Forest Labs buys mimic in Europe's largest robotics-startup deal",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYjlhR1NCdGhUM1psR1dQTWpuckJEcVFoOXQ2OVl6VmZsNjhOTG51Rl83cTl2TWM2SmNZZlBIS0piZndwQ1lLM29uZ1Q0SUJBTlZmVmlpYnhGeHFEYXZ1TzhfOG5mUHpFU2hoSHVvYzZBNThab2dTM2NSWHlKLVVRUFRfb21xS3hfMXU0eV9iSmt4bzViYnd1YTRMTmsxX2VaV2RJUWctNA?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
 "t": "Black Forest Labs Buys Robotics Startup Mimic in Nine-Figure Deal",
 "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xTDYxUEM0SDUxQWVhZGVVeUpTODhiVkpBUlhLaFZxTGszdldZZjI4Nm5iQm1pWHZlWWJTUjR2OUswRGdScmJOTXdZZE1pUFhOdVZnSVVtZklvczdvX2MwcUJFUDZIZTJNY1E5SUZrM2ZhWHM5?oc=5",
 "s": "Google News",
@@ -1317,6 +1328,17 @@
 {
 "t": "Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet",
 "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa21HS3UwUGhJSGRldTNzWmdiUGFjdVNjR3dYazN2NEpkMVpnMkM3NXJsMHZWRWtQRDhhVGFqaG5yWTJqNmlNSHRZWGRWaXFpUmVLR1VLT2dWVHZGVW1NcHd4ak5MbEhEZW9oMGhGTFpNejNlb2pidWpBZ2VhaS1nLTdvSEg2cXQ1aEY4bzFJZzQ3SFJud2pmTWgxdFJnWUEwLWk0N18xOVRjQTV4ZVZycDlR?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
+"t": "Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOFctZmlNY3daTXBjNnM4SGgta1kzdE1DdFFvMDJmd2xEamlUSTBvbkRLRU4xelIxdWVKYldMZWpHTmJXLUlvREV3V2NUc1dibUw1cXZFZ3Y0UnNHdHctTTA3R3RuNExPNklDbU41V3hDOWNXZTNFS0JUYzFEMmwtaGpFTlhCNGhyTXdiT0lzcERxb0FfczVhS1VKdlhoNXJzY3VVSVhyUUIwMExET3FaUg?oc=5",
 "s": "Google News",
 "d": "2026-12-10",
 "k": "ma",
@@ -31849,6 +31871,17 @@
 "founded": 2024,
 "news": [
 {
+"t": "Black Forest Labs buys mimic in Europe's largest robotics-startup deal",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYjlhR1NCdGhUM1psR1dQTWpuckJEcVFoOXQ2OVl6VmZsNjhOTG51Rl83cTl2TWM2SmNZZlBIS0piZndwQ1lLM29uZ1Q0SUJBTlZmVmlpYnhGeHFEYXZ1TzhfOG5mUHpFU2hoSHVvYzZBNThab2dTM2NSWHlKLVVRUFRfb21xS3hfMXU0eV9iSmt4bzViYnd1YTRMTmsxX2VaV2RJUWctNA?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
 "t": "Black Forest Labs Buys Robotics Startup Mimic in Nine-Figure Deal",
 "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xTDYxUEM0SDUxQWVhZGVVeUpTODhiVkpBUlhLaFZxTGszdldZZjI4Nm5iQm1pWHZlWWJTUjR2OUswRGdScmJOTXdZZE1pUFhOdVZnSVVtZklvczdvX2MwcUJFUDZIZTJNY1E5SUZrM2ZhWHM5?oc=5",
 "s": "Google News",
@@ -31882,6 +31915,17 @@
 ]
 },
 {
+"t": "Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOFctZmlNY3daTXBjNnM4SGgta1kzdE1DdFFvMDJmd2xEamlUSTBvbkRLRU4xelIxdWVKYldMZWpHTmJXLUlvREV3V2NUc1dibUw1cXZFZ3Y0UnNHdHctTTA3R3RuNExPNklDbU41V3hDOWNXZTNFS0JUYzFEMmwtaGpFTlhCNGhyTXdiT0lzcERxb0FfczVhS1VKdlhoNXJzY3VVSVhyUUIwMExET3FaUg?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
 "t": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
 "u": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
 "s": "IEEE Spectrum Robotics",
@@ -31906,10 +31950,10 @@
 "val_usd": null,
 "round_ym": "2025-11",
 "activity": {
-"n30": 4,
-"n90": 5,
-"deals90": 3,
-"score": 9.87
+"n30": 6,
+"n90": 7,
+"deals90": 5,
+"score": 15.87
 }
 },
 {
@@ -61568,6 +61612,17 @@
 ]
 },
 {
+"t": "Black Forest Labs buys mimic in Europe's largest robotics-startup deal",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYjlhR1NCdGhUM1psR1dQTWpuckJEcVFoOXQ2OVl6VmZsNjhOTG51Rl83cTl2TWM2SmNZZlBIS0piZndwQ1lLM29uZ1Q0SUJBTlZmVmlpYnhGeHFEYXZ1TzhfOG5mUHpFU2hoSHVvYzZBNThab2dTM2NSWHlKLVVRUFRfb21xS3hfMXU0eV9iSmt4bzViYnd1YTRMTmsxX2VaV2RJUWctNA?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
 "t": "Black Forest Labs Buys Robotics Startup Mimic in Nine-Figure Deal",
 "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xTDYxUEM0SDUxQWVhZGVVeUpTODhiVkpBUlhLaFZxTGszdldZZjI4Nm5iQm1pWHZlWWJTUjR2OUswRGdScmJOTXdZZE1pUFhOdVZnSVVtZklvczdvX2MwcUJFUDZIZTJNY1E5SUZrM2ZhWHM5?oc=5",
 "s": "Google News",
@@ -61599,15 +61654,26 @@
 "c-black-forest-labs",
 "c-mimic"
 ]
+},
+{
+"t": "Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOFctZmlNY3daTXBjNnM4SGgta1kzdE1DdFFvMDJmd2xEamlUSTBvbkRLRU4xelIxdWVKYldMZWpHTmJXLUlvREV3V2NUc1dibUw1cXZFZ3Y0UnNHdHctTTA3R3RuNExPNklDbU41V3hDOWNXZTNFS0JUYzFEMmwtaGpFTlhCNGhyTXdiT0lzcERxb0FfczVhS1VKdlhoNXJzY3VVSVhyUUIwMExET3FaUg?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
 }
 ],
 "val_usd": 3250000000.0,
 "round_ym": "2025-12",
 "activity": {
-"n30": 4,
-"n90": 4,
-"deals90": 4,
-"score": 12.0
+"n30": 6,
+"n90": 6,
+"deals90": 6,
+"score": 18.0
 }
 },
 {
