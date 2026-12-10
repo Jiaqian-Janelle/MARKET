@@ -145,20 +145,20 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "117",
+      "v": "134",
       "pct": 100,
       "hi": true
      },
      {
       "k": "Chips",
       "v": "92",
-      "pct": 79,
+      "pct": 69,
       "hi": false
      },
      {
       "k": "AI models",
-      "v": "58",
-      "pct": 50,
+      "v": "70",
+      "pct": 53,
       "hi": false
      },
      {
@@ -170,26 +170,26 @@
      {
       "k": "Energy",
       "v": "3",
-      "pct": 3,
+      "pct": 2,
       "hi": false
      }
     ]
    },
    "foot": [
     {
-     "k": "Drone Swarm Start-Up Auterion Triples Valuation To $1.75 Billion - FT",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc19keGJ1OGRWeEFJcFhndld2UW1wbFp0WU1YWFBfdV9aaTdMaUpFbjJkcHZva2FCNTltOGpXNF9oTi1SQzB0elBHeEg0WjI4SlZlM0VkLWNHa0VLaUlDWU9DNGp5c2xtQV9QM1BDYWJWSkNwSmg5aFg0TTl1NlowTUJ0dkhfc0JZVFlKaC1lMlZXd2ROQVpvWC1venVwTVVXYjZjQVZ3NExlMmxmZWczRVVSeHBsY1h1NWhLeTNwYjJHOG1zM0lOZUs2enQ2UlRha2c?oc=5"
+     "k": "Black Forest Labs Acquires Robotics Firm to Challenge China",
+     "v": "M&A · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcWVTSWI3NWEyWkxxLVlfUWxtNmo3M0JiSG40d051UTdMVEFPVkVncjc4NVBIbzJrZmJHN1ozd2MyeHpsNXpwdEtzNFljYWtqOEN5X1hsTC03bmprclpZWTZOZzVzcTdhaHNXaVRqcDFoM0RiX190TlZZa3pybkplWWRuaXFGd2c5VDdEM0JPbUhUYmNRam5N?oc=5"
     },
     {
-     "k": "Anthropic job listing signals development of custom-built robots",
-     "v": "Listing · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IVlQ3RXNwMndCX1h3VEhFdS1rZWJrd0JOMjUtWkVpZ3Qwd1BXdmgxU0ZUazFfbjkxZ1dMSzFMVjRHdHZ0NFlkZnRtNnFFSkZjT3J3VzBYb3J2Z1ZEcXcyY01XUmY2T0FYR0I1Tk1Ic0NOcG9kLTFFZGVn0gGOAUFVX3lxTE5QN2NBTjBqcUJDMWE5YloxU2VVVWpQNnZwTWZzenNnM0wzaFd5QV9jQTBYM2NFa3VlN09wLXBhN092RHFRQW5HY2E5OERSenNQa1hNV2h6a1ZRX3dwM1pDYzhESXFjRzEwRDBVdXNVRTZ2c3AydV8xUDZvWE96T0VQZDJONVVIa2UwYXBmLXc?oc=5"
+     "k": "Black Forest Labs Buys Robotics Startup Mimic in Nine-Figure Deal",
+     "v": "M&A · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xTDYxUEM0SDUxQWVhZGVVeUpTODhiVkpBUlhLaFZxTGszdldZZjI4Nm5iQm1pWHZlWWJTUjR2OUswRGdScmJOTXdZZE1pUFhOdVZnSVVtZklvczdvX2MwcUJFUDZIZTJNY1E5SUZrM2ZhWHM5?oc=5"
     },
     {
-     "k": "South Korea's Rainbow Robotics Jumps 7% as Samsung Partnership…",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92dzFWTFJyWGpoZTRkTVpiclhfX2FkZ3l0WnlnVFRJbEVrS0sxYVlWeUN5SUNwcVdONDJRR2lzOVZIakZsZUlRODVyRHNFZWVoeWVGMlVxS0RnOXpCX3Y4TDdBZkowcm5XUnBVdHBxbHQwWmpCT2c?oc=5"
+     "k": "Black Forest Labs Buys Mimic Robotics in Factory AI Push",
+     "v": "M&A · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb2NGVHFqOEhIWkEwand0d1YyVk91T2MtblJ0dUZyQWFlZjczNnVLNXl4QkNSSmp2VEhEeEtBbWZHRFFxYXIxNzItVEo1N0dVUXhJNDVvUlpUanFQQ19ic3hSQWpwRmd2MlFMSkdGWFJlbXhoanhqd1RTc1czeWt5dXByTjZjY0stU3pLbldGNzJVbFRB?oc=5"
     }
    ]
   }
