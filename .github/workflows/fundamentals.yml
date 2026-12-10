@@ -17,6 +17,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}   # a run queued behind another in the collect group must start from the latest main, not the sha it was triggered at
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - name: Fetch and compute

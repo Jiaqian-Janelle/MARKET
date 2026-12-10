@@ -16,6 +16,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}   # a run queued behind another in the collect group must start from the latest main, not the sha it was triggered at
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - name: Refresh
@@ -29,5 +30,5 @@ jobs:
           git add data/events data/candidates data/atlas.json index.html assets dist
           if git diff --cached --quiet; then echo "no new items"; exit 0; fi
           git commit -m "data: hourly refresh $(date -u +'%F %H:%M')"
-          git pull --rebase -X theirs origin main || true
+          git pull --rebase --autostash -X theirs origin main || true   # collect_state.json is left unstaged on purpose
           git push

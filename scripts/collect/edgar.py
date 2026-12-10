@@ -74,7 +74,10 @@ def run(days_back=5):
             listed = None
             if listing:
                 try:
-                    listed = any(i.get('name') == fname for i in json.loads(listing)['directory']['item'])
+                    items = [i.get('name', '') for i in json.loads(listing)['directory']['item']]
+                    listed = fname in items
+                    if not listed:
+                        print(f"edgar: newest daily index on SEC: {max((n for n in items if n.startswith('form.')), default='none')}")
                 except (ValueError, KeyError, TypeError):
                     listed = None
             if listed is False and (today - day).days >= 4:
