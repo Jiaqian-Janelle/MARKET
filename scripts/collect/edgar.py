@@ -71,16 +71,17 @@ def run(days_back=5):
         if raw is False:  # SEC answers 403 both for blocks and for files not published yet: check the directory listing
             fname = f'form.{day:%Y%m%d}.idx'
             listing = http_get(f'https://www.sec.gov/Archives/edgar/daily-index/{day.year}/QTR{q}/index.json', ua=ua, pause=2, tries=2)
-            listed = None
+            listed, later = None, False
             if listing:
                 try:
                     items = [i.get('name', '') for i in json.loads(listing)['directory']['item']]
                     listed = fname in items
+                    later = any(n.startswith('form.') and n > fname for n in items)  # SEC published a later day, so this one was skipped
                     if not listed:
                         print(f"edgar: newest daily index on SEC: {max((n for n in items if n.startswith('form.')), default='none')}")
                 except (ValueError, KeyError, TypeError):
                     listed = None
-            if listed is False and (today - day).days >= 4:
+            if listed is False and later and (today - day).days >= 4:
                 print(f'edgar: {day} has no index on SEC (holiday or closure) - skipped')
             elif (today - day).days <= 7:
                 why = {True: 'listed by SEC but the download was refused', False: 'not published by SEC yet',
