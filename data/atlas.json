@@ -39,11 +39,11 @@
 ],
 "meta": {
 "title": "Physical AI Atlas",
-"as_of": "2026-12-09",
+"as_of": "2026-12-10",
 "audit_as_of": "2026-12-09T04:23:18Z",
-"refreshed": "2026-12-09T21:39:39Z",
+"refreshed": "2026-12-10T01:45:47Z",
 "reviewed": "2026-12-06",
-"events": 127,
+"events": 138,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,26 @@
 ],
 "feed": [
 {
+"t": "South Korea's Rainbow Robotics Jumps 7% as Samsung Partnership Structure Clarifies, Price Target Raised to approximately $520",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92dzFWTFJyWGpoZTRkTVpiclhfX2FkZ3l0WnlnVFRJbEVrS0sxYVlWeUN5SUNwcVdONDJRR2lzOVZIakZsZUlRODVyRHNFZWVoeWVGMlVxS0RnOXpCX3Y4TDdBZkowcm5XUnBVdHBxbHQwWmpCT2c?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "funding",
+"c": [
+"c-rainbow-robotics"
+]
+},
+{
+"t": "Ben Gvir vows protests  on steroid as Eisenkot ouster of Netanyahu nears",
+"u": "https://www.middleeasteye.net/live-blog/live-blog-update/ben-gvir-vows-protests-steroids-eisenkots-ouster-netanyahu-nears",
+"s": "middleeasteye.net",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
 "t": "Broadcom Inc. filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.htm",
 "s": "SEC EDGAR",
@@ -1300,6 +1320,66 @@
 "k": "filing",
 "c": [
 "c-coreweave"
+]
+},
+{
+"t": "Path Robotics Columbus Raises $300M at $2.45B Valuation",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHREQWNsWVgydXhhUXozTWtZYU5aRFhZZkthcGItS0g4YjczUnByQmF4aFhYSFNCS0NaSVloRXdzQTQ0UlE4cjVCQUw1aWQ4NVRTOFhzZEhsUXE2QXZuNWEzejhxcENUR1Uyd0ZqUGNnQ0VueUlmd1JMcExSYXd6RTBFdHJhaG1IYmppSW0taHdicGIzR2huWU1fakp3RVh3U0E?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "funding",
+"c": [
+"c-path-robotics"
+]
+},
+{
+"t": "Path Robotics Raises $300 Million at $2.45 Billion Valuation in Columbus-Led Round",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWGQ3QVVzbWNWSjhWbFhOQVJfZWZoaVdpSTdfZ0xROWJnbnM1MVFaTEtPc1RnTFNoMlAxN2Z1clZDT01PM2gxQWs1LVQ3YzNWVzNQd2VRbGpJNUV3OUJmcVhfZTFVM1REbExPY3JsVGgtT25KaHMtQ1RvcVVqSU5zWmJURjhwZjFLeGs0YllhTUY0QnhmaUs0WTdPYw?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "funding",
+"c": [
+"c-path-robotics"
+]
+},
+{
+"t": "Path Robotics Raises $300M at a $2.45 Billion Valuation to End the Welder Crunch",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSkNHZTk5a2d0cVlGQXFRcWRIQlBTM0NTUWRBbGM2UDExalBKM0RTQzBuMUJmbW5MYTNvZHdHMmpkZncwVWVGa2xFYl9PYTdPbWpMTzR3XzFsZzhWVVl3dzR1MnNIVXU2cFJ1NzRBUWhlZXJpNWNaMTF5aXppc09kTnhuVlc?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "funding",
+"c": [
+"c-path-robotics"
+]
+},
+{
+"t": "FORT Robotics Appoints Manisha Patel as CFO Ahead of Planned Nasdaq Listing",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzBJRFRROGd5MWJBN0VELXZndTZzUEJfTHZ3Y090dGVvSU93cDJ3RXpLaXAzelExODhxRGpFdVVNang0RnZ6RE0wcGxzSXZwZXFRWUNSTllxZUE0TnVJS0JUVnM4M1lZejNFcjhSUExUb3VSaGhFUkN5eG51Z29KeXc2TEV4ZXFUbVJjXzBQb2RmNFhPQzFZVFc1akFIRTRBaW41bl8waGZpMmcyN1Q0NFE2WVc?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ipo",
+"c": [
+"c-fort-robotics"
+]
+},
+{
+"t": "FORT Robotics names new CFO ahead of planned Nasdaq listing",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY21VMXA4a0NqT3Z0RHZXYnhWZVk2ci1jbU92NE81MTBwTlMtcjVEbzVSOHhESFZvbVdPWExhNzVKVDAwU3J4T0xvaDVpbkhVQndtOTlPeDBjUUNsRXYwVlNWNjcwMFJUSjl3NWVQQTRWWGEzLXJTdzhFblhKNXJMNDhJSnI3VlR6QjVNR196bXN0UU9JRjhUTmk2czE5a1hNaVlTaFRSdU40X3p4b1JEeVY1WllFOWs?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ipo",
+"c": [
+"c-fort-robotics"
+]
+},
+{
+"t": "Poland Buys Dozens of Ground Drones From ARX Robotics",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12YkhkS2hJLXRlbDlSTmJqMXI2bEtoaEd4d0ZuTVUtUkRvekdnR2ZBd3JQX0YtNTR5ZHdTT1NwQ1BncUJEYVN5TlJOZk5Oc2lVcjJZSko1UVh4MGFIWjdFSml1d3ppTncwVlhrRDY4VDQ?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ma",
+"c": [
+"c-arx-robotics"
 ]
 },
 {
@@ -1505,6 +1585,16 @@
 ]
 },
 {
+"t": "Cathie Wood buys $7 million in AMD stock following robotics acquisition",
+"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObEpEX3Y5WWZzeExMNU43NDlKY0szeER0VHhnV24zUkRNRUtWRU02NFlUdmhsME5ZaHpWdGRHUmJFa3dMNWhVeEVtUUtKdG56MTZ5QnJTUEQtUllvVDFKakVvXzQxT2hZdjhmOUZXN0FiUXZWRmMyY2hqRm1YdEgyeHhONHNIWHZ1SXlqdXdsZ1dMYjN1VWhiakpRdDZlSlBMMVF4Z1JSMWkwSmpFSjFMM0RlSEN2X1JnNzJiNXhpOUlzNS1zOWtHa1BR?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
+"k": "ma",
+"c": [
+"c-amd"
+]
+},
+{
 "t": "NTWO: Newbury Street II amends merger deal with Fort Robotics",
 "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX2tOUHdBUmhLTTk3alVVS0RUZjdjT2VzUXhTb3BsNFJ2aGk5ck1JemxPM2RKeENrbVp6Nkp0RlJ5N21fVExUSk80cXRwaUM3VkEyaW5tam5za3R5Y1IzUVh0a1NPWEZnVzl5YlJxTzZzS1hiN08weXpXYVE0alZiUXNRRVU5RFZZX0tjT1h2NXdjQ1p1cG40blBCVm5HY3lL?oc=5",
 "s": "Google News",
@@ -1544,6 +1634,16 @@
 "c": [
 "c-amd",
 "c-nvidia"
+]
+},
+{
+"t": "AMD Acquires Robotec.ai to Expand Robotics Simulation Capabilities",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdEdzMldPS29BejFmUXpqT2lLOXRaX0dXeUIwaFUyTVZyRXY1bm5VQ2g3SkhtODVmcmZQOENVdngyUFNGWmtOenh2bmY2MTg2R2NHNTh1UUhJanJrNERSWmxUWHd1MmlPVWVBMWZlWHJFMWpRNVpHNERmSjE3WDdaQUkwOTR3M0xTejFuZTBZdUpiWWFPdE1jQlJ6anZtaWU2SnNXcHYxVQ?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
+"k": "ma",
+"c": [
+"c-amd"
 ]
 },
 {
@@ -2105,6 +2205,16 @@
 "c": [
 "c-genesis-ai",
 "c-nvidia"
+]
+},
+{
+"t": "General-purpose robot maker Genesis AI reels in $500M at $3.5B valuation",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQckdfb3QxRjNERTJUQl95VE5vcjJHMng1UXdkTXBPMEVTN1NUREczWTdoM1NCMUlKckZNNUM4UXY5R09mWVd4RnlqZExhcXktekc4aVc5M3gtRzFUQTNSMHNCcU5PNnpyNlZtRHNRa1NVbThTalZiQS1EblpWYjZFRWxnQ0RlVC1NWXMxQmN2WjE2VE1jYmNxbWZYY0gzTVZwRFJCN3ZqQVdWSG8?oc=5",
+"s": "Google News",
+"d": "2026-11-17",
+"k": "funding",
+"c": [
+"c-genesis-ai"
 ]
 },
 {
@@ -5318,6 +5428,22 @@
 ],
 "candidates": [
 {
+"t": "MultiDyne buys Poland's SlideKamera, deepening camera-robotics push",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTC1MMVM1VXp5bW1FNlZWLUp4MTI4YlV1Yy1kcThJUGlYbVlXcV96ZDhoeWhHMThRVTcwRzJ1UWdDM3BPVFljU2FoT0ZYOXBSYzlvaHlJZ0ZJd0ZNcHVrYTRaQUpaWmplWkhsdlpFUUx4ZjBob1FiMktHTlBDWXZFbno0bm93Ujg4TF9mbDBjeUJ5VW9DMnFkcko0VW9PWnN0RUE?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ma",
+"c": []
+},
+{
+"t": "LatentWorlds Raises $31M Seed to Build the Modern Data Infrastructure Stack for Physical AI",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmllV2gzNFROS3NPTGlJbzktSndnVm5xbzZaRDJ2SWhmN0ZDcnpoVTFqUlVndG1URGpjRjJfSEFNNmlfNHVhWEFFdXZVaVNRWFBFellpTE1lblJzbUVBNXMtcVk3aDNqbG5UWHpyY25zaVNsV1RlcVU5ckh2bmpKS2pjUm1XS08zMHpNMExOZG5OdW53RW1WV0lTbzdTek5wSU1XRzA3Z0dqX1NsTjNMMkk4X1dEUXo5MUE?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "funding",
+"c": []
+},
+{
 "t": "Robotics startup Microagi in talks to raise over $100 million at $1.1 billion valuation",
 "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFFtWXA0R3FmaHBBWTA5S1FGVlpycS1HYm5WampreGdsZ1luNkRPVWtBOV9CZVVmT24wbE5CTDVNTzdkRlNxTVNHbEgtaUotRm8wSVRaajhWWHV0VGNVQzZqX3FIY0ZVWW9ZSWViZEFOS3NYMHg2eWpNaEtidG9xMTk4Y2Z4eW1l?oc=5",
 "s": "Google News",
@@ -5330,6 +5456,22 @@
 "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzNxOTNSVTlCRGtid0ZlSTBaLW0xalZ6VFVsX2xLQnRDOWR6OHVGUXFkWVBXdy1IeDVTQ3U1Y191bU5FZ0VFak4yLUgyZ0NrQWg4aFhLWVlQUjN3c3ctVXplVV8xVF9jVFA4QUlWMkNYenVqazhnY0lfR0xCTFBkbmlkaXB1NE9lekZMRC1lTnBQUElvRlJTOFFuMm04Sjc3cUltbVVwRnVMSWRYYVZxZVhnczh6RDVhdHc?oc=5",
 "s": "Google News",
 "d": "2026-12-09",
+"k": "ipo",
+"c": []
+},
+{
+"t": "Lei Jun-Backed Robotics Company Revives A-Share IPO Plan",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMWdpSVdPTVU3eEtQMnd2bnhacTdzTEh5djJmX2dOYnpDdkdncmFvR3h5YVhhcURCTVNfeE1yakRLeWtqOE5oaGZiYi12N0ZPUkhocjNDcWNsTndSVnlad1duNmIzNWEzdXF5QVJGaU5IRTBoUmVVaEVBYUNDVVlUeEkwRUpiNkpPRkdqcWM0WkxhNHJjM1NINTN0YzU1NjRDMVAzQkZ2VlM1MzNmcFV2UHp0M3k2dzdrTF9F?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ipo",
+"c": []
+},
+{
+"t": "Lunate’s Robotics ETF Leads ADX Fund Trading With AED 1.25 Million on Debut",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15ZDN1bTZMbnNNbVYySkNLdUJTczFzX2dpSXQ2Mm1SeFltWFNTNGVvTVdQdDc2c25aUjlrcnVOemVvOUZCX2pBak9Sd01aR2dTNnkzNEpId1Vqd2RUWmdraW1wa3prQi1YSVRvaWZR?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
 "k": "ipo",
 "c": []
 },
@@ -22584,10 +22726,10 @@
 "val_usd": null,
 "round_ym": "2025-08",
 "activity": {
-"n30": 13,
+"n30": 12,
 "n90": 19,
 "deals90": 7,
-"score": 24.99
+"score": 24.41
 }
 },
 {
@@ -22730,7 +22872,7 @@
 "n30": 0,
 "n90": 3,
 "deals90": 3,
-"score": 1.53
+"score": 1.5
 }
 },
 {
@@ -23208,6 +23350,16 @@
 "region": "us",
 "news": [
 {
+"t": "Ben Gvir vows protests  on steroid as Eisenkot ouster of Netanyahu nears",
+"u": "https://www.middleeasteye.net/live-blog/live-blog-update/ben-gvir-vows-protests-steroids-eisenkots-ouster-netanyahu-nears",
+"s": "middleeasteye.net",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
 "t": "In Syria , joyful crowds mark 2 years since Assad fall amid a stubborn economic reality",
 "u": "http://www.stardem.com/ap/world/in-syria-joyful-crowds-mark-2-years-since-assads-fall-amid-a-stubborn-economic-reality/article_30d58e51-bad1-5c76-aec9-8d4b3ca1250a.html",
 "s": "stardem.com",
@@ -23226,10 +23378,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 0.98
+"score": 1.93
 }
 },
 {
@@ -23382,7 +23534,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 4.85
+"score": 4.74
 }
 },
 {
@@ -23529,7 +23681,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 1.85
+"score": 1.8
 }
 },
 {
@@ -23665,7 +23817,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 3.0
+"score": 2.93
 }
 },
 {
@@ -23912,7 +24064,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.95
+"score": 0.93
 }
 },
 {
@@ -24409,7 +24561,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.01
+"score": 0.98
 }
 },
 {
@@ -24491,7 +24643,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.93
+"score": 2.86
 }
 },
 {
@@ -24646,7 +24798,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.95
+"score": 0.93
 },
 "key_people": [
 {
@@ -25423,7 +25575,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.85
+"score": 0.83
 }
 },
 {
@@ -25612,6 +25764,26 @@
 "founded": 2018,
 "news": [
 {
+"t": "FORT Robotics Appoints Manisha Patel as CFO Ahead of Planned Nasdaq Listing",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzBJRFRROGd5MWJBN0VELXZndTZzUEJfTHZ3Y090dGVvSU93cDJ3RXpLaXAzelExODhxRGpFdVVNang0RnZ6RE0wcGxzSXZwZXFRWUNSTllxZUE0TnVJS0JUVnM4M1lZejNFcjhSUExUb3VSaGhFUkN5eG51Z29KeXc2TEV4ZXFUbVJjXzBQb2RmNFhPQzFZVFc1akFIRTRBaW41bl8waGZpMmcyN1Q0NFE2WVc?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ipo",
+"c": [
+"c-fort-robotics"
+]
+},
+{
+"t": "FORT Robotics names new CFO ahead of planned Nasdaq listing",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY21VMXA4a0NqT3Z0RHZXYnhWZVk2ci1jbU92NE81MTBwTlMtcjVEbzVSOHhESFZvbVdPWExhNzVKVDAwU3J4T0xvaDVpbkhVQndtOTlPeDBjUUNsRXYwVlNWNjcwMFJUSjl3NWVQQTRWWGEzLXJTdzhFblhKNXJMNDhJSnI3VlR6QjVNR196bXN0UU9JRjhUTmk2czE5a1hNaVlTaFRSdU40X3p4b1JEeVY1WllFOWs?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ipo",
+"c": [
+"c-fort-robotics"
+]
+},
+{
 "t": "NTWO: Newbury Street II amends merger deal with Fort Robotics",
 "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX2tOUHdBUmhLTTk3alVVS0RUZjdjT2VzUXhTb3BsNFJ2aGk5ck1JemxPM2RKeENrbVp6Nkp0RlJ5N21fVExUSk80cXRwaUM3VkEyaW5tam5za3R5Y1IzUVh0a1NPWEZnVzl5YlJxTzZzS1hiN08weXpXYVE0alZiUXNRRVU5RFZZX0tjT1h2NXdjQ1p1cG40blBCVm5HY3lL?oc=5",
 "s": "Google News",
@@ -25670,25 +25842,15 @@
 "c": [
 "c-fort-robotics"
 ]
-},
-{
-"t": "FORT Robotics Announces New Board Members Ahead of Public Listing",
-"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaFRIWm1fTVRVRWRZVmJlREItR1hib0F4WURmWmpnSWJmQkQxY2lCWC1BODJlaXlXb0FUeWF5QlNGYVRwWXRUdndOdjExUGtTSUg5Q1VkWFBHODJmeklQRy1zSTVLa29vZFhqU2JpUzl4a1NKS1U1ZVBLaGRRZFl3NFg5R2wtdFhrQXlFX0Ztd0VfVXpJbUtsWE5VTEFFaWVETnVJ?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ipo",
-"c": [
-"c-fort-robotics"
-]
 }
 ],
 "val_usd": 556600000.0,
 "round_ym": "2026-11",
 "activity": {
-"n30": 7,
-"n90": 7,
-"deals90": 7,
-"score": 20.12
+"n30": 9,
+"n90": 9,
+"deals90": 9,
+"score": 25.52
 },
 "key_people": [
 {
@@ -26104,7 +26266,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.21
+"score": 0.2
 }
 },
 {
@@ -26666,15 +26828,25 @@
 "c-genesis-ai",
 "c-nvidia"
 ]
+},
+{
+"t": "General-purpose robot maker Genesis AI reels in $500M at $3.5B valuation",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQckdfb3QxRjNERTJUQl95VE5vcjJHMng1UXdkTXBPMEVTN1NUREczWTdoM1NCMUlKckZNNUM4UXY5R09mWVd4RnlqZExhcXktekc4aVc5M3gtRzFUQTNSMHNCcU5PNnpyNlZtRHNRa1NVbThTalZiQS1EblpWYjZFRWxnQ0RlVC1NWXMxQmN2WjE2VE1jYmNxbWZYY0gzTVZwRFJCN3ZqQVdWSG8?oc=5",
+"s": "Google News",
+"d": "2026-11-17",
+"k": "funding",
+"c": [
+"c-genesis-ai"
+]
 }
 ],
 "val_usd": 3000000000.0,
 "round_ym": "2025-07",
 "activity": {
-"n30": 7,
-"n90": 7,
-"deals90": 7,
-"score": 12.72
+"n30": 8,
+"n90": 8,
+"deals90": 8,
+"score": 14.19
 },
 "key_people": [
 {
@@ -27342,7 +27514,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 2,
-"score": 2.1
+"score": 2.05
 }
 },
 {
@@ -27547,10 +27719,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 1,
+"n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.5
+"score": 0.49
 }
 },
 {
@@ -27841,7 +28013,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.86
+"score": 2.8
 },
 "key_people": [
 {
@@ -28173,7 +28345,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.32
+"score": 0.31
 }
 },
 {
@@ -28298,7 +28470,7 @@
 "n30": 0,
 "n90": 3,
 "deals90": 0,
-"score": 0.91
+"score": 0.89
 }
 },
 {
@@ -28433,7 +28605,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.84
+"score": 0.82
 },
 "key_people": [
 {
@@ -28826,7 +28998,7 @@
 "n30": 4,
 "n90": 8,
 "deals90": 0,
-"score": 3.68
+"score": 3.6
 }
 },
 {
@@ -29647,7 +29819,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.45
+"score": 0.44
 }
 },
 {
@@ -30013,6 +30185,36 @@
 ],
 "news": [
 {
+"t": "Path Robotics Columbus Raises $300M at $2.45B Valuation",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHREQWNsWVgydXhhUXozTWtZYU5aRFhZZkthcGItS0g4YjczUnByQmF4aFhYSFNCS0NaSVloRXdzQTQ0UlE4cjVCQUw1aWQ4NVRTOFhzZEhsUXE2QXZuNWEzejhxcENUR1Uyd0ZqUGNnQ0VueUlmd1JMcExSYXd6RTBFdHJhaG1IYmppSW0taHdicGIzR2huWU1fakp3RVh3U0E?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "funding",
+"c": [
+"c-path-robotics"
+]
+},
+{
+"t": "Path Robotics Raises $300 Million at $2.45 Billion Valuation in Columbus-Led Round",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWGQ3QVVzbWNWSjhWbFhOQVJfZWZoaVdpSTdfZ0xROWJnbnM1MVFaTEtPc1RnTFNoMlAxN2Z1clZDT01PM2gxQWs1LVQ3YzNWVzNQd2VRbGpJNUV3OUJmcVhfZTFVM1REbExPY3JsVGgtT25KaHMtQ1RvcVVqSU5zWmJURjhwZjFLeGs0YllhTUY0QnhmaUs0WTdPYw?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "funding",
+"c": [
+"c-path-robotics"
+]
+},
+{
+"t": "Path Robotics Raises $300M at a $2.45 Billion Valuation to End the Welder Crunch",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSkNHZTk5a2d0cVlGQXFRcWRIQlBTM0NTUWRBbGM2UDExalBKM0RTQzBuMUJmbW5MYTNvZHdHMmpkZncwVWVGa2xFYl9PYTdPbWpMTzR3XzFsZzhWVVl3dzR1MnNIVXU2cFJ1NzRBUWhlZXJpNWNaMTF5aXppc09kTnhuVlc?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "funding",
+"c": [
+"c-path-robotics"
+]
+},
+{
 "t": "Path Robotics announces $300 million Series E Financing at $2.45 billion valuation to scale physical AI for manufacturing",
 "u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOSF9BUjJKN01FS2pyOGY4RkVBLU1UNnVCR3dmYmlWQl9FUlEzVXV2QjVGYXVhSUdXa29LNlp1VE0xLW5JNjJ0U0tLVEJMUTJwTzFWczJfdFRtLVluaFdGSFRIYUs0REtKQS1MSnozcTUzMlV2OWl1R1ZKM2daVTMtay1WV3I0aTBBTUEyWmw5OU4wQWRiQzNhdU1raDBqb0RXcXhubmtqT2hwNjc4Vk1FVDBvd3RxaEI5bkhxZ2pka05zVmt3aE5tZjY5ZFBaNS1IVEVnUkFBbmNjWllpZUx6eGlPdjhVdGs4SkJXUXNSV1g3Z0s1Z213YnNrenVMcktZV0pLNmh3TmRwT0dzREVXX1JLRQ?oc=5",
 "s": "Google News",
@@ -30026,10 +30228,10 @@
 "val_usd": 2450000000.0,
 "round_ym": "2026-11",
 "activity": {
-"n30": 1,
-"n90": 1,
-"deals90": 1,
-"score": 2.86
+"n30": 4,
+"n90": 4,
+"deals90": 4,
+"score": 11.59
 },
 "key_people": [
 {
@@ -30243,7 +30445,7 @@
 "n30": 3,
 "n90": 5,
 "deals90": 1,
-"score": 3.78
+"score": 3.69
 },
 "key_people": [
 {
@@ -30405,7 +30607,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.29
+"score": 0.28
 }
 },
 {
@@ -30552,10 +30754,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 1,
+"n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.64
+"score": 0.63
 }
 },
 {
@@ -30641,7 +30843,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.33
+"score": 0.32
 }
 },
 {
@@ -30815,7 +31017,7 @@
 "n30": 2,
 "n90": 5,
 "deals90": 0,
-"score": 1.99
+"score": 1.94
 }
 },
 {
@@ -30956,7 +31158,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.59
+"score": 0.57
 }
 },
 {
@@ -31074,7 +31276,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.5
+"score": 1.47
 }
 },
 {
@@ -31543,7 +31745,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.89
+"score": 0.87
 }
 },
 {
@@ -31895,7 +32097,7 @@
 "n30": 1,
 "n90": 8,
 "deals90": 0,
-"score": 2.33
+"score": 2.28
 }
 },
 {
@@ -32705,7 +32907,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.34
+"score": 1.31
 }
 },
 {
@@ -32781,7 +32983,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.78
+"score": 3.7
 },
 "key_people": [
 {
@@ -32923,7 +33125,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.91
+"score": 0.89
 }
 },
 {
@@ -33082,7 +33284,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.49
+"score": 0.48
 }
 },
 {
@@ -33698,7 +33900,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.07
+"score": 1.04
 }
 },
 {
@@ -34022,7 +34224,7 @@
 "n30": 1,
 "n90": 3,
 "deals90": 0,
-"score": 1.12
+"score": 1.1
 },
 "key_people": [
 {
@@ -34391,7 +34593,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 1,
-"score": 4.24
+"score": 4.14
 }
 },
 {
@@ -35849,7 +36051,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.75
+"score": 0.73
 },
 "key_people": [
 {
@@ -36371,7 +36573,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.93
+"score": 2.86
 },
 "key_people": [
 {
@@ -36530,7 +36732,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.47
+"score": 1.43
 }
 },
 {
@@ -36865,7 +37067,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 1.76
+"score": 1.72
 }
 },
 {
@@ -38064,7 +38266,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.93
+"score": 5.8
 }
 },
 {
@@ -40403,7 +40605,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.18
+"score": 0.17
 }
 },
 {
@@ -40698,7 +40900,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.89
+"score": 0.87
 }
 },
 {
@@ -40930,7 +41132,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 1,
-"score": 3.24
+"score": 3.17
 }
 },
 {
@@ -41060,7 +41262,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.34
+"score": 0.33
 }
 },
 {
@@ -41548,7 +41750,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.46
+"score": 0.45
 }
 },
 {
@@ -43837,7 +44039,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.43
+"score": 1.4
 }
 },
 {
@@ -44159,7 +44361,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.5
+"score": 1.47
 }
 },
 {
@@ -44876,7 +45078,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.5
+"score": 1.47
 }
 },
 {
@@ -46118,7 +46320,7 @@
 "n30": 3,
 "n90": 4,
 "deals90": 3,
-"score": 8.3
+"score": 8.12
 },
 "key_people": [
 {
@@ -48035,7 +48237,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.18
+"score": 1.15
 }
 },
 {
@@ -48852,7 +49054,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.82
+"score": 0.8
 }
 },
 {
@@ -49649,7 +49851,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 3.0
+"score": 2.93
 }
 },
 {
@@ -50125,7 +50327,7 @@
 "n30": 1,
 "n90": 4,
 "deals90": 0,
-"score": 1.23
+"score": 1.2
 }
 },
 {
@@ -50313,7 +50515,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.64
+"score": 0.63
 },
 "key_people": [
 {
@@ -50742,10 +50944,10 @@
 "val_usd": 1150000000.0,
 "round_ym": "2026-03",
 "activity": {
-"n30": 2,
+"n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.39
+"score": 1.36
 },
 "key_people": [
 {
@@ -51571,7 +51773,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.59
+"score": 0.57
 }
 },
 {
@@ -51989,7 +52191,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.59
+"score": 0.57
 }
 },
 {
@@ -52723,7 +52925,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.47
+"score": 0.46
 }
 },
 {
@@ -55409,7 +55611,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.47
+"score": 1.43
 }
 },
 {
@@ -55647,7 +55849,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.89
+"score": 0.87
 }
 },
 {
@@ -56170,6 +56372,16 @@
 ]
 },
 {
+"t": "Cathie Wood buys $7 million in AMD stock following robotics acquisition",
+"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObEpEX3Y5WWZzeExMNU43NDlKY0szeER0VHhnV24zUkRNRUtWRU02NFlUdmhsME5ZaHpWdGRHUmJFa3dMNWhVeEVtUUtKdG56MTZ5QnJTUEQtUllvVDFKakVvXzQxT2hZdjhmOUZXN0FiUXZWRmMyY2hqRm1YdEgyeHhONHNIWHZ1SXlqdXdsZ1dMYjN1VWhiakpRdDZlSlBMMVF4Z1JSMWkwSmpFSjFMM0RlSEN2X1JnNzJiNXhpOUlzNS1zOWtHa1BR?oc=5",
+"s": "Google News",
+"d": "2026-12-08",
+"k": "ma",
+"c": [
+"c-amd"
+]
+},
+{
 "t": "AMD Acquires Robotec.ai To Challenge NVIDIA In Physical AI",
 "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYmRad0NjLVlRUlUwREprTFZMN2k5VVBhLUdRZWcxc2xUYkxxQ0RkTlNjV1RZZkU2YnVFdDZHQ1h1TWw5T2o2cUVvXzhmR25nTzRqa2dsNkhQMEI1Umx3U3cxOTAxQk1xMEoyOWxhZVdjQzFYQ0pDTDhWUm9YZ0REMS16cF9iR3FpSnNBVzAyTQ?oc=5",
 "s": "Google News",
@@ -56189,17 +56401,6 @@
 "c": [
 "c-amd"
 ]
-},
-{
-"t": "AMD follows in Nvidia’s footsteps with Robotec.ai acquisition",
-"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGFDOFZ4eVFnMElIcVFmWW9PamIzMnBTOHZ0VWRmQzV1clgxVTIyM2V0R3A1UkJLSWJwZzNPQzNwSDJoWE1XQnlTRnpFSzZrY3JfTTh2YUJIbl9uVGFIX1o0V1AzWTRjbkxkclRhZ29jN2FRLVVfa1JaNXV0OUNyTGdESGFTcnlMSk9fd2NWS3F4bkdqcWhMbXI1LW93dFV0dDhIR0xlelhyZmlFaVBF?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd",
-"c-nvidia"
-]
 }
 ],
 "ticker": {
@@ -56210,10 +56411,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 16,
-"n90": 17,
-"deals90": 16,
-"score": 47.25
+"n30": 18,
+"n90": 19,
+"deals90": 18,
+"score": 51.9
 }
 },
 {
@@ -56334,7 +56535,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.5
+"score": 1.47
 }
 },
 {
@@ -56467,7 +56668,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.61
+"score": 2.55
 }
 },
 {
@@ -58517,7 +58718,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.5
+"score": 1.47
 }
 },
 {
@@ -61770,7 +61971,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.4
+"score": 0.39
 }
 },
 {
@@ -62086,14 +62287,25 @@
 }
 ],
 "founded": 2022,
-"news": [],
+"news": [
+{
+"t": "Poland Buys Dozens of Ground Drones From ARX Robotics",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12YkhkS2hJLXRlbDlSTmJqMXI2bEtoaEd4d0ZuTVUtUkRvekdnR2ZBd3JQX0YtNTR5ZHdTT1NwQ1BncUJEYVN5TlJOZk5Oc2lVcjJZSko1UVh4MGFIWjdFSml1d3ppTncwVlhrRDY4VDQ?oc=5",
+"s": "Google News",
+"d": "2026-12-09",
+"k": "ma",
+"c": [
+"c-arx-robotics"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2025-07",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 2.93
 }
 },
 {
@@ -62327,10 +62539,10 @@
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 16,
+"n30": 15,
 "n90": 33,
 "deals90": 8,
-"score": 31.8
+"score": 31.08
 }
 },
 {
@@ -65249,7 +65461,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.29
+"score": 0.28
 }
 },
 {
@@ -65311,7 +65523,18 @@
 }
 ],
 "founded": 2011,
-"news": [],
+"news": [
+{
+"t": "South Korea's Rainbow Robotics Jumps 7% as Samsung Partnership Structure Clarifies, Price Target Raised to approximately $520",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92dzFWTFJyWGpoZTRkTVpiclhfX2FkZ3l0WnlnVFRJbEVrS0sxYVlWeUN5SUNwcVdONDJRR2lzOVZIakZsZUlRODVyRHNFZWVoeWVGMlVxS0RnOXpCX3Y4TDdBZkowcm5XUnBVdHBxbHQwWmpCT2c?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "funding",
+"c": [
+"c-rainbow-robotics"
+]
+}
+],
 "ticker": {
 "tv": "KOSDAQ:277810",
 "parent": "",
@@ -65320,10 +65543,10 @@
 "val_usd": null,
 "round_ym": "2026-04",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 3.0
 }
 },
 {
@@ -65768,10 +65991,10 @@
 "val_usd": null,
 "round_ym": "2026-07",
 "activity": {
-"n30": 1,
+"n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.5
+"score": 0.49
 }
 },
 {
@@ -67656,7 +67879,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.45
+"score": 0.44
 }
 },
 {
@@ -68296,7 +68519,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.93
+"score": 2.86
 }
 },
 {

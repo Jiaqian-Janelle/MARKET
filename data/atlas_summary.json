@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "title": "From the Physical AI Atlas",
  "lead": "Our open market map tracks 480 companies and 991 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
  "link": "https://jiaqian-janelle.github.io/MARKET/",
@@ -145,51 +145,51 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "100",
+      "v": "114",
       "pct": 100,
       "hi": true
      },
      {
       "k": "Chips",
-      "v": "86",
-      "pct": 86,
+      "v": "92",
+      "pct": 81,
       "hi": false
      },
      {
       "k": "AI models",
-      "v": "51",
-      "pct": 51,
+      "v": "55",
+      "pct": 49,
       "hi": false
      },
      {
       "k": "Ecosystem",
-      "v": "4",
-      "pct": 4,
+      "v": "5",
+      "pct": 5,
       "hi": false
      },
      {
-      "k": "Materials",
-      "v": "1",
-      "pct": 1,
+      "k": "Energy",
+      "v": "3",
+      "pct": 3,
       "hi": false
      }
     ]
    },
    "foot": [
     {
-     "k": "Rokae Robotics (HKEX IPO 5 Months Prior, HK$14B Market Cap)…",
-     "v": "Listing · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oVDVITmxLbjFzREt1b1g0LUNEZjZWcUswY3M2NE9LVVdMSnlkTGhqbGZmS2RxTHRtZ3FTX1VKU3B6WTJHaDA0dmtvV3dST3VueGtV?oc=5"
+     "k": "South Korea's Rainbow Robotics Jumps 7% as Samsung Partnership…",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92dzFWTFJyWGpoZTRkTVpiclhfX2FkZ3l0WnlnVFRJbEVrS0sxYVlWeUN5SUNwcVdONDJRR2lzOVZIakZsZUlRODVyRHNFZWVoeWVGMlVxS0RnOXpCX3Y4TDdBZkowcm5XUnBVdHBxbHQwWmpCT2c?oc=5"
     },
     {
-     "k": "AMD Buys Warsaw Start-Up Robotec.ai to Take On Nvidia in Robot…",
-     "v": "M&A · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80RnpOcEh1VDV4RXFqQmhDZFVzNTZ5R3VRUnR6X3RNMklzbF9teWJVWThvTjZsYlliSWhaWmZNS3NOYWU5d2tPb0xsQnBiT2hlS3NqZXM4QkJTeXBGelkwcU9uSXlTWUg4?oc=5"
+     "k": "Path Robotics Columbus Raises $300M at $2.45B Valuation",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHREQWNsWVgydXhhUXozTWtZYU5aRFhZZkthcGItS0g4YjczUnByQmF4aFhYSFNCS0NaSVloRXdzQTQ0UlE4cjVCQUw1aWQ4NVRTOFhzZEhsUXE2QXZuNWEzejhxcENUR1Uyd0ZqUGNnQ0VueUlmd1JMcExSYXd6RTBFdHJhaG1IYmppSW0taHdicGIzR2huWU1fakp3RVh3U0E?oc=5"
     },
     {
-     "k": "AMD acquires Robotec.ai, challenges Nvidia's full-stack robotics…",
-     "v": "M&A · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSEx5VU1yUnNpblNaRE9sb1ptSVJuN0tyeGw3YjdOOFB5Q0FGZENGbVFYdUU1R2NqckVDZUNYcmtUOHRIVUcyS3JRQVRGbEprcExqTzlGOEZac1pJajB6TDB5M0VLTmN0SC1LcWx6b2wxa1BqMFJnNW9yZ0JSODFCRTdodVZkUUhPWmw3OU9SQXA?oc=5"
+     "k": "Path Robotics Raises $300 Million at $2.45 Billion Valuation in…",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWGQ3QVVzbWNWSjhWbFhOQVJfZWZoaVdpSTdfZ0xROWJnbnM1MVFaTEtPc1RnTFNoMlAxN2Z1clZDT01PM2gxQWs1LVQ3YzNWVzNQd2VRbGpJNUV3OUJmcVhfZTFVM1REbExPY3JsVGgtT25KaHMtQ1RvcVVqSU5zWmJURjhwZjFLeGs0YllhTUY0QnhmaUs0WTdPYw?oc=5"
     }
    ]
   }
