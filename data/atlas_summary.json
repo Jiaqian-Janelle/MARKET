@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "title": "From the Physical AI Atlas",
  "lead": "Our open market map tracks 480 companies and 991 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
  "link": "https://jiaqian-janelle.github.io/MARKET/",
@@ -145,26 +145,26 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "146",
+      "v": "154",
       "pct": 100,
       "hi": true
      },
      {
-      "k": "Chips",
-      "v": "94",
-      "pct": 64,
+      "k": "AI models",
+      "v": "130",
+      "pct": 84,
       "hi": false
      },
      {
-      "k": "AI models",
-      "v": "76",
-      "pct": 52,
+      "k": "Chips",
+      "v": "91",
+      "pct": 59,
       "hi": false
      },
      {
       "k": "Ecosystem",
       "v": "5",
-      "pct": 4,
+      "pct": 3,
       "hi": false
      },
      {
@@ -177,19 +177,19 @@
    },
    "foot": [
     {
+     "k": "Black Forest Labs acquires mimic robotics",
+     "v": "M&A · 2026-12",
+     "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/"
+    },
+    {
+     "k": "Black Forest Labs acquires mimic robotics , robot hands and all · Digg",
+     "v": "M&A · 2026-12",
+     "url": "https://digg.com/ai/d3e5hir9"
+    },
+    {
      "k": "Auterion raises $150M at a reported $1.75B valuation to unify…",
      "v": "Funding · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelBsMVo3RWlCOWtFaFV6VFAtTS1GamZMU1hlTm1fUjdwbUdKV19ycWd6UmVWOVhndFIzVjdtRGVHZzZQRjl2dDZfY1RxNk9uTHFFMnhFQ1BFWGg4cHozNDJyR2NPVUVZRWxPa3FxMUxEbjRxMXhweEZXQ3BzS0ZmUE5ncFBvMlk1blJMck5OMDhHZEhvMGNRaHJWNzRSelNfTnlyNTQtclpqcmhGM2prWElaQ2VFS283bEYxRTMzVDRGUnM?oc=5"
-    },
-    {
-     "k": "Robotics funding hit $4.05 billion in November as humanoid prices…",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeHpla1gzMnUtZVR1NVFjNWpUZ0sxNmZ5YXJuTGtscmtXNy1nS1hXNnNEcmpoMXBiTGVfbEVQd2YyTG5zZnVBYWRMYmRhSVUyZjhVeGN6MVBrRlprMHdrOXZFZi04ZXAtRldiT2FKdHNhUUtpcXphRXdmM0RtN3NmQU9NUV9CVFJWVDFiNXVoV3laUWIyR2puaE5OWEhGaDkza2xWOFlwdkxUeG1PSHZ2Q2dPVzVKWUc3TGg3aG8ybXB2U0JZQXo0MXc4OGZ5a2Ut?oc=5"
-    },
-    {
-     "k": "Black Forest Labs Acquires Robotics Firm to Challenge China",
-     "v": "M&A · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcWVTSWI3NWEyWkxxLVlfUWxtNmo3M0JiSG40d051UTdMVEFPVkVncjc4NVBIbzJrZmJHN1ozd2MyeHpsNXpwdEtzNFljYWtqOEN5X1hsTC03bmprclpZWTZOZzVzcTdhaHNXaVRqcDFoM0RiX190TlZZa3pybkplWWRuaXFGd2c5VDdEM0JPbUhUYmNRam5N?oc=5"
     }
    ]
   }

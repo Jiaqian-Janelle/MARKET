@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-11",
 "audit_as_of": "2026-12-10T08:37:36Z",
-"refreshed": "2026-12-11T03:49:30Z",
+"refreshed": "2026-12-11T04:44:17Z",
 "reviewed": "2026-12-06",
-"events": 157,
+"events": 205,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1315,6 +1315,218 @@
 ]
 },
 {
+"t": "Ginette Kolinka , France most prominent remaining survivor of Auschwitz , dies at 101",
+"u": "https://www.texarkanagazette.com/news/2026/dec/10/ginette-kolinka-frances-most-prominent-remaining/",
+"s": "texarkanagazette.com",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "大湾区最大AI顶会 ： 第二批嘉宾名单公布丨GAIR 2026",
+"u": "https://www.163.com/dy/article/LDQQJMOM05118HA4.html",
+"s": "163.com",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "逆势增长 中国外贸新动能从何而来 _ 广州日报大洋网",
+"u": "https://news.dayoo.com/china/202612/10/139997_55032566.htm",
+"s": "news.dayoo.com",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Τρεις σκύλοι - ρομπότ στη Δημοτική Αστυνομία Αθηνών για έρευνες",
+"u": "https://techblog.gr/gadgets/treis-skyloi-robot-sti-dimotiki-astynomia-athinon-gia-erevnes/",
+"s": "techblog.gr",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "İnsanlık adına rövanşı aldı : IShowSpeed , Boltu yenen insansı robotu solladı !",
+"u": "https://www.milliyet.com.tr/dunya/insanlik-adina-rovansi-aldi-ishowspeed-boltu-yenen-insansi-robotu-solladi-7719003",
+"s": "milliyet.com.tr",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "东博会帮助企业读懂AI  生意经 - 广西新闻网",
+"u": "http://www.gxnews.com.cn/staticpages/20261210/newgx6b1a89d3-22025087.shtml",
+"s": "gxnews.com.cn",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "广州9项工程荣获鲁班奖 ！ 白云站 、 南沙港四期 、 三馆合一  等上榜 _ 广州日报大洋网",
+"u": "https://news.dayoo.com/guangzhou/202612/10/139995_55032425.htm",
+"s": "news.dayoo.com",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "West Ferris hosting LEGO League robot challenge event : My North Bay Now",
+"u": "https://www.mynorthbaynow.com/121120/news/education/west-ferris-hosting-lego-league-robot-challenge-event/",
+"s": "mynorthbaynow.com",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "8 Most Ambitious Game Boy JRPGs",
+"u": "https://www.dualshockers.com/most-ambitious-game-boy-jrpgs/",
+"s": "dualshockers.com",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Black Forest Labs acquires mimic robotics , robot hands and all · Digg",
+"u": "https://digg.com/ai/d3e5hir9",
+"s": "digg.com",
+"d": "2026-12-10",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-hugging-face-lerobot",
+"c-mimic"
+]
+},
+{
+"t": "小米18 标准版发布 ， 多款可穿戴 、 智能家电集中亮相",
+"u": "https://mobile.zol.com.cn/1282/12822657.html",
+"s": "mobile.zol.com.cn",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "张奥平 ： 中央经济工作会议释放哪些关键信号 ？",
+"u": "https://stock.jrj.com.cn/2026/12/10215859450155.shtml",
+"s": "stock.jrj.com.cn",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Ευρώπη : Αλγόριθμοι - αφεντικά , ακραίοι καύσωνες και γήρανση - Η « τέλεια καταιγίδα » που απειλεί τους εργαζόμενους",
+"u": "https://www.in.gr/2026/12/10/economy/diethnis-oikonomia/eyropi-algorithmoi-afentika-akraioi-kaysones-kai-giransi-i-teleia-kataigida-pou-apeilei-tous-ergazomenous/",
+"s": "in.gr",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Φρουροί - ρομπότ περιπολούν στην Ελλάδα",
+"u": "https://www.kathimerini.gr/life/technology/564645418/froyroi-rompot-peripoloyn-stin-ellada/",
+"s": "kathimerini.gr",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Robots engage in real - world contest in east China",
+"u": "http://www.chinanationalnews.com/news/279495107/robots-engage-in-real-world-contest-in-east-china",
+"s": "chinanationalnews.com",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Jouets IA  : la haute - commissaire à lEnfance va saisir la Commission européenne et la Cnil , Amazon a déjà retiré des produits de la vente",
+"u": "https://www.sudouest.fr/france/jouets-ia-la-haute-commissaire-a-l-enfance-va-saisir-la-commission-europeenne-et-la-cnil-amazon-a-deja-retire-des-produits-de-la-vente-31865515.php",
+"s": "sudouest.fr",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "平安鼎越混合基金经理林清源 ： AI端侧2027年不是放量年而是验证年",
+"u": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsihi5370692.shtml",
+"s": "finance.sina.com.cn",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "一博科技 ( 301366 ): 一博科技投资者关系活动记录表 -- 2026年12月10日 - CFi . CN 中财网",
+"u": "http://www.cfi.net.cn/p20261210002627.html",
+"s": "cfi.net.cn",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Tech : A 142 billiárd forintos kérdés : a legnagyobb robotgyártókkal jön a GITEX World RobotiX",
+"u": "https://hvg.hu/tudomany/20261210_fizikai-ai-gitex-world-robotix-2027-bejelentes",
+"s": "hvg.hu",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "MANGO OFFICE получил премию ComNews Awards за проект в здравоохранении",
+"u": "https://telecom.cnews.ru/news/line/2026-12-10_mango_office_poluchil_premiyu_comnews",
+"s": "telecom.cnews.ru",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Elite Magazin ➤ Trotz Automatisierung bleiben Menschen wichtig",
+"u": "https://www.topagrar.com/rind/news/kommentar-automatisierung-nur-mit-menschen-20030570.html",
+"s": "topagrar.com",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
 "t": "Auterion raises $150M at a reported $1.75B valuation to unify military drones on one open platform",
 "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelBsMVo3RWlCOWtFaFV6VFAtTS1GamZMU1hlTm1fUjdwbUdKV19ycWd6UmVWOVhndFIzVjdtRGVHZzZQRjl2dDZfY1RxNk9uTHFFMnhFQ1BFWGg4cHozNDJyR2NPVUVZRWxPa3FxMUxEbjRxMXhweEZXQ3BzS0ZmUE5ncFBvMlk1blJMck5OMDhHZEhvMGNRaHJWNzRSelNfTnlyNTQtclpqcmhGM2prWElaQ2VFS283bEYxRTMzVDRGUnM?oc=5",
 "s": "Google News",
@@ -1450,6 +1662,66 @@
 ]
 },
 {
+"t": "创新既要  造锤子 ， 也要  找钉子 （ 人民时评 ） |机器人",
+"u": "https://www.163.com/dy/article/LDP5C67V0514R9M0.html",
+"s": "163.com",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Ginette Kolinka , France most prominent remaining survivor of Auschwitz , dies at 101",
+"u": "https://www.wsls.com/news/world/2026/12/09/ginette-kolinka-frances-most-prominent-remaining-survivor-of-auschwitz-dies-at-101/",
+"s": "wsls.com",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "GPT - 6 . 3猛龙出洞 ！ OpenAl首曝下一代内部模型 ， 跑分惊人",
+"u": "https://www.163.com/dy/article/LDP5UB1M0511ABV6.html",
+"s": "163.com",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Amazon начал испытания шагающего робота - курьера :: Новости дня / ВЗГЛЯД",
+"u": "https://vz.ru/news/2026/12/10/1486869.html",
+"s": "vz.ru",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Women clean America homes . AI robots could take their jobs . – 106 . 7 The Eagle",
+"u": "https://www.eaglesanantonio.com/news/women-clean-americas/TWTFSSQ2MM3YZBZSZM7ICJFTPU/",
+"s": "eaglesanantonio.com",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Women clean America homes . AI robots could take their jobs . – Hits 105 . 3 San Antonio Hottest Music",
+"u": "https://www.hits1053sanantonio.com/news/women-clean-americas/TWTFSSQ2MM3YZBZSZM7ICJFTPU/",
+"s": "hits1053sanantonio.com",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
 "t": "Ben Gvir vows protests  on steroid as Eisenkot ouster of Netanyahu nears",
 "u": "https://www.middleeasteye.net/live-blog/live-blog-update/ben-gvir-vows-protests-steroids-eisenkots-ouster-netanyahu-nears",
 "s": "middleeasteye.net",
@@ -1457,6 +1729,106 @@
 "k": "news",
 "c": [
 "c-ouster"
+]
+},
+{
+"t": "Estudiantes del Conalep Veracruz exhiben proyectos tecnológicos y ambientales",
+"u": "https://www.eldictamen.mx/estudiantes-del-conalep-veracruz-exhiben-proyectos-tecnologicos-y-ambientales/",
+"s": "eldictamen.mx",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Misalignment  Failure : How AI Firms Coopt Safety , Security",
+"u": "https://www.bankinfosecurity.com/misalignment-failure-how-ai-firms-coopt-safety-security-a-33657",
+"s": "bankinfosecurity.com",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "湖北 ： 科技保险为创新撑起  防护伞",
+"u": "https://baijiahao.baidu.com/s?id=1883996743446418786",
+"s": "baijiahao.baidu.com",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+"u": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+"s": "techcrunch.com",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Robots para repartos ya están funcionando en Austin",
+"u": "https://www.telemundo40.com/noticias/texas/robots-para-repartos-amazon-ya-funcionan-austin-texas/2562817/",
+"s": "telemundo40.com",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "3个月36篇 ！ 港中文等18校综述 ： 视频模型集体变 「 生成式渲染器 」",
+"u": "https://www.163.com/dy/article/LDP5VI6N0511ABV6.html",
+"s": "163.com",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Ginette Kolinka , France most prominent remaining survivor of Auschwitz , dies at 101 | World",
+"u": "http://www.cecildaily.com/ap/world/ginette-kolinka-france-s-most-prominent-remaining-survivor-of-auschwitz-dies-at-101/article_5c7053d0-a12f-5995-b60e-9cf81f890785.html",
+"s": "cecildaily.com",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "OpenAI 在 ChatGPT 中上线新的干预机制 ， 可自动发出警告并终止有害对话",
+"u": "https://finance.sina.com.cn/tech/digi/2026-12-10/doc-inkcqznp5976780.shtml",
+"s": "finance.sina.com.cn",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Ugh : AI Agents Now Allegedly Communicating In Language Unintelligible to Humans",
+"u": "https://sfist.com/2026/12/09/ugh-ai-agents-now-allegedly-communicating-in-language-unintelligible-to-humans/",
+"s": "sfist.com",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Premji Invest names Ravi Kiran Vadapally as successor to Kurien",
+"u": "https://americanbazaaronline.com/2026/12/09/premji-invest-names-ravi-kiran-vadapally-as-successor-to-kurien-494254/",
+"s": "americanbazaaronline.com",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
 ]
 },
 {
@@ -1550,6 +1922,46 @@
 ]
 },
 {
+"t": "La Cina produce quasi un terzo di tutto",
+"u": "https://www.ilpost.it/2026/12/09/la-cina-produce-quasi-un-terzo-di-tutto/",
+"s": "ilpost.it",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "אייפד על זרוע רובוטית : ההימור הגדול הבא של אפל",
+"u": "https://www.ynet.co.il/digital/technews/article/rke1r28xml",
+"s": "ynet.co.il",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "韧性强 活力足 透视前11个月我国外贸成绩单",
+"u": "http://news.china.com.cn/2026-12/09/content_118806612.shtml",
+"s": "news.china.com.cn",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Bee Eclipse Review : A $100 AI Note - Taker With Lots Of Room For Improvement",
+"u": "https://www.engadget.com/2340613/bee-eclipse-review-ai-note-taker-with-room-to-improve/",
+"s": "engadget.com",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
 "t": "FORT Robotics names new CFO ahead of planned Nasdaq listing",
 "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY21VMXA4a0NqT3Z0RHZXYnhWZVk2ci1jbU92NE81MTBwTlMtcjVEbzVSOHhESFZvbVdPWExhNzVKVDAwU3J4T0xvaDVpbkhVQndtOTlPeDBjUUNsRXYwVlNWNjcwMFJUSjl3NWVQQTRWWGEzLXJTdzhFblhKNXJMNDhJSnI3VlR6QjVNR196bXN0UU9JRjhUTmk2czE5a1hNaVlTaFRSdU40X3p4b1JEeVY1WllFOWs?oc=5",
 "s": "Google News",
@@ -1609,6 +2021,77 @@
 "c": [
 "c-amd",
 "c-nvidia"
+]
+},
+{
+"t": "Si apre il portellone del bus Studentessa di 21 anni cade e viene investita",
+"u": "https://www.zazoom.it/2026-12-09/si-apre-il-portellone-del-bus-studentessa-di-21-anni-cade-e-viene-investita/20031964/",
+"s": "zazoom.it",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "开源鸿蒙的六年 ， 与它的下一站 _ 记者观察 _ 智能制造新闻 _ 新闻 _ e - works数字化企业网",
+"u": "https://news.e-works.net.cn/category912/news142015.htm",
+"s": "news.e-works.net.cn",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "니어솔루션 ,  2026 물류상생 Meet - up  기술경진대회서 우수상 받아",
+"u": "https://biz.heraldcorp.com/article/10964325",
+"s": "biz.heraldcorp.com",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "十年筑基 ， 中国网谷  何以成谷 ？ - 即时新闻",
+"u": "http://news.fjsen.com/2026-12/09/content_32296469.htm",
+"s": "news.fjsen.com",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "DeepSeek开源推理代码叠加黄仁勋复职 ， 人工智能ETF易方达 （ 159819 ） 催化不断",
+"u": "https://fund.jrj.com.cn/2026/12/09135659428321.shtml",
+"s": "fund.jrj.com.cn",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-deepseek",
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "【 物理AI 】 低开高走 ！ 机器人ETF招商 ( 560770 ) 被连买3日 ， 盘中延续升势 ！ 恒立液压 、 拓普集团领衔",
+"u": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpici6360846.shtml",
+"s": "finance.sina.com.cn",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Promocja na małe AGD w Lidlu . Air fryer i robot planetarny w nowych cenach",
+"u": "https://www.komputerswiat.pl/dom/agd/promocja-na-male-agd-w-lidlu-air-fryer-i-robot-planetarny-w-nowych-cenach/2g0bv8m",
+"s": "komputerswiat.pl",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
 ]
 },
 {
@@ -3933,17 +4416,6 @@
 ]
 },
 {
-"t": "Meta buys robotics startup to bolster its humanoid AI ambitions",
-"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUJmZHFfZ2R5UmJ1cHc5dEdrWEFJWjNTYkRpUk5tdjRSQnZGaWNITWlMZVdrWHVsc3RPUzNzTXNqUmdMS210MmozTWhkSFRwdjVYUTdydmVyeVFFMEd1WVRQVVZCbFdxYkdza1VFajdnNWlEVkRfQ2lTZ09rNTNKa1VKS1RiV3lkVWd0ZGZXSll3REs5WWlDMVBWSDFLbkU?oc=5",
-"s": "Google News",
-"d": "2026-05-01",
-"k": "ma",
-"c": [
-"c-humanoid-skl-robotics",
-"c-meta"
-]
-},
-{
 "t": "Physical Intelligence: Series C ~$1.05B at ~$11B",
 "u": "https://aiweekly.co/alerts/physical-intelligence-lines-up-1b-round-at-20b-nearly-doubling-may-valuation",
 "s": "Atlas record · V",
@@ -5044,16 +5516,6 @@
 "rec": true
 },
 {
-"t": "Israeli drone company XTEND secures extension to $70 million Series B funding",
-"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzSVV1ZTNvWUpFQ2NHOFlQM21teC16QVhmM3hQUFgzOVBsZWJtdmhqMVQzYnFYSk9ibTc2YjRGdXJqY0M3NmkyM3hUZUVDdUpxZWRKLWNyVk90ekND?oc=5",
-"s": "Google News",
-"d": "2025-07-20",
-"k": "funding",
-"c": [
-"c-xtend"
-]
-},
-{
 "t": "Genesis AI: $105M seed",
 "u": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/",
 "s": "Atlas record · V",
@@ -5307,16 +5769,6 @@
 "rec": true
 },
 {
-"t": "Serve Robotics Acquires Autocado-Maker Vebu",
-"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaFJFX3ZoWmJXZGREdVJrdzVXRDF6azl1VGgwUEQ4OXdJeUtheDVzWGlEU2xtTE5Xbmk4V204Mm4wMEJ2cDJDaDFWYTUtN0d0OFNFS2E5SElwNDdGSWZWeGktMFpiNzJxMFRwWkVKOEw4VzlqWkktLUlmSXVfTXFtY3JKSGk?oc=5",
-"s": "Google News",
-"d": "2024-11-08",
-"k": "ma",
-"c": [
-"c-serve-robotics"
-]
-},
-{
 "t": "Roboflow: $40M Series B",
 "u": "https://roboflow.com/blog/series-b",
 "s": "Atlas record · V",
@@ -5449,16 +5901,6 @@
 "rec": true
 },
 {
-"t": "Collaborative Robotics Raises $100 Million in Series B Funding",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOUNvV0h3VUM0Y0l4Z29zNFZWMEczdHg0aVA0TDg4V2ZsZEtjeEdwOEdtRWh4QXM5Ml9oeGFDUGhXRE1aWVhMWVhka1R6NU9tYThLVkhQdUZHYW14eDhDa1BSa2E2NjBiRkd5Z3RUTnZ4djJoUXhkWjZtRmVFbnhwZVdFNmhudjlXQmduQy1Xa21jMFVXd1hXd3VmNWlyMlNCV1B1MHdCbFRBcHdlWjdWVTkyU2d4cklV?oc=5",
-"s": "Google News",
-"d": "2024-04-10",
-"k": "funding",
-"c": [
-"c-collaborative-robotics"
-]
-},
-{
 "t": "Collaborative Robotics: $100M Series B",
 "u": "https://robotics247.com/article/cobot_raises_100_million_series_b_capital",
 "s": "Atlas record · V",
@@ -5567,16 +6009,6 @@
 "c-dusty-robotics"
 ],
 "rec": true
-},
-{
-"t": "Built Robotics Raises $64M to Transform Excavators into Robots",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU1E0MlZsSzJLQlJ5TnUtbTl1ek85TTNVdXhkakFBTVQ0aFhoZDhCbW95VlpKd3lYOTZoeC1ubjVQYVRkbjM0cno3OC0wc0dsSVVYbFZHeFFWSVZmeG53SnFtNXhwYUR4NDhVdFEtSi1Qb0VfVlBfT0RobnpzZV9lR3JUbldHVlRRczBRTm9lOW4xb0EwMTJmY2U1dnlsRThfOFlaU0pWRDRDem10MUVzVXJ4RktySWJJ?oc=5",
-"s": "Google News",
-"d": "2022-04-07",
-"k": "funding",
-"c": [
-"c-built-robotics"
-]
 },
 {
 "t": "Built Robotics: $64M Series C",
@@ -24731,42 +25163,93 @@
 "founded": 2016,
 "news": [
 {
-"t": "There’s a lot of open-source robotics data all of a sudden",
-"u": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-"s": "TechCrunch Robotics",
-"d": "2026-12-01",
+"t": "Ginette Kolinka , France most prominent remaining survivor of Auschwitz , dies at 101",
+"u": "https://www.texarkanagazette.com/news/2026/dec/10/ginette-kolinka-frances-most-prominent-remaining/",
+"s": "texarkanagazette.com",
+"d": "2026-12-10",
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
 ]
 },
 {
-"t": "Video Friday: Life’s Better With a Little Robot Goose",
-"u": "https://spectrum.ieee.org/video-friday-goose-household-robots",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-09-25",
+"t": "大湾区最大AI顶会 ： 第二批嘉宾名单公布丨GAIR 2026",
+"u": "https://www.163.com/dy/article/LDQQJMOM05118HA4.html",
+"s": "163.com",
+"d": "2026-12-10",
 "k": "news",
 "c": [
-"c-amazon",
-"c-astribot",
-"c-boston-dynamics",
-"c-hugging-face-lerobot",
-"c-humanoid-skl-robotics",
-"c-limx-dynamics",
-"c-pickle-robot",
-"c-skydio",
-"c-unitree-robotics",
-"c-universal-robots-teradyne-robotics"
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "逆势增长 中国外贸新动能从何而来 _ 广州日报大洋网",
+"u": "https://news.dayoo.com/china/202612/10/139997_55032566.htm",
+"s": "news.dayoo.com",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Τρεις σκύλοι - ρομπότ στη Δημοτική Αστυνομία Αθηνών για έρευνες",
+"u": "https://techblog.gr/gadgets/treis-skyloi-robot-sti-dimotiki-astynomia-athinon-gia-erevnes/",
+"s": "techblog.gr",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "İnsanlık adına rövanşı aldı : IShowSpeed , Boltu yenen insansı robotu solladı !",
+"u": "https://www.milliyet.com.tr/dunya/insanlik-adina-rovansi-aldi-ishowspeed-boltu-yenen-insansi-robotu-solladi-7719003",
+"s": "milliyet.com.tr",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "东博会帮助企业读懂AI  生意经 - 广西新闻网",
+"u": "http://www.gxnews.com.cn/staticpages/20261210/newgx6b1a89d3-22025087.shtml",
+"s": "gxnews.com.cn",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "广州9项工程荣获鲁班奖 ！ 白云站 、 南沙港四期 、 三馆合一  等上榜 _ 广州日报大洋网",
+"u": "https://news.dayoo.com/guangzhou/202612/10/139995_55032425.htm",
+"s": "news.dayoo.com",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "West Ferris hosting LEGO League robot challenge event : My North Bay Now",
+"u": "https://www.mynorthbaynow.com/121120/news/education/west-ferris-hosting-lego-league-robot-challenge-event/",
+"s": "mynorthbaynow.com",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
 ]
 }
 ],
 "val_usd": null,
 "round_ym": null,
 "activity": {
-"n30": 1,
-"n90": 2,
-"deals90": 0,
-"score": 0.96
+"n30": 49,
+"n90": 50,
+"deals90": 1,
+"score": 49.22
 }
 },
 {
@@ -31934,6 +32417,18 @@
 ]
 },
 {
+"t": "Black Forest Labs acquires mimic robotics , robot hands and all · Digg",
+"u": "https://digg.com/ai/d3e5hir9",
+"s": "digg.com",
+"d": "2026-12-10",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-hugging-face-lerobot",
+"c-mimic"
+]
+},
+{
 "t": "Black Forest Labs buys mimic in Europe's largest robotics-startup deal",
 "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYjlhR1NCdGhUM1psR1dQTWpuckJEcVFoOXQ2OVl6VmZsNjhOTG51Rl83cTl2TWM2SmNZZlBIS0piZndwQ1lLM29uZ1Q0SUJBTlZmVmlpYnhGeHFEYXZ1TzhfOG5mUHpFU2hoSHVvYzZBNThab2dTM2NSWHlKLVVRUFRfb21xS3hfMXU0eV9iSmt4bzViYnd1YTRMTmsxX2VaV2RJUWctNA?oc=5",
 "s": "Google News",
@@ -31998,25 +32493,15 @@
 "c-boston-dynamics",
 "c-mimic"
 ]
-},
-{
-"t": "Barbara Mazzolai Wants to Build a New Field of Robotics",
-"u": "https://spectrum.ieee.org/sustainability-robotics-barbara-mazzolai",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-09-22",
-"k": "news",
-"c": [
-"c-mimic"
-]
 }
 ],
 "val_usd": null,
 "round_ym": "2025-11",
 "activity": {
-"n30": 7,
-"n90": 8,
-"deals90": 6,
-"score": 18.44
+"n30": 8,
+"n90": 9,
+"deals90": 7,
+"score": 21.37
 }
 },
 {
@@ -38543,6 +39028,17 @@
 "founded": 2023,
 "news": [
 {
+"t": "DeepSeek开源推理代码叠加黄仁勋复职 ， 人工智能ETF易方达 （ 159819 ） 催化不断",
+"u": "https://fund.jrj.com.cn/2026/12/09135659428321.shtml",
+"s": "fund.jrj.com.cn",
+"d": "2026-12-09",
+"k": "news",
+"c": [
+"c-deepseek",
+"c-hugging-face-lerobot"
+]
+},
+{
 "t": "DeepSeek reportedly takes small stake in months-old robotics startup, widening its embodied AI bets",
 "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEwtNi1scDduMWZoSG9WVWlvbzRUX3ptMWxKUkk0Yy00cUl1aTMyMTYtTEIzM2haemF1YmJleExUMXJyb1hWNEsyNzlYMjN3Qklkb0t1NENBUUVfX3ZNa2hZNUNKZ1NGTUt4V0dsdEtoWHU1MmZhN3d4WVNPVHRnSTRtcVVCenZCVkE?oc=5",
 "s": "Google News",
@@ -38566,10 +39062,10 @@
 "val_usd": 50000000000.0,
 "round_ym": "2026-06",
 "activity": {
-"n30": 2,
-"n90": 2,
+"n30": 3,
+"n90": 3,
 "deals90": 2,
-"score": 5.66
+"score": 6.62
 }
 },
 {
@@ -61731,6 +62227,18 @@
 ]
 },
 {
+"t": "Black Forest Labs acquires mimic robotics , robot hands and all · Digg",
+"u": "https://digg.com/ai/d3e5hir9",
+"s": "digg.com",
+"d": "2026-12-10",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-hugging-face-lerobot",
+"c-mimic"
+]
+},
+{
 "t": "Black Forest Labs Acquires Robotics Firm to Challenge China",
 "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcWVTSWI3NWEyWkxxLVlfUWxtNmo3M0JiSG40d051UTdMVEFPVkVncjc4NVBIbzJrZmJHN1ozd2MyeHpsNXpwdEtzNFljYWtqOEN5X1hsTC03bmprclpZWTZOZzVzcTdhaHNXaVRqcDFoM0RiX190TlZZa3pybkplWWRuaXFGd2c5VDdEM0JPbUhUYmNRam5N?oc=5",
 "s": "Google News",
@@ -61799,10 +62307,10 @@
 "val_usd": 3250000000.0,
 "round_ym": "2025-12",
 "activity": {
-"n30": 7,
-"n90": 7,
-"deals90": 7,
-"score": 20.52
+"n30": 8,
+"n90": 8,
+"deals90": 8,
+"score": 23.45
 }
 },
 {
