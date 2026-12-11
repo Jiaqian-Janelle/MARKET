@@ -44,10 +44,10 @@
 "refreshed": "2026-12-11T11:16:41Z",
 "reviewed": "2026-12-06",
 "events": 228,
-"companies": 480,
-"investors": 991,
+"companies": 481,
+"investors": 992,
 "corporates": 90,
-"edges": 2010
+"edges": 2012
 },
 "layers": [
 {
@@ -875,12 +875,13 @@
 "name": "Industrial arms and cobots",
 "desc": "",
 "group": "machines",
-"count": 21,
+"count": 22,
 "us": 4,
 "stages": {
 "late": 9,
 "public": 6,
 "acq": 3,
+"undisc": 1,
 "pipeline": 1,
 "early": 1,
 "seed": 1
@@ -34789,6 +34790,50 @@
 },
 "val_usd": null,
 "round_ym": "2026-03",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-aitu-zhiyuan-embodied-intelligence",
+"name": "Aitu Zhiyuan Embodied Intelligence (艾图智元)",
+"layer": "industrial_cobots",
+"hq": "Hangzhou, China",
+"us": false,
+"round": "Joint venture registered · Jun 2026 (no external round disclosed)",
+"valuation": "—",
+"investors_raw": "AgiBot, Jack Technology",
+"desc": "AgiBot and Jack Technology joint venture for embodied-AI and industrial robots. Registered business scope covers R&D, manufacture and sale of intelligent and industrial robots. Shareholders are 智元创新（上海）科技股份有限公司 and 艾图（浙江）智能缝制科技有限公司 (a Jack Technology unit, SSE 603337). Legal representative 张瀚文",
+"status": "c",
+"status_label": "Closed round",
+"website": "—",
+"stage": "undisc",
+"stage_label": "Undisclosed",
+"profile": {},
+"sources": [
+[
+"Securities Daily via Sina Finance — 艾图智元具身智能科技（杭州）有限公司成立 (2026-06-08)",
+"https://finance.sina.com.cn/jjxw/2026-06-08/doc-iniasscn8707654.shtml"
+],
+[
+"Huxiu — 智元机器人、杰克科技成立具身智能科技公司 (2026-06-08)",
+"https://www.huxiu.com/moment/1252425.html"
+]
+],
+"tags": [],
+"verify": "V",
+"audit_note": "",
+"std": "ISO 8373 / IFR: industrial robot",
+"group": "machines",
+"old_layer": "industrial",
+"tier": "other",
+"region": "cn",
+"news": [],
+"val_usd": null,
+"round_ym": "2026-06",
 "activity": {
 "n30": 0,
 "n90": 0,
@@ -76409,6 +76454,33 @@
 }
 },
 {
+"id": "i-jack-technology",
+"name": "Jack Technology",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
+},
+{
 "id": "i-tether",
 "name": "Tether",
 "kind": "fund",
@@ -100125,6 +100197,20 @@
 "note": ""
 },
 {
+"s": "c-agibot",
+"t": "c-aitu-zhiyuan-embodied-intelligence",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-jack-technology",
+"t": "c-aitu-zhiyuan-embodied-intelligence",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
 "s": "i-tether",
 "t": "c-neura-robotics",
 "type": "lead",
@@ -113352,6 +113438,14 @@
 [
 "Stock Analysis — Estun Automation quarterly income statement",
 "https://stockanalysis.com/quote/she/002747/financials/?p=quarterly"
+],
+[
+"Securities Daily via Sina Finance — 艾图智元具身智能科技（杭州）有限公司成立 (2026-06-08)",
+"https://finance.sina.com.cn/jjxw/2026-06-08/doc-iniasscn8707654.shtml"
+],
+[
+"Huxiu — 智元机器人、杰克科技成立具身智能科技公司 (2026-06-08)",
+"https://www.huxiu.com/moment/1252425.html"
 ],
 [
 "The Next Web — NEURA raises up to $1.4B, Tether leads (2026-06-10)",

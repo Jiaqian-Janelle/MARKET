@@ -132,6 +132,12 @@ NEW = [
            'Leading Chinese industrial-robot maker; Chinese brands are gaining share at home and exporting (IFR, Sep 2026). For comparison only',
            'p', 'estun.com', 'public'],
       src=[('IFR — Exciting times for robot suppliers (2026-09-28)', 'https://ifr.org/post/exciting-times-for-robot-suppliers')]),
+ dict(row=['Aitu Zhiyuan Embodied Intelligence (艾图智元)', 'industrial', 'Hangzhou, China', 0, 'Joint venture registered · Jun 2026 (no external round disclosed)', '—',
+           'AgiBot, Jack Technology',
+           'AgiBot and Jack Technology joint venture for embodied-AI and industrial robots; registered business scope covers R&D, manufacture and sale of intelligent and industrial robots. Shareholders are 智元创新（上海）科技股份有限公司 and 艾图（浙江）智能缝制科技有限公司 (a Jack Technology unit, SSE 603337); legal representative 张瀚文',
+           'c', '—', 'undisc'],
+      src=[('Securities Daily via Sina Finance — 艾图智元具身智能科技（杭州）有限公司成立 (2026-06-08)', 'https://finance.sina.com.cn/jjxw/2026-06-08/doc-iniasscn8707654.shtml'),
+           ('Huxiu — 智元机器人、杰克科技成立具身智能科技公司 (2026-06-08)', 'https://www.huxiu.com/moment/1252425.html')]),
  # ---------------- humanoid ----------------
  dict(row=['NEURA Robotics', 'humanoid', 'Metzingen, Germany', 0, 'Series C up to $1.4B · Jun 2026 (Tether lead)', '~$7B (Bloomberg)',
            'Tether (lead), Qualcomm, Amazon, NVIDIA, Bosch, Schaeffler, European Investment Bank, imec.xpand, Lingotto Horizon, InterAlpen Partners, XMAQUINA',
@@ -200,7 +206,7 @@ VERIFY = {
     'Harmonic Drive Systems': 'B', 'Leaderdrive (绿的谐波)': 'S', 'Nabtesco': 'B', 'Schaeffler': 'S',
     'Hesai Group': 'S', 'RealSense': 'V', 'Orbbec (奥比中光)': 'B', 'Sharpa': 'U', 'Inspire Robots (因时机器人)': 'S',
     'Jabil': 'B', 'Foxconn (Hon Hai)': 'B', 'FANUC': 'S', 'ABB Robotics': 'S', 'Yaskawa Electric': 'B', 'KUKA': 'B',
-    'Universal Robots (Teradyne Robotics)': 'S', 'Estun Automation (埃斯顿)': 'B', 'NEURA Robotics': 'S', 'LimX Dynamics (逐际动力)': 'V',
+    'Universal Robots (Teradyne Robotics)': 'S', 'Estun Automation (埃斯顿)': 'B', 'Aitu Zhiyuan Embodied Intelligence (艾图智元)': 'V', 'NEURA Robotics': 'S', 'LimX Dynamics (逐际动力)': 'V',
     'BitRobot (FrodoBots Lab)': 'C', 'peaq': 'U', 'XMAQUINA': 'S',
     'Mila (Quebec AI Institute)': 'V', 'LawZero (Yoshua Bengio)': 'C', 'Horizon Robotics (地平线)': 'V', 'XPENG Robotics (IRON)': 'V',
 }
@@ -267,7 +273,7 @@ CORE = [
  'Physical Intelligence', 'Skild AI', 'FieldAI', 'Genesis AI', 'Generalist AI', 'Mind Robotics', 'Dyna Robotics', 'Project Prometheus',
  'Intrinsic', 'Viam', 'Formic', 'Vention',
  # robots
- 'FANUC', 'ABB Robotics', 'KUKA', 'Universal Robots (Teradyne Robotics)', 'Estun Automation (埃斯顿)',
+ 'FANUC', 'ABB Robotics', 'KUKA', 'Universal Robots (Teradyne Robotics)', 'Estun Automation (埃斯顿)', 'Aitu Zhiyuan Embodied Intelligence (艾图智元)',
  'Figure AI', 'Tesla Optimus', 'Agility Robotics', 'Apptronik', '1X Technologies', 'Unitree Robotics', 'AgiBot', 'NEURA Robotics', 'LimX Dynamics (逐际动力)', 'Boston Dynamics',
  'Anduril', 'Shield AI', 'Saronic', 'Zipline', 'Hadrian', 'Bedrock Robotics', 'Path Robotics', 'Dexterity',
  # ecosystem
