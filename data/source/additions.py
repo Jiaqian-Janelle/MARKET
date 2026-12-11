@@ -146,6 +146,13 @@ NEW = [
            ('QuantLogix — Kling AI IPO brief (2026-12-06)', 'https://quantlogix.ai/quantlogix-ipo-brief-kling-2026-12-06'),
            ('Crypto Briefing — Kling 4.0 ahead of Hong Kong listing (2026-09-28)', 'https://cryptobriefing.com/kuaishou-kling-ai-video-model-hong-kong-ipo/')]),
  # ---------------- humanoid ----------------
+ dict(row=['PokeBot', 'humanoid', 'China', 0, 'Pre-A, "hundreds of millions of dollars" (TechNode, Caixin; Caproasia says ~$100M) · Aug 2026; angel round tens of millions of dollars · Apr 2026', '—',
+           'Shunwei Capital (lead), Matrix Partners (lead), Yunqi Partners, Xiaomi Strategic Investment, Highlight Capital, BV Baidu Ventures, Ubiquant Ventures, Junshan Capital, SEE Fund, Liepin Investment, Yuannuo Capital, ETC Capital, InnoAngel Fund, Oriental Fortune',
+           'General-purpose household robots (cooking, clothes folding) built on a world action model, real-world reinforcement learning and in-house data-collection hardware; founded Apr 2026 by Xu Huazhe',
+           'c', '—', 'early'],
+      src=[('TechNode — PokeBot raises hundreds of millions of dollars in pre-A funding (2026-08-06)', 'https://technode.com/2026/08/06/pokebot-raises-hundreds-of-millions-of-dollars-in-pre-a-funding/'),
+           ('Caixin Global — PokeBot raises hundreds of millions of dollars (2026-08-05)', 'https://www.caixinglobal.com/2026-08-05/chinese-robotics-startup-pokebot-raises-hundreds-of-millions-of-dollars-102471583.html'),
+           ('Gasgoo — PokeBot raises another nine-figure round (2026-08-03)', 'https://autonews.gasgoo.com/articles/news/seeds-making-robots-cook-mapo-tofu-pokebot-raises-another-nine-figure-round-2084294293345771521')]),
  dict(row=['NEURA Robotics', 'humanoid', 'Metzingen, Germany', 0, 'Series C up to $1.4B · Jun 2026 (Tether lead)', '~$7B (Bloomberg)',
            'Tether (lead), Qualcomm, Amazon, NVIDIA, Bosch, Schaeffler, European Investment Bank, imec.xpand, Lingotto Horizon, InterAlpen Partners, XMAQUINA',
            'German cognitive-robot and humanoid maker; Neuraverse platform and NEURA Gyms real-world training sites; order backlog above $1B (company). For comparison only',
@@ -213,7 +220,7 @@ VERIFY = {
     'Harmonic Drive Systems': 'B', 'Leaderdrive (绿的谐波)': 'S', 'Nabtesco': 'B', 'Schaeffler': 'S',
     'Hesai Group': 'S', 'RealSense': 'V', 'Orbbec (奥比中光)': 'B', 'Sharpa': 'U', 'Inspire Robots (因时机器人)': 'S',
     'Jabil': 'B', 'Foxconn (Hon Hai)': 'B', 'FANUC': 'S', 'ABB Robotics': 'S', 'Yaskawa Electric': 'B', 'KUKA': 'B',
-    'Universal Robots (Teradyne Robotics)': 'S', 'Estun Automation (埃斯顿)': 'B', 'Aitu Zhiyuan Embodied Intelligence (艾图智元)': 'V', 'Kling AI (可灵)': 'S', 'NEURA Robotics': 'S', 'LimX Dynamics (逐际动力)': 'V',
+    'Universal Robots (Teradyne Robotics)': 'S', 'Estun Automation (埃斯顿)': 'B', 'Aitu Zhiyuan Embodied Intelligence (艾图智元)': 'V', 'Kling AI (可灵)': 'S', 'PokeBot': 'V', 'NEURA Robotics': 'S', 'LimX Dynamics (逐际动力)': 'V',
     'BitRobot (FrodoBots Lab)': 'C', 'peaq': 'U', 'XMAQUINA': 'S',
     'Mila (Quebec AI Institute)': 'V', 'LawZero (Yoshua Bengio)': 'C', 'Horizon Robotics (地平线)': 'V', 'XPENG Robotics (IRON)': 'V',
 }
@@ -250,7 +257,7 @@ STD_OVERRIDE = {
     'Nuro': 'Autonomous vehicle (outside IFR scope)', 'Aevex': 'Defense autonomy (outside IFR service-robot scope)',
     'Hadrian': 'Robotic manufacturing (factory operator)', 'Machina Labs': 'Robotic manufacturing (factory operator)',
     'Path Robotics': 'ISO 8373 / IFR: industrial robot (welding)',
-    'Weave Robotics': 'ISO 8373 / IFR: consumer service robot', 'Sunday Robotics': 'ISO 8373 / IFR: consumer service robot',
+    'Weave Robotics': 'ISO 8373 / IFR: consumer service robot', 'Sunday Robotics': 'ISO 8373 / IFR: consumer service robot', 'PokeBot': 'ISO 8373 / IFR: consumer service robot',
     '1X Technologies': 'ISO 8373 / IFR: service robot (humanoid; consumer and professional)',
 }
 def std_category(name, layer):
@@ -281,7 +288,7 @@ CORE = [
  'Intrinsic', 'Viam', 'Formic', 'Vention',
  # robots
  'FANUC', 'ABB Robotics', 'KUKA', 'Universal Robots (Teradyne Robotics)', 'Estun Automation (埃斯顿)', 'Aitu Zhiyuan Embodied Intelligence (艾图智元)', 'Kling AI (可灵)',
- 'Figure AI', 'Tesla Optimus', 'Agility Robotics', 'Apptronik', '1X Technologies', 'Unitree Robotics', 'AgiBot', 'NEURA Robotics', 'LimX Dynamics (逐际动力)', 'Boston Dynamics',
+ 'Figure AI', 'Tesla Optimus', 'Agility Robotics', 'Apptronik', '1X Technologies', 'Unitree Robotics', 'AgiBot', 'PokeBot', 'NEURA Robotics', 'LimX Dynamics (逐际动力)', 'Boston Dynamics',
  'Anduril', 'Shield AI', 'Saronic', 'Zipline', 'Hadrian', 'Bedrock Robotics', 'Path Robotics', 'Dexterity',
  # ecosystem
  'Google DeepMind', 'NVIDIA GR00T / Isaac', 'Amazon', 'Meta', 'OpenAI', 'Microsoft',
