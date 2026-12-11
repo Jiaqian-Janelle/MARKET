@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-11",
 "audit_as_of": "2026-12-11T09:53:59Z",
-"refreshed": "2026-12-11T11:16:41Z",
+"refreshed": "2026-12-11T21:22:19Z",
 "reviewed": "2026-12-06",
-"events": 228,
+"events": 231,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,36 @@
 }
 ],
 "feed": [
+{
+"t": "Symbotic Inc. filed SEC Form SCHEDULE 13D/A",
+"u": "https://www.sec.gov/Archives/edgar/data/1837240/000149315226056398/0001493152-26-056398-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-11",
+"k": "stake",
+"c": [
+"c-symbotic"
+]
+},
+{
+"t": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
+"u": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
+"s": "Crunchbase News",
+"d": "2026-12-11",
+"k": "funding",
+"c": [
+"c-origin"
+]
+},
+{
+"t": "Constellation Energy Corp filed SEC Form 8-K/A",
+"u": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000130/0001868275-26-000130-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-11",
+"k": "filing",
+"c": [
+"c-constellation-energy"
+]
+},
 {
 "t": "Auterion Raises $150M to Scale Software Linking Autonomous Defense Systems",
 "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa25uZ0p4UHdlQU5uaTZMUHdOMHIzT2g3c3loTE4xTi1rS1lUWXVGd2hmQkVfakVuRy1wTklxTDFVMk5PWE5OeTExRlN2NkQxQk1xYWRPd1htS0lvbXppcHpvcl9rTFU3dFAxVW9KcFdOdkRwZi02S0hTN0dYM2pyY2V4d1ptdG1JZ0FycTh5N3U0ZVh4NDFreHV5NGUybmpTLUdjcW5RY254Y0dzeXowYXZR?oc=5",
@@ -3420,39 +3450,6 @@
 "k": "funding",
 "c": [
 "c-formic"
-]
-},
-{
-"t": "Video Friday: Quadruped Robot Solves Giant Rubik’s Cube by Itself",
-"u": "https://spectrum.ieee.org/video-friday-rubiks-cube-robot",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-10-23",
-"k": "news",
-"c": [
-"c-amd",
-"c-humanoid-skl-robotics",
-"c-persona-ai",
-"c-unitree-robotics"
-]
-},
-{
-"t": "Formic Raises $50 Million to Scale Physical AI Across U.S. Manufacturing",
-"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOXA4NGZ5cFV0S2E5U2hNRk4tZ0piay1jWWhScjJ0bWRPQllrcDRZUzFNamdHc0tGZF9NOFFpQnZXQ0c0SjZuaVhKQV82MXFRRnJZUVV0a2l1OTZLaGVoZHNQNVlfMGwzXzNWY0pTYTQ5ZlRRc2tSNnNUc3pPbFcyU0xTLXdJNlhYOE1odjk0QWtEc2FBTUctazRRWXNKcHl4Sm1LUEpKdWxlQU55c0staTJrYkNLYXlQREpHdG5wcEhmemxQTGc?oc=5",
-"s": "Google News",
-"d": "2026-10-23",
-"k": "funding",
-"c": [
-"c-formic"
-]
-},
-{
-"t": "Former OpenAI science lead launches Warp Science to automate wet labs with robots",
-"u": "https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/",
-"s": "TechCrunch Robotics",
-"d": "2026-10-22",
-"k": "news",
-"c": [
-"c-openai"
 ]
 },
 {
@@ -45204,6 +45201,16 @@
 ],
 "news": [
 {
+"t": "Constellation Energy Corp filed SEC Form 8-K/A",
+"u": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000130/0001868275-26-000130-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-11",
+"k": "filing",
+"c": [
+"c-constellation-energy"
+]
+},
+{
 "t": "Constellation Energy Corp filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/0001868275-26-000125-index.htm",
 "s": "SEC EDGAR",
@@ -45222,10 +45229,10 @@
 "val_usd": null,
 "round_ym": "2026-01",
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 1.43
+"score": 2.93
 }
 },
 {
@@ -52459,7 +52466,18 @@
 }
 ],
 "founded": 2007,
-"news": [],
+"news": [
+{
+"t": "Symbotic Inc. filed SEC Form SCHEDULE 13D/A",
+"u": "https://www.sec.gov/Archives/edgar/data/1837240/000149315226056398/0001493152-26-056398-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-11",
+"k": "stake",
+"c": [
+"c-symbotic"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:SYM",
 "parent": "",
@@ -52468,10 +52486,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 2.0
 }
 },
 {
@@ -53686,14 +53704,25 @@
 "core_tech": "Construction Action Model combining reasoning, action policy and controller, trained on simulation and live job-site data, with real-time force control.",
 "tier": "early",
 "region": "us",
-"news": [],
+"news": [
+{
+"t": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
+"u": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
+"s": "Crunchbase News",
+"d": "2026-12-11",
+"k": "funding",
+"c": [
+"c-origin"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2026-10",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 3.0
 }
 },
 {
