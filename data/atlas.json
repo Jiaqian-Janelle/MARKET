@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-11",
 "audit_as_of": "2026-12-11T09:53:59Z",
-"refreshed": "2026-12-11T08:00:33Z",
+"refreshed": "2026-12-11T11:16:41Z",
 "reviewed": "2026-12-06",
-"events": 225,
+"events": 228,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,16 @@
 ],
 "feed": [
 {
+"t": "Auterion Raises $150M to Scale Software Linking Autonomous Defense Systems",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa25uZ0p4UHdlQU5uaTZMUHdOMHIzT2g3c3loTE4xTi1rS1lUWXVGd2hmQkVfakVuRy1wTklxTDFVMk5PWE5OeTExRlN2NkQxQk1xYWRPd1htS0lvbXppcHpvcl9rTFU3dFAxVW9KcFdOdkRwZi02S0hTN0dYM2pyY2V4d1ptdG1JZ0FycTh5N3U0ZVh4NDFreHV5NGUybmpTLUdjcW5RY254Y0dzeXowYXZR?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "funding",
+"c": [
+"c-auterion"
+]
+},
+{
 "t": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
 "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWEN6S0dyREZGMkpQQVliM0p3MElCQV9MejZmRnpDTzV4ZFJSU1g5dE1VYVg4T1JhMkpMVF9ZVVZMQWJGZmNDV0p5YjNzM1ZBRVBCWEM2R2JyQ1FWVk1uMDluRDFQcHA2WlBpVzBHREFycF8zeGd3UlpyTFJ5T1RTRVVTQXB0bXB3dEJXd0xNY2lzUjY4SU9YZjN6TDJBNWdmMUJjTTNDTVNMNTJEVl82WHE2LTcwSl9FdU9yRVp6Q1FSZw?oc=5",
 "s": "Google News",
@@ -1315,6 +1325,16 @@
 {
 "t": "St. Paul City Council votes down Homeland Security funding for more Skydio drones",
 "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaWJ1djc4TDZjT0FaaFB3SUtTaGdhNjlSSi1OUS1uZEhfakFMLTUwWklFa29SZWhjdjFjby1fZ3lOYTJHS3Jqc3VGbFhtbU5NQ2tJOXJ1UUtHWkJHemZobk51OGZlRkdUell6RnpRY1BMNkh6MXpMR04tSm9HQmlNMEwwa2g1b3VxX1lXVWFNYXdaZWNlLVpjZW9GWUk3aVY2M183bzNTelFBMy16TGtDd3dhZTV3LWZBME1XY1liUXhBV3d5Qk41em0zZnNpeHRnaGtMZGJjY0k3alp5YXc?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "funding",
+"c": [
+"c-skydio"
+]
+},
+{
+"t": "St. Paul City Council votes down Homeland Security funding for more Skydio drones",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTTdDYUlvZWtPYWZldktzNlpxaWpqTEZwV2ZTUnlyaUUya21xSlpNSGNVQ2t3THBRb09TM3N3LXB2a254SEZCV3VKQ1c3ZUJHbndZbEVaRjJXaHVHWHJ6NVdsNjI4VWlNSVduV1NGS01HMEY3WGNuRndvelFDdTdQS1NESmVYczJESk1XVTJuTzIwM0FsVWxMXzFnQVVBbURuT3U2QzJ3cXpuQ1VfRENka3ltODAyN3F5em9RMVRGaw?oc=5",
 "s": "Google News",
 "d": "2026-12-10",
 "k": "funding",
@@ -1666,6 +1686,16 @@
 "k": "ma",
 "c": [
 "c-agility-robotics"
+]
+},
+{
+"t": "Poland acquires its first GEREON unmanned ground vehicles from the German firm ARX Robotics",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MaXB5akRyTC1SUzEyd05wek9yVmxmRlJWUU9nOEJHajRESnJxb2JJbVNWN2pUdHlHQmMzYkRRUTJaTFBEUVdjbnJCSThqV0M0MHdIR3NRblRCTXFIdjJtMV9ONjB4Q0JZSmR6SU9JQVp1cGxncDdHeTBB?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "ma",
+"c": [
+"c-arx-robotics"
 ]
 },
 {
@@ -3423,36 +3453,6 @@
 "k": "news",
 "c": [
 "c-openai"
-]
-},
-{
-"t": "Tesla starts Optimus robot production in California as profit falls 43%",
-"u": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
-"s": "TechCrunch Robotics",
-"d": "2026-10-21",
-"k": "news",
-"c": [
-"c-tesla-optimus"
-]
-},
-{
-"t": "Ex-Nvidia-turned-VC Amulya Vishwanath: ‘Physical AI is in its LEGO era’",
-"u": "https://techcrunch.com/2026/10/20/ex-nvidia-turned-vc-amulya-vishwanath-physical-ai-is-in-its-lego-era/",
-"s": "TechCrunch Robotics",
-"d": "2026-10-20",
-"k": "news",
-"c": [
-"c-nvidia"
-]
-},
-{
-"t": "Eka is worth $1.45B thanks to a physical AI model that has experts raving",
-"u": "https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/",
-"s": "TechCrunch Robotics",
-"d": "2026-10-20",
-"k": "news",
-"c": [
-"c-eka-robotics"
 ]
 },
 {
@@ -6020,6 +6020,14 @@
 }
 ],
 "candidates": [
+{
+"t": "Slip Robotics Raises $60M Series C to Expand Heavy-Load Automation",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUxyWG56czdVQmdmTlVmVWw5bGh5MC1mWUlMUVUtb1o3NjFaLW9iRTVMTzB3d0J1a1dpMWxSdGQwRy0zSW1TMWpxTDNIdGhXU0E4X3AyZ3hfdktpT1g4UWMtWU9lc1lhYUl5eTF0SGtFOWhvU3Q5ZXpKUTNoUm5jRmF6LVN3cDJxdVdyYzQwaDR2YkVodGhOZ1FNaE9JWHI2T1VLNE53?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "funding",
+"c": []
+},
 {
 "t": "FEV Advanced Robotics Conference 2026: Successful debut as a key forum for Europe’s robotics industry",
 "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZjVZY09xSWJOYkYxT0lFZE1PTTBmVGhDVlFwUHVETVJyWGpvaUluTEFPR3pILWJCQlhzbUl6ZGFmYm5ULWhCQVFLWkVnWHRhNDhuVXdpVGxocGlTVFZXT0NCX2pFM09felNmLUpKaW54NTZPWm9GbkpGV3dvQjBLUmhqMm1YN1FNdVhPeDdkekdhdUxmckRFT2RUWkZFVHhzb2ctLUxnZktRSkg4UUg1ZEZFSGt5UGZjUDRkNThhWGtKZXBYRkhWN29TZ0ZCclNvNzdhSVhR?oc=5",
@@ -36840,6 +36848,16 @@
 ]
 },
 {
+"t": "St. Paul City Council votes down Homeland Security funding for more Skydio drones",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTTdDYUlvZWtPYWZldktzNlpxaWpqTEZwV2ZTUnlyaUUya21xSlpNSGNVQ2t3THBRb09TM3N3LXB2a254SEZCV3VKQ1c3ZUJHbndZbEVaRjJXaHVHWHJ6NVdsNjI4VWlNSVduV1NGS01HMEY3WGNuRndvelFDdTdQS1NESmVYczJESk1XVTJuTzIwM0FsVWxMXzFnQVVBbURuT3U2QzJ3cXpuQ1VfRENka3ltODAyN3F5em9RMVRGaw?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "funding",
+"c": [
+"c-skydio"
+]
+},
+{
 "t": "Why Skydio Built a Lopsided Drone",
 "u": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
 "s": "IEEE Spectrum Robotics",
@@ -36872,10 +36890,10 @@
 "val_usd": 5200000000.0,
 "round_ym": "2026-11",
 "activity": {
-"n30": 2,
-"n90": 3,
-"deals90": 1,
-"score": 3.65
+"n30": 3,
+"n90": 4,
+"deals90": 2,
+"score": 6.58
 },
 "key_people": [
 {
@@ -63279,6 +63297,16 @@
 "founded": 2022,
 "news": [
 {
+"t": "Poland acquires its first GEREON unmanned ground vehicles from the German firm ARX Robotics",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MaXB5akRyTC1SUzEyd05wek9yVmxmRlJWUU9nOEJHajRESnJxb2JJbVNWN2pUdHlHQmMzYkRRUTJaTFBEUVdjbnJCSThqV0M0MHdIR3NRblRCTXFIdjJtMV9ONjB4Q0JZSmR6SU9JQVp1cGxncDdHeTBB?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "ma",
+"c": [
+"c-arx-robotics"
+]
+},
+{
 "t": "Poland Buys Dozens of Ground Drones From ARX Robotics",
 "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12YkhkS2hJLXRlbDlSTmJqMXI2bEtoaEd4d0ZuTVUtUkRvekdnR2ZBd3JQX0YtNTR5ZHdTT1NwQ1BncUJEYVN5TlJOZk5Oc2lVcjJZSko1UVh4MGFIWjdFSml1d3ppTncwVlhrRDY4VDQ?oc=5",
 "s": "Google News",
@@ -63292,10 +63320,10 @@
 "val_usd": null,
 "round_ym": "2025-07",
 "activity": {
-"n30": 1,
-"n90": 1,
-"deals90": 1,
-"score": 2.86
+"n30": 2,
+"n90": 2,
+"deals90": 2,
+"score": 5.8
 }
 },
 {
@@ -63641,6 +63669,16 @@
 ],
 "news": [
 {
+"t": "Auterion Raises $150M to Scale Software Linking Autonomous Defense Systems",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa25uZ0p4UHdlQU5uaTZMUHdOMHIzT2g3c3loTE4xTi1rS1lUWXVGd2hmQkVfakVuRy1wTklxTDFVMk5PWE5OeTExRlN2NkQxQk1xYWRPd1htS0lvbXppcHpvcl9rTFU3dFAxVW9KcFdOdkRwZi02S0hTN0dYM2pyY2V4d1ptdG1JZ0FycTh5N3U0ZVh4NDFreHV5NGUybmpTLUdjcW5RY254Y0dzeXowYXZR?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "funding",
+"c": [
+"c-auterion"
+]
+},
+{
 "t": "Auterion raises $150 million to expand its military drone software",
 "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3TmJWSDhvT3FtSW5LVG1WUmZMZnhuMS1ZZHBraDVfSDZFYWhLeENjUTNiOUtqc0xxcGlxLVg0V1g0LVlybW83QzNiY0FFN1R3VlMxVF9GSkgtNmdyQld6bFQzeDFTcXlUX1dXbkVscWY?oc=5",
 "s": "Google News",
@@ -63704,10 +63742,10 @@
 "val_usd": 600000000.0,
 "round_ym": "2025-09",
 "activity": {
-"n30": 6,
-"n90": 6,
-"deals90": 6,
-"score": 17.59
+"n30": 7,
+"n90": 7,
+"deals90": 7,
+"score": 20.59
 }
 },
 {
