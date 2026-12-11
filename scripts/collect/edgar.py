@@ -14,7 +14,10 @@ from common import (CONF, EVENTS, CANDS, http_get, load_companies, norm, record,
 
 NAME = 'edgar/1'
 FORM_KIND = {'D': 'funding', 'D/A': 'funding', 'S-1': 'ipo', 'S-1/A': 'ipo', 'F-1': 'ipo', 'F-1/A': 'ipo',
-             'S-4': 'ma', '425': 'ma', 'SC 13D': 'stake', 'SC 13G': 'stake'}
+             'S-4': 'ma', '425': 'ma', 'SC 13D': 'stake', 'SC 13G': 'stake',
+             'SCHEDULE 13D': 'stake', 'SCHEDULE 13D/A': 'stake', 'SCHEDULE 13G': 'stake', 'SCHEDULE 13G/A': 'stake'}
+# EDGAR has filed Schedules 13D/13G under the form types "SCHEDULE 13D/13G" since Dec 2024; "SC 13D/13G" is legacy
+NEW_FORM = {'SC 13D': 'SCHEDULE 13D', 'SC 13G': 'SCHEDULE 13G', 'SC 13D/A': 'SCHEDULE 13D/A', 'SC 13G/A': 'SCHEDULE 13G/A'}
 
 
 def parse_index(text):
@@ -56,6 +59,7 @@ def run(days_back=5):
         for n in c['names']:
             by_norm.setdefault(norm(n), c['id'])
     forms = set(CONF['edgar_forms'])
+    forms |= {NEW_FORM[f] for f in forms if f in NEW_FORM}
     today = now_utc().date()
     last = dt.datetime.strptime(st['edgar_last_date'], '%Y%m%d').date() if st.get('edgar_last_date') else today - dt.timedelta(days=days_back)
     day = last + dt.timedelta(days=1)
@@ -122,7 +126,7 @@ if __name__ == '__main__':
 
 # ---------- near-real-time: EDGAR "latest filings" feed (updated through the day) ----------
 CURRENT = 'https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type={form}&company=&dateb=&owner=include&start=0&count=100&output=atom'
-CURRENT_FORMS = ['D', 'S-1', 'F-1', '8-K', '425', 'SC 13D']
+CURRENT_FORMS = ['D', 'S-1', 'F-1', '8-K', '425', 'SCHEDULE 13D']
 
 
 def _utc(t):
