@@ -138,6 +138,13 @@ NEW = [
            'c', '—', 'undisc'],
       src=[('Securities Daily via Sina Finance — 艾图智元具身智能科技（杭州）有限公司成立 (2026-06-08)', 'https://finance.sina.com.cn/jjxw/2026-06-08/doc-iniasscn8707654.shtml'),
            ('Huxiu — 智元机器人、杰克科技成立具身智能科技公司 (2026-06-08)', 'https://www.huxiu.com/moment/1252425.html')]),
+ dict(row=['Kling AI (可灵)', 'sim', 'Beijing, China', 0, 'Outside round ~RMB 19.8B (~$2.9B) for 16.67% · announced Jul 2026, completed Oct 2026; Hong Kong IPO reported as early as 2027 (not filed)', '~$18B post-money',
+           'CPE Yuanfeng (lead), Guofang Venture Capital (lead), BlueFive (lead), Tencent (lead), Zhongguancun Science City Fund (lead), CITIC Securities (lead), Alibaba Cloud, Baidu, Huace Film & TV, Houwei Capital (Mango), China Internet Investment Fund',
+           'Kuaishou\'s video-generation model business (Beijing Kling), still controlled and consolidated by Kuaishou (1024.HK). Kling 4.0 released Sep–Oct 2026; annualised revenue run rate about $500M in Mar 2026; Q2 2026 revenue above RMB 850M',
+           'c', 'klingai.com', 'late'],
+      src=[('BigGo Finance — Kling AI funding at $18B valuation (2026-07-02)', 'https://finance.biggo.com/news/ec6ddb2d-dfc5-4712-8355-3249156bf040'),
+           ('QuantLogix — Kling AI IPO brief (2026-12-06)', 'https://quantlogix.ai/quantlogix-ipo-brief-kling-2026-12-06'),
+           ('Crypto Briefing — Kling 4.0 ahead of Hong Kong listing (2026-09-28)', 'https://cryptobriefing.com/kuaishou-kling-ai-video-model-hong-kong-ipo/')]),
  # ---------------- humanoid ----------------
  dict(row=['NEURA Robotics', 'humanoid', 'Metzingen, Germany', 0, 'Series C up to $1.4B · Jun 2026 (Tether lead)', '~$7B (Bloomberg)',
            'Tether (lead), Qualcomm, Amazon, NVIDIA, Bosch, Schaeffler, European Investment Bank, imec.xpand, Lingotto Horizon, InterAlpen Partners, XMAQUINA',
@@ -206,7 +213,7 @@ VERIFY = {
     'Harmonic Drive Systems': 'B', 'Leaderdrive (绿的谐波)': 'S', 'Nabtesco': 'B', 'Schaeffler': 'S',
     'Hesai Group': 'S', 'RealSense': 'V', 'Orbbec (奥比中光)': 'B', 'Sharpa': 'U', 'Inspire Robots (因时机器人)': 'S',
     'Jabil': 'B', 'Foxconn (Hon Hai)': 'B', 'FANUC': 'S', 'ABB Robotics': 'S', 'Yaskawa Electric': 'B', 'KUKA': 'B',
-    'Universal Robots (Teradyne Robotics)': 'S', 'Estun Automation (埃斯顿)': 'B', 'Aitu Zhiyuan Embodied Intelligence (艾图智元)': 'V', 'NEURA Robotics': 'S', 'LimX Dynamics (逐际动力)': 'V',
+    'Universal Robots (Teradyne Robotics)': 'S', 'Estun Automation (埃斯顿)': 'B', 'Aitu Zhiyuan Embodied Intelligence (艾图智元)': 'V', 'Kling AI (可灵)': 'S', 'NEURA Robotics': 'S', 'LimX Dynamics (逐际动力)': 'V',
     'BitRobot (FrodoBots Lab)': 'C', 'peaq': 'U', 'XMAQUINA': 'S',
     'Mila (Quebec AI Institute)': 'V', 'LawZero (Yoshua Bengio)': 'C', 'Horizon Robotics (地平线)': 'V', 'XPENG Robotics (IRON)': 'V',
 }
@@ -273,7 +280,7 @@ CORE = [
  'Physical Intelligence', 'Skild AI', 'FieldAI', 'Genesis AI', 'Generalist AI', 'Mind Robotics', 'Dyna Robotics', 'Project Prometheus',
  'Intrinsic', 'Viam', 'Formic', 'Vention',
  # robots
- 'FANUC', 'ABB Robotics', 'KUKA', 'Universal Robots (Teradyne Robotics)', 'Estun Automation (埃斯顿)', 'Aitu Zhiyuan Embodied Intelligence (艾图智元)',
+ 'FANUC', 'ABB Robotics', 'KUKA', 'Universal Robots (Teradyne Robotics)', 'Estun Automation (埃斯顿)', 'Aitu Zhiyuan Embodied Intelligence (艾图智元)', 'Kling AI (可灵)',
  'Figure AI', 'Tesla Optimus', 'Agility Robotics', 'Apptronik', '1X Technologies', 'Unitree Robotics', 'AgiBot', 'NEURA Robotics', 'LimX Dynamics (逐际动力)', 'Boston Dynamics',
  'Anduril', 'Shield AI', 'Saronic', 'Zipline', 'Hadrian', 'Bedrock Robotics', 'Path Robotics', 'Dexterity',
  # ecosystem

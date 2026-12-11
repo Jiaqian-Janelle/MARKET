@@ -44,10 +44,10 @@
 "refreshed": "2026-12-11T11:16:41Z",
 "reviewed": "2026-12-06",
 "events": 228,
-"companies": 481,
-"investors": 992,
+"companies": 482,
+"investors": 998,
 "corporates": 90,
-"edges": 2012
+"edges": 2023
 },
 "layers": [
 {
@@ -677,11 +677,11 @@
 "name": "World models and simulation",
 "desc": "",
 "group": "models",
-"count": 10,
+"count": 11,
 "us": 7,
 "stages": {
 "acq": 1,
-"late": 6,
+"late": 7,
 "early": 2,
 "seed": 1
 },
@@ -3926,6 +3926,17 @@
 "k": "ipo",
 "c": [
 "c-agibot"
+],
+"rec": true
+},
+{
+"t": "Kling AI: Outside round ~RMB 19.8B (~$2.9B) for 16.67%",
+"u": "https://finance.biggo.com/news/ec6ddb2d-dfc5-4712-8355-3249156bf040",
+"s": "Atlas record · S",
+"d": "2026-07",
+"k": "funding",
+"c": [
+"c-kling-ai"
 ],
 "rec": true
 },
@@ -34834,6 +34845,54 @@
 "news": [],
 "val_usd": null,
 "round_ym": "2026-06",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-kling-ai",
+"name": "Kling AI (可灵)",
+"layer": "world_models_sim",
+"hq": "Beijing, China",
+"us": false,
+"round": "Outside round ~RMB 19.8B (~$2.9B) for 16.67% · announced Jul 2026, completed Oct 2026 · Hong Kong IPO reported as early as 2027 (not filed)",
+"valuation": "~$18B post-money",
+"investors_raw": "CPE Yuanfeng (lead), Guofang Venture Capital (lead), BlueFive (lead), Tencent (lead), Zhongguancun Science City Fund (lead), CITIC Securities (lead), Alibaba Cloud, Baidu, Huace Film & TV, Houwei Capital (Mango), China Internet Investment Fund",
+"desc": "Kuaishou's video-generation model business (Beijing Kling), still controlled and consolidated by Kuaishou (1024.HK). Kling 4.0 released Sep–Oct 2026. Annualised revenue run rate about $500M in Mar 2026. Q2 2026 revenue above RMB 850M",
+"status": "c",
+"status_label": "Closed round",
+"website": "klingai.com",
+"stage": "late",
+"stage_label": "Series C+ / growth",
+"profile": {},
+"sources": [
+[
+"BigGo Finance — Kling AI funding at $18B valuation (2026-07-02)",
+"https://finance.biggo.com/news/ec6ddb2d-dfc5-4712-8355-3249156bf040"
+],
+[
+"QuantLogix — Kling AI IPO brief (2026-12-06)",
+"https://quantlogix.ai/quantlogix-ipo-brief-kling-2026-12-06"
+],
+[
+"Crypto Briefing — Kling 4.0 ahead of Hong Kong listing (2026-09-28)",
+"https://cryptobriefing.com/kuaishou-kling-ai-video-model-hong-kong-ipo/"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Software: simulation and world models",
+"group": "models",
+"old_layer": "sim",
+"tier": "growth",
+"region": "cn",
+"news": [],
+"val_usd": 18000000000.0,
+"round_ym": "2026-07",
 "activity": {
 "n30": 0,
 "n90": 0,
@@ -74060,26 +74119,26 @@
 "id": "i-tencent",
 "name": "Tencent",
 "kind": "fund",
-"deals": 14,
-"leads": 1,
+"deals": 15,
+"leads": 2,
 "note": "",
 "note_src": "",
 "profile": {
-"n": 16,
-"leads": 1,
-"lead_rate": 0.06,
+"n": 17,
+"leads": 2,
+"lead_rate": 0.12,
 "tiers": {
-"growth": 12,
+"growth": 13,
 "listed": 3,
 "early": 1
 },
 "groups": {
 "machines": 5,
-"models": 9,
+"models": 10,
 "semis": 2
 },
 "regions": {
-"cn": 14,
+"cn": 15,
 "other": 1,
 "eu": 1
 },
@@ -76481,6 +76540,288 @@
 }
 },
 {
+"id": "i-cpe-yuanfeng",
+"name": "CPE Yuanfeng",
+"kind": "fund",
+"deals": 2,
+"leads": 1,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 1,
+"lead_rate": 0.5,
+"tiers": {
+"growth": 2
+},
+"groups": {
+"models": 2
+},
+"regions": {
+"cn": 2
+},
+"median_val": 35000000000.0,
+"labels": [
+"Leads rounds",
+"Growth-stage",
+"AI models, agents and software specialist"
+]
+}
+},
+{
+"id": "i-guofang-venture-capital",
+"name": "Guofang Venture Capital",
+"kind": "fund",
+"deals": 1,
+"leads": 1,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 18000000000.0,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-bluefive",
+"name": "BlueFive",
+"kind": "fund",
+"deals": 1,
+"leads": 1,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 18000000000.0,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-zhongguancun-science-city-fund",
+"name": "Zhongguancun Science City Fund",
+"kind": "fund",
+"deals": 1,
+"leads": 1,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 18000000000.0,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-citic-securities",
+"name": "CITIC Securities",
+"kind": "fund",
+"deals": 1,
+"leads": 1,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 18000000000.0,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-alibaba-cloud",
+"name": "Alibaba Cloud",
+"kind": "fund",
+"deals": 3,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 3,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 2,
+"listed": 1
+},
+"groups": {
+"models": 2,
+"semis": 1
+},
+"regions": {
+"cn": 3
+},
+"median_val": 18000000000.0,
+"labels": [
+"Corporate strategic",
+"Growth-stage"
+]
+}
+},
+{
+"id": "i-baidu",
+"name": "Baidu",
+"kind": "fund",
+"deals": 4,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 4,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 3,
+"listed": 1
+},
+"groups": {
+"models": 1,
+"machines": 2,
+"semis": 1
+},
+"regions": {
+"cn": 4
+},
+"median_val": 18000000000.0,
+"labels": [
+"Corporate strategic",
+"Growth-stage",
+"Cross-stack"
+]
+}
+},
+{
+"id": "i-huace-film-tv",
+"name": "Huace Film & TV",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 18000000000.0,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-houwei-capital",
+"name": "Houwei Capital",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 18000000000.0,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-china-internet-investment-fund",
+"name": "China Internet Investment Fund",
+"kind": "fund",
+"deals": 3,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 3,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 2,
+"listed": 1
+},
+"groups": {
+"models": 2,
+"semis": 1
+},
+"regions": {
+"cn": 3
+},
+"median_val": 18000000000.0,
+"labels": [
+"Growth-stage"
+]
+}
+},
+{
 "id": "i-tether",
 "name": "Tether",
 "kind": "fund",
@@ -77973,36 +78314,6 @@
 "median_val": 800000000.0,
 "labels": [
 "Generalist"
-]
-}
-},
-{
-"id": "i-baidu",
-"name": "Baidu",
-"kind": "fund",
-"deals": 3,
-"leads": 0,
-"note": "",
-"note_src": "",
-"profile": {
-"n": 3,
-"leads": 0,
-"lead_rate": 0.0,
-"tiers": {
-"listed": 1,
-"growth": 2
-},
-"groups": {
-"machines": 2,
-"semis": 1
-},
-"regions": {
-"cn": 3
-},
-"median_val": null,
-"labels": [
-"Corporate strategic",
-"Growth-stage"
 ]
 }
 },
@@ -79910,33 +80221,6 @@
 }
 },
 {
-"id": "i-cpe-yuanfeng",
-"name": "CPE Yuanfeng",
-"kind": "fund",
-"deals": 1,
-"leads": 0,
-"note": "",
-"note_src": "",
-"profile": {
-"n": 1,
-"leads": 0,
-"lead_rate": 0.0,
-"tiers": {
-"growth": 1
-},
-"groups": {
-"models": 1
-},
-"regions": {
-"cn": 1
-},
-"median_val": 35000000000.0,
-"labels": [
-"Generalist"
-]
-}
-},
-{
 "id": "i-zhenfund",
 "name": "ZhenFund",
 "kind": "fund",
@@ -80881,64 +81165,6 @@
 "median_val": 5000000000.0,
 "labels": [
 "Corporate strategic"
-]
-}
-},
-{
-"id": "i-alibaba-cloud",
-"name": "Alibaba Cloud",
-"kind": "fund",
-"deals": 2,
-"leads": 0,
-"note": "",
-"note_src": "",
-"profile": {
-"n": 2,
-"leads": 0,
-"lead_rate": 0.0,
-"tiers": {
-"growth": 1,
-"listed": 1
-},
-"groups": {
-"models": 1,
-"semis": 1
-},
-"regions": {
-"cn": 2
-},
-"median_val": null,
-"labels": [
-"Corporate strategic"
-]
-}
-},
-{
-"id": "i-china-internet-investment-fund",
-"name": "China Internet Investment Fund",
-"kind": "fund",
-"deals": 2,
-"leads": 0,
-"note": "",
-"note_src": "",
-"profile": {
-"n": 2,
-"leads": 0,
-"lead_rate": 0.0,
-"tiers": {
-"growth": 1,
-"listed": 1
-},
-"groups": {
-"models": 1,
-"semis": 1
-},
-"regions": {
-"cn": 2
-},
-"median_val": null,
-"labels": [
-"Generalist"
 ]
 }
 },
@@ -100211,6 +100437,83 @@
 "note": ""
 },
 {
+"s": "i-cpe-yuanfeng",
+"t": "c-kling-ai",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-guofang-venture-capital",
+"t": "c-kling-ai",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-bluefive",
+"t": "c-kling-ai",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-tencent",
+"t": "c-kling-ai",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-zhongguancun-science-city-fund",
+"t": "c-kling-ai",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-citic-securities",
+"t": "c-kling-ai",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-alibaba-cloud",
+"t": "c-kling-ai",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-baidu",
+"t": "c-kling-ai",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-huace-film-tv",
+"t": "c-kling-ai",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-houwei-capital",
+"t": "c-kling-ai",
+"type": "invest",
+"talks": false,
+"note": "Mango"
+},
+{
+"s": "i-china-internet-investment-fund",
+"t": "c-kling-ai",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
 "s": "i-tether",
 "t": "c-neura-robotics",
 "type": "lead",
@@ -113446,6 +113749,18 @@
 [
 "Huxiu — 智元机器人、杰克科技成立具身智能科技公司 (2026-06-08)",
 "https://www.huxiu.com/moment/1252425.html"
+],
+[
+"BigGo Finance — Kling AI funding at $18B valuation (2026-07-02)",
+"https://finance.biggo.com/news/ec6ddb2d-dfc5-4712-8355-3249156bf040"
+],
+[
+"QuantLogix — Kling AI IPO brief (2026-12-06)",
+"https://quantlogix.ai/quantlogix-ipo-brief-kling-2026-12-06"
+],
+[
+"Crypto Briefing — Kling 4.0 ahead of Hong Kong listing (2026-09-28)",
+"https://cryptobriefing.com/kuaishou-kling-ai-video-model-hong-kong-ipo/"
 ],
 [
 "The Next Web — NEURA raises up to $1.4B, Tether leads (2026-06-10)",

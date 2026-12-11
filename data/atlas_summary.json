@@ -2,14 +2,14 @@
  "schema": 1,
  "updated": "2026-12-11",
  "title": "From the Physical AI Atlas",
- "lead": "Our open market map tracks 481 companies and 992 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
+ "lead": "Our open market map tracks 482 companies and 998 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
  "link": "https://jiaqian-janelle.github.io/MARKET/",
  "link_label": "Open the Physical AI Atlas",
  "cards": [
   {
    "key": "atlas-capital",
    "label": "Capital and valuation",
-   "tag": "125 private companies",
+   "tag": "126 private companies",
    "color": "violet",
    "main": {
     "value": "$2.1T",
@@ -22,14 +22,14 @@
     "rows": [
      {
       "k": "AI models",
-      "v": "71%",
+      "v": "72%",
       "pct": 100,
       "hi": true
      },
      {
       "k": "Machines",
       "v": "20%",
-      "pct": 28,
+      "pct": 27,
       "hi": false
      },
      {

@@ -311,6 +311,14 @@
     "Aitu Embodied"
    ]
   },
+  "c-kling-ai": {
+   "q": "(\"Kling AI\" OR \"可灵\")",
+   "alias": [
+    "Kling AI",
+    "可灵",
+    "Beijing Kling"
+   ]
+  },
   "c-inspire-robots": {
    "q": "\"Inspire Robots\"",
    "alias": [
