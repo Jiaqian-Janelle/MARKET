@@ -44,10 +44,10 @@
 "refreshed": "2026-12-12T11:37:21Z",
 "reviewed": "2026-12-06",
 "events": 241,
-"companies": 480,
-"investors": 991,
+"companies": 483,
+"investors": 1008,
 "corporates": 90,
-"edges": 2010
+"edges": 2037
 },
 "layers": [
 {
@@ -677,11 +677,11 @@
 "name": "World models and simulation",
 "desc": "",
 "group": "models",
-"count": 10,
+"count": 11,
 "us": 7,
 "stages": {
 "acq": 1,
-"late": 6,
+"late": 7,
 "early": 2,
 "seed": 1
 },
@@ -875,12 +875,13 @@
 "name": "Industrial arms and cobots",
 "desc": "",
 "group": "machines",
-"count": 21,
+"count": 22,
 "us": 4,
 "stages": {
 "late": 9,
 "public": 6,
 "acq": 3,
+"undisc": 1,
 "pipeline": 1,
 "early": 1,
 "seed": 1
@@ -917,14 +918,14 @@
 "name": "Humanoid robots",
 "desc": "",
 "group": "machines",
-"count": 36,
+"count": 37,
 "us": 12,
 "stages": {
 "pipeline": 2,
 "late": 13,
 "big": 4,
 "public": 4,
-"early": 9,
+"early": 10,
 "seed": 1,
 "undisc": 2,
 "acq": 1
@@ -3912,6 +3913,17 @@
 "k": "ipo",
 "c": [
 "c-agibot"
+],
+"rec": true
+},
+{
+"t": "Kling AI: Outside round ~RMB 19.8B (~$2.9B) for 16.67%",
+"u": "https://finance.biggo.com/news/ec6ddb2d-dfc5-4712-8355-3249156bf040",
+"s": "Atlas record · S",
+"d": "2026-07",
+"k": "funding",
+"c": [
+"c-kling-ai"
 ],
 "rec": true
 },
@@ -34835,6 +34847,146 @@
 },
 "val_usd": null,
 "round_ym": "2026-03",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-aitu-zhiyuan-embodied-intelligence",
+"name": "Aitu Zhiyuan Embodied Intelligence (艾图智元)",
+"layer": "industrial_cobots",
+"hq": "Hangzhou, China",
+"us": false,
+"round": "Joint venture registered · Jun 2026 (no external round disclosed)",
+"valuation": "—",
+"investors_raw": "AgiBot, Jack Technology",
+"desc": "AgiBot and Jack Technology joint venture for embodied-AI and industrial robots. Registered business scope covers R&D, manufacture and sale of intelligent and industrial robots. Shareholders are 智元创新（上海）科技股份有限公司 and 艾图（浙江）智能缝制科技有限公司 (a Jack Technology unit, SSE 603337). Legal representative 张瀚文",
+"status": "c",
+"status_label": "Closed round",
+"website": "—",
+"stage": "undisc",
+"stage_label": "Undisclosed",
+"profile": {},
+"sources": [
+[
+"Securities Daily via Sina Finance — 艾图智元具身智能科技（杭州）有限公司成立 (2026-06-08)",
+"https://finance.sina.com.cn/jjxw/2026-06-08/doc-iniasscn8707654.shtml"
+],
+[
+"Huxiu — 智元机器人、杰克科技成立具身智能科技公司 (2026-06-08)",
+"https://www.huxiu.com/moment/1252425.html"
+]
+],
+"tags": [],
+"verify": "V",
+"audit_note": "",
+"std": "ISO 8373 / IFR: industrial robot",
+"group": "machines",
+"old_layer": "industrial",
+"tier": "other",
+"region": "cn",
+"news": [],
+"val_usd": null,
+"round_ym": "2026-06",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-kling-ai",
+"name": "Kling AI (可灵)",
+"layer": "world_models_sim",
+"hq": "Beijing, China",
+"us": false,
+"round": "Outside round ~RMB 19.8B (~$2.9B) for 16.67% · announced Jul 2026, completed Oct 2026 · Hong Kong IPO reported as early as 2027 (not filed)",
+"valuation": "~$18B post-money",
+"investors_raw": "CPE Yuanfeng (lead), Guofang Venture Capital (lead), BlueFive (lead), Tencent (lead), Zhongguancun Science City Fund (lead), CITIC Securities (lead), Alibaba Cloud, Baidu, Huace Film & TV, Houwei Capital (Mango), China Internet Investment Fund",
+"desc": "Kuaishou's video-generation model business (Beijing Kling), still controlled and consolidated by Kuaishou (1024.HK). Kling 4.0 released Sep–Oct 2026. Annualised revenue run rate about $500M in Mar 2026. Q2 2026 revenue above RMB 850M",
+"status": "c",
+"status_label": "Closed round",
+"website": "klingai.com",
+"stage": "late",
+"stage_label": "Series C+ / growth",
+"profile": {},
+"sources": [
+[
+"BigGo Finance — Kling AI funding at $18B valuation (2026-07-02)",
+"https://finance.biggo.com/news/ec6ddb2d-dfc5-4712-8355-3249156bf040"
+],
+[
+"QuantLogix — Kling AI IPO brief (2026-12-06)",
+"https://quantlogix.ai/quantlogix-ipo-brief-kling-2026-12-06"
+],
+[
+"Crypto Briefing — Kling 4.0 ahead of Hong Kong listing (2026-09-28)",
+"https://cryptobriefing.com/kuaishou-kling-ai-video-model-hong-kong-ipo/"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Software: simulation and world models",
+"group": "models",
+"old_layer": "sim",
+"tier": "growth",
+"region": "cn",
+"news": [],
+"val_usd": 18000000000.0,
+"round_ym": "2026-07",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-pokebot",
+"name": "PokeBot",
+"layer": "humanoids",
+"hq": "China",
+"us": false,
+"round": "Pre-A, \"hundreds of millions of dollars\" (TechNode, Caixin · Caproasia says ~$100M) · Aug 2026 · angel round tens of millions of dollars · Apr 2026",
+"valuation": "—",
+"investors_raw": "Shunwei Capital (lead), Matrix Partners (lead), Yunqi Partners, Xiaomi Strategic Investment, Highlight Capital, BV Baidu Ventures, Ubiquant Ventures, Junshan Capital, SEE Fund, Liepin Investment, Yuannuo Capital, ETC Capital, InnoAngel Fund, Oriental Fortune",
+"desc": "General-purpose household robots (cooking, clothes folding) built on a world action model, real-world reinforcement learning and in-house data-collection hardware. Founded Apr 2026 by Xu Huazhe",
+"status": "c",
+"status_label": "Closed round",
+"website": "—",
+"stage": "early",
+"stage_label": "Series A–B",
+"profile": {},
+"sources": [
+[
+"TechNode — PokeBot raises hundreds of millions of dollars in pre-A funding (2026-08-06)",
+"https://technode.com/2026/08/06/pokebot-raises-hundreds-of-millions-of-dollars-in-pre-a-funding/"
+],
+[
+"Caixin Global — PokeBot raises hundreds of millions of dollars (2026-08-05)",
+"https://www.caixinglobal.com/2026-08-05/chinese-robotics-startup-pokebot-raises-hundreds-of-millions-of-dollars-102471583.html"
+],
+[
+"Gasgoo — PokeBot raises another nine-figure round (2026-08-03)",
+"https://autonews.gasgoo.com/articles/news/seeds-making-robots-cook-mapo-tofu-pokebot-raises-another-nine-figure-round-2084294293345771521"
+]
+],
+"tags": [],
+"verify": "V",
+"audit_note": "",
+"std": "ISO 8373 / IFR: consumer service robot",
+"group": "machines",
+"old_layer": "humanoid",
+"tier": "early",
+"region": "cn",
+"news": [],
+"val_usd": null,
+"round_ym": "2026-08",
 "activity": {
 "n30": 0,
 "n90": 0,
@@ -74112,26 +74264,26 @@
 "id": "i-tencent",
 "name": "Tencent",
 "kind": "fund",
-"deals": 14,
-"leads": 1,
+"deals": 15,
+"leads": 2,
 "note": "",
 "note_src": "",
 "profile": {
-"n": 16,
-"leads": 1,
-"lead_rate": 0.06,
+"n": 17,
+"leads": 2,
+"lead_rate": 0.12,
 "tiers": {
-"growth": 12,
+"growth": 13,
 "listed": 3,
 "early": 1
 },
 "groups": {
 "machines": 5,
-"models": 9,
+"models": 10,
 "semis": 2
 },
 "regions": {
-"cn": 14,
+"cn": 15,
 "other": 1,
 "eu": 1
 },
@@ -76506,6 +76658,702 @@
 }
 },
 {
+"id": "i-jack-technology",
+"name": "Jack Technology",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"other": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-cpe-yuanfeng",
+"name": "CPE Yuanfeng",
+"kind": "fund",
+"deals": 2,
+"leads": 1,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 1,
+"lead_rate": 0.5,
+"tiers": {
+"growth": 2
+},
+"groups": {
+"models": 2
+},
+"regions": {
+"cn": 2
+},
+"median_val": 35000000000.0,
+"labels": [
+"Leads rounds",
+"Growth-stage",
+"AI models, agents and software specialist"
+]
+}
+},
+{
+"id": "i-guofang-venture-capital",
+"name": "Guofang Venture Capital",
+"kind": "fund",
+"deals": 1,
+"leads": 1,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 18000000000.0,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-bluefive",
+"name": "BlueFive",
+"kind": "fund",
+"deals": 1,
+"leads": 1,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 18000000000.0,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-zhongguancun-science-city-fund",
+"name": "Zhongguancun Science City Fund",
+"kind": "fund",
+"deals": 1,
+"leads": 1,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 18000000000.0,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-citic-securities",
+"name": "CITIC Securities",
+"kind": "fund",
+"deals": 1,
+"leads": 1,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 1,
+"lead_rate": 1.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 18000000000.0,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-alibaba-cloud",
+"name": "Alibaba Cloud",
+"kind": "fund",
+"deals": 3,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 3,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 2,
+"listed": 1
+},
+"groups": {
+"models": 2,
+"semis": 1
+},
+"regions": {
+"cn": 3
+},
+"median_val": 18000000000.0,
+"labels": [
+"Corporate strategic",
+"Growth-stage"
+]
+}
+},
+{
+"id": "i-baidu",
+"name": "Baidu",
+"kind": "fund",
+"deals": 4,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 4,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 3,
+"listed": 1
+},
+"groups": {
+"models": 1,
+"machines": 2,
+"semis": 1
+},
+"regions": {
+"cn": 4
+},
+"median_val": 18000000000.0,
+"labels": [
+"Corporate strategic",
+"Growth-stage",
+"Cross-stack"
+]
+}
+},
+{
+"id": "i-huace-film-tv",
+"name": "Huace Film & TV",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 18000000000.0,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-houwei-capital",
+"name": "Houwei Capital",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 1
+},
+"groups": {
+"models": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": 18000000000.0,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-china-internet-investment-fund",
+"name": "China Internet Investment Fund",
+"kind": "fund",
+"deals": 3,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 3,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"growth": 2,
+"listed": 1
+},
+"groups": {
+"models": 2,
+"semis": 1
+},
+"regions": {
+"cn": 3
+},
+"median_val": 18000000000.0,
+"labels": [
+"Growth-stage"
+]
+}
+},
+{
+"id": "i-shunwei-capital",
+"name": "Shunwei Capital",
+"kind": "fund",
+"deals": 2,
+"leads": 1,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 1,
+"lead_rate": 0.5,
+"tiers": {
+"early": 1,
+"growth": 1
+},
+"groups": {
+"machines": 1,
+"models": 1
+},
+"regions": {
+"cn": 2
+},
+"median_val": 3200000000.0,
+"labels": [
+"Leads rounds"
+]
+}
+},
+{
+"id": "i-matrix-partners",
+"name": "Matrix Partners",
+"kind": "fund",
+"deals": 2,
+"leads": 1,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 1,
+"lead_rate": 0.5,
+"tiers": {
+"early": 1,
+"growth": 1
+},
+"groups": {
+"machines": 1,
+"models": 1
+},
+"regions": {
+"cn": 1,
+"us": 1
+},
+"median_val": null,
+"labels": [
+"Leads rounds"
+]
+}
+},
+{
+"id": "i-yunqi-partners",
+"name": "Yunqi Partners",
+"kind": "fund",
+"deals": 3,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 3,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 2,
+"growth": 1
+},
+"groups": {
+"machines": 2,
+"energy": 1
+},
+"regions": {
+"cn": 3
+},
+"median_val": null,
+"labels": [
+"Early-stage"
+]
+}
+},
+{
+"id": "i-xiaomi-strategic-investment",
+"name": "Xiaomi Strategic Investment",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Corporate strategic"
+]
+}
+},
+{
+"id": "i-highlight-capital",
+"name": "Highlight Capital",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-bv-baidu-ventures",
+"name": "BV Baidu Ventures",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Corporate strategic"
+]
+}
+},
+{
+"id": "i-ubiquant-ventures",
+"name": "Ubiquant Ventures",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-junshan-capital",
+"name": "Junshan Capital",
+"kind": "fund",
+"deals": 2,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 2
+},
+"groups": {
+"machines": 2
+},
+"regions": {
+"cn": 2
+},
+"median_val": null,
+"labels": [
+"Early-stage",
+"Autonomous machines specialist"
+]
+}
+},
+{
+"id": "i-see-fund",
+"name": "SEE Fund",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-liepin-investment",
+"name": "Liepin Investment",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-yuannuo-capital",
+"name": "Yuannuo Capital",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-etc-capital",
+"name": "ETC Capital",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-innoangel-fund",
+"name": "InnoAngel Fund",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 2,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 2
+},
+"groups": {
+"machines": 2
+},
+"regions": {
+"cn": 2
+},
+"median_val": null,
+"labels": [
+"Early-stage",
+"Autonomous machines specialist"
+]
+}
+},
+{
+"id": "i-oriental-fortune",
+"name": "Oriental Fortune",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"machines": 1
+},
+"regions": {
+"cn": 1
+},
+"median_val": null,
+"labels": [
+"Generalist"
+]
+}
+},
+{
 "id": "i-tether",
 "name": "Tether",
 "kind": "fund",
@@ -77998,36 +78846,6 @@
 "median_val": 800000000.0,
 "labels": [
 "Generalist"
-]
-}
-},
-{
-"id": "i-baidu",
-"name": "Baidu",
-"kind": "fund",
-"deals": 3,
-"leads": 0,
-"note": "",
-"note_src": "",
-"profile": {
-"n": 3,
-"leads": 0,
-"lead_rate": 0.0,
-"tiers": {
-"listed": 1,
-"growth": 2
-},
-"groups": {
-"machines": 2,
-"semis": 1
-},
-"regions": {
-"cn": 3
-},
-"median_val": null,
-"labels": [
-"Corporate strategic",
-"Growth-stage"
 ]
 }
 },
@@ -79704,35 +80522,6 @@
 }
 },
 {
-"id": "i-yunqi-partners",
-"name": "Yunqi Partners",
-"kind": "fund",
-"deals": 2,
-"leads": 0,
-"note": "",
-"note_src": "",
-"profile": {
-"n": 2,
-"leads": 0,
-"lead_rate": 0.0,
-"tiers": {
-"growth": 1,
-"early": 1
-},
-"groups": {
-"machines": 1,
-"energy": 1
-},
-"regions": {
-"cn": 2
-},
-"median_val": null,
-"labels": [
-"Generalist"
-]
-}
-},
-{
 "id": "i-beijing-ai-fund",
 "name": "Beijing AI Fund",
 "kind": "fund",
@@ -79910,33 +80699,6 @@
 {
 "id": "i-tsinghua-capital",
 "name": "Tsinghua Capital",
-"kind": "fund",
-"deals": 1,
-"leads": 0,
-"note": "",
-"note_src": "",
-"profile": {
-"n": 1,
-"leads": 0,
-"lead_rate": 0.0,
-"tiers": {
-"growth": 1
-},
-"groups": {
-"models": 1
-},
-"regions": {
-"cn": 1
-},
-"median_val": 35000000000.0,
-"labels": [
-"Generalist"
-]
-}
-},
-{
-"id": "i-cpe-yuanfeng",
-"name": "CPE Yuanfeng",
 "kind": "fund",
 "deals": 1,
 "leads": 0,
@@ -80690,33 +81452,6 @@
 }
 },
 {
-"id": "i-shunwei-capital",
-"name": "Shunwei Capital",
-"kind": "fund",
-"deals": 1,
-"leads": 0,
-"note": "",
-"note_src": "",
-"profile": {
-"n": 1,
-"leads": 0,
-"lead_rate": 0.0,
-"tiers": {
-"growth": 1
-},
-"groups": {
-"models": 1
-},
-"regions": {
-"cn": 1
-},
-"median_val": 3200000000.0,
-"labels": [
-"Generalist"
-]
-}
-},
-{
 "id": "i-ant-group",
 "name": "Ant Group",
 "kind": "fund",
@@ -80906,64 +81641,6 @@
 "median_val": 5000000000.0,
 "labels": [
 "Corporate strategic"
-]
-}
-},
-{
-"id": "i-alibaba-cloud",
-"name": "Alibaba Cloud",
-"kind": "fund",
-"deals": 2,
-"leads": 0,
-"note": "",
-"note_src": "",
-"profile": {
-"n": 2,
-"leads": 0,
-"lead_rate": 0.0,
-"tiers": {
-"growth": 1,
-"listed": 1
-},
-"groups": {
-"models": 1,
-"semis": 1
-},
-"regions": {
-"cn": 2
-},
-"median_val": null,
-"labels": [
-"Corporate strategic"
-]
-}
-},
-{
-"id": "i-china-internet-investment-fund",
-"name": "China Internet Investment Fund",
-"kind": "fund",
-"deals": 2,
-"leads": 0,
-"note": "",
-"note_src": "",
-"profile": {
-"n": 2,
-"leads": 0,
-"lead_rate": 0.0,
-"tiers": {
-"growth": 1,
-"listed": 1
-},
-"groups": {
-"models": 1,
-"semis": 1
-},
-"regions": {
-"cn": 2
-},
-"median_val": null,
-"labels": [
-"Generalist"
 ]
 }
 },
@@ -82181,21 +82858,22 @@
 "note": "",
 "note_src": "",
 "profile": {
-"n": 1,
+"n": 2,
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"early": 1
+"early": 2
 },
 "groups": {
-"machines": 1
+"machines": 2
 },
 "regions": {
-"cn": 1
+"cn": 2
 },
 "median_val": null,
 "labels": [
-"Generalist"
+"Early-stage",
+"Autonomous machines specialist"
 ]
 }
 },
@@ -85051,33 +85729,6 @@
 }
 },
 {
-"id": "i-matrix-partners",
-"name": "Matrix Partners",
-"kind": "fund",
-"deals": 1,
-"leads": 0,
-"note": "",
-"note_src": "",
-"profile": {
-"n": 1,
-"leads": 0,
-"lead_rate": 0.0,
-"tiers": {
-"growth": 1
-},
-"groups": {
-"models": 1
-},
-"regions": {
-"us": 1
-},
-"median_val": null,
-"labels": [
-"Generalist"
-]
-}
-},
-{
 "id": "i-amp",
 "name": "AMP",
 "kind": "fund",
@@ -86612,33 +87263,6 @@
 {
 "id": "i-fosun-rz-capital",
 "name": "Fosun RZ Capital",
-"kind": "fund",
-"deals": 1,
-"leads": 0,
-"note": "",
-"note_src": "",
-"profile": {
-"n": 1,
-"leads": 0,
-"lead_rate": 0.0,
-"tiers": {
-"early": 1
-},
-"groups": {
-"machines": 1
-},
-"regions": {
-"cn": 1
-},
-"median_val": null,
-"labels": [
-"Generalist"
-]
-}
-},
-{
-"id": "i-junshan-capital",
-"name": "Junshan Capital",
 "kind": "fund",
 "deals": 1,
 "leads": 0,
@@ -100222,6 +100846,195 @@
 "note": ""
 },
 {
+"s": "c-agibot",
+"t": "c-aitu-zhiyuan-embodied-intelligence",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-jack-technology",
+"t": "c-aitu-zhiyuan-embodied-intelligence",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-cpe-yuanfeng",
+"t": "c-kling-ai",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-guofang-venture-capital",
+"t": "c-kling-ai",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-bluefive",
+"t": "c-kling-ai",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-tencent",
+"t": "c-kling-ai",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-zhongguancun-science-city-fund",
+"t": "c-kling-ai",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-citic-securities",
+"t": "c-kling-ai",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-alibaba-cloud",
+"t": "c-kling-ai",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-baidu",
+"t": "c-kling-ai",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-huace-film-tv",
+"t": "c-kling-ai",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-houwei-capital",
+"t": "c-kling-ai",
+"type": "invest",
+"talks": false,
+"note": "Mango"
+},
+{
+"s": "i-china-internet-investment-fund",
+"t": "c-kling-ai",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-shunwei-capital",
+"t": "c-pokebot",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-matrix-partners",
+"t": "c-pokebot",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-yunqi-partners",
+"t": "c-pokebot",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-xiaomi-strategic-investment",
+"t": "c-pokebot",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-highlight-capital",
+"t": "c-pokebot",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-bv-baidu-ventures",
+"t": "c-pokebot",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-ubiquant-ventures",
+"t": "c-pokebot",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-junshan-capital",
+"t": "c-pokebot",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-see-fund",
+"t": "c-pokebot",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-liepin-investment",
+"t": "c-pokebot",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-yuannuo-capital",
+"t": "c-pokebot",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-etc-capital",
+"t": "c-pokebot",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-innoangel-fund",
+"t": "c-pokebot",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-oriental-fortune",
+"t": "c-pokebot",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
 "s": "i-tether",
 "t": "c-neura-robotics",
 "type": "lead",
@@ -113449,6 +114262,38 @@
 [
 "Stock Analysis — Estun Automation quarterly income statement",
 "https://stockanalysis.com/quote/she/002747/financials/?p=quarterly"
+],
+[
+"Securities Daily via Sina Finance — 艾图智元具身智能科技（杭州）有限公司成立 (2026-06-08)",
+"https://finance.sina.com.cn/jjxw/2026-06-08/doc-iniasscn8707654.shtml"
+],
+[
+"Huxiu — 智元机器人、杰克科技成立具身智能科技公司 (2026-06-08)",
+"https://www.huxiu.com/moment/1252425.html"
+],
+[
+"BigGo Finance — Kling AI funding at $18B valuation (2026-07-02)",
+"https://finance.biggo.com/news/ec6ddb2d-dfc5-4712-8355-3249156bf040"
+],
+[
+"QuantLogix — Kling AI IPO brief (2026-12-06)",
+"https://quantlogix.ai/quantlogix-ipo-brief-kling-2026-12-06"
+],
+[
+"Crypto Briefing — Kling 4.0 ahead of Hong Kong listing (2026-09-28)",
+"https://cryptobriefing.com/kuaishou-kling-ai-video-model-hong-kong-ipo/"
+],
+[
+"TechNode — PokeBot raises hundreds of millions of dollars in pre-A funding (2026-08-06)",
+"https://technode.com/2026/08/06/pokebot-raises-hundreds-of-millions-of-dollars-in-pre-a-funding/"
+],
+[
+"Caixin Global — PokeBot raises hundreds of millions of dollars (2026-08-05)",
+"https://www.caixinglobal.com/2026-08-05/chinese-robotics-startup-pokebot-raises-hundreds-of-millions-of-dollars-102471583.html"
+],
+[
+"Gasgoo — PokeBot raises another nine-figure round (2026-08-03)",
+"https://autonews.gasgoo.com/articles/news/seeds-making-robots-cook-mapo-tofu-pokebot-raises-another-nine-figure-round-2084294293345771521"
 ],
 [
 "The Next Web — NEURA raises up to $1.4B, Tether leads (2026-06-10)",
