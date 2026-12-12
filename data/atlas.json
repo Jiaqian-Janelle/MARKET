@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-12",
 "audit_as_of": "2026-12-12T10:21:07Z",
-"refreshed": "2026-12-12T08:00:24Z",
+"refreshed": "2026-12-12T11:37:21Z",
 "reviewed": "2026-12-06",
-"events": 240,
+"events": 241,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1800,6 +1800,17 @@
 ]
 },
 {
+"t": "Black Forest Labs Buys Zurich's mimic robotics in Nine-Figure Deal, Launches Robotics Division",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFNUWUtTWU1IaGdUWnZ3WjRvektaU1E2elMybU1vZmFzT2xSWXJNZ1BITzlNVVJ3MGRzc3c2M25YbnU3UFZxcDBiQnNac09EaUFhdW1YbFRBZk5uaWlIYkhiU0dLaGR4MmlOX1JoWC0zc25mVmRJRGpmRDlOeC02ODBhVFRvN0E5M3NEQ05wdjRmUllxSE1RQjYzMmJOWGVNRURZ?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
 "t": "Ogier advises on $2.5 billion Agility Robotics merger",
 "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWt6X0lwbVZZOEcxN0RZMXdWSV9rOUZLWElEXzMwRVZOR3JaM3dwM3JHVkh3UjBFUEdsWWM4LVpjRzlXcm9CNEhUMlhLcFQ5SjNJRW5HT2Y4ZHhyRlY3Yy1CdmRub2NEeHh3UlZnc2dyS0FRdHhXWE1zWE01V1pTd1I4YzJxWDF4bF9TYTFaSkxoZ1k?oc=5",
 "s": "Google News",
@@ -3308,16 +3319,6 @@
 "c-humanoid-skl-robotics",
 "c-limx-dynamics",
 "c-waymo"
-]
-},
-{
-"t": "Ring, known for its doorbell cameras, launches a home security drone and an enterprise security robot",
-"u": "https://techcrunch.com/2026/11/10/ring-known-for-its-doorbell-cameras-launches-a-home-security-drone-and-an-enterprise-security-robot/",
-"s": "TechCrunch Robotics",
-"d": "2026-11-10",
-"k": "news",
-"c": [
-"c-amazon"
 ]
 },
 {
@@ -6007,8 +6008,24 @@
 ],
 "candidates": [
 {
+"t": "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the country's 144th unicorn overall. The startup designs and man",
+"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YcC1RYmJ6SDRWcTFCU1M0TXluTnBwVEFRcGNraW9BS1BKTVFmUGRRTkRaUTdFWHEwUUJFZWV4VFlFVTJYSEZGZkVkZjFCUl9YbWc?oc=5",
+"s": "Google News",
+"d": "2026-12-12",
+"k": "funding",
+"c": []
+},
+{
 "t": "Mecka raises $126M at a $1.4B valuation for its robot data business",
 "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdFBfOThJQzd0Si1FZ1N0anAyc0ZiUi1WVGxMSFhaNTNrSzRXYzhNNW5fWGJRQUNRS0NhZFd1dnJ1UlM5NjZqTnZmN2hHbHlPUE9meVhjblVzMjdOY2RBTDVuSDJNNFRZX3oxdWZYVkJBY0dWb0UzMFlBVFBfWVdSNjhn?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "funding",
+"c": []
+},
+{
+"t": "World Mechanics Launches With $30M Pre-Seed Round Led by a16z to Advance Physical AI Interpretability",
+"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTm5WLUwxcXF6R1ZrX0VqREZZdDJrejFJbU1YTG0zYmtVT01WV2NzT0ZzdTE5dWt6RjBsSTJCRkFUQ1hIOWN1d2E1VS01dTJXdWE3X0JSNzBUc2xEWkZrS1Vma0ZJbEJ1M3AxVTZqR2RjN1RjMUtrYldGNzJ0SDUydnpWUWpDNlZseWdDLWV2cW16SXlIeHF6b1RkTmNYV3BfNVBmMWRjMFpLbkpYcndPTjVMdEo1eVRDUlBJYV83TWhUS3cySE5nRDkzVl95Zkp5NHB3SGhR?oc=5",
 "s": "Google News",
 "d": "2026-12-11",
 "k": "funding",
@@ -6020,6 +6037,14 @@
 "s": "Google News",
 "d": "2026-12-11",
 "k": "funding",
+"c": []
+},
+{
+"t": "MySize (Nasdaq: MYSZ) Signs Definitive Agreement to Acquire Guardian Autonomy Solutions, Entering Autonomous and Unmanned Systems Market",
+"u": "https://news.google.com/rss/articles/CBMingJBVV95cUxNQTBFSUpidXNBZjF3NF9wYTN5RnBjdU9CVHZIWmFxbDhuazZlZzhLUEdDazFSUWpRWHJwR2JESmxsOVM2SERIdDZ6eG5PeUlaNWxoSUZlSER5WTV1RlFsR29KVHoxRkZuMUxjTVZDR0FTMEJfWnZHUng2aWtXSnFnVFhaRG5OLUxPeF9vNzFkZ1pZbzM0bGFCZ3o5dHVkRE5UbjJXbG01YXdCQWdMREZrM1pMTXhTRC10RDJNaE4xSmRLMy15aWVhWnJkQ0JNQVZ3MHlaVnkyVWN5QWo3cEhxdzNsUXloUm5ZT2NpbmpsS3ROR0QtbmhESTVRSGRWblhmTndlMFRmbjJMV3M4U2hCOExhNlUwVTdMRG05T1Fn?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "ma",
 "c": []
 },
 {
@@ -32528,8 +32553,8 @@
 ]
 },
 {
-"t": "Black Forest Labs buys mimic in Europe's largest robotics-startup deal",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYjlhR1NCdGhUM1psR1dQTWpuckJEcVFoOXQ2OVl6VmZsNjhOTG51Rl83cTl2TWM2SmNZZlBIS0piZndwQ1lLM29uZ1Q0SUJBTlZmVmlpYnhGeHFEYXZ1TzhfOG5mUHpFU2hoSHVvYzZBNThab2dTM2NSWHlKLVVRUFRfb21xS3hfMXU0eV9iSmt4bzViYnd1YTRMTmsxX2VaV2RJUWctNA?oc=5",
+"t": "Black Forest Labs Buys Zurich's mimic robotics in Nine-Figure Deal, Launches Robotics Division",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFNUWUtTWU1IaGdUWnZ3WjRvektaU1E2elMybU1vZmFzT2xSWXJNZ1BITzlNVVJ3MGRzc3c2M25YbnU3UFZxcDBiQnNac09EaUFhdW1YbFRBZk5uaWlIYkhiU0dLaGR4MmlOX1JoWC0zc25mVmRJRGpmRDlOeC02ODBhVFRvN0E5M3NEQ05wdjRmUllxSE1RQjYzMmJOWGVNRURZ?oc=5",
 "s": "Google News",
 "d": "2026-12-10",
 "k": "ma",
@@ -32539,8 +32564,8 @@
 ]
 },
 {
-"t": "Black Forest Labs Buys Robotics Startup Mimic in Nine-Figure Deal",
-"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xTDYxUEM0SDUxQWVhZGVVeUpTODhiVkpBUlhLaFZxTGszdldZZjI4Nm5iQm1pWHZlWWJTUjR2OUswRGdScmJOTXdZZE1pUFhOdVZnSVVtZklvczdvX2MwcUJFUDZIZTJNY1E5SUZrM2ZhWHM5?oc=5",
+"t": "Black Forest Labs buys mimic in Europe's largest robotics-startup deal",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYjlhR1NCdGhUM1psR1dQTWpuckJEcVFoOXQ2OVl6VmZsNjhOTG51Rl83cTl2TWM2SmNZZlBIS0piZndwQ1lLM29uZ1Q0SUJBTlZmVmlpYnhGeHFEYXZ1TzhfOG5mUHpFU2hoSHVvYzZBNThab2dTM2NSWHlKLVVRUFRfb21xS3hfMXU0eV9iSmt4bzViYnd1YTRMTmsxX2VaV2RJUWctNA?oc=5",
 "s": "Google News",
 "d": "2026-12-10",
 "k": "ma",
@@ -32553,10 +32578,10 @@
 "val_usd": null,
 "round_ym": "2025-11",
 "activity": {
-"n30": 12,
-"n90": 13,
-"deals90": 11,
-"score": 32.41
+"n30": 13,
+"n90": 14,
+"deals90": 12,
+"score": 35.27
 }
 },
 {
@@ -62408,6 +62433,17 @@
 ]
 },
 {
+"t": "Black Forest Labs Buys Zurich's mimic robotics in Nine-Figure Deal, Launches Robotics Division",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFNUWUtTWU1IaGdUWnZ3WjRvektaU1E2elMybU1vZmFzT2xSWXJNZ1BITzlNVVJ3MGRzc3c2M25YbnU3UFZxcDBiQnNac09EaUFhdW1YbFRBZk5uaWlIYkhiU0dLaGR4MmlOX1JoWC0zc25mVmRJRGpmRDlOeC02ODBhVFRvN0E5M3NEQ05wdjRmUllxSE1RQjYzMmJOWGVNRURZ?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
 "t": "Black Forest Labs Acquires Robotics Firm to Challenge China",
 "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcWVTSWI3NWEyWkxxLVlfUWxtNmo3M0JiSG40d051UTdMVEFPVkVncjc4NVBIbzJrZmJHN1ozd2MyeHpsNXpwdEtzNFljYWtqOEN5X1hsTC03bmprclpZWTZOZzVzcTdhaHNXaVRqcDFoM0RiX190TlZZa3pybkplWWRuaXFGd2c5VDdEM0JPbUhUYmNRam5N?oc=5",
 "s": "Google News",
@@ -62427,26 +62463,15 @@
 "c-black-forest-labs",
 "c-mimic"
 ]
-},
-{
-"t": "Black Forest Labs Buys Robotics Startup Mimic in Nine-Figure Deal",
-"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xTDYxUEM0SDUxQWVhZGVVeUpTODhiVkpBUlhLaFZxTGszdldZZjI4Nm5iQm1pWHZlWWJTUjR2OUswRGdScmJOTXdZZE1pUFhOdVZnSVVtZklvczdvX2MwcUJFUDZIZTJNY1E5SUZrM2ZhWHM5?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-black-forest-labs",
-"c-mimic"
-]
 }
 ],
 "val_usd": 3250000000.0,
 "round_ym": "2025-12",
 "activity": {
-"n30": 11,
-"n90": 11,
-"deals90": 11,
-"score": 31.58
+"n30": 12,
+"n90": 12,
+"deals90": 12,
+"score": 34.44
 }
 },
 {
