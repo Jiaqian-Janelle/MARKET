@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-12",
 "audit_as_of": "2026-12-12T06:12:22Z",
-"refreshed": "2026-12-12T04:38:12Z",
+"refreshed": "2026-12-12T08:00:24Z",
 "reviewed": "2026-12-06",
-"events": 238,
+"events": 240,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,26 @@
 }
 ],
 "feed": [
+{
+"t": "Manisha Patel named CFO of FORT Robotics ahead of Nasdaq Listing",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdXRvbHVnSWVDenN1WDZqS0xESHRmSXdEdUdrUDU0d2F4M3Rfd2Y1SnpEZUtLNVBYeTlNYnVYVEMtcmtPUmVZYlBJemFKTkdRaG1rYVZzSU9CQ3EwRmZnbWl4aUZZbnJlUFpndFBlLUEzVW1lWTFkN0dQbXdEVENWWnlnT3lJMmYxV0h3WDExcjc0Zl9PUWdPYzBZdzRMVk1BbDRyTEFNdUJnNmRsWm9r?oc=5",
+"s": "Google News",
+"d": "2026-12-12",
+"k": "ipo",
+"c": [
+"c-fort-robotics"
+]
+},
+{
+"t": "DeepSeek Eyes US$250 Billion IPO, Beijing Puts Households and Property First, Robot Stocks Rally",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52MFVLSks1TWFrX0xTZ0NibGhjSE1TeEhrTmlrY1RaV1ZLdGVEZTlVUFlmXzlzdE90Yl9GdEo2anJpaU9nN2dRdm5VaFZfb3RQQTlvV1pNVl9CZzFQeG0tYXBzT2JIT2w1SmR1R1I3NXJ4dDBpV2JNSFA2dGc?oc=5",
+"s": "Google News",
+"d": "2026-12-12",
+"k": "ipo",
+"c": [
+"c-deepseek"
+]
+},
 {
 "t": "Symbotic Inc. filed SEC Form SCHEDULE 13D/A",
 "u": "https://www.sec.gov/Archives/edgar/data/1837240/000149315226056398/0001493152-26-056398-index.htm",
@@ -3298,33 +3318,6 @@
 "k": "news",
 "c": [
 "c-amazon"
-]
-},
-{
-"t": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
-"u": "https://spectrum.ieee.org/agentic-robotics",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-11-09",
-"k": "news",
-"c": [
-"c-humanoid-skl-robotics",
-"c-intrinsic",
-"c-nvidia",
-"c-nvidia-gr00t-isaac",
-"c-sunday",
-"c-wistron"
-]
-},
-{
-"t": "Video Friday: Room-Scale Cable-Driven Home Robot Tidies Up",
-"u": "https://spectrum.ieee.org/video-friday-home-cable-robot",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-11-06",
-"k": "news",
-"c": [
-"c-agility-robotics",
-"c-dusty-robotics",
-"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -26487,6 +26480,16 @@
 "news": [
 {
 "t": "Manisha Patel named CFO of FORT Robotics ahead of Nasdaq Listing",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdXRvbHVnSWVDenN1WDZqS0xESHRmSXdEdUdrUDU0d2F4M3Rfd2Y1SnpEZUtLNVBYeTlNYnVYVEMtcmtPUmVZYlBJemFKTkdRaG1rYVZzSU9CQ3EwRmZnbWl4aUZZbnJlUFpndFBlLUEzVW1lWTFkN0dQbXdEVENWWnlnT3lJMmYxV0h3WDExcjc0Zl9PUWdPYzBZdzRMVk1BbDRyTEFNdUJnNmRsWm9r?oc=5",
+"s": "Google News",
+"d": "2026-12-12",
+"k": "ipo",
+"c": [
+"c-fort-robotics"
+]
+},
+{
+"t": "Manisha Patel named CFO of FORT Robotics ahead of Nasdaq Listing",
 "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaXg3UEFYSERVWDR5Yy1VTUxLNFAzVjZmZVlVVTA4Qi1QOTI5R1VDeDNnQUR4S193QXZCNnNDYWFLXzBOeWpRTVlGVUZLSV9CS2pFbHhJaXdtMUZMLUhNbURIS1E3NU82SnlicXVFNVZWNzI0dk55WUltT2htVTU0Q2xoY0lyTmFWLXNxN05FWGdzZlZ3ZHZLc3hJU20xaE1IbGJNWTY1N1VlLURhZmh5al9B?oc=5",
 "s": "Google News",
 "d": "2026-12-11",
@@ -26554,25 +26557,15 @@
 "c": [
 "c-fort-robotics"
 ]
-},
-{
-"t": "FORT Robotics names post-merger board ahead of Nasdaq listing By Investing.com",
-"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTHVRZU92SFpWQ1M4YnR2NDBsbXcwMHdYVzdpUG5ldExiNVBvcmhNNFJWOGdUWWhmcU1ZclE5OWlNRDFSam16aHhYRWtPZ2prU2stZnZFVmtIS1Z3M1ZyeVVva2pZcWVpYXFQOXZDWFdLXzdzZGh0SWFKRDZnc1ZXMXFHWWpiVTIzWVBJcjlGLUtYbV9EN3NXdnJjWVQxZzhtU0M2cDJKeXExRS1sV2E0cXZPaTJZS3JaYTRhbXdR?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ma",
-"c": [
-"c-fort-robotics"
-]
 }
 ],
 "val_usd": 556600000.0,
 "round_ym": "2026-11",
 "activity": {
-"n30": 10,
-"n90": 10,
-"deals90": 10,
-"score": 27.3
+"n30": 11,
+"n90": 11,
+"deals90": 11,
+"score": 30.3
 },
 "key_people": [
 {
@@ -39110,6 +39103,16 @@
 "founded": 2023,
 "news": [
 {
+"t": "DeepSeek Eyes US$250 Billion IPO, Beijing Puts Households and Property First, Robot Stocks Rally",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52MFVLSks1TWFrX0xTZ0NibGhjSE1TeEhrTmlrY1RaV1ZLdGVEZTlVUFlmXzlzdE90Yl9GdEo2anJpaU9nN2dRdm5VaFZfb3RQQTlvV1pNVl9CZzFQeG0tYXBzT2JIT2w1SmR1R1I3NXJ4dDBpV2JNSFA2dGc?oc=5",
+"s": "Google News",
+"d": "2026-12-12",
+"k": "ipo",
+"c": [
+"c-deepseek"
+]
+},
+{
 "t": "DeepSeek开源推理代码叠加黄仁勋复职 ， 人工智能ETF易方达 （ 159819 ） 催化不断",
 "u": "https://fund.jrj.com.cn/2026/12/09135659428321.shtml",
 "s": "fund.jrj.com.cn",
@@ -39144,10 +39147,10 @@
 "val_usd": 50000000000.0,
 "round_ym": "2026-06",
 "activity": {
-"n30": 3,
-"n90": 3,
-"deals90": 2,
-"score": 6.47
+"n30": 4,
+"n90": 4,
+"deals90": 3,
+"score": 9.47
 }
 },
 {
