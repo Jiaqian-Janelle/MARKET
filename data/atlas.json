@@ -39,11 +39,11 @@
 ],
 "meta": {
 "title": "Physical AI Atlas",
-"as_of": "2026-12-11",
+"as_of": "2026-12-12",
 "audit_as_of": "2026-12-11T09:53:59Z",
-"refreshed": "2026-12-11T21:22:19Z",
+"refreshed": "2026-12-12T04:38:12Z",
 "reviewed": "2026-12-06",
-"events": 231,
+"events": 238,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1273,6 +1273,26 @@
 ]
 },
 {
+"t": "Manisha Patel named CFO of FORT Robotics ahead of Nasdaq Listing",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaXg3UEFYSERVWDR5Yy1VTUxLNFAzVjZmZVlVVTA4Qi1QOTI5R1VDeDNnQUR4S193QXZCNnNDYWFLXzBOeWpRTVlGVUZLSV9CS2pFbHhJaXdtMUZMLUhNbURIS1E3NU82SnlicXVFNVZWNzI0dk55WUltT2htVTU0Q2xoY0lyTmFWLXNxN05FWGdzZlZ3ZHZLc3hJU20xaE1IbGJNWTY1N1VlLURhZmh5al9B?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "ipo",
+"c": [
+"c-fort-robotics"
+]
+},
+{
+"t": "Agility Robotics Shares Rise 14% to $10.42 on Nasdaq Debut Week Follow-Up Trading",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMkFaT2NQdktYanpsblBHUWVDU21idXdvZ0FSbnBqeUVsUk5LSDhvc2ZoaFEwN29xRUpKSWlFQ1NhLU55bkZHV3pnR3NsdFNBRi1DaDVhSndvcHBnSzktS3ItZFI4T3NsWFRQc1Nydmc0NjNGOHVUal9yS01VaEJVNnJvNA?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "ipo",
+"c": [
+"c-agility-robotics"
+]
+},
+{
 "t": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
 "u": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
 "s": "Crunchbase News",
@@ -1280,6 +1300,37 @@
 "k": "funding",
 "c": [
 "c-origin"
+]
+},
+{
+"t": "‘Massive Call Options,’ Says Wells Fargo’s Ken Gawrelski of Tesla’s Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart",
+"u": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOUG9ZYU1yRERVTHhjQXpaUGJPRk5tR1VnUkR5TGpSNUlnZmFLblZhZWY4Mm4xci1qYzFla3lpc054WHVzZ19oWjJMSm5yaEJtNm9HQWc2NkFORzVNWUUyTXlNa0M4eXQ3U0xjdVItbjI1M1R3OUdOSzY0UGdVT1lRSEpTMUFBMDBrZWhCbUw4T1ljdmg2X0lVajJpQTV3d2szZGVneGd5NS04VTdyQ1lsM2IxazJPdC0zZWdNN2dEOFVlWWxHckFWYnhZem1lZmhtODlCNUJBZGlZQWc0cnNJQzBobXQwOWV6U0VCZTVFOTRPQ1RpU3lhZzNEaG5EMEhiYkpoWUswa1N1SGNGZ0xtd2s1eEQtNF81MG5LSHh3SXlHemNhLUJuTGd5UERzcWVPVGZhcGZuNFVKLThQSDZtUGNXWDRoQUk4bUc5X0lmZnRoNVgxR05UdU1Rc2Q4WTcxTmxfX3V6cw?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "ma",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "ChainCraft raises €158M, Black Forest Labs buys Mimic Robotics, and challenging an industry built on greenwashing",
+"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeDU4clF5bXdfT0lxbnlFa1JnQlhjS0R2Vk5uVGhPNTg1ZEZEZWc2cndkWlBHVndZTnRiVWpCMVlqaGhXRWNEb05VMkhkUFdsM1VkRjVSZzBBSVhVdzVERzU4S3pWdW9xczFvZmIzSXlMM01wZGcwOU5oZlRldXpfUVhpNjJOZ2JBYTZZSkxGY2pqRjJGdmEtQ0JucVlLRXZsWWt6WC1hLTNieF9BUlNZcWc5WlE0LTBBeUhub3huT2V2eXpPNEV0UlRRZVhTRDVhRENCRw?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "funding",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
+"t": "'Massive Call Options,' Says Wells Fargo's Ken Gawrelski of Tesla's Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart",
+"u": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPdGs4b2tUXzVmb0FXaFNrN19UM0xNSk53ZE83TFRLQTVfQmRXUDlnVllYVUNYcDB2NmFrdWVqZy00Y1lBb3pkLVJHLWxBai03d2x6TzliUFFDSlZocEI3TG9fOTBrem50dzlaM1V1dnRtMUgtTXJ4VVZ2VXFJTDNmRzFZal9TTXdOZXNqRWtSUXpHaEtja09rY2FuZGdoZ0drX04xMmFkYVRsTjAtVFFwVmVya01WbUhuNlozQU9BUXFXUWp5dWppM1NrdXNGMFo4RnctcHpaRnNmM0l6VmdOQjFYWGhYcnBFVjVfME1QbW9Lb2h2Tk14bXlmOXBYdVhtTFBiRDVKVExyOE14dVY2ZTQzS1JRRGotUXNQM0hDYUV1QzJBaXBrTjNUUHVGWUNj?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "ma",
+"c": [
+"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -1649,6 +1700,16 @@
 ]
 },
 {
+"t": "Huang Secret Hearing Today Could Save Nvidia ( Nasdaq : NVDA ) or Sink It",
+"u": "https://www.investorideas.com/news/2026/technology/12101-huangs-secret-hearing-today-could-save-nvidia-nasdaq-nvda-or-sink-it.asp",
+"s": "investorideas.com",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
 "t": "Jouets IA  : la haute - commissaire à lEnfance va saisir la Commission européenne et la Cnil , Amazon a déjà retiré des produits de la vente",
 "u": "https://www.sudouest.fr/france/jouets-ia-la-haute-commissaire-a-l-enfance-va-saisir-la-commission-europeenne-et-la-cnil-amazon-a-deja-retire-des-produits-de-la-vente-31865515.php",
 "s": "sudouest.fr",
@@ -1706,6 +1767,16 @@
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
+]
+},
+{
+"t": "A new bid to seize the GOP from Trump pick tests his sway over the party | Politics",
+"u": "https://www.kten.com/news/politics/a-new-bid-to-seize-the-gop-from-trump-s-pick-tests-his-sway-over/article_61c420f5-8ca2-5f82-8eab-6c6bf697deb7.html",
+"s": "kten.com",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-ouster"
 ]
 },
 {
@@ -3257,48 +3328,6 @@
 ]
 },
 {
-"t": "Serve Robotics launches new business to become the AWS for robots",
-"u": "https://techcrunch.com/2026/11/05/serve-robotics-launches-new-business-to-become-the-aws-for-robots/",
-"s": "TechCrunch Robotics",
-"d": "2026-11-05",
-"k": "news",
-"c": [
-"c-serve-robotics"
-]
-},
-{
-"t": "Agility is the first pure humanoid robot company on the stock market. Are you buying?",
-"u": "https://techcrunch.com/2026/11/05/agility-is-the-first-pure-humanoid-robot-company-on-the-stock-market-are-you-buying/",
-"s": "TechCrunch Robotics",
-"d": "2026-11-05",
-"k": "news",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Nvidia-Backed Humanoid Maker Agility Goes Public in First for the US",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNEFfTDRRc2FDSEtON0h2MDNVTUszdjVCSk9YX3BDQ092VEQ5Qm12SzBJbnczWWxxY1F3R2NNZEVBMDFzbDNRVEhGamxPWnRqVWlfdV8wbktCUHlSV3lSMnBfbFc0djBack5mOWlLZzloOEMtbmktWDFjc0p5Nm12Z2ZiUlVOREU3MWlfUGVzMENPOXVtRlRkOG13YVlHRWZDX0Z4ME5YVlNMUHAyZFJ6djRYVDBGWTNvU21n?oc=5",
-"s": "Google News",
-"d": "2026-11-05",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics",
-"c-nvidia"
-]
-},
-{
-"t": "Are Drone Ports the Next Annoying Tech Neighbor?",
-"u": "https://spectrum.ieee.org/drone-delivery-noise",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-11-04",
-"k": "news",
-"c": [
-"c-amazon",
-"c-zipline"
-]
-},
-{
 "t": "FORT Robotics: SPAC with Newbury Street II, ~$201M gross (no redemptions)",
 "u": "https://www.sec.gov/Archives/edgar/data/0002028027/000118518526005467/ntwo2425111626.htm",
 "s": "Atlas record · V",
@@ -3418,39 +3447,6 @@
 "c-furiosaai"
 ],
 "rec": true
-},
-{
-"t": "Video Friday: Spot Plays to Show Its Whole-Body Manipulation",
-"u": "https://spectrum.ieee.org/video-friday-whole-body-manipulation",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-10-30",
-"k": "news",
-"c": [
-"c-anybotics",
-"c-humanoid-skl-robotics",
-"c-limx-dynamics"
-]
-},
-{
-"t": "Your Robot’s Safety Functions Already Work. What If the Input Lies?",
-"u": "https://spectrum.ieee.org/ai-robot-safety-cybersecurity-vicone",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-10-27",
-"k": "news",
-"c": [
-"c-humanoid-skl-robotics",
-"c-nvidia"
-]
-},
-{
-"t": "US startup Formic raises $50 million to scale Physical AI",
-"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSjFqZDA4RkZHS2w1MGZqLWlFUk9NOVNqc3plSUlhaEM2blhISG4za2dGTVM4NTZxUDYzVG5pcmRua1pQSVpDTjlhYndEcy1RSVhpZXlNZ25EZzhBRmZiQjVyaTY2eDI4OV9JTk9oQldUZnJKY2VVbUFzT2FGM2dWWml2NEpBdXdkMUNmU3dpQnA0d2ZIcW5B?oc=5",
-"s": "Google News",
-"d": "2026-10-26",
-"k": "funding",
-"c": [
-"c-formic"
-]
 },
 {
 "t": "Lambda: Up to $4B pre-IPO round in talks",
@@ -6018,10 +6014,26 @@
 ],
 "candidates": [
 {
+"t": "Mecka raises $126M at a $1.4B valuation for its robot data business",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdFBfOThJQzd0Si1FZ1N0anAyc0ZiUi1WVGxMSFhaNTNrSzRXYzhNNW5fWGJRQUNRS0NhZFd1dnJ1UlM5NjZqTnZmN2hHbHlPUE9meVhjblVzMjdOY2RBTDVuSDJNNFRZX3oxdWZYVkJBY0dWb0UzMFlBVFBfWVdSNjhn?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "funding",
+"c": []
+},
+{
 "t": "Slip Robotics Raises $60M Series C to Expand Heavy-Load Automation",
 "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUxyWG56czdVQmdmTlVmVWw5bGh5MC1mWUlMUVUtb1o3NjFaLW9iRTVMTzB3d0J1a1dpMWxSdGQwRy0zSW1TMWpxTDNIdGhXU0E4X3AyZ3hfdktpT1g4UWMtWU9lc1lhYUl5eTF0SGtFOWhvU3Q5ZXpKUTNoUm5jRmF6LVN3cDJxdVdyYzQwaDR2YkVodGhOZ1FNaE9JWHI2T1VLNE53?oc=5",
 "s": "Google News",
 "d": "2026-12-11",
+"k": "funding",
+"c": []
+},
+{
+"t": "Robot-training startup EXP raises $1.2M at $10M valuation",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOE1USjFXTWhpRWpvMk9sV3l4eFYtNlpkX2R5VndoZ2oyMzI4TkR6UzJUX05idGdDc0tlWkp0cXE0OVN2VzRTRXpldUdoN014LXNGRVI5d0gza3ZYRkVKci1sejZ3bklURnB1RUJiOXRKUWdjVWExRTh4N282cWE2TENIR3o5cmRQQnB4bE9ZTl9JNUk?oc=5",
+"s": "Google News",
+"d": "2026-12-10",
 "k": "funding",
 "c": []
 },
@@ -23262,6 +23274,16 @@
 "region": "us",
 "news": [
 {
+"t": "Huang Secret Hearing Today Could Save Nvidia ( Nasdaq : NVDA ) or Sink It",
+"u": "https://www.investorideas.com/news/2026/technology/12101-huangs-secret-hearing-today-could-save-nvidia-nasdaq-nvda-or-sink-it.asp",
+"s": "investorideas.com",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
 "t": "SoftBank and Nvidia lead $500 million funding round for Agile Robots",
 "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13OG1SS3d0NjY1UnJBNlNkTUwwRGpRS2VMUHFHQUhFTThqamJ0UDh0bnF5dGtwdmVObjlNcFJvc3hsQWF0eXNyby1KSklyTjJQVUhmV3RDVWlnTTVybTlDcXROeDJUU3lVY0dmYnNFUFExbmxIaVpyQjdjNGxrUQ?oc=5",
 "s": "Google News",
@@ -23335,17 +23357,6 @@
 "c-amd",
 "c-nvidia"
 ]
-},
-{
-"t": "AMD acquires Robotec.ai, bringing robot simulation in-house as it takes on NVIDIA in physical AI",
-"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PdFJmblh2SWx5MXFrZjh6WGstV0dfRExCbnF5MzVYM3pEeXNzeUhacGFiLTl6R1BzbFEyVU04Y2lRV2xuaHJxOGRjOE9OQVBWODVkM1VyVldmbm5Ib1JwQmpMVU05R05vMG1KLW5VbUp6bzBiN1JmaHlnNjk?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd",
-"c-nvidia"
-]
 }
 ],
 "ticker": {
@@ -23356,10 +23367,10 @@
 "val_usd": null,
 "round_ym": "2025-08",
 "activity": {
-"n30": 14,
-"n90": 21,
+"n30": 15,
+"n90": 22,
 "deals90": 8,
-"score": 28.22
+"score": 28.53
 }
 },
 {
@@ -23512,7 +23523,7 @@
 "n30": 1,
 "n90": 4,
 "deals90": 3,
-"score": 2.44
+"score": 2.38
 }
 },
 {
@@ -23990,6 +24001,16 @@
 "region": "us",
 "news": [
 {
+"t": "A new bid to seize the GOP from Trump pick tests his sway over the party | Politics",
+"u": "https://www.kten.com/news/politics/a-new-bid-to-seize-the-gop-from-trump-s-pick-tests-his-sway-over/article_61c420f5-8ca2-5f82-8eab-6c6bf697deb7.html",
+"s": "kten.com",
+"d": "2026-12-10",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
 "t": "Ben Gvir vows protests  on steroid as Eisenkot ouster of Netanyahu nears",
 "u": "https://www.middleeasteye.net/live-blog/live-blog-update/ben-gvir-vows-protests-steroids-eisenkots-ouster-netanyahu-nears",
 "s": "middleeasteye.net",
@@ -24018,10 +24039,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 2,
-"n90": 2,
+"n30": 3,
+"n90": 3,
 "deals90": 0,
-"score": 1.89
+"score": 2.8
 }
 },
 {
@@ -24174,7 +24195,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 4.63
+"score": 4.52
 }
 },
 {
@@ -24321,7 +24342,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 1.76
+"score": 1.72
 }
 },
 {
@@ -24467,7 +24488,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.82
+"score": 3.73
 }
 },
 {
@@ -24714,7 +24735,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.91
+"score": 0.89
 }
 },
 {
@@ -25262,7 +25283,7 @@
 "n30": 49,
 "n90": 50,
 "deals90": 1,
-"score": 49.22
+"score": 48.09
 }
 },
 {
@@ -25344,7 +25365,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.8
+"score": 2.74
 }
 },
 {
@@ -25499,7 +25520,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.91
+"score": 0.89
 },
 "key_people": [
 {
@@ -26276,7 +26297,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.81
+"score": 0.79
 }
 },
 {
@@ -26465,6 +26486,16 @@
 "founded": 2018,
 "news": [
 {
+"t": "Manisha Patel named CFO of FORT Robotics ahead of Nasdaq Listing",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaXg3UEFYSERVWDR5Yy1VTUxLNFAzVjZmZVlVVTA4Qi1QOTI5R1VDeDNnQUR4S193QXZCNnNDYWFLXzBOeWpRTVlGVUZLSV9CS2pFbHhJaXdtMUZMLUhNbURIS1E3NU82SnlicXVFNVZWNzI0dk55WUltT2htVTU0Q2xoY0lyTmFWLXNxN05FWGdzZlZ3ZHZLc3hJU20xaE1IbGJNWTY1N1VlLURhZmh5al9B?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "ipo",
+"c": [
+"c-fort-robotics"
+]
+},
+{
 "t": "FORT Robotics Appoints Manisha Patel as CFO Ahead of Planned Nasdaq Listing",
 "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzBJRFRROGd5MWJBN0VELXZndTZzUEJfTHZ3Y090dGVvSU93cDJ3RXpLaXAzelExODhxRGpFdVVNang0RnZ6RE0wcGxzSXZwZXFRWUNSTllxZUE0TnVJS0JUVnM4M1lZejNFcjhSUExUb3VSaGhFUkN5eG51Z29KeXc2TEV4ZXFUbVJjXzBQb2RmNFhPQzFZVFc1akFIRTRBaW41bl8waGZpMmcyN1Q0NFE2WVc?oc=5",
 "s": "Google News",
@@ -26533,25 +26564,15 @@
 "c": [
 "c-fort-robotics"
 ]
-},
-{
-"t": "FORT Robotics names new board members ahead of Nasdaq listing",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMjVOcjU2UlAzRjhhVWdsVnhHQThXaGFKWkZkaEtTNWZUQjR4LV9LN1h2TWtidTZQYnZsOHJKTWdNVmhkSG1wUHJUUXBpMUp3X1k0bTNjT1JzY1czZVhtVzBSckprRXUzLWZZSTNEdWg3ZG95TlRidW9vS2I4NUtQMXhTd3p5ZXh1YXZfV2dkUTdwWG1odG9uN21tR1gxT2FLc1UtZWd0a0dKdmVVR01yU2RFNmRiQ2dCaWJr?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ipo",
-"c": [
-"c-fort-robotics"
-]
 }
 ],
 "val_usd": 556600000.0,
 "round_ym": "2026-11",
 "activity": {
-"n30": 9,
-"n90": 9,
-"deals90": 9,
-"score": 24.94
+"n30": 10,
+"n90": 10,
+"deals90": 10,
+"score": 27.3
 },
 "key_people": [
 {
@@ -26967,7 +26988,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.2
+"score": 0.19
 }
 },
 {
@@ -27546,7 +27567,7 @@
 "n30": 10,
 "n90": 10,
 "deals90": 10,
-"score": 17.52
+"score": 17.12
 },
 "key_people": [
 {
@@ -28214,7 +28235,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 2,
-"score": 2.0
+"score": 1.96
 }
 },
 {
@@ -28422,7 +28443,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.48
+"score": 0.47
 }
 },
 {
@@ -28713,7 +28734,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.74
+"score": 2.67
 },
 "key_people": [
 {
@@ -29045,7 +29066,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.31
+"score": 0.3
 }
 },
 {
@@ -29122,6 +29143,16 @@
 "region": "us",
 "news": [
 {
+"t": "Agility Robotics Shares Rise 14% to $10.42 on Nasdaq Debut Week Follow-Up Trading",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMkFaT2NQdktYanpsblBHUWVDU21idXdvZ0FSbnBqeUVsUk5LSDhvc2ZoaFEwN29xRUpKSWlFQ1NhLU55bkZHV3pnR3NsdFNBRi1DaDVhSndvcHBnSzktS3ItZFI4T3NsWFRQc1Nydmc0NjNGOHVUal9yS01VaEJVNnJvNA?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "ipo",
+"c": [
+"c-agility-robotics"
+]
+},
+{
 "t": "Citigroup maintains Agility Robotics at Buy, raises price target to $12 from $8",
 "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV1JSNlhsbWVkZnlHSFRMX1JTeFZ6VVBjRXlRWUR6T0F2WnJHdjE2Mk5HZ1B0NFBSZExRZy1VWjA3TU5NNnBDQW5rek5IdDlBak5UeTlDZ0gxTVo4dHJOUVlaLTNtYm9MNHd3S19fSkpvdUVoTEZhZlJZVzB1SUlCblBtTC13cEJBRzNCajAtaW1tdUJQWEJOT0VzV3JTdXFjNGRhSFF0RWdoY0NmS2ZzWXZ6V2VmZ09pUl9GcGM1TGVNWWY0NVJLZHladzhzVmFaUUtGNA?oc=5",
 "s": "Google News",
@@ -29187,10 +29218,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 2,
-"n90": 5,
-"deals90": 2,
-"score": 6.74
+"n30": 3,
+"n90": 6,
+"deals90": 3,
+"score": 9.51
 }
 },
 {
@@ -29325,7 +29356,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.8
+"score": 0.78
 },
 "key_people": [
 {
@@ -29718,7 +29749,7 @@
 "n30": 4,
 "n90": 8,
 "deals90": 0,
-"score": 3.52
+"score": 3.44
 }
 },
 {
@@ -30539,7 +30570,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.43
+"score": 0.42
 }
 },
 {
@@ -30951,7 +30982,7 @@
 "n30": 4,
 "n90": 4,
 "deals90": 4,
-"score": 11.33
+"score": 11.07
 },
 "key_people": [
 {
@@ -31165,7 +31196,7 @@
 "n30": 3,
 "n90": 5,
 "deals90": 1,
-"score": 3.61
+"score": 3.52
 },
 "key_people": [
 {
@@ -31477,7 +31508,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.61
+"score": 0.6
 }
 },
 {
@@ -31737,7 +31768,7 @@
 "n30": 1,
 "n90": 5,
 "deals90": 0,
-"score": 1.9
+"score": 1.86
 }
 },
 {
@@ -31878,7 +31909,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.56
+"score": 0.55
 }
 },
 {
@@ -31996,7 +32027,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.43
+"score": 1.4
 }
 },
 {
@@ -32438,6 +32469,17 @@
 "founded": 2024,
 "news": [
 {
+"t": "ChainCraft raises €158M, Black Forest Labs buys Mimic Robotics, and challenging an industry built on greenwashing",
+"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeDU4clF5bXdfT0lxbnlFa1JnQlhjS0R2Vk5uVGhPNTg1ZEZEZWc2cndkWlBHVndZTnRiVWpCMVlqaGhXRWNEb05VMkhkUFdsM1VkRjVSZzBBSVhVdzVERzU4S3pWdW9xczFvZmIzSXlMM01wZGcwOU5oZlRldXpfUVhpNjJOZ2JBYTZZSkxGY2pqRjJGdmEtQ0JucVlLRXZsWWt6WC1hLTNieF9BUlNZcWc5WlE0LTBBeUhub3huT2V2eXpPNEV0UlRRZVhTRDVhRENCRw?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "funding",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
 "t": "Black Forest Labs acquires mimic robotics",
 "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjdXVaQTA5dzlaZXozeHFoaU8yQUdLOGtnel9Id3BPVkhVN2JPYjY2ZC1xLVBlRzBtcVZlbTFwN1c2dVNRdkJzb1lma1h1YVVrSTh6M3l4RmNsNUkyREtJQTVFU3U3LXdxX0hsekRkZktLR0dHZXdEdWZ0ZGNjUQ?oc=5",
 "s": "Google News",
@@ -32513,26 +32555,15 @@
 "c-black-forest-labs",
 "c-mimic"
 ]
-},
-{
-"t": "Black Forest Labs Buys Mimic Robotics in Factory AI Push",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb2NGVHFqOEhIWkEwand0d1YyVk91T2MtblJ0dUZyQWFlZjczNnVLNXl4QkNSSmp2VEhEeEtBbWZHRFFxYXIxNzItVEo1N0dVUXhJNDVvUlpUanFQQ19ic3hSQWpwRmd2MlFMSkdGWFJlbXhoanhqd1RTc1czeWt5dXByTjZjY0stU3pLbldGNzJVbFRB?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-black-forest-labs",
-"c-mimic"
-]
 }
 ],
 "val_usd": null,
 "round_ym": "2025-11",
 "activity": {
-"n30": 11,
-"n90": 12,
-"deals90": 10,
-"score": 30.16
+"n30": 12,
+"n90": 13,
+"deals90": 11,
+"score": 32.41
 }
 },
 {
@@ -32884,7 +32915,7 @@
 "n30": 1,
 "n90": 7,
 "deals90": 0,
-"score": 2.1
+"score": 2.06
 }
 },
 {
@@ -33694,7 +33725,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.28
+"score": 1.25
 }
 },
 {
@@ -33770,7 +33801,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.61
+"score": 3.53
 },
 "key_people": [
 {
@@ -33912,7 +33943,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.87
+"score": 0.85
 }
 },
 {
@@ -34071,7 +34102,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.47
+"score": 0.46
 }
 },
 {
@@ -34284,7 +34315,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.93
+"score": 2.86
 }
 },
 {
@@ -34719,7 +34750,7 @@
 "n30": 2,
 "n90": 3,
 "deals90": 0,
-"score": 2.0
+"score": 1.95
 }
 },
 {
@@ -35043,7 +35074,7 @@
 "n30": 1,
 "n90": 3,
 "deals90": 0,
-"score": 1.07
+"score": 1.05
 },
 "key_people": [
 {
@@ -35412,7 +35443,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 1,
-"score": 4.05
+"score": 3.95
 }
 },
 {
@@ -36890,7 +36921,7 @@
 "n30": 3,
 "n90": 4,
 "deals90": 2,
-"score": 6.58
+"score": 6.43
 },
 "key_people": [
 {
@@ -37412,7 +37443,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.8
+"score": 2.74
 },
 "key_people": [
 {
@@ -37571,7 +37602,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.4
+"score": 1.37
 }
 },
 {
@@ -37906,7 +37937,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 1.68
+"score": 1.65
 }
 },
 {
@@ -39116,7 +39147,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 2,
-"score": 6.62
+"score": 6.47
 }
 },
 {
@@ -40856,7 +40887,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.98
+"score": 0.95
 }
 },
 {
@@ -41466,7 +41497,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.17
+"score": 0.16
 }
 },
 {
@@ -41761,7 +41792,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.85
+"score": 0.83
 }
 },
 {
@@ -41993,7 +42024,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 1,
-"score": 3.09
+"score": 3.02
 }
 },
 {
@@ -42123,7 +42154,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.32
+"score": 0.31
 }
 },
 {
@@ -42611,7 +42642,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.44
+"score": 0.43
 }
 },
 {
@@ -44900,7 +44931,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.37
+"score": 1.34
 }
 },
 {
@@ -45232,7 +45263,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.93
+"score": 2.87
 }
 },
 {
@@ -45949,7 +45980,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.43
+"score": 1.4
 }
 },
 {
@@ -47201,7 +47232,7 @@
 "n30": 4,
 "n90": 5,
 "deals90": 4,
-"score": 10.86
+"score": 10.61
 },
 "key_people": [
 {
@@ -49118,7 +49149,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.12
+"score": 1.1
 }
 },
 {
@@ -49935,7 +49966,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.78
+"score": 0.77
 }
 },
 {
@@ -50742,7 +50773,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.86
+"score": 5.73
 }
 },
 {
@@ -50848,7 +50879,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.98
+"score": 0.95
 }
 },
 {
@@ -51230,7 +51261,7 @@
 "n30": 1,
 "n90": 4,
 "deals90": 0,
-"score": 1.17
+"score": 1.15
 }
 },
 {
@@ -51418,7 +51449,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.62
+"score": 0.6
 },
 "key_people": [
 {
@@ -51661,7 +51692,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.3
+"score": 0.29
 },
 "key_people": [
 {
@@ -51850,7 +51881,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.33
+"score": 1.3
 },
 "key_people": [
 {
@@ -52489,7 +52520,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 2.0
+"score": 1.95
 }
 },
 {
@@ -52687,7 +52718,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.56
+"score": 0.55
 }
 },
 {
@@ -53105,7 +53136,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.56
+"score": 0.55
 }
 },
 {
@@ -53722,7 +53753,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 3.0
+"score": 2.93
 }
 },
 {
@@ -53850,7 +53881,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.45
+"score": 0.44
 }
 },
 {
@@ -56536,7 +56567,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.4
+"score": 1.37
 }
 },
 {
@@ -56774,7 +56805,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.85
+"score": 0.83
 }
 },
 {
@@ -57339,7 +57370,7 @@
 "n30": 18,
 "n90": 19,
 "deals90": 18,
-"score": 50.71
+"score": 49.55
 }
 },
 {
@@ -57460,7 +57491,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.43
+"score": 1.4
 }
 },
 {
@@ -57593,7 +57624,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.49
+"score": 2.44
 }
 },
 {
@@ -59643,7 +59674,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.43
+"score": 1.4
 }
 },
 {
@@ -62309,6 +62340,17 @@
 "founded": 2024,
 "news": [
 {
+"t": "ChainCraft raises €158M, Black Forest Labs buys Mimic Robotics, and challenging an industry built on greenwashing",
+"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeDU4clF5bXdfT0lxbnlFa1JnQlhjS0R2Vk5uVGhPNTg1ZEZEZWc2cndkWlBHVndZTnRiVWpCMVlqaGhXRWNEb05VMkhkUFdsM1VkRjVSZzBBSVhVdzVERzU4S3pWdW9xczFvZmIzSXlMM01wZGcwOU5oZlRldXpfUVhpNjJOZ2JBYTZZSkxGY2pqRjJGdmEtQ0JucVlLRXZsWWt6WC1hLTNieF9BUlNZcWc5WlE0LTBBeUhub3huT2V2eXpPNEV0UlRRZVhTRDVhRENCRw?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "funding",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
 "t": "Black Forest Labs acquires mimic robotics",
 "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjdXVaQTA5dzlaZXozeHFoaU8yQUdLOGtnel9Id3BPVkhVN2JPYjY2ZC1xLVBlRzBtcVZlbTFwN1c2dVNRdkJzb1lma1h1YVVrSTh6M3l4RmNsNUkyREtJQTVFU3U3LXdxX0hsekRkZktLR0dHZXdEdWZ0ZGNjUQ?oc=5",
 "s": "Google News",
@@ -62384,26 +62426,15 @@
 "c-black-forest-labs",
 "c-mimic"
 ]
-},
-{
-"t": "Black Forest Labs Buys Mimic Robotics in Factory AI Push",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb2NGVHFqOEhIWkEwand0d1YyVk91T2MtblJ0dUZyQWFlZjczNnVLNXl4QkNSSmp2VEhEeEtBbWZHRFFxYXIxNzItVEo1N0dVUXhJNDVvUlpUanFQQ19ic3hSQWpwRmd2MlFMSkdGWFJlbXhoanhqd1RTc1czeWt5dXByTjZjY0stU3pLbldGNzJVbFRB?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-black-forest-labs",
-"c-mimic"
-]
 }
 ],
 "val_usd": 3250000000.0,
 "round_ym": "2025-12",
 "activity": {
-"n30": 10,
-"n90": 10,
-"deals90": 10,
-"score": 29.31
+"n30": 11,
+"n90": 11,
+"deals90": 11,
+"score": 31.58
 }
 },
 {
@@ -62901,7 +62932,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.93
+"score": 2.86
 }
 },
 {
@@ -62997,7 +63028,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.38
+"score": 0.37
 }
 },
 {
@@ -63205,7 +63236,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.93
+"score": 2.86
 }
 },
 {
@@ -63352,7 +63383,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.8
+"score": 5.66
 }
 },
 {
@@ -63497,6 +63528,26 @@
 "founded": 2024,
 "news": [
 {
+"t": "‘Massive Call Options,’ Says Wells Fargo’s Ken Gawrelski of Tesla’s Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart",
+"u": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOUG9ZYU1yRERVTHhjQXpaUGJPRk5tR1VnUkR5TGpSNUlnZmFLblZhZWY4Mm4xci1qYzFla3lpc054WHVzZ19oWjJMSm5yaEJtNm9HQWc2NkFORzVNWUUyTXlNa0M4eXQ3U0xjdVItbjI1M1R3OUdOSzY0UGdVT1lRSEpTMUFBMDBrZWhCbUw4T1ljdmg2X0lVajJpQTV3d2szZGVneGd5NS04VTdyQ1lsM2IxazJPdC0zZWdNN2dEOFVlWWxHckFWYnhZem1lZmhtODlCNUJBZGlZQWc0cnNJQzBobXQwOWV6U0VCZTVFOTRPQ1RpU3lhZzNEaG5EMEhiYkpoWUswa1N1SGNGZ0xtd2s1eEQtNF81MG5LSHh3SXlHemNhLUJuTGd5UERzcWVPVGZhcGZuNFVKLThQSDZtUGNXWDRoQUk4bUc5X0lmZnRoNVgxR05UdU1Rc2Q4WTcxTmxfX3V6cw?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "ma",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "'Massive Call Options,' Says Wells Fargo's Ken Gawrelski of Tesla's Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart",
+"u": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPdGs4b2tUXzVmb0FXaFNrN19UM0xNSk53ZE83TFRLQTVfQmRXUDlnVllYVUNYcDB2NmFrdWVqZy00Y1lBb3pkLVJHLWxBai03d2x6TzliUFFDSlZocEI3TG9fOTBrem50dzlaM1V1dnRtMUgtTXJ4VVZ2VXFJTDNmRzFZal9TTXdOZXNqRWtSUXpHaEtja09rY2FuZGdoZ0drX04xMmFkYVRsTjAtVFFwVmVya01WbUhuNlozQU9BUXFXUWp5dWppM1NrdXNGMFo4RnctcHpaRnNmM0l6VmdOQjFYWGhYcnBFVjVfME1QbW9Lb2h2Tk14bXlmOXBYdVhtTFBiRDVKVExyOE14dVY2ZTQzS1JRRGotUXNQM0hDYUV1QzJBaXBrTjNUUHVGWUNj?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "ma",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
 "t": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
 "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWEN6S0dyREZGMkpQQVliM0p3MElCQV9MejZmRnpDTzV4ZFJSU1g5dE1VYVg4T1JhMkpMVF9ZVVZMQWJGZmNDV0p5YjNzM1ZBRVBCWEM2R2JyQ1FWVk1uMDluRDFQcHA2WlBpVzBHREFycF8zeGd3UlpyTFJ5T1RTRVVTQXB0bXB3dEJXd0xNY2lzUjY4SU9YZjN6TDJBNWdmMUJjTTNDTVNMNTJEVl82WHE2LTcwSl9FdU9yRVp6Q1FSZw?oc=5",
 "s": "Google News",
@@ -63555,35 +63606,15 @@
 "c": [
 "c-humanoid-skl-robotics"
 ]
-},
-{
-"t": "Geekplus Gino 1 Humanoid Robot Ships in Batches Less Than Five Months After Debut",
-"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQenFwSUVpYnJHbUh2cVF4cXR2eFRIVVVWbEpWbWgyOFotQ25iRng5QzVoTC15c0NtbHpyQ1Y5MzQ3dDBQUDVaczUzelFZZ2pLU2tXZUZXYlVxZUpPckQ3SXBySW9Jb21mOGVRRTY4VC0xYWpyTXFJcjMwRHpibmtyM0xWRG0wQQ?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Geekplus Gino 1 Humanoid Robot Ships in Batches Less Than Five Months After Debut | Corporate",
-"u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRjJ2YnJYU2w2S2RxMVJMZFFFSHU5VWJ3VkxheTRObFFDOGd2ZGJQSHVfX1E4X2wwTDYtcm8zUWJGTGRLMDU1LW1GbWZ5WU8xdzBjdzlSY0dlX3FzczBEVGp2M3VwUkh2X19GZVFjeVd0a0x0bWVLMXExb2o0UUE2QjhSN3UweERrWlZWRGZKQ2pTdTlYN3RQUDB4ZmdWb3FjeXo3T0UzVWNCa1A0UzFVQmpTbVRDQjN3MXFIMGlOOEJJdVFSakVFU1dQQkNlbmFJSWU5eDdlRUEtS3Aza3U3T1JRN2t5c2x3OUJGRnFNbTJ2Z1k?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 22,
-"n90": 39,
-"deals90": 15,
-"score": 50.9
+"n30": 24,
+"n90": 41,
+"deals90": 17,
+"score": 55.6
 }
 },
 {
@@ -63774,7 +63805,7 @@
 "n30": 7,
 "n90": 7,
 "deals90": 7,
-"score": 20.59
+"score": 20.12
 }
 },
 {
@@ -66658,7 +66689,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.93
+"score": 2.86
 }
 },
 {
@@ -67106,7 +67137,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.48
+"score": 0.47
 }
 },
 {
@@ -68991,7 +69022,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.43
+"score": 0.42
 }
 },
 {
@@ -69631,7 +69662,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.8
+"score": 2.74
 }
 },
 {

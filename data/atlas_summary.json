@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "title": "From the Physical AI Atlas",
  "lead": "Our open market map tracks 480 companies and 991 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
  "link": "https://jiaqian-janelle.github.io/MARKET/",
@@ -145,20 +145,20 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "215",
+      "v": "226",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
-      "v": "137",
-      "pct": 64,
+      "v": "139",
+      "pct": 62,
       "hi": false
      },
      {
       "k": "Chips",
       "v": "95",
-      "pct": 44,
+      "pct": 42,
       "hi": false
      },
      {
@@ -169,27 +169,27 @@
      },
      {
       "k": "Energy",
-      "v": "3",
-      "pct": 1,
+      "v": "4",
+      "pct": 2,
       "hi": false
      }
     ]
    },
    "foot": [
     {
-     "k": "Auterion Raises $150M to Scale Software Linking Autonomous Defense…",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa25uZ0p4UHdlQU5uaTZMUHdOMHIzT2g3c3loTE4xTi1rS1lUWXVGd2hmQkVfakVuRy1wTklxTDFVMk5PWE5OeTExRlN2NkQxQk1xYWRPd1htS0lvbXppcHpvcl9rTFU3dFAxVW9KcFdOdkRwZi02S0hTN0dYM2pyY2V4d1ptdG1JZ0FycTh5N3U0ZVh4NDFreHV5NGUybmpTLUdjcW5RY254Y0dzeXowYXZR?oc=5"
+     "k": "Manisha Patel named CFO of FORT Robotics ahead of Nasdaq Listing",
+     "v": "Listing · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaXg3UEFYSERVWDR5Yy1VTUxLNFAzVjZmZVlVVTA4Qi1QOTI5R1VDeDNnQUR4S193QXZCNnNDYWFLXzBOeWpRTVlGVUZLSV9CS2pFbHhJaXdtMUZMLUhNbURIS1E3NU82SnlicXVFNVZWNzI0dk55WUltT2htVTU0Q2xoY0lyTmFWLXNxN05FWGdzZlZ3ZHZLc3hJU20xaE1IbGJNWTY1N1VlLURhZmh5al9B?oc=5"
     },
     {
-     "k": "SK Group chairman sees robust memory chip demand backed by AI agents…",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWEN6S0dyREZGMkpQQVliM0p3MElCQV9MejZmRnpDTzV4ZFJSU1g5dE1VYVg4T1JhMkpMVF9ZVVZMQWJGZmNDV0p5YjNzM1ZBRVBCWEM2R2JyQ1FWVk1uMDluRDFQcHA2WlBpVzBHREFycF8zeGd3UlpyTFJ5T1RTRVVTQXB0bXB3dEJXd0xNY2lzUjY4SU9YZjN6TDJBNWdmMUJjTTNDTVNMNTJEVl82WHE2LTcwSl9FdU9yRVp6Q1FSZw?oc=5"
+     "k": "Agility Robotics Shares Rise 14% to $10.42 on Nasdaq Debut Week…",
+     "v": "Listing · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMkFaT2NQdktYanpsblBHUWVDU21idXdvZ0FSbnBqeUVsUk5LSDhvc2ZoaFEwN29xRUpKSWlFQ1NhLU55bkZHV3pnR3NsdFNBRi1DaDVhSndvcHBnSzktS3ItZFI4T3NsWFRQc1Nydmc0NjNGOHVUal9yS01VaEJVNnJvNA?oc=5"
     },
     {
-     "k": "SK Group chairman sees robust memory chip demand backed by AI agents…",
+     "k": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead…",
      "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNamRCX21hdVF1aDJpTnFPTHdtWW0tZjR5SUxpeS1kZ3J1MWFtQVhYcnJZMVhaVGZsajY4SG1yZGJpc2hJbHNEU3lid0xKWm05VlFRQlpPOVlqLVVCNHR5dFZxdS05d1RqTlpIQS1Gc0RXMnExU3dYQm5Ob3JvQlprbmVDM0Z1WkNwdG9pNS05S255cDk2NmlsY0hCanctVXRlSHpoVVkyQko4NlphWE5RbTl3MG9tRy1aODV6SVF2N1ZlTnF4MFBGaE1xUm8?oc=5"
+     "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/"
     }
    ]
   }
