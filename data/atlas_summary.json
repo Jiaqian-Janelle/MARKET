@@ -145,20 +145,20 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "239",
+      "v": "242",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
       "v": "148",
-      "pct": 62,
+      "pct": 61,
       "hi": false
      },
      {
       "k": "Chips",
-      "v": "94",
-      "pct": 39,
+      "v": "96",
+      "pct": 40,
       "hi": false
      },
      {
