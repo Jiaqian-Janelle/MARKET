@@ -47,6 +47,42 @@ def filing_url(r):
     return f"https://www.sec.gov/Archives/edgar/data/{int(r['cik'])}/{acc.replace('-', '')}/{acc}-index.htm"
 
 
+EFTS = 'https://efts.sec.gov/LATEST/search-index?'
+
+
+def efts_rows(day, forms, ua, page=100, cap=9900):
+    """Filings for one day from EDGAR full-text search, in parse_index's row format.
+    Used when SEC has not published that day's daily index (it stopped after 4 Dec 2026 for over a week)."""
+    import urllib.parse
+    rows, seen = [], set()
+    fl = sorted(forms)
+    for i in range(0, len(fl), 6):  # a few form types per query keeps each result set under the 10,000-hit window
+        start = 0
+        while start < cap:
+            qs = urllib.parse.urlencode(dict(forms=','.join(fl[i:i + 6]), startdt=f'{day:%Y-%m-%d}', enddt=f'{day:%Y-%m-%d}', **({'from': start} if start else {})))
+            raw = http_get(EFTS + qs, ua=ua, pause=2, tries=3)
+            if not raw:
+                return None
+            hits = json.loads(raw).get('hits', {})
+            batch = hits.get('hits', [])
+            for h in batch:
+                src = h.get('_source', {})
+                adsh = src.get('adsh') or h.get('_id', '').split(':')[0]
+                form = src.get('form') or ''
+                if not adsh or adsh in seen or form not in forms:
+                    continue
+                seen.add(adsh)
+                cik = (src.get('ciks') or ['0'])[0]
+                name = re.sub(r'(\s*\([^)]*\))+\s*$', '', ((src.get('display_names') or [''])[0])).strip()
+                rows.append(dict(form=form, name=name, cik=cik, date=(src.get('file_date') or '').replace('-', ''),
+                                 file=f'edgar/data/{int(cik)}/{adsh}.txt'))
+            total = (hits.get('total') or {}).get('value', 0)
+            start += len(batch)
+            if not batch or start >= total:
+                break
+    return rows
+
+
 def run(days_back=5):
     ua = os.environ.get('SEC_USER_AGENT', '').strip()
     if '@' not in ua:
@@ -72,6 +108,7 @@ def run(days_back=5):
         q = (day.month - 1) // 3 + 1
         url = f'https://www.sec.gov/Archives/edgar/daily-index/{day.year}/QTR{q}/form.{day:%Y%m%d}.idx'
         raw = http_get(url, ua=ua, pause=2, tries=4)
+        fts_rows = None
         if raw is False:  # SEC answers 403 both for blocks and for files not published yet: check the directory listing
             fname = f'form.{day:%Y%m%d}.idx'
             listing = http_get(f'https://www.sec.gov/Archives/edgar/daily-index/{day.year}/QTR{q}/index.json', ua=ua, pause=2, tries=2)
@@ -87,6 +124,14 @@ def run(days_back=5):
                     listed = None
             if listed is False and later and (today - day).days >= 4:
                 print(f'edgar: {day} has no index on SEC (holiday or closure) - skipped')
+            elif listed is False and (today - day).days >= 2:
+                # the index is late (SEC stopped publishing it after 4 Dec 2026): read the day from full-text search instead
+                fts = efts_rows(day, forms, ua)
+                if fts is None:
+                    print(f'edgar: {day} not published and full-text search unavailable; will retry next run')
+                    break
+                fts_rows = fts
+                print(f'edgar: {day} index not published; read {len(fts)} filings from full-text search')
             elif (today - day).days <= 7:
                 why = {True: 'listed by SEC but the download was refused', False: 'not published by SEC yet',
                        None: 'directory listing unavailable'}[listed]
@@ -94,8 +139,8 @@ def run(days_back=5):
                 break
             else:
                 print(f'edgar: {day} skipped after a week of failures')
-        if raw:
-            rows = parse_index(raw.decode('latin-1'))
+        if raw or fts_rows is not None:
+            rows = fts_rows if fts_rows is not None else parse_index(raw.decode('latin-1'))
             pub = f'{day:%Y-%m-%d}T00:00:00Z'
             for r in rows:
                 if r['form'] not in forms:
