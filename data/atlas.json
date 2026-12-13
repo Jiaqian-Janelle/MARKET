@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-13",
 "audit_as_of": "2026-12-13T08:15:21Z",
-"refreshed": "2026-12-13T12:04:02Z",
+"refreshed": "2026-12-13T16:05:09Z",
 "reviewed": "2026-12-06",
-"events": 252,
+"events": 263,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1505,6 +1505,26 @@
 ]
 },
 {
+"t": "Hesai Group filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1861737/000110465926136412/0001104659-26-136412-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-11",
+"k": "filing",
+"c": [
+"c-hesai-group"
+]
+},
+{
+"t": "newcleo plc filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2131813/000095010326019170/0000950103-26-019170-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-11",
+"k": "filing",
+"c": [
+"c-newcleo"
+]
+},
+{
 "t": "How Hai Robotics doubled its contracted robots in three months",
 "u": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
 "s": "The Robot Report",
@@ -2088,6 +2108,26 @@
 ]
 },
 {
+"t": "Marvell Technology, Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/0001628280-26-078397-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-10",
+"k": "filing",
+"c": [
+"c-marvell-technology"
+]
+},
+{
+"t": "SK hynix Inc. filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526492655/0001193125-26-492655-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-10",
+"k": "filing",
+"c": [
+"c-sk-hynix"
+]
+},
+{
 "t": "创新既要  造锤子 ， 也要  找钉子 （ 人民时评 ） |机器人",
 "u": "https://www.163.com/dy/article/LDP5C67V0514R9M0.html",
 "s": "163.com",
@@ -2621,6 +2661,36 @@
 ]
 },
 {
+"t": "NVIDIA CORP filed SEC Form 10-Q",
+"u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-nvidia"
+]
+},
+{
+"t": "ASE Technology Holding Co., Ltd. filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1122411/000095010326019019/0000950103-26-019019-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-ase-technology-holding"
+]
+},
+{
+"t": "AeroVironment Inc filed SEC Form 10-Q",
+"u": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135657/0001104659-26-135657-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-aerovironment"
+]
+},
+{
 "t": "Anthropic is building robots in-house, a job posting revealed. It took the listing down after we asked.",
 "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1RmSnFjTHNlWGEtNy1NSXZnLVNlbFVRdWVtczYyZkdMSjFUTkpsQUpBalBzRV9Mc1l2MnVoazN1WVl5S0FjcTc0QkY4NTBPZ2dHZDV5TU00UjhUWDFZc3NST2JKaEFRUUFPMnZVRnJETlNiSGJJZGQ3SGFVTFJMSnNvOWRxMnRUSFpKMksyVnpCOVk2MjhtU3BDcTlTMVFuRE5KaHFMYlY?oc=5",
 "s": "Google News",
@@ -2846,6 +2916,36 @@
 ]
 },
 {
+"t": "SK hynix Inc. filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526490199/0001193125-26-490199-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-08",
+"k": "filing",
+"c": [
+"c-sk-hynix"
+]
+},
+{
+"t": "ELBIT SYSTEMS LTD filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005574/0001178913-26-005574-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-08",
+"k": "filing",
+"c": [
+"c-elbit-systems"
+]
+},
+{
+"t": "Symbotic Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000053/0001837240-26-000053-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-08",
+"k": "filing",
+"c": [
+"c-symbotic"
+]
+},
+{
 "t": "ALBEMARLE CORP filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000136/0000915913-26-000136-index.htm",
 "s": "SEC EDGAR",
@@ -3014,6 +3114,16 @@
 "k": "funding",
 "c": [
 "c-path-robotics"
+]
+},
+{
+"t": "COHERENT CORP. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/0001193125-26-489658-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-07",
+"k": "filing",
+"c": [
+"c-coherent"
 ]
 },
 {
@@ -3193,124 +3303,6 @@
 "c-chaos-industries"
 ],
 "rec": true
-},
-{
-"t": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
-"u": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
-"s": "The Robot Report",
-"d": "2026-11-30",
-"k": "news",
-"c": [
-"c-nvidia"
-]
-},
-{
-"t": "Why humanoids need more than position feedback",
-"u": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
-"s": "The Robot Report",
-"d": "2026-11-30",
-"k": "news",
-"c": [
-"c-dexterity"
-]
-},
-{
-"t": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
-"u": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-11-25",
-"k": "news",
-"c": [
-"c-boston-dynamics",
-"c-mimic"
-]
-},
-{
-"t": "Genesis AI raises $500 million to scale general-purpose robotics",
-"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTDBNQ0k5dTM5LW5hWl9IdnpWV2QtUFZFZGFtWWRlOTdydWhFcVZYN3hzWFFpbmRKWUNsX09idmluUlBGbTdHSGFGcmpVUXhJRmFQYUpJT0dYb3Jaa3VyVnJTeVJ5RjhETWVybWoycXVYdk5oV2s1R250V2hFM3VnUXNSSnBUWG5wMmIya0xGbmJVdy1nNlNJdGIwbl9haGZSX1M3Z3dRNFBpczBwYlJDMEFUNUg0dEdyXzBqQw?oc=5",
-"s": "Google News",
-"d": "2026-11-22",
-"k": "funding",
-"c": [
-"c-genesis-ai"
-]
-},
-{
-"t": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
-"u": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-11-20",
-"k": "news",
-"c": [
-"c-astribot",
-"c-boston-dynamics",
-"c-dexterity",
-"c-humanoid-skl-robotics",
-"c-walden-robotics"
-]
-},
-{
-"t": "Genesis AI Secures $500 Million at $3.5 Billion Valuation to Accelerate Humanoid Robotics",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVUFrVW15YnZwV0c3dV9OWGlQZjhmOW45ZVFraXgzMFpnQ1E1d2U0NDQ5dThYaXowV1U1Q2d2U2JyeGRWV1RTOGlvcUI0aHZaUWVJbEF2SUNaeXFEUzJWemo1aGxCOXJFMjFvWktORTB2NGk0Y1VMaXBmR1JOdTRBODExbWhKNERyZTNYaFVmOGljakpuX0xrWndxQUwtdWVsbHNSYXNIMENYLUh0YUMwVnpyXzF2cE12Ymc4d3RvUlpXa1VP?oc=5",
-"s": "Google News",
-"d": "2026-11-19",
-"k": "funding",
-"c": [
-"c-genesis-ai",
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
-"u": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
-"s": "TechCrunch Robotics",
-"d": "2026-11-18",
-"k": "funding",
-"c": [
-"c-mecka-ai",
-"c-xdof"
-]
-},
-{
-"t": "Genesis AI raises $500M to deploy glove-wearing robots",
-"u": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/",
-"s": "TechCrunch Robotics",
-"d": "2026-11-17",
-"k": "funding",
-"c": [
-"c-genesis-ai"
-]
-},
-{
-"t": "Watch Genesis AI Hits $3.5B Valuation in Robotics Bet",
-"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRTFTcHNMWFlnY3pPRzhtUnhmNkd3b2NPcXlWWV9mcEJNOVNVLWpwc09PczNSTlRlREgxd3o3eVlELWxmX3NCUkg3TmtQbTBrM3VFcUo0bHNDLW9pa0N1NlZBVl9DU3NTWjJZTy1xMjF2aTV3X0JvbUVIYnhCWjJYenNvTlBoLVcwelBDYUhmeDRCRFR1ZFAxZnVzS0VZRU0wa1RB?oc=5",
-"s": "Google News",
-"d": "2026-11-17",
-"k": "funding",
-"c": [
-"c-genesis-ai"
-]
-},
-{
-"t": "Genesis AI Raises $500M At $3.5B Valuation To Bring Its Robots To Factories And Warehouses",
-"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZF9iLUFxUHpNN09VSk9nUVA0RGdZNk9jZ3U0X3hnLWMyb2hjeldWLV80NTNkWXptQ3pDSlJIdUlud2Y1UTVESV9rS0l6bFZmZmg1SFdPQjJxbXI3ZmVjNVdfZXZ6bVRoN3pUQ0NUUlFGcWtFR1REWXZ5bGVhQmlpdFV3bmdPUQ?oc=5",
-"s": "Google News",
-"d": "2026-11-17",
-"k": "funding",
-"c": [
-"c-genesis-ai"
-]
-},
-{
-"t": "Genesis AI Raises $500M Series A at $3.5B Valuation to Master Human-Level Dexterity in General-Purpose Robots and Deploy at Scale",
-"u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNVEg0SUg0dnBBTy1ZS2syTG1JdGg1REdjN25JV3RIc3dsRVBGRTdtY1ZWY1JJLXpnSjUtbk1aYVRmYUVwVjF4UDBhZ1pCdV9idkhwZElSSEZTY3Y4Rl95ME84dG40VkVWWVA3LThOT1pSTmFVRHlfa29VU1hEcDAwbUw3elVJXzB0ZjR6TFlHSUpIN1JGMDY4RmNMdG9UbUNXTllGUmFHWFpZcGhwR3UzM3I2cXJNWHcxVGhJUllPOHhPbUZRVWx3TGphaE15LXdzcjVsZHNqcXhQVEd1T1FIcTNwN0hDNWtBanJMNzhxSlY2NFlqdlJnLVQ4MWY5aHR3MC1wWEFycDdtZW9GM3h0Yg?oc=5",
-"s": "Google News",
-"d": "2026-11-17",
-"k": "funding",
-"c": [
-"c-dexterity",
-"c-genesis-ai"
-]
 },
 {
 "t": "FORT Robotics: SPAC with Newbury Street II, ~$201M gross (no redemptions)",
@@ -5998,6 +5990,14 @@
 }
 ],
 "candidates": [
+{
+"t": "Reflection Robotics Funding: $12M Seed for Precision Manufacturing Robot AI",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81MGY3MWdUQ2s5RFl2XzJFNFphdmdTOUdSMDExbUJsSmsxMDE5aGhPdi1Db19WY0Q2cV9KdE12X2JKOXY0dmJXMmhKLWRWQjJrV0MyQUZDUk5jMmxUREsxQ1lKNHR1ODYy?oc=5",
+"s": "Google News",
+"d": "2026-12-13",
+"k": "funding",
+"c": []
+},
 {
 "t": "Ground Autonomy Startup Overland AI Raises $360M Series B at $1.5B Valuation",
 "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hMXFKUFp5dUFldUZxSnNrVUdOR2NDT3RlRklOMHFOa056ckdYOUxRR0JxR0pMX3cza0NIbEFxRDJ6Y3Zpcm56X0dOcmI3bUp6REk4?oc=5",
@@ -23352,6 +23352,16 @@
 ]
 },
 {
+"t": "NVIDIA CORP filed SEC Form 10-Q",
+"u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-nvidia"
+]
+},
+{
 "t": "newsroomamerica . com",
 "u": "https://newsroomamerica.com/?before=128249",
 "s": "newsroomamerica.com",
@@ -23371,17 +23381,6 @@
 "c-amd",
 "c-nvidia"
 ]
-},
-{
-"t": "AMD follows in Nvidia’s footsteps with Robotec.ai acquisition",
-"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGFDOFZ4eVFnMElIcVFmWW9PamIzMnBTOHZ0VWRmQzV1clgxVTIyM2V0R3A1UkJLSWJwZzNPQzNwSDJoWE1XQnlTRnpFSzZrY3JfTTh2YUJIbl9uVGFIX1o0V1AzWTRjbkxkclRhZ29jN2FRLVVfa1JaNXV0OUNyTGdESGFTcnlMSk9fd2NWS3F4bkdqcWhMbXI1LW93dFV0dDhIR0xlelhyZmlFaVBF?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd",
-"c-nvidia"
-]
 }
 ],
 "ticker": {
@@ -23392,10 +23391,10 @@
 "val_usd": null,
 "round_ym": "2025-08",
 "activity": {
-"n30": 15,
-"n90": 22,
+"n30": 16,
+"n90": 23,
 "deals90": 8,
-"score": 27.88
+"score": 29.25
 }
 },
 {
@@ -33780,6 +33779,16 @@
 "news": [
 {
 "t": "Hesai Group filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1861737/000110465926136412/0001104659-26-136412-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-11",
+"k": "filing",
+"c": [
+"c-hesai-group"
+]
+},
+{
+"t": "Hesai Group filed SEC Form 6-K",
 "u": "https://www.sec.gov/Archives/edgar/data/1861737/000110465926134559/0001104659-26-134559-index.htm",
 "s": "SEC EDGAR",
 "d": "2026-12-04",
@@ -33797,10 +33806,10 @@
 "val_usd": null,
 "round_ym": null,
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 1.22
+"score": 2.65
 }
 },
 {
@@ -37656,6 +37665,16 @@
 "founded": 1971,
 "news": [
 {
+"t": "AeroVironment Inc filed SEC Form 10-Q",
+"u": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135657/0001104659-26-135657-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-aerovironment"
+]
+},
+{
 "t": "AeroVironment Inc filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/0001104659-26-135575-index.htm",
 "s": "SEC EDGAR",
@@ -37674,10 +37693,10 @@
 "val_usd": null,
 "round_ym": "2026-09",
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 1.34
+"score": 2.7
 }
 },
 {
@@ -52592,6 +52611,16 @@
 "c": [
 "c-symbotic"
 ]
+},
+{
+"t": "Symbotic Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000053/0001837240-26-000053-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-08",
+"k": "filing",
+"c": [
+"c-symbotic"
+]
 }
 ],
 "ticker": {
@@ -52602,10 +52631,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 1.91
+"score": 3.25
 }
 },
 {
@@ -57697,6 +57726,16 @@
 "founded": 1995,
 "news": [
 {
+"t": "Marvell Technology, Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/0001628280-26-078397-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-10",
+"k": "filing",
+"c": [
+"c-marvell-technology"
+]
+},
+{
 "t": "Marvell Technology, Inc. filed SEC Form 425",
 "u": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133996/0001104659-26-133996-index.htm",
 "s": "SEC EDGAR",
@@ -57715,10 +57754,10 @@
 "val_usd": null,
 "round_ym": "2026-12",
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 1,
-"score": 2.38
+"score": 3.78
 }
 },
 {
@@ -59134,7 +59173,18 @@
 }
 }
 ],
-"news": [],
+"news": [
+{
+"t": "COHERENT CORP. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/0001193125-26-489658-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-07",
+"k": "filing",
+"c": [
+"c-coherent"
+]
+}
+],
 "ticker": {
 "tv": "NYSE:COHR",
 "parent": "",
@@ -59143,10 +59193,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.31
 }
 },
 {
@@ -60896,14 +60946,25 @@
 }
 ],
 "founded": 2021,
-"news": [],
+"news": [
+{
+"t": "newcleo plc filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2131813/000095010326019170/0000950103-26-019170-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-11",
+"k": "filing",
+"c": [
+"c-newcleo"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.43
 }
 },
 {
@@ -64642,7 +64703,18 @@
 "pid": "p-bezhalel-machlis"
 }
 ],
-"news": [],
+"news": [
+{
+"t": "ELBIT SYSTEMS LTD filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005574/0001178913-26-005574-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-08",
+"k": "filing",
+"c": [
+"c-elbit-systems"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:ESLT",
 "parent": "",
@@ -64651,10 +64723,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.34
 }
 },
 {
@@ -65585,7 +65657,28 @@
 "pid": "p-kwak-noh-jung"
 }
 ],
-"news": [],
+"news": [
+{
+"t": "SK hynix Inc. filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526492655/0001193125-26-492655-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-10",
+"k": "filing",
+"c": [
+"c-sk-hynix"
+]
+},
+{
+"t": "SK hynix Inc. filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526490199/0001193125-26-490199-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-08",
+"k": "filing",
+"c": [
+"c-sk-hynix"
+]
+}
+],
 "ticker": {
 "tv": "KRX:000660",
 "parent": "",
@@ -65594,10 +65687,10 @@
 "val_usd": null,
 "round_ym": "2026-10",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 0
+"score": 2.74
 }
 },
 {
@@ -65848,7 +65941,18 @@
 }
 ],
 "founded": 1984,
-"news": [],
+"news": [
+{
+"t": "ASE Technology Holding Co., Ltd. filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1122411/000095010326019019/0000950103-26-019019-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-09",
+"k": "filing",
+"c": [
+"c-ase-technology-holding"
+]
+}
+],
 "ticker": {
 "tv": "TWSE:3711",
 "parent": "",
@@ -65857,10 +65961,10 @@
 "val_usd": null,
 "round_ym": "2026-10",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.37
 }
 },
 {
