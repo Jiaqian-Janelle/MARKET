@@ -1,0 +1,25 @@
+name: diag-sec
+on: workflow_dispatch
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probe SEC endpoints
+        env:
+          UA: ${{ secrets.SEC_USER_AGENT }}
+        run: |
+          for u in \
+            "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/index.json" \
+            "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261211.idx" \
+            "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261211.idx" \
+            "https://www.sec.gov/Archives/edgar/daily-index/form.idx" \
+            "https://www.sec.gov/Archives/edgar/Feed/2026/QTR4/" \
+            "https://efts.sec.gov/LATEST/search-index?q=%22%22&forms=D&dateRange=custom&startdt=2026-12-10&enddt=2026-12-11" \
+            "https://efts.sec.gov/LATEST/search-index?forms=D&startdt=2026-12-10&enddt=2026-12-11" \
+            "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=D&count=10&output=atom" ; do
+            code=$(curl -s -o /tmp/b -w '%{http_code}' -A "$UA" -H 'Accept-Encoding: identity' "$u")
+            echo "== $code $u"; head -c 600 /tmp/b | tr '\n' ' '; echo
+            if echo "$u" | grep -q index.json; then python3 -c "import json;d=json.load(open('/tmp/b'));it=d['directory']['item'];print(len(it));print([i['name'] for i in it][-12:])" || true; fi
+            sleep 1
+          done
