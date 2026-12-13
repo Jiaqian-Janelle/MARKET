@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-13",
 "audit_as_of": "2026-12-13T08:15:21Z",
-"refreshed": "2026-12-13T09:25:34Z",
+"refreshed": "2026-12-13T12:04:02Z",
 "reviewed": "2026-12-06",
-"events": 248,
+"events": 252,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1304,6 +1304,26 @@
 ]
 },
 {
+"t": "Could Bukele Haiti Gambit Work ? - The American Conservative",
+"u": "https://www.theamericanconservative.com/could-bukeles-haiti-gambit-work/",
+"s": "theamericanconservative.com",
+"d": "2026-12-12",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Amit Shah dials Sharad Pawar , extends wishes on 86th birthday",
+"u": "http://www.bignewsnetwork.com/news/279499148/amit-shah-dials-sharad-pawar-extends-wishes-on-86th-birthday",
+"s": "bignewsnetwork.com",
+"d": "2026-12-12",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
 "t": "Manisha Patel named CFO of FORT Robotics ahead of Nasdaq Listing",
 "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdXRvbHVnSWVDenN1WDZqS0xESHRmSXdEdUdrUDU0d2F4M3Rfd2Y1SnpEZUtLNVBYeTlNYnVYVEMtcmtPUmVZYlBJemFKTkdRaG1rYVZzSU9CQ3EwRmZnbWl4aUZZbnJlUFpndFBlLUEzVW1lWTFkN0dQbXdEVENWWnlnT3lJMmYxV0h3WDExcjc0Zl9PUWdPYzBZdzRMVk1BbDRyTEFNdUJnNmRsWm9r?oc=5",
 "s": "Google News",
@@ -1321,6 +1341,16 @@
 "k": "ipo",
 "c": [
 "c-deepseek"
+]
+},
+{
+"t": "Robotics Startup Backed by Eric Trump Discussed Supplying Israeli Military With 1,000 Humanoid Robots",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMV9WUTdtR3RsNnoxSzNzVjNpZjhvQl92SFpRc3luNFVnQVlVamZ5QXpfM0Z4ZEtKY19nZHNxTzYwNWNDVzh6c1RYU1EtdmtKQVBzRTJDT1BtVHZlTGktaWxkNXpxMUJZWUN4VU5HTVltam55MFdnUklfc2t3azVaM3dJdFF6QlNjWnRxZVA1b1JVdw?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "funding",
+"c": [
+"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -3280,37 +3310,6 @@
 "c": [
 "c-dexterity",
 "c-genesis-ai"
-]
-},
-{
-"t": "Genesis AI raises $500M to deploy glove-wearing robots",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObHhyRC1XRF9xXzdGcUtGZWtOVDdnT01na21ranFlSE1LcnNCVU9PZWltd21oaVpmblZ2djduZzdDNlJIeG93U2ZaM0xmYWd1TkhPRXplek0zRHdOM3BhclhLdXlkVzJGclZ6UmdqYmJKU1Q5aU5ZOXA1c3ZwSktERGlIQW1BNGR0aXE4Nzh6SkdWcEswUVQzOUtPdi04Njg2VHY4ZmswNA?oc=5",
-"s": "Google News",
-"d": "2026-11-17",
-"k": "funding",
-"c": [
-"c-genesis-ai"
-]
-},
-{
-"t": "Exclusive | Genesis AI, a Robotics Startup, Raises $500 Million",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTWFFQXhWNzlaWHRMZ2E5dWdTY0pIa2dVci0wa0VETFVvZXRzS2Z3Vm9uenBueTdiNFVpQmxXTHBGUm1IS04tdEJuaTJKY0hoVHhsSWVhOGNFeUcyc09LSlV3aG05bzMycGZDa29JM3hvRFp1bm1UV1ZLblBFdzBMdVdMSzh4Zlk3M1drZm8tNUIyQ00?oc=5",
-"s": "Google News",
-"d": "2026-11-17",
-"k": "funding",
-"c": [
-"c-genesis-ai"
-]
-},
-{
-"t": "Robotics startup Genesis AI raises $500m backed by Nvidia",
-"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1c3VtQkRvTHBNQVRCX2k2WVdOWmJHUlJCNGhUdldPMnJTN3RhenFoMWV1Z3BESFhYaEhqaXN6NEtQN3lPZ0c5Y1JOelljbVR4ck9aYms3dFpjaFRXMGc?oc=5",
-"s": "Google News",
-"d": "2026-11-17",
-"k": "funding",
-"c": [
-"c-genesis-ai",
-"c-nvidia"
 ]
 },
 {
@@ -24037,6 +24036,26 @@
 "region": "us",
 "news": [
 {
+"t": "Could Bukele Haiti Gambit Work ? - The American Conservative",
+"u": "https://www.theamericanconservative.com/could-bukeles-haiti-gambit-work/",
+"s": "theamericanconservative.com",
+"d": "2026-12-12",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Amit Shah dials Sharad Pawar , extends wishes on 86th birthday",
+"u": "http://www.bignewsnetwork.com/news/279499148/amit-shah-dials-sharad-pawar-extends-wishes-on-86th-birthday",
+"s": "bignewsnetwork.com",
+"d": "2026-12-12",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
 "t": "A new bid to seize the GOP from Trump pick tests his sway over the party | Politics",
 "u": "https://www.kten.com/news/politics/a-new-bid-to-seize-the-gop-from-trump-s-pick-tests-his-sway-over/article_61c420f5-8ca2-5f82-8eab-6c6bf697deb7.html",
 "s": "kten.com",
@@ -24075,10 +24094,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 3,
-"n90": 3,
+"n30": 5,
+"n90": 5,
 "deals90": 0,
-"score": 2.74
+"score": 4.69
 }
 },
 {
@@ -31800,6 +31819,16 @@
 "c-skydio",
 "c-unitree-robotics",
 "c-universal-robots-teradyne-robotics"
+]
+},
+{
+"t": "Reframe Raises Funds to Bring Amazon Robotics Know-How to Home Building",
+"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFdMWXZhRkN1ZFVVSXZLZmNzQXZxc0tvZWoyenlrU19NMWtHRzFIQkVYR1dTbFdGbmczZ0tnTFJ6TW9yQnEzRmhQbWRieFZ4NTd1ZWdCOEhtWTBGWjRDR3IxblpPdFdjUWM2MjJVUXNZc0QwM2dIa2JCRGhQZUM2N1NTWHFmZWhiM05vd1I3Y2NDMmJGRGd4ZThtWW9COC1faXQzcjlhb2tQc2RqRzBfZnhGRV9pclFoU2N6Ymp2Wnl3Zw?oc=5",
+"s": "Google News",
+"d": "2026-08-31",
+"k": "funding",
+"c": [
+"c-amazon"
 ]
 }
 ],
@@ -63603,6 +63632,16 @@
 ]
 },
 {
+"t": "Robotics Startup Backed by Eric Trump Discussed Supplying Israeli Military With 1,000 Humanoid Robots",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMV9WUTdtR3RsNnoxSzNzVjNpZjhvQl92SFpRc3luNFVnQVlVamZ5QXpfM0Z4ZEtKY19nZHNxTzYwNWNDVzh6c1RYU1EtdmtKQVBzRTJDT1BtVHZlTGktaWxkNXpxMUJZWUN4VU5HTVltam55MFdnUklfc2t3azVaM3dJdFF6QlNjWnRxZVA1b1JVdw?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "funding",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
 "t": "‘Massive Call Options,’ Says Wells Fargo’s Ken Gawrelski of Tesla’s Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart",
 "u": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOUG9ZYU1yRERVTHhjQXpaUGJPRk5tR1VnUkR5TGpSNUlnZmFLblZhZWY4Mm4xci1qYzFla3lpc054WHVzZ19oWjJMSm5yaEJtNm9HQWc2NkFORzVNWUUyTXlNa0M4eXQ3U0xjdVItbjI1M1R3OUdOSzY0UGdVT1lRSEpTMUFBMDBrZWhCbUw4T1ljdmg2X0lVajJpQTV3d2szZGVneGd5NS04VTdyQ1lsM2IxazJPdC0zZWdNN2dEOFVlWWxHckFWYnhZem1lZmhtODlCNUJBZGlZQWc0cnNJQzBobXQwOWV6U0VCZTVFOTRPQ1RpU3lhZzNEaG5EMEhiYkpoWUswa1N1SGNGZ0xtd2s1eEQtNF81MG5LSHh3SXlHemNhLUJuTGd5UERzcWVPVGZhcGZuNFVKLThQSDZtUGNXWDRoQUk4bUc5X0lmZnRoNVgxR05UdU1Rc2Q4WTcxTmxfX3V6cw?oc=5",
 "s": "Google News",
@@ -63661,25 +63700,15 @@
 "c": [
 "c-humanoid-skl-robotics"
 ]
-},
-{
-"t": "Samsung Humanoid Debut Nears, Robot Parts Stocks Surge — China Curbs Seen as an Opportunity",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90SExXU0V1ZGR3M1VxSThEazhxMGhlMXlEcVNPQV9JVGV3QkdUNkpyZ3lvMm9jelFJSXlGeDJkT0lNeTJEMExyekJwRXdyVzdEQXBaSlRpRGQ1Wnd6OUhTVnVPaDljdFFXQ0dEX1RCakRuT0Q4WFE?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 26,
-"n90": 43,
-"deals90": 19,
-"score": 60.2
+"n30": 27,
+"n90": 44,
+"deals90": 20,
+"score": 63.06
 }
 },
 {
