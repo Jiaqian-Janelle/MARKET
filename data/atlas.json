@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-13",
 "audit_as_of": "2026-12-13T08:15:21Z",
-"refreshed": "2026-12-12T11:37:21Z",
+"refreshed": "2026-12-13T09:25:34Z",
 "reviewed": "2026-12-06",
-"events": 241,
+"events": 248,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -1264,6 +1264,47 @@
 ],
 "feed": [
 {
+"t": "Auterion Raises $150 Million for Military Drone Software",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1dWSmwxQjY0T2ZRVWx0LVJSbXE4Y0JyZE8yNVBkSldscHlBUlFUMXI1M3U0WVFFSkkzRmRmT0ZsN2ZDc1RILXl3Z0xuMm0zNWszLU5NM2ZrM1pqUU1FOTBNazgxWjhCaDdKUzNBa1RQUHdGNnVZdV9wRnRIOEQ4T1ExNFZhT2gt?oc=5",
+"s": "Google News",
+"d": "2026-12-13",
+"k": "funding",
+"c": [
+"c-auterion"
+]
+},
+{
+"t": "LG Display to Debut Humanoid Real Face Display at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IZ05keXBDYTVFQ2VEMXltREN2N0U0M1duYW90bkxRbDFyQnZVSkxuSmZtQkNGbWluUHc5YnlpX0s2TXhmc3Q1OU1obXpZSmU4MTB2UEkzUWw?oc=5",
+"s": "Google News",
+"d": "2026-12-13",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Black Forest Labs acquires mimic robotics and launches a robotics division. What it means for FLUX",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3BhemE4WE1QU1k3azd6cFA2WEk1X2gxWjJMSFhKYWRyTjVlRFAxNFI4bG9MNFpYUDVDdnNreUpQd1pfX0VKZjBWS3JMajdydXJZQkhkbm5YYmVmbUtYSW1RSWI4U0R4bW5Sbml3eGFTcm1NdFhhTllnelZSd0JlMlllcTlmOVJUYlp2cFpDREl3ZE1wNjNycENkTUFZN2xnTXc?oc=5",
+"s": "Google News",
+"d": "2026-12-12",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
+"t": "Amazon acquired Fauna Robotics to develop home-...",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZWktbGM5bVNZUTNVSnIzMjMxWHFyRFpxQ2RvaEc1YU55ckFDZ0QtTW9RUjVEUFZNWnJrY0ktVUhFbzhWR0w4RnJXaE9JcEhUVlpoaFhtQzk4eF85c21QTC05XzdyMlhBd1lpa2h5UnBGUGRpYzVuSXpn?oc=5",
+"s": "Google News",
+"d": "2026-12-12",
+"k": "ma",
+"c": [
+"c-amazon"
+]
+},
+{
 "t": "Manisha Patel named CFO of FORT Robotics ahead of Nasdaq Listing",
 "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdXRvbHVnSWVDenN1WDZqS0xESHRmSXdEdUdrUDU0d2F4M3Rfd2Y1SnpEZUtLNVBYeTlNYnVYVEMtcmtPUmVZYlBJemFKTkdRaG1rYVZzSU9CQ3EwRmZnbWl4aUZZbnJlUFpndFBlLUEzVW1lWTFkN0dQbXdEVENWWnlnT3lJMmYxV0h3WDExcjc0Zl9PUWdPYzBZdzRMVk1BbDRyTEFNdUJnNmRsWm9r?oc=5",
 "s": "Google News",
@@ -1362,6 +1403,26 @@
 "k": "filing",
 "c": [
 "c-constellation-energy"
+]
+},
+{
+"t": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
+"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSVhON0h4dS1JbzFzUEN5Z09VeWZnSHpKSUNLa244cXd3My1YbUs4eHkwVVh6U3IxTXlUMnFYbktLQzllQkVWaUZzZ0p0OWVVenA3N3JSc3FKOGN6NWpWQy1fTzNpcHFDMERrbV9lM1JmU3MySk5USzgyT0x0NllRWlludEhBRmhRMElsLWNod09pcEFFcy1mYmlreFpXZVBMa1kzaE1LUzkwZ3NwNng5UzdsMkZYSnZ4cXduSHNYTGdReG56b1pjOXJ6UHkxejhEVzZj?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "funding",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Defense Physical AI Roundup: Carnegie Robotics Wins $605.7M US Army Contract as Auterion Raises $150M in Series C Funding",
+"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb1QyZFFDRG5BVzY3cGlZX25LSm9wc19pWGpRN01OZVpzc2t3alE5RS1OYnZNRW8ydzNwYk9fUHZub1Myd0V4dUtHUXl0SmpBMDRxSlVhWXJQNW90ZFpZM0QtZERTV2ZSOHlER0xYYTVRN1gzMm1STnE0WDFtcXdqWThUTnNlajZMS0F2M3NQZ0JmQjM2YnVWalFNZlJxaUhoRVVyYWwtbG1OTHkwLXpJdXFVaWw3RW5JalRpZjdJNWc2R05oQ2pIN3BabXpSMGhYUHFrZjVhc2lFZDZvVnU5b0cwUF9ILVBRLWtSWA?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "funding",
+"c": [
+"c-auterion"
 ]
 },
 {
@@ -3251,75 +3312,6 @@
 "c": [
 "c-genesis-ai",
 "c-nvidia"
-]
-},
-{
-"t": "General-purpose robot maker Genesis AI reels in $500M at $3.5B valuation",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQckdfb3QxRjNERTJUQl95VE5vcjJHMng1UXdkTXBPMEVTN1NUREczWTdoM1NCMUlKckZNNUM4UXY5R09mWVd4RnlqZExhcXktekc4aVc5M3gtRzFUQTNSMHNCcU5PNnpyNlZtRHNRa1NVbThTalZiQS1EblpWYjZFRWxnQ0RlVC1NWXMxQmN2WjE2VE1jYmNxbWZYY0gzTVZwRFJCN3ZqQVdWSG8?oc=5",
-"s": "Google News",
-"d": "2026-11-17",
-"k": "funding",
-"c": [
-"c-genesis-ai"
-]
-},
-{
-"t": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
-"u": "https://spectrum.ieee.org/telesurgery-stroke",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-11-16",
-"k": "news",
-"c": [
-"c-nimble",
-"c-remedy-robotics"
-]
-},
-{
-"t": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
-"u": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-11-16",
-"k": "news",
-"c": [
-"c-humanoid-skl-robotics",
-"c-meta",
-"c-nvidia"
-]
-},
-{
-"t": "FCC pushes to shut down DJI’s lawsuit over US drone ban",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oWU52ZWdOM1RzODZqeERSLXpuMzJuSW4xbTdYU205YlMxV0xPcm9Yb3o0a3NySTRrUzQ5bDgteTBHSjFWX2VxWGdkRzJ4OXRJWjBjVFg5dUJtV0ZtSS1BczlTLXA1dDV6?oc=5",
-"s": "Google News",
-"d": "2026-11-16",
-"k": "shutdown",
-"c": [
-"c-dji"
-]
-},
-{
-"t": "Why Skydio Built a Lopsided Drone",
-"u": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-11-15",
-"k": "news",
-"c": [
-"c-skydio"
-]
-},
-{
-"t": "Video Friday: NASA PROMISEs a New Moon Rover",
-"u": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-11-13",
-"k": "news",
-"c": [
-"c-amazon",
-"c-apptronik",
-"c-boston-dynamics",
-"c-deep-robotics",
-"c-humanoid-skl-robotics",
-"c-limx-dynamics",
-"c-waymo"
 ]
 },
 {
@@ -6020,6 +6012,14 @@
 ],
 "candidates": [
 {
+"t": "Ground Autonomy Startup Overland AI Raises $360M Series B at $1.5B Valuation",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hMXFKUFp5dUFldUZxSnNrVUdOR2NDT3RlRklOMHFOa056ckdYOUxRR0JxR0pMX3cza0NIbEFxRDJ6Y3Zpcm56X0dOcmI3bUp6REk4?oc=5",
+"s": "Google News",
+"d": "2026-12-13",
+"k": "funding",
+"c": []
+},
+{
 "t": "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the country's 144th unicorn overall. The startup designs and man",
 "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YcC1RYmJ6SDRWcTFCU1M0TXluTnBwVEFRcGNraW9BS1BKTVFmUGRRTkRaUTdFWHEwUUJFZWV4VFlFVTJYSEZGZkVkZjFCUl9YbWc?oc=5",
 "s": "Google News",
@@ -6224,6 +6224,14 @@
 "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdUo2LVUycjMzcmxfQUE1XzEyRXUxWF9rbThOcFJIUFItQ3RCU0Q4Tm9nVXNXUVVYOWh6Zy01UDZCcFR2VVpodGZGbWZSS3hxSlJLTl9lVC02NVVoeXg1anFxRnNQcEhwOE9IM3NmSWpPYjY3U1VTUnZVYnRVOU9YaUFiQW9VVllYT2RqRlBadHNFQ1piNzF5TFczcHVFcU9zN0JZZ2ZrM0hhLUdsUXA4eGswOTlhZTA?oc=5",
 "s": "Google News",
 "d": "2026-11-18",
+"k": "funding",
+"c": []
+},
+{
+"t": "French robot maker Genesis raises $500 million at $3.5 billion valuation",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbEhCMlplVldRdzNKbTZfRTJzQlVmeEJSOFUtWUZLTVlYdFBwODBSS042cEZ4UWd0MTRuekNvRDYzZUtqeGQtcGNQQk9KSWctNGRpbm8ya1k3d1QwSktObi10NFFIRTRVUkdlRy1YVF9wZm1YbEIwTmZhZDFqNk82Mzg2dElvbTJBZVhKdDBWM0N5U0RPS3dkcmVDWnI1UQ?oc=5",
+"s": "Google News",
+"d": "2026-11-17",
 "k": "funding",
 "c": []
 },
@@ -23512,6 +23520,16 @@
 ]
 },
 {
+"t": "Can Qualcomm's PickNik Acquisition Strengthen Its Robotics Edge?",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQjdLUEVMVkZfaU1tRTBLTTRLU084cmZOR3VSRTZfelhuSlgzMnNVX2NJdE0zRng1aGN6ZnFDR0hJdlVCbmJQNHJHQnFqSzVKdklUUXRIRENLUEJYNDdjeXM4WXY0aGdPX2VKZV9qLUJ0eXRWeHpJNEJlaGluWHFWS1BvS21ETm0xcnZSWTI1QjE0enpEQmtvUkdIUVAyMndGdUgyQnBqemd4b3ZlTlBqNU9mWQ?oc=5",
+"s": "Google News",
+"d": "2026-10-20",
+"k": "ma",
+"c": [
+"c-qualcomm"
+]
+},
+{
 "t": "Qualcomm to Acquire PickNik to Advance the Future of Open Robotics and Physical AI - I-Connect007",
 "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMkNKcl95Nl9vZ3pVLVV2WGtTSEYzQkh0Ri15YlI5MWZqSHhEYzljTzJxRndhZlFVRFNSQXlTRkVjUHlydURPVzFQaWE2ZXdLZnlTMTBtVXhJeXhvcDdqaUdNd1RTUFB1Z01kVWxFMFhaTFVDV0RJUzR3MmoyaGl4eEg0YXNfSWs0blItcV9kSG9Za0VCTGkxbHAwY0JpNHdvS0p1Zy1zeUlhZHFtS2t3SnhwOHR2NlQzQm0yd0JOTFZmYmRTcVkwdURfS18?oc=5",
 "s": "Google News",
@@ -23551,9 +23569,9 @@
 "round_ym": "2025-10",
 "activity": {
 "n30": 1,
-"n90": 4,
-"deals90": 3,
-"score": 2.33
+"n90": 5,
+"deals90": 4,
+"score": 3.19
 }
 },
 {
@@ -31717,6 +31735,16 @@
 "region": "us",
 "news": [
 {
+"t": "Amazon acquired Fauna Robotics to develop home-...",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZWktbGM5bVNZUTNVSnIzMjMxWHFyRFpxQ2RvaEc1YU55ckFDZ0QtTW9RUjVEUFZNWnJrY0ktVUhFbzhWR0w4RnJXaE9JcEhUVlpoaFhtQzk4eF85c21QTC05XzdyMlhBd1lpa2h5UnBGUGRpYzVuSXpn?oc=5",
+"s": "Google News",
+"d": "2026-12-12",
+"k": "ma",
+"c": [
+"c-amazon"
+]
+},
+{
 "t": "Video Friday: NASA PROMISEs a New Moon Rover",
 "u": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
 "s": "IEEE Spectrum Robotics",
@@ -31795,10 +31823,10 @@
 "val_usd": null,
 "round_ym": null,
 "activity": {
-"n30": 1,
-"n90": 5,
-"deals90": 0,
-"score": 1.81
+"n30": 2,
+"n90": 6,
+"deals90": 1,
+"score": 4.75
 }
 },
 {
@@ -32499,6 +32527,17 @@
 "founded": 2024,
 "news": [
 {
+"t": "Black Forest Labs acquires mimic robotics and launches a robotics division. What it means for FLUX",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3BhemE4WE1QU1k3azd6cFA2WEk1X2gxWjJMSFhKYWRyTjVlRFAxNFI4bG9MNFpYUDVDdnNreUpQd1pfX0VKZjBWS3JMajdydXJZQkhkbm5YYmVmbUtYSW1RSWI4U0R4bW5Sbml3eGFTcm1NdFhhTllnelZSd0JlMlllcTlmOVJUYlp2cFpDREl3ZE1wNjNycENkTUFZN2xnTXc?oc=5",
+"s": "Google News",
+"d": "2026-12-12",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
 "t": "ChainCraft raises €158M, Black Forest Labs buys Mimic Robotics, and challenging an industry built on greenwashing",
 "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeDU4clF5bXdfT0lxbnlFa1JnQlhjS0R2Vk5uVGhPNTg1ZEZEZWc2cndkWlBHVndZTnRiVWpCMVlqaGhXRWNEb05VMkhkUFdsM1VkRjVSZzBBSVhVdzVERzU4S3pWdW9xczFvZmIzSXlMM01wZGcwOU5oZlRldXpfUVhpNjJOZ2JBYTZZSkxGY2pqRjJGdmEtQ0JucVlLRXZsWWt6WC1hLTNieF9BUlNZcWc5WlE0LTBBeUhub3huT2V2eXpPNEV0UlRRZVhTRDVhRENCRw?oc=5",
 "s": "Google News",
@@ -32574,26 +32613,15 @@
 "c-black-forest-labs",
 "c-mimic"
 ]
-},
-{
-"t": "Black Forest Labs buys mimic in Europe's largest robotics-startup deal",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYjlhR1NCdGhUM1psR1dQTWpuckJEcVFoOXQ2OVl6VmZsNjhOTG51Rl83cTl2TWM2SmNZZlBIS0piZndwQ1lLM29uZ1Q0SUJBTlZmVmlpYnhGeHFEYXZ1TzhfOG5mUHpFU2hoSHVvYzZBNThab2dTM2NSWHlKLVVRUFRfb21xS3hfMXU0eV9iSmt4bzViYnd1YTRMTmsxX2VaV2RJUWctNA?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-black-forest-labs",
-"c-mimic"
-]
 }
 ],
 "val_usd": null,
 "round_ym": "2025-11",
 "activity": {
-"n30": 13,
-"n90": 14,
-"deals90": 12,
-"score": 34.46
+"n30": 14,
+"n90": 15,
+"deals90": 13,
+"score": 37.4
 }
 },
 {
@@ -62529,6 +62557,17 @@
 "founded": 2024,
 "news": [
 {
+"t": "Black Forest Labs acquires mimic robotics and launches a robotics division. What it means for FLUX",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3BhemE4WE1QU1k3azd6cFA2WEk1X2gxWjJMSFhKYWRyTjVlRFAxNFI4bG9MNFpYUDVDdnNreUpQd1pfX0VKZjBWS3JMajdydXJZQkhkbm5YYmVmbUtYSW1RSWI4U0R4bW5Sbml3eGFTcm1NdFhhTllnelZSd0JlMlllcTlmOVJUYlp2cFpDREl3ZE1wNjNycENkTUFZN2xnTXc?oc=5",
+"s": "Google News",
+"d": "2026-12-12",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
 "t": "ChainCraft raises €158M, Black Forest Labs buys Mimic Robotics, and challenging an industry built on greenwashing",
 "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeDU4clF5bXdfT0lxbnlFa1JnQlhjS0R2Vk5uVGhPNTg1ZEZEZWc2cndkWlBHVndZTnRiVWpCMVlqaGhXRWNEb05VMkhkUFdsM1VkRjVSZzBBSVhVdzVERzU4S3pWdW9xczFvZmIzSXlMM01wZGcwOU5oZlRldXpfUVhpNjJOZ2JBYTZZSkxGY2pqRjJGdmEtQ0JucVlLRXZsWWt6WC1hLTNieF9BUlNZcWc5WlE0LTBBeUhub3huT2V2eXpPNEV0UlRRZVhTRDVhRENCRw?oc=5",
 "s": "Google News",
@@ -62604,26 +62643,15 @@
 "c": [
 "c-black-forest-labs"
 ]
-},
-{
-"t": "Black Forest Labs buys mimic in Europe's largest robotics-startup deal",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYjlhR1NCdGhUM1psR1dQTWpuckJEcVFoOXQ2OVl6VmZsNjhOTG51Rl83cTl2TWM2SmNZZlBIS0piZndwQ1lLM29uZ1Q0SUJBTlZmVmlpYnhGeHFEYXZ1TzhfOG5mUHpFU2hoSHVvYzZBNThab2dTM2NSWHlKLVVRUFRfb21xS3hfMXU0eV9iSmt4bzViYnd1YTRMTmsxX2VaV2RJUWctNA?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-black-forest-labs",
-"c-mimic"
-]
 }
 ],
 "val_usd": 3250000000.0,
 "round_ym": "2025-12",
 "activity": {
-"n30": 12,
-"n90": 12,
-"deals90": 12,
-"score": 33.65
+"n30": 13,
+"n90": 13,
+"deals90": 13,
+"score": 36.59
 }
 },
 {
@@ -63717,6 +63745,16 @@
 "founded": 2024,
 "news": [
 {
+"t": "LG Display to Debut Humanoid Real Face Display at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IZ05keXBDYTVFQ2VEMXltREN2N0U0M1duYW90bkxRbDFyQnZVSkxuSmZtQkNGbWluUHc5YnlpX0s2TXhmc3Q1OU1obXpZSmU4MTB2UEkzUWw?oc=5",
+"s": "Google News",
+"d": "2026-12-13",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
 "t": "‘Massive Call Options,’ Says Wells Fargo’s Ken Gawrelski of Tesla’s Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart",
 "u": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOUG9ZYU1yRERVTHhjQXpaUGJPRk5tR1VnUkR5TGpSNUlnZmFLblZhZWY4Mm4xci1qYzFla3lpc054WHVzZ19oWjJMSm5yaEJtNm9HQWc2NkFORzVNWUUyTXlNa0M4eXQ3U0xjdVItbjI1M1R3OUdOSzY0UGdVT1lRSEpTMUFBMDBrZWhCbUw4T1ljdmg2X0lVajJpQTV3d2szZGVneGd5NS04VTdyQ1lsM2IxazJPdC0zZWdNN2dEOFVlWWxHckFWYnhZem1lZmhtODlCNUJBZGlZQWc0cnNJQzBobXQwOWV6U0VCZTVFOTRPQ1RpU3lhZzNEaG5EMEhiYkpoWUswa1N1SGNGZ0xtd2s1eEQtNF81MG5LSHh3SXlHemNhLUJuTGd5UERzcWVPVGZhcGZuNFVKLThQSDZtUGNXWDRoQUk4bUc5X0lmZnRoNVgxR05UdU1Rc2Q4WTcxTmxfX3V6cw?oc=5",
 "s": "Google News",
@@ -63732,6 +63770,16 @@
 "s": "Google News",
 "d": "2026-12-11",
 "k": "ma",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
+"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSVhON0h4dS1JbzFzUEN5Z09VeWZnSHpKSUNLa244cXd3My1YbUs4eHkwVVh6U3IxTXlUMnFYbktLQzllQkVWaUZzZ0p0OWVVenA3N3JSc3FKOGN6NWpWQy1fTzNpcHFDMERrbV9lM1JmU3MySk5USzgyT0x0NllRWlludEhBRmhRMElsLWNod09pcEFFcy1mYmlreFpXZVBMa1kzaE1LUzkwZ3NwNng5UzdsMkZYSnZ4cXduSHNYTGdReG56b1pjOXJ6UHkxejhEVzZj?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "funding",
 "c": [
 "c-humanoid-skl-robotics"
 ]
@@ -63775,35 +63823,15 @@
 "c": [
 "c-humanoid-skl-robotics"
 ]
-},
-{
-"t": "An industrial equipment company buys a humanoid robot to explore factory uses",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbVdRN0h4VmljcmFtUW90bHJ3eWt0bWxHTGF2dDd0dHB6ejIzR1loNkU5YU93RlNZVmg0M2VhNDhpRGtkbGxDbW1zdTZuQ3NzeER1LUZRS0ZJVnhURE9xSTlFd2FjbGRHdTF2b0M3Z09ZeE04R1hFV3ZIaV9tSTVjeGFMc2s2Y3pvZG9VUnF1ZnQ2eHVwY2JZa29Gb0J1aG1DRDBQNkJWRk52ejc3ZHhndzVzTkhsZUE?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Robotics funding hit $4.05 billion in November as humanoid prices remain opaque",
-"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeHpla1gzMnUtZVR1NVFjNWpUZ0sxNmZ5YXJuTGtscmtXNy1nS1hXNnNEcmpoMXBiTGVfbEVQd2YyTG5zZnVBYWRMYmRhSVUyZjhVeGN6MVBrRlprMHdrOXZFZi04ZXAtRldiT2FKdHNhUUtpcXphRXdmM0RtN3NmQU9NUV9CVFJWVDFiNXVoV3laUWIyR2puaE5OWEhGaDkza2xWOFlwdkxUeG1PSHZ2Q2dPVzVKWUc3TGg3aG8ybXB2U0JZQXo0MXc4OGZ5a2Ut?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "funding",
-"c": [
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 24,
-"n90": 41,
-"deals90": 17,
-"score": 54.33
+"n30": 26,
+"n90": 43,
+"deals90": 19,
+"score": 60.2
 }
 },
 {
@@ -63918,6 +63946,26 @@
 ],
 "news": [
 {
+"t": "Auterion Raises $150 Million for Military Drone Software",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1dWSmwxQjY0T2ZRVWx0LVJSbXE4Y0JyZE8yNVBkSldscHlBUlFUMXI1M3U0WVFFSkkzRmRmT0ZsN2ZDc1RILXl3Z0xuMm0zNWszLU5NM2ZrM1pqUU1FOTBNazgxWjhCaDdKUzNBa1RQUHdGNnVZdV9wRnRIOEQ4T1ExNFZhT2gt?oc=5",
+"s": "Google News",
+"d": "2026-12-13",
+"k": "funding",
+"c": [
+"c-auterion"
+]
+},
+{
+"t": "Defense Physical AI Roundup: Carnegie Robotics Wins $605.7M US Army Contract as Auterion Raises $150M in Series C Funding",
+"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb1QyZFFDRG5BVzY3cGlZX25LSm9wc19pWGpRN01OZVpzc2t3alE5RS1OYnZNRW8ydzNwYk9fUHZub1Myd0V4dUtHUXl0SmpBMDRxSlVhWXJQNW90ZFpZM0QtZERTV2ZSOHlER0xYYTVRN1gzMm1STnE0WDFtcXdqWThUTnNlajZMS0F2M3NQZ0JmQjM2YnVWalFNZlJxaUhoRVVyYWwtbG1OTHkwLXpJdXFVaWw3RW5JalRpZjdJNWc2R05oQ2pIN3BabXpSMGhYUHFrZjVhc2lFZDZvVnU5b0cwUF9ILVBRLWtSWA?oc=5",
+"s": "Google News",
+"d": "2026-12-11",
+"k": "funding",
+"c": [
+"c-auterion"
+]
+},
+{
 "t": "Auterion Raises $150M to Scale Software Linking Autonomous Defense Systems",
 "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa25uZ0p4UHdlQU5uaTZMUHdOMHIzT2g3c3loTE4xTi1rS1lUWXVGd2hmQkVfakVuRy1wTklxTDFVMk5PWE5OeTExRlN2NkQxQk1xYWRPd1htS0lvbXppcHpvcl9rTFU3dFAxVW9KcFdOdkRwZi02S0hTN0dYM2pyY2V4d1ptdG1JZ0FycTh5N3U0ZVh4NDFreHV5NGUybmpTLUdjcW5RY254Y0dzeXowYXZR?oc=5",
 "s": "Google News",
@@ -63976,25 +64024,15 @@
 "c": [
 "c-auterion"
 ]
-},
-{
-"t": "Drone Swarm Start-Up Auterion Triples Valuation To $1.75 Billion - FT",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc19keGJ1OGRWeEFJcFhndld2UW1wbFp0WU1YWFBfdV9aaTdMaUpFbjJkcHZva2FCNTltOGpXNF9oTi1SQzB0elBHeEg0WjI4SlZlM0VkLWNHa0VLaUlDWU9DNGp5c2xtQV9QM1BDYWJWSkNwSmg5aFg0TTl1NlowTUJ0dkhfc0JZVFlKaC1lMlZXd2ROQVpvWC1venVwTVVXYjZjQVZ3NExlMmxmZWczRVVSeHBsY1h1NWhLeTNwYjJHOG1zM0lOZUs2enQ2UlRha2c?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "funding",
-"c": [
-"c-auterion"
-]
 }
 ],
 "val_usd": 600000000.0,
 "round_ym": "2025-09",
 "activity": {
-"n30": 7,
-"n90": 7,
-"deals90": 7,
-"score": 19.66
+"n30": 9,
+"n90": 9,
+"deals90": 9,
+"score": 25.52
 }
 },
 {
