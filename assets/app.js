@@ -85,7 +85,7 @@ function renderRobotData() {
   $('#rd-cat').innerHTML = '<option value="">All categories</option>' + Object.entries(CAT).map(([k, n]) => `<option value="${esc(k)}">${esc(n)}</option>`).join('');
   $('#rd-reg').innerHTML = '<option value="">All regions</option>' + [...new Set(L.map(r => r.region).filter(Boolean))].sort().map(r => `<option>${esc(r)}</option>`).join('');
   // ---- landscape map, category overview and open datasets (public facts only) ----
-  const REG_C = { 'US': '#338ced', 'China': '#e76624', 'Europe and UK': '#00a888', 'Global': '#9887ef', 'Middle East': '#d28e05', 'Other': '#e24d8b', 'Not stated': '#8E9AA6' };
+  const REG_C = { 'US': '#338ced', 'China': '#e76624', 'Europe and UK': '#00a888', 'Global': '#9887ef', 'Middle East': '#d28e05', 'Japan': '#c2410c', 'Other': '#e24d8b', 'Not stated': '#8E9AA6' };
   const regC = g => REG_C[g] || '#8E9AA6';
   const CAT_D = {
     teleop_factory: 'Operators drive real robots to record demonstrations, sold as data or as a collection service.',
@@ -95,7 +95,14 @@ function renderRobotData() {
     platform_annotation: 'Software to store, label, curate and manage robot and sensor data.',
     cn_data_factory: 'Large company-run or state-backed collection centres in China.',
     inhouse_lab: 'Robot developers collecting their own data at scale for their own models.',
-    open_dataset: 'Datasets anyone can download, under the licence each one states.',
+    open_dataset: 'Real-robot demonstration datasets anyone can download, under the licence each one states.',
+    open_umi: 'Data recorded with handheld grippers and UMI-style devices instead of a full robot.',
+    open_ego: 'Open first-person and human video datasets used to pre-train robot models.',
+    open_motion: 'Open human motion, hand pose and touch datasets.',
+    open_sim: 'Open datasets of simulated or generated robot trajectories.',
+    open_bench: 'Simulation benchmarks that ship demonstration data.',
+    open_assets: 'Open 3D objects and scenes used to build simulations.',
+    open_grasp: 'Open grasp datasets.',
     marketplace: 'Exchanges where robot data is listed, bought and sold.',
   };
   const link = r => r.open_url || r.website || ((r.sources || [])[0] || {}).url || '';
@@ -119,9 +126,11 @@ function renderRobotData() {
       + (top.length ? `<ol>${top.map(r => `<li>${link(r) ? `<a href="${esc(link(r))}" target="_blank" rel="noopener">${esc(r.name)}</a>` : esc(r.name)} · ${r.hours ? fmtN(r.hours) + ' h' : fmtN(r.episodes) + ' episodes'}</li>`).join('')}</ol>` : `<p class="rd-inc">Includes ${rs.slice().sort((a, b) => a.name.localeCompare(b.name)).slice(0, 8).map(r => link(r) ? `<a href="${esc(link(r))}" target="_blank" rel="noopener">${esc(r.name)}</a>` : esc(r.name)).join(', ')}${rs.length > 8 ? ` and ${rs.length - 8} more` : ''}. No scale figures published.</p>`)
       + `<div class="rg">${Object.entries(rc).sort((a, b) => b[1] - a[1]).map(([g, c]) => `${esc(g)} ${c}`).join(' · ')}</div></div>`;
   }).join('');
-  $('#rd-open').innerHTML = L.filter(r => r.category === 'open_dataset').sort(byHours).map(r => {
+  const OPEN = k => k.startsWith('open_');
+  $('#rd-open-n').textContent = L.filter(r => OPEN(r.category)).length + ' open datasets';
+  $('#rd-open').innerHTML = L.filter(r => OPEN(r.category)).sort(byHours).map(r => {
     const u = r.open_url || link(r); let host = ''; try { host = new URL(u).hostname.replace(/^www\./, ''); } catch (e) { }
-    return `<tr><td><span class="cname">${esc(r.name)}</span>${r.one_line ? `<div class="note">${esc(r.one_line)}</div>` : ''}</td><td class="rd-dl">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host || 'Open')} ↗</a>` : '—'}</td><td class="n">${fmtN(r.hours)}</td><td class="n">${fmtN(r.episodes)}</td><td>${esc(r.license || 'See dataset page')}</td><td>${esc(r.region || '')}</td></tr>`;
+    return `<tr><td><span class="cname">${esc(r.name)}</span>${r.one_line ? `<div class="note">${esc(r.one_line)}</div>` : ''}</td><td>${esc(CAT[r.category] || '').replace('Open datasets: ', '')}</td><td class="rd-dl">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host || 'Open')} ↗</a>` : '—'}</td><td class="n">${fmtN(r.hours)}</td><td class="n">${fmtN(r.episodes)}</td><td>${esc(r.license || 'See dataset page')}</td><td>${esc(r.region || '')}</td></tr>`;
   }).join('');
   const draw = () => {
     const q = $('#rd-q').value.toLowerCase(), c = $('#rd-cat').value, g = $('#rd-reg').value;
@@ -130,6 +139,14 @@ function renderRobotData() {
     $('#rd-rows').innerHTML = rows.map(r => `<tr><td><span class="cname">${r.website ? `<a href="${esc(r.website)}" target="_blank" rel="noopener">${esc(r.name)}</a>` : esc(r.name)}</span>${r.one_line ? `<div class="note">${esc(r.one_line)}</div>` : ''}</td><td>${esc(CAT[r.category] || r.category)}</td><td>${esc(r.region || '')}</td><td class="n">${fmtN(r.hours)}</td><td class="n">${fmtN(r.episodes)}</td><td>${esc(r.license || '—')}</td><td>${esc(r.funding || '—')}</td><td class="rd-links">${r.open_url ? `<a href="${esc(r.open_url)}" target="_blank" rel="noopener">Data ↗</a>` : ''}${(r.sources || []).slice(0, 3).map((u, i) => `<a href="${esc(u.url)}" target="_blank" rel="noopener" title="${esc(u.title || '')}">[${i + 1}]</a>`).join(' ')}</td></tr>`).join('');
   };
   ['#rd-q', '#rd-cat', '#rd-reg'].forEach(s => $(s).addEventListener('input', draw)); draw();
+  const M = R.models || [], DT = ['Real robot', 'Egocentric human', 'Simulation', 'Handheld / UMI', 'General web data'];
+  $('#rd-models-p').hidden = !M.length;
+  if (M.length) {
+    const cnt = DT.map(t => [t, M.filter(m => m.data_types.includes(t)).length]);
+    $('#rd-models-sum').innerHTML = cnt.map(([t, n]) => `<span><b>${n}</b> of ${M.length} use ${esc(t.replace(/^(\w)/, c => c.toLowerCase()).replace('general', 'general'))}</span>`).join('');
+    $('#rd-models').innerHTML = M.slice().sort((a, b) => String(b.released).localeCompare(String(a.released)) || a.model.localeCompare(b.model)).map(m => `<tr><td><span class="cname">${esc(m.model)}</span></td><td>${esc(m.org || '')}</td><td>${esc(m.released || '')}</td>${DT.map(t => `<td class="c">${m.data_types.includes(t) ? '●' : ''}</td>`).join('')}</tr>`).join('');
+    $('#rd-models-src').innerHTML = `Source: <a href="${esc(M[0].source.url)}" target="_blank" rel="noopener">${esc(M[0].source.title)} ↗</a>`;
+  }
 }
 
 // ---------- hero ----------

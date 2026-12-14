@@ -436,3 +436,7 @@ header.bar .wrap{flex-wrap:nowrap}
 .rd-links a{margin-right:8px;white-space:nowrap}
 @media (max-width:560px){.rd-map,.rd-ov{grid-template-columns:minmax(0,1fr)}}
 .rd-ovc .rd-inc{font-size:12.5px;color:var(--soft);margin:0;line-height:1.5}
+.rd-models-p .rd-st{display:flex;gap:14px;font-size:12.5px;color:var(--soft);margin:0 0 8px;flex-wrap:wrap}
+.rd-models-p .rd-st b{color:var(--fg);font-weight:600}
+.rd-models-p th.c,.rd-models-p td.c{text-align:center;color:var(--accent,#338ced)}
+.rd-open-p .tbl-wrap{max-height:640px;overflow:auto}

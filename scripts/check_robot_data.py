@@ -6,7 +6,8 @@ second line of defence. The first is tools/export_public.py on the maintainer's 
 """
 import json, re, sys, pathlib
 
-TOP = {'as_of', 'access', 'categories', 'records', 'note'}
+TOP = {'as_of', 'access', 'categories', 'records', 'note', 'models'}
+MOD = {'released', 'model', 'org', 'data_types', 'source'}
 REC = {'id', 'name', 'name_zh', 'category', 'region', 'hq', 'founded', 'website', 'one_line',
        'funding', 'hours', 'episodes', 'license', 'open_url', 'sources'}
 SRC = {'title', 'url', 'date'}
@@ -62,6 +63,13 @@ def check(d):
                 err.append(f'{tag}: private-edition wording in {k}: "{LEAK.search(v).group(0)}"')
             if len(v) > 220:
                 err.append(f'{tag}: {k} longer than 220 characters')
+    for i, m in enumerate(d.get('models') or []):
+        tag = f"model {i} ({m.get('model', '?')})"
+        err += [f'{tag}: field not allowed: {k}' for k in set(m) - MOD]
+        if not m.get('model') or not isinstance(m.get('data_types'), list):
+            err.append(f'{tag}: needs model and data_types')
+        if not URL.match((m.get('source') or {}).get('url', '')):
+            err.append(f'{tag}: bad source url')
     return err
 
 

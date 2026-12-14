@@ -76,7 +76,7 @@
    "tag": "Who sells robot data",
    "color": "acc",
    "main": {
-    "value": "101",
+    "value": "386",
     "label": "Companies and open datasets producing data for robot learning",
     "source": "Physical AI Atlas · robot data directory",
     "url": "https://jiaqian-janelle.github.io/MARKET/#robotdata"
@@ -85,33 +85,33 @@
     "type": "bars",
     "rows": [
      {
-      "k": "Egocentric video",
-      "v": "26",
+      "k": "Open datasets: egocentric and human video",
+      "v": "104",
       "pct": 100,
       "hi": true
      },
      {
       "k": "Open datasets",
-      "v": "20",
-      "pct": 77,
+      "v": "69",
+      "pct": 66,
       "hi": false
      },
      {
-      "k": "Platforms",
-      "v": "17",
-      "pct": 65,
+      "k": "Simulation benchmarks with demonstrations",
+      "v": "43",
+      "pct": 41,
       "hi": false
      },
      {
-      "k": "Teleoperation",
-      "v": "14",
-      "pct": 54,
-      "hi": false
-     },
-     {
-      "k": "Wearables",
-      "v": "8",
+      "k": "Open datasets: simulation and synthetic",
+      "v": "32",
       "pct": 31,
+      "hi": false
+     },
+     {
+      "k": "Egocentric video",
+      "v": "26",
+      "pct": 25,
       "hi": false
      }
     ]
@@ -119,12 +119,12 @@
    "foot": [
     {
      "k": "Hours published",
-     "v": "161k",
+     "v": "212k",
      "url": "https://jiaqian-janelle.github.io/MARKET/#robotdata"
     },
     {
      "k": "Categories tracked",
-     "v": "9",
+     "v": "16",
      "url": "https://jiaqian-janelle.github.io/MARKET/#robotdata"
     }
    ]
