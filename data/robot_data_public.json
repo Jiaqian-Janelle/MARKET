@@ -2224,7 +2224,7 @@
    "name": "MolmoAct2-BimanualYAM",
    "category": "open_dataset",
    "region": "US",
-   "one_line": "YAM bimanual.",
+   "one_line": "Bimanual YAM teleoperation demonstrations for MolmoAct2, over 720 hours across 28+ tabletop tasks (released repo holds 32,246 episodes, paper reports 34.5k).",
    "sources": [
     {
      "title": "ABC paper related work",
@@ -2233,9 +2233,20 @@
     {
      "title": "Data Pyramid list",
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+    },
+    {
+     "title": "MolmoAct2-BimanualYAM dataset card (Hugging Face)",
+     "url": "https://huggingface.co/datasets/allenai/MolmoAct2-BimanualYAM-Dataset"
+    },
+    {
+     "title": "MolmoAct2 paper (arXiv 2605.02881)",
+     "url": "https://arxiv.org/html/2605.02881"
     }
    ],
-   "hours": 720
+   "hours": 720,
+   "episodes": 32246,
+   "license": "Apache 2.0",
+   "open_url": "https://huggingface.co/datasets/allenai/MolmoAct2-BimanualYAM-Dataset"
   },
   {
    "id": "realomni-open",
@@ -2319,8 +2330,8 @@
    "id": "fineart",
    "name": "FineART",
    "category": "open_dataset",
-   "region": "Not stated",
-   "one_line": "FineART: Fine-Grained Annotated Robotic Trajectory Dataset and Vision-Language-Action Model for Bimanual Manipulation (2026)",
+   "region": "US",
+   "one_line": "Bimanual teleoperation on a Trossen Stationary AI (ALOHA-style) robot, 40,543 episodes, 1,718 hours, 151 tasks with dense human-written subtask labels.",
    "sources": [
     {
      "title": "FineART paper",
@@ -2331,11 +2342,18 @@
      "url": "https://huggingface.co/datasets/lerobot/FineART/tree/main"
     },
     {
-     "title": "Data Pyramid for Embodied Manipulation, curated list",
-     "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+     "title": "FineART dataset card (Hugging Face)",
+     "url": "https://huggingface.co/datasets/lerobot/FineART"
+    },
+    {
+     "title": "FineART paper (arXiv 2609.36416)",
+     "url": "https://arxiv.org/html/2609.36416"
     }
    ],
-   "open_url": "https://huggingface.co/datasets/lerobot/FineART/tree/main"
+   "open_url": "https://huggingface.co/datasets/lerobot/FineART/tree/main",
+   "hours": 1718,
+   "episodes": 40543,
+   "license": "CC BY 4.0"
   },
   {
    "id": "sharpadex-v1-0",
@@ -2399,8 +2417,8 @@
    "id": "primebot-household",
    "name": "PrimeBot Household",
    "category": "open_dataset",
-   "region": "Not stated",
-   "one_line": "Scaling Bimanual Household Manipulation from 1,500 hours of Demonstrations to On-Policy Corrections (2026)",
+   "region": "China",
+   "one_line": "Real-robot bimanual household teleoperation, 32,518 trajectories and 531.7 hours, plus about 1,000 hours of UMI data in the same release.",
    "sources": [
     {
      "title": "PrimeBot Household paper",
@@ -2413,16 +2431,23 @@
     {
      "title": "Data Pyramid for Embodied Manipulation, curated list",
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+    },
+    {
+     "title": "PrimeBot household manipulation paper (arXiv 2609.03591)",
+     "url": "https://arxiv.org/pdf/2609.03591"
     }
    ],
-   "open_url": "https://huggingface.co/datasets/challenge-2026/challenge_data"
+   "open_url": "https://huggingface.co/datasets/challenge-2026/challenge_data",
+   "hours": 531.7,
+   "episodes": 32518,
+   "license": "CC BY-SA 4.0"
   },
   {
    "id": "egosteer-realworld",
    "name": "EgoSteer-RealWorld",
    "category": "open_dataset",
-   "region": "Not stated",
-   "one_line": "EgoSteer: A Full-Stack System Towards Steerable Dexterous Manipulation from Egocentric Videos (2026)",
+   "region": "China",
+   "one_line": "Bimanual dexterous teleoperation on a RealMan dual-arm robot with Ruiyan hands, 54,454 episodes, 192 hours, 193 tasks.",
    "sources": [
     {
      "title": "EgoSteer-RealWorld paper",
@@ -2437,7 +2462,10 @@
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
     }
    ],
-   "open_url": "https://huggingface.co/datasets/EgoSteer/EgoSteer-RealWorld"
+   "open_url": "https://huggingface.co/datasets/EgoSteer/EgoSteer-RealWorld",
+   "hours": 192,
+   "episodes": 54454,
+   "license": "Apache 2.0"
   },
   {
    "id": "prism",
@@ -2483,19 +2511,29 @@
    "id": "robointer-data",
    "name": "RoboInter-Data",
    "category": "open_dataset",
-   "region": "Not stated",
-   "one_line": "RoboInter1.5: A Holistic Intermediate Suite for Embodied World Modeling and Robotic Manipulation (2026)",
+   "region": "China",
+   "one_line": "Dense per-frame annotations on DROID and RH20T episodes (230k episodes): subtasks, segmentation, boxes, grasp poses, traces and contact points.",
    "sources": [
     {
      "title": "RoboInter-Data paper",
      "url": "https://arxiv.org/abs/2607.18709"
     },
     {
-     "title": "Data Pyramid for Embodied Manipulation, curated list",
-     "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+     "title": "RoboInter-Data dataset card (Hugging Face)",
+     "url": "https://huggingface.co/datasets/InternRobotics/RoboInter-Data"
+    },
+    {
+     "title": "RoboInter paper (arXiv 2602.09973)",
+     "url": "https://arxiv.org/abs/2602.09973v1"
+    },
+    {
+     "title": "RoboInter project page",
+     "url": "https://lihaohn.github.io/RoboInter.github.io"
     }
    ],
-   "open_url": "https://arxiv.org/abs/2607.18709"
+   "open_url": "https://huggingface.co/datasets/InternRobotics/RoboInter-Data",
+   "episodes": 230000,
+   "license": "CC BY-NC-SA 4.0"
   },
   {
    "id": "panovla-dataset",
@@ -2537,8 +2575,8 @@
    "id": "openneodata",
    "name": "OpenNeoData",
    "category": "open_dataset",
-   "region": "Not stated",
-   "one_line": "N0-Foundation: Towards the Age of Tactile Intelligence (2026)",
+   "region": "China",
+   "one_line": "Real-world manipulation with wrist visuotactile sensing on every embodiment, 200k+ trajectories and 5,000+ hours across fixed-arm robots and handheld UMI devices.",
    "sources": [
     {
      "title": "OpenNeoData paper",
@@ -2553,7 +2591,10 @@
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
     }
    ],
-   "open_url": "https://huggingface.co/datasets/NeoteAIEmbodied/OpenNeoData"
+   "open_url": "https://huggingface.co/datasets/NeoteAIEmbodied/OpenNeoData",
+   "hours": 5000,
+   "episodes": 200000,
+   "license": "CC BY-NC-SA 4.0"
   },
   {
    "id": "deco-50",
@@ -2581,8 +2622,8 @@
    "id": "dexora",
    "name": "Dexora",
    "category": "open_dataset",
-   "region": "Not stated",
-   "one_line": "Dexora: Open-source VLA for High-DoF Bimanual Dexterity (2026)",
+   "region": "China",
+   "one_line": "Real-world 36-DoF bimanual dexterous teleoperation (exoskeleton plus Vision Pro), 12.2K episodes and 40.5 hours. The 100K-episode sim set is not yet released.",
    "sources": [
     {
      "title": "Dexora paper",
@@ -2591,9 +2632,20 @@
     {
      "title": "Data Pyramid for Embodied Manipulation, curated list",
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+    },
+    {
+     "title": "Dexora real-world dataset card (Hugging Face)",
+     "url": "https://huggingface.co/datasets/Dexora/Dexora_Real-World_Dataset/blob/main/README.md"
+    },
+    {
+     "title": "Dexora project page",
+     "url": "https://dexoravla.github.io"
     }
    ],
-   "open_url": "https://arxiv.org/abs/2605.18722"
+   "open_url": "https://huggingface.co/datasets/Dexora/Dexora_Real-World_Dataset",
+   "hours": 40.5,
+   "episodes": 12200,
+   "license": "MIT"
   },
   {
    "id": "haptile",
@@ -2639,8 +2691,8 @@
    "id": "molmoact2-so100-101",
    "name": "MolmoAct2-SO100/101",
    "category": "open_dataset",
-   "region": "Not stated",
-   "one_line": "MolmoAct2: Action Reasoning Models for Real-world Deployment (2026)",
+   "region": "US",
+   "one_line": "SO-100/101 arm episodes filtered from 1,222 public LeRobot community datasets for MolmoAct2, about 38,059 episodes and 184 hours.",
    "sources": [
     {
      "title": "MolmoAct2-SO100/101 paper",
@@ -2653,9 +2705,16 @@
     {
      "title": "Data Pyramid for Embodied Manipulation, curated list",
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+    },
+    {
+     "title": "MolmoAct2 paper (arXiv 2605.02881)",
+     "url": "https://arxiv.org/html/2605.02881"
     }
    ],
-   "open_url": "https://huggingface.co/datasets/allenai/MolmoAct2-SO100_101-Dataset"
+   "open_url": "https://huggingface.co/datasets/allenai/MolmoAct2-SO100_101-Dataset",
+   "hours": 184,
+   "episodes": 38059,
+   "license": "Apache 2.0"
   },
   {
    "id": "omnivitac",
