@@ -157,8 +157,8 @@
      },
      {
       "k": "Chips",
-      "v": "102",
-      "pct": 42,
+      "v": "105",
+      "pct": 44,
       "hi": false
      },
      {
@@ -177,6 +177,11 @@
    },
    "foot": [
     {
+     "k": "AMD Acquires Robotec.ai for Robotics Simulation",
+     "v": "M&A · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON0JpMHc5THg1MkJrMnYwV21IQXBBRXdVMHJMTVhJMzZyay1paVMxdUViNndhR0hLMktYelRPOGxRSUdWTkJoYkM5eW9yOTlwYUZOTjU5QUxDVmoxR3NoWlMzM2FFWXRScXJ6OG9xcGFiOEw4SkRra1JEOVQxb2FNdEJqTEFTOGR2WDdrY1NGcw?oc=5"
+    },
+    {
      "k": "Auterion Raises $150 Million for Military Drone Software",
      "v": "Funding · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1dWSmwxQjY0T2ZRVWx0LVJSbXE4Y0JyZE8yNVBkSldscHlBUlFUMXI1M3U0WVFFSkkzRmRmT0ZsN2ZDc1RILXl3Z0xuMm0zNWszLU5NM2ZrM1pqUU1FOTBNazgxWjhCaDdKUzNBa1RQUHdGNnVZdV9wRnRIOEQ4T1ExNFZhT2gt?oc=5"
@@ -185,11 +190,6 @@
      "k": "LG Display to Debut Humanoid Real Face Display at CES 2027",
      "v": "Listing · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IZ05keXBDYTVFQ2VEMXltREN2N0U0M1duYW90bkxRbDFyQnZVSkxuSmZtQkNGbWluUHc5YnlpX0s2TXhmc3Q1OU1obXpZSmU4MTB2UEkzUWw?oc=5"
-    },
-    {
-     "k": "Report: Anthropic Posted Job Listing for AI Robot Security Researcher",
-     "v": "Listing · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZXVQS3l5Xy1wWmpxX0t0b0pjeERfdHppRlR6dFNYMkJqZVNIdUVIXzFrczloWHNTSzc1ZGt0RmFFdEpCREVzcGpQRkI3NjNpZC00QmVVNUhPX1otOUt6MnpwcmZ4TTBybGJ0TXYxdF9oUmp3RUNqb1U2cUlTYVU2TGw1OVBKWk1vSEU0YWlvRkFOa0pYTTU1NU5KM1dFa1hZcVk2aWwtbDdwa2Fha2RYMA?oc=5"
     }
    ]
   }
