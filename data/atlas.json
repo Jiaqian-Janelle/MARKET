@@ -39,11 +39,11 @@
 ],
 "meta": {
 "title": "Physical AI Atlas",
-"as_of": "2026-12-13",
+"as_of": "2026-12-14",
 "audit_as_of": "2026-12-13T08:15:21Z",
-"refreshed": "2026-12-13T16:05:09Z",
+"refreshed": "2026-12-14T02:46:18Z",
 "reviewed": "2026-12-06",
-"events": 263,
+"events": 264,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -1281,6 +1281,16 @@
 "k": "ipo",
 "c": [
 "c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Report: Anthropic Posted Job Listing for AI Robot Security Researcher",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZXVQS3l5Xy1wWmpxX0t0b0pjeERfdHppRlR6dFNYMkJqZVNIdUVIXzFrczloWHNTSzc1ZGt0RmFFdEpCREVzcGpQRkI3NjNpZC00QmVVNUhPX1otOUt6MnpwcmZ4TTBybGJ0TXYxdF9oUmp3RUNqb1U2cUlTYVU2TGw1OVBKWk1vSEU0YWlvRkFOa0pYTTU1NU5KM1dFa1hZcVk2aWwtbDdwa2Fha2RYMA?oc=5",
+"s": "Google News",
+"d": "2026-12-13",
+"k": "ipo",
+"c": [
+"c-anthropic"
 ]
 },
 {
@@ -3282,16 +3292,6 @@
 "k": "ipo",
 "c": [
 "c-anthropic"
-]
-},
-{
-"t": "How Generative Bionics built a humanoid robot in six months",
-"u": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
-"s": "The Robot Report",
-"d": "2026-12-01",
-"k": "news",
-"c": [
-"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -6002,6 +6002,14 @@
 }
 ],
 "candidates": [
+{
+"t": "Merit Medical’s $750M Acquisition Leads as J&J Launches MONARCH Robotics and Medicare Proposes Broader CGM Coverage",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSkR6ZE9uLURDRUNfc3R1Z21vbnl5N0VaYXduRExCcUsxMXBZUUstWmtWMm5kUndwNGxDdHNmbk1PVHMxSHFUblZOMzlJTU9hQzdVUXc1OGFHcC15ZXJLYk9aUm9wU1hNeW9zazZCYUszQjctZzlrUThkb1VXM192VA?oc=5",
+"s": "Google News",
+"d": "2026-12-13",
+"k": "ma",
+"c": []
+},
 {
 "t": "Reflection Robotics Funding: $12M Seed for Precision Manufacturing Robot AI",
 "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81MGY3MWdUQ2s5RFl2XzJFNFphdmdTOUdSMDExbUJsSmsxMDE5aGhPdi1Db19WY0Q2cV9KdE12X2JKOXY0dmJXMmhKLWRWQjJrV0MyQUZDUk5jMmxUREsxQ1lKNHR1ODYy?oc=5",
@@ -23406,7 +23414,7 @@
 "n30": 16,
 "n90": 23,
 "deals90": 8,
-"score": 29.25
+"score": 28.58
 }
 },
 {
@@ -23569,7 +23577,7 @@
 "n30": 1,
 "n90": 5,
 "deals90": 4,
-"score": 3.19
+"score": 3.12
 }
 },
 {
@@ -24108,7 +24116,7 @@
 "n30": 5,
 "n90": 5,
 "deals90": 0,
-"score": 4.69
+"score": 4.58
 }
 },
 {
@@ -24261,7 +24269,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 4.42
+"score": 4.32
 }
 },
 {
@@ -24408,7 +24416,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 1.68
+"score": 1.65
 }
 },
 {
@@ -24554,7 +24562,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.65
+"score": 3.56
 }
 },
 {
@@ -24801,7 +24809,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.87
+"score": 0.85
 }
 },
 {
@@ -25349,7 +25357,7 @@
 "n30": 49,
 "n90": 50,
 "deals90": 1,
-"score": 47.0
+"score": 45.92
 }
 },
 {
@@ -25431,7 +25439,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.67
+"score": 2.61
 }
 },
 {
@@ -25586,7 +25594,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.87
+"score": 0.85
 },
 "key_people": [
 {
@@ -26363,7 +26371,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.78
+"score": 0.76
 }
 },
 {
@@ -26638,7 +26646,7 @@
 "n30": 11,
 "n90": 11,
 "deals90": 11,
-"score": 29.61
+"score": 28.93
 },
 "key_people": [
 {
@@ -27633,7 +27641,7 @@
 "n30": 10,
 "n90": 10,
 "deals90": 10,
-"score": 16.73
+"score": 16.35
 },
 "key_people": [
 {
@@ -28301,7 +28309,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 2,
-"score": 1.91
+"score": 1.87
 }
 },
 {
@@ -28509,7 +28517,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.46
+"score": 0.45
 }
 },
 {
@@ -28800,7 +28808,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.61
+"score": 2.55
 },
 "key_people": [
 {
@@ -29287,7 +29295,7 @@
 "n30": 3,
 "n90": 6,
 "deals90": 3,
-"score": 9.3
+"score": 9.08
 }
 },
 {
@@ -29419,10 +29427,10 @@
 "val_usd": 5500000000.0,
 "round_ym": "2026-02",
 "activity": {
-"n30": 1,
+"n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.76
+"score": 0.74
 },
 "key_people": [
 {
@@ -29812,10 +29820,10 @@
 "val_usd": null,
 "round_ym": null,
 "activity": {
-"n30": 4,
+"n30": 3,
 "n90": 8,
 "deals90": 0,
-"score": 3.36
+"score": 3.28
 }
 },
 {
@@ -30636,7 +30644,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.41
+"score": 0.4
 }
 },
 {
@@ -31048,7 +31056,7 @@
 "n30": 4,
 "n90": 4,
 "deals90": 4,
-"score": 10.82
+"score": 10.57
 },
 "key_people": [
 {
@@ -31262,7 +31270,7 @@
 "n30": 3,
 "n90": 5,
 "deals90": 1,
-"score": 3.44
+"score": 3.36
 },
 "key_people": [
 {
@@ -31574,7 +31582,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.59
+"score": 0.57
 }
 },
 {
@@ -31660,7 +31668,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.3
+"score": 0.29
 }
 },
 {
@@ -31851,10 +31859,10 @@
 "val_usd": null,
 "round_ym": null,
 "activity": {
-"n30": 2,
+"n30": 1,
 "n90": 6,
 "deals90": 1,
-"score": 4.75
+"score": 4.64
 }
 },
 {
@@ -31995,7 +32003,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.54
+"score": 0.52
 }
 },
 {
@@ -32113,7 +32121,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.37
+"score": 1.34
 }
 },
 {
@@ -32649,7 +32657,7 @@
 "n30": 14,
 "n90": 15,
 "deals90": 13,
-"score": 37.4
+"score": 36.54
 }
 },
 {
@@ -33001,7 +33009,7 @@
 "n30": 1,
 "n90": 7,
 "deals90": 0,
-"score": 2.01
+"score": 1.96
 }
 },
 {
@@ -33821,7 +33829,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.65
+"score": 2.59
 }
 },
 {
@@ -33897,7 +33905,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.45
+"score": 3.37
 },
 "key_people": [
 {
@@ -34039,7 +34047,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.83
+"score": 0.81
 }
 },
 {
@@ -34198,7 +34206,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.45
+"score": 0.44
 }
 },
 {
@@ -34411,7 +34419,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.8
+"score": 2.74
 }
 },
 {
@@ -34846,7 +34854,7 @@
 "n30": 2,
 "n90": 3,
 "deals90": 0,
-"score": 1.91
+"score": 1.86
 }
 },
 {
@@ -35307,10 +35315,10 @@
 "val_usd": 2210000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 1,
+"n30": 0,
 "n90": 3,
 "deals90": 0,
-"score": 1.02
+"score": 1.0
 },
 "key_people": [
 {
@@ -35676,10 +35684,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 3,
+"n30": 2,
 "n90": 3,
 "deals90": 1,
-"score": 3.86
+"score": 3.78
 }
 },
 {
@@ -37157,7 +37165,7 @@
 "n30": 3,
 "n90": 4,
 "deals90": 2,
-"score": 6.28
+"score": 6.14
 },
 "key_people": [
 {
@@ -37679,7 +37687,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.67
+"score": 2.61
 },
 "key_people": [
 {
@@ -37848,7 +37856,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.7
+"score": 2.64
 }
 },
 {
@@ -38183,7 +38191,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 1.61
+"score": 1.57
 }
 },
 {
@@ -39403,7 +39411,7 @@
 "n30": 4,
 "n90": 4,
 "deals90": 3,
-"score": 9.25
+"score": 9.04
 }
 },
 {
@@ -41143,7 +41151,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.93
+"score": 0.91
 }
 },
 {
@@ -42048,7 +42056,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.81
+"score": 0.79
 }
 },
 {
@@ -42280,7 +42288,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 1,
-"score": 2.95
+"score": 2.89
 }
 },
 {
@@ -42410,7 +42418,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.31
+"score": 0.3
 }
 },
 {
@@ -42898,7 +42906,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.42
+"score": 0.41
 }
 },
 {
@@ -45187,7 +45195,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.31
+"score": 1.28
 }
 },
 {
@@ -45519,7 +45527,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.8
+"score": 2.74
 }
 },
 {
@@ -46236,7 +46244,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.37
+"score": 1.34
 }
 },
 {
@@ -47432,6 +47440,16 @@
 ],
 "news": [
 {
+"t": "Report: Anthropic Posted Job Listing for AI Robot Security Researcher",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZXVQS3l5Xy1wWmpxX0t0b0pjeERfdHppRlR6dFNYMkJqZVNIdUVIXzFrczloWHNTSzc1ZGt0RmFFdEpCREVzcGpQRkI3NjNpZC00QmVVNUhPX1otOUt6MnpwcmZ4TTBybGJ0TXYxdF9oUmp3RUNqb1U2cUlTYVU2TGw1OVBKWk1vSEU0YWlvRkFOa0pYTTU1NU5KM1dFa1hZcVk2aWwtbDdwa2Fha2RYMA?oc=5",
+"s": "Google News",
+"d": "2026-12-13",
+"k": "ipo",
+"c": [
+"c-anthropic"
+]
+},
+{
 "t": "Anthropic job listing signals development of custom-built robots",
 "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IVlQ3RXNwMndCX1h3VEhFdS1rZWJrd0JOMjUtWkVpZ3Qwd1BXdmgxU0ZUazFfbjkxZ1dMSzFMVjRHdHZ0NFlkZnRtNnFFSkZjT3J3VzBYb3J2Z1ZEcXcyY01XUmY2T0FYR0I1Tk1Ic0NOcG9kLTFFZGVn0gGOAUFVX3lxTE5QN2NBTjBqcUJDMWE5YloxU2VVVWpQNnZwTWZzenNnM0wzaFd5QV9jQTBYM2NFa3VlN09wLXBhN092RHFRQW5HY2E5OERSenNQa1hNV2h6a1ZRX3dwM1pDYzhESXFjRzEwRDBVdXNVRTZ2c3AydV8xUDZvWE96T0VQZDJONVVIa2UwYXBmLXc?oc=5",
 "s": "Google News",
@@ -47485,10 +47503,10 @@
 "val_usd": 965000000000.0,
 "round_ym": "2026-05",
 "activity": {
-"n30": 4,
-"n90": 5,
-"deals90": 4,
-"score": 10.37
+"n30": 5,
+"n90": 6,
+"deals90": 5,
+"score": 13.07
 },
 "key_people": [
 {
@@ -49405,7 +49423,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.07
+"score": 1.05
 }
 },
 {
@@ -50222,7 +50240,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.75
+"score": 0.73
 }
 },
 {
@@ -51029,7 +51047,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.6
+"score": 5.47
 }
 },
 {
@@ -51135,7 +51153,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.93
+"score": 0.91
 }
 },
 {
@@ -51514,10 +51532,10 @@
 "val_usd": 1500000000.0,
 "round_ym": "2025-12",
 "activity": {
-"n30": 1,
+"n30": 0,
 "n90": 4,
 "deals90": 0,
-"score": 1.12
+"score": 1.1
 }
 },
 {
@@ -51705,7 +51723,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.59
+"score": 0.57
 },
 "key_people": [
 {
@@ -51948,7 +51966,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.29
+"score": 0.28
 },
 "key_people": [
 {
@@ -52137,7 +52155,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.27
+"score": 1.24
 },
 "key_people": [
 {
@@ -52786,7 +52804,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 3.25
+"score": 3.17
 }
 },
 {
@@ -52984,7 +53002,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.54
+"score": 0.52
 }
 },
 {
@@ -53402,7 +53420,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.54
+"score": 0.52
 }
 },
 {
@@ -54019,7 +54037,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.86
+"score": 2.8
 }
 },
 {
@@ -54147,7 +54165,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.43
+"score": 0.42
 }
 },
 {
@@ -56842,7 +56860,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.34
+"score": 1.31
 }
 },
 {
@@ -57080,7 +57098,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.81
+"score": 0.79
 }
 },
 {
@@ -57645,7 +57663,7 @@
 "n30": 18,
 "n90": 19,
 "deals90": 18,
-"score": 48.42
+"score": 47.32
 }
 },
 {
@@ -57766,7 +57784,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.37
+"score": 1.34
 }
 },
 {
@@ -57909,7 +57927,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.78
+"score": 3.69
 }
 },
 {
@@ -59348,7 +59366,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.31
+"score": 1.28
 }
 },
 {
@@ -59970,7 +59988,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.37
+"score": 1.34
 }
 },
 {
@@ -61116,7 +61134,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.43
+"score": 1.4
 }
 },
 {
@@ -62741,7 +62759,7 @@
 "n30": 13,
 "n90": 13,
 "deals90": 13,
-"score": 36.59
+"score": 35.75
 }
 },
 {
@@ -63239,7 +63257,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.8
+"score": 2.74
 }
 },
 {
@@ -63335,7 +63353,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.36
+"score": 0.35
 }
 },
 {
@@ -63543,7 +63561,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.8
+"score": 2.74
 }
 },
 {
@@ -63690,7 +63708,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.53
+"score": 5.41
 }
 },
 {
@@ -63918,10 +63936,10 @@
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 27,
+"n30": 26,
 "n90": 44,
 "deals90": 20,
-"score": 63.06
+"score": 61.62
 }
 },
 {
@@ -64122,7 +64140,7 @@
 "n30": 9,
 "n90": 9,
 "deals90": 9,
-"score": 25.52
+"score": 24.94
 }
 },
 {
@@ -64878,7 +64896,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.34
+"score": 1.31
 }
 },
 {
@@ -65230,7 +65248,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.14
+"score": 0.13
 }
 },
 {
@@ -65842,7 +65860,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.74
+"score": 2.67
 }
 },
 {
@@ -66116,7 +66134,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.37
+"score": 1.34
 }
 },
 {
@@ -67049,7 +67067,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.8
+"score": 2.74
 }
 },
 {
@@ -67497,7 +67515,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.46
+"score": 0.45
 }
 },
 {
@@ -69382,7 +69400,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.41
+"score": 0.4
 }
 },
 {
@@ -70022,7 +70040,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.67
+"score": 2.61
 }
 },
 {

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "title": "From the Physical AI Atlas",
  "lead": "Our open market map tracks 483 companies and 1008 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
  "link": "https://jiaqian-janelle.github.io/MARKET/",
@@ -145,19 +145,19 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "246",
+      "v": "240",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
-      "v": "148",
-      "pct": 60,
+      "v": "147",
+      "pct": 61,
       "hi": false
      },
      {
       "k": "Chips",
-      "v": "104",
+      "v": "102",
       "pct": 42,
       "hi": false
      },
@@ -169,7 +169,7 @@
      },
      {
       "k": "Energy",
-      "v": "6",
+      "v": "5",
       "pct": 2,
       "hi": false
      }
@@ -187,9 +187,9 @@
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IZ05keXBDYTVFQ2VEMXltREN2N0U0M1duYW90bkxRbDFyQnZVSkxuSmZtQkNGbWluUHc5YnlpX0s2TXhmc3Q1OU1obXpZSmU4MTB2UEkzUWw?oc=5"
     },
     {
-     "k": "Black Forest Labs acquires mimic robotics and launches a robotics…",
-     "v": "M&A · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3BhemE4WE1QU1k3azd6cFA2WEk1X2gxWjJMSFhKYWRyTjVlRFAxNFI4bG9MNFpYUDVDdnNreUpQd1pfX0VKZjBWS3JMajdydXJZQkhkbm5YYmVmbUtYSW1RSWI4U0R4bW5Sbml3eGFTcm1NdFhhTllnelZSd0JlMlllcTlmOVJUYlp2cFpDREl3ZE1wNjNycENkTUFZN2xnTXc?oc=5"
+     "k": "Report: Anthropic Posted Job Listing for AI Robot Security Researcher",
+     "v": "Listing · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZXVQS3l5Xy1wWmpxX0t0b0pjeERfdHppRlR6dFNYMkJqZVNIdUVIXzFrczloWHNTSzc1ZGt0RmFFdEpCREVzcGpQRkI3NjNpZC00QmVVNUhPX1otOUt6MnpwcmZ4TTBybGJ0TXYxdF9oUmp3RUNqb1U2cUlTYVU2TGw1OVBKWk1vSEU0YWlvRkFOa0pYTTU1NU5KM1dFa1hZcVk2aWwtbDdwa2Fha2RYMA?oc=5"
     }
    ]
   }
