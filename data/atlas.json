@@ -119180,7 +119180,7 @@
 "name": "Ego-Exo4D",
 "category": "open_ego",
 "region": "Global",
-"one_line": "Skilled activities filmed from first-person and outside views.",
+"one_line": "Skilled activities filmed from first-person and outside views, 5,035 takes with 221.26 ego-hours (1,286 video hours across all cameras).",
 "sources": [
 {
 "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
@@ -119204,7 +119204,7 @@
 "url": "https://ai.meta.com/blog/ego-exo4d-video-learning-perception/"
 }
 ],
-"hours": 1286,
+"hours": 221.26,
 "license": "Licence agreement",
 "open_url": "https://ego-exo4d-data.org/",
 "episodes": 5035
@@ -126484,7 +126484,7 @@
 "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-Teleop-Sim"
 }
 ],
-"license": "NVIDIA Open Model License"
+"license": "CC BY 4.0 (Teleop-G1) / CC BY-NC 4.0 (Teleop-Sim)"
 },
 {
 "id": "gelsight-tactile-datasets",
