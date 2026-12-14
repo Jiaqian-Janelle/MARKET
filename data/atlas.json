@@ -118933,7 +118933,7 @@
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
 },
 {
-"title": "ABC-130k on Hugging Face (XDOF)",
+"title": "ABC-130k dataset card (Hugging Face)",
 "url": "https://huggingface.co/datasets/XDOF/ABC-130k"
 }
 ],
@@ -119107,6 +119107,10 @@
 "url": "https://arxiv.org/html/2509.25032v1"
 },
 {
+"title": "AIRoA MoMa dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/airoa-org/airoa-moma"
+},
+{
 "title": "AIRoA MoMa Dataset paper",
 "url": "https://arxiv.org/abs/2509.25032"
 },
@@ -119121,7 +119125,8 @@
 ],
 "hours": 5025,
 "episodes": 1184259,
-"open_url": "https://huggingface.co/datasets/airoa-org/airoa-moma-5k"
+"open_url": "https://huggingface.co/datasets/airoa-org/airoa-moma-5k",
+"license": "CC BY-NC-SA 4.0"
 },
 {
 "id": "gr00t-x-embodiment-sim",
@@ -119383,10 +119388,15 @@
 {
 "title": "The Robot Report",
 "url": "https://www.therobotreport.com/berkeley-released-bridgedata-v2-dataset-for-robot-learning-at-scale/"
+},
+{
+"title": "BridgeData V2 project page",
+"url": "https://rail-berkeley.github.io/bridgedata/"
 }
 ],
 "episodes": 60096,
-"open_url": "https://rail-berkeley.github.io/bridgedata/"
+"open_url": "https://rail-berkeley.github.io/bridgedata/",
+"license": "CC BY 4.0"
 },
 {
 "id": "agibot-world-2026",
@@ -119406,6 +119416,10 @@
 {
 "title": "AGIBOT Theme 2 release (2026-06-03)",
 "url": "https://agibot.com/article/231/detail/72.html"
+},
+{
+"title": "AgiBot World 2026 dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/agibot-world/AgiBotWorld2026"
 }
 ],
 "license": "CC BY-NC-SA 4.0",
@@ -119421,10 +119435,15 @@
 {
 "title": "AGIBOT World Challenge at ICRA 2026",
 "url": "https://agibot.com/article/231/detail/45.html"
+},
+{
+"title": "AgiBot World Challenge 2026 dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/agibot-world/AgiBotWorldChallenge-2026"
 }
 ],
 "episodes": 30000,
-"open_url": "https://huggingface.co/datasets/agibot-world/AgiBotWorldChallenge-2026"
+"open_url": "https://huggingface.co/datasets/agibot-world/AgiBotWorldChallenge-2026",
+"license": "CC BY-NC-SA 4.0"
 },
 {
 "id": "robomind",
@@ -119489,11 +119508,16 @@
 {
 "title": "IT之家 / ifeng report",
 "url": "https://tech.ifeng.com/c/8hn4Ojf3Pkp"
+},
+{
+"title": "Fourier ActionNet dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/FourierIntelligence/ActionNet"
 }
 ],
 "hours": 140,
 "episodes": 30000,
-"open_url": "https://huggingface.co/datasets/FourierIntelligence/ActionNet"
+"open_url": "https://huggingface.co/datasets/FourierIntelligence/ActionNet",
+"license": "CC BY-NC-SA 4.0"
 },
 {
 "id": "ario-all-robots-in-one",
@@ -119505,6 +119529,14 @@
 {
 "title": "ARIO paper",
 "url": "https://arxiv.org/pdf/2408.10899"
+},
+{
+"title": "ARIO project page",
+"url": "https://imaei.github.io/project_pages/ario/"
+},
+{
+"title": "ARIO paper (arXiv 2408.10899)",
+"url": "https://arxiv.org/abs/2408.10899"
 }
 ],
 "episodes": 3033188,
@@ -119628,9 +119660,19 @@
 {
 "title": "FastUMI arXiv",
 "url": "https://arxiv.org/pdf/2409.19499"
+},
+{
+"title": "FastUMI dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/IPEC-COMMUNITY/FastUMI-Data"
+},
+{
+"title": "FastUMI paper (arXiv 2409.19499)",
+"url": "https://arxiv.org/abs/2409.19499"
 }
 ],
-"episodes": 15000
+"episodes": 15000,
+"license": "MIT",
+"open_url": "https://huggingface.co/datasets/IPEC-COMMUNITY/FastUMI-Data"
 },
 {
 "id": "fastumi-100k",
@@ -119642,10 +119684,19 @@
 {
 "title": "FastUMI-100K paper",
 "url": "https://arxiv.org/pdf/2510.08022"
+},
+{
+"title": "FastUMI-100K dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/IPEC-COMMUNITY/FastUMI_100k_lerobot"
+},
+{
+"title": "FastUMI-100K repository (GitHub)",
+"url": "https://github.com/MrKeee/FastUMI-100K"
 }
 ],
 "episodes": 100000,
-"open_url": "https://github.com/MrKeee/FastUMI-100K"
+"open_url": "https://github.com/MrKeee/FastUMI-100K",
+"license": "Apache 2.0"
 },
 {
 "id": "interndata-a1",
@@ -119900,8 +119951,8 @@
 "id": "armnetbench-v0-1-rollout-release",
 "name": "ArmnetBench v0.1 rollout release",
 "category": "open_dataset",
-"region": "Not stated",
-"one_line": "Rollout then Recycle: 3,718 Labelled Real-Robot Episodes from Benchmarking 7 Policies on 12 Tasks (2026)",
+"region": "Europe and UK",
+"one_line": "SO-101 arm episodes from benchmarking 7 policies on 12 tasks, 600 teleoperated demos and 3,118 success-labelled policy rollouts, about 26 hours.",
 "sources": [
 {
 "title": "ArmnetBench v0.1 rollout release paper",
@@ -119912,11 +119963,18 @@
 "url": "https://huggingface.co/collections/armnet/armnetbench-v01"
 },
 {
-"title": "Data Pyramid for Embodied Manipulation, curated list",
-"url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+"title": "ArmnetBench v0.1 SO-101 dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/armnet/armnetbench_v01_lerobot_so101"
+},
+{
+"title": "ArmnetBench v0.1 bimanual SO-101 dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/armnet/armnetbench_v01_lerobot_bimanual_so101"
 }
 ],
-"open_url": "https://huggingface.co/collections/armnet/armnetbench-v01"
+"open_url": "https://huggingface.co/collections/armnet/armnetbench-v01",
+"hours": 26,
+"episodes": 3718,
+"license": "Apache 2.0"
 },
 {
 "id": "halo",
@@ -120016,8 +120074,8 @@
 "id": "droid-3d",
 "name": "DROID-3D",
 "category": "open_dataset",
-"region": "Not stated",
-"one_line": "DepthWorld: 3D World Model for Robot Manipulation (2026)",
+"region": "Europe and UK",
+"one_line": "Recalibrated camera extrinsics and dense metric depth for existing DROID Franka teleoperation episodes, 71,006 episodes from 13 labs, shared on approval.",
 "sources": [
 {
 "title": "DROID-3D paper",
@@ -120030,9 +120088,15 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "DROID-3D extrinsics dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/jaibrdhn/droid_3d_extrinsics"
 }
 ],
-"open_url": "https://jaibardhan.com/depthworld/"
+"open_url": "https://jaibardhan.com/depthworld/",
+"episodes": 71006,
+"license": "Licence agreement"
 },
 {
 "id": "primebot-household",
@@ -120243,8 +120307,8 @@
 "id": "deco-50",
 "name": "DECO-50",
 "category": "open_dataset",
-"region": "Not stated",
-"one_line": "DECO: Decoupled Multimodal Diffusion Transformer for Bimanual Dexterous Manipulation with a Plugin Tactile Adapter (2026)",
+"region": "China",
+"one_line": "Bimanual dexterous-hand teleoperation data with tactile sensing and active vision, 50 hours and over 8,000 trajectories across 4 scenarios and 28 subtasks.",
 "sources": [
 {
 "title": "DECO-50 paper",
@@ -120257,9 +120321,16 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "DECO-50 dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/BAAI-Humanoid/DECO-50"
 }
 ],
-"open_url": "https://baai-humanoid.github.io/DECO-webpage/"
+"open_url": "https://baai-humanoid.github.io/DECO-webpage/",
+"hours": 50,
+"episodes": 8000,
+"license": "Apache 2.0"
 },
 {
 "id": "dexora",
@@ -120400,8 +120471,8 @@
 "id": "baihu-vtouch",
 "name": "Baihu-VTouch",
 "category": "open_dataset",
-"region": "Not stated",
-"one_line": "VTouch++: A Multimodal Dataset with Vision-Based Tactile Enhancement for Bimanual Manipulation (2026)",
+"region": "China",
+"one_line": "Cross-embodiment bimanual dataset with vision-based tactile, RGB-D and joint data from Qinglong humanoid, wheeled humanoid and Pika handheld gripper, over 1,000 hours.",
 "sources": [
 {
 "title": "Baihu-VTouch paper",
@@ -120416,14 +120487,16 @@
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
 }
 ],
-"open_url": "https://www.modelscope.cn/datasets/OpenLoong-Community/visuo-tactile"
+"open_url": "https://www.modelscope.cn/datasets/OpenLoong-Community/visuo-tactile",
+"hours": 1000,
+"license": "CC BY-NC-SA 4.0"
 },
 {
 "id": "aist-bimanual",
 "name": "Aist-Bimanual",
 "category": "open_dataset",
-"region": "Not stated",
-"one_line": "Released 2025.",
+"region": "Japan",
+"one_line": "ALOHA bimanual teleoperation dataset from AIST with over 10,000 episodes across more than 100 tasks, from pick-and-place to assembly, with multi-camera video and audio.",
 "sources": [
 {
 "title": "Aist-Bimanual project page",
@@ -120434,7 +120507,9 @@
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
 }
 ],
-"open_url": "https://aistairc.github.io/aist_bimanip_site/"
+"open_url": "https://aistairc.github.io/aist_bimanip_site/",
+"episodes": 10000,
+"license": "CC BY 4.0"
 },
 {
 "id": "ph2d",
@@ -120548,8 +120623,8 @@
 "id": "fmb",
 "name": "FMB",
 "category": "open_dataset",
-"region": "Not stated",
-"one_line": "FMB: a Functional Manipulation Benchmark for Generalizable Robotic Learning (2024)",
+"region": "US",
+"one_line": "Franka Panda demonstrations for grasping, reorienting and inserting 3D-printed objects into boards, 22,550 trajectories with 2 global and 2 wrist views.",
 "sources": [
 {
 "title": "FMB paper",
@@ -120564,14 +120639,16 @@
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
 }
 ],
-"open_url": "https://functional-manipulation-benchmark.github.io/"
+"open_url": "https://functional-manipulation-benchmark.github.io/",
+"episodes": 22550,
+"license": "CC BY 4.0"
 },
 {
 "id": "aloha-unleashed",
 "name": "ALOHA Unleashed",
 "category": "open_dataset",
 "region": "Not stated",
-"one_line": "ALOHA Unleashed: A Simple Recipe for Robot Dexterity (2024)",
+"one_line": "ALOHA 2 bimanual teleoperation demonstrations, over 26,000 across 5 real tasks such as shirt hanging and shoelace tying, collected by 35 operators.",
 "sources": [
 {
 "title": "ALOHA Unleashed paper",
@@ -120667,8 +120744,8 @@
 "id": "aloha",
 "name": "ALOHA",
 "category": "open_dataset",
-"region": "Not stated",
-"one_line": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (2023)",
+"region": "US",
+"one_line": "Low-cost ALOHA bimanual teleoperation rig with 50 demonstrations for each of 6 real fine-manipulation tasks. Only the simulated-task demos are publicly linked.",
 "sources": [
 {
 "title": "ALOHA paper",
@@ -120681,6 +120758,10 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "ACT code repository (GitHub)",
+"url": "https://github.com/tonyzhaozh/act"
 }
 ],
 "open_url": "https://tonyzhaozh.github.io/aloha/"
@@ -120717,8 +120798,8 @@
 "id": "furniturebench",
 "name": "FurnitureBench",
 "category": "open_dataset",
-"region": "Not stated",
-"one_line": "FurnitureBench: Reproducible Real-World Benchmark for Long-Horizon Complex Manipulation (2023)",
+"region": "Other",
+"one_line": "Franka teleoperation demonstrations for long-horizon 3D-printed furniture assembly, 5,100 trajectories totalling 219.6 hours.",
 "sources": [
 {
 "title": "FurnitureBench paper",
@@ -120733,14 +120814,16 @@
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
 }
 ],
-"open_url": "https://clvrai.github.io/furniture-bench/"
+"open_url": "https://clvrai.github.io/furniture-bench/",
+"hours": 219.6,
+"episodes": 5100
 },
 {
 "id": "bc-z",
 "name": "BC-Z",
 "category": "open_dataset",
-"region": "Not stated",
-"one_line": "BC-Z: Zero-Shot Task Generalization with Robotic Imitation Learning (2022)",
+"region": "US",
+"one_line": "VR-teleoperated 7-DoF Everyday Robots arm demonstrations for 100 manipulation tasks, 25,877 episodes over 125 robot hours, plus 18,726 human videos.",
 "sources": [
 {
 "title": "BC-Z paper",
@@ -120753,9 +120836,16 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "BC-Z robot dataset (Kaggle)",
+"url": "https://www.kaggle.com/datasets/google/bc-z-robot"
 }
 ],
-"open_url": "https://sites.google.com/view/bc-z/home"
+"open_url": "https://sites.google.com/view/bc-z/home",
+"hours": 125,
+"episodes": 25877,
+"license": "CC BY 4.0"
 },
 {
 "id": "rt-1",
@@ -120816,8 +120906,8 @@
 "id": "bridgedata",
 "name": "BridgeData",
 "category": "open_dataset",
-"region": "Not stated",
-"one_line": "Bridge Data: Boosting Generalization of Robotic Skills with Cross-Domain Datasets (2021)",
+"region": "US",
+"one_line": "WidowX 250 demonstrations collected by VR teleoperation, 7,200 across 71 kitchen tasks in 10 toy kitchen and sink environments.",
 "sources": [
 {
 "title": "BridgeData paper",
@@ -120832,7 +120922,8 @@
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
 }
 ],
-"open_url": "https://sites.google.com/view/bridgedata"
+"open_url": "https://sites.google.com/view/bridgedata",
+"episodes": 7200
 },
 {
 "id": "robonet",
@@ -120866,8 +120957,8 @@
 "id": "daml",
 "name": "DAML",
 "category": "open_dataset",
-"region": "Not stated",
-"one_line": "One-Shot Imitation from Observing Humans via Domain-Adaptive Meta-Learning (2018)",
+"region": "US",
+"one_line": "Paired human videos and teleoperated robot demonstrations across many placing, pushing and pick-and-place tasks, used for one-shot imitation from a single human video.",
 "sources": [
 {
 "title": "DAML paper",
@@ -120989,8 +121080,8 @@
 "id": "airoa-0",
 "name": "AIRoA-0",
 "category": "open_umi",
-"region": "Not stated",
-"one_line": "AIRoA-0: Long-Horizon, Precise, Cross-Embodiment Manipulation from Handheld Data (2026)",
+"region": "Japan",
+"one_line": "Bimanual demonstrations recorded with the YUBI handheld gripper, 16,151 hours with task and subtask instructions, released in five LeRobot parts.",
 "sources": [
 {
 "title": "AIRoA-0 paper",
@@ -121003,9 +121094,16 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "YUBI AIRoA-0 16K dataset card, part 1 (Hugging Face)",
+"url": "https://huggingface.co/datasets/airoa-org/yubi-a0-16k-01-6k6"
 }
 ],
-"open_url": "https://a-0.airoa.io/"
+"open_url": "https://a-0.airoa.io/",
+"hours": 16151,
+"episodes": 8251252,
+"license": "Licence agreement"
 },
 {
 "id": "soft-yubi",
@@ -121157,8 +121255,8 @@
 "id": "daimon-infinity-tacclaw-infinity",
 "name": "Daimon-Infinity / TacClaw-Infinity",
 "category": "open_umi",
-"region": "Not stated",
-"one_line": "TacClaw-Infinity: A Large-Scale Vision-Tactile-Language-Action Dataset for Dexterous Manipulation (2026)",
+"region": "China",
+"one_line": "Handheld DM-DataClaw and DM-DataDex visuo-tactile manipulation recordings with fingertip tactile, fisheye video and trajectories, first 1,000 hours released.",
 "sources": [
 {
 "title": "Daimon-Infinity / TacClaw-Infinity paper",
@@ -121171,16 +121269,22 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "Daimon-Infinity dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/daimonrobotics/Daimon-Infinity"
 }
 ],
-"open_url": "https://huggingface.co/datasets/daimonrobotics/Daimon-Infinity/tree/main"
+"open_url": "https://huggingface.co/datasets/daimonrobotics/Daimon-Infinity/tree/main",
+"hours": 1000,
+"license": "CC BY-NC-SA 4.0"
 },
 {
 "id": "data-scaling-laws",
 "name": "Data Scaling Laws",
 "category": "open_umi",
-"region": "Not stated",
-"one_line": "Data Scaling Laws in Imitation Learning for Robotic Manipulation (2025)",
+"region": "China",
+"one_line": "UMI handheld-gripper demonstrations for 4 tasks (pour water, arrange mouse, fold towel, unplug charger) across 32 to 64 environment-object pairs each, 24,098 in total.",
 "sources": [
 {
 "title": "Data Scaling Laws paper",
@@ -121193,9 +121297,14 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "Data Scaling Laws processed dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/Fanqi-Lin/Processed-Task-Dataset"
 }
 ],
-"open_url": "https://data-scaling-laws.github.io/"
+"open_url": "https://data-scaling-laws.github.io/",
+"license": "MIT"
 },
 {
 "id": "legato",
@@ -121249,8 +121358,8 @@
 "id": "dexwild",
 "name": "DexWild",
 "category": "open_umi",
-"region": "Not stated",
-"one_line": "DexWild: Dexterous Human Interactions for In-the-Wild Robot Policies (2025)",
+"region": "US",
+"one_line": "Dexterous human-hand demonstrations from a portable capture rig plus robot demos, 9,505 episodes and 33+ hours across 5 tasks in 93 environments.",
 "sources": [
 {
 "title": "DexWild paper",
@@ -121263,16 +121372,23 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "DexWild dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/boardd/dexwild-dataset"
 }
 ],
-"open_url": "https://dexwild.github.io/"
+"open_url": "https://dexwild.github.io/",
+"hours": 33,
+"episodes": 9505,
+"license": "MIT"
 },
 {
 "id": "dexumi",
 "name": "DexUMI",
 "category": "open_umi",
-"region": "Not stated",
-"one_line": "DexUMI: Using Human Hand as the Universal Manipulation Interface for Dexterous Manipulation (2025)",
+"region": "US",
+"one_line": "Human-hand exoskeleton demonstrations with video inpainting, transferred to Inspire and XHand dexterous robot hands for real-world manipulation tasks.",
 "sources": [
 {
 "title": "DexUMI paper",
@@ -121285,6 +121401,10 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "DexUMI code repository (GitHub)",
+"url": "https://github.com/real-stanford/DexUMI"
 }
 ],
 "open_url": "https://dex-umi.github.io/"
@@ -121293,8 +121413,8 @@
 "id": "freetacman",
 "name": "FreeTacMan",
 "category": "open_umi",
-"region": "Not stated",
-"one_line": "FreeTacMan: Robot-free Visuo-Tactile Data Collection System for Contact-rich Manipulation (2025)",
+"region": "China",
+"one_line": "Robot-free handheld visuo-tactile gripper recordings, over 10,000 trajectories across 50 contact-rich tasks with 3 million visuo-tactile image pairs.",
 "sources": [
 {
 "title": "FreeTacMan paper",
@@ -121307,9 +121427,15 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "FreeTacMan dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/OpenDriveLab/FreeTacMan"
 }
 ],
-"open_url": "https://opendrivelab.com/FreeTacMan"
+"open_url": "https://opendrivelab.com/FreeTacMan",
+"episodes": 10000,
+"license": "MIT"
 },
 {
 "id": "touch-in-the-wild",
@@ -121343,8 +121469,8 @@
 "id": "exumi",
 "name": "exUMI",
 "category": "open_umi",
-"region": "Not stated",
-"one_line": "exUMI: Extensible Robot Teaching System with Action-aware Task-agnostic Tactile (2025)",
+"region": "China",
+"one_line": "Handheld visuo-tactile gripper demonstrations with AR motion capture, released as task-specific sets with GoPro video, tactile and proprioception.",
 "sources": [
 {
 "title": "exUMI paper",
@@ -121355,8 +121481,12 @@
 "url": "https://silicx.github.io/exUMI/"
 },
 {
-"title": "Data Pyramid for Embodied Manipulation, curated list",
-"url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+"title": "exUMI code repository (GitHub)",
+"url": "https://github.com/silicx/exUMI"
+},
+{
+"title": "exUMI dataset (Hugging Face)",
+"url": "https://huggingface.co/datasets/silicx/exUMI"
 }
 ],
 "open_url": "https://silicx.github.io/exUMI/"
