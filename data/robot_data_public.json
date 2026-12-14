@@ -1833,9 +1833,19 @@
      "title": "From Egocentric Human Video to Robot Manipulation, survey (arXiv 2611.13610)",
      "url": "https://arxiv.org/pdf/2611.13610",
      "date": "2026-11"
+    },
+    {
+     "title": "OpenAoE-2000h dataset card (Hugging Face)",
+     "url": "https://huggingface.co/datasets/inclusionAI/OpenAoE-2000h"
+    },
+    {
+     "title": "Open-AoE paper (arXiv 2607.14183)",
+     "url": "https://arxiv.org/abs/2607.14183"
     }
    ],
-   "hours": 2000
+   "hours": 2000,
+   "license": "Licence agreement",
+   "open_url": "https://huggingface.co/datasets/inclusionAI/OpenAoE-2000h"
   },
   {
    "id": "lumine-2-gameplay",
@@ -2099,10 +2109,20 @@
     {
      "title": "Meta AI blog",
      "url": "https://ai.meta.com/blog/nymeria-dataset-reality-labs-research-egocentric-human-motion-understanding/"
+    },
+    {
+     "title": "Nymeria project page",
+     "url": "https://www.projectaria.com/datasets/nymeria"
+    },
+    {
+     "title": "Nymeria dataset licence (GitHub)",
+     "url": "https://github.com/facebookresearch/nymeria_dataset"
     }
    ],
    "hours": 300,
-   "open_url": "https://www.projectaria.com/datasets/nymeria"
+   "open_url": "https://www.projectaria.com/datasets/nymeria",
+   "episodes": 1200,
+   "license": "CC BY-NC 4.0"
   },
   {
    "id": "egocentric-10k",
@@ -2330,9 +2350,14 @@
     {
      "title": "MiraBench appendix",
      "url": "https://arxiv.org/pdf/2605.29360"
+    },
+    {
+     "title": "SynData dataset card (Hugging Face)",
+     "url": "https://huggingface.co/datasets/PsiBotAI/SynData"
     }
    ],
-   "open_url": "https://huggingface.co/datasets/PsiBotAI/SynData"
+   "open_url": "https://huggingface.co/datasets/PsiBotAI/SynData",
+   "license": "CC BY 4.0"
   },
   {
    "id": "unitree-open-datasets",
@@ -4142,8 +4167,8 @@
    "id": "open-humanwam-50k",
    "name": "Open-HumanWAM-50K",
    "category": "open_ego",
-   "region": "Not stated",
-   "one_line": "Open-HumanWAM: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models (2026)",
+   "region": "China",
+   "one_line": "Curated 50,000-hour egocentric human manipulation video corpus with hand-motion and language annotations in LeRobot format, pooled from existing egocentric sources.",
    "sources": [
     {
      "title": "Open-HumanWAM-50K paper",
@@ -4156,9 +4181,16 @@
     {
      "title": "Data Pyramid for Embodied Manipulation, curated list",
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+    },
+    {
+     "title": "Open-HumanWAM-50K dataset card (Hugging Face)",
+     "url": "https://huggingface.co/datasets/DAGroup-PKU/Open-HumanWAM-50K"
     }
    ],
-   "open_url": "https://huggingface.co/datasets/DAGroup-PKU/Open-HumanWAM-50K/tree/main/egostandard"
+   "open_url": "https://huggingface.co/datasets/DAGroup-PKU/Open-HumanWAM-50K/tree/main/egostandard",
+   "hours": 50000,
+   "episodes": 31396799,
+   "license": "Apache 2.0"
   },
   {
    "id": "egohand",
@@ -4186,7 +4218,7 @@
    "id": "huro",
    "name": "HuRo",
    "category": "open_ego",
-   "region": "Not stated",
+   "region": "Other",
    "one_line": "HuRo: Robotizing Human Videos for Scalable VLA Pretraining (2026)",
    "sources": [
     {
@@ -4198,8 +4230,12 @@
      "url": "https://3587jjh.github.io/HuRo/"
     },
     {
-     "title": "Data Pyramid for Embodied Manipulation, curated list",
-     "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+     "title": "HuRo-EgoVerse dataset card (Hugging Face)",
+     "url": "https://huggingface.co/datasets/Joocjun/HuRo-EgoVerse"
+    },
+    {
+     "title": "HuRo-EPIC-KITCHENS dataset card (Hugging Face)",
+     "url": "https://huggingface.co/datasets/Joocjun/HuRo-EPIC-KITCHENS"
     }
    ],
    "open_url": "https://3587jjh.github.io/HuRo/"
@@ -4231,7 +4267,7 @@
    "name": "RoboMoCap",
    "category": "open_ego",
    "region": "Not stated",
-   "one_line": "RoboMoCap: A Large-Scale Whole-Body Motion Capture Dataset with Egocentric Vision for Robot Learning (2026)",
+   "one_line": "Whole-body optical motion capture synced with head-mounted and wrist cameras, IMU and object tracking, 200+ hours from 14 participants over 290+ locomotion and manipulation actions.",
    "sources": [
     {
      "title": "RoboMoCap paper",
@@ -4246,14 +4282,16 @@
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
     }
    ],
-   "open_url": "https://huggingface.co/datasets/BitRobot/robomocap"
+   "open_url": "https://huggingface.co/datasets/BitRobot/robomocap",
+   "hours": 200,
+   "license": "CC BY 4.0"
   },
   {
    "id": "tooldex",
    "name": "ToolDex",
    "category": "open_ego",
-   "region": "Not stated",
-   "one_line": "ToolDex: An Ego-Exo Human Demonstration Dataset for Creative Physical Tool Use (2026)",
+   "region": "US",
+   "one_line": "Human tool-use demonstrations recorded with eight RGB-D exocentric cameras and a stereo egocentric camera, with 6-DoF tool pose and MANO hand pose, 60 hours across 10K+ trials.",
    "sources": [
     {
      "title": "ToolDex paper",
@@ -4266,16 +4304,23 @@
     {
      "title": "Data Pyramid for Embodied Manipulation, curated list",
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+    },
+    {
+     "title": "ToolDEX-Data dataset card (Hugging Face)",
+     "url": "https://huggingface.co/datasets/RoboToolDataset/ToolDEX-Data"
     }
    ],
-   "open_url": "https://tooluse-dataset.github.io/"
+   "open_url": "https://tooluse-dataset.github.io/",
+   "hours": 60,
+   "episodes": 10824,
+   "license": "CC BY 4.0"
   },
   {
    "id": "nvidia-physicalai-human-1m-100k",
    "name": "NVIDIA PhysicalAI Human-1M-100K",
    "category": "open_ego",
-   "region": "Not stated",
-   "one_line": "Human-1M: Scaling Physical AI through Human Experience (2026)",
+   "region": "US",
+   "one_line": "Egocentric stereo and wrist video of people doing real-world manipulation work, with head and hand pose and timed language annotations, a 100,000-hour slice in LeRobot format.",
    "sources": [
     {
      "title": "NVIDIA PhysicalAI Human-1M-100K paper",
@@ -4290,7 +4335,10 @@
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
     }
    ],
-   "open_url": "https://huggingface.co/buckets/nvidia/human-1m-100k-oss/tree/release-staging"
+   "open_url": "https://huggingface.co/buckets/nvidia/human-1m-100k-oss/tree/release-staging",
+   "hours": 100000,
+   "episodes": 3405573,
+   "license": "CC BY 4.0"
   },
   {
    "id": "egoforce",
@@ -4373,7 +4421,7 @@
    "id": "react-acts",
    "name": "React / ACTS",
    "category": "open_ego",
-   "region": "Not stated",
+   "region": "US",
    "one_line": "ACTS: Learning Visuo-Tactile World Models from Human Physical Interaction (2026)",
    "sources": [
     {
@@ -4534,7 +4582,7 @@
    "id": "move",
    "name": "MOVE",
    "category": "open_ego",
-   "region": "Not stated",
+   "region": "China",
    "one_line": "DreamTraj: Generating 6-DoF Object Trajectories by Reading Unrendered Video Diffusion Latents (2026)",
    "sources": [
     {
@@ -4557,7 +4605,7 @@
    "name": "RekaDaily-10k",
    "category": "open_ego",
    "region": "Not stated",
-   "one_line": "RekaDaily-10k: Collecting 10,000+ Hours of Egocentric Household Manipulation Data (2026)",
+   "one_line": "Unscripted first-person phone recordings of everyday household routines in collectors' own homes, 10,865 hours of raw video, part with IMU and 4K.",
    "sources": [
     {
      "title": "RekaDaily-10k paper",
@@ -4572,7 +4620,10 @@
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
     }
    ],
-   "open_url": "https://huggingface.co/datasets/RekaAI/RekaDaily-10k-raw"
+   "open_url": "https://huggingface.co/datasets/RekaAI/RekaDaily-10k-raw",
+   "hours": 10865,
+   "episodes": 412050,
+   "license": "Apache 2.0"
   },
   {
    "id": "cs2-10k",
@@ -4831,7 +4882,7 @@
    "name": "MobileEgo Anywhere",
    "category": "open_ego",
    "region": "Not stated",
-   "one_line": "MobileEgo Anywhere: Open Infrastructure for long horizon egocentric data on commodity hardware (2026)",
+   "one_line": "Long-horizon egocentric captures from helmet-mounted iPhones with RGB-D, ARKit 6-DoF pose, IMU and MANO hand pose, 200 hours from 20 contributors.",
    "sources": [
     {
      "title": "MobileEgo Anywhere paper",
@@ -4846,7 +4897,10 @@
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
     }
    ],
-   "open_url": "https://huggingface.co/datasets/fpvlabs/stera-10m"
+   "open_url": "https://huggingface.co/datasets/fpvlabs/stera-10m",
+   "hours": 200,
+   "episodes": 584,
+   "license": "CC BY 4.0"
   },
   {
    "id": "egotouch",
@@ -5061,7 +5115,7 @@
    "name": "Xperience-10M",
    "category": "open_ego",
    "region": "Not stated",
-   "one_line": "Released 2026.",
+   "one_line": "Egocentric multimodal recordings with six video streams, audio, stereo depth, camera pose, hand and full-body mocap and IMU, 10,000 hours of daily human experience.",
    "sources": [
     {
      "title": "Xperience-10M project page",
@@ -5072,7 +5126,9 @@
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
     }
    ],
-   "open_url": "https://huggingface.co/datasets/ropedia-ai/xperience-10m"
+   "open_url": "https://huggingface.co/datasets/ropedia-ai/xperience-10m",
+   "hours": 10000,
+   "license": "Licence agreement"
   },
   {
    "id": "ego-extra",
@@ -5102,8 +5158,8 @@
    "id": "world-in-your-hands",
    "name": "World In Your Hands",
    "category": "open_ego",
-   "region": "Not stated",
-   "one_line": "World In Your Hands: A Large-Scale and Open-source Ecosystem for Learning Human-centric Manipulation in the Wild (2025)",
+   "region": "China",
+   "one_line": "Egocentric human manipulation recordings in homes, services, logistics and industry with multi-view RGB, depth, hand skeletons and 3D wrist trajectories, over 1,000 hours.",
    "sources": [
     {
      "title": "World In Your Hands paper",
@@ -5112,16 +5168,21 @@
     {
      "title": "Data Pyramid for Embodied Manipulation, curated list",
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+    },
+    {
+     "title": "WIYH dataset card (Hugging Face)",
+     "url": "https://huggingface.co/datasets/tars-robotics/WIYH"
     }
    ],
-   "open_url": "https://arxiv.org/abs/2512.24310"
+   "open_url": "https://huggingface.co/datasets/tars-robotics/WIYH",
+   "license": "CC BY-NC 4.0"
   },
   {
    "id": "indego",
    "name": "IndEgo",
    "category": "open_ego",
-   "region": "Not stated",
-   "one_line": "IndEgo: A Dataset of Industrial Scenarios and Collaborative Work for Egocentric Assistants (2025)",
+   "region": "Europe and UK",
+   "one_line": "Egocentric Project Aria recordings of industrial work (assembly, inspection, repair, logistics, woodworking) with gaze, audio, hand pose and supplementary exocentric views.",
    "sources": [
     {
      "title": "IndEgo paper",
@@ -5134,15 +5195,20 @@
     {
      "title": "Data Pyramid for Embodied Manipulation, curated list",
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+    },
+    {
+     "title": "IndEgo dataset card (Hugging Face)",
+     "url": "https://huggingface.co/datasets/FraunhoferIPK/IndEgo"
     }
    ],
-   "open_url": "https://vivekchavan.com/IndEgo/"
+   "open_url": "https://vivekchavan.com/IndEgo/",
+   "license": "CC BY 4.0"
   },
   {
    "id": "openego",
    "name": "OpenEgo",
    "category": "open_ego",
-   "region": "Not stated",
+   "region": "US",
    "one_line": "OpenEgo: A Large-Scale Multimodal Egocentric Dataset for Dexterous Manipulation (2025)",
    "sources": [
     {
@@ -5221,8 +5287,8 @@
    "id": "taste-rob",
    "name": "TASTE-Rob",
    "category": "open_ego",
-   "region": "Not stated",
-   "one_line": "TASTE-Rob: Advancing Video Generation of Task-Oriented Hand-Object Interaction for Generalizable Robotic Manipulation (2025)",
+   "region": "China",
+   "one_line": "100,856 egocentric videos of task-oriented hand-object interactions with aligned language instructions, across diverse scenes, for video generation and robot imitation learning.",
    "sources": [
     {
      "title": "TASTE-Rob paper",
@@ -5233,11 +5299,16 @@
      "url": "https://taste-rob.github.io/"
     },
     {
-     "title": "Data Pyramid for Embodied Manipulation, curated list",
-     "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+     "title": "TASTE-Rob GitHub README",
+     "url": "https://github.com/GAP-LAB-CUHK-SZ/TASTE-Rob"
+    },
+    {
+     "title": "TASTE-Rob dataset (ModelScope)",
+     "url": "https://www.modelscope.cn/datasets/GAP-Lab/TASTE-Rob-Dataset"
     }
    ],
-   "open_url": "https://taste-rob.github.io/"
+   "open_url": "https://taste-rob.github.io/",
+   "episodes": 100856
   },
   {
    "id": "hd-epic",
@@ -5550,8 +5621,8 @@
    "id": "pvsg",
    "name": "PVSG",
    "category": "open_ego",
-   "region": "Not stated",
-   "one_line": "Panoptic Video Scene Graph Generation (2023)",
+   "region": "Other",
+   "one_line": "400 third-person and egocentric videos (from VidOR, Ego4D and EPIC-KITCHENS) with 150K frames of panoptic segmentation masks and temporal scene graphs.",
    "sources": [
     {
      "title": "PVSG paper",
@@ -5564,16 +5635,22 @@
     {
      "title": "Data Pyramid for Embodied Manipulation, curated list",
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+    },
+    {
+     "title": "OpenPVSG GitHub README",
+     "url": "https://github.com/LilyDaytoy/OpenPVSG"
     }
    ],
-   "open_url": "https://jingkangyang.com/PVSG/"
+   "open_url": "https://jingkangyang.com/PVSG/",
+   "hours": 9,
+   "episodes": 400
   },
   {
    "id": "industreal",
    "name": "IndustReal",
    "category": "open_ego",
-   "region": "Not stated",
-   "one_line": "IndustReal: A Dataset for Procedure Step Recognition Handling Execution Errors in Egocentric Videos in an Industrial-Like Setting (2023)",
+   "region": "Europe and UK",
+   "one_line": "HoloLens 2 egocentric RGB, depth and stereo recordings of 27 participants assembling and maintaining a construction-toy car, with procedure-step and error labels.",
    "sources": [
     {
      "title": "IndustReal paper",
@@ -5584,11 +5661,18 @@
      "url": "https://timschoonbeek.github.io/industreal.html"
     },
     {
-     "title": "Data Pyramid for Embodied Manipulation, curated list",
-     "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+     "title": "IndustReal GitHub README",
+     "url": "https://github.com/TimSchoonbeek/IndustReal"
+    },
+    {
+     "title": "IndustReal dataset (4TU.ResearchData)",
+     "url": "https://data.4tu.nl/datasets/b008dd74-020d-4ea4-a8ba-7bb60769d224"
     }
    ],
-   "open_url": "https://timschoonbeek.github.io/industreal.html"
+   "open_url": "https://timschoonbeek.github.io/industreal.html",
+   "hours": 6,
+   "episodes": 84,
+   "license": "Apache 2.0"
   },
   {
    "id": "egoobjects",
@@ -5718,8 +5802,8 @@
    "id": "wear",
    "name": "WEAR",
    "category": "open_ego",
-   "region": "Not stated",
-   "one_line": "WEAR: An Outdoor Sports Dataset for Wearable and Egocentric Activity Recognition (2023)",
+   "region": "Europe and UK",
+   "one_line": "Head-mounted egocentric video synchronized with four limb-worn smartwatch IMUs of 22 people doing 18 outdoor workout activities at 11 locations.",
    "sources": [
     {
      "title": "WEAR paper",
@@ -5734,14 +5818,16 @@
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
     }
    ],
-   "open_url": "https://mariusbock.github.io/wear/"
+   "open_url": "https://mariusbock.github.io/wear/",
+   "hours": 19,
+   "license": "CC BY-NC-SA 4.0"
   },
   {
    "id": "touch-and-go",
    "name": "Touch and Go",
    "category": "open_ego",
-   "region": "Not stated",
-   "one_line": "Touch and Go: Learning from Human-Collected Vision and Touch (2022)",
+   "region": "US",
+   "one_line": "Human-collected GelSight tactile video paired with approximately egocentric RGB video of people pressing objects in indoor and outdoor scenes, about 13.9k touches with material labels.",
    "sources": [
     {
      "title": "Touch and Go paper",
@@ -5756,7 +5842,8 @@
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
     }
    ],
-   "open_url": "https://touch-and-go.github.io/"
+   "open_url": "https://touch-and-go.github.io/",
+   "license": "CC BY 4.0"
   },
   {
    "id": "egohos",
@@ -5957,8 +6044,8 @@
    "id": "meccano",
    "name": "MECCANO",
    "category": "open_ego",
-   "region": "Not stated",
-   "one_line": "The MECCANO Dataset: Understanding Human-Object Interactions from Egocentric Videos in an Industrial-Like Domain (2020)",
+   "region": "Europe and UK",
+   "one_line": "Egocentric RGB, depth and gaze video of 20 participants assembling a toy motorbike, with dense human-object interaction and active-object annotations.",
    "sources": [
     {
      "title": "MECCANO paper",
@@ -5973,14 +6060,15 @@
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
     }
    ],
-   "open_url": "https://iplab.dmi.unict.it/MECCANO/"
+   "open_url": "https://iplab.dmi.unict.it/MECCANO/",
+   "episodes": 20
   },
   {
    "id": "lemma",
    "name": "LEMMA",
    "category": "open_ego",
-   "region": "Not stated",
-   "one_line": "LEMMA: A Multi-View Dataset for Learning Multi-Agent Multi-Task Activities (2020)",
+   "region": "US",
+   "one_line": "Multi-view RGB-D (two Kinects) and head-mounted GoPro video of 1 or 2 people doing goal-directed kitchen and living-room tasks, 324 activities with atomic-action labels.",
    "sources": [
     {
      "title": "LEMMA paper",
@@ -5995,7 +6083,9 @@
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
     }
    ],
-   "open_url": "https://sites.google.com/view/lemma-activity"
+   "open_url": "https://sites.google.com/view/lemma-activity",
+   "hours": 10.1,
+   "episodes": 324
   },
   {
    "id": "ego-ch",
@@ -6047,8 +6137,8 @@
    "id": "you2me",
    "name": "You2Me",
    "category": "open_ego",
-   "region": "Not stated",
-   "one_line": "You2Me: Inferring Body Pose in Egocentric Video via First and Second Person Interactions (2019)",
+   "region": "US",
+   "one_line": "Chest-mounted GoPro egocentric video of one-on-one interactions synced with 3D body pose of both the wearer and the other person (Kinect and CMU Panoptic capture).",
    "sources": [
     {
      "title": "You2Me paper",
@@ -6061,9 +6151,15 @@
     {
      "title": "Data Pyramid for Embodied Manipulation, curated list",
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+    },
+    {
+     "title": "You2Me GitHub README",
+     "url": "https://github.com/facebookresearch/you2me"
     }
    ],
-   "open_url": "https://vision.cs.utexas.edu/projects/you2me/"
+   "open_url": "https://vision.cs.utexas.edu/projects/you2me/",
+   "episodes": 38,
+   "license": "CC BY-NC 4.0"
   },
   {
    "id": "charades-ego",
@@ -6237,7 +6333,7 @@
    "id": "thu-read",
    "name": "THU-READ",
    "category": "open_ego",
-   "region": "Not stated",
+   "region": "China",
    "one_line": "Action Recognition in RGB-D Egocentric Videos (2017)",
    "sources": [
     {
@@ -6281,8 +6377,8 @@
    "id": "krishnacam",
    "name": "KrishnaCam",
    "category": "open_ego",
-   "region": "Not stated",
-   "one_line": "KrishnaCam: Using a Longitudinal, Single-Person, Egocentric Dataset for Scene Understanding Tasks (2016)",
+   "region": "US",
+   "one_line": "Google Glass egocentric video (720p, 30 fps) with GPS and motion data recorded over nine months of one graduate student's daily life, 7.6M frames.",
    "sources": [
     {
      "title": "KrishnaCam paper",
@@ -6297,7 +6393,8 @@
      "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
     }
    ],
-   "open_url": "https://krsingh.cs.ucdavis.edu/krishna_files/papers/krishnacam/krishnacam.html"
+   "open_url": "https://krsingh.cs.ucdavis.edu/krishna_files/papers/krishnacam/krishnacam.html",
+   "hours": 70
   },
   {
    "id": "pev",
