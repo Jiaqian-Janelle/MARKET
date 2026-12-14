@@ -125263,8 +125263,8 @@
 "id": "roboquest",
 "name": "RoboQuest",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "RoboQuest: Generalist Physical Agents that Search, Inspect and Test (2026)",
+"region": "Other",
+"one_line": "Benchmark of 10 search-and-inspect tasks for a mobile Franka Panda in RoboCasa365 kitchens with 5,000 demonstrations.",
 "sources": [
 {
 "title": "RoboQuest paper",
@@ -125277,9 +125277,14 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "RoboQuest dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/declare-lab/RoboQuest"
 }
 ],
-"open_url": "https://declare-lab.github.io/RoboQuest/"
+"open_url": "https://declare-lab.github.io/RoboQuest/",
+"license": "MIT"
 },
 {
 "id": "flatlab",
@@ -125351,8 +125356,8 @@
 "id": "mikasa",
 "name": "MIKASA",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "Memory, Benchmark & Robots: A Benchmark for Solving Complex Tasks with Reinforcement Learning (2026)",
+"region": "Other",
+"one_line": "Memory-focused manipulation benchmark in ManiSkill with 90 tasks and 22,500 released oracle trajectories in RLDS and LeRobot formats.",
 "sources": [
 {
 "title": "MIKASA paper",
@@ -125363,18 +125368,23 @@
 "url": "https://sites.google.com/view/memorybenchrobots/"
 },
 {
-"title": "Data Pyramid for Embodied Manipulation, curated list",
-"url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+"title": "MIKASA-Robo VLA dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/mikasa-robo/mikasa-robo-vla-lerobot"
+},
+{
+"title": "MIKASA-Robo code repository (GitHub)",
+"url": "https://github.com/CognitiveAISystems/MIKASA-Robo"
 }
 ],
-"open_url": "https://sites.google.com/view/memorybenchrobots/"
+"open_url": "https://sites.google.com/view/memorybenchrobots/",
+"license": "MIT"
 },
 {
 "id": "realm",
 "name": "REALM",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "REALM: A Real-to-Sim Validated Benchmark for Generalization in Robotic Manipulation (2026)",
+"region": "Europe and UK",
+"one_line": "Real-to-sim validated manipulation benchmark on the DROID Franka setup covering 7 skills such as picking, pushing, stacking and opening.",
 "sources": [
 {
 "title": "REALM paper",
@@ -125387,6 +125397,10 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "REALM code repository (GitHub)",
+"url": "https://github.com/martin-sedlacek/REALM"
 }
 ],
 "open_url": "https://martin-sedlacek.com/realm/"
@@ -125395,8 +125409,8 @@
 "id": "rmbench",
 "name": "RMBench",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "RMBench: Memory-Dependent Robotic Manipulation Benchmark with Insights into Policy Design (2026)",
+"region": "China",
+"one_line": "Memory-dependent bimanual manipulation benchmark built on RoboTwin with downloadable simulated demonstrations and assets.",
 "sources": [
 {
 "title": "RMBench paper",
@@ -125407,18 +125421,23 @@
 "url": "https://rmbench.github.io/"
 },
 {
-"title": "Data Pyramid for Embodied Manipulation, curated list",
-"url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+"title": "RMBench dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/TianxingChen/RMBench"
+},
+{
+"title": "RMBench code repository (GitHub)",
+"url": "https://github.com/robotwin-Platform/rmbench"
 }
 ],
-"open_url": "https://rmbench.github.io/"
+"open_url": "https://rmbench.github.io/",
+"license": "MIT"
 },
 {
 "id": "robocasa365",
 "name": "RoboCasa365",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots (2026)",
+"region": "US",
+"one_line": "Household mobile manipulation benchmark with 365 tasks, 2,500 kitchen scenes, 600+ hours of human and 1,600 hours of synthetic demonstrations.",
 "sources": [
 {
 "title": "RoboCasa365 paper",
@@ -125431,16 +125450,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "RoboCasa365 code repository (GitHub)",
+"url": "https://github.com/robocasa/robocasa"
 }
 ],
-"open_url": "https://robocasa.ai/"
+"open_url": "https://robocasa.ai/",
+"license": "CC BY 4.0"
 },
 {
 "id": "robodojo",
 "name": "RoboDojo",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies (2026)",
+"region": "Global",
+"one_line": "Unified sim-and-real benchmark for generalist manipulation policies with physically grounded rigid, articulated and deformable assets and training data.",
 "sources": [
 {
 "title": "RoboDojo paper",
@@ -125451,18 +125475,23 @@
 "url": "https://robodojo-benchmark.com/"
 },
 {
-"title": "Data Pyramid for Embodied Manipulation, curated list",
-"url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+"title": "RoboDojo dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo"
+},
+{
+"title": "RoboDojo code repository (GitHub)",
+"url": "https://github.com/RoboDojo-Benchmark/RoboDojo"
 }
 ],
-"open_url": "https://robodojo-benchmark.com/"
+"open_url": "https://robodojo-benchmark.com/",
+"license": "Apache 2.0"
 },
 {
 "id": "robomemarena",
 "name": "RoboMemArena",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "RoboMemArena: A Comprehensive and Challenging Robotic Memory Benchmark (2026)",
+"region": "China",
+"one_line": "Robotic memory benchmark of 26 long-horizon simulated tasks averaging over 1,000 steps plus 5 paired real-world memory tasks.",
 "sources": [
 {
 "title": "RoboMemArena paper",
@@ -125475,16 +125504,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "RoboMemArena dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/RoboMemArenaBenchmark/RoboMemArena"
 }
 ],
-"open_url": "https://robomemarena.github.io/"
+"open_url": "https://robomemarena.github.io/",
+"license": "Apache 2.0"
 },
 {
 "id": "robomme",
 "name": "RoboMME",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies (2026)",
+"region": "US",
+"one_line": "Memory benchmark for generalist robot policies with 16 simulated manipulation tasks and 100 training episodes per task.",
 "sources": [
 {
 "title": "RoboMME paper",
@@ -125497,16 +125531,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "RoboMME dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/Yinpei/robomme_data_h5"
 }
 ],
-"open_url": "https://robomme.github.io/"
+"open_url": "https://robomme.github.io/",
+"license": "Apache 2.0"
 },
 {
 "id": "robotarena",
 "name": "RobotArena ∞",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "RobotArena ∞: Scalable Robot Benchmarking via Real-to-Sim Translation (2026)",
+"region": "US",
+"one_line": "Benchmarking framework that converts real robot videos into simulated scenes to evaluate VLA policies at scale with human and VLM feedback.",
 "sources": [
 {
 "title": "RobotArena ∞ paper",
@@ -125549,8 +125588,8 @@
 "id": "robocerebra",
 "name": "RoboCerebra",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation (2025)",
+"region": "China",
+"one_line": "Long-horizon simulated manipulation benchmark with human-teleoperated trajectories for LLM-decomposed household tasks and subtask annotations.",
 "sources": [
 {
 "title": "RoboCerebra paper",
@@ -125561,18 +125600,23 @@
 "url": "https://robocerebra.github.io/"
 },
 {
-"title": "Data Pyramid for Embodied Manipulation, curated list",
-"url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+"title": "RoboCerebra dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/qiukingballball/RoboCerebra"
+},
+{
+"title": "RoboCerebra code repository (GitHub)",
+"url": "https://github.com/qiuboxiang/RoboCerebra"
 }
 ],
-"open_url": "https://robocerebra.github.io/"
+"open_url": "https://robocerebra.github.io/",
+"license": "MIT"
 },
 {
 "id": "roboeval",
 "name": "RoboEval",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "RoboEval: Where Robotic Manipulation Meets Structured and Scalable Evaluation (2025)",
+"region": "US",
+"one_line": "Bimanual manipulation benchmark with 8 tasks, 3,000 VR-teleoperated demonstrations and staged metrics for coordination and safety.",
 "sources": [
 {
 "title": "RoboEval paper",
@@ -125585,6 +125629,10 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "RoboEval code repository (GitHub)",
+"url": "https://github.com/Robo-Eval/RoboEval"
 }
 ],
 "open_url": "https://robo-eval.github.io/"
@@ -125593,8 +125641,8 @@
 "id": "robotwin-2-0",
 "name": "RoboTwin 2.0",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation (2025)",
+"region": "China",
+"one_line": "Bimanual simulation data generator and benchmark with a 731-object library, 50 tasks and over 100,000 pre-collected trajectories.",
 "sources": [
 {
 "title": "RoboTwin 2.0 paper",
@@ -125605,18 +125653,23 @@
 "url": "https://robotwin-platform.github.io/"
 },
 {
-"title": "Data Pyramid for Embodied Manipulation, curated list",
-"url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+"title": "RoboTwin 2.0 dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/TianxingChen/RoboTwin2.0"
+},
+{
+"title": "RoboTwin 2.0 code repository (GitHub)",
+"url": "https://github.com/robotwin-Platform/RoboTwin"
 }
 ],
-"open_url": "https://robotwin-platform.github.io/"
+"open_url": "https://robotwin-platform.github.io/",
+"license": "MIT"
 },
 {
 "id": "vlabench",
 "name": "VLABench",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "VLABench: A Large-Scale Benchmark for Language-Conditioned Robotics Manipulation with Long-Horizon Reasoning Tasks (2025)",
+"region": "China",
+"one_line": "Language-conditioned manipulation benchmark with long-horizon reasoning tasks, released assets and fine-tuning trajectories in RLDS and LeRobot formats.",
 "sources": [
 {
 "title": "VLABench paper",
@@ -125627,11 +125680,16 @@
 "url": "https://vlabench.github.io/"
 },
 {
-"title": "Data Pyramid for Embodied Manipulation, curated list",
-"url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+"title": "VLABench datasets (Hugging Face)",
+"url": "https://huggingface.co/VLABench"
+},
+{
+"title": "VLABench code repository (GitHub)",
+"url": "https://github.com/OpenMOSS/VLABench"
 }
 ],
-"open_url": "https://vlabench.github.io/"
+"open_url": "https://vlabench.github.io/",
+"license": "MIT"
 },
 {
 "id": "behavior-1k",
@@ -125747,8 +125805,8 @@
 "id": "robocasa",
 "name": "RoboCasa",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots (2024)",
+"region": "US",
+"one_line": "Kitchen simulation framework for mobile manipulators with thousands of scenes and 3D objects plus human and auto-generated demonstrations.",
 "sources": [
 {
 "title": "RoboCasa paper",
@@ -125761,16 +125819,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "RoboCasa code repository (GitHub)",
+"url": "https://github.com/robocasa/robocasa"
 }
 ],
-"open_url": "https://robocasa.ai"
+"open_url": "https://robocasa.ai",
+"license": "CC BY 4.0"
 },
 {
 "id": "robotwin",
 "name": "RoboTwin",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "RoboTwin: Dual-Arm Robot Benchmark with Generative Digital Twins (early version) (2024)",
+"region": "China",
+"one_line": "Dual-arm manipulation benchmark pairing real teleoperated AgileX data with digital-twin synthetic data for tool use and handover tasks.",
 "sources": [
 {
 "title": "RoboTwin paper",
@@ -125791,8 +125854,8 @@
 "id": "simpler",
 "name": "SIMPLER",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "Evaluating Real-World Robot Manipulation Policies in Simulation (2024)",
+"region": "US",
+"one_line": "Simulated evaluation environments mirroring Google Robot and WidowX Bridge setups to test real-world manipulation policies.",
 "sources": [
 {
 "title": "SIMPLER paper",
@@ -125805,6 +125868,10 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "SIMPLER code repository (GitHub)",
+"url": "https://github.com/simpler-env/SimplerEnv"
 }
 ],
 "open_url": "https://simpler-env.github.io/"
@@ -125813,8 +125880,8 @@
 "id": "the-colosseum",
 "name": "THE COLOSSEUM",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "THE COLOSSEUM: A Benchmark for Evaluating Generalization for Robotic Manipulation (2024)",
+"region": "US",
+"one_line": "RLBench-based generalization benchmark of 20 manipulation tasks with 14 perturbation factors and released training and test demonstrations.",
 "sources": [
 {
 "title": "THE COLOSSEUM paper",
@@ -125827,9 +125894,14 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "THE COLOSSEUM challenge dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/colosseum/colosseum-challenge"
 }
 ],
-"open_url": "https://robot-colosseum.github.io/"
+"open_url": "https://robot-colosseum.github.io/",
+"license": "MIT"
 },
 {
 "id": "arnold",
@@ -125923,8 +125995,8 @@
 "id": "maniskill2",
 "name": "ManiSkill2",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "ManiSkill2: A Unified Benchmark for Generalizable Manipulation Skills (2023)",
+"region": "US",
+"one_line": "Simulated manipulation benchmark built on SAPIEN with 20 task families of rigid and soft-body tasks, object assets and motion-planned demonstrations.",
 "sources": [
 {
 "title": "ManiSkill2 paper",
@@ -125937,16 +126009,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "ManiSkill2 (v0.5.3) code repository (GitHub)",
+"url": "https://github.com/haosulab/ManiSkill/tree/v0.5.3"
 }
 ],
-"open_url": "https://maniskill2.github.io/"
+"open_url": "https://maniskill2.github.io/",
+"license": "CC BY-NC 4.0"
 },
 {
 "id": "vima",
 "name": "VIMA",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "VIMA: General Robot Manipulation with Multimodal Prompts (2023)",
+"region": "US",
+"one_line": "Tabletop manipulation benchmark with multimodal prompts and 650K scripted-oracle trajectories across 13 VIMA-Bench tasks.",
 "sources": [
 {
 "title": "VIMA paper",
@@ -125957,11 +126034,16 @@
 "url": "https://vimalabs.github.io"
 },
 {
-"title": "Data Pyramid for Embodied Manipulation, curated list",
-"url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+"title": "VIMA dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/VIMA/VIMA-Data"
+},
+{
+"title": "VIMA-Bench code repository (GitHub)",
+"url": "https://github.com/vimalabs/VimaBench"
 }
 ],
-"open_url": "https://vimalabs.github.io"
+"open_url": "https://vimalabs.github.io",
+"license": "CC BY 4.0"
 },
 {
 "id": "bi-dexhands",
@@ -126006,8 +126088,8 @@
 "id": "plasticinelab",
 "name": "PlasticineLab",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "PlasticineLab: A Soft-Body Manipulation Benchmark with Differentiable Physics (2021)",
+"region": "US",
+"one_line": "Differentiable-physics soft-body manipulation benchmark of plasticine tasks built on DiffTaichi for reinforcement learning and gradient-based planning.",
 "sources": [
 {
 "title": "PlasticineLab paper",
@@ -126023,8 +126105,8 @@
 "id": "rlbench",
 "name": "RLBench",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "RLBench: The Robot Learning Benchmark & Learning Environment (2020)",
+"region": "Europe and UK",
+"one_line": "Simulated benchmark of 100 hand-designed Franka Panda manipulation tasks with multi-camera observations and unlimited motion-planned demonstrations.",
 "sources": [
 {
 "title": "RLBench paper",
@@ -126037,16 +126119,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "RLBench code repository (GitHub)",
+"url": "https://github.com/stepjam/RLBench"
 }
 ],
-"open_url": "https://sites.google.com/view/rlbench"
+"open_url": "https://sites.google.com/view/rlbench",
+"license": "Licence agreement"
 },
 {
 "id": "softgym",
 "name": "SoftGym",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "SoftGym: Benchmarking Deep Reinforcement Learning for Deformable Object Manipulation (2020)",
+"region": "US",
+"one_line": "Simulated benchmark of 10 deformable-object manipulation environments covering rope, cloth and fluid with a Gym API.",
 "sources": [
 {
 "title": "SoftGym paper",
@@ -126059,16 +126146,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "SoftGym code repository (GitHub)",
+"url": "https://github.com/Xingyu-Lin/softgym"
 }
 ],
-"open_url": "https://sites.google.com/view/softgym"
+"open_url": "https://sites.google.com/view/softgym",
+"license": "BSD 3-Clause"
 },
 {
 "id": "meta-world",
 "name": "Meta-World",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "Meta-World: A Benchmark and Evaluation for Multi-Task and Meta Reinforcement Learning (2019)",
+"region": "US",
+"one_line": "Simulated benchmark of 50 Sawyer-arm manipulation tasks for multi-task and meta reinforcement learning, with open-source MuJoCo environments.",
 "sources": [
 {
 "title": "Meta-World paper",
@@ -126081,9 +126173,14 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "Meta-World code repository (GitHub)",
+"url": "https://github.com/Farama-Foundation/Metaworld"
 }
 ],
-"open_url": "https://meta-world.github.io/"
+"open_url": "https://meta-world.github.io/",
+"license": "MIT"
 },
 {
 "id": "dexseed",
@@ -126675,7 +126772,7 @@
 "id": "maplegrasp",
 "name": "MapleGrasp",
 "category": "open_grasp",
-"region": "Not stated",
+"region": "US",
 "one_line": "MapleGrasp: Mask-guided Feature Pooling for Language-driven Efficient Robotic Grasping (2026)",
 "sources": [
 {
@@ -126685,6 +126782,10 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "MapleGrasp code repository (GitHub)",
+"url": "https://github.com/vineet2104/MapleGrasp"
 }
 ],
 "open_url": "https://arxiv.org/abs/2506.06535"
@@ -126755,8 +126856,8 @@
 "id": "suctionnet-1billion",
 "name": "SuctionNet-1Billion",
 "category": "open_grasp",
-"region": "Not stated",
-"one_line": "SuctionNet-1Billion: A Large-Scale Benchmark for Suction Grasping (2021)",
+"region": "China",
+"one_line": "Suction grasping benchmark of real RGB-D scenes from GraspNet with about a billion annotated suction poses and an online evaluation system.",
 "sources": [
 {
 "title": "SuctionNet-1Billion paper",
@@ -126771,7 +126872,8 @@
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
 }
 ],
-"open_url": "https://graspnet.net/suction"
+"open_url": "https://graspnet.net/suction",
+"license": "CC BY-NC-SA 4.0"
 },
 {
 "id": "jacquard",
