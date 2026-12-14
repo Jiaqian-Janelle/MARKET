@@ -124704,8 +124704,8 @@
 "id": "manitwin-100k",
 "name": "ManiTwin-100K",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "ManiTwin: Scaling Data-Generation-Ready Digital Object Dataset to 100K (2026)",
+"region": "China",
+"one_line": "100K simulation-ready digital object twins with meshes, physical properties, grasp and functional-point annotations and language descriptions for robot manipulation.",
 "sources": [
 {
 "title": "ManiTwin-100K paper",
@@ -124718,16 +124718,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "ManiTwin-100K dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/ManiTwin/ManiTwin-100K"
 }
 ],
-"open_url": "https://manitwin.github.io/"
+"open_url": "https://manitwin.github.io/",
+"license": "CC BY-NC 4.0"
 },
 {
 "id": "physx-mobility",
 "name": "PhysX-Mobility",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "PhysX-Anything: Simulation-Ready Physical 3D Assets from Single Image (2026)",
+"region": "Other",
+"one_line": "Simulation-ready articulated 3D assets with physical properties, built on PartNet-Mobility, for physical 3D generation and robot simulation.",
 "sources": [
 {
 "title": "PhysX-Mobility paper",
@@ -124740,16 +124745,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "PhysX-Mobility dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/Caoza/PhysX-Mobility"
 }
 ],
-"open_url": "https://physx-anything.github.io/"
+"open_url": "https://physx-anything.github.io/",
+"license": "CC BY-NC 4.0"
 },
 {
 "id": "physxverse",
 "name": "PhysXVerse",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "PhysX-Omni: Unified Simulation-Ready Physical 3D Generation for Rigid, Deformable, and Articulated Objects (2026)",
+"region": "Other",
+"one_line": "Simulation-ready physical 3D asset set covering rigid, deformable and articulated objects across indoor and outdoor categories.",
 "sources": [
 {
 "title": "PhysXVerse paper",
@@ -124762,16 +124772,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "PhysXVerse dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/PhysX-Omni/PhysXVerse"
 }
 ],
-"open_url": "https://physx-omni.github.io/"
+"open_url": "https://physx-omni.github.io/",
+"license": "CC BY-NC 4.0"
 },
 {
 "id": "physxnet-physxnet-xl",
 "name": "PhysXNet & PhysXNet-XL",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "PhysX-3D: Physical-Grounded 3D Asset Generation (2025)",
+"region": "Other",
+"one_line": "Physics-annotated 3D object sets (26K PhysXNet plus procedurally generated PhysXNet-XL) derived from PartNet, with scale, material, affordance and kinematics labels.",
 "sources": [
 {
 "title": "PhysXNet & PhysXNet-XL paper",
@@ -124784,16 +124799,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "PhysX-3D dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/Caoza/PhysX-3D"
 }
 ],
-"open_url": "https://physx-3d.github.io/"
+"open_url": "https://physx-3d.github.io/",
+"license": "Licence agreement"
 },
 {
 "id": "hssd-200",
 "name": "HSSD-200",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "Habitat Synthetic Scenes Dataset (HSSD-200): An Analysis of 3D Scene Scale and Realism Tradeoffs for ObjectGoal Navigation (2024)",
+"region": "Global",
+"one_line": "211 human-authored synthetic 3D home scenes with 18,656 annotated object models, built for ObjectGoal navigation in Habitat.",
 "sources": [
 {
 "title": "HSSD-200 paper",
@@ -124806,16 +124826,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "HSSD dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/hssd/hssd-hab"
 }
 ],
-"open_url": "https://3dlg-hcvc.github.io/hssd/"
+"open_url": "https://3dlg-hcvc.github.io/hssd/",
+"license": "CC BY-NC 4.0"
 },
 {
 "id": "objaverse",
 "name": "Objaverse",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "Objaverse: A Universe of Annotated 3D Objects (2023)",
+"region": "US",
+"one_line": "800K+ Creative Commons 3D objects from Sketchfab with names, tags, descriptions and animations, released by the Allen Institute for AI.",
 "sources": [
 {
 "title": "Objaverse paper",
@@ -124828,16 +124853,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "Objaverse dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/allenai/objaverse"
 }
 ],
-"open_url": "https://objaverse.allenai.org/"
+"open_url": "https://objaverse.allenai.org/",
+"license": "ODC-By 1.0"
 },
 {
 "id": "objaverse-xl",
 "name": "Objaverse-XL",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "Objaverse-XL: A Universe of 10M+ 3D Objects (2023)",
+"region": "US",
+"one_line": "Over 10M 3D objects gathered from GitHub, Thingiverse, Sketchfab, Polycam and the Smithsonian, released by the Allen Institute for AI.",
 "sources": [
 {
 "title": "Objaverse-XL paper",
@@ -124850,16 +124880,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "Objaverse-XL dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/allenai/objaverse-xl"
 }
 ],
-"open_url": "https://objaverse.allenai.org/"
+"open_url": "https://objaverse.allenai.org/",
+"license": "ODC-By 1.0"
 },
 {
 "id": "omniobject3d",
 "name": "OmniObject3D",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "OmniObject3D: Large-Vocabulary 3D Object Dataset for Realistic Perception, Reconstruction and Generation (2023)",
+"region": "China",
+"one_line": "6,000 real-scanned 3D objects in 190 everyday categories with textured meshes, point clouds, multi-view images and videos.",
 "sources": [
 {
 "title": "OmniObject3D paper",
@@ -124872,16 +124907,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "OmniObject3D GitHub README",
+"url": "https://github.com/omniobject3d/OmniObject3D"
 }
 ],
-"open_url": "https://omniobject3d.github.io/"
+"open_url": "https://omniobject3d.github.io/",
+"license": "CC BY 4.0"
 },
 {
 "id": "scannet",
 "name": "ScanNet++",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "ScanNet++: A High-Fidelity Dataset of 3D Indoor Scenes (2023)",
+"region": "Europe and UK",
+"one_line": "High-fidelity 3D indoor scenes captured with laser scanner, DSLR and iPhone RGB-D, with dense semantic annotations, from TU Munich.",
 "sources": [
 {
 "title": "ScanNet++ paper",
@@ -124896,14 +124936,15 @@
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
 }
 ],
-"open_url": "https://kaldir.vc.in.tum.de/scannetpp/"
+"open_url": "https://kaldir.vc.in.tum.de/scannetpp/",
+"license": "Licence agreement"
 },
 {
 "id": "abo",
 "name": "ABO",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "ABO: Dataset and Benchmarks for Real-World 3D Object Understanding (2022)",
+"region": "US",
+"one_line": "Amazon product catalogue set with about 8K artist-made 3D models, 147K product listings and catalogue images with metadata, for 3D object understanding.",
 "sources": [
 {
 "title": "ABO paper",
@@ -124918,14 +124959,15 @@
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
 }
 ],
-"open_url": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+"open_url": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html",
+"license": "CC BY 4.0"
 },
 {
 "id": "gso",
 "name": "GSO",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "Google Scanned Objects: A High- Dataset of 3D Scanned Household Items (2022)",
+"region": "US",
+"one_line": "1,030 3D-scanned household objects with textured meshes and metadata from Google, packaged for robot simulation.",
 "sources": [
 {
 "title": "GSO paper",
@@ -124940,14 +124982,15 @@
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
 }
 ],
-"open_url": "https://research.google/blog/scanned-objects-by-google-research-a-dataset-of-3d-scanned-common-household-items/"
+"open_url": "https://research.google/blog/scanned-objects-by-google-research-a-dataset-of-3d-scanned-common-household-items/",
+"license": "CC BY 4.0"
 },
 {
 "id": "objectfolder-2-0",
 "name": "ObjectFolder 2.0",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "ObjectFolder 2.0: A Multisensory Object Dataset for Sim2Real Transfer (2022)",
+"region": "US",
+"one_line": "1,000 virtualized household objects with implicit visual, acoustic and tactile models for multisensory sim-to-real learning.",
 "sources": [
 {
 "title": "ObjectFolder 2.0 paper",
@@ -124960,16 +125003,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "ObjectFolder GitHub README",
+"url": "https://github.com/rhgao/ObjectFolder"
 }
 ],
-"open_url": "https://ai.stanford.edu/~rhgao/objectfolder2.0/"
+"open_url": "https://ai.stanford.edu/~rhgao/objectfolder2.0/",
+"license": "CC BY 4.0"
 },
 {
 "id": "procthor",
 "name": "ProcTHOR",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "ProcTHOR: Large-Scale Embodied AI Using Procedural Generation (2022)",
+"region": "US",
+"one_line": "ProcTHOR-10K, 10,000 procedurally generated interactive houses in AI2-THOR for training embodied navigation and rearrangement agents.",
 "sources": [
 {
 "title": "ProcTHOR paper",
@@ -124982,16 +125030,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "ProcTHOR-10K GitHub repository",
+"url": "https://github.com/allenai/procthor-10k"
 }
 ],
-"open_url": "https://procthor.allenai.org"
+"open_url": "https://procthor.allenai.org",
+"license": "Apache 2.0"
 },
 {
 "id": "3d-front",
 "name": "3D-FRONT",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "3D-FRONT: 3D Furnished Rooms with layOuts and semaNTics (2021)",
+"region": "China",
+"one_line": "Synthetic indoor scene set of 18,968 professionally designed rooms furnished with textured 3D furniture models from 3D-FUTURE, with layouts and semantics.",
 "sources": [
 {
 "title": "3D-FRONT paper",
@@ -125012,8 +125065,8 @@
 "id": "hm3d",
 "name": "HM3D",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "Habitat-Matterport 3D Dataset (HM3D): 1000 Large-scale 3D Environments for Embodied AI (2021)",
+"region": "US",
+"one_line": "1,000 building-scale 3D reconstructions of real homes and other spaces captured with Matterport, for embodied AI navigation in Habitat.",
 "sources": [
 {
 "title": "HM3D paper",
@@ -125026,16 +125079,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "HM3D GitHub README",
+"url": "https://github.com/matterport/habitat-matterport-3dresearch"
 }
 ],
-"open_url": "https://aihabitat.org/datasets/hm3d/"
+"open_url": "https://aihabitat.org/datasets/hm3d/",
+"license": "Licence agreement"
 },
 {
 "id": "replica",
 "name": "Replica",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "The Replica Dataset: A Digital Replica of Indoor Spaces (2019)",
+"region": "US",
+"one_line": "18 photorealistic 3D reconstructions of indoor spaces with dense meshes, HDR textures and semantic and instance labels, from Facebook Reality Labs.",
 "sources": [
 {
 "title": "Replica paper",
@@ -125044,16 +125102,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "Replica GitHub repository",
+"url": "https://github.com/facebookresearch/Replica-Dataset"
 }
 ],
-"open_url": "https://arxiv.org/abs/1906.05797"
+"open_url": "https://github.com/facebookresearch/Replica-Dataset",
+"license": "Licence agreement"
 },
 {
 "id": "matterport3d",
 "name": "Matterport3D",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "Matterport3D: Learning from RGB-D Data in Indoor Environments (2017)",
+"region": "US",
+"one_line": "RGB-D scans of 90 building-scale indoor scenes, 194K RGB-D images with surface reconstructions, camera poses and semantic segmentations.",
 "sources": [
 {
 "title": "Matterport3D paper",
@@ -125068,14 +125131,15 @@
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
 }
 ],
-"open_url": "https://niessner.github.io/Matterport/"
+"open_url": "https://niessner.github.io/Matterport/",
+"license": "Licence agreement"
 },
 {
 "id": "shapenet",
 "name": "ShapeNet",
 "category": "open_assets",
-"region": "Not stated",
-"one_line": "ShapeNet: An Information-Rich 3D Model Repository (2015)",
+"region": "US",
+"one_line": "Large repository of 3D CAD models with about 220K models classified into 3,135 WordNet categories and annotated subsets such as ShapeNetCore.",
 "sources": [
 {
 "title": "ShapeNet paper",
@@ -125090,7 +125154,8 @@
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
 }
 ],
-"open_url": "https://shapenet.org"
+"open_url": "https://shapenet.org",
+"license": "Licence agreement"
 },
 {
 "id": "harp-bench",
