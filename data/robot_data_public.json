@@ -1665,15 +1665,20 @@
    "id": "gr00t-x-embodiment-sim",
    "name": "GR00T X-Embodiment-Sim",
    "category": "open_sim",
-   "region": "Global",
-   "one_line": "Simulated trajectories for Franka, GR-1 and Unitree G1 (1.91 TB).",
+   "region": "US",
+   "one_line": "Simulated trajectories for bimanual Panda (gripper and hand), Fourier GR-1 and Unitree G1, including 9k cross-embodiment bimanual and 240k GR-1 tabletop trajectories (1.91 TB).",
    "sources": [
     {
      "title": "NVIDIA PhysicalAI-Robotics-GR00T-X-Embodiment-Sim (Hugging Face)",
      "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim"
+    },
+    {
+     "title": "HF README",
+     "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim/blob/0b5498705e894a39eee0d271c25a4f44f11e6bec/README.md"
     }
    ],
-   "license": "CC BY 4.0"
+   "license": "CC BY 4.0",
+   "open_url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim"
   },
   {
    "id": "ego4d",
@@ -1846,20 +1851,6 @@
    "hours": 2000,
    "license": "Licence agreement",
    "open_url": "https://huggingface.co/datasets/inclusionAI/OpenAoE-2000h"
-  },
-  {
-   "id": "lumine-2-gameplay",
-   "name": "Lumine 2 gameplay",
-   "category": "open_dataset",
-   "region": "Global",
-   "one_line": "1080p60 gameplay with keyboard and mouse actions across 134 games.",
-   "sources": [
-    {
-     "title": "Lumine 2 (arXiv 2612.02332)",
-     "url": "https://arxiv.org/html/2612.02332"
-    }
-   ],
-   "hours": 8788
   },
   {
    "id": "emg-1-encord",
@@ -2265,25 +2256,6 @@
    "license": "Apache 2.0"
   },
   {
-   "id": "nvidia-physicalai-robotics-gr00t-x-embodiment-sim",
-   "name": "NVIDIA PhysicalAI-Robotics-GR00T-X-Embodiment-Sim",
-   "category": "open_sim",
-   "region": "US",
-   "one_line": "Bimanual Panda (gripper/hand), Fourier GR1. 9k cross-embodiment bimanual + 240k GR1 humanoid tabletop trajectories.",
-   "sources": [
-    {
-     "title": "HF README",
-     "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim/blob/0b5498705e894a39eee0d271c25a4f44f11e6bec/README.md"
-    },
-    {
-     "title": "GR00T X-Embodiment-Sim dataset card (Hugging Face)",
-     "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim"
-    }
-   ],
-   "license": "CC BY 4.0",
-   "open_url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim"
-  },
-  {
    "id": "nvidia-physical-ai-dataset-initial-release",
    "name": "NVIDIA Physical AI Dataset (initial release)",
    "category": "open_sim",
@@ -2433,19 +2405,19 @@
    "name": "RealOmni-Open",
    "category": "open_umi",
    "region": "China",
-   "one_line": "Dual-hand household manipulation.",
+   "one_line": "Dual-hand household manipulation from handheld grippers. The 13,000 h is the corpus headline, only part is uploaded (Stage 1 950 h, Stage 2 653 h, plus Stage 3 clips).",
    "sources": [
     {
      "title": "RxBrain report",
      "url": "https://arxiv.org/pdf/2607.14187"
     },
     {
-     "title": "Data Pyramid list",
-     "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
-    },
-    {
      "title": "10Kh-RealOmni-OpenData dataset card (Hugging Face)",
      "url": "https://huggingface.co/datasets/genrobot2025/10Kh-RealOmin-OpenData"
+    },
+    {
+     "title": "10Kh-RealOmni-OpenData dataset card, release stages",
+     "url": "https://huggingface.co/datasets/genrobot2025/10Kh-RealOmin-OpenData/blob/main/README.md"
     }
    ],
    "hours": 13000,
@@ -4634,28 +4606,6 @@
    "license": "Apache 2.0"
   },
   {
-   "id": "cs2-10k",
-   "name": "CS2-10k",
-   "category": "open_ego",
-   "region": "Not stated",
-   "one_line": "CS2-10k: A Large-Scale Egocentric Counter-Strike 2 Dataset (2026)",
-   "sources": [
-    {
-     "title": "CS2-10k paper",
-     "url": "https://reka.ai/news/cs2-10k-a-large-scale-egocentric-counter-strike-2-dataset"
-    },
-    {
-     "title": "CS2-10k project page",
-     "url": "https://huggingface.co/datasets/RekaAI/CS2-10k"
-    },
-    {
-     "title": "Data Pyramid for Embodied Manipulation, curated list",
-     "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
-    }
-   ],
-   "open_url": "https://huggingface.co/datasets/RekaAI/CS2-10k"
-  },
-  {
    "id": "humanclaw",
    "name": "HumanCLAW",
    "category": "open_ego",
@@ -4936,33 +4886,6 @@
    ],
    "open_url": "https://jianyi2004.github.io/TouchAnything-Website/",
    "episodes": 1891
-  },
-  {
-   "id": "childlens",
-   "name": "ChildLens",
-   "category": "open_ego",
-   "region": "Europe and UK",
-   "one_line": "Chest-mounted wide-angle video and audio of 62 children aged 3 to 5 in their homes, for activity analysis.",
-   "sources": [
-    {
-     "title": "ChildLens paper",
-     "url": "https://link.springer.com/article/10.3758/s13428-026-02982-6"
-    },
-    {
-     "title": "ChildLens project page",
-     "url": "https://www.eva.mpg.de/comparative-cultural-psychology/technical-development/childlens/"
-    },
-    {
-     "title": "Data Pyramid for Embodied Manipulation, curated list",
-     "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
-    },
-    {
-     "title": "ChildLens dataset landing page (Keeper, MPG)",
-     "url": "https://keeper.mpdl.mpg.de/doi/libs/c8ed0104-b793-4c35-817e-302afd4e036b/4856662653b2fa183e53268d088cffba02a33443/"
-    }
-   ],
-   "open_url": "https://www.eva.mpg.de/comparative-cultural-psychology/technical-development/childlens/",
-   "hours": 109
   },
   {
    "id": "egofun3d",
@@ -5526,31 +5449,6 @@
    "license": "Licence agreement"
   },
   {
-   "id": "egosurgery",
-   "name": "EgoSurgery",
-   "category": "open_ego",
-   "region": "Japan",
-   "one_line": "Head-mounted camera video of 20 open surgery procedures by 8 surgeons, annotated with 9 surgical phases plus tool and hand boxes.",
-   "sources": [
-    {
-     "title": "EgoSurgery paper",
-     "url": "https://arxiv.org/abs/2405.19644"
-    },
-    {
-     "title": "Data Pyramid for Embodied Manipulation, curated list",
-     "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
-    },
-    {
-     "title": "EgoSurgery GitHub repository",
-     "url": "https://github.com/Fujiry0/EgoSurgery"
-    }
-   ],
-   "open_url": "https://github.com/Fujiry0/EgoSurgery",
-   "hours": 15,
-   "episodes": 20,
-   "license": "CC BY-NC-SA 4.0"
-  },
-  {
    "id": "egoexolearn",
    "name": "EgoExoLearn",
    "category": "open_ego",
@@ -5624,34 +5522,6 @@
    "hours": 94.5,
    "episodes": 384,
    "license": "Apache 2.0"
-  },
-  {
-   "id": "pvsg",
-   "name": "PVSG",
-   "category": "open_ego",
-   "region": "Other",
-   "one_line": "400 third-person and egocentric videos (from VidOR, Ego4D and EPIC-KITCHENS) with 150K frames of panoptic segmentation masks and temporal scene graphs.",
-   "sources": [
-    {
-     "title": "PVSG paper",
-     "url": "https://arxiv.org/abs/2311.17058"
-    },
-    {
-     "title": "PVSG project page",
-     "url": "https://jingkangyang.com/PVSG/"
-    },
-    {
-     "title": "Data Pyramid for Embodied Manipulation, curated list",
-     "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
-    },
-    {
-     "title": "OpenPVSG GitHub README",
-     "url": "https://github.com/LilyDaytoy/OpenPVSG"
-    }
-   ],
-   "open_url": "https://jingkangyang.com/PVSG/",
-   "hours": 9,
-   "episodes": 400
   },
   {
    "id": "industreal",
@@ -6096,29 +5966,6 @@
    "episodes": 324
   },
   {
-   "id": "ego-ch",
-   "name": "EGO-CH",
-   "category": "open_ego",
-   "region": "Europe and UK",
-   "one_line": "Head-mounted video of 70 visitors touring two cultural heritage sites in Sicily, labelled with 26 environments and 200+ points of interest.",
-   "sources": [
-    {
-     "title": "EGO-CH paper",
-     "url": "https://arxiv.org/abs/2002.00899"
-    },
-    {
-     "title": "Data Pyramid for Embodied Manipulation, curated list",
-     "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
-    },
-    {
-     "title": "EGO-CH project page",
-     "url": "https://iplab.dmi.unict.it/EGO-CH/"
-    }
-   ],
-   "open_url": "https://iplab.dmi.unict.it/EGO-CH/",
-   "hours": 27
-  },
-  {
    "id": "egocom",
    "name": "EgoCom",
    "category": "open_ego",
@@ -6215,29 +6062,6 @@
    "hours": 55,
    "episodes": 432,
    "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": "egocart",
-   "name": "EgoCart",
-   "category": "open_ego",
-   "region": "Europe and UK",
-   "one_line": "RGB-D frames from two cameras on a shopping cart moving through a 782 m2 retail store, labelled with cart position for indoor localization.",
-   "sources": [
-    {
-     "title": "EgoCart paper",
-     "url": "https://iplab.dmi.unict.it/fpv/publications/spera2018egocentric.pdf"
-    },
-    {
-     "title": "EgoCart project page",
-     "url": "https://iplab.dmi.unict.it/legacy/EgocentricShoppingCartLocalization/"
-    },
-    {
-     "title": "Data Pyramid for Embodied Manipulation, curated list",
-     "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
-    }
-   ],
-   "open_url": "https://iplab.dmi.unict.it/legacy/EgocentricShoppingCartLocalization/",
-   "episodes": 9
   },
   {
    "id": "egogesture",
