@@ -125161,8 +125161,8 @@
 "id": "harp-bench",
 "name": "HARP-Bench",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "HARP-Bench: Benchmarking Robot Manipulation Around Active Humans (2026)",
+"region": "US",
+"one_line": "Simulated benchmark for robot manipulation around moving human avatars, with an asset pack of objects, avatars and motions plus baseline policy checkpoints.",
 "sources": [
 {
 "title": "HARP-Bench paper",
@@ -125171,16 +125171,24 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "HARP-Bench GitHub README",
+"url": "https://github.com/UMass-Embodied-AGI/harp"
+},
+{
+"title": "HARP-Bench assets dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/zhouqh/harp-bench-assets"
 }
 ],
-"open_url": "https://arxiv.org/abs/2611.11123"
+"open_url": "https://github.com/UMass-Embodied-AGI/harp"
 },
 {
 "id": "dexarena",
 "name": "DexArena",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "DexArena: A Unified Benchmark for Long-Horizon Dexterous Manipulation (2026)",
+"region": "China",
+"one_line": "Simulated benchmark of 40 long-horizon dexterous hand manipulation tasks, with released demonstrations, multi-view videos, object meshes and baseline checkpoints.",
 "sources": [
 {
 "title": "DexArena paper",
@@ -125193,6 +125201,10 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "DexArena GitHub README",
+"url": "https://github.com/SIPAIR-Elastic/DexArena"
 }
 ],
 "open_url": "https://huggingface.co/datasets/SIPAIR/DexArena"
@@ -125201,8 +125213,8 @@
 "id": "curaeval",
 "name": "CuraEval",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "CuraEval: Evaluating Demonstration Curation on Mixed-Skill Robot Data (2026)",
+"region": "US",
+"one_line": "Benchmark for demonstration curation, testing how selectors filter mixed-skill robomimic human demonstrations (can, square, transport) before Diffusion Policy training.",
 "sources": [
 {
 "title": "CuraEval paper",
@@ -125211,16 +125223,20 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "CuraEval GitHub README",
+"url": "https://github.com/jiuyixu25/CuraEval"
 }
 ],
-"open_url": "https://arxiv.org/abs/2610.38221"
+"open_url": "https://github.com/jiuyixu25/CuraEval"
 },
 {
 "id": "libero-perm",
 "name": "LIBERO-PeRM",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "LIBERO-PeRM: Benchmarking Personalized Robotic Manipulation (2026)",
+"region": "US",
+"one_line": "Benchmark extending LIBERO with personalized manipulation tasks in which policies must follow individual user preferences.",
 "sources": [
 {
 "title": "LIBERO-PeRM paper",
@@ -125241,8 +125257,8 @@
 "id": "evo-dexbench",
 "name": "Evo-DexBench",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "Evo-DexBench: Benchmarking Generalization across Related Tasks for Dexterous Manipulation (2026)",
+"region": "China",
+"one_line": "Dexterous manipulation benchmark of 30 single-hand and bimanual tasks in 6 families, with 1,248 demonstrations including tactile data and three camera views.",
 "sources": [
 {
 "title": "Evo-DexBench paper",
@@ -125253,8 +125269,12 @@
 "url": "https://mint-sjtu.github.io/Evo-DexBench.io/"
 },
 {
-"title": "Data Pyramid for Embodied Manipulation, curated list",
-"url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+"title": "Evo-DexBench dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/MINT-SJTU/Evo-DexBench-dataset"
+},
+{
+"title": "Evo-DexBench GitHub README",
+"url": "https://github.com/MINT-SJTU/Evo-DexBench"
 }
 ],
 "open_url": "https://mint-sjtu.github.io/Evo-DexBench.io/"
@@ -125290,8 +125310,8 @@
 "id": "flatlab",
 "name": "FlatLab",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "FlatLab: A Unified Methodology Framework and Simulation-Based Benchmark for Robotic Manipulation of Flat Objects (2026)",
+"region": "China",
+"one_line": "Simulation benchmark and task framework for robotic manipulation of flat, thin objects, with a released asset collection.",
 "sources": [
 {
 "title": "FlatLab paper",
@@ -125304,16 +125324,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "FlatLab dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/Hwsss/FlatLab-Asset"
 }
 ],
-"open_url": "https://flatlab-web.github.io/"
+"open_url": "https://flatlab-web.github.io/",
+"license": "CC BY 4.0"
 },
 {
 "id": "bicoord",
 "name": "BiCoord",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "BiCoord: A Bimanual Manipulation Benchmark towards Long-Horizon Spatial-Temporal Coordination (2026)",
+"region": "China",
+"one_line": "Simulated bimanual benchmark of long-horizon tasks with generated trajectories split into stages, for measuring spatial-temporal coordination of two arms.",
 "sources": [
 {
 "title": "BiCoord paper",
@@ -125328,14 +125353,15 @@
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
 }
 ],
-"open_url": "https://buaa-colalab.github.io/BiCoord/"
+"open_url": "https://buaa-colalab.github.io/BiCoord/",
+"license": "MIT"
 },
 {
 "id": "duobench",
 "name": "DuoBench",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "DuoBench: A Reproducible Benchmark for Bimanual Manipulation in Simulation and the Real World (2026)",
+"region": "Europe and UK",
+"one_line": "Reproducible bimanual manipulation benchmark with matched simulation and real-world tasks, released as raw and LeRobot-format demonstration datasets.",
 "sources": [
 {
 "title": "DuoBench paper",
@@ -125348,9 +125374,14 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "DuoBench dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/RobotControlStack/duobench"
 }
 ],
-"open_url": "https://duobench.github.io"
+"open_url": "https://duobench.github.io",
+"license": "Apache 2.0"
 },
 {
 "id": "mikasa",
@@ -125566,8 +125597,8 @@
 "id": "maniskill-hab",
 "name": "ManiSkill-HAB",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "ManiSkill-HAB: A Benchmark for Low-Level Manipulation in Home Rearrangement Tasks (2025)",
+"region": "US",
+"one_line": "Simulated home rearrangement benchmark (TidyHouse, PrepareGroceries, SetTable) with large filtered demonstration datasets for low-level manipulation.",
 "sources": [
 {
 "title": "ManiSkill-HAB paper",
@@ -125578,11 +125609,16 @@
 "url": "https://arth-shukla.github.io/mshab/"
 },
 {
-"title": "Data Pyramid for Embodied Manipulation, curated list",
-"url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+"title": "ManiSkill-HAB dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/arth-shukla/MS-HAB-TidyHouse"
+},
+{
+"title": "ManiSkill-HAB GitHub README",
+"url": "https://github.com/arth-shukla/mshab"
 }
 ],
-"open_url": "https://arth-shukla.github.io/mshab/"
+"open_url": "https://arth-shukla.github.io/mshab/",
+"license": "MIT"
 },
 {
 "id": "robocerebra",
@@ -125695,8 +125731,8 @@
 "id": "behavior-1k",
 "name": "BEHAVIOR-1K",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "BEHAVIOR-1K: A Human-Centered, Embodied AI Benchmark with 1,000 Everyday Activities and Realistic Simulation (2024)",
+"region": "US",
+"one_line": "Simulation benchmark of 1,000 everyday household activities in realistic scenes, built on OmniGibson with a large annotated 3D object and scene dataset.",
 "sources": [
 {
 "title": "BEHAVIOR-1K paper",
@@ -125709,16 +125745,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "BEHAVIOR-1K GitHub README",
+"url": "https://github.com/StanfordVL/BEHAVIOR-1K"
 }
 ],
-"open_url": "https://behavior.stanford.edu"
+"open_url": "https://behavior.stanford.edu",
+"license": "Licence agreement"
 },
 {
 "id": "bigym",
 "name": "BiGym",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "BiGym: A Demo-Driven Mobile Bi-Manual Manipulation Benchmark (2024)",
+"region": "Europe and UK",
+"one_line": "Simulated mobile bimanual manipulation benchmark of household tasks, each paired with demonstrations for imitation learning.",
 "sources": [
 {
 "title": "BiGym paper",
@@ -125731,16 +125772,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "BiGym GitHub README",
+"url": "https://github.com/chernyadev/bigym"
 }
 ],
-"open_url": "https://chernyadev.github.io/bigym/"
+"open_url": "https://chernyadev.github.io/bigym/",
+"license": "Apache 2.0"
 },
 {
 "id": "garmentlab",
 "name": "GarmentLab",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "GarmentLab: A Unified Simulation and Benchmark for Garment Manipulation (2024)",
+"region": "China",
+"one_line": "Simulation benchmark for garment manipulation with 20 scenes and over 9,000 object models, including garments, robots and 3D assets.",
 "sources": [
 {
 "title": "GarmentLab paper",
@@ -125753,6 +125799,10 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "GarmentLab GitHub README",
+"url": "https://github.com/GarmentLab/GarmentLab"
 }
 ],
 "open_url": "https://garmentlab.github.io/"
@@ -125761,8 +125811,8 @@
 "id": "humanoidbench",
 "name": "HumanoidBench",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "HumanoidBench: Simulated Humanoid Benchmark for Whole-Body Locomotion and Manipulation (2024)",
+"region": "US",
+"one_line": "Simulated humanoid robot benchmark of whole-body locomotion and manipulation tasks in MuJoCo.",
 "sources": [
 {
 "title": "HumanoidBench paper",
@@ -125775,16 +125825,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "HumanoidBench GitHub README",
+"url": "https://github.com/carlosferrazza/humanoid-bench"
 }
 ],
-"open_url": "https://humanoid-bench.github.io/"
+"open_url": "https://humanoid-bench.github.io/",
+"license": "MIT"
 },
 {
 "id": "maniskill-vitac-2025",
 "name": "ManiSkill-ViTac 2025",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "ManiSkill-ViTac 2025: Challenge on Manipulation Skill Learning With Vision and Tactile Sensing (2024)",
+"region": "Global",
+"one_line": "Simulation challenge and benchmark for contact-rich manipulation skill learning from combined vision and tactile sensor input.",
 "sources": [
 {
 "title": "ManiSkill-ViTac 2025 paper",
@@ -125907,8 +125962,8 @@
 "id": "arnold",
 "name": "ARNOLD",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "ARNOLD: A Benchmark for Language-Grounded Task Learning With Continuous States in Realistic 3D Scenes (2023)",
+"region": "Global",
+"one_line": "Isaac Sim benchmark of 8 language-conditioned manipulation tasks with continuous object states across 20 scenes and 40 objects, with 10k expert demonstrations.",
 "sources": [
 {
 "title": "ARNOLD paper",
@@ -125921,6 +125976,10 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "ARNOLD GitHub README",
+"url": "https://github.com/arnold-benchmark/arnold"
 }
 ],
 "open_url": "https://arnold-benchmark.github.io/"
@@ -125929,8 +125988,8 @@
 "id": "daxbench",
 "name": "DaXBench",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "DaXBench: Benchmarking Deformable Object Manipulation with Differentiable Physics (2023)",
+"region": "Other",
+"one_line": "Differentiable-physics simulation benchmark for deformable object manipulation such as cloth, rope and liquid tasks.",
 "sources": [
 {
 "title": "DaXBench paper",
@@ -125943,16 +126002,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "DaXBench GitHub README",
+"url": "https://github.com/AdaCompNUS/DaXBench"
 }
 ],
-"open_url": "https://daxbench.github.io/"
+"open_url": "https://daxbench.github.io/",
+"license": "Apache 2.0"
 },
 {
 "id": "dexart",
 "name": "DexArt",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "DexArt: Benchmarking Generalizable Dexterous Manipulation with Articulated Objects (2023)",
+"region": "US",
+"one_line": "Benchmark of dexterous hand manipulation of articulated objects such as laptops, testing policy generalisation to unseen object instances.",
 "sources": [
 {
 "title": "DexArt paper",
@@ -125965,6 +126029,10 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "DexArt GitHub README",
+"url": "https://github.com/Kami-code/dexart-release"
 }
 ],
 "open_url": "https://www.chenbao.tech/dexart/"
@@ -125973,8 +126041,8 @@
 "id": "libero",
 "name": "LIBERO",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning (2023)",
+"region": "US",
+"one_line": "Simulated lifelong robot learning benchmark of 130 manipulation tasks in four suites, with human teleoperated demonstrations.",
 "sources": [
 {
 "title": "LIBERO paper",
@@ -125987,9 +126055,14 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "LIBERO GitHub README",
+"url": "https://github.com/Lifelong-Robot-Learning/LIBERO"
 }
 ],
-"open_url": "https://libero-project.github.io"
+"open_url": "https://libero-project.github.io",
+"license": "CC BY 4.0"
 },
 {
 "id": "maniskill2",
@@ -126049,8 +126122,8 @@
 "id": "bi-dexhands",
 "name": "Bi-DexHands",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "Towards Human-Level Bimanual Dexterous Manipulation with Reinforcement Learning (2022)",
+"region": "China",
+"one_line": "Isaac Gym benchmark of bimanual dexterous manipulation tasks with two Shadow Hands, such as handover, catching, door opening and bottle-cap twisting, with offline RL data collection.",
 "sources": [
 {
 "title": "Bi-DexHands paper",
@@ -126063,16 +126136,21 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "Bi-DexHands GitHub README",
+"url": "https://github.com/PKU-MARL/DexterousHands"
 }
 ],
-"open_url": "https://pku-marl.github.io/DexterousHands/"
+"open_url": "https://pku-marl.github.io/DexterousHands/",
+"license": "Apache 2.0"
 },
 {
 "id": "calvin",
 "name": "CALVIN",
 "category": "open_bench",
-"region": "Not stated",
-"one_line": "CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks (2022)",
+"region": "Europe and UK",
+"one_line": "Simulated benchmark for language-conditioned long-horizon manipulation with a Franka arm across four tabletop environments (A to D), with play data and language annotations.",
 "sources": [
 {
 "title": "CALVIN paper",
@@ -126081,6 +126159,10 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "CALVIN GitHub README",
+"url": "https://github.com/mees/calvin"
 }
 ]
 },
@@ -126794,8 +126876,8 @@
 "id": "language-driven-6-dof-grasp-detection-using-negative-prompt-guidance",
 "name": "Language-Driven 6-DoF Grasp Detection Using Negative Prompt Guidance",
 "category": "open_grasp",
-"region": "Not stated",
-"one_line": "Released 2024.",
+"region": "Global",
+"one_line": "Grasp-Anything-6D dataset of point cloud scenes paired with language prompts and 6-DoF grasp poses, for language-driven grasp detection.",
 "sources": [
 {
 "title": "Language-Driven 6-DoF Grasp Detection Using Negative Prompt Guidance paper",
@@ -126804,16 +126886,25 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "LGrasp6D GitHub README",
+"url": "https://github.com/Fsoft-AIC/Language-Driven-6-DoF-Grasp-Detection-Using-Negative-Prompt-Guidance"
+},
+{
+"title": "Grasp-Anything download project page",
+"url": "https://airvlab.github.io/grasp-anything/docs/download/"
 }
 ],
-"open_url": "https://arxiv.org/abs/2407.13842"
+"open_url": "https://github.com/Fsoft-AIC/Language-Driven-6-DoF-Grasp-Detection-Using-Negative-Prompt-Guidance",
+"license": "MIT"
 },
 {
 "id": "dexgraspnet-2-0",
 "name": "DexGraspNet 2.0",
 "category": "open_grasp",
-"region": "Not stated",
-"one_line": "DexGraspNet 2.0: Learning Generative Dexterous Grasping in Large-scale Synthetic Cluttered Scenes (2024)",
+"region": "China",
+"one_line": "Large synthetic dataset of dexterous-hand and gripper grasps in cluttered tabletop scenes, for learning generative grasping.",
 "sources": [
 {
 "title": "DexGraspNet 2.0 paper",
@@ -126824,18 +126915,23 @@
 "url": "https://pku-epic.github.io/DexGraspNet2.0/"
 },
 {
-"title": "Data Pyramid for Embodied Manipulation, curated list",
-"url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+"title": "DexGraspNet 2.0 dataset card (Hugging Face)",
+"url": "https://huggingface.co/datasets/lhrlhr/DexGraspNet2.0"
+},
+{
+"title": "DexGraspNet 2.0 GitHub README",
+"url": "https://github.com/PKU-EPIC/DexGraspNet2"
 }
 ],
-"open_url": "https://pku-epic.github.io/DexGraspNet2.0/"
+"open_url": "https://pku-epic.github.io/DexGraspNet2.0/",
+"license": "CC BY-NC 4.0"
 },
 {
 "id": "grasp-anything",
 "name": "Grasp-Anything",
 "category": "open_grasp",
-"region": "Not stated",
-"one_line": "Grasp-Anything: Large-scale Grasp Dataset from Foundation Models (2024)",
+"region": "Global",
+"one_line": "Large-scale synthetic grasp detection dataset whose scenes and objects are generated with foundation models, annotated with planar grasps.",
 "sources": [
 {
 "title": "Grasp-Anything paper",
@@ -126848,9 +126944,14 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "Grasp-Anything download project page",
+"url": "https://airvlab.github.io/grasp-anything/docs/download/"
 }
 ],
-"open_url": "https://airvlab.github.io/grasp-anything/"
+"open_url": "https://airvlab.github.io/grasp-anything/",
+"license": "MIT"
 },
 {
 "id": "suctionnet-1billion",
@@ -126879,8 +126980,8 @@
 "id": "jacquard",
 "name": "Jacquard",
 "category": "open_grasp",
-"region": "Not stated",
-"one_line": "Jacquard: A Large Scale Dataset for Robotic Grasp Detection (2018)",
+"region": "Europe and UK",
+"one_line": "Large synthetic dataset of RGB-D images of simulated objects annotated with parallel-gripper grasp positions for grasp detection.",
 "sources": [
 {
 "title": "Jacquard paper",
@@ -126895,14 +126996,15 @@
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
 }
 ],
-"open_url": "https://jacquard.liris.cnrs.fr"
+"open_url": "https://jacquard.liris.cnrs.fr",
+"license": "Licence agreement"
 },
 {
 "id": "graspnet-1billion",
 "name": "GraspNet-1Billion",
 "category": "open_grasp",
-"region": "Not stated",
-"one_line": "GraspNet-1Billion: A Large-Scale Benchmark for General Object Grasping (2020)",
+"region": "China",
+"one_line": "Real RGB-D grasping benchmark of cluttered tabletop scenes captured with RealSense and Kinect cameras, with dense 6-DoF grasp labels.",
 "sources": [
 {
 "title": "GraspNet-1Billion paper",
@@ -126915,9 +127017,14 @@
 {
 "title": "Data Pyramid for Embodied Manipulation, curated list",
 "url": "https://github.com/worldbench/awesome-embodied-data-pyramid"
+},
+{
+"title": "GraspNet-1Billion datasets project page",
+"url": "https://graspnet.net/datasets.html"
 }
 ],
-"open_url": "https://graspnet.net"
+"open_url": "https://graspnet.net",
+"license": "CC BY-NC-SA 4.0"
 },
 {
 "id": "amass",
