@@ -38,17 +38,18 @@ const STAGE_ORDER = ['seed', 'early', 'late', 'pipeline', 'public', 'acq', 'big'
 const STAGE_COL = { seed: '#F8DFA8', early: '#F2B84B', late: '#C9861C', pipeline: '#B7DDF8', public: '#5FB3F0', acq: '#2F6E9E', big: '#7F8B96', gov: '#B9B3A6', undisc: '#3A4752', dead: '#26313A' };
 const EDGE_LABEL = { invest: 'investor', lead: 'lead investor', acquired: 'acquired by', spinout: 'spun out of', parent: 'owned by', stake: 'stake held by', partner: 'Partner of', customer: 'Customer:' };
 
-let A, byId = {}, adj = {}, layerName = {};
+let A, FIELD = null, byId = {}, adj = {}, layerName = {};
 
 function boot(data) {
   A = data;
+  FIELD = window.ATLAS_FIELD || FIELD;
   A.layers.forEach(l => { layerName[l.key] = l.name; GROUP[l.key] = l.group; });
   A.groups.forEach(g => GROUP_NAME[g.key] = g.name);
   A.companies.forEach(c => { c.type = 'company'; byId[c.id] = c; });
   A.investors.forEach(i => { i.type = 'investor'; byId[i.id] = i; });
   A.corporates.forEach(k => { k.type = 'corporate'; byId[k.id] = k; });
   A.edges.forEach(e => { (adj[e.s] = adj[e.s] || []).push(e); (adj[e.t] = adj[e.t] || []).push(e); });
-  renderHero(); renderNews(); renderTerminal(); renderAnalysis(); renderPredict(); renderRobotData(); renderTalent(); renderLearn(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
+  renderHero(); renderNews(); renderTerminal(); renderMarketState(); renderAnalysis(); renderPredict(); renderRobotData(); renderTalent(); renderLearn(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
   route();  // show the right view first, so the graph is only fitted when it is visible
   initGraph();
   window.addEventListener('hashchange', () => { route(); if (location.hash === '#about') window.scrollTo(0, 0); });
@@ -229,7 +230,7 @@ function showDetail(id, from) {
     h += `<div class="eyebrow">${esc(GROUP_NAME[n.group] || '')} · ${esc(layerName[n.layer] || n.layer)} · ${esc(REGION_NAME[n.region] || '')} · ${esc(TIER_NAME[n.tier] || '')}</div>
       <h3>${esc(n.name)}</h3>
       ${(n.tags || []).length ? `<div class="taglist">${n.tags.map(t => `<span class="tag">${t === 'crypto' ? 'Crypto-native' : 'Crypto-backed'}</span>`).join('')}</div>` : ''}
-      <p>${esc(n.desc)}</p>
+      <p>${esc(n.desc)}</p>${FIELD && FIELD.companies && FIELD.companies[n.id] ? `<p class="note">Market state · ${esc(FIELD.companies[n.id].context_read)}</p>` : ''}
       ${n.website ? `<div class="cta"><a class="btn" href="https://${esc(n.website)}" target="_blank" rel="noopener">${esc(n.website)} ↗</a>${n.ticker ? `<a class="btn" href="https://www.tradingview.com/symbols/${esc(n.ticker.tv.replace(':', '-'))}/" target="_blank" rel="noopener">${esc(n.ticker.tv)} ↗</a>` : ''}</div>` : ''}
       ${n.core_tech ? `<div class="block"><h4>Core technology</h4><p>${esc(n.core_tech)}</p></div>` : ''}
       ${(n.profile || {}).products ? `<div class="block"><h4>Main products</h4><p>${esc(n.profile.products)}</p></div>` : ''}
@@ -633,6 +634,32 @@ const BG_NAME = { academia: 'Academia', bigtech: 'Big tech', startup: 'Startup o
 // ---------- analysis ----------
 const pct = x => (x * 100).toFixed(x < 0.1 ? 1 : 0) + '%';
 const short = n => n.replace(/\s*\(.*?\)/, '');
+function renderMarketState() {
+  if (!FIELD || !FIELD.segments) {
+    const t = $('#ms-t'); if (t) t.textContent = 'Market-state layer (data/field.json) not loaded.';
+    return;
+  }
+  const o = FIELD.overall, S = FIELD.segments;
+  const segs = Object.entries(S).sort((a, b) => (b[1].temperature || -1) - (a[1].temperature || -1));
+  const hot = S[o.hottest_segment], cold = S[o.coldest_segment];
+  const momTxt = o.capital_momentum_2q == null ? '—'
+    : o.capital_momentum_2q + '× ' + (o.capital_momentum_2q > 1.1 ? 'accelerating' : o.capital_momentum_2q < 0.9 ? 'cooling' : 'flat');
+  $('#ms-t').textContent = `Across ${o.companies} companies (${o.priced_private} with a private valuation summing ${fmtUSD(o.private_val_sum_usd)}), `
+    + `capital is concentrated (HHI ${o.concentration_hhi.toFixed(2)}) in ${hot.label}, the hottest segment. `
+    + `${cold.label} is the coolest. Funding is ${o.capital_momentum_2q != null && o.capital_momentum_2q > 1.1 ? 'accelerating' : 'steady'} (${momTxt}).`;
+  const cards = [
+    ['Tracked private value', fmtUSD(o.private_val_sum_usd), o.priced_private + ' priced companies'],
+    ['Capital concentration', o.concentration_hhi.toFixed(2), 'HHI across segments (1 = one segment)'],
+    ['Hottest segment', hot.label, 'temperature ' + hot.temperature],
+    ['Funding momentum', (o.capital_momentum_2q != null ? o.capital_momentum_2q + '×' : '—'), 'rounds, last 2Q vs prior 2Q'],
+  ];
+  $('#ms-cards').innerHTML = cards.map(c => `<div class="mscard"><div class="k">${esc(c[0])}</div><div class="v">${esc(String(c[1]))}</div><div class="n">${esc(c[2])}</div></div>`).join('');
+  $('#ms-temp').innerHTML = `<div class="bars">${segs.map(([g, s]) => `<div class="mbar"><span class="bl"><i class="dot" style="background:var(--g-${g})"></i>${esc(s.label)}</span><span class="bt"><i style="width:${s.temperature || 0}%;background:var(--g-${g})"></i></span><span class="bv mono">${s.temperature == null ? '—' : s.temperature}</span></div>`).join('')}</div>`;
+  const q = Object.entries(FIELD.timeseries.rounds_by_quarter).slice(-12), mx = Math.max(1, ...q.map(x => x[1]));
+  $('#ms-fund').innerHTML = `<div class="qbars">${q.map(([k, n]) => `<i style="height:${Math.round(n / mx * 100)}%" title="${esc(k)}: ${n} rounds"></i>`).join('')}</div>`
+    + `<div class="qxs">${q.map(([k]) => `<span>${esc(k.replace('-', ' '))}</span>`).join('')}</div>`;
+}
+
 function renderAnalysis() {
   const C = A.companies;
   // 1. concentration
@@ -968,5 +995,5 @@ function renderAbout() {
 
 // ---------- start ----------
 if (window.ATLAS_DATA) boot(window.ATLAS_DATA);
-else fetch('data/atlas.json').then(r => r.json()).then(d => (CFG.forecastsUrl ? fetch(CFG.forecastsUrl).then(r => r.ok ? r.json() : null) : Promise.resolve(null)).catch(() => null).then(f => { if (f) window.ATLAS_FORECASTS = f; boot(d); })).catch(() => { document.body.insertAdjacentHTML('beforeend', '<p class="wrap">Could not load data/atlas.json. Run <code>python3 -m http.server</code> in the repo folder and open http://localhost:8000.</p>'); });
+else fetch('data/atlas.json').then(r => r.json()).then(d => fetch('data/field.json').then(r => r.ok ? r.json() : null).catch(() => null).then(fl => { if (fl) window.ATLAS_FIELD = fl; return (CFG.forecastsUrl ? fetch(CFG.forecastsUrl).then(r => r.ok ? r.json() : null) : Promise.resolve(null)).catch(() => null).then(f => { if (f) window.ATLAS_FORECASTS = f; boot(d); }); })).catch(() => { document.body.insertAdjacentHTML('beforeend', '<p class="wrap">Could not load data/atlas.json. Run <code>python3 -m http.server</code> in the repo folder and open http://localhost:8000.</p>'); });
 })();

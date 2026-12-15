@@ -440,3 +440,15 @@ header.bar .wrap{flex-wrap:nowrap}
 .rd-models-p .rd-st b{color:var(--fg);font-weight:600}
 .rd-models-p th.c,.rd-models-p td.c{text-align:center;color:var(--accent,#338ced)}
 .rd-open-p .tbl-wrap{max-height:640px;overflow:auto}
+
+/* Market state (field layer) */
+.msrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.mscard{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 13px}
+.mscard .k{color:var(--muted);font-size:12px}
+.mscard .v{font-size:20px;font-weight:700;margin-top:3px;font-variant-numeric:tabular-nums}
+.mscard .n{color:var(--muted);font-size:11px;margin-top:3px}
+.qbars{display:flex;gap:4px;align-items:flex-end;height:96px;margin-top:6px}
+.qbars i{flex:1;background:var(--accent);border-radius:3px 3px 0 0;min-height:2px;opacity:.85}
+.qbars i:hover{opacity:1}
+.qxs{display:flex;gap:4px;color:var(--muted);font-size:10px;margin-top:4px}
+.qxs span{flex:1;text-align:center;white-space:nowrap;overflow:hidden}
