@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-15",
 "audit_as_of": "2026-12-15T10:22:07Z",
-"refreshed": "2026-12-15T12:00:52Z",
+"refreshed": "2026-12-15T12:14:44Z",
 "reviewed": "2026-12-06",
-"events": 280,
+"events": 281,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -31915,6 +31915,17 @@
 "k": "funding",
 "c": [
 "c-amazon"
+]
+},
+{
+"t": "Robotics startup backed by Nvidia, Amazon and others raises $1.4B",
+"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMmViWlZUNGNwZHFvTU9namNIMHRLcWR4dXhYQ2VVd1dwdERJWlZmSlBsXzRIdWtvcE9BNkdDU2pXcWcxOFNHM0lFTG5LNVRubGhUd1VDN1NzOXJQNXc0c3NGamlBZ19KeFBwcVV2WUdjNWJNM1ItR00xVXJlZGp0REhKSGQ2T2l2S0JlZ3pEdWZfc29YOEU3aUVWUTY1MFFndzZsUmhVS1pJaDhWWElHX3huU1NzcFVFT2V3VmJLMm5kcUpzREE?oc=5",
+"s": "Google News",
+"d": "2026-06-15",
+"k": "funding",
+"c": [
+"c-amazon",
+"c-nvidia"
 ]
 }
 ],
