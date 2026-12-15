@@ -144,11 +144,18 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 .movh{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);font-weight:600;margin-bottom:5px}.movh.up{color:var(--up)}.movh.dn{color:var(--dn)}
 .movrow{display:grid;grid-template-columns:50px 1fr 60px 52px;gap:6px;padding:4px 0;border-top:1px solid var(--line);font-size:11px;align-items:center}
 .movrow .sym{font-weight:700}.movrow .sec{color:var(--mut);font-size:10px}.movrow .mono{text-align:right}
+.learn-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:12px}
+.lcard{border:1px solid var(--line);border-radius:11px;background:var(--panel);padding:13px}
+.lc-h{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}.lc-h b{font-size:14px}
+.lc-cat{font-size:9px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:2px 7px;white-space:nowrap}
+.lc-int{color:#c4d2e0;font-size:12px;margin:0 0 8px;line-height:1.5}
+.lc-dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:11px}
+.lc-dl dt{color:var(--mut);font-weight:600}.lc-dl dd{margin:0;color:#b9c6d4}
 .hide{display:none}
 </style></head><body><div class="wrap">
 <header>
   <div class="logo">PHYSICAL AI <b>EXCHANGE</b></div>
-  <nav class="tabs"><a data-view="trade" class="on">Trade</a><a data-view="analytics">Analysis</a><a data-view="terminal">Sectors</a><a data-view="battle">Battlefield</a><a data-view="data">Data &amp; model</a></nav>
+  <nav class="tabs"><a data-view="trade" class="on">Trade</a><a data-view="analytics">Analysis</a><a data-view="learn">Strategies</a><a data-view="terminal">Sectors</a><a data-view="battle">Battlefield</a><a data-view="data">Data &amp; model</a></nav>
   <span class="pill live"><i></i>LIVE SIMULATION</span>
   <span class="badge" id="cond"></span>
   <span class="clock mono" id="clock"></span>
@@ -200,6 +207,8 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
     <div class="card"><h2>Movers &amp; breadth</h2><div id="an-movers" class="pad"></div></div>
   </div>
 </div>
+
+<div id="view-learn" class="hide"></div>
 
 <div id="view-terminal" class="hide">
 <div class="tape"><div class="track" id="tape"></div></div>
@@ -360,15 +369,22 @@ function updateTapeValues(){document.getElementById('tape').innerHTML=tapeHTML()
 
 // ---- strategies ----
 const STRATS={
-  equal:{name:'Equal weight',desc:'1/N baseline — no view, pure diversification.',w:()=>SEG.map(()=>1)},
-  momentum:{name:'Momentum / trend',desc:'Overweight the hottest, fastest segments — the time-series-momentum logic behind trend-following CTAs (buy what’s rising).',w:()=>{const mn=Math.min(...SEG.map(s=>s.disp));return SEG.map(s=>Math.pow(Math.max(0.05,(s.disp-mn)+0.3*s.act),1.5));}},
-  meanrev:{name:'Mean reversion',desc:'Overweight the coldest / most oversold segments, betting on reversal — the contrarian, stat-arb side.',w:()=>{const mx=Math.max(...SEG.map(s=>s.disp));return SEG.map(s=>Math.pow(Math.max(0.05,(mx-s.disp)+2),1.3));}},
-  factor:{name:'Factor tilt (value×quality)',desc:'Tilt toward active segments trading cheaper on valuation — a value/quality factor blend (smart beta).',w:()=>SEG.map(s=>(s.act+0.3)/(s.b_rate+0.4))},
-  riskparity:{name:'Risk parity',desc:'Weight inversely to volatility so every segment contributes equal risk — the Bridgewater All-Weather idea.',w:()=>SEG.map(s=>1/(Math.sqrt(s.sig2)*macroVol()+0.15))},
-  regime:{name:'Regime rotation',desc:'Macro-driven: in tightening / risk-off tilt to low-beta defensives; in easing / risk-on tilt to high-beta growth.',w:()=>{const bs=SEG.map(s=>s.b_rate+s.b_risk),m=bs.reduce((a,b)=>a+b,0)/bs.length,sd=Math.sqrt(bs.reduce((a,b)=>a+(b-m)*(b-m),0)/bs.length)||1,dir=macro.regime.conditions==='easing'?1:macro.regime.conditions==='tightening'?-1:0;return SEG.map((s,i)=>Math.exp(dir*1.2*((bs[i]-m)/sd)));}},
+  equal:{name:'Equal weight',cat:'Allocation',desc:'1/N baseline — no view, pure diversification.',intuition:'Spread capital evenly and make no forecast. A famously hard benchmark to beat.',analog:'DeMiguel–Garlappi–Uppal (2009): 1/N beats most optimized portfolios out-of-sample.',formula:'wᵢ = 1/N',works:'Broad, stable markets where forecasts add little.',fails:'When a few segments clearly dominate.'},
+  momentum:{name:'Momentum / trend',cat:'Trend',desc:'Overweight the hottest, fastest segments — the CTA staple.',intuition:'Winners keep winning; ride the trend.',analog:'AQR / Man AHL managed futures; Jegadeesh–Titman (1993).',formula:'wᵢ ∝ (tempᵢ − min) + activity',works:'Persistent trends and momentum regimes.',fails:'Sharp reversals and choppy tape.'},
+  meanrev:{name:'Mean reversion',cat:'Reversal',desc:'Overweight the coldest / most oversold segments.',intuition:'Stretched moves snap back; buy the losers.',analog:'Statistical-arbitrage desks; cointegration pairs.',formula:'wᵢ ∝ (max − tempᵢ)',works:'Range-bound, mean-reverting, high-vol markets.',fails:'Strong one-way trends.'},
+  dualmom:{name:'Dual momentum',cat:'Trend',desc:'Relative momentum with an absolute (trend) filter.',intuition:'Hold only what beats peers AND is itself rising; else sit out.',analog:'Gary Antonacci — relative + absolute momentum.',formula:'wᵢ ∝ momᵢ if tempᵢ>baseᵢ else ≈0',works:'Trends; cuts drawdowns vs plain momentum.',fails:'Whipsaws around the absolute threshold.'},
+  value:{name:'Value tilt',cat:'Factor',desc:'Buy cheaper segments that are still active.',intuition:'Pay less per unit of activity — the value premium.',analog:'Fama–French HML; AQR value.',formula:'wᵢ ∝ activity / valuation',works:'Mean-reverting, fundamentals-driven regimes.',fails:'Long growth-led "expensive-wins" runs.'},
+  quality:{name:'Quality',cat:'Factor',desc:'Overweight established, well-funded segments.',intuition:'Prefer proven, financed, validated names.',analog:'Novy-Marx profitability; MSCI Quality.',formula:'wᵢ ∝ priced/companies + capital share',works:'Risk-off and late-cycle markets.',fails:'Early risk-on dashes led by speculative names.'},
+  carry:{name:'Carry',cat:'Factor',desc:'Overweight the highest capital-inflow "yield".',intuition:'Earn the income of holding — fresh-capital flow as carry.',analog:'Koijen–Moskowitz–Pedersen–Vrugt; AQR carry.',formula:'wᵢ ∝ fresh-capital share',works:'Calm, risk-seeking environments.',fails:'Recessions / risk-off (carry unwinds hard).'},
+  lowvol:{name:'Low volatility',cat:'Defensive',desc:'Tilt to the lowest-volatility segments.',intuition:'Low-risk assets have historically out-returned high-risk ones (the anomaly).',analog:'Fischer Black (1972); MSCI Min-Vol; low-beta anomaly.',formula:'wᵢ ∝ 1/σᵢ^1.5',works:'Drawdowns and turbulent markets.',fails:'Strong bull phases led by high-beta names.'},
+  minvar:{name:'Minimum variance',cat:'Defensive',desc:'Concentrate in the lowest-variance segments.',intuition:'Minimise portfolio variance using second moments only.',analog:'Markowitz GMV; min xᵀΣx.',formula:'wᵢ ∝ 1/σᵢ²',works:'When variance is well estimated; stress periods.',fails:'Concentration risk; often only ties 1/N.'},
+  riskparity:{name:'Risk parity',cat:'Allocation',desc:'Inverse-vol so each segment adds equal risk.',intuition:'Balance risk, not dollars — the All-Weather idea.',analog:'Bridgewater All Weather; equal risk contribution.',formula:'wᵢ ∝ 1/σᵢ',works:'Across regimes; smooth risk-adjusted returns.',fails:'Correlated sell-offs; leverage dependence.'},
+  size:{name:'Size tilt',cat:'Factor',desc:'Overweight smaller (lower-valuation) segments.',intuition:'Smaller names carry a historical premium.',analog:'Fama–French SMB.',formula:'wᵢ ∝ 1/valuation',works:'Broad risk-on, small-cap-led rallies.',fails:'Flight-to-quality into mega names.'},
+  regime:{name:'Regime rotation',cat:'Tactical',desc:'Macro-driven defensive ↔ growth rotation.',intuition:'Risk-off → low-beta defensives; risk-on → high-beta growth.',analog:'Tactical sector rotation; regime-aware allocation.',formula:'wᵢ ∝ exp(±β·z), sign from macro conditions',works:'When the macro regime is clear and persistent.',fails:'Regime flips and false signals.'},
 };
+const SCAT={Trend:'#5aa9ff',Reversal:'#f2b705',Factor:'#34d399',Defensive:'#a78bfa',Allocation:'#64748b',Tactical:'#fb923c'};
 let strat='momentum';
-function stratWeights(){const raw=STRATS[strat].w(),tot=raw.reduce((a,b)=>a+b,0)||1;return SEG.map((s,i)=>({s,w:raw[i]/tot}));}
+function stratWeights(){const w=weightsFor(strat,SEG.map(s=>s.disp),SEG.map(s=>s.sig2),macroVol());return SEG.map((s,i)=>({s,w:w[i]}));}
 document.getElementById('stratbar').innerHTML=Object.keys(STRATS).map(k=>`<span class="sb${k==='momentum'?' on':''}" data-strat="${k}">${STRATS[k].name}</span>`).join('');
 document.querySelectorAll('[data-strat]').forEach(b=>b.addEventListener('click',()=>{strat=b.dataset.strat;document.querySelectorAll('[data-strat]').forEach(x=>x.classList.toggle('on',x===b));document.getElementById('strat-desc').textContent=STRATS[strat].desc;renderStrat();}));
 function renderStrat(){
@@ -395,14 +411,20 @@ function clock(){document.getElementById('clock').textContent=new Date().toLocal
 
 // ---- model battlefield ----
 const SCEN={base:{name:'Base field',f:null,drift:0,vm:1.0},rates:{name:'Rates +100bp',f:SHOCKS.rates.f,drift:-0.045,vm:1.15},riskoff:{name:'Risk-off',f:SHOCKS.riskoff.f,drift:-0.03,vm:1.6},credit:{name:'Credit crunch',f:SHOCKS.credit.f,drift:-0.05,vm:1.35},meltup:{name:'AI melt-up',f:SHOCKS.meltup.f,drift:0.06,vm:0.8}};
-let scen='base';
-function weightsFor(k,X,sig2,vm){const n=SEG.length;let raw;
-  if(k==='equal')raw=X.map(()=>1);
-  else if(k==='momentum'){const mn=Math.min(...X);raw=X.map((x,i)=>Math.pow(Math.max(0.05,(x-mn)+0.3*SEG[i].act),1.5));}
+let scen='base',simConditions=null;
+function weightsFor(k,X,sig2,vm){const n=SEG.length,vol=i=>Math.sqrt(sig2[i])*vm;let raw;
+  if(k==='momentum'){const mn=Math.min(...X);raw=X.map((x,i)=>Math.pow(Math.max(0.05,(x-mn)+0.3*SEG[i].act),1.5));}
   else if(k==='meanrev'){const mx=Math.max(...X);raw=X.map(x=>Math.pow(Math.max(0.05,(mx-x)+2),1.3));}
-  else if(k==='factor')raw=SEG.map(s=>(s.act+0.3)/(s.b_rate+0.4));
-  else if(k==='riskparity')raw=sig2.map(s2=>1/(Math.sqrt(s2)*vm+0.15));
-  else{const bs=SEG.map(s=>s.b_rate+s.b_risk),m=bs.reduce((a,b)=>a+b,0)/n,sd=Math.sqrt(bs.reduce((a,b)=>a+(b-m)*(b-m),0)/n)||1,dir=scen==='meltup'?1:scen==='base'?0:-1;raw=bs.map(b=>Math.exp(dir*1.2*((b-m)/sd)));}
+  else if(k==='dualmom'){const mn=Math.min(...X);raw=X.map((x,i)=>x>SEG[i].base?Math.pow(Math.max(0.05,(x-mn)+0.3*SEG[i].act),1.4):0.02);}
+  else if(k==='value')raw=SEG.map(s=>(s.act+0.3)/(s.b_rate+0.4));
+  else if(k==='quality')raw=SEG.map(s=>(s.priced/Math.max(1,s.cos))+0.15+0.004*s.share);
+  else if(k==='carry')raw=SEG.map(s=>(s.fresh/100)+0.08);
+  else if(k==='lowvol')raw=X.map((x,i)=>1/Math.pow(vol(i)+0.1,1.5));
+  else if(k==='minvar')raw=X.map((x,i)=>1/(sig2[i]*vm*vm+0.02));
+  else if(k==='riskparity')raw=X.map((x,i)=>1/(vol(i)+0.15));
+  else if(k==='size')raw=SEG.map(s=>1/(s.b_rate+0.3));
+  else if(k==='regime'){const cond=simConditions||macro.regime.conditions,bs=SEG.map(s=>s.b_rate+s.b_risk),m=bs.reduce((a,b)=>a+b,0)/n,sd=Math.sqrt(bs.reduce((a,b)=>a+(b-m)*(b-m),0)/n)||1,dir=cond==='easing'?1:cond==='tightening'?-1:0;raw=bs.map(b=>Math.exp(dir*1.2*((b-m)/sd)));}
+  else raw=X.map(()=>1);
   const t=raw.reduce((a,b)=>a+b,0)||1;return raw.map(x=>x/t);}
 function simAndScore(fair0,drift,vm,T){const n=SEG.length,ks=Object.keys(STRATS),TC=0.0015;
   let X=fair0.slice(),fair=fair0.slice(),sig2=SEG.map(()=>0.25),lr=SEG.map(()=>0);
@@ -414,9 +436,10 @@ function simAndScore(fair0,drift,vm,T){const n=SEG.length,ks=Object.keys(STRATS)
     let cum=1,peak=1,dd=0;a.forEach(rr=>{cum*=1+rr;peak=Math.max(peak,cum);dd=Math.min(dd,cum/peak-1);});
     out[k]={sharpe:mean/sd*Math.sqrt(T),ret:cum-1,vol:sd*Math.sqrt(T),dd};});return out;}
 function runTournament(){const sc=SCEN[scen],fair0=SEG.map(s=>sc.f?clamp(s.base+shockEffect(s,sc.f),2,100):s.base);
+  simConditions=scen==='base'?'neutral':scen==='meltup'?'easing':'tightening';
   const K=50,ks=Object.keys(STRATS),agg={};ks.forEach(k=>agg[k]={sharpe:0,ret:0,vol:0,dd:0,wins:0});
   for(let p=0;p<K;p++){const o=simAndScore(fair0,sc.drift,sc.vm,120);let best=-1e9,bk=null;ks.forEach(k=>{agg[k].sharpe+=o[k].sharpe;agg[k].ret+=o[k].ret;agg[k].vol+=o[k].vol;agg[k].dd+=o[k].dd;if(o[k].sharpe>best){best=o[k].sharpe;bk=k;}});if(bk)agg[bk].wins++;}
-  ks.forEach(k=>{agg[k].sharpe/=K;agg[k].ret/=K;agg[k].vol/=K;agg[k].dd/=K;agg[k].winrate=agg[k].wins/K;});return agg;}
+  ks.forEach(k=>{agg[k].sharpe/=K;agg[k].ret/=K;agg[k].vol/=K;agg[k].dd/=K;agg[k].winrate=agg[k].wins/K;});simConditions=null;return agg;}
 function runAndRenderBattle(){
   document.getElementById('scenbar').innerHTML=Object.keys(SCEN).map(k=>`<span class="sb${k===scen?' on':''}" data-scen="${k}">${SCEN[k].name}</span>`).join('')+'<span class="sb" id="bf-run" style="border-color:var(--acc);color:var(--acc)">↻ Run again</span>';
   document.querySelectorAll('[data-scen]').forEach(b=>b.addEventListener('click',()=>{scen=b.dataset.scen;runAndRenderBattle();}));
@@ -536,6 +559,7 @@ function initTrade(){renderTradeStatic();
   document.getElementById('tr-qty').addEventListener('input',renderTrade);
   document.getElementById('tr-place').addEventListener('click',placeOrder);
   document.getElementById('tr-lev').addEventListener('change',e=>{LEV=+e.target.value;renderTrade();});
+  document.getElementById('tr-autostrat').innerHTML=Object.keys(STRATS).map(k=>`<option value="${k}">${STRATS[k].name}</option>`).join('');document.getElementById('tr-autostrat').value='momentum';
   document.getElementById('tr-autostrat').addEventListener('change',e=>autoStrat=e.target.value);
   document.getElementById('tr-autobtn').addEventListener('click',e=>{autoOn=!autoOn;e.target.textContent='Auto-trade: '+(autoOn?'ON':'OFF');e.target.classList.toggle('on',autoOn);toast(autoOn?'Autopilot ON · '+autoStrat:'Autopilot OFF');if(autoOn){autoCtr=0;autopilot();renderTrade();}});
   document.getElementById('tr-export').addEventListener('click',exportTrades);
@@ -547,8 +571,11 @@ function renderAnalytics(){const mk=marks(),eq0=START_CASH;
   document.getElementById('an-curve').innerHTML=`<polyline points="${pts}" fill="none" stroke="${mk.eq>=eq0?'var(--up)':'var(--dn)'}" stroke-width="1.6"/>`;
   const unreal=Object.values(positions).reduce((a,p)=>{if(!p.qty)return a;const px=(tbyS[p.sym]||{px:p.avg}).px;return a+(px-p.avg)*p.qty;},0);
   const totPnl=mk.eq-eq0,wr=nTrades?Math.round(nWins/nTrades*100):0,ps=v=>(v>=0?'+':'')+fUSD(v);
+  const rr=[];for(let i=1;i<eh.length;i++)rr.push(eh[i]/eh[i-1]-1);
+  const mn2=rr.length?rr.reduce((a,b)=>a+b,0)/rr.length:0,sd2=rr.length?Math.sqrt(rr.reduce((a,b)=>a+(b-mn2)*(b-mn2),0)/rr.length):0,sharpe=sd2?mn2/sd2*Math.sqrt(rr.length):0;
+  let pk=eh[0]||eq0,mdd=0;eh.forEach(v=>{pk=Math.max(pk,v);mdd=Math.min(mdd,v/pk-1);});
   document.getElementById('an-head').textContent='· start $'+eq0.toLocaleString()+' · lev '+LEV+'×'+(autoOn?' · autopilot '+autoStrat:'');
-  const S=[['Equity',fUSD(mk.eq)],['Total P&L',ps(totPnl)],['Realized',ps(realizedTotal)],['Unrealized',ps(unreal)],['Closed trades',nTrades],['Win rate',wr+'%'],['Gross exp',(mk.gross/(mk.eq||1)).toFixed(2)+'×'],['Net exp',(mk.net/(mk.eq||1)).toFixed(2)+'×']];
+  const S=[['Equity',fUSD(mk.eq)],['Total P&L',ps(totPnl)],['Realized',ps(realizedTotal)],['Unrealized',ps(unreal)],['Sharpe',sharpe.toFixed(2)],['Max drawdown',(mdd*100).toFixed(1)+'%'],['Closed trades',nTrades],['Win rate',wr+'%'],['Gross exp',(mk.gross/(mk.eq||1)).toFixed(2)+'×'],['Net exp',(mk.net/(mk.eq||1)).toFixed(2)+'×']];
   document.getElementById('an-stats').innerHTML=S.map(s=>`<div class="m"><div class="k">${s[0]}</div><div class="v mono" style="font-size:14px">${esc(String(s[1]))}</div></div>`).join('');
   const exp={};SEG.forEach(s=>exp[s.id]=0);Object.values(positions).forEach(p=>{if(!p.qty)return;exp[p.g]=(exp[p.g]||0)+p.qty*(tbyS[p.sym]||{px:p.avg}).px;});
   const mxe=Math.max(1,...Object.values(exp).map(Math.abs));
@@ -577,11 +604,17 @@ function renderData(){
   document.getElementById('strattbl').innerHTML='<tbody>'+Object.keys(STRATS).map(k=>`<tr><td><b>${esc(STRATS[k].name)}</b></td><td style="text-align:left">${esc(STRATS[k].desc)}</td></tr>`).join('')+'</tbody>';
 }
 
-const VIEWS=['trade','analytics','terminal','battle','data'];
+const VIEWS=['trade','analytics','learn','terminal','battle','data'];
+function renderLearn(){const cats=['Trend','Reversal','Factor','Defensive','Allocation','Tactical'],byc={};cats.forEach(c=>byc[c]=[]);
+  Object.entries(STRATS).forEach(([k,s])=>byc[s.cat].push(s));
+  let h='<p style="color:#c4d2e0;margin:14px 0 10px">A working library of the main systematic strategies — how each reads the market, the firms and research behind it, and when it wins or breaks. Every one runs live in the <b>Sectors</b> strategy desk, the <b>Autopilot</b> and the <b>Battlefield</b>. Our own model enters once this groundwork is in place.</p>';
+  cats.forEach(c=>{if(!byc[c].length)return;h+=`<div class="sect"><h2><span class="dot" style="background:${SCAT[c]}"></span>${c}</h2><div class="learn-grid">`+byc[c].map(s=>`<div class="lcard"><div class="lc-h"><b>${esc(s.name)}</b><span class="lc-cat" style="color:${SCAT[c]};border-color:${SCAT[c]}55">${c}</span></div><p class="lc-int">${esc(s.intuition)}</p><dl class="lc-dl"><dt>Signal</dt><dd class="mono">${esc(s.formula)}</dd><dt>Real-world</dt><dd>${esc(s.analog)}</dd><dt>Works</dt><dd>${esc(s.works)}</dd><dt>Fails</dt><dd>${esc(s.fails)}</dd></dl></div>`).join('')+'</div></div>';});
+  h+='<div class="sect"><div class="lcard" style="border-color:var(--acc)"><div class="lc-h"><b>Our model · coming</b><span class="lc-cat" style="color:var(--acc);border-color:#2a4a6a">Proprietary</span></div><p class="lc-int">Once this learning groundwork is in place, our own model and strategy enter the Battlefield and Autopilot — benchmarked head-to-head against the field above.</p></div></div>';
+  document.getElementById('view-learn').innerHTML=h;}
 document.querySelectorAll('.tabs a').forEach(a=>a.addEventListener('click',()=>{
   document.querySelectorAll('.tabs a').forEach(x=>x.classList.toggle('on',x===a));const v=a.dataset.view;
   VIEWS.forEach(x=>document.getElementById('view-'+x).classList.toggle('hide',x!==v));
-  if(v==='battle')runAndRenderBattle();if(v==='analytics')renderAnalytics();}));
+  if(v==='battle')runAndRenderBattle();if(v==='analytics')renderAnalytics();if(v==='learn')renderLearn();}));
 document.querySelectorAll('[data-shock]').forEach(b=>b.addEventListener('click',()=>applyShock(b.dataset.shock)));
 document.getElementById('asof').textContent='as of '+EX.as_of;
 const foot='Prices are an Ornstein–Uhlenbeck + GARCH + jump simulation around each segment’s field value — a <b>sandbox</b>, not real-time trading or a forecast. Shocks re-rate via the factor-beta model (Data &amp; model tab). Strategy overlays are standard systematic methods computed live. Data: Physical AI Atlas + field.json + macro (FRED).';
