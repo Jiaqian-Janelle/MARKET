@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-15",
 "audit_as_of": "2026-12-15T14:51:29Z",
-"refreshed": "2026-12-15T12:14:44Z",
+"refreshed": "2026-12-15T15:56:40Z",
 "reviewed": "2026-12-06",
-"events": 281,
+"events": 311,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -1264,6 +1264,58 @@
 ],
 "feed": [
 {
+"t": "China's Unitree Robotics to Put Up to 3.5 Billion Yuan of Idle IPO Proceeds Into Principal-Protected Cash Management Products",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43eHRHcGtnZUlxWl9QQ1VFdDJwNDBseXR1cE9zMEtvbTZ1U2ZIZHFKcElaczc0S0ZzLW1FeFNvM3E3VGVNWEpvTHE3MDBxcjNUNnYyTVpPZEFacnlSMjJvcm5WWTlJTThDWDVpOEZuRTNjakp1UGc?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ipo",
+"c": [
+"c-unitree-robotics"
+]
+},
+{
+"t": "Can Agility Robotics (NASDAQ:AGLT) Sustain a 23.51% Weekly Climb After Its Nasdaq Listing?",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3QzYUFCc2pDX1hVWnpGUGhDSlI0WENVNkUzZXpVenQzM2NNNVhKMXdVZUZtZkNGVlp2a1Q2ZzE2ekkxei1feF80dVdWT1hCT0JXSnBsWWNxNmJLLUVNZDRJY1JxRGJWakwwelMtT0FyRDFOWm4yTktfWmZWWkRkdVQzWkFGQlB4eXRibjVwWEpsMHVaNXltTEcxRFFScmJpNUdqd3BteEdGRnlETUQ1LTdUZ1NrVjhVXzF3?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ipo",
+"c": [
+"c-agility-robotics"
+]
+},
+{
+"t": "ALLEX-02: Mobile humanoid robot that can lift 66 pounds to debut at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdGFBRGxLRG80bjBndFZpYXpsdjlWMEVOY251S2N5cTduUzh6VXdMSW1KV29NRXJHWng1WnBMUHpiN0xtQ3laZjNyVGw3eUd0ckFBYTFDb294UEdxaWRwWXNfZ0VtS0JQaWJJRkcwN3QtQ0pud0RTMm5wbjFpZ1dWQ3IxM3ZvSXhqTVVhV0E3WHdFQQ?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+"u": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+"s": "Crunchbase News",
+"d": "2026-12-15",
+"k": "shutdown",
+"c": [
+"c-anthropic"
+]
+},
+{
+"t": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+"u": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-15",
+"k": "news",
+"c": [
+"c-foundation",
+"c-humanoid-skl-robotics",
+"c-physical-intelligence"
+]
+},
+{
 "t": "China's Seres hits limit-up in afternoon trading as physical AI brand AIROB debut ignites humanoid robot sector",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQ01kUFROVUo5V1pXVy1PN0d3SjlDS1NxUGtmd2lzRjlXdHFkN1F4TU9kV0FocnIwdG82Unp6WTh1cXBlWnhSZFc0WHVzazkwbTFPY3hTTlhhdDhGRTN0a3U3STNyZnZvUWNQVWhpWEFsUEREZHc?oc=5",
 "s": "Google News",
@@ -1271,6 +1323,16 @@
 "k": "ipo",
 "c": [
 "c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Iranian Army spokesman : US era of domination in West Asia is over",
+"u": "https://www.presstv.co.uk/Detail/2026/12/15/783204/iranian-army-us-era-of-domination-in-west-asia-is-over",
+"s": "presstv.co.uk",
+"d": "2026-12-15",
+"k": "news",
+"c": [
+"c-ouster"
 ]
 },
 {
@@ -1324,8 +1386,248 @@
 ]
 },
 {
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://y100.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "y100.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://real923la.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "real923la.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://big1065.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "big1065.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://alt987fm.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "alt987fm.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://realradio.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "realradio.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://933theeagle.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "933theeagle.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://q106.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "q106.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://1025wynr.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "1025wynr.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://z106.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "z106.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://kixcountry929.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "kixcountry929.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://95wxtk.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "95wxtk.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://1015theriver.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "1015theriver.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://kissfm1071.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "kissfm1071.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://wilm.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "wilm.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://wheb.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "wheb.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://961wtth.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "961wtth.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://us97.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "us97.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://gatorrocks.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "gatorrocks.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://tcrcountry.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "tcrcountry.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://newsradio1410.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "newsradio1410.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://1051thewolf.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "1051thewolf.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://wsslfm.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "wsslfm.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://590kqnt.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "590kqnt.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
 "t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
 "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNzg5Zmxmam9lVDRLYmJZalZucW43dEdCWDZ6bmNDNmltNHBzODYxN0ozNnRJTUhuMXpoclhsUEtmOHpIc25FdEVuOUJOZmx0RUhKN3d1b2l4RlI3OUV6T0g2Z3ZyNDVEUzlNc2FFQ0pXWFJHdzFGUHBFRUtHWFZBNWtHOTgwU0ZmbzJqSzQ4X212dXNOQmZVSHQwWlRMTC1MaVpvMDd3SW9zUnRtVDg5VVdB?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnFBaGNsYml4N1JmV0g4Vi0yRWt1RkNVdDZnVEpIbnI3M3RuMk5JWEZ0cW9UVHpwRTdnMDNTek43NjFxRVJfbGh5MHZDVVc0SnQwemtJM04wRFFKZW44YzVIcjN5Wm9XcFBHMm5fRE0wS0NrdGNhd1ZURDBwUTFhcE9VWjdOQ3ZqT09mc2w4MmNrVlpOcENNUmE2MVl6aTNfYy0yNUZn?oc=5",
 "s": "Google News",
 "d": "2026-12-14",
 "k": "ipo",
@@ -2987,310 +3289,6 @@
 "c": [
 "c-amd",
 "c-nvidia"
-]
-},
-{
-"t": "AMD Acquires Robotec.ai to Expand Robotics Simulation Capabilities",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdEdzMldPS29BejFmUXpqT2lLOXRaX0dXeUIwaFUyTVZyRXY1bm5VQ2g3SkhtODVmcmZQOENVdngyUFNGWmtOenh2bmY2MTg2R2NHNTh1UUhJanJrNERSWmxUWHd1MmlPVWVBMWZlWHJFMWpRNVpHNERmSjE3WDdaQUkwOTR3M0xTejFuZTBZdUpiWWFPdE1jQlJ6anZtaWU2SnNXcHYxVQ?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd"
-]
-},
-{
-"t": "Cognex completes RealSense acquisition to expand 3D robotic vision",
-"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM0luczQ0VWtoY0pZcS1wNFV6Q3lKNDhBamIxQ0Q3cmhrS0xYV3VrZUxTNmhsQ1RCOVM1WjU5d19PajV4OWRyYm1OMzlBb0VSeFAxZGJKLXlMaWVVN21DTDdRRmdqeHA2QkJHS3d0V1BwcFEtYnZnMUwtb2ZCTUdFTE1KeHRheGFVZUs2dnp4djZneF9ZNzE5bUsyR1k1QQ?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-realsense"
-]
-},
-{
-"t": "AMD Acquires Poland-Based Robot Simulation Firm Robotec.ai to Strengthen Physical AI Foundation",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nX3N6S2ZUc3o5bkRld3NNSFNXYXQ3dk4zT0huY1B2eUxnVV9oTHoyT3JiYWhmcVd2eEEzR0lTcFVCU1d4SkFDWUZvZ2dnT3dEbWlrNHR5SWhOUTV0eWNtb0hFbFBiS0R3Q05Pa1hZNUhXcVhVX2c?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd",
-"c-foundation"
-]
-},
-{
-"t": "DeepSeek takes stake in Shanghai robotics startup",
-"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZnlQZnU1dGNOekpzbDR6LUlOZ2tLY09VOW5aYjA4ZnFqOUIyTUhrQnZSOEVXWU5ua0toZGNHWEVRYXVWMG1YLTd4QkZoWkZBRnZUS29uc1pFM253TnpMTy02Umh1Q3k4WXRrc1l5SlVkYXRIcld6MEhKclVWdm5XNXg1NjROWlpxckE?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-deepseek"
-]
-},
-{
-"t": "AMD buys Warsaw robot-simulation startup Robotec.ai after World Labs",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQmtVUTlNbXlST2FtcDJBWEtlLWNYekJQbERIMXd2TjRPcEh2b1dIUi1sYTVJZkhGdnZjbHhzODFLQjZjN29UaXhMUkwxckhsUk1vQjE0SnIyeF9GQTdmQ3ZCdnJ0elBLdTJvLW1iLTY5QzR3T216cTlJbHlWR3VHdHgzOU5iNzZTd0FkdlJ4TThqZw?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd",
-"c-world-labs"
-]
-},
-{
-"t": "AMD acquires Robotec.ai, bringing robot simulation in-house as it takes on NVIDIA in physical AI",
-"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PdFJmblh2SWx5MXFrZjh6WGstV0dfRExCbnF5MzVYM3pEeXNzeUhacGFiLTl6R1BzbFEyVU04Y2lRV2xuaHJxOGRjOE9OQVBWODVkM1VyVldmbm5Ib1JwQmpMVU05R05vMG1KLW5VbUp6bzBiN1JmaHlnNjk?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd",
-"c-nvidia"
-]
-},
-{
-"t": "Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
-"u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNRnFHajI2NlhhbTRfNHBIX3JkVEhLTkN2U1V5TlpwU2gyZW93WWtoU0dzT094cmlhVEZPcDhwZWxyWUIzY2pQLXBXbkJuV21McVoxRE1QS3hwWFRSNmthZGVkbUxGTFhianlXR1EzX3BTbWFwNzUwNWlzN0h0VVNuV1l3ZXlPVWtCd2s0aEFJZ1RtanIybHJ6YlNvN25qWE9KVHZVWTY1Q3h4WVBkWUFJZG9zbVRiSDZ1M2pnS0kxdHZETzhVSHlKY2dQa0MxMG5XMWh3MWxmajcySktrX3EybzlEdWtYWldHbERoZzlDRDZFbm93R2s2cmF5Zlh5dGZ4Z3YxeDc0MDVRcVRnYnc?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd"
-]
-},
-{
-"t": "Airshow China: Robot wolves and humanoid soldiers make debut",
-"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOTRRdHJhZ1BVSFFmV214TjFGSGphT2xfNWh4eWtCZk9fTXplZldoVkRVWEJ4anVmZmpaaEhFVFo4bGEtWjlVUU1McXpVMjZCTTR2ZEdVT19oVnJnUzNlYzJLa0hXQ0x5MDhvRHhkQXdVSmtQdEJVS1JhdzJWOUJrLWJ4WGU1NkxrN0szbWo5STJyVUthZlBkNzBRSnlhaU4zalc0VWlXQ25vUnpZODB4WUoyZDNRdWVHU1pYcXpBcFlSdw?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Merger talks over, Tesla bets on its bipedal humanoid puppet as 'the future'",
-"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON1dVcTNCQ1RhVzFlbUxNSUZxNjQwZU9jU3FsLVpYb3lYYmpKSm8xRWZLTm56Uzl2NHZDVmZ1VXJqYS1hdEd5RmVPNU05TmRIUlBtVV8wZWZsTl9sdnlCenFDX3AzR1dqejlyRms3a3VUQnZEYXFpSTJfcTkyeHdBaTVPd9IBiAFBVV95cUxQeVh3RS1vYnhDYnlKZXF4ZlFoSTdFN1lISm80VXk4TFEybmU3Nzd0eC1BOVNqdWJJSWhWTlc1ZHgzVHhsUzVDRTlqay1zdC1YckYzQlR3TUVZUzFBbjgxelFXa3k5Nk9qM0xjR29aanhsTE5qZHVJazZEaS0xTUE5WE01Mm5US05n?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "SK hynix Inc. filed SEC Form 6-K",
-"u": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526490199/0001193125-26-490199-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-08",
-"k": "filing",
-"c": [
-"c-sk-hynix"
-]
-},
-{
-"t": "ELBIT SYSTEMS LTD filed SEC Form 6-K",
-"u": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005574/0001178913-26-005574-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-08",
-"k": "filing",
-"c": [
-"c-elbit-systems"
-]
-},
-{
-"t": "Symbotic Inc. filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000053/0001837240-26-000053-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-08",
-"k": "filing",
-"c": [
-"c-symbotic"
-]
-},
-{
-"t": "ALBEMARLE CORP filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000136/0000915913-26-000136-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-07",
-"k": "filing",
-"c": [
-"c-albemarle"
-]
-},
-{
-"t": "AMD acquires robotics simulation developer Robotec.ai",
-"u": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
-"s": "The Robot Report",
-"d": "2026-12-07",
-"k": "ma",
-"c": [
-"c-amd"
-]
-},
-{
-"t": "AMD Acquires Robotec.AI to Expand Robotics Simulation Tools",
-"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUE43UFpIc1hqNmJobXBPazF1NC1qcXhYMzJZM2Fjc0NYMzVVQ0FrazZ6SkEzcnZSdkdkMVpPQTJ5ZU5WTDVrLTlORXgta1lnNlZfcDNEcHEtOE5hNlZpa1ZOaWdMcGMxRnVydDdwOHhZYzdnVG5nNDVjS184ZVJtdXBLUFI2NTNiX0k5end6czVuRkZJSWtTeVpacnRoejNWS0xOdmxNNkxOZjVpZVZhZjN2WkxMRXZ3WEZETWdydw?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ma",
-"c": [
-"c-amd"
-]
-},
-{
-"t": "AMD acquires Robotec.AI to expand robotic simulation tools",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RRDFYR1RtZTIyR25WMm5xMWRiRDRrZ1lWS2poXzBfTDlqUnpRVkNxVmlKdU1yT3Yxc1dtakpLS1NBaWtfZ2d0WEJCU1VOX0pFby03NDk3TThQQnc?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ma",
-"c": [
-"c-amd"
-]
-},
-{
-"t": "AMD says it has acquired robotics simulation specialist Robotec.ai",
-"u": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBjVFcyVThDRWJfOVQ2REotdWI1WFdycVl1MHRVZDZkYXhpbW04dUtBVUc1aGJZMWdHdXZPeUFkNmhMNFlE?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ma",
-"c": [
-"c-amd"
-]
-},
-{
-"t": "China Physical AI Roundup: AgiBot Reportedly Raises Billions of Yuan at $9B Valuation, Plus Simate's $100M and Microintelligence's $58M IPO",
-"u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaDhTTDZ3TmRQSncxeVRVZlNwRXcxbkhES0NfMGZxdXdkbnZYdXBmZ1ZuVWRTcHlDRmVCdmJWakJ4NzhBRGJJNUFZZ2g4SVdKNFI5MjI5RjZzZVVEYi1La0VoNjlRNi1nUTdHdFBUdW9BOE5IbFUtRlZXWmp2S0xXMEYwVndTaHZFQkhRZ2lDQVZwelU4cmVCNG4xdWhmaEZIN2p6SnlkS1BzbGJnUTdoaFY0Y0VEbWp3eVZ4aVpkcjA1ZV9feWo1WUh2MTU2SEZxTl9HeE1xQXdNYzY2MVd4OEVJclpCaVdmUDU0OWhYQjItRHZzM2dOd2NLVTZpTzg?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "funding",
-"c": [
-"c-agibot"
-]
-},
-{
-"t": "Robot wolves, humanoid soldiers make debut at 16th Airshow China",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcXJELW94UEdwM1NBMTBHX1pyanZlWXh5dU1GdGV0N0dTYmc2MEFHT3lSLS1pbHZ0RkNOWWdWVzFYMmlwNFRwdF9SVEZ0bTRlRTNia3NhTV9uYTVGUnJTN3g5enQwcm9jNFNzT1ZEcldFSVh6TGp4d1dPLTVHalBXaWl2MHdOLTNNckJTbDVfUWhuWEZYWXhmd2tlYkNVVjdTVk1wZWVxUE1HTGh3MHFBejJVaGNWdw?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "FORT Robotics names post-merger board ahead of Nasdaq listing By Investing.com",
-"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMndYbUJWZURMRGh1YTh5T3ZfdzVWaklsQzVjSmRFekpWN0l2MExVYWtmRHBhZ2VBUC1GWWpzWld6NnNVRWpWTld3RDZzdTc3MXI1OFJ5ak0zVnJ3bmJDek1qOWVjZUc1akdMMm52bmc3TWxROFE0M05NSHNxVHdDQUh2VWtpTWxIcTZLT2h6bDlzRy1IZE1vZGNKVGxHLXpxeFlqZlRfZ2tRYWpBVXA4T2t5QlFURkRaSmljNlZn?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ma",
-"c": [
-"c-fort-robotics"
-]
-},
-{
-"t": "FORT Robotics Announces New Board Members Ahead of Public Listing",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS2pWZzZ1M0ppZEdLb3ZxczBlT24tT2FvQ0pTX0J6T0Y1U041SUhOYzZEdHNqZVV1OGQxOFJtNXN1eGlETERhZE5VaDhHMVhhanBCUEw0eS1MSGVrMmlGeDBoRFdRRXRVRlAwa0NQOHVWSXYtRUkxMHZGTjRHSjJRR1FVNnVuM3BsRG1qLXN6b3Vxako4S0t2akxjM2E5ckpLMUFFY09oejVtNUZJ?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ipo",
-"c": [
-"c-fort-robotics"
-]
-},
-{
-"t": "Chinese-made humanoid robot soldiers make debut at Airshow China",
-"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwWlV1S2h0aXBnY3lTbFBKMTZWY0dZbHE2QXNxOFNqbjlXaGxJZF9EbUFBWVdRcEZjYWRWbF9kUndDX0JXNl9IMXlkTEI0Vkh6QlVQS2oyaWNhTmdSN3BDZnVkVEpabktvSGtLa0tHQUJCdUNYV2llOVZrZlA?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "FORT Robotics Announces New Board Members Ahead of Public Listing",
-"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUy1jaFE4SWtMMXA3OFU2ODY0TGRRNEFpbkl5OXZnQ29Ycm5tc0p2QjdqN2FrV01Vb051VjJHSTZ0NHl0LTFCY1J2YmtLRnB6cnNfOXI1emVZblRJWkU4N3FmUE1wSGRQVjNmX2ZyVnR1TW9xMWpVQk42MmF2THMyemhKRDI4WGQ3STZmc3d3Z2RWaG1vS1VIaHhsNG9PWVQ1eFltX3ktWlE1OXhDSDNvLVBnSnZQUEpNd3dtXzRKWnBNUWR0NHR5dWhFbmozVDkwTjdReXJn0gHbAUFVX3lxTE5DUmY2N1NkZmFULU1Id1NVWnVPNzFPMzVKQ19nNUFURDVBemkxcXl1N2lNZmRVd3pJRVotX0w0VkFsVlhlT1I5aHA1V1gzRmZTYWFta3ltTFNmOWJRZUp6bFlpaGUxaHlmYm5tQWUtQ1JrQ3YzZ0RRdXprb09nTnFiX0hUTFJpUDhVd1ppRHJmam1YZGtqSVBNNko0SGJIVmltVGVsc0VqSXRweFJBV0FPSG92czVOVmt5d1dSc0IxQXAxanltajNoWjNfSjVzX2ZWZnRPX1dVejIzMA?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ipo",
-"c": [
-"c-fort-robotics"
-]
-},
-{
-"t": "FORT Robotics names post-merger board ahead of Nasdaq listing By Investing.com",
-"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTHVRZU92SFpWQ1M4YnR2NDBsbXcwMHdYVzdpUG5ldExiNVBvcmhNNFJWOGdUWWhmcU1ZclE5OWlNRDFSam16aHhYRWtPZ2prU2stZnZFVmtIS1Z3M1ZyeVVva2pZcWVpYXFQOXZDWFdLXzdzZGh0SWFKRDZnc1ZXMXFHWWpiVTIzWVBJcjlGLUtYbV9EN3NXdnJjWVQxZzhtU0M2cDJKeXExRS1sV2E0cXZPaTJZS3JaYTRhbXdR?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ma",
-"c": [
-"c-fort-robotics"
-]
-},
-{
-"t": "FORT Robotics names new board members ahead of Nasdaq listing",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMjVOcjU2UlAzRjhhVWdsVnhHQThXaGFKWkZkaEtTNWZUQjR4LV9LN1h2TWtidTZQYnZsOHJKTWdNVmhkSG1wUHJUUXBpMUp3X1k0bTNjT1JzY1czZVhtVzBSckprRXUzLWZZSTNEdWg3ZG95TlRidW9vS2I4NUtQMXhTd3p5ZXh1YXZfV2dkUTdwWG1odG9uN21tR1gxT2FLc1UtZWd0a0dKdmVVR01yU2RFNmRiQ2dCaWJr?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ipo",
-"c": [
-"c-fort-robotics"
-]
-},
-{
-"t": "FORT Robotics Announces New Board Members Ahead of Public Listing",
-"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaFRIWm1fTVRVRWRZVmJlREItR1hib0F4WURmWmpnSWJmQkQxY2lCWC1BODJlaXlXb0FUeWF5QlNGYVRwWXRUdndOdjExUGtTSUg5Q1VkWFBHODJmeklQRy1zSTVLa29vZFhqU2JpUzl4a1NKS1U1ZVBLaGRRZFl3NFg5R2wtdFhrQXlFX0Ztd0VfVXpJbUtsWE5VTEFFaWVETnVJ?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ipo",
-"c": [
-"c-fort-robotics"
-]
-},
-{
-"t": "Diese Aktie steigt : +56 % in einer Woche und Armee - Aufträge aus Korea !",
-"u": "https://www.boersennews.de/nachrichten/partner/mediafeed/diese-aktie-steigt-56-in-einer-woche-und-armee-auftraege-aus-korea/5381293/",
-"s": "boersennews.de",
-"d": "2026-12-07",
-"k": "news",
-"c": [
-"c-runway"
-]
-},
-{
-"t": "How Silicon Valley is tethered to China  Robot Valley",
-"u": "https://www.latimes.com/business/story/2026-12-07/how-silicon-valley-is-tethered-to-chinas-robot-valley",
-"s": "latimes.com",
-"d": "2026-12-07",
-"k": "news",
-"c": [
-"c-encord",
-"c-nvidia"
-]
-},
-{
-"t": "Path Robotics announces $300 million Series E Financing at $2.45 billion valuation to scale physical AI for manufacturing",
-"u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOSF9BUjJKN01FS2pyOGY4RkVBLU1UNnVCR3dmYmlWQl9FUlEzVXV2QjVGYXVhSUdXa29LNlp1VE0xLW5JNjJ0U0tLVEJMUTJwTzFWczJfdFRtLVluaFdGSFRIYUs0REtKQS1MSnozcTUzMlV2OWl1R1ZKM2daVTMtay1WV3I0aTBBTUEyWmw5OU4wQWRiQzNhdU1raDBqb0RXcXhubmtqT2hwNjc4Vk1FVDBvd3RxaEI5bkhxZ2pka05zVmt3aE5tZjY5ZFBaNS1IVEVnUkFBbmNjWllpZUx6eGlPdjhVdGs4SkJXUXNSV1g3Z0s1Z213YnNrenVMcktZV0pLNmh3TmRwT0dzREVXX1JLRQ?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "funding",
-"c": [
-"c-path-robotics"
-]
-},
-{
-"t": "COHERENT CORP. filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/0001193125-26-489658-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-07",
-"k": "filing",
-"c": [
-"c-coherent"
 ]
 },
 {
@@ -6002,6 +6000,38 @@
 ],
 "candidates": [
 {
+"t": "China's Tianma Intelligent Control to Acquire 8% Stake in 58 Intelligent via State Fund Consortium, Entering Embodied Intelligence Sector",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1taTlwZTZJYkxEUGR2OVFBTFZNdFZvWTBXdERoS3BlVDNNMDB1N0h2MGtaTmZ2NXMtTmJJUmxHTEFBWl9WT1gzVXdNdHR6b0d6NHpVVjdtUlZaX3pKLW9UYkhlSFk0ekVzMGdrdGVGREtNdnc1VlE?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ma",
+"c": []
+},
+{
+"t": "FF EAI Robotics Executive Chair Wang Acquires 250K Shares",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYTJnNWhfTjNqbXlBaUo2cklORUVmVlhKWUY1R1hIYXY0aC1KTzBNcmFIWFl6aDROWEQ1ekdZZkpnYmNKMmFJcmp2aHNhZlZmR3EtcHo2SUEycWxSaE1MX2JQbThMNmV5UzFzaWhucGVEbEhHQjk2SVNHYThLNzY5X2Y3WU12Q015eWNPdzJfTWRweW1GajNFX0p0SmFEZVpwLW9POElKSjkxVUtrY2pqNERjUWhDUVNMc0ZrbmlzVQ?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ma",
+"c": []
+},
+{
+"t": "Kraken Robotics Shares Face Downside Pressure Amid Earnings Uncertainty and Acquisition Risks",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObGJSNW1mS1V0bzNEMVNxQmlYRWJJY21WUGstQVlfNWwxOVFlZkhyNk5ELUNhU2F2T0Nua3NkVzNpendOWXRwN05yVGVkS3hHMzlCRzh4dnUxdXVDVThEM3FCNmZ3MGxGR3B0cDNJNDhycjAwM2ltaU1SX3Q0LW5zc1JGQklSOUtWY2RRWWV3cDFwMHBpczNTRFNEYVRQbDZWbzlyQ0FSR1V4VzJTOXR6UkxBQ01rOVE0QUEwUHRlN1BjOElzcWMw?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ma",
+"c": []
+},
+{
+"t": "China's Seres hits limit-up in afternoon trading, market cap nears 80 billion yuan, on physical AI brand debut and new car launch",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQ01kUFROVUo5V1pXVy1PN0d3SjlDS1NxUGtmd2lzRjlXdHFkN1F4TU9kV0FocnIwdG82Unp6WTh1cXBlWnhSZFc0WHVzazkwbTFPY3hTTlhhdDhGRTN0a3U3STNyZnZvUWNQVWhpWEFsUEREZHc?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ipo",
+"c": []
+},
+{
 "t": "AVSF - Foundry Robotics 2026, LLC filed SEC Form D",
 "u": "https://www.sec.gov/Archives/edgar/data/2163681/000216368126000001/0002163681-26-000001-index.htm",
 "s": "SEC EDGAR",
@@ -6012,6 +6042,14 @@
 {
 "t": "Slip Robotics raises Series B financing for truck loading robots",
 "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWx4WlFFMVdrSEhEMFliNkVUSk5ORTFaQmtqVG04LU1XTmxpV1ZSNm9Yd1YzMGRHU2FrdE4tbnhEN2VrQXdKck5mOW9qajVTUzhoZHN5blBLMlhtTGhSODVmVS0xNE40UzVGbVZtZ183c0h3eVRTS1NoMG4xa3J1dXpfcUQtZWJnOHU5cVg0WG1tbWtKU0VCUzlNR0U?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "funding",
+"c": []
+},
+{
+"t": "US News: Michigan team wins DoT funding for lidar-based junction safety system",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWWtxV2c5bjJ2S3JrYjc4bFFsc1Z2bUNnVmRGcDMwRF96UG9MVjU0eXVJN0lOV2VGcHV3UTlEekZFQUI2QTFnQm0tUlpoanZadXF5NEJtNjllR1lTcW1DemJUbGVzM3QzeGlBSjUxbURoU2xTQTMtVW9PY3A3YWtJN2dvN29KOHk0UWF0Z1hocURfczRjYkZtS1lfMVJZdFR3R2M4S1B6OA?oc=5",
 "s": "Google News",
 "d": "2026-12-14",
 "k": "funding",
@@ -6279,38 +6317,6 @@
 "s": "Google News",
 "d": "2026-11-18",
 "k": "funding",
-"c": []
-},
-{
-"t": "French robot maker Genesis raises $500 million at $3.5 billion valuation",
-"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbEhCMlplVldRdzNKbTZfRTJzQlVmeEJSOFUtWUZLTVlYdFBwODBSS042cEZ4UWd0MTRuekNvRDYzZUtqeGQtcGNQQk9KSWctNGRpbm8ya1k3d1QwSktObi10NFFIRTRVUkdlRy1YVF9wZm1YbEIwTmZhZDFqNk82Mzg2dElvbTJBZVhKdDBWM0N5U0RPS3dkcmVDWnI1UQ?oc=5",
-"s": "Google News",
-"d": "2026-11-17",
-"k": "funding",
-"c": []
-},
-{
-"t": "Physicl raises $10M to make the digital world real enough for robots",
-"u": "https://techcrunch.com/2026/11/06/physicl-raises-10m-to-make-the-digital-world-real-enough-for-robots/",
-"s": "TechCrunch Robotics",
-"d": "2026-11-06",
-"k": "funding",
-"c": []
-},
-{
-"t": "SERV Stock Slips — Uber Fully Exits Stake In Delivery Robot Maker, While Adding RIVN, LCID Shares",
-"u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTFd3MzBPTWpBT243VVR4enptU0R0YmRLNjNCV3l3Q3AzWVY2U3ZEM254NXhZbjlDTkhWZnVqRUpOSmhiYjZIM09rWmY0N0o5UzRXa1FUU19OZFVpZzFvR0JqWi1HS3hLUEdFSVA5MVM3T1lQRnNOamhYWmpkeXRlMWdGNC1uVUFEV3FhS3dXd3FISUduWC11MUZqQjBzS0gwNTZVZ2lEdHgxTzhNQm5WTkJVU2FJT1pTZ01lbC1MbFZTWUFxRzhuMFFaWTlwd0I5cTZMSDB6MC15Z2dkU2psRW1ZRTBrNjNWcHc?oc=5",
-"s": "Google News",
-"d": "2026-08-11",
-"k": "ma",
-"c": []
-},
-{
-"t": "Drone-maker Aviv Shapira dreams of a Wall Street IPO - Globes",
-"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRzZpVXNkdDBBM0s4QXk5SjJCX1dTZ3VNSG1TX3VxZ2IwMEpUeDF3b0JRdUlKcEpkTUotZlVwR3RaZFo4cVdzaUZEbkVETkhwZTdBOWp1elFZT1EybGNvcFBfQUN0dkh0VWZrVTdUZWl6a1A2ZS13SWRqSHZzWlBBR1l6bm8wTm9WTFp3SkpKMTJBS3VaRUFybWJMUm9zLW8?oc=5",
-"s": "Google News",
-"d": "2025-09-04",
-"k": "ipo",
 "c": []
 }
 ],
@@ -24102,6 +24108,16 @@
 "region": "us",
 "news": [
 {
+"t": "Iranian Army spokesman : US era of domination in West Asia is over",
+"u": "https://www.presstv.co.uk/Detail/2026/12/15/783204/iranian-army-us-era-of-domination-in-west-asia-is-over",
+"s": "presstv.co.uk",
+"d": "2026-12-15",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
 "t": "Ouster (OUST) Stock Slides 7% as Lidar Peers Fall, Valuation Stays Stretched",
 "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXlWTC1iUnkwYk1WTk51WExBMUw0VlVWU3NjaU9lUXI5a2tFbGpuUFVHV2RTNTlkZ1IzMHlFRUo4RFNPMHJGLWtOcFNrS3l2d0lhM0FxcGtyWXYzLW5GeTBlN1BVeDZGUVpRTmxxOUJxMDYwNi1qNFhXVTl6ZGlVVWxvOVhDaGx2eFNXY0ZZdVkxU2dZQXFCRXNheGxCNWpRSEJ6QjhwZXRmTklRRDNvSg?oc=5",
 "s": "Google News",
@@ -24112,50 +24128,60 @@
 ]
 },
 {
-"t": "Could Bukele Haiti Gambit Work ? - The American Conservative",
-"u": "https://www.theamericanconservative.com/could-bukeles-haiti-gambit-work/",
-"s": "theamericanconservative.com",
-"d": "2026-12-12",
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://y100.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "y100.iheart.com",
+"d": "2026-12-14",
 "k": "news",
 "c": [
 "c-ouster"
 ]
 },
 {
-"t": "Amit Shah dials Sharad Pawar , extends wishes on 86th birthday",
-"u": "http://www.bignewsnetwork.com/news/279499148/amit-shah-dials-sharad-pawar-extends-wishes-on-86th-birthday",
-"s": "bignewsnetwork.com",
-"d": "2026-12-12",
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://real923la.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "real923la.iheart.com",
+"d": "2026-12-14",
 "k": "news",
 "c": [
 "c-ouster"
 ]
 },
 {
-"t": "A new bid to seize the GOP from Trump pick tests his sway over the party | Politics",
-"u": "https://www.kten.com/news/politics/a-new-bid-to-seize-the-gop-from-trump-s-pick-tests-his-sway-over/article_61c420f5-8ca2-5f82-8eab-6c6bf697deb7.html",
-"s": "kten.com",
-"d": "2026-12-10",
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://big1065.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "big1065.iheart.com",
+"d": "2026-12-14",
 "k": "news",
 "c": [
 "c-ouster"
 ]
 },
 {
-"t": "Ben Gvir vows protests  on steroid as Eisenkot ouster of Netanyahu nears",
-"u": "https://www.middleeasteye.net/live-blog/live-blog-update/ben-gvir-vows-protests-steroids-eisenkots-ouster-netanyahu-nears",
-"s": "middleeasteye.net",
-"d": "2026-12-09",
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://alt987fm.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "alt987fm.iheart.com",
+"d": "2026-12-14",
 "k": "news",
 "c": [
 "c-ouster"
 ]
 },
 {
-"t": "In Syria , joyful crowds mark 2 years since Assad fall amid a stubborn economic reality",
-"u": "http://www.stardem.com/ap/world/in-syria-joyful-crowds-mark-2-years-since-assads-fall-amid-a-stubborn-economic-reality/article_30d58e51-bad1-5c76-aec9-8d4b3ca1250a.html",
-"s": "stardem.com",
-"d": "2026-12-08",
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://realradio.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "realradio.iheart.com",
+"d": "2026-12-14",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
+"u": "https://933theeagle.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
+"s": "933theeagle.iheart.com",
+"d": "2026-12-14",
 "k": "news",
 "c": [
 "c-ouster"
@@ -24170,10 +24196,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 6,
-"n90": 6,
+"n30": 30,
+"n90": 30,
 "deals90": 1,
-"score": 7.41
+"score": 30.88
 }
 },
 {
@@ -27097,6 +27123,18 @@
 "founded": 2024,
 "news": [
 {
+"t": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+"u": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-15",
+"k": "news",
+"c": [
+"c-foundation",
+"c-humanoid-skl-robotics",
+"c-physical-intelligence"
+]
+},
+{
 "t": "Video Friday: Albatross Falls, Spins, Self-Rights, and Sails Away",
 "u": "https://spectrum.ieee.org/video-friday-bioinspired-robotics",
 "s": "IEEE Spectrum Robotics",
@@ -27116,10 +27154,10 @@
 "val_usd": 5600000000.0,
 "round_ym": "2026-05",
 "activity": {
-"n30": 0,
-"n90": 1,
+"n30": 1,
+"n90": 2,
 "deals90": 0,
-"score": 0.18
+"score": 1.18
 }
 },
 {
@@ -29274,6 +29312,16 @@
 "region": "us",
 "news": [
 {
+"t": "Can Agility Robotics (NASDAQ:AGLT) Sustain a 23.51% Weekly Climb After Its Nasdaq Listing?",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3QzYUFCc2pDX1hVWnpGUGhDSlI0WENVNkUzZXpVenQzM2NNNVhKMXdVZUZtZkNGVlp2a1Q2ZzE2ekkxei1feF80dVdWT1hCT0JXSnBsWWNxNmJLLUVNZDRJY1JxRGJWakwwelMtT0FyRDFOWm4yTktfWmZWWkRkdVQzWkFGQlB4eXRibjVwWEpsMHVaNXltTEcxRFFScmJpNUdqd3BteEdGRnlETUQ1LTdUZ1NrVjhVXzF3?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ipo",
+"c": [
+"c-agility-robotics"
+]
+},
+{
 "t": "Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger",
 "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcEdVRlVsdXBIUW50YWx0YW1sQTJvMWJvQWNMS0tYZ1JPb2ZScnJiVEVOeWN2b1FWV09fd1JiYXlRVkxNNVJaejRiWnZDZUIxZGZmVlJ6RzhUcFFmNDI4dU1NVkF4ZWN3U2dOUGVuNXUwVW4ybVFDQXJZdzR4SHRyWHpTYktMRW9pOTQ3X3pJQ1BxRGlNQndHMFA1UDZqQzFVc3c?oc=5",
 "s": "Google News",
@@ -29359,10 +29407,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 4,
-"n90": 6,
-"deals90": 4,
-"score": 11.69
+"n30": 5,
+"n90": 7,
+"deals90": 5,
+"score": 14.69
 }
 },
 {
@@ -32967,6 +33015,16 @@
 "region": "cn",
 "news": [
 {
+"t": "China's Unitree Robotics to Put Up to 3.5 Billion Yuan of Idle IPO Proceeds Into Principal-Protected Cash Management Products",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43eHRHcGtnZUlxWl9QQ1VFdDJwNDBseXR1cE9zMEtvbTZ1U2ZIZHFKcElaczc0S0ZzLW1FeFNvM3E3VGVNWEpvTHE3MDBxcjNUNnYyTVpPZEFacnlSMjJvcm5WWTlJTThDWDVpOEZuRTNjakp1UGc?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ipo",
+"c": [
+"c-unitree-robotics"
+]
+},
+{
 "t": "Goldman Sachs Research Flags Warning: Humanoid Robot Shipments Seen Reaching 200,000 Units by 2027, Unitree Robotics Rated Sell on Stretched Valuation",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBncnVlMjlRNFZWSVNUMUh3VWdwNWZ2WXVxRWJjWXZoeS15QVJld0lNRnh4WTJ0TklQNUZCc0N6dzZvT0dxNVJlczd2MnRjOC1nZ0dkR0RhTnl2MHhDSUZaa1l1TUNCNmkzZ1BqYkNVUUhpTGF6VHc?oc=5",
 "s": "Google News",
@@ -33066,28 +33124,15 @@
 "c-unitree-robotics",
 "c-universal-robots-teradyne-robotics"
 ]
-},
-{
-"t": "Rethinking Robot Safety in the Age of AI",
-"u": "https://spectrum.ieee.org/physical-ai-robot-cybersecurity-vicone",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-09-16",
-"k": "news",
-"c": [
-"c-humanoid-skl-robotics",
-"c-nvidia",
-"c-nvidia-gr00t-isaac",
-"c-unitree-robotics"
-]
 }
 ],
 "val_usd": null,
 "round_ym": "2026-08",
 "activity": {
-"n30": 2,
-"n90": 8,
-"deals90": 1,
-"score": 4.85
+"n30": 3,
+"n90": 9,
+"deals90": 2,
+"score": 7.85
 }
 },
 {
@@ -42371,6 +42416,18 @@
 "founded": 2024,
 "news": [
 {
+"t": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+"u": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-15",
+"k": "news",
+"c": [
+"c-foundation",
+"c-humanoid-skl-robotics",
+"c-physical-intelligence"
+]
+},
+{
 "t": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
 "u": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
 "s": "IEEE Spectrum Robotics",
@@ -42414,10 +42471,10 @@
 "val_usd": 3000000000.0,
 "round_ym": "2026-01",
 "activity": {
-"n30": 2,
-"n90": 3,
+"n30": 3,
+"n90": 4,
 "deals90": 1,
-"score": 3.73
+"score": 4.73
 }
 },
 {
@@ -47595,6 +47652,16 @@
 ],
 "news": [
 {
+"t": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+"u": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+"s": "Crunchbase News",
+"d": "2026-12-15",
+"k": "shutdown",
+"c": [
+"c-anthropic"
+]
+},
+{
 "t": "Report: Anthropic Posted Job Listing for AI Robot Security Researcher",
 "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZXVQS3l5Xy1wWmpxX0t0b0pjeERfdHppRlR6dFNYMkJqZVNIdUVIXzFrczloWHNTSzc1ZGt0RmFFdEpCREVzcGpQRkI3NjNpZC00QmVVNUhPX1otOUt6MnpwcmZ4TTBybGJ0TXYxdF9oUmp3RUNqb1U2cUlTYVU2TGw1OVBKWk1vSEU0YWlvRkFOa0pYTTU1NU5KM1dFa1hZcVk2aWwtbDdwa2Fha2RYMA?oc=5",
 "s": "Google News",
@@ -47658,10 +47725,10 @@
 "val_usd": 965000000000.0,
 "round_ym": "2026-05",
 "activity": {
-"n30": 5,
-"n90": 6,
-"deals90": 5,
-"score": 12.77
+"n30": 6,
+"n90": 7,
+"deals90": 6,
+"score": 15.77
 },
 "key_people": [
 {
@@ -64043,6 +64110,28 @@
 "founded": 2024,
 "news": [
 {
+"t": "ALLEX-02: Mobile humanoid robot that can lift 66 pounds to debut at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdGFBRGxLRG80bjBndFZpYXpsdjlWMEVOY251S2N5cTduUzh6VXdMSW1KV29NRXJHWng1WnBMUHpiN0xtQ3laZjNyVGw3eUd0ckFBYTFDb294UEdxaWRwWXNfZ0VtS0JQaWJJRkcwN3QtQ0pud0RTMm5wbjFpZ1dWQ3IxM3ZvSXhqTVVhV0E3WHdFQQ?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+"u": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-15",
+"k": "news",
+"c": [
+"c-foundation",
+"c-humanoid-skl-robotics",
+"c-physical-intelligence"
+]
+},
+{
 "t": "China's Seres hits limit-up in afternoon trading as physical AI brand AIROB debut ignites humanoid robot sector",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQ01kUFROVUo5V1pXVy1PN0d3SjlDS1NxUGtmd2lzRjlXdHFkN1F4TU9kV0FocnIwdG82Unp6WTh1cXBlWnhSZFc0WHVzazkwbTFPY3hTTlhhdDhGRTN0a3U3STNyZnZvUWNQVWhpWEFsUEREZHc?oc=5",
 "s": "Google News",
@@ -64083,6 +64172,16 @@
 ]
 },
 {
+"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnFBaGNsYml4N1JmV0g4Vi0yRWt1RkNVdDZnVEpIbnI3M3RuMk5JWEZ0cW9UVHpwRTdnMDNTek43NjFxRVJfbGh5MHZDVVc0SnQwemtJM04wRFFKZW44YzVIcjN5Wm9XcFBHMm5fRE0wS0NrdGNhd1ZURDBwUTFhcE9VWjdOQ3ZqT09mc2w4MmNrVlpOcENNUmE2MVl6aTNfYy0yNUZn?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
 "t": "Goldman Sachs Research Flags Warning: Humanoid Robot Shipments Seen Reaching 200,000 Units by 2027, Unitree Robotics Rated Sell on Stretched Valuation",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBncnVlMjlRNFZWSVNUMUh3VWdwNWZ2WXVxRWJjWXZoeS15QVJld0lNRnh4WTJ0TklQNUZCc0N6dzZvT0dxNVJlczd2MnRjOC1nZ0dkR0RhTnl2MHhDSUZaa1l1TUNCNmkzZ1BqYkNVUUhpTGF6VHc?oc=5",
 "s": "Google News",
@@ -64092,50 +64191,15 @@
 "c-humanoid-skl-robotics",
 "c-unitree-robotics"
 ]
-},
-{
-"t": "LG Display to Debut Humanoid Real Face Display at CES 2027",
-"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IZ05keXBDYTVFQ2VEMXltREN2N0U0M1duYW90bkxRbDFyQnZVSkxuSmZtQkNGbWluUHc5YnlpX0s2TXhmc3Q1OU1obXpZSmU4MTB2UEkzUWw?oc=5",
-"s": "Google News",
-"d": "2026-12-13",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Robotics Startup Backed by Eric Trump Discussed Supplying Israeli Military With 1,000 Humanoid Robots",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMV9WUTdtR3RsNnoxSzNzVjNpZjhvQl92SFpRc3luNFVnQVlVamZ5QXpfM0Z4ZEtKY19nZHNxTzYwNWNDVzh6c1RYU1EtdmtKQVBzRTJDT1BtVHZlTGktaWxkNXpxMUJZWUN4VU5HTVltam55MFdnUklfc2t3azVaM3dJdFF6QlNjWnRxZVA1b1JVdw?oc=5",
-"s": "Google News",
-"d": "2026-12-11",
-"k": "funding",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
-"u": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-12-11",
-"k": "news",
-"c": [
-"c-foundation",
-"c-humanoid-skl-robotics",
-"c-serve-robotics",
-"c-sony-sony-semiconductor-solutions",
-"c-sunday",
-"c-waymo"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 32,
-"n90": 49,
-"deals90": 25,
-"score": 75.73
+"n30": 35,
+"n90": 52,
+"deals90": 27,
+"score": 82.66
 }
 },
 {
