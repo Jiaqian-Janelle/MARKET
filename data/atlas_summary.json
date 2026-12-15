@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "title": "From the Physical AI Atlas",
  "lead": "Our open market map tracks 480 companies and 991 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
  "link": "https://jiaqian-janelle.github.io/MARKET/",
@@ -54,18 +54,18 @@
    },
    "foot": [
     {
-     "k": "Cognition",
-     "v": "$48B · 2026-09",
+     "k": "Sierra",
+     "v": "$30B · 2026-11",
      "url": "https://jiaqian-janelle.github.io/MARKET/#companies"
     },
     {
-     "k": "Thinking Machines Lab",
-     "v": "$40B · 2026-09",
+     "k": "Zipline",
+     "v": "$22B · 2026-11",
      "url": "https://jiaqian-janelle.github.io/MARKET/#companies"
     },
     {
-     "k": "Crusoe",
-     "v": "$31B · 2026-09",
+     "k": "Lambda",
+     "v": "$14B · 2026-10",
      "url": "https://jiaqian-janelle.github.io/MARKET/#companies"
     }
    ]
@@ -145,25 +145,25 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "240",
+      "v": "261",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
-      "v": "147",
-      "pct": 61,
+      "v": "144",
+      "pct": 55,
       "hi": false
      },
      {
       "k": "Chips",
-      "v": "105",
-      "pct": 44,
+      "v": "109",
+      "pct": 42,
       "hi": false
      },
      {
       "k": "Ecosystem",
-      "v": "8",
+      "v": "7",
       "pct": 3,
       "hi": false
      },
@@ -177,19 +177,19 @@
    },
    "foot": [
     {
-     "k": "AMD Acquires Robotec.ai for Robotics Simulation",
-     "v": "M&A · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON0JpMHc5THg1MkJrMnYwV21IQXBBRXdVMHJMTVhJMzZyay1paVMxdUViNndhR0hLMktYelRPOGxRSUdWTkJoYkM5eW9yOTlwYUZOTjU5QUxDVmoxR3NoWlMzM2FFWXRScXJ6OG9xcGFiOEw4SkRra1JEOVQxb2FNdEJqTEFTOGR2WDdrY1NGcw?oc=5"
-    },
-    {
-     "k": "Auterion Raises $150 Million for Military Drone Software",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1dWSmwxQjY0T2ZRVWx0LVJSbXE4Y0JyZE8yNVBkSldscHlBUlFUMXI1M3U0WVFFSkkzRmRmT0ZsN2ZDc1RILXl3Z0xuMm0zNWszLU5NM2ZrM1pqUU1FOTBNazgxWjhCaDdKUzNBa1RQUHdGNnVZdV9wRnRIOEQ4T1ExNFZhT2gt?oc=5"
-    },
-    {
-     "k": "LG Display to Debut Humanoid Real Face Display at CES 2027",
+     "k": "China's Seres hits limit-up in afternoon trading as physical AI brand…",
      "v": "Listing · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IZ05keXBDYTVFQ2VEMXltREN2N0U0M1duYW90bkxRbDFyQnZVSkxuSmZtQkNGbWluUHc5YnlpX0s2TXhmc3Q1OU1obXpZSmU4MTB2UEkzUWw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQ01kUFROVUo5V1pXVy1PN0d3SjlDS1NxUGtmd2lzRjlXdHFkN1F4TU9kV0FocnIwdG82Unp6WTh1cXBlWnhSZFc0WHVzazkwbTFPY3hTTlhhdDhGRTN0a3U3STNyZnZvUWNQVWhpWEFsUEREZHc?oc=5"
+    },
+    {
+     "k": "Pickle Robot secures $50M Series B, orders for over 30 unloading…",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWxoMkJZYS1HMWU0bHdxQmwxZWhTMHhFdEZsVmo4aEJVR3ZWclZlU3FNWU5CcEZaQV9PVjRtWnVqWm9jeDkxczlqQ3k0cjVYR2QwUzY4dUxNSjFQMXpLV1BZVXdSMk1wVkhKcHFfS3FETkEtSmdHekRBZTZwTzVtX2VLNERSTE1DNW1HTHNkemp1azRqTTY4UXlaeTFmSjRCVjd3VQ?oc=5"
+    },
+    {
+     "k": "Ouster (OUST) Stock Slides 7% as Lidar Peers Fall, Valuation Stays…",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXlWTC1iUnkwYk1WTk51WExBMUw0VlVWU3NjaU9lUXI5a2tFbGpuUFVHV2RTNTlkZ1IzMHlFRUo4RFNPMHJGLWtOcFNrS3l2d0lhM0FxcGtyWXYzLW5GeTBlN1BVeDZGUVpRTmxxOUJxMDYwNi1qNFhXVTl6ZGlVVWxvOVhDaGx2eFNXY0ZZdVkxU2dZQXFCRXNheGxCNWpRSEJ6QjhwZXRmTklRRDNvSg?oc=5"
     }
    ]
   }

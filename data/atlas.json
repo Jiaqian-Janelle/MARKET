@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-15",
 "audit_as_of": "2026-12-14T08:48:14Z",
-"refreshed": "2026-12-15T05:38:49Z",
+"refreshed": "2026-12-15T08:54:07Z",
 "reviewed": "2026-12-06",
-"events": 267,
+"events": 278,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,26 @@
 ],
 "feed": [
 {
+"t": "China's Seres hits limit-up in afternoon trading as physical AI brand AIROB debut ignites humanoid robot sector",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQ01kUFROVUo5V1pXVy1PN0d3SjlDS1NxUGtmd2lzRjlXdHFkN1F4TU9kV0FocnIwdG82Unp6WTh1cXBlWnhSZFc0WHVzazkwbTFPY3hTTlhhdDhGRTN0a3U3STNyZnZvUWNQVWhpWEFsUEREZHc?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Pickle Robot secures $50M Series B, orders for over 30 unloading systems",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWxoMkJZYS1HMWU0bHdxQmwxZWhTMHhFdEZsVmo4aEJVR3ZWclZlU3FNWU5CcEZaQV9PVjRtWnVqWm9jeDkxczlqQ3k0cjVYR2QwUzY4dUxNSjFQMXpLV1BZVXdSMk1wVkhKcHFfS3FETkEtSmdHekRBZTZwTzVtX2VLNERSTE1DNW1HTHNkemp1azRqTTY4UXlaeTFmSjRCVjd3VQ?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "funding",
+"c": [
+"c-pickle-robot"
+]
+},
+{
 "t": "SYNOPSYS INC filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/0001193125-26-496038-index.htm",
 "s": "SEC EDGAR",
@@ -1273,6 +1293,57 @@
 ]
 },
 {
+"t": "Ouster (OUST) Stock Slides 7% as Lidar Peers Fall, Valuation Stays Stretched",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXlWTC1iUnkwYk1WTk51WExBMUw0VlVWU3NjaU9lUXI5a2tFbGpuUFVHV2RTNTlkZ1IzMHlFRUo4RFNPMHJGLWtOcFNrS3l2d0lhM0FxcGtyWXYzLW5GeTBlN1BVeDZGUVpRTmxxOUJxMDYwNi1qNFhXVTl6ZGlVVWxvOVhDaGx2eFNXY0ZZdVkxU2dZQXFCRXNheGxCNWpRSEJ6QjhwZXRmTklRRDNvSg?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "funding",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSkNVVHpfbXhHN0V2S2tqRXo2WThQUlZ2QUxNbXY2b1NVYkduVXdsRWlrZzNvRjRLeTBpTk9VUEJvVUNaTHJMbWpiNFlHZWpWaWhSbTBpU0VIX2FVdkQ4SHc1YkRud2NubXNjalJyeU5obWZFQTR0YUNMNkNNeGtQb2hSREFDc3ZEVHRiZjF6SGNNWjd6Snc?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTG80anlxYzRtSEVUZ1plTnAwMXAxeWpDLWFmZ3NKOTE4X1dGMHN5T0Y1bzAzbkh1VlhTTlc0aWdCdWpvaFg0aVRObjNWR042M2E3am0wVFhyX3RVTzBDWk5DWW13emk0SkhiSDJ3a2NjajlpMmxOalhTNVR3ZTZ5Z3ZPakRKRFVhY1BXQm5BNDZyYU5xT2xwWnI5N3l6TzIxR3pVYy1B?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcEdVRlVsdXBIUW50YWx0YW1sQTJvMWJvQWNMS0tYZ1JPb2ZScnJiVEVOeWN2b1FWV09fd1JiYXlRVkxNNVJaejRiWnZDZUIxZGZmVlJ6RzhUcFFmNDI4dU1NVkF4ZWN3U2dOUGVuNXUwVW4ybVFDQXJZdzR4SHRyWHpTYktMRW9pOTQ3X3pJQ1BxRGlNQndHMFA1UDZqQzFVc3c?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "funding",
+"c": [
+"c-agility-robotics"
+]
+},
+{
+"t": "Goldman Sachs Research Flags Warning: Humanoid Robot Shipments Seen Reaching 200,000 Units by 2027, Unitree Robotics Rated Sell on Stretched Valuation",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBncnVlMjlRNFZWSVNUMUh3VWdwNWZ2WXVxRWJjWXZoeS15QVJld0lNRnh4WTJ0TklQNUZCc0N6dzZvT0dxNVJlczd2MnRjOC1nZ0dkR0RhTnl2MHhDSUZaa1l1TUNCNmkzZ1BqYkNVUUhpTGF6VHc?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "funding",
+"c": [
+"c-humanoid-skl-robotics",
+"c-unitree-robotics"
+]
+},
+{
 "t": "AMD Acquires Robotec.ai for Robotics Simulation",
 "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON0JpMHc5THg1MkJrMnYwV21IQXBBRXdVMHJMTVhJMzZyay1paVMxdUViNndhR0hLMktYelRPOGxRSUdWTkJoYkM5eW9yOTlwYUZOTjU5QUxDVmoxR3NoWlMzM2FFWXRScXJ6OG9xcGFiOEw4SkRra1JEOVQxb2FNdEJqTEFTOGR2WDdrY1NGcw?oc=5",
 "s": "Google News",
@@ -1280,6 +1351,46 @@
 "k": "ma",
 "c": [
 "c-amd"
+]
+},
+{
+"t": "ELBIT SYSTEMS LTD filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005670/0001178913-26-005670-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-14",
+"k": "filing",
+"c": [
+"c-elbit-systems"
+]
+},
+{
+"t": "Sony Group Corp filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/313838/000110465926136797/0001104659-26-136797-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-14",
+"k": "filing",
+"c": [
+"c-sony-sony-semiconductor-solutions"
+]
+},
+{
+"t": "CoreWeave, Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/0001769628-26-000496-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-14",
+"k": "filing",
+"c": [
+"c-coreweave"
+]
+},
+{
+"t": "USA Rare Earth, Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/0001213900-26-129151-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-14",
+"k": "filing",
+"c": [
+"c-usa-rare-earth"
 ]
 },
 {
@@ -3179,123 +3290,6 @@
 "k": "funding",
 "c": [
 "c-waymo"
-]
-},
-{
-"t": "Prediction : 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
-"u": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/",
-"s": "fool.com",
-"d": "2026-12-06",
-"k": "news",
-"c": [
-"c-nvidia"
-]
-},
-{
-"t": "How to choose the right perception for mobile robots",
-"u": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
-"s": "The Robot Report",
-"d": "2026-12-05",
-"k": "news",
-"c": [
-"c-orbbec"
-]
-},
-{
-"t": "Put the right intelligence in the right place",
-"u": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
-"s": "The Robot Report",
-"d": "2026-12-04",
-"k": "news",
-"c": [
-"c-intel-intel-foundry"
-]
-},
-{
-"t": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
-"u": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
-"s": "The Robot Report",
-"d": "2026-12-04",
-"k": "news",
-"c": [
-"c-universal-robots-teradyne-robotics"
-]
-},
-{
-"t": "Video Friday: The Robot You’ll Want to Hug",
-"u": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-12-04",
-"k": "news",
-"c": [
-"c-boston-dynamics",
-"c-diligent-robotics",
-"c-humanoid-skl-robotics",
-"c-sunday",
-"c-ubtech-robotics",
-"c-unitree-robotics",
-"c-waymo"
-]
-},
-{
-"t": "Hesai Group filed SEC Form 6-K",
-"u": "https://www.sec.gov/Archives/edgar/data/1861737/000110465926134559/0001104659-26-134559-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-04",
-"k": "filing",
-"c": [
-"c-hesai-group"
-]
-},
-{
-"t": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
-"u": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
-"s": "The Robot Report",
-"d": "2026-12-03",
-"k": "news",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding",
-"u": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
-"s": "Crunchbase News",
-"d": "2026-12-03",
-"k": "funding",
-"c": [
-"c-anthropic"
-]
-},
-{
-"t": "Marvell Technology, Inc. filed SEC Form 425",
-"u": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133996/0001104659-26-133996-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-03",
-"k": "ma",
-"c": [
-"c-marvell-technology"
-]
-},
-{
-"t": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
-"u": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
-"s": "The Robot Report",
-"d": "2026-12-02",
-"k": "news",
-"c": [
-"c-nvidia",
-"c-safeworld"
-]
-},
-{
-"t": "RealSense left one big company. Why is it joining another?",
-"u": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
-"s": "The Robot Report",
-"d": "2026-12-02",
-"k": "news",
-"c": [
-"c-realsense"
 ]
 },
 {
@@ -5998,6 +5992,38 @@
 {
 "t": "AVSF - Foundry Robotics 2026, LLC filed SEC Form D",
 "u": "https://www.sec.gov/Archives/edgar/data/2163681/000216368126000001/0002163681-26-000001-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-14",
+"k": "funding",
+"c": []
+},
+{
+"t": "Slip Robotics raises Series B financing for truck loading robots",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWx4WlFFMVdrSEhEMFliNkVUSk5ORTFaQmtqVG04LU1XTmxpV1ZSNm9Yd1YzMGRHU2FrdE4tbnhEN2VrQXdKck5mOW9qajVTUzhoZHN5blBLMlhtTGhSODVmVS0xNE40UzVGbVZtZ183c0h3eVRTS1NoMG4xa3J1dXpfcUQtZWJnOHU5cVg0WG1tbWtKU0VCUzlNR0U?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "funding",
+"c": []
+},
+{
+"t": "PIROBOTICS a Series of CGF2026 LLC filed SEC Form D",
+"u": "https://www.sec.gov/Archives/edgar/data/2168356/000216835626000001/0002168356-26-000001-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-14",
+"k": "funding",
+"c": []
+},
+{
+"t": "Shalah Physical AI Fund I LLC filed SEC Form D",
+"u": "https://www.sec.gov/Archives/edgar/data/2170098/000217009826000001/0002170098-26-000001-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-14",
+"k": "funding",
+"c": []
+},
+{
+"t": "AGC Path Robotics I, a Series of AGC Parallax Fund I LLC filed SEC Form D",
+"u": "https://www.sec.gov/Archives/edgar/data/2170020/000217002026000001/0002170020-26-000001-index.htm",
 "s": "SEC EDGAR",
 "d": "2026-12-14",
 "k": "funding",
@@ -24064,6 +24090,16 @@
 "region": "us",
 "news": [
 {
+"t": "Ouster (OUST) Stock Slides 7% as Lidar Peers Fall, Valuation Stays Stretched",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXlWTC1iUnkwYk1WTk51WExBMUw0VlVWU3NjaU9lUXI5a2tFbGpuUFVHV2RTNTlkZ1IzMHlFRUo4RFNPMHJGLWtOcFNrS3l2d0lhM0FxcGtyWXYzLW5GeTBlN1BVeDZGUVpRTmxxOUJxMDYwNi1qNFhXVTl6ZGlVVWxvOVhDaGx2eFNXY0ZZdVkxU2dZQXFCRXNheGxCNWpRSEJ6QjhwZXRmTklRRDNvSg?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "funding",
+"c": [
+"c-ouster"
+]
+},
+{
 "t": "Could Bukele Haiti Gambit Work ? - The American Conservative",
 "u": "https://www.theamericanconservative.com/could-bukeles-haiti-gambit-work/",
 "s": "theamericanconservative.com",
@@ -24122,10 +24158,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 5,
-"n90": 5,
-"deals90": 0,
-"score": 4.48
+"n30": 6,
+"n90": 6,
+"deals90": 1,
+"score": 7.41
 }
 },
 {
@@ -29226,6 +29262,16 @@
 "region": "us",
 "news": [
 {
+"t": "Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcEdVRlVsdXBIUW50YWx0YW1sQTJvMWJvQWNMS0tYZ1JPb2ZScnJiVEVOeWN2b1FWV09fd1JiYXlRVkxNNVJaejRiWnZDZUIxZGZmVlJ6RzhUcFFmNDI4dU1NVkF4ZWN3U2dOUGVuNXUwVW4ybVFDQXJZdzR4SHRyWHpTYktMRW9pOTQ3X3pJQ1BxRGlNQndHMFA1UDZqQzFVc3c?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "funding",
+"c": [
+"c-agility-robotics"
+]
+},
+{
 "t": "Agility Robotics Shares Rise 14% to $10.42 on Nasdaq Debut Week Follow-Up Trading",
 "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMkFaT2NQdktYanpsblBHUWVDU21idXdvZ0FSbnBqeUVsUk5LSDhvc2ZoaFEwN29xRUpKSWlFQ1NhLU55bkZHV3pnR3NsdFNBRi1DaDVhSndvcHBnSzktS3ItZFI4T3NsWFRQc1Nydmc0NjNGOHVUal9yS01VaEJVNnJvNA?oc=5",
 "s": "Google News",
@@ -29301,10 +29347,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 3,
-"n90": 5,
-"deals90": 3,
-"score": 8.75
+"n30": 4,
+"n90": 6,
+"deals90": 4,
+"score": 11.69
 }
 },
 {
@@ -32898,6 +32944,17 @@
 "region": "cn",
 "news": [
 {
+"t": "Goldman Sachs Research Flags Warning: Humanoid Robot Shipments Seen Reaching 200,000 Units by 2027, Unitree Robotics Rated Sell on Stretched Valuation",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBncnVlMjlRNFZWSVNUMUh3VWdwNWZ2WXVxRWJjWXZoeS15QVJld0lNRnh4WTJ0TklQNUZCc0N6dzZvT0dxNVJlczd2MnRjOC1nZ0dkR0RhTnl2MHhDSUZaa1l1TUNCNmkzZ1BqYkNVUUhpTGF6VHc?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "funding",
+"c": [
+"c-humanoid-skl-robotics",
+"c-unitree-robotics"
+]
+},
+{
 "t": "Video Friday: The Robot You’ll Want to Hug",
 "u": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
 "s": "IEEE Spectrum Robotics",
@@ -32999,26 +33056,15 @@
 "c-nvidia-gr00t-isaac",
 "c-unitree-robotics"
 ]
-},
-{
-"t": "Video Friday: Humanoid Robot Takes On Monkey Bars",
-"u": "https://spectrum.ieee.org/video-friday-disaster-response-robots",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-09-11",
-"k": "news",
-"c": [
-"c-humanoid-skl-robotics",
-"c-unitree-robotics"
-]
 }
 ],
 "val_usd": null,
 "round_ym": "2026-08",
 "activity": {
-"n30": 1,
-"n90": 7,
-"deals90": 0,
-"score": 1.92
+"n30": 2,
+"n90": 8,
+"deals90": 1,
+"score": 4.85
 }
 },
 {
@@ -41620,6 +41666,16 @@
 "founded": 2018,
 "news": [
 {
+"t": "Pickle Robot secures $50M Series B, orders for over 30 unloading systems",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWxoMkJZYS1HMWU0bHdxQmwxZWhTMHhFdEZsVmo4aEJVR3ZWclZlU3FNWU5CcEZaQV9PVjRtWnVqWm9jeDkxczlqQ3k0cjVYR2QwUzY4dUxNSjFQMXpLV1BZVXdSMk1wVkhKcHFfS3FETkEtSmdHekRBZTZwTzVtX2VLNERSTE1DNW1HTHNkemp1azRqTTY4UXlaeTFmSjRCVjd3VQ?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "funding",
+"c": [
+"c-pickle-robot"
+]
+},
+{
 "t": "Video Friday: Life’s Better With a Little Robot Goose",
 "u": "https://spectrum.ieee.org/video-friday-goose-household-robots",
 "s": "IEEE Spectrum Robotics",
@@ -41642,10 +41698,10 @@
 "val_usd": null,
 "round_ym": "2024-11",
 "activity": {
-"n30": 0,
-"n90": 1,
-"deals90": 0,
-"score": 0.15
+"n30": 1,
+"n90": 2,
+"deals90": 1,
+"score": 3.09
 }
 },
 {
@@ -44799,7 +44855,18 @@
 }
 }
 ],
-"news": [],
+"news": [
+{
+"t": "USA Rare Earth, Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/0001213900-26-129151-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-14",
+"k": "filing",
+"c": [
+"c-usa-rare-earth"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:USAR",
 "parent": "",
@@ -44808,10 +44875,10 @@
 "val_usd": null,
 "round_ym": "2026-03",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.47
 }
 },
 {
@@ -59907,6 +59974,16 @@
 "news": [
 {
 "t": "CoreWeave, Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/0001769628-26-000496-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-14",
+"k": "filing",
+"c": [
+"c-coreweave"
+]
+},
+{
+"t": "CoreWeave, Inc. filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/0001769628-26-000490-index.htm",
 "s": "SEC EDGAR",
 "d": "2026-12-09",
@@ -59924,10 +60001,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 1.31
+"score": 2.77
 }
 },
 {
@@ -63792,6 +63869,47 @@
 "founded": 2024,
 "news": [
 {
+"t": "China's Seres hits limit-up in afternoon trading as physical AI brand AIROB debut ignites humanoid robot sector",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQ01kUFROVUo5V1pXVy1PN0d3SjlDS1NxUGtmd2lzRjlXdHFkN1F4TU9kV0FocnIwdG82Unp6WTh1cXBlWnhSZFc0WHVzazkwbTFPY3hTTlhhdDhGRTN0a3U3STNyZnZvUWNQVWhpWEFsUEREZHc?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSkNVVHpfbXhHN0V2S2tqRXo2WThQUlZ2QUxNbXY2b1NVYkduVXdsRWlrZzNvRjRLeTBpTk9VUEJvVUNaTHJMbWpiNFlHZWpWaWhSbTBpU0VIX2FVdkQ4SHc1YkRud2NubXNjalJyeU5obWZFQTR0YUNMNkNNeGtQb2hSREFDc3ZEVHRiZjF6SGNNWjd6Snc?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTG80anlxYzRtSEVUZ1plTnAwMXAxeWpDLWFmZ3NKOTE4X1dGMHN5T0Y1bzAzbkh1VlhTTlc0aWdCdWpvaFg0aVRObjNWR042M2E3am0wVFhyX3RVTzBDWk5DWW13emk0SkhiSDJ3a2NjajlpMmxOalhTNVR3ZTZ5Z3ZPakRKRFVhY1BXQm5BNDZyYU5xT2xwWnI5N3l6TzIxR3pVYy1B?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Goldman Sachs Research Flags Warning: Humanoid Robot Shipments Seen Reaching 200,000 Units by 2027, Unitree Robotics Rated Sell on Stretched Valuation",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBncnVlMjlRNFZWSVNUMUh3VWdwNWZ2WXVxRWJjWXZoeS15QVJld0lNRnh4WTJ0TklQNUZCc0N6dzZvT0dxNVJlczd2MnRjOC1nZ0dkR0RhTnl2MHhDSUZaa1l1TUNCNmkzZ1BqYkNVUUhpTGF6VHc?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "funding",
+"c": [
+"c-humanoid-skl-robotics",
+"c-unitree-robotics"
+]
+},
+{
 "t": "LG Display to Debut Humanoid Real Face Display at CES 2027",
 "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IZ05keXBDYTVFQ2VEMXltREN2N0U0M1duYW90bkxRbDFyQnZVSkxuSmZtQkNGbWluUHc5YnlpX0s2TXhmc3Q1OU1obXpZSmU4MTB2UEkzUWw?oc=5",
 "s": "Google News",
@@ -63835,55 +63953,15 @@
 "c": [
 "c-humanoid-skl-robotics"
 ]
-},
-{
-"t": "'Massive Call Options,' Says Wells Fargo's Ken Gawrelski of Tesla's Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart",
-"u": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPdGs4b2tUXzVmb0FXaFNrN19UM0xNSk53ZE83TFRLQTVfQmRXUDlnVllYVUNYcDB2NmFrdWVqZy00Y1lBb3pkLVJHLWxBai03d2x6TzliUFFDSlZocEI3TG9fOTBrem50dzlaM1V1dnRtMUgtTXJ4VVZ2VXFJTDNmRzFZal9TTXdOZXNqRWtSUXpHaEtja09rY2FuZGdoZ0drX04xMmFkYVRsTjAtVFFwVmVya01WbUhuNlozQU9BUXFXUWp5dWppM1NrdXNGMFo4RnctcHpaRnNmM0l6VmdOQjFYWGhYcnBFVjVfME1QbW9Lb2h2Tk14bXlmOXBYdVhtTFBiRDVKVExyOE14dVY2ZTQzS1JRRGotUXNQM0hDYUV1QzJBaXBrTjNUUHVGWUNj?oc=5",
-"s": "Google News",
-"d": "2026-12-11",
-"k": "ma",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
-"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSVhON0h4dS1JbzFzUEN5Z09VeWZnSHpKSUNLa244cXd3My1YbUs4eHkwVVh6U3IxTXlUMnFYbktLQzllQkVWaUZzZ0p0OWVVenA3N3JSc3FKOGN6NWpWQy1fTzNpcHFDMERrbV9lM1JmU3MySk5USzgyT0x0NllRWlludEhBRmhRMElsLWNod09pcEFFcy1mYmlreFpXZVBMa1kzaE1LUzkwZ3NwNng5UzdsMkZYSnZ4cXduSHNYTGdReG56b1pjOXJ6UHkxejhEVzZj?oc=5",
-"s": "Google News",
-"d": "2026-12-11",
-"k": "funding",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
-"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWEN6S0dyREZGMkpQQVliM0p3MElCQV9MejZmRnpDTzV4ZFJSU1g5dE1VYVg4T1JhMkpMVF9ZVVZMQWJGZmNDV0p5YjNzM1ZBRVBCWEM2R2JyQ1FWVk1uMDluRDFQcHA2WlBpVzBHREFycF8zeGd3UlpyTFJ5T1RTRVVTQXB0bXB3dEJXd0xNY2lzUjY4SU9YZjN6TDJBNWdmMUJjTTNDTVNMNTJEVl82WHE2LTcwSl9FdU9yRVp6Q1FSZw?oc=5",
-"s": "Google News",
-"d": "2026-12-11",
-"k": "funding",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
-"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNamRCX21hdVF1aDJpTnFPTHdtWW0tZjR5SUxpeS1kZ3J1MWFtQVhYcnJZMVhaVGZsajY4SG1yZGJpc2hJbHNEU3lid0xKWm05VlFRQlpPOVlqLVVCNHR5dFZxdS05d1RqTlpIQS1Gc0RXMnExU3dYQm5Ob3JvQlprbmVDM0Z1WkNwdG9pNS05S255cDk2NmlsY0hCanctVXRlSHpoVVkyQko4NlphWE5RbTl3MG9tRy1aODV6SVF2N1ZlTnF4MFBGaE1xUm8?oc=5",
-"s": "Google News",
-"d": "2026-12-11",
-"k": "funding",
-"c": [
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 27,
-"n90": 44,
-"deals90": 20,
-"score": 61.01
+"n30": 31,
+"n90": 48,
+"deals90": 24,
+"score": 72.8
 }
 },
 {
@@ -64820,6 +64898,16 @@
 "news": [
 {
 "t": "ELBIT SYSTEMS LTD filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005670/0001178913-26-005670-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-14",
+"k": "filing",
+"c": [
+"c-elbit-systems"
+]
+},
+{
+"t": "ELBIT SYSTEMS LTD filed SEC Form 6-K",
 "u": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005574/0001178913-26-005574-index.htm",
 "s": "SEC EDGAR",
 "d": "2026-12-08",
@@ -64837,10 +64925,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 1.28
+"score": 2.74
 }
 },
 {
@@ -66777,6 +66865,16 @@
 "founded": 2016,
 "news": [
 {
+"t": "Sony Group Corp filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/313838/000110465926136797/0001104659-26-136797-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-14",
+"k": "filing",
+"c": [
+"c-sony-sony-semiconductor-solutions"
+]
+},
+{
 "t": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
 "u": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
 "s": "IEEE Spectrum Robotics",
@@ -66800,10 +66898,10 @@
 "val_usd": null,
 "round_ym": "2026-08",
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 0.91
+"score": 2.38
 }
 },
 {
