@@ -1,0 +1,23 @@
+{
+  "as_of": "2026-12-15",
+  "source": "FRED (keyless CSV)",
+  "seeded": "initial snapshot; refreshed by scripts/collect/macro.py in CI",
+  "series": {
+    "ust10y": {"id": "DGS10", "label": "10Y Treasury", "unit": "%", "kind": "level", "latest": 5.08, "date": "2026-12-03", "d3m": 0.08, "d6m": 0.61, "dir": "stable"},
+    "ust2y": {"id": "DGS2", "label": "2Y Treasury", "unit": "%", "kind": "level", "latest": 4.78, "date": "2026-12-10", "d3m": 0.11, "d6m": 0.71, "dir": "up"},
+    "fedfunds": {"id": "DFF", "label": "Fed funds", "unit": "%", "kind": "level", "latest": 3.89, "date": "2026-12-03", "d3m": 0.26, "d6m": 0.26, "dir": "up"},
+    "vix": {"id": "VIXCLS", "label": "VIX", "unit": "", "kind": "level", "latest": 22.91, "date": "2026-11-16", "d3m": 5.71, "d6m": 6.71, "dir": "elevated+"},
+    "hy_oas": {"id": "BAMLH0A0HYM2", "label": "HY credit spread", "unit": "%", "kind": "level", "latest": 3.80, "date": "2026-12-11", "d3m": 1.04, "d6m": 1.14, "dir": "widening"},
+    "nasdaq": {"id": "NASDAQCOM", "label": "Nasdaq", "unit": "", "kind": "index", "latest": 24186.78, "date": "2026-12-04", "d3m_pct": -6.9, "d6m_pct": -9.4, "dir": "falling"}
+  },
+  "regime": {
+    "rates": "stable",
+    "policy": "up",
+    "volatility": "elevated+",
+    "credit": "widening",
+    "equity": "falling",
+    "slope_10y_2y": 0.30,
+    "conditions": "tightening",
+    "risk_index": 38
+  }
+}

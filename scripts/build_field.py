@@ -159,12 +159,38 @@ def build():
         "capital_momentum_2q": mom,
     }
 
+    # ---- fold in the external macro field (data/macro.json), if present ----
+    macro = None
+    mpath = ROOT / "data" / "macro.json"
+    if mpath.exists():
+        try:
+            macro = json.loads(mpath.read_text(encoding="utf-8"))
+        except Exception:
+            macro = None
+    if macro and macro.get("regime"):
+        reg, srs = macro["regime"], macro.get("series", {})
+        mom = overall["capital_momentum_2q"]
+        trend = "accelerating" if (mom and mom > 1.1) else ("cooling" if (mom and mom < 0.9) else "steady")
+        bits = []
+        nq = srs.get("nasdaq", {})
+        if nq.get("d3m_pct") is not None:
+            bits.append(f"Nasdaq {nq['d3m_pct']:+.1f}%/3m")
+        if srs.get("vix", {}).get("latest") is not None:
+            bits.append(f"VIX {srs['vix']['latest']:.0f}")
+        if srs.get("hy_oas", {}).get("latest") is not None:
+            bits.append(f"HY spread {srs['hy_oas']['latest']:.2f}%")
+        detail = (" — " + ", ".join(bits) + ".") if bits else "."
+        overall["macro_conditions"] = reg.get("conditions")
+        overall["macro_read"] = (f"Private funding is {trend} ({mom}×) into {reg.get('conditions')} "
+                                 f"external conditions{detail}")
+
     field = {
         "schema": 1,
         "as_of": as_of,
         "overall": overall,
         "segments": seg,
         "timeseries": {"rounds_by_quarter": fq},
+        "macro": macro,
         "companies": cout,
     }
     out = ROOT / "data" / "field.json"

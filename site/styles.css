@@ -452,3 +452,12 @@ header.bar .wrap{flex-wrap:nowrap}
 .qbars i:hover{opacity:1}
 .qxs{display:flex;gap:4px;color:var(--muted);font-size:10px;margin-top:4px}
 .qxs span{flex:1;text-align:center;white-space:nowrap;overflow:hidden}
+
+/* Macro (external field) */
+.msmacro{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.mshead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:6px}
+.mscard.macro .v{font-size:18px}
+.chg{font-variant-numeric:tabular-nums}
+.chg.warn{color:#e8705a}
+.chg.ok{color:#4bb36b}
+.chg.flat{color:var(--muted)}
