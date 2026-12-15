@@ -145,20 +145,20 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "280",
+      "v": "289",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
-      "v": "147",
-      "pct": 52,
+      "v": "153",
+      "pct": 53,
       "hi": false
      },
      {
       "k": "Chips",
       "v": "133",
-      "pct": 47,
+      "pct": 46,
       "hi": false
      },
      {
@@ -177,19 +177,19 @@
    },
    "foot": [
     {
+     "k": "Black Forest Labs buys robot maker Mimic",
+     "v": "M&A · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9abHZzUHpVaHo2RHZla0sxTlVvYkxWT3ZzbVNnWE1RVThIZlNEZUR3XzdWa0FPVi1qdWNvVWQ1eGJWZGMwZDNsbUh0Z001ZXhIVWtJRE9vSUl4MTlfUkZMTW5ZUndfZlA4amh6VHQzekQ4RExHdGc?oc=5"
+    },
+    {
+     "k": "Black Forest Labs buys Mimic Robotics in a major bet on factory robots",
+     "v": "M&A · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hX3hKbVVFdW5lT1kydlJ6N0xGVUlKdkExejVWdXJlekdiVDdfTF9xRlZEdllpZkZ4S1k0MldQcXh2eU5CX1RHNnlKVGd6Nl8yZU1nRXdPZnpLU3dmTUhXRG5ZQzlITTVhNjlDdFpDQVNLV0pMQ1dIeUhEcDU?oc=5"
+    },
+    {
      "k": "China's Unitree Robotics to Put Up to 3.5 Billion Yuan of Idle IPO…",
      "v": "Listing · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43eHRHcGtnZUlxWl9QQ1VFdDJwNDBseXR1cE9zMEtvbTZ1U2ZIZHFKcElaczc0S0ZzLW1FeFNvM3E3VGVNWEpvTHE3MDBxcjNUNnYyTVpPZEFacnlSMjJvcm5WWTlJTThDWDVpOEZuRTNjakp1UGc?oc=5"
-    },
-    {
-     "k": "Can Agility Robotics (NASDAQ:AGLT) Sustain a 23.51% Weekly Climb…",
-     "v": "Listing · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3QzYUFCc2pDX1hVWnpGUGhDSlI0WENVNkUzZXpVenQzM2NNNVhKMXdVZUZtZkNGVlp2a1Q2ZzE2ekkxei1feF80dVdWT1hCT0JXSnBsWWNxNmJLLUVNZDRJY1JxRGJWakwwelMtT0FyRDFOWm4yTktfWmZWWkRkdVQzWkFGQlB4eXRibjVwWEpsMHVaNXltTEcxRFFScmJpNUdqd3BteEdGRnlETUQ1LTdUZ1NrVjhVXzF3?oc=5"
-    },
-    {
-     "k": "ALLEX-02: Mobile humanoid robot that can lift 66 pounds to debut at…",
-     "v": "Listing · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdGFBRGxLRG80bjBndFZpYXpsdjlWMEVOY251S2N5cTduUzh6VXdMSW1KV29NRXJHWng1WnBMUHpiN0xtQ3laZjNyVGw3eUd0ckFBYTFDb294UEdxaWRwWXNfZ0VtS0JQaWJJRkcwN3QtQ0pud0RTMm5wbjFpZ1dWQ3IxM3ZvSXhqTVVhV0E3WHdFQQ?oc=5"
     }
    ]
   }
