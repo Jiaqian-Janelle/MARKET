@@ -91,17 +91,78 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 .dtbl th:first-child,.dtbl td:first-child{text-align:left}
 .dtbl th{color:var(--mut);font-weight:600;font-size:10.5px;letter-spacing:.04em;text-transform:uppercase}
 .sect{margin-top:16px}.sect h2{font-size:12px;letter-spacing:.12em;color:var(--mut);text-transform:uppercase;font-weight:600;margin:0 0 9px}
+/* trade terminal */
+.tr-sectors{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tr-sectors .sc{font-size:11px;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:var(--mut)}
+.tr-grid{display:grid;grid-template-columns:270px 1fr 300px;gap:12px;margin-top:2px}
+@media(max-width:1020px){.tr-grid{grid-template-columns:1fr}}
+.tr-wl h2 input,.card h2 input{font-family:var(--mono);background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:2px 7px;font-size:11px;width:90px}
+.tr-wlhead{display:grid;grid-template-columns:1fr 70px 56px;padding:6px 12px;font-size:10px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;border-bottom:1px solid var(--line)}
+.tr-wlhead .r,.wli .r{text-align:right}
+#tr-list{max-height:560px;overflow:auto}
+.wli{display:grid;grid-template-columns:1fr 70px 56px;padding:7px 12px;border-bottom:1px solid var(--line);cursor:pointer;font-size:12px}
+.wli:hover{background:var(--panel2)}.wli.sel{background:#0f1b28}
+.wli .sym{font-weight:700;letter-spacing:.03em}.wli .sec{color:var(--mut);font-size:10px}
+.wli .last{text-align:right}.wli .chg{text-align:right}
+.tr-ihead{padding:12px 14px;border-bottom:1px solid var(--line);display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.tr-ihead .nm{font-weight:700;font-size:15px}.tr-ihead .lp{font-size:22px;font-weight:700}
+.tr-ihead .sub{color:var(--mut);font-size:11px}
+.tr-chart{padding:10px 8px}.tr-chart svg{width:100%;height:220px}
+.tr-ticket{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap;padding:12px 14px;border-top:1px solid var(--line)}
+.tr-ticket label{display:flex;flex-direction:column;gap:3px;font-size:10px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.tr-ticket input{font-family:var(--mono);background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:7px;padding:7px 9px;width:92px;font-size:13px}
+.tr-side,.tr-otype{display:flex;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.tr-side button,.tr-otype button{background:var(--panel2);color:var(--mut);border:0;padding:7px 12px;cursor:pointer;font-family:var(--sans);font-size:12px;font-weight:600}
+.tr-buy.on{background:#0c2a1a;color:var(--up)}.tr-sell.on{background:#2a1010;color:var(--dn)}.tr-otype button.on{background:#0f1b28;color:var(--ink)}
+.tr-place{background:var(--acc);color:#06121f;border:0;border-radius:7px;padding:9px 16px;font-weight:700;cursor:pointer;font-family:var(--sans)}
+.tr-place.sell{background:var(--dn)}.tr-place.buy{background:var(--up)}
+.tr-right{display:grid;gap:12px;align-content:start}
+.bookrow{display:grid;grid-template-columns:1fr 1fr 1fr;font-family:var(--mono);font-size:11px;padding:2px 12px;position:relative}
+.bookrow .px{text-align:center;z-index:1}.bookrow .sz{text-align:right;z-index:1;color:var(--mut)}.bookrow .cum{z-index:1;color:var(--mut)}
+.bookrow .bar{position:absolute;top:1px;bottom:1px;right:0;border-radius:2px;opacity:.16}
+.bookrow.ask .px{color:var(--dn)}.bookrow.ask .bar{background:var(--dn)}
+.bookrow.bid .px{color:var(--up)}.bookrow.bid .bar{background:var(--up);left:0;right:auto}
+.bookmid{display:flex;justify-content:space-between;padding:5px 12px;border-block:1px solid var(--line);font-size:11px;color:var(--mut);font-family:var(--mono)}
+.posrow,.blotrow{display:grid;grid-template-columns:52px 1fr 1fr 1fr;gap:6px;padding:6px 12px;border-top:1px solid var(--line);font-size:11px;font-family:var(--mono)}
+.posrow .sym{font-family:var(--sans);font-weight:700}.posrow .r,.blotrow .r{text-align:right}
+.blotrow{grid-template-columns:58px 40px 1fr 1fr}
 .hide{display:none}
 </style></head><body><div class="wrap">
 <header>
   <div class="logo">PHYSICAL AI <b>EXCHANGE</b></div>
-  <nav class="tabs"><a data-view="terminal" class="on">Terminal</a><a data-view="battle">Model battlefield</a><a data-view="data">Data &amp; model</a></nav>
+  <nav class="tabs"><a data-view="trade" class="on">Trade</a><a data-view="terminal">Sectors</a><a data-view="battle">Battlefield</a><a data-view="data">Data &amp; model</a></nav>
   <span class="pill live"><i></i>LIVE SIMULATION</span>
   <span class="badge" id="cond"></span>
   <span class="clock mono" id="clock"></span>
 </header>
 
-<div id="view-terminal">
+<div id="view-trade">
+  <div class="mz" id="tr-top" style="grid-template-columns:repeat(6,1fr);margin-top:10px"></div>
+  <div class="tr-sectors" id="tr-sectors"></div>
+  <div class="tr-grid">
+    <div class="card tr-wl"><h2>Watchlist <input id="tr-q" placeholder="filter"></h2>
+      <div class="tr-wlhead"><span>Sym</span><span class="r">Last</span><span class="r">Chg%</span></div>
+      <div id="tr-list"></div></div>
+    <div class="card"><div class="tr-ihead" id="tr-ihead"></div>
+      <div class="tr-chart"><svg id="tr-candles" viewBox="0 0 600 220" preserveAspectRatio="none"></svg></div>
+      <div class="tr-ticket" id="tr-ticket">
+        <div class="tr-side"><button class="tr-buy on" data-side="buy">Buy</button><button class="tr-sell" data-side="sell">Sell</button></div>
+        <div class="tr-otype"><button class="on" data-otype="market">Market</button><button data-otype="limit">Limit</button></div>
+        <label>Qty<input id="tr-qty" type="number" value="100" min="1" step="1"></label>
+        <label id="tr-limwrap" style="display:none">Limit px<input id="tr-lim" type="number" step="0.01"></label>
+        <button id="tr-place" class="tr-place">Place order</button>
+        <div class="note" id="tr-est"></div>
+      </div>
+    </div>
+    <div class="tr-right">
+      <div class="card"><h2>Order book <span id="tr-spread" style="color:var(--mut);text-transform:none;letter-spacing:0;font-weight:500"></span></h2><div id="tr-book"></div></div>
+      <div class="card"><h2>Positions <span id="tr-pnl" style="text-transform:none;letter-spacing:0;font-weight:600"></span></h2><div id="tr-pos"></div></div>
+      <div class="card"><h2>Blotter</h2><div id="tr-blot"></div></div>
+    </div>
+  </div>
+</div>
+
+<div id="view-terminal" class="hide">
 <div class="tape"><div class="track" id="tape"></div></div>
 <div class="grid">
   <div class="card">
@@ -148,7 +209,7 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
   <p style="color:#c4d2e0;margin:14px 0 4px">The terminal runs on real data plus two explicit models: a price process (how segment "temperature" moves tick to tick) and a factor model (how a macro shock re-rates each segment). Both are documented here. Strategy overlays are standard systematic approaches, computed live from the board.</p>
   <div class="sect"><h2>Data sources</h2><div class="srcgrid" id="srcs"></div></div>
   <div class="sect"><h2>Price model</h2>
-    <p class="meta" style="color:#c4d2e0;margin:0 0 8px">Each segment’s price is an <b>Ornstein–Uhlenbeck mean-reverting process</b> pulled toward its field temperature (the fair value), with <b>GARCH(1,1) stochastic volatility</b> that clusters and scales with the live VIX, plus <b>jumps</b> when a round for that segment prints on the deal tape. Mean-reversion + stochastic vol + jumps are the standard toolkit for simulating asset dynamics; here they animate the field, they are not a price forecast.</p>
+    <p class="meta" style="color:#c4d2e0;margin:0 0 8px">Each segment’s price is an <b>Ornstein–Uhlenbeck mean-reverting process</b> pulled toward its field temperature (the fair value), with <b>GARCH(1,1) stochastic volatility</b> that clusters and scales with the live VIX, plus <b>jumps</b> when a round for that segment prints on the deal tape. Mean-reversion + stochastic vol + jumps are the standard toolkit for simulating asset dynamics; here they animate the field, they are not a price forecast. On the <b>Trade</b> tab each company is an individual instrument driven by the same per-name OU + GARCH process, with a synthetic L2 order book; market and limit orders fill against the book (a long-only paper-trading sandbox, starting cash $1,000,000).</p>
     <p class="meta mono" style="color:var(--mut)">dX = θ·(fair − X) + σ_t·Z,  θ=0.15 · σ²_t = ω + α·r²_{t−1} + β·σ²_{t−1} (ω .02, α .08, β .85) · σ_t ×= VIX/22</p></div>
   <div class="sect"><h2>Factor model · segment betas</h2>
     <p class="meta" style="color:#c4d2e0;margin:0 0 8px">A shock is expressed as moves in three factors (rates, credit, risk/vol). Each segment re-rates by <b>−Σ β·Δfactor</b>, so the same shock hits segments differently through their betas — derived from real traits: rate-beta (duration) from valuation level, credit-beta from capital intensity, risk-beta from how growth-tilted (hot) the segment is.</p>
@@ -332,6 +393,77 @@ function runAndRenderBattle(){
     +`<tr style="opacity:.55"><td class="sym">— Your model <span style="color:var(--mut);font-weight:400">· coming</span></td><td colspan="6" style="text-align:left;color:var(--mut)">your proprietary allocator will be benchmarked here against the field</td></tr>`;
 }
 
+// ========== TRADE TERMINAL (instrument level) ==========
+const SECNAME={models:'AI models',machines:'Robotics',semis:'Semis',compute:'Compute',energy:'Energy',materials:'Materials',ecosystem:'Ecosystem'};
+function tickerOf(name,used){let b=(name.replace(/[^A-Za-z ]/g,' ').trim().split(/\s+/).map(w=>w[0]).join('')||name.slice(0,3)).toUpperCase().slice(0,4);if(b.length<2)b=(name.replace(/[^A-Za-z]/g,'').toUpperCase()+'XX').slice(0,3);let s=b,i=1;while(used.has(s)){s=b.slice(0,3)+i;i++;}used.add(s);return s;}
+const TINST=(()=>{const u=new Set();return EX.companies.filter(c=>c.v).slice(0,120).map(c=>{const fair=clamp(10+8*Math.log10(c.v/1e8),5,800);
+  const ohlc=[];let pp=fair*(0.86+Math.random()*0.1);for(let i=0;i<26;i++){const o=pp,r=(Math.random()-0.47)*0.028,cl=Math.max(0.5,o*(1+r)),h=Math.max(o,cl)*(1+Math.random()*0.009),l=Math.min(o,cl)*(1-Math.random()*0.009);ohlc.push({o,h,l,c:cl});pp=cl;}
+  const last=ohlc[ohlc.length-1].c;
+  return{sym:tickerOf(c.n,u),name:c.n,g:c.g,sec:SECNAME[c.g]||c.g,px:last,fair,prevpx:last,open:ohlc[0].o,hi:Math.max(...ohlc.map(b=>b.h)),lo:Math.min(...ohlc.map(b=>b.l)),vol:Math.round(Math.random()*6e5),sig2:0.0004,lastret:0,bar:{o:last,h:last,l:last,c:last},barn:0,ohlc};});})();
+const tbyS={};TINST.forEach(t=>tbyS[t.sym]=t);
+let tsel=TINST[0],tside='buy',totype='market',cash=1000000,positions={},blotter=[],openOrders=[];
+const segT=g=>{const s=SEG.find(x=>x.id===g);return s?s.disp:50;},segB=g=>{const s=SEG.find(x=>x.id===g);return s?s.base:50;};
+function bookOf(t){const spr=Math.max(0.02,t.px*0.0016),ask0=t.px+spr/2,bid0=t.px-spr/2,asks=[],bids=[];let ca=0,cb=0;
+  for(let i=0;i<8;i++){const az=Math.round(40+900*Math.random()*Math.exp(-i*0.2)),bz=Math.round(40+900*Math.random()*Math.exp(-i*0.2));ca+=az;cb+=bz;asks.push({px:ask0+i*spr,sz:az,cum:ca});bids.push({px:bid0-i*spr,sz:bz,cum:cb});}return{bid:bid0,ask:ask0,spr,asks,bids};}
+function trTick(){const mv=macroVol();
+  TINST.forEach(t=>{const drift=((segT(t.g)-segB(t.g))/100)*0.004+0.0002*gauss();
+    t.sig2=0.00004+0.08*t.lastret*t.lastret+0.9*t.sig2;const sig=Math.sqrt(t.sig2)*mv;
+    const ret=clamp(0.05*(t.fair-t.px)/t.px+drift+sig*gauss(),-0.08,0.08);
+    t.prevpx=t.px;t.px=Math.max(0.5,t.px*(1+ret));t.lastret=ret;t.fair=Math.max(0.5,t.fair*(1+drift));
+    t.hi=Math.max(t.hi,t.px);t.lo=Math.min(t.lo,t.px);t.vol+=Math.round(Math.abs(ret)*20000+50);
+    const bar=t.bar;bar.h=Math.max(bar.h,t.px);bar.l=Math.min(bar.l,t.px);bar.c=t.px;t.barn++;
+    if(t.barn>=6){t.ohlc.push({o:bar.o,h:bar.h,l:bar.l,c:bar.c});if(t.ohlc.length>48)t.ohlc.shift();t.bar={o:t.px,h:t.px,l:t.px,c:t.px};t.barn=0;}});
+  openOrders=openOrders.filter(o=>{const t=tbyS[o.sym];if(!t)return false;
+    if(o.side==='buy'&&t.px<=o.lim){fill(t,'buy',o.qty,o.lim);return false;}
+    if(o.side==='sell'&&t.px>=o.lim){fill(t,'sell',o.qty,o.lim);return false;}return true;});
+  renderTrade();}
+function fill(t,side,qty,px){const pos=positions[t.sym]||(positions[t.sym]={sym:t.sym,qty:0,avg:0,realized:0,g:t.g});
+  if(side==='buy'){const cost=qty*px;if(cost>cash+1){toast('Insufficient cash');return;}cash-=cost;pos.avg=(pos.avg*pos.qty+cost)/(pos.qty+qty);pos.qty+=qty;}
+  else{if(qty>pos.qty)qty=pos.qty;if(qty<=0){toast('No position to sell');return;}pos.realized+=(px-pos.avg)*qty;cash+=qty*px;pos.qty-=qty;}
+  blotter.unshift({ts:new Date().toLocaleTimeString('en-US',{hour12:false}),side,sym:t.sym,qty,px});if(blotter.length>40)blotter.pop();
+  toast(`${side.toUpperCase()} ${qty} ${t.sym} @ ${px.toFixed(2)}`);}
+function placeOrder(){const t=tsel;if(!t)return;const qty=Math.max(1,Math.floor(+document.getElementById('tr-qty').value||0)),bk=bookOf(t);
+  if(totype==='market')fill(t,tside,qty,tside==='buy'?bk.ask:bk.bid);
+  else{const lim=+document.getElementById('tr-lim').value;if(!lim){toast('Enter a limit price');return;}
+    if(tside==='buy'&&lim>=bk.ask)fill(t,'buy',qty,bk.ask);else if(tside==='sell'&&lim<=bk.bid)fill(t,'sell',qty,bk.bid);
+    else{openOrders.push({side:tside,sym:t.sym,qty,lim});toast(`Limit ${tside} ${qty} ${t.sym} @ ${lim.toFixed(2)} resting`);}}
+  renderTrade();}
+function drawCandles(t){const o=t.ohlc.slice(-48);if(!o.length){document.getElementById('tr-candles').innerHTML='';return;}
+  const W=600,H=220,lo=Math.min(...o.map(c=>c.l)),hi=Math.max(...o.map(c=>c.h)),rng=(hi-lo)||1,pad=rng*0.08,y=v=>H-6-((v-lo+pad)/(rng+2*pad))*(H-12),cw=W/o.length;let h='';
+  o.forEach((c,i)=>{const x=i*cw+cw/2,up=c.c>=c.o,col=up?'var(--up)':'var(--dn)';
+    h+=`<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${y(c.h).toFixed(1)}" y2="${y(c.l).toFixed(1)}" stroke="${col}" stroke-width="1"/>`;
+    const yo=y(c.o),yc=y(c.c),bt=Math.min(yo,yc),bh=Math.max(1,Math.abs(yc-yo));h+=`<rect x="${(x-cw*0.3).toFixed(1)}" y="${bt.toFixed(1)}" width="${(cw*0.6).toFixed(1)}" height="${bh.toFixed(1)}" fill="${col}"/>`;});
+  document.getElementById('tr-candles').innerHTML=h;}
+function renderTradeStatic(){const q=(document.getElementById('tr-q').value||'').toLowerCase();
+  const S=EX.macro.series,R=EX.macro.regime;
+  document.getElementById('tr-top').innerHTML=[['10Y',S.ust10y.latest.toFixed(2)+'%'],['Fed funds',S.fedfunds.latest.toFixed(2)+'%'],['VIX',S.vix.latest.toFixed(1)],['HY',S.hy_oas.latest.toFixed(2)+'%'],['Nasdaq',Math.round(S.nasdaq.latest).toLocaleString()],['Conditions',R.conditions+' · risk '+R.risk_index]].map(c=>`<div class="m"><div class="k">${c[0]}</div><div class="v mono" style="font-size:13px">${esc(String(c[1]))}</div></div>`).join('');
+  const list=TINST.filter(t=>!q||t.sym.toLowerCase().includes(q)||t.name.toLowerCase().includes(q));
+  document.getElementById('tr-list').innerHTML=list.map(t=>`<div class="wli${t===tsel?' sel':''}" data-sym="${t.sym}"><div><span class="sym">${t.sym}</span> <span class="sec">${esc(t.sec)}</span></div><div class="last mono" id="wl-${t.sym}">${t.px.toFixed(2)}</div><div class="chg mono" id="wc-${t.sym}"></div></div>`).join('');
+  document.querySelectorAll('.wli').forEach(el=>el.addEventListener('click',()=>{tsel=tbyS[el.dataset.sym];renderTradeStatic();renderTrade();}));
+  document.getElementById('tr-sectors').innerHTML=SEG.map(s=>`<span class="sc"><span class="dot g-${s.id}"></span>${esc(s.label)} <span class="mono" style="color:${s.disp>=66?'var(--up)':s.disp>=40?'var(--amber)':'var(--dn)'}">${s.disp.toFixed(0)}</span></span>`).join('');}
+function renderTrade(){
+  TINST.forEach(t=>{const le=document.getElementById('wl-'+t.sym);if(le){le.textContent=t.px.toFixed(2);le.className='last mono '+(t.px>=t.prevpx?'up':'dn');}
+    const ce=document.getElementById('wc-'+t.sym);if(ce){const ch=(t.px/t.open-1)*100;ce.textContent=(ch>=0?'+':'')+ch.toFixed(1)+'%';ce.className='chg mono '+(ch>=0?'up':'dn');}});
+  const t=tsel;if(!t)return;const bk=bookOf(t),ch=(t.px/t.open-1)*100;
+  document.getElementById('tr-ihead').innerHTML=`<span class="nm">${t.sym}</span><span class="sub">${esc(t.name)} · ${esc(t.sec)}</span><span class="lp mono ${t.px>=t.prevpx?'up':'dn'}">${t.px.toFixed(2)}</span><span class="mono ${ch>=0?'up':'dn'}">${ch>=0?'+':''}${ch.toFixed(2)}%</span><span class="sub">bid <span class="mono up">${bk.bid.toFixed(2)}</span> · ask <span class="mono dn">${bk.ask.toFixed(2)}</span> · day <span class="mono">${t.lo.toFixed(2)}–${t.hi.toFixed(2)}</span> · vol <span class="mono">${t.vol.toLocaleString()}</span></span>`;
+  drawCandles(t);
+  const maxc=Math.max(bk.asks[7].cum,bk.bids[7].cum)||1;
+  document.getElementById('tr-spread').textContent='spread '+bk.spr.toFixed(2)+' ('+((bk.spr/t.px)*1e4).toFixed(0)+' bps)';
+  document.getElementById('tr-book').innerHTML=bk.asks.slice().reverse().map(l=>`<div class="bookrow ask"><span class="cum mono">${l.cum.toLocaleString()}</span><span class="px mono">${l.px.toFixed(2)}</span><span class="sz mono">${l.sz}</span><i class="bar" style="width:${(l.cum/maxc*100).toFixed(0)}%"></i></div>`).join('')+`<div class="bookmid"><span>mid ${t.px.toFixed(2)}</span><span>spread ${bk.spr.toFixed(2)}</span></div>`+bk.bids.map(l=>`<div class="bookrow bid"><span class="cum mono">${l.cum.toLocaleString()}</span><span class="px mono">${l.px.toFixed(2)}</span><span class="sz mono">${l.sz}</span><i class="bar" style="width:${(l.cum/maxc*100).toFixed(0)}%"></i></div>`).join('');
+  let eq=cash,up=0;const rows=Object.values(positions).filter(p=>p.qty>0).map(p=>{const mk=(tbyS[p.sym]||{px:p.avg}).px,u=(mk-p.avg)*p.qty;eq+=mk*p.qty;up+=u;return `<div class="posrow"><span class="sym">${p.sym}</span><span class="r">${p.qty}</span><span class="r mono">${p.avg.toFixed(2)}→${mk.toFixed(2)}</span><span class="r mono ${u>=0?'up':'dn'}">${u>=0?'+':''}${u.toFixed(0)}</span></div>`;});
+  document.getElementById('tr-pos').innerHTML=`<div class="posrow" style="border:0;color:var(--mut);font-family:var(--sans)"><span>Sym</span><span class="r">Qty</span><span class="r">Avg→Mk</span><span class="r">uP&amp;L</span></div>`+(rows.join('')||'<div class="note" style="padding:10px 12px">No positions — place an order.</div>');
+  document.getElementById('tr-pnl').innerHTML=`<span class="mono">eq $${Math.round(eq).toLocaleString()}</span> · <span class="mono">cash $${Math.round(cash).toLocaleString()}</span> · <span class="mono ${up>=0?'up':'dn'}">uP&amp;L ${up>=0?'+':''}$${Math.round(up).toLocaleString()}</span>`;
+  document.getElementById('tr-blot').innerHTML=(blotter.length?blotter.map(b=>`<div class="blotrow"><span style="color:var(--mut)">${b.ts}</span><span class="${b.side==='buy'?'up':'dn'}">${b.side.toUpperCase()}</span><span class="r">${b.qty} ${b.sym}</span><span class="r mono">${b.px.toFixed(2)}</span></div>`).join(''):'<div class="note" style="padding:10px 12px">No fills yet.</div>')+(openOrders.length?`<div class="note" style="padding:8px 12px;color:var(--amber)">${openOrders.length} resting limit order(s)</div>`:'');
+  const eq2=Math.max(1,Math.floor(+document.getElementById('tr-qty').value||0));document.getElementById('tr-est').textContent=(tside==='buy'?'Est. cost ':'Est. proceeds ')+'$'+Math.round(eq2*(tside==='buy'?bk.ask:bk.bid)).toLocaleString();}
+function setPlaceBtn(){const b=document.getElementById('tr-place');b.className='tr-place '+tside;b.textContent=(tside==='buy'?'Buy ':'Sell ')+(tsel?tsel.sym:'');}
+function initTrade(){renderTradeStatic();
+  document.getElementById('tr-q').addEventListener('input',()=>{renderTradeStatic();renderTrade();});
+  document.querySelectorAll('.tr-side button').forEach(b=>b.addEventListener('click',()=>{tside=b.dataset.side;document.querySelectorAll('.tr-side button').forEach(x=>x.classList.toggle('on',x===b));setPlaceBtn();renderTrade();}));
+  document.querySelectorAll('.tr-otype button').forEach(b=>b.addEventListener('click',()=>{totype=b.dataset.otype;document.querySelectorAll('.tr-otype button').forEach(x=>x.classList.toggle('on',x===b));document.getElementById('tr-limwrap').style.display=totype==='limit'?'flex':'none';}));
+  document.getElementById('tr-qty').addEventListener('input',renderTrade);
+  document.getElementById('tr-place').addEventListener('click',placeOrder);
+  setPlaceBtn();renderTrade();}
+
 function renderData(){
   const o=EX.overall,S=EX.macro.series;
   const srcs=[
@@ -348,7 +480,7 @@ function renderData(){
   document.getElementById('strattbl').innerHTML='<tbody>'+Object.keys(STRATS).map(k=>`<tr><td><b>${esc(STRATS[k].name)}</b></td><td style="text-align:left">${esc(STRATS[k].desc)}</td></tr>`).join('')+'</tbody>';
 }
 
-const VIEWS=['terminal','battle','data'];
+const VIEWS=['trade','terminal','battle','data'];
 document.querySelectorAll('.tabs a').forEach(a=>a.addEventListener('click',()=>{
   document.querySelectorAll('.tabs a').forEach(x=>x.classList.toggle('on',x===a));const v=a.dataset.view;
   VIEWS.forEach(x=>document.getElementById('view-'+x).classList.toggle('hide',x!==v));
@@ -357,8 +489,8 @@ document.querySelectorAll('[data-shock]').forEach(b=>b.addEventListener('click',
 document.getElementById('asof').textContent='as of '+EX.as_of;
 const foot='Prices are an Ornstein–Uhlenbeck + GARCH + jump simulation around each segment’s field value — a <b>sandbox</b>, not real-time trading or a forecast. Shocks re-rate via the factor-beta model (Data &amp; model tab). Strategy overlays are standard systematic methods computed live. Data: Physical AI Atlas + field.json + macro (FRED).';
 document.getElementById('foot').innerHTML=foot;document.getElementById('foot2').innerHTML=foot;
-render();updateTapeValues();renderData();renderStrat();
-setInterval(tick,900);setInterval(pushDeal,1600);setInterval(clock,1000);clock();
+render();updateTapeValues();renderData();renderStrat();initTrade();
+setInterval(tick,900);setInterval(trTick,800);setInterval(pushDeal,1600);setInterval(clock,1000);clock();
 for(let i=0;i<6;i++)pushDeal();
 }
 
