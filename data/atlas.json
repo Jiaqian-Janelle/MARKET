@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-15",
 "audit_as_of": "2026-12-15T14:51:29Z",
-"refreshed": "2026-12-15T15:56:40Z",
+"refreshed": "2026-12-15T23:00:23Z",
 "reviewed": "2026-12-06",
-"events": 311,
+"events": 314,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -1264,6 +1264,28 @@
 ],
 "feed": [
 {
+"t": "Black Forest Labs buys robot maker Mimic",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9abHZzUHpVaHo2RHZla0sxTlVvYkxWT3ZzbVNnWE1RVThIZlNEZUR3XzdWa0FPVi1qdWNvVWQ1eGJWZGMwZDNsbUh0Z001ZXhIVWtJRE9vSUl4MTlfUkZMTW5ZUndfZlA4amh6VHQzekQ4RExHdGc?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
+"t": "Black Forest Labs buys Mimic Robotics in a major bet on factory robots",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hX3hKbVVFdW5lT1kydlJ6N0xGVUlKdkExejVWdXJlekdiVDdfTF9xRlZEdllpZkZ4S1k0MldQcXh2eU5CX1RHNnlKVGd6Nl8yZU1nRXdPZnpLU3dmTUhXRG5ZQzlITTVhNjlDdFpDQVNLV0pMQ1dIeUhEcDU?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
 "t": "China's Unitree Robotics to Put Up to 3.5 Billion Yuan of Idle IPO Proceeds Into Principal-Protected Cash Management Products",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43eHRHcGtnZUlxWl9QQ1VFdDJwNDBseXR1cE9zMEtvbTZ1U2ZIZHFKcElaczc0S0ZzLW1FeFNvM3E3VGVNWEpvTHE3MDBxcjNUNnYyTVpPZEFacnlSMjJvcm5WWTlJTThDWDVpOEZuRTNjakp1UGc?oc=5",
 "s": "Google News",
@@ -1271,6 +1293,16 @@
 "k": "ipo",
 "c": [
 "c-unitree-robotics"
+]
+},
+{
+"t": "What Lifted Agility Robotics (NASDAQ:AGLT) by 23.51% in a Single Week After Its Debut?",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMFdNVWR0bUdhbVFJbGRISW1uNUdwdXUyN2JJMXpQVm9ZdkpkNGxuTHZ6eURMcFVmaFFuQi1zbFdDc3FPZFlINTMzWmQxTDRpdTdaWl9Sdk81QVVqa0FfU1I0c1ZaX014amk2aEczQU5ldnBobUpaZ3ZFZXY4SW01YU4wTVFmb05aSnBtdWxleE5SVzBUV1JFdGxCZmd2OFZEajFZTVFfUTZPdVFXSEQtd0lSWkZyNVBHZnNV?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ipo",
+"c": [
+"c-agility-robotics"
 ]
 },
 {
@@ -3257,38 +3289,6 @@
 "k": "ma",
 "c": [
 "c-fort-robotics"
-]
-},
-{
-"t": "AMD Acquires Robotec.ai To Challenge NVIDIA In Physical AI",
-"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYmRad0NjLVlRUlUwREprTFZMN2k5VVBhLUdRZWcxc2xUYkxxQ0RkTlNjV1RZZkU2YnVFdDZHQ1h1TWw5T2o2cUVvXzhmR25nTzRqa2dsNkhQMEI1Umx3U3cxOTAxQk1xMEoyOWxhZVdjQzFYQ0pDTDhWUm9YZ0REMS16cF9iR3FpSnNBVzAyTQ?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd",
-"c-nvidia"
-]
-},
-{
-"t": "AMD Acquires Robotec.ai to Advance Physical AI and Robotics Simulation",
-"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYk13aTU5cmxnTmxxU2c1RE92UkVxdlFYVnM4QWIyME9WdXFkR3lhZ2V6aXNJRjV2UjJlVVE3UTBmM2RJbGhxUmt0VjVUdHF2RTVNUXg2bFN3TzhLaEI0ckRYYjVFMm9nQk5kcW5NeHBtMkpJX05zSHVBRnZmektwWURNbmE2WFU?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd"
-]
-},
-{
-"t": "AMD follows in Nvidia’s footsteps with Robotec.ai acquisition",
-"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGFDOFZ4eVFnMElIcVFmWW9PamIzMnBTOHZ0VWRmQzV1clgxVTIyM2V0R3A1UkJLSWJwZzNPQzNwSDJoWE1XQnlTRnpFSzZrY3JfTTh2YUJIbl9uVGFIX1o0V1AzWTRjbkxkclRhZ29jN2FRLVVfa1JaNXV0OUNyTGdESGFTcnlMSk9fd2NWS3F4bkdqcWhMbXI1LW93dFV0dDhIR0xlelhyZmlFaVBF?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd",
-"c-nvidia"
 ]
 },
 {
@@ -29312,6 +29312,16 @@
 "region": "us",
 "news": [
 {
+"t": "What Lifted Agility Robotics (NASDAQ:AGLT) by 23.51% in a Single Week After Its Debut?",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMFdNVWR0bUdhbVFJbGRISW1uNUdwdXUyN2JJMXpQVm9ZdkpkNGxuTHZ6eURMcFVmaFFuQi1zbFdDc3FPZFlINTMzWmQxTDRpdTdaWl9Sdk81QVVqa0FfU1I0c1ZaX014amk2aEczQU5ldnBobUpaZ3ZFZXY4SW01YU4wTVFmb05aSnBtdWxleE5SVzBUV1JFdGxCZmd2OFZEajFZTVFfUTZPdVFXSEQtd0lSWkZyNVBHZnNV?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ipo",
+"c": [
+"c-agility-robotics"
+]
+},
+{
 "t": "Can Agility Robotics (NASDAQ:AGLT) Sustain a 23.51% Weekly Climb After Its Nasdaq Listing?",
 "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3QzYUFCc2pDX1hVWnpGUGhDSlI0WENVNkUzZXpVenQzM2NNNVhKMXdVZUZtZkNGVlp2a1Q2ZzE2ekkxei1feF80dVdWT1hCT0JXSnBsWWNxNmJLLUVNZDRJY1JxRGJWakwwelMtT0FyRDFOWm4yTktfWmZWWkRkdVQzWkFGQlB4eXRibjVwWEpsMHVaNXltTEcxRFFScmJpNUdqd3BteEdGRnlETUQ1LTdUZ1NrVjhVXzF3?oc=5",
 "s": "Google News",
@@ -29386,17 +29396,6 @@
 "c-foundation",
 "c-humanoid-skl-robotics"
 ]
-},
-{
-"t": "Digit 5 May Be the First Humanoid Robot Worker That’s Truly Safe",
-"u": "https://spectrum.ieee.org/humanoid-robot-safety",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-09-15",
-"k": "news",
-"c": [
-"c-agility-robotics",
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "ticker": {
@@ -29407,10 +29406,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 5,
-"n90": 7,
-"deals90": 5,
-"score": 14.69
+"n30": 6,
+"n90": 8,
+"deals90": 6,
+"score": 17.69
 }
 },
 {
@@ -32689,6 +32688,28 @@
 "founded": 2024,
 "news": [
 {
+"t": "Black Forest Labs buys robot maker Mimic",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9abHZzUHpVaHo2RHZla0sxTlVvYkxWT3ZzbVNnWE1RVThIZlNEZUR3XzdWa0FPVi1qdWNvVWQ1eGJWZGMwZDNsbUh0Z001ZXhIVWtJRE9vSUl4MTlfUkZMTW5ZUndfZlA4amh6VHQzekQ4RExHdGc?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
+"t": "Black Forest Labs buys Mimic Robotics in a major bet on factory robots",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hX3hKbVVFdW5lT1kydlJ6N0xGVUlKdkExejVWdXJlekdiVDdfTF9xRlZEdllpZkZ4S1k0MldQcXh2eU5CX1RHNnlKVGd6Nl8yZU1nRXdPZnpLU3dmTUhXRG5ZQzlITTVhNjlDdFpDQVNLV0pMQ1dIeUhEcDU?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
 "t": "Black Forest Labs acquires mimic robotics and launches a robotics division. What it means for FLUX",
 "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3BhemE4WE1QU1k3azd6cFA2WEk1X2gxWjJMSFhKYWRyTjVlRFAxNFI4bG9MNFpYUDVDdnNreUpQd1pfX0VKZjBWS3JMajdydXJZQkhkbm5YYmVmbUtYSW1RSWI4U0R4bW5Sbml3eGFTcm1NdFhhTllnelZSd0JlMlllcTlmOVJUYlp2cFpDREl3ZE1wNjNycENkTUFZN2xnTXc?oc=5",
 "s": "Google News",
@@ -32752,38 +32773,15 @@
 "c-black-forest-labs",
 "c-mimic"
 ]
-},
-{
-"t": "Black Forest Labs acquires mimic robotics , robot hands and all · Digg",
-"u": "https://digg.com/ai/d3e5hir9",
-"s": "digg.com",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-black-forest-labs",
-"c-hugging-face-lerobot",
-"c-mimic"
-]
-},
-{
-"t": "Black Forest Labs Buys Zurich's mimic robotics in Nine-Figure Deal, Launches Robotics Division",
-"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFNUWUtTWU1IaGdUWnZ3WjRvektaU1E2elMybU1vZmFzT2xSWXJNZ1BITzlNVVJ3MGRzc3c2M25YbnU3UFZxcDBiQnNac09EaUFhdW1YbFRBZk5uaWlIYkhiU0dLaGR4MmlOX1JoWC0zc25mVmRJRGpmRDlOeC02ODBhVFRvN0E5M3NEQ05wdjRmUllxSE1RQjYzMmJOWGVNRURZ?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-black-forest-labs",
-"c-mimic"
-]
 }
 ],
 "val_usd": null,
 "round_ym": "2025-11",
 "activity": {
-"n30": 14,
-"n90": 15,
-"deals90": 13,
-"score": 35.71
+"n30": 16,
+"n90": 17,
+"deals90": 15,
+"score": 41.71
 }
 },
 {
@@ -62922,6 +62920,28 @@
 "founded": 2024,
 "news": [
 {
+"t": "Black Forest Labs buys robot maker Mimic",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9abHZzUHpVaHo2RHZla0sxTlVvYkxWT3ZzbVNnWE1RVThIZlNEZUR3XzdWa0FPVi1qdWNvVWQ1eGJWZGMwZDNsbUh0Z001ZXhIVWtJRE9vSUl4MTlfUkZMTW5ZUndfZlA4amh6VHQzekQ4RExHdGc?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
+"t": "Black Forest Labs buys Mimic Robotics in a major bet on factory robots",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hX3hKbVVFdW5lT1kydlJ6N0xGVUlKdkExejVWdXJlekdiVDdfTF9xRlZEdllpZkZ4S1k0MldQcXh2eU5CX1RHNnlKVGd6Nl8yZU1nRXdPZnpLU3dmTUhXRG5ZQzlITTVhNjlDdFpDQVNLV0pMQ1dIeUhEcDU?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ma",
+"c": [
+"c-black-forest-labs",
+"c-mimic"
+]
+},
+{
 "t": "Black Forest Labs acquires mimic robotics and launches a robotics division. What it means for FLUX",
 "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3BhemE4WE1QU1k3azd6cFA2WEk1X2gxWjJMSFhKYWRyTjVlRFAxNFI4bG9MNFpYUDVDdnNreUpQd1pfX0VKZjBWS3JMajdydXJZQkhkbm5YYmVmbUtYSW1RSWI4U0R4bW5Sbml3eGFTcm1NdFhhTllnelZSd0JlMlllcTlmOVJUYlp2cFpDREl3ZE1wNjNycENkTUFZN2xnTXc?oc=5",
 "s": "Google News",
@@ -62987,36 +63007,15 @@
 "c-hugging-face-lerobot",
 "c-mimic"
 ]
-},
-{
-"t": "Black Forest Labs Buys Zurich's mimic robotics in Nine-Figure Deal, Launches Robotics Division",
-"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFNUWUtTWU1IaGdUWnZ3WjRvektaU1E2elMybU1vZmFzT2xSWXJNZ1BITzlNVVJ3MGRzc3c2M25YbnU3UFZxcDBiQnNac09EaUFhdW1YbFRBZk5uaWlIYkhiU0dLaGR4MmlOX1JoWC0zc25mVmRJRGpmRDlOeC02ODBhVFRvN0E5M3NEQ05wdjRmUllxSE1RQjYzMmJOWGVNRURZ?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-black-forest-labs",
-"c-mimic"
-]
-},
-{
-"t": "Black Forest Labs Acquires Robotics Firm to Challenge China",
-"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcWVTSWI3NWEyWkxxLVlfUWxtNmo3M0JiSG40d051UTdMVEFPVkVncjc4NVBIbzJrZmJHN1ozd2MyeHpsNXpwdEtzNFljYWtqOEN5X1hsTC03bmprclpZWTZOZzVzcTdhaHNXaVRqcDFoM0RiX190TlZZa3pybkplWWRuaXFGd2c5VDdEM0JPbUhUYmNRam5N?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-black-forest-labs"
-]
 }
 ],
 "val_usd": 3250000000.0,
 "round_ym": "2025-12",
 "activity": {
-"n30": 13,
-"n90": 13,
-"deals90": 13,
-"score": 34.93
+"n30": 15,
+"n90": 15,
+"deals90": 15,
+"score": 40.93
 }
 },
 {

@@ -57,12 +57,13 @@ function boot(data) {
 }
 
 // ---------- routing ----------
-const VIEWS = ['terminal', 'analysis', 'predict', 'robotdata', 'talent', 'learn', 'explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
+const VIEWS = ['terminal', 'analysis', 'exchange', 'predict', 'robotdata', 'talent', 'learn', 'explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
 function route() {
   let v = (location.hash || '#terminal').slice(1);
   if (!VIEWS.includes(v) || (v === 'robotdata' && !A.robotdata)) v = 'terminal';
   VIEWS.forEach(x => { const el = document.getElementById('v-' + x); if (el) el.hidden = x !== v; });
   document.querySelectorAll('nav.tabs a').forEach(a => a.setAttribute('aria-current', a.dataset.v === v ? 'page' : 'false'));
+  if (v === 'exchange') { const f = document.getElementById('xc-frame'); if (f && !f.getAttribute('src')) f.setAttribute('src', 'exchange.html'); }
   if (v === 'explore' && G.svg) G.resize();
   if (v === 'terminal' && G.termRedraw) G.termRedraw();
   if (v === 'analysis' && G.anaRedraw) G.anaRedraw();
