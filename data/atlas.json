@@ -39,11 +39,11 @@
 ],
 "meta": {
 "title": "Physical AI Atlas",
-"as_of": "2026-12-14",
+"as_of": "2026-12-15",
 "audit_as_of": "2026-12-14T08:48:14Z",
-"refreshed": "2026-12-14T11:58:50Z",
+"refreshed": "2026-12-15T05:38:49Z",
 "reviewed": "2026-12-06",
-"events": 265,
+"events": 267,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,16 @@
 ],
 "feed": [
 {
+"t": "SYNOPSYS INC filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/0001193125-26-496038-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-14",
+"k": "filing",
+"c": [
+"c-synopsys"
+]
+},
+{
 "t": "AMD Acquires Robotec.ai for Robotics Simulation",
 "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON0JpMHc5THg1MkJrMnYwV21IQXBBRXdVMHJMTVhJMzZyay1paVMxdUViNndhR0hLMktYelRPOGxRSUdWTkJoYkM5eW9yOTlwYUZOTjU5QUxDVmoxR3NoWlMzM2FFWXRScXJ6OG9xcGFiOEw4SkRra1JEOVQxb2FNdEJqTEFTOGR2WDdrY1NGcw?oc=5",
 "s": "Google News",
@@ -1411,6 +1421,21 @@
 "k": "funding",
 "c": [
 "c-origin"
+]
+},
+{
+"t": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+"u": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-11",
+"k": "news",
+"c": [
+"c-foundation",
+"c-humanoid-skl-robotics",
+"c-serve-robotics",
+"c-sony-sony-semiconductor-solutions",
+"c-sunday",
+"c-waymo"
 ]
 },
 {
@@ -3271,26 +3296,6 @@
 "k": "news",
 "c": [
 "c-realsense"
-]
-},
-{
-"t": "There’s a lot of open-source robotics data all of a sudden",
-"u": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-"s": "TechCrunch Robotics",
-"d": "2026-12-01",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Top 10 robotics stories of November 2026",
-"u": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
-"s": "The Robot Report",
-"d": "2026-12-01",
-"k": "news",
-"c": [
-"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -5990,6 +5995,14 @@
 }
 ],
 "candidates": [
+{
+"t": "AVSF - Foundry Robotics 2026, LLC filed SEC Form D",
+"u": "https://www.sec.gov/Archives/edgar/data/2163681/000216368126000001/0002163681-26-000001-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-14",
+"k": "funding",
+"c": []
+},
 {
 "t": "Merit Medical’s $750M Acquisition Leads as J&J Launches MONARCH Robotics and Medicare Proposes Broader CGM Coverage",
 "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSkR6ZE9uLURDRUNfc3R1Z21vbnl5N0VaYXduRExCcUsxMXBZUUstWmtWMm5kUndwNGxDdHNmbk1PVHMxSHFUblZOMzlJTU9hQzdVUXc1OGFHcC15ZXJLYk9aUm9wU1hNeW9zazZCYUszQjctZzlrUThkb1VXM192VA?oc=5",
@@ -23410,7 +23423,7 @@
 "n30": 16,
 "n90": 23,
 "deals90": 8,
-"score": 28.58
+"score": 27.93
 }
 },
 {
@@ -23573,7 +23586,7 @@
 "n30": 1,
 "n90": 5,
 "deals90": 4,
-"score": 3.12
+"score": 3.05
 }
 },
 {
@@ -24112,7 +24125,7 @@
 "n30": 5,
 "n90": 5,
 "deals90": 0,
-"score": 4.58
+"score": 4.48
 }
 },
 {
@@ -24265,7 +24278,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 4.32
+"score": 4.22
 }
 },
 {
@@ -24412,7 +24425,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 1.65
+"score": 1.61
 }
 },
 {
@@ -24558,7 +24571,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.56
+"score": 3.48
 }
 },
 {
@@ -24805,7 +24818,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.85
+"score": 0.83
 }
 },
 {
@@ -25353,7 +25366,7 @@
 "n30": 49,
 "n90": 50,
 "deals90": 1,
-"score": 45.92
+"score": 44.87
 }
 },
 {
@@ -25435,7 +25448,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.61
+"score": 2.55
 }
 },
 {
@@ -25590,7 +25603,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.85
+"score": 0.83
 },
 "key_people": [
 {
@@ -26367,7 +26380,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.76
+"score": 0.74
 }
 },
 {
@@ -26642,7 +26655,7 @@
 "n30": 11,
 "n90": 11,
 "deals90": 11,
-"score": 28.93
+"score": 28.27
 },
 "key_people": [
 {
@@ -27058,7 +27071,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.19
+"score": 0.18
 }
 },
 {
@@ -27637,7 +27650,7 @@
 "n30": 10,
 "n90": 10,
 "deals90": 10,
-"score": 16.35
+"score": 15.98
 },
 "key_people": [
 {
@@ -28305,7 +28318,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 2,
-"score": 1.87
+"score": 1.83
 }
 },
 {
@@ -28513,7 +28526,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.45
+"score": 0.44
 }
 },
 {
@@ -28804,7 +28817,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.55
+"score": 2.49
 },
 "key_people": [
 {
@@ -29136,7 +29149,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.29
+"score": 0.28
 }
 },
 {
@@ -29289,9 +29302,9 @@
 "round_ym": "2026-11",
 "activity": {
 "n30": 3,
-"n90": 6,
+"n90": 5,
 "deals90": 3,
-"score": 9.08
+"score": 8.75
 }
 },
 {
@@ -29426,7 +29439,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.74
+"score": 0.73
 },
 "key_people": [
 {
@@ -29819,7 +29832,7 @@
 "n30": 3,
 "n90": 8,
 "deals90": 0,
-"score": 3.28
+"score": 3.21
 }
 },
 {
@@ -30640,7 +30653,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.4
+"score": 0.39
 }
 },
 {
@@ -31052,7 +31065,7 @@
 "n30": 4,
 "n90": 4,
 "deals90": 4,
-"score": 10.57
+"score": 10.33
 },
 "key_people": [
 {
@@ -31266,7 +31279,7 @@
 "n30": 3,
 "n90": 5,
 "deals90": 1,
-"score": 3.36
+"score": 3.29
 },
 "key_people": [
 {
@@ -31428,7 +31441,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.26
+"score": 0.25
 }
 },
 {
@@ -31578,7 +31591,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.57
+"score": 0.56
 }
 },
 {
@@ -31858,7 +31871,7 @@
 "n30": 1,
 "n90": 6,
 "deals90": 1,
-"score": 4.64
+"score": 4.53
 }
 },
 {
@@ -31999,7 +32012,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.52
+"score": 0.51
 }
 },
 {
@@ -32117,7 +32130,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.34
+"score": 1.31
 }
 },
 {
@@ -32653,7 +32666,7 @@
 "n30": 14,
 "n90": 15,
 "deals90": 13,
-"score": 36.54
+"score": 35.71
 }
 },
 {
@@ -33005,7 +33018,7 @@
 "n30": 1,
 "n90": 7,
 "deals90": 0,
-"score": 1.96
+"score": 1.92
 }
 },
 {
@@ -33825,7 +33838,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.59
+"score": 2.53
 }
 },
 {
@@ -33901,7 +33914,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.37
+"score": 3.29
 },
 "key_people": [
 {
@@ -34043,7 +34056,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.81
+"score": 0.79
 }
 },
 {
@@ -34202,7 +34215,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.44
+"score": 0.43
 }
 },
 {
@@ -34415,7 +34428,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.74
+"score": 2.67
 }
 },
 {
@@ -34707,7 +34720,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.22
+"score": 0.21
 }
 },
 {
@@ -34850,7 +34863,7 @@
 "n30": 2,
 "n90": 3,
 "deals90": 0,
-"score": 1.86
+"score": 1.82
 }
 },
 {
@@ -35174,7 +35187,7 @@
 "n30": 0,
 "n90": 3,
 "deals90": 0,
-"score": 1.0
+"score": 0.98
 },
 "key_people": [
 {
@@ -35495,6 +35508,21 @@
 "founded": 2009,
 "news": [
 {
+"t": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+"u": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-11",
+"k": "news",
+"c": [
+"c-foundation",
+"c-humanoid-skl-robotics",
+"c-serve-robotics",
+"c-sony-sony-semiconductor-solutions",
+"c-sunday",
+"c-waymo"
+]
+},
+{
 "t": "Waymo Eyes US$140 Billion Valuation as Robotaxi Competition With Tesla Intensifies",
 "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEVGFhZ29FMXVjRWJmalFVZWdSb0l3LXVMaFlpRk1ER3dpQnBwNlBuUUlKdDBxNlJtRUxQX1B1VU1mbkhXZG1TWkpFM1ltcFQ4dEQxRjNhTFU2RTFMYmU3Y2F2VjVQWG14NlpRRFgxVER1SEJyWVVjcjVoSTM?oc=5",
 "s": "Google News",
@@ -35540,10 +35568,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 2,
-"n90": 3,
+"n30": 3,
+"n90": 4,
 "deals90": 1,
-"score": 3.78
+"score": 4.6
 }
 },
 {
@@ -37021,7 +37049,7 @@
 "n30": 3,
 "n90": 4,
 "deals90": 2,
-"score": 6.14
+"score": 6.0
 },
 "key_people": [
 {
@@ -37543,7 +37571,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.61
+"score": 2.55
 },
 "key_people": [
 {
@@ -37712,7 +37740,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.64
+"score": 2.58
 }
 },
 {
@@ -38047,7 +38075,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 1.57
+"score": 1.54
 }
 },
 {
@@ -39267,7 +39295,7 @@
 "n30": 4,
 "n90": 4,
 "deals90": 3,
-"score": 9.04
+"score": 8.83
 }
 },
 {
@@ -41007,7 +41035,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.91
+"score": 0.89
 }
 },
 {
@@ -41617,7 +41645,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.16
+"score": 0.15
 }
 },
 {
@@ -41912,7 +41940,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.79
+"score": 0.78
 }
 },
 {
@@ -42113,6 +42141,21 @@
 "founded": 2024,
 "news": [
 {
+"t": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+"u": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-11",
+"k": "news",
+"c": [
+"c-foundation",
+"c-humanoid-skl-robotics",
+"c-serve-robotics",
+"c-sony-sony-semiconductor-solutions",
+"c-sunday",
+"c-waymo"
+]
+},
+{
 "t": "AMD Acquires Poland-Based Robot Simulation Firm Robotec.ai to Strengthen Physical AI Foundation",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nX3N6S2ZUc3o5bkRld3NNSFNXYXQ3dk4zT0huY1B2eUxnVV9oTHoyT3JiYWhmcVd2eEEzR0lTcFVCU1d4SkFDWUZvZ2dnT3dEbWlrNHR5SWhOUTV0eWNtb0hFbFBiS0R3Q05Pa1hZNUhXcVhVX2c?oc=5",
 "s": "Google News",
@@ -42141,10 +42184,10 @@
 "val_usd": 3000000000.0,
 "round_ym": "2026-01",
 "activity": {
-"n30": 1,
-"n90": 2,
+"n30": 2,
+"n90": 3,
 "deals90": 1,
-"score": 2.89
+"score": 3.73
 }
 },
 {
@@ -42274,7 +42317,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.3
+"score": 0.29
 }
 },
 {
@@ -42731,6 +42774,21 @@
 ],
 "news": [
 {
+"t": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+"u": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-11",
+"k": "news",
+"c": [
+"c-foundation",
+"c-humanoid-skl-robotics",
+"c-serve-robotics",
+"c-sony-sony-semiconductor-solutions",
+"c-sunday",
+"c-waymo"
+]
+},
+{
 "t": "Serve Robotics launches new business to become the AWS for robots",
 "u": "https://techcrunch.com/2026/11/05/serve-robotics-launches-new-business-to-become-the-aws-for-robots/",
 "s": "TechCrunch Robotics",
@@ -42759,10 +42817,10 @@
 "val_usd": null,
 "round_ym": "2026-01",
 "activity": {
-"n30": 0,
-"n90": 1,
+"n30": 1,
+"n90": 2,
 "deals90": 0,
-"score": 0.41
+"score": 1.31
 }
 },
 {
@@ -45051,7 +45109,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.28
+"score": 1.25
 }
 },
 {
@@ -45383,7 +45441,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.74
+"score": 2.67
 }
 },
 {
@@ -46100,7 +46158,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.34
+"score": 1.31
 }
 },
 {
@@ -47362,7 +47420,7 @@
 "n30": 5,
 "n90": 6,
 "deals90": 5,
-"score": 13.07
+"score": 12.77
 },
 "key_people": [
 {
@@ -49279,7 +49337,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.05
+"score": 1.03
 }
 },
 {
@@ -50096,7 +50154,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.73
+"score": 0.72
 }
 },
 {
@@ -50903,7 +50961,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.47
+"score": 5.35
 }
 },
 {
@@ -51009,7 +51067,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.91
+"score": 0.89
 }
 },
 {
@@ -51391,7 +51449,7 @@
 "n30": 0,
 "n90": 4,
 "deals90": 0,
-"score": 1.1
+"score": 1.07
 }
 },
 {
@@ -51579,7 +51637,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.57
+"score": 0.56
 },
 "key_people": [
 {
@@ -51822,7 +51880,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.28
+"score": 0.27
 },
 "key_people": [
 {
@@ -51974,6 +52032,21 @@
 "founded": 2023,
 "news": [
 {
+"t": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+"u": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-11",
+"k": "news",
+"c": [
+"c-foundation",
+"c-humanoid-skl-robotics",
+"c-serve-robotics",
+"c-sony-sony-semiconductor-solutions",
+"c-sunday",
+"c-waymo"
+]
+},
+{
 "t": "Video Friday: The Robot You’ll Want to Hug",
 "u": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
 "s": "IEEE Spectrum Robotics",
@@ -52008,10 +52081,10 @@
 "val_usd": 1150000000.0,
 "round_ym": "2026-03",
 "activity": {
-"n30": 1,
-"n90": 2,
+"n30": 2,
+"n90": 3,
 "deals90": 0,
-"score": 1.24
+"score": 2.12
 },
 "key_people": [
 {
@@ -52660,7 +52733,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 3.17
+"score": 3.1
 }
 },
 {
@@ -52858,7 +52931,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.52
+"score": 0.51
 }
 },
 {
@@ -53276,7 +53349,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.52
+"score": 0.51
 }
 },
 {
@@ -53893,7 +53966,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.8
+"score": 2.74
 }
 },
 {
@@ -54021,7 +54094,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.42
+"score": 0.41
 }
 },
 {
@@ -56696,6 +56769,16 @@
 "news": [
 {
 "t": "SYNOPSYS INC filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/0001193125-26-496038-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-14",
+"k": "filing",
+"c": [
+"c-synopsys"
+]
+},
+{
+"t": "SYNOPSYS INC filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/0001193125-26-491035-index.htm",
 "s": "SEC EDGAR",
 "d": "2026-12-08",
@@ -56713,10 +56796,10 @@
 "val_usd": null,
 "round_ym": "2026-08",
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 1.31
+"score": 2.74
 }
 },
 {
@@ -56954,7 +57037,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.79
+"score": 0.78
 }
 },
 {
@@ -57519,7 +57602,7 @@
 "n30": 19,
 "n90": 20,
 "deals90": 19,
-"score": 50.32
+"score": 49.17
 }
 },
 {
@@ -57640,7 +57723,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.34
+"score": 1.31
 }
 },
 {
@@ -57783,7 +57866,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.69
+"score": 3.61
 }
 },
 {
@@ -59222,7 +59305,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.28
+"score": 1.25
 }
 },
 {
@@ -59844,7 +59927,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.34
+"score": 1.31
 }
 },
 {
@@ -60990,7 +61073,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.4
+"score": 1.37
 }
 },
 {
@@ -62615,7 +62698,7 @@
 "n30": 13,
 "n90": 13,
 "deals90": 13,
-"score": 35.75
+"score": 34.93
 }
 },
 {
@@ -63113,7 +63196,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.74
+"score": 2.67
 }
 },
 {
@@ -63417,7 +63500,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.74
+"score": 2.67
 }
 },
 {
@@ -63564,7 +63647,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.41
+"score": 5.28
 }
 },
 {
@@ -63729,6 +63812,21 @@
 ]
 },
 {
+"t": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+"u": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-11",
+"k": "news",
+"c": [
+"c-foundation",
+"c-humanoid-skl-robotics",
+"c-serve-robotics",
+"c-sony-sony-semiconductor-solutions",
+"c-sunday",
+"c-waymo"
+]
+},
+{
 "t": "‘Massive Call Options,’ Says Wells Fargo’s Ken Gawrelski of Tesla’s Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart",
 "u": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOUG9ZYU1yRERVTHhjQXpaUGJPRk5tR1VnUkR5TGpSNUlnZmFLblZhZWY4Mm4xci1qYzFla3lpc054WHVzZ19oWjJMSm5yaEJtNm9HQWc2NkFORzVNWUUyTXlNa0M4eXQ3U0xjdVItbjI1M1R3OUdOSzY0UGdVT1lRSEpTMUFBMDBrZWhCbUw4T1ljdmg2X0lVajJpQTV3d2szZGVneGd5NS04VTdyQ1lsM2IxazJPdC0zZWdNN2dEOFVlWWxHckFWYnhZem1lZmhtODlCNUJBZGlZQWc0cnNJQzBobXQwOWV6U0VCZTVFOTRPQ1RpU3lhZzNEaG5EMEhiYkpoWUswa1N1SGNGZ0xtd2s1eEQtNF81MG5LSHh3SXlHemNhLUJuTGd5UERzcWVPVGZhcGZuNFVKLThQSDZtUGNXWDRoQUk4bUc5X0lmZnRoNVgxR05UdU1Rc2Q4WTcxTmxfX3V6cw?oc=5",
 "s": "Google News",
@@ -63777,25 +63875,15 @@
 "c": [
 "c-humanoid-skl-robotics"
 ]
-},
-{
-"t": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
-"u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTW1NaGFhMC1YV05Gb0llVjVBSmhCYTdKOGFQRGg5X1BQVE5RcTZhWEJvSjRMaWUwQ2VKdDhsRU9JSFV6SmVodFI1WWJNNWFpVmtrNF9GTzRqQk1hTkVWSFY5cjRheUpISkltYm9PTzlyQmg0M3NDZnpTb3lUNFA2bVlZaUJ3SGFzdUVxYjIycUxMSWhSSVNScFRQWVA2SlhVTERHTlVXdGR5ZWN3Wm9JZ3hlY3dHcTZHUFFPZTZuTUhEclFUU01WNnZuSHVGNUZ5REd0WVJWNzQxbGNqQjBadW1DSlFxLUtyVVE?oc=5",
-"s": "Google News",
-"d": "2026-12-11",
-"k": "funding",
-"c": [
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 26,
+"n30": 27,
 "n90": 44,
 "deals90": 20,
-"score": 61.62
+"score": 61.01
 }
 },
 {
@@ -63996,7 +64084,7 @@
 "n30": 9,
 "n90": 9,
 "deals90": 9,
-"score": 24.94
+"score": 24.37
 }
 },
 {
@@ -64752,7 +64840,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.31
+"score": 1.28
 }
 },
 {
@@ -65716,7 +65804,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.67
+"score": 2.61
 }
 },
 {
@@ -65990,7 +66078,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.34
+"score": 1.31
 }
 },
 {
@@ -66687,7 +66775,23 @@
 }
 ],
 "founded": 2016,
-"news": [],
+"news": [
+{
+"t": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+"u": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-11",
+"k": "news",
+"c": [
+"c-foundation",
+"c-humanoid-skl-robotics",
+"c-serve-robotics",
+"c-sony-sony-semiconductor-solutions",
+"c-sunday",
+"c-waymo"
+]
+}
+],
 "ticker": {
 "tv": "TSE:6758",
 "parent": "",
@@ -66696,10 +66800,10 @@
 "val_usd": null,
 "round_ym": "2026-08",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.91
 }
 },
 {
@@ -66838,7 +66942,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.26
+"score": 0.25
 }
 },
 {
@@ -66923,7 +67027,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.74
+"score": 2.67
 }
 },
 {
@@ -67371,7 +67475,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.45
+"score": 0.44
 }
 },
 {
@@ -69256,7 +69360,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.4
+"score": 0.39
 }
 },
 {
@@ -69896,7 +70000,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.61
+"score": 2.55
 }
 },
 {
