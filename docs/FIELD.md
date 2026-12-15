@@ -48,3 +48,24 @@ the hosted page fetches `data/field.json` alongside `data/atlas.json`.
 No external macro — interest rates, public-market multiples, sentiment / volatility.
 The field here is the private market's **internal** state; the external macro field plugs
 in as additional sub-scores and a context denominator.
+
+## v2 — external macro field (`data/macro.json`)
+
+`scripts/collect/macro.py` pulls market-state series from FRED's keyless CSV endpoint
+(no API key) and derives a financial-conditions regime. It runs in CI (open internet);
+`build_field.py` embeds the result into `field.json` under `macro`, and adds
+`overall.macro_read` — a combined internal×external line
+(e.g. "Private funding is accelerating (1.69×) into tightening external conditions …").
+
+Series: 10Y & 2Y Treasury (DGS10/DGS2), Fed funds (DFF), VIX (VIXCLS),
+US high-yield OAS (BAMLH0A0HYM2), Nasdaq Composite (NASDAQCOM). Each carries the latest
+value, a 3-month and 6-month change, and a direction.
+
+Regime: `rates / policy / volatility / credit / equity` directions, the 10Y–2Y slope,
+a composite `conditions` (tightening / neutral / easing, from a risk-off tally) and a
+`risk_index` (0–100, higher = risk-on). The site shows a **External field · macro** strip
+in the Market state panel. The collector fails safe: if fewer than 4 series return, the
+existing `macro.json` is left untouched so a transient outage never wipes it.
+
+A per-ticker public-market **multiple** basket (P/S of the Atlas's own listed companies)
+is the natural v2.1 extension of the external field.

@@ -654,10 +654,33 @@ function renderMarketState() {
     ['Funding momentum', (o.capital_momentum_2q != null ? o.capital_momentum_2q + '×' : '—'), 'rounds, last 2Q vs prior 2Q'],
   ];
   $('#ms-cards').innerHTML = cards.map(c => `<div class="mscard"><div class="k">${esc(c[0])}</div><div class="v">${esc(String(c[1]))}</div><div class="n">${esc(c[2])}</div></div>`).join('');
+  renderMacro();
   $('#ms-temp').innerHTML = `<div class="bars">${segs.map(([g, s]) => `<div class="mbar"><span class="bl"><i class="dot" style="background:var(--g-${g})"></i>${esc(s.label)}</span><span class="bt"><i style="width:${s.temperature || 0}%;background:var(--g-${g})"></i></span><span class="bv mono">${s.temperature == null ? '—' : s.temperature}</span></div>`).join('')}</div>`;
   const q = Object.entries(FIELD.timeseries.rounds_by_quarter).slice(-12), mx = Math.max(1, ...q.map(x => x[1]));
   $('#ms-fund').innerHTML = `<div class="qbars">${q.map(([k, n]) => `<i style="height:${Math.round(n / mx * 100)}%" title="${esc(k)}: ${n} rounds"></i>`).join('')}</div>`
     + `<div class="qxs">${q.map(([k]) => `<span>${esc(k.replace('-', ' '))}</span>`).join('')}</div>`;
+}
+
+function renderMacro() {
+  const wrap = $('#ms-macro-wrap'); if (!wrap) return;
+  const M = FIELD && FIELD.macro;
+  if (!M || !M.regime) { wrap.hidden = true; return; }
+  wrap.hidden = false;
+  const r = M.regime, s = M.series || {}, O = FIELD.overall || {};
+  $('#ms-macro-src').textContent = (M.source || '') + (M.as_of ? ' · ' + M.as_of : '');
+  const riskTxt = r.risk_index != null ? ` risk-on index ${r.risk_index}/100.` : '';
+  $('#ms-macro-t').innerHTML = `<b>Conditions: ${esc(r.conditions || '—')}.</b> ${esc(O.macro_read || '')}<span class="note">${esc(riskTxt)}</span>`;
+  const fmtVal = e => e.kind === 'index' ? Math.round(e.latest).toLocaleString() : (e.unit === '%' ? e.latest.toFixed(2) + '%' : e.latest.toFixed(1));
+  const card = k => {
+    const e = s[k]; if (!e) return '';
+    const pct = e.kind === 'index', chg = pct ? e.d3m_pct : e.d3m;
+    let cls = 'flat', arrow = '→';
+    if (chg > 0.0001) { arrow = '▲'; cls = (k === 'nasdaq') ? 'ok' : 'warn'; }
+    else if (chg < -0.0001) { arrow = '▼'; cls = (k === 'nasdaq') ? 'warn' : 'ok'; }
+    const chgTxt = chg == null ? '' : ((chg > 0 ? '+' : '') + (pct ? chg.toFixed(1) + '%' : chg.toFixed(2)) + ' 3m');
+    return `<div class="mscard macro"><div class="k">${esc(e.label)}</div><div class="v">${esc(fmtVal(e))}</div><div class="n chg ${cls}">${arrow} ${esc(chgTxt)}</div></div>`;
+  };
+  $('#ms-macro').innerHTML = ['ust10y', 'fedfunds', 'vix', 'hy_oas', 'nasdaq'].map(card).join('');
 }
 
 function renderAnalysis() {
