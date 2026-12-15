@@ -12,6 +12,8 @@ body = (S / 'body.html').read_text().replace('<!--LEARN-->', (S / 'learn.html').
 css = (S / 'styles.css').read_text()
 js = (S / 'app.js').read_text()
 data = json.loads((ROOT / 'data' / 'atlas.json').read_text())
+_field_path = ROOT / 'data' / 'field.json'
+field = json.loads(_field_path.read_text()) if _field_path.exists() else None
 D3 = ('<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>'
       '<script src="https://cdn.jsdelivr.net/npm/d3-sankey@0.12.3/dist/d3-sankey.min.js"></script>')
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
@@ -57,7 +59,8 @@ single = f'''{TITLE}
 <style>{css}</style>
 {body}
 <script>window.ATLAS_CONFIG={{repo:'https://github.com/Jiaqian-Janelle/MARKET',waitlistUrl:'',analytics:null}};
-window.ATLAS_DATA={json.dumps(data, ensure_ascii=False).replace("</", "<\\/")};</script>
+window.ATLAS_DATA={json.dumps(data, ensure_ascii=False).replace("</", "<\\/")};
+{('window.ATLAS_FIELD=' + json.dumps(field, ensure_ascii=False).replace("</", "<\\/") + ';') if field else ''}</script>
 {D3}
 <script>{js}</script>'''
 (ROOT / 'dist' / 'atlas_single.html').write_text(single)

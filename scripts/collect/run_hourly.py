@@ -14,5 +14,5 @@ if __name__ == '__main__':
     st['last_run'] = now_utc().strftime('%Y-%m-%d')
     st['last_refresh'] = iso(now_utc())
     save_state(st)
-    for s in ('build_data.py', 'build_site.py'):
+    for s in ('build_data.py', 'build_field.py', 'build_site.py'):
         subprocess.run([sys.executable, str(ROOT / 'scripts' / s)], check=True)

@@ -71,6 +71,13 @@
   <div class="prose"><div class="eyebrow">Market analysis · computed from the Atlas · updated <span class="asof"></span></div>
   <h2>What the data says</h2>
   <p class="muted">Each panel is recomputed whenever new filings, news or rounds arrive. Figures cover the companies and investors the Atlas tracks, not the whole market.</p></div>
+  <div class="panel"><div class="p-head"><h2>Market state</h2><span class="note">the field each company sits in · from data/field.json</span></div>
+    <p class="take" id="ms-t"></p>
+    <div class="msrow" id="ms-cards"></div>
+    <div class="cols2" style="margin-top:12px">
+      <div><h4 class="mini">Segment temperature <span class="note">capital level, funding freshness and activity, normalized across segments (0–100)</span></h4><div id="ms-temp"></div></div>
+      <div><h4 class="mini">Funding velocity <span class="note">rounds per quarter</span></h4><div id="ms-fund"></div></div>
+    </div></div>
   <div class="t-grid two">
     <div class="panel"><div class="p-head"><h2>Where the value sits</h2><span class="note">share of summed latest private valuations</span></div><p class="take" id="a-conc-t"></p><div id="a-conc"></div></div>
     <div class="panel"><div class="p-head"><h2>Segment rotation</h2><span class="note">last 30 days vs the 30-day average of the prior 60</span></div><p class="take" id="a-rot-t"></p><div id="a-rot"></div></div>
