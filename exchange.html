@@ -164,11 +164,14 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 .fc-tags{display:flex;flex-wrap:wrap;gap:5px}
 .ftag{font-size:9.5px;font-weight:700;letter-spacing:.04em;border:1px solid var(--line);border-radius:999px;padding:2px 8px;white-space:nowrap}
 .fc-note{color:var(--mut);font-size:10.5px;margin:8px 0 0;font-style:italic}
+.cg{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;opacity:.8}
+.cmp-tags{display:flex;flex-wrap:wrap;gap:4px;max-width:260px}
+#cmptbl .ftag{font-size:9px;padding:1px 6px}
 .hide{display:none}
 </style></head><body><div class="wrap">
 <header>
   <div class="logo">PHYSICAL AI <b>EXCHANGE</b></div>
-  <nav class="tabs"><a data-view="trade" class="on">Trade</a><a data-view="analytics">Analysis</a><a data-view="learn">Strategies</a><a data-view="firms">Firms</a><a data-view="terminal">Sectors</a><a data-view="battle">Battlefield</a><a data-view="data">Data &amp; model</a></nav>
+  <nav class="tabs"><a data-view="trade" class="on">Trade</a><a data-view="analytics">Analysis</a><a data-view="learn">Strategies</a><a data-view="firms">Firms</a><a data-view="compare">Compare</a><a data-view="terminal">Sectors</a><a data-view="battle">Battlefield</a><a data-view="data">Data &amp; model</a></nav>
   <span class="pill live"><i></i>LIVE SIMULATION</span>
   <span class="badge" id="cond"></span>
   <span class="clock mono" id="clock"></span>
@@ -223,6 +226,13 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 
 <div id="view-learn" class="hide"></div>
 <div id="view-firms" class="hide"></div>
+<div id="view-compare" class="hide">
+  <p style="color:#c4d2e0;margin:14px 0 4px">Head-to-head <b>effectiveness</b>. Each firm is run as an equal-weight blend of its signature strategies on the <b>same</b> Monte-Carlo paths from the price model, under a chosen regime, and ranked on risk-adjusted return. Diversification across a firm's strategies is modelled, so a multi-approach shop can beat any single strategy. This is the arena our own model will enter.</p>
+  <div class="stratbar" id="cmp-scen"></div>
+  <div class="card"><h2>Firm leaderboard <span id="cmp-meta" style="color:var(--mut);text-transform:none;letter-spacing:0;font-weight:500"></span></h2>
+    <table class="board" id="cmptbl"><thead><tr><th>Firm</th><th>Sharpe</th><th></th><th>Return</th><th>Max DD</th><th>Win rate</th><th>Signature strategies</th></tr></thead><tbody></tbody></table></div>
+  <p class="foot">Each firm's weight each period is the equal-weight average of its signature strategies' allocations, applied to the shared simulated paths — so cross-strategy diversification is captured, not just the mean of component Sharpes. Win rate = share of paths where the firm posted the top Sharpe. A <b>like-for-like simulation contest</b>, not a historical backtest: it measures how each firm's style of trading fits the chosen regime on our field, not its real reported returns (those are on the <b>Firms</b> tab). Rankings shift with the regime.</p>
+</div>
 
 <div id="view-terminal" class="hide">
 <div class="tape"><div class="track" id="tape"></div></div>
@@ -456,6 +466,39 @@ function runTournament(){const sc=SCEN[scen],fair0=SEG.map(s=>sc.f?clamp(s.base+
   const K=50,ks=Object.keys(STRATS),agg={};ks.forEach(k=>agg[k]={sharpe:0,ret:0,vol:0,dd:0,wins:0});
   for(let p=0;p<K;p++){const o=simAndScore(fair0,sc.drift,sc.vm,120);let best=-1e9,bk=null;ks.forEach(k=>{agg[k].sharpe+=o[k].sharpe;agg[k].ret+=o[k].ret;agg[k].vol+=o[k].vol;agg[k].dd+=o[k].dd;if(o[k].sharpe>best){best=o[k].sharpe;bk=k;}});if(bk)agg[bk].wins++;}
   ks.forEach(k=>{agg[k].sharpe/=K;agg[k].ret/=K;agg[k].vol/=K;agg[k].dd/=K;agg[k].winrate=agg[k].wins/K;});simConditions=null;return agg;}
+// ---- firm effectiveness: each firm = equal-weight blend of its signature strategies ----
+function simFirmsAndScore(fair0,drift,vm,T,firms){const n=SEG.length,TC=0.0015;
+  let X=fair0.slice(),fair=fair0.slice(),sig2=SEG.map(()=>0.25),lr=SEG.map(()=>0);
+  const port={},pw={};firms.forEach(f=>{port[f.id]=[];pw[f.id]=SEG.map(()=>1/n);});
+  for(let t=0;t<T;t++){const fw={};firms.forEach(f=>{const ws=f.strat.map(k=>weightsFor(k,X,sig2,vm));fw[f.id]=SEG.map((_,i)=>ws.reduce((a,wk)=>a+wk[i],0)/ws.length);});
+    const r=new Array(n);
+    for(let i=0;i<n;i++){fair[i]=clamp(fair[i]+drift+0.12*gauss(),2,100);sig2[i]=OM+AL*lr[i]*lr[i]+BE*sig2[i];const sig=Math.sqrt(sig2[i])*vm;const dx=TH*(fair[i]-X[i])+sig*gauss();const nx=clamp(X[i]+dx,1,100);r[i]=clamp((nx-X[i])/100,-0.06,0.06)+0.004*gauss();lr[i]=nx-X[i];X[i]=nx;}
+    firms.forEach(f=>{let pr=0,to=0;for(let i=0;i<n;i++){pr+=fw[f.id][i]*r[i];to+=Math.abs(fw[f.id][i]-pw[f.id][i]);}port[f.id].push(pr-TC*to);pw[f.id]=fw[f.id];});}
+  const out={};firms.forEach(f=>{const a=port[f.id],mean=a.reduce((x,y)=>x+y,0)/a.length,sd=Math.sqrt(a.reduce((x,y)=>x+(y-mean)*(y-mean),0)/a.length)||1e-9;
+    let cum=1,peak=1,dd=0;a.forEach(rr=>{cum*=1+rr;peak=Math.max(peak,cum);dd=Math.min(dd,cum/peak-1);});
+    out[f.id]={sharpe:mean/sd*Math.sqrt(T),ret:cum-1,vol:sd*Math.sqrt(T),dd};});return out;}
+function runFirmTournament(){const sc=SCEN[scen],fair0=SEG.map(s=>sc.f?clamp(s.base+shockEffect(s,sc.f),2,100):s.base);
+  simConditions=scen==='base'?'neutral':scen==='meltup'?'easing':'tightening';
+  const firms=FIRMS.filter(f=>f.strat.length),K=40,agg={};firms.forEach(f=>agg[f.id]={sharpe:0,ret:0,vol:0,dd:0,wins:0});
+  for(let p=0;p<K;p++){const o=simFirmsAndScore(fair0,sc.drift,sc.vm,120,firms);let best=-1e9,bk=null;firms.forEach(f=>{agg[f.id].sharpe+=o[f.id].sharpe;agg[f.id].ret+=o[f.id].ret;agg[f.id].vol+=o[f.id].vol;agg[f.id].dd+=o[f.id].dd;if(o[f.id].sharpe>best){best=o[f.id].sharpe;bk=f.id;}});if(bk)agg[bk].wins++;}
+  firms.forEach(f=>{agg[f.id].sharpe/=K;agg[f.id].ret/=K;agg[f.id].vol/=K;agg[f.id].dd/=K;agg[f.id].winrate=agg[f.id].wins/K;});simConditions=null;return agg;}
+function renderCompare(){
+  document.getElementById('cmp-scen').innerHTML=Object.keys(SCEN).map(k=>`<span class="sb${k===scen?' on':''}" data-cscen="${k}">${SCEN[k].name}</span>`).join('')+'<span class="sb" id="cmp-run" style="border-color:var(--acc);color:var(--acc)">↻ Run again</span>';
+  document.querySelectorAll('[data-cscen]').forEach(b=>b.addEventListener('click',()=>{scen=b.dataset.cscen;renderCompare();}));
+  document.getElementById('cmp-run').addEventListener('click',renderCompare);
+  const agg=runFirmTournament(),firms=FIRMS.filter(f=>f.strat.length).sort((a,b)=>agg[b.id].sharpe-agg[a.id].sharpe);
+  const sv=firms.map(f=>agg[f.id].sharpe),smin=Math.min(...sv),smax=Math.max(...sv),rng=(smax-smin)||1;
+  document.getElementById('cmp-meta').textContent='· '+SCEN[scen].name+' · 40 paths × 120 steps · each firm = equal-weight blend of its signature strategies';
+  document.querySelector('#cmptbl tbody').innerHTML=firms.map((f,i)=>{const a=agg[f.id],w=6+(a.sharpe-smin)/rng*94,G=FGRP[f.grp];
+    return `<tr><td class="sym">${i+1}. ${esc(f.name)} <span class="cg" style="color:${G.c}">${esc(G.name.split(' ')[0])}</span></td>
+      <td class="price mono" style="color:${a.sharpe>=0?'var(--up)':'var(--dn)'}">${a.sharpe.toFixed(2)}</td>
+      <td style="width:110px"><span style="display:block;height:10px;border-radius:3px;background:#12202e;overflow:hidden"><i style="display:block;height:100%;width:${w.toFixed(0)}%;background:${a.sharpe>=0?'var(--up)':'var(--dn)'}"></i></span></td>
+      <td class="mono ${a.ret>=0?'up':'dn'}">${(a.ret*100).toFixed(1)}%</td>
+      <td class="mono dn">${(a.dd*100).toFixed(1)}%</td>
+      <td class="mono">${(a.winrate*100).toFixed(0)}%</td>
+      <td class="cmp-tags">${f.strat.map(stratTag).join('')}</td></tr>`;}).join('')
+    +`<tr style="opacity:.55"><td class="sym">★ Our model <span style="color:var(--mut);font-weight:400">· coming</span></td><td colspan="6" style="text-align:left;color:var(--mut)">our proprietary allocator will be benchmarked here against every firm</td></tr>`;
+}
 function runAndRenderBattle(){
   document.getElementById('scenbar').innerHTML=Object.keys(SCEN).map(k=>`<span class="sb${k===scen?' on':''}" data-scen="${k}">${SCEN[k].name}</span>`).join('')+'<span class="sb" id="bf-run" style="border-color:var(--acc);color:var(--acc)">↻ Run again</span>';
   document.querySelectorAll('[data-scen]').forEach(b=>b.addEventListener('click',()=>{scen=b.dataset.scen;runAndRenderBattle();}));
@@ -621,7 +664,7 @@ function renderData(){
   document.getElementById('strattbl').innerHTML='<tbody>'+Object.keys(STRATS).map(k=>`<tr><td><b>${esc(STRATS[k].name)}</b></td><td style="text-align:left">${esc(STRATS[k].desc)}</td></tr>`).join('')+'</tbody>';
 }
 
-const VIEWS=['trade','analytics','learn','firms','terminal','battle','data'];
+const VIEWS=['trade','analytics','learn','firms','compare','terminal','battle','data'];
 function renderLearn(){const cats=['Trend','Reversal','Factor','Defensive','Allocation','Tactical'],byc={};cats.forEach(c=>byc[c]=[]);
   Object.entries(STRATS).forEach(([k,s])=>byc[s.cat].push(s));
   let h='<p style="color:#c4d2e0;margin:14px 0 10px">A working library of the main systematic strategies — how each reads the market, the firms and research behind it, and when it wins or breaks. Every one runs live in the <b>Sectors</b> strategy desk, the <b>Autopilot</b> and the <b>Battlefield</b>. Our own model enters once this groundwork is in place.</p>';
@@ -649,7 +692,7 @@ function renderFirms(){const order=['quant','factor','multi','mm'];
 document.querySelectorAll('.tabs a').forEach(a=>a.addEventListener('click',()=>{
   document.querySelectorAll('.tabs a').forEach(x=>x.classList.toggle('on',x===a));const v=a.dataset.view;
   VIEWS.forEach(x=>document.getElementById('view-'+x).classList.toggle('hide',x!==v));
-  if(v==='battle')runAndRenderBattle();if(v==='analytics')renderAnalytics();if(v==='learn')renderLearn();if(v==='firms')renderFirms();}));
+  if(v==='battle')runAndRenderBattle();if(v==='analytics')renderAnalytics();if(v==='learn')renderLearn();if(v==='firms')renderFirms();if(v==='compare')renderCompare();}));
 document.querySelectorAll('[data-shock]').forEach(b=>b.addEventListener('click',()=>applyShock(b.dataset.shock)));
 document.getElementById('asof').textContent='as of '+EX.as_of;
 const foot='Prices are an Ornstein–Uhlenbeck + GARCH + jump simulation around each segment’s field value — a <b>sandbox</b>, not real-time trading or a forecast. Shocks re-rate via the factor-beta model (Data &amp; model tab). Strategy overlays are standard systematic methods computed live. Data: Physical AI Atlas + field.json + macro (FRED).';

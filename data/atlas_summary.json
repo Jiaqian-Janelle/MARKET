@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "title": "From the Physical AI Atlas",
  "lead": "Our open market map tracks 483 companies and 1008 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
  "link": "https://jiaqian-janelle.github.io/MARKET/",
@@ -145,26 +145,26 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "289",
+      "v": "295",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
-      "v": "153",
-      "pct": 53,
+      "v": "149",
+      "pct": 51,
       "hi": false
      },
      {
       "k": "Chips",
-      "v": "133",
-      "pct": 46,
+      "v": "131",
+      "pct": 44,
       "hi": false
      },
      {
       "k": "Ecosystem",
       "v": "7",
-      "pct": 3,
+      "pct": 2,
       "hi": false
      },
      {
@@ -177,19 +177,19 @@
    },
    "foot": [
     {
-     "k": "Black Forest Labs buys robot maker Mimic",
-     "v": "M&A · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9abHZzUHpVaHo2RHZla0sxTlVvYkxWT3ZzbVNnWE1RVThIZlNEZUR3XzdWa0FPVi1qdWNvVWQ1eGJWZGMwZDNsbUh0Z001ZXhIVWtJRE9vSUl4MTlfUkZMTW5ZUndfZlA4amh6VHQzekQ4RExHdGc?oc=5"
-    },
-    {
-     "k": "Black Forest Labs buys Mimic Robotics in a major bet on factory robots",
-     "v": "M&A · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hX3hKbVVFdW5lT1kydlJ6N0xGVUlKdkExejVWdXJlekdiVDdfTF9xRlZEdllpZkZ4S1k0MldQcXh2eU5CX1RHNnlKVGd6Nl8yZU1nRXdPZnpLU3dmTUhXRG5ZQzlITTVhNjlDdFpDQVNLV0pMQ1dIeUhEcDU?oc=5"
-    },
-    {
-     "k": "China's Unitree Robotics to Put Up to 3.5 Billion Yuan of Idle IPO…",
+     "k": "Unitree Robotics Approves Up to 3.5 Billion Yuan in IPO Proceeds for…",
      "v": "Listing · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43eHRHcGtnZUlxWl9QQ1VFdDJwNDBseXR1cE9zMEtvbTZ1U2ZIZHFKcElaczc0S0ZzLW1FeFNvM3E3VGVNWEpvTHE3MDBxcjNUNnYyTVpPZEFacnlSMjJvcm5WWTlJTThDWDVpOEZuRTNjakp1UGc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX0lCS0lSS2tRd0VKSjF2Q3ZETUdpZGVWdGc2aFdVOXVmU2VaUXplYlJ5RFF1YmhIVnlzQklPRjdFZHUwU0E5YmlDTDA4ejZ0QU9vQ0ZiaEZwOE1VYlJmbVBPM1o5akFtNVJsam02NmpyaW9yVkVlY0w5V1Q5QVhsUHpZNkNrd0dRRFdjSmpCMVIwUGtIeVQtWHZ3N2txVjZkZTJjNHlRLW1PcWp2Z1FNeDhGU0JUUTVZZTZma0hLal92VUVoTXVYS1FORklJdDVyRGhZ?oc=5"
+    },
+    {
+     "k": "Unitree Robotics Plans to Park $523 Million in Idle IPO Cash for Now",
+     "v": "Listing · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEVxNUxxMUVNZWNtRU5ubXpMSFhTRkh3VldCbWZrMmpfSnpqSWdrSWNhTzVsT0F3UGhJVFhIcW51YVh4Z01JUDQwWDRtZUFJYkpmcC1MeFZxRTFLUGV6QWs0NkpwTmpVYXd4UW0tMG5qcXdYLTlQWWZLTkljU0ZoY1JFS3ZaVXZ6RU1CcVBSVlNiUmk1RHBnNHA3Q3NTTkVLLXRfZENpeTFmaU9ZLVhtOEZaSC1xdVJQWVhJaW1vdmVqQQ?oc=5"
+    },
+    {
+     "k": "DroneShield's Valuation Gap: Jefferies and Canaccord Diverge as…",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZFdmd3p4S2pVTnlrN1dNYUtFTXpOcGhjdU9sTTJTWkhmRnRpREd4ZWFLSnN0b1FjWUNJNWdNSVZIOEJlRVl1NndKa1FHaGNCdW1HWFJkQjFUNl9KdVdDaHhvNWQ3S0xUV3BIQng4cGE2MzVTck81UG9xRzVPMTJNQkI0b0V0dGhMMWtvTDBSZzFYWjM2b3ExVUUzVE9fNlRLTUludFhXNFdRM3c5RldoU0pTeDJjQ1F3N21Sd1pMejJha3pNTWRCeWZMTnpkaklTdUdLOGpWMFdjSE9XZjJycl8tYWFIcDAxRmZMaXNHVUZ4ZExod1BWc1VJaWo?oc=5"
     }
    ]
   }
