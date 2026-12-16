@@ -1,0 +1,387 @@
+[
+ {
+  "fam": "factor",
+  "n": "CAPM (single-factor)",
+  "by": "Sharpe · Lintner",
+  "yr": "1964",
+  "src": "Capital Asset Pricing Model",
+  "idea": "Expected return is explained by one factor — exposure to the market (beta). The baseline every later factor model is measured against."
+ },
+ {
+  "fam": "factor",
+  "n": "Fama–French 3-factor",
+  "by": "Eugene Fama & Kenneth French",
+  "yr": "1993",
+  "src": "J. Financial Economics",
+  "idea": "Adds size (SMB) and value (HML) to the market factor — the model that launched modern factor investing."
+ },
+ {
+  "fam": "factor",
+  "n": "Carhart 4-factor",
+  "by": "Mark Carhart",
+  "yr": "1997",
+  "src": "J. Finance",
+  "idea": "Fama–French plus a momentum factor (UMD) — the standard model for evaluating fund performance."
+ },
+ {
+  "fam": "factor",
+  "n": "Fama–French 5-factor",
+  "by": "Eugene Fama & Kenneth French",
+  "yr": "2015",
+  "src": "J. Financial Economics",
+  "idea": "Adds profitability (RMW) and investment (CMA) factors; value becomes partly redundant once these are included."
+ },
+ {
+  "fam": "factor",
+  "n": "q-factor model",
+  "by": "Hou · Xue · Zhang",
+  "yr": "2015",
+  "src": "Review of Financial Studies",
+  "idea": "An investment-based four-factor model (market, size, investment, profitability) rivaling Fama–French, from production economics."
+ },
+ {
+  "fam": "factor",
+  "n": "Value (HML)",
+  "by": "Graham–Dodd lineage · Fama–French",
+  "yr": "1934 / 1992",
+  "src": "cheap vs expensive (low price/book)",
+  "idea": "Buy statistically cheap assets, sell expensive ones. The oldest documented premium; weak for much of the 2010s.",
+  "live": true,
+  "key": "value"
+ },
+ {
+  "fam": "factor",
+  "n": "Size (SMB)",
+  "by": "Rolf Banz",
+  "yr": "1981",
+  "src": "J. Financial Economics",
+  "idea": "Small-cap stocks have historically out-returned large-caps; fragile alone, stronger after controlling for quality.",
+  "live": true,
+  "key": "size"
+ },
+ {
+  "fam": "factor",
+  "n": "Momentum (UMD / WML)",
+  "by": "Jegadeesh & Titman",
+  "yr": "1993",
+  "src": "J. Finance",
+  "idea": "Past 3–12 month winners keep winning over the next months; one of the most robust anomalies, but with sharp crashes.",
+  "live": true,
+  "key": "momentum"
+ },
+ {
+  "fam": "factor",
+  "n": "Low-volatility anomaly",
+  "by": "Baker–Bradley–Wurgler · Ang et al.",
+  "yr": "2006 / 2011",
+  "src": "Financial Analysts Journal",
+  "idea": "Low-risk stocks deliver higher risk-adjusted returns than high-risk ones — a direct contradiction of CAPM.",
+  "live": true,
+  "key": "lowvol"
+ },
+ {
+  "fam": "factor",
+  "n": "Betting Against Beta (BAB)",
+  "by": "Frazzini & Pedersen (AQR)",
+  "yr": "2014",
+  "src": "J. Financial Economics 111(1)",
+  "idea": "Leverage-constrained investors bid up high-beta assets; go long leveraged low-beta, short high-beta for alpha."
+ },
+ {
+  "fam": "factor",
+  "n": "Quality Minus Junk (QMJ)",
+  "by": "Asness · Frazzini · Pedersen (AQR)",
+  "yr": "2019",
+  "src": "Review of Accounting Studies 24(1)",
+  "idea": "Profitable, growing, safe, well-managed 'quality' firms beat 'junk' risk-adjusted; investors underpay for quality.",
+  "live": true,
+  "key": "quality"
+ },
+ {
+  "fam": "factor",
+  "n": "Short-term reversal",
+  "by": "Jegadeesh · Lehmann",
+  "yr": "1990",
+  "src": "J. Finance / QJE",
+  "idea": "Last month's biggest losers tend to bounce and winners pull back — the mean-reversion counterpart to momentum.",
+  "live": true,
+  "key": "meanrev"
+ },
+ {
+  "fam": "factor",
+  "n": "Post-earnings-announcement drift",
+  "by": "Ball & Brown · Bernard & Thomas",
+  "yr": "1968 / 1989",
+  "src": "J. Accounting Research",
+  "idea": "Prices keep drifting in the direction of an earnings surprise for weeks — markets underreact to news."
+ },
+ {
+  "fam": "factor",
+  "n": "Accruals anomaly",
+  "by": "Richard Sloan",
+  "yr": "1996",
+  "src": "The Accounting Review",
+  "idea": "Firms with low accounting accruals (cash-backed earnings) outperform high-accrual firms; earnings quality predicts returns."
+ },
+ {
+  "fam": "trend",
+  "n": "Time-series momentum",
+  "by": "Moskowitz · Ooi · Pedersen (AQR)",
+  "yr": "2012",
+  "src": "J. Financial Economics",
+  "idea": "An asset's own past 12-month return predicts its next-month return across every asset class — the engine of trend-following."
+ },
+ {
+  "fam": "trend",
+  "n": "Cross-sectional momentum",
+  "by": "Jegadeesh & Titman",
+  "yr": "1993",
+  "src": "J. Finance",
+  "idea": "Rank assets by recent return; go long the top, short the bottom. Relative-strength trading."
+ },
+ {
+  "fam": "trend",
+  "n": "Dual momentum",
+  "by": "Gary Antonacci",
+  "yr": "2014",
+  "src": "Dual Momentum Investing (book)",
+  "idea": "Combine relative momentum (pick the strongest asset) with an absolute filter (only if it's also rising) to cut drawdowns.",
+  "live": true,
+  "key": "dualmom"
+ },
+ {
+  "fam": "trend",
+  "n": "Turtle / Donchian breakout",
+  "by": "R. Donchian · Dennis & Eckhardt",
+  "yr": "1960s / 1983",
+  "src": "N-day channel breakout",
+  "idea": "Buy new N-day highs, sell new N-day lows with volatility-scaled sizing — the famous Turtle trading rules."
+ },
+ {
+  "fam": "trend",
+  "n": "Moving-average crossover",
+  "by": "classical technical analysis",
+  "yr": "—",
+  "src": "fast MA vs slow MA",
+  "idea": "Go long when a fast moving average crosses above a slow one; the simplest systematic trend filter, still used in CTAs."
+ },
+ {
+  "fam": "trend",
+  "n": "Managed futures / trend",
+  "by": "AQR — Hurst · Ooi · Pedersen",
+  "yr": "2017",
+  "src": "'A Century of Evidence on Trend-Following'",
+  "idea": "Diversified trend across dozens of global futures; historically a strong crisis-period diversifier ('crisis alpha')."
+ },
+ {
+  "fam": "carry",
+  "n": "Carry (cross-asset)",
+  "by": "Koijen · Moskowitz · Pedersen · Vrugt",
+  "yr": "2018",
+  "src": "J. Financial Economics 'Carry'",
+  "idea": "Hold assets with high 'carry' (yield if prices don't move) across currencies, bonds, commodities, equities.",
+  "live": true,
+  "key": "carry"
+ },
+ {
+  "fam": "carry",
+  "n": "FX carry trade",
+  "by": "Lustig–Verdelhan lineage",
+  "yr": "2007",
+  "src": "long high-yield / short low-yield FX",
+  "idea": "Borrow low-interest currencies to hold high-interest ones; collects the rate differential, crashes in risk-off episodes."
+ },
+ {
+  "fam": "carry",
+  "n": "Commodity roll / term structure",
+  "by": "Gorton & Rouwenhorst",
+  "yr": "2006",
+  "src": "Financial Analysts Journal",
+  "idea": "Earn the roll yield from backwardated futures curves; long backwardation, short contango."
+ },
+ {
+  "fam": "carry",
+  "n": "Volatility risk premium (short vol)",
+  "by": "documented since 1990s",
+  "src": "implied > realized volatility",
+  "yr": "—",
+  "idea": "Implied vol usually exceeds realized, so selling options / variance earns a premium — with occasional severe losses."
+ },
+ {
+  "fam": "arb",
+  "n": "Statistical arbitrage / pairs",
+  "by": "Gatev · Goetzmann · Rouwenhorst",
+  "yr": "2006",
+  "src": "Review of Financial Studies",
+  "idea": "Trade the spread between historically co-moving assets, betting it mean-reverts. The classic quant market-neutral trade."
+ },
+ {
+  "fam": "arb",
+  "n": "Avellaneda–Lee stat-arb",
+  "by": "Avellaneda & Lee",
+  "yr": "2010",
+  "src": "Quantitative Finance",
+  "idea": "Model residuals from PCA / ETF factors as Ornstein–Uhlenbeck processes and trade their mean reversion systematically."
+ },
+ {
+  "fam": "arb",
+  "n": "Merger (risk) arbitrage",
+  "by": "event-driven desks",
+  "yr": "—",
+  "src": "deal spread capture",
+  "idea": "After a deal is announced, buy the target (and short the acquirer) to capture the spread to the offer price, bearing deal-break risk."
+ },
+ {
+  "fam": "arb",
+  "n": "Convertible arbitrage",
+  "by": "hedge-fund staple",
+  "yr": "—",
+  "src": "long convert / short stock",
+  "idea": "Buy a convertible bond and short the underlying stock to isolate cheap optionality and volatility."
+ },
+ {
+  "fam": "arb",
+  "n": "Index / ETF arbitrage",
+  "by": "market makers",
+  "yr": "—",
+  "src": "basket vs wrapper",
+  "idea": "Keep an ETF or index future in line with its underlying basket via create/redeem — the core high-frequency market-making trade."
+ },
+ {
+  "fam": "alloc",
+  "n": "Mean-variance optimization",
+  "by": "Harry Markowitz",
+  "yr": "1952",
+  "src": "J. Finance — Modern Portfolio Theory",
+  "idea": "Choose weights to maximize expected return per unit of variance. Founded portfolio theory; unstable with noisy inputs.",
+  "Nobel": true
+ },
+ {
+  "fam": "alloc",
+  "n": "Equal weight (1/N)",
+  "by": "DeMiguel · Garlappi · Uppal",
+  "yr": "2009",
+  "src": "Review of Financial Studies",
+  "idea": "Naive 1/N diversification beats most optimized portfolios out-of-sample — a famously hard benchmark.",
+  "live": true,
+  "key": "equal"
+ },
+ {
+  "fam": "alloc",
+  "n": "Minimum variance",
+  "by": "frontier construction",
+  "yr": "—",
+  "src": "lowest-variance portfolio",
+  "idea": "Hold the lowest-variance combination regardless of expected return; captures much of the low-vol premium.",
+  "live": true,
+  "key": "minvar"
+ },
+ {
+  "fam": "alloc",
+  "n": "Risk parity / All Weather",
+  "by": "Bridgewater (Dalio · Prince)",
+  "yr": "1996",
+  "src": "equal risk contribution",
+  "idea": "Size positions so each contributes equal risk, then lever to target — balance across regimes rather than chase return.",
+  "live": true,
+  "key": "riskparity"
+ },
+ {
+  "fam": "alloc",
+  "n": "Black–Litterman",
+  "by": "Fischer Black & Robert Litterman (Goldman Sachs)",
+  "yr": "1992",
+  "src": "Financial Analysts Journal",
+  "idea": "Start from market-implied equilibrium returns, then tilt with the investor's views — tames mean-variance instability."
+ },
+ {
+  "fam": "alloc",
+  "n": "Hierarchical Risk Parity (HRP)",
+  "by": "Marcos López de Prado",
+  "yr": "2016",
+  "src": "J. Portfolio Management",
+  "idea": "Cluster assets by correlation and allocate down the tree — no matrix inversion, more stable out-of-sample than Markowitz."
+ },
+ {
+  "fam": "alloc",
+  "n": "Kelly criterion",
+  "by": "John Kelly Jr.",
+  "yr": "1956",
+  "src": "Bell System Technical Journal",
+  "idea": "Size bets to maximize long-run log growth of capital; the math behind optimal position sizing (and its 'half-Kelly' caution)."
+ },
+ {
+  "fam": "alloc",
+  "n": "60/40 balanced",
+  "by": "industry benchmark",
+  "yr": "—",
+  "src": "60% equity / 40% bonds",
+  "idea": "The default balanced allocation; simple, liquid, and the yardstick most strategies are pitched against."
+ },
+ {
+  "fam": "alloc",
+  "n": "Permanent Portfolio",
+  "by": "Harry Browne",
+  "yr": "1981",
+  "src": "25% stocks/bonds/gold/cash",
+  "idea": "Equal split across four assets that each thrive in a different regime (growth, deflation, inflation, recession)."
+ },
+ {
+  "fam": "alloc",
+  "n": "Endowment model",
+  "by": "David Swensen (Yale)",
+  "yr": "2000",
+  "src": "Pioneering Portfolio Management",
+  "idea": "Heavy allocation to equities and illiquid alternatives (PE, VC, real assets), harvesting the illiquidity premium."
+ },
+ {
+  "fam": "alloc",
+  "n": "GTAA / Ivy Portfolio",
+  "by": "Meb Faber",
+  "yr": "2007",
+  "src": "'A Quantitative Approach to Tactical Asset Allocation'",
+  "idea": "A simple 10-month moving-average trend rule across asset classes that sidesteps big drawdowns — accessible tactical allocation."
+ },
+ {
+  "fam": "quant",
+  "n": "101 Formulaic Alphas",
+  "by": "Kakushadze (WorldQuant)",
+  "yr": "2016",
+  "src": "arXiv 1601.00991",
+  "idea": "101 explicit, public short-horizon alpha formulas from a leading quant firm — a rare open window into real signal construction."
+ },
+ {
+  "fam": "quant",
+  "n": "Empirical Asset Pricing via ML",
+  "by": "Gu · Kelly · Xiu",
+  "yr": "2020",
+  "src": "Review of Financial Studies",
+  "idea": "Trees and neural nets beat linear models at predicting returns; momentum and liquidity dominate the learned signals."
+ },
+ {
+  "fam": "quant",
+  "n": "Barra / APT risk models",
+  "by": "Rosenberg (Barra) · Ross (APT)",
+  "yr": "1976 / 1975",
+  "src": "multi-factor risk decomposition",
+  "idea": "Decompose returns into common factor exposures plus specific risk — the industry standard for risk and attribution."
+ },
+ {
+  "fam": "quant",
+  "n": "Regime switching",
+  "by": "James Hamilton",
+  "yr": "1989",
+  "src": "Econometrica — Markov switching",
+  "idea": "Model the market as hopping between hidden states (calm / crisis) and condition the allocation on the inferred regime.",
+  "live": true,
+  "key": "regime"
+ },
+ {
+  "fam": "quant",
+  "n": "Technical indicators (RSI/MACD/Bands)",
+  "by": "Wilder · Appel · Bollinger",
+  "yr": "1970s–80s",
+  "src": "charting toolkit",
+  "idea": "Rule-based momentum and mean-reversion signals from price/volume; ubiquitous, simple, and easy to over-fit."
+ }
+]
