@@ -160,6 +160,9 @@ def gdelt(query, timespan='2d', n=50):
             print('gdelt: time budget used up, stopping for today')
         GD['off'] = True
         return []
+    # GDELT rejects quoted phrases of 4 characters or fewer ("The specified phrase is too short"), e.g. "XDOF";
+    # a single short word means the same unquoted
+    query = re.sub(r'"([A-Za-z0-9]{3,4})"', r'\1', query)
     qs = urllib.parse.urlencode(dict(query=query, mode='ArtList', format='json', maxrecords=n, timespan=timespan, sort='DateDesc'))
     raw = http_get(GDELT + qs, timeout=20, tries=2)
     time.sleep(5.5)  # GDELT asks for at most one request every 5 seconds
