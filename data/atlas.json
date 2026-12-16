@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-16",
 "audit_as_of": "2026-12-15T14:51:29Z",
-"refreshed": "2026-12-16T01:30:59Z",
+"refreshed": "2026-12-16T05:22:29Z",
 "reviewed": "2026-12-06",
-"events": 315,
+"events": 323,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,26 @@
 ],
 "feed": [
 {
+"t": "Unitree Robotics Approves Up to 3.5 Billion Yuan in IPO Proceeds for Cash Management",
+"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX0lCS0lSS2tRd0VKSjF2Q3ZETUdpZGVWdGc2aFdVOXVmU2VaUXplYlJ5RFF1YmhIVnlzQklPRjdFZHUwU0E5YmlDTDA4ejZ0QU9vQ0ZiaEZwOE1VYlJmbVBPM1o5akFtNVJsam02NmpyaW9yVkVlY0w5V1Q5QVhsUHpZNkNrd0dRRFdjSmpCMVIwUGtIeVQtWHZ3N2txVjZkZTJjNHlRLW1PcWp2Z1FNeDhGU0JUUTVZZTZma0hLal92VUVoTXVYS1FORklJdDVyRGhZ?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-unitree-robotics"
+]
+},
+{
+"t": "Unitree Robotics Plans to Park $523 Million in Idle IPO Cash for Now",
+"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEVxNUxxMUVNZWNtRU5ubXpMSFhTRkh3VldCbWZrMmpfSnpqSWdrSWNhTzVsT0F3UGhJVFhIcW51YVh4Z01JUDQwWDRtZUFJYkpmcC1MeFZxRTFLUGV6QWs0NkpwTmpVYXd4UW0tMG5qcXdYLTlQWWZLTkljU0ZoY1JFS3ZaVXZ6RU1CcVBSVlNiUmk1RHBnNHA3Q3NTTkVLLXRfZENpeTFmaU9ZLVhtOEZaSC1xdVJQWVhJaW1vdmVqQQ?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ipo",
+"c": [
+"c-unitree-robotics"
+]
+},
+{
 "t": "X-Energy, Inc. filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000015/0002088896-26-000015-index.htm",
 "s": "SEC EDGAR",
@@ -1270,6 +1290,26 @@
 "k": "filing",
 "c": [
 "c-x-energy"
+]
+},
+{
+"t": "DroneShield's Valuation Gap: Jefferies and Canaccord Diverge as Options Dilution and U.S. Delivery L",
+"u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZFdmd3p4S2pVTnlrN1dNYUtFTXpOcGhjdU9sTTJTWkhmRnRpREd4ZWFLSnN0b1FjWUNJNWdNSVZIOEJlRVl1NndKa1FHaGNCdW1HWFJkQjFUNl9KdVdDaHhvNWQ3S0xUV3BIQng4cGE2MzVTck81UG9xRzVPMTJNQkI0b0V0dGhMMWtvTDBSZzFYWjM2b3ExVUUzVE9fNlRLTUludFhXNFdRM3c5RldoU0pTeDJjQ1F3N21Sd1pMejJha3pNTWRCeWZMTnpkaklTdUdLOGpWMFdjSE9XZjJycl8tYWFIcDAxRmZMaXNHVUZ4ZExod1BWc1VJaWo?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "funding",
+"c": [
+"c-droneshield"
+]
+},
+{
+"t": "DroneShield Stock And 2 Defense AI Plays Backed By Rising Military Software Demand",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZm9ITFo4Z29PMDMzSDcwRFVUeUNEZTRKOFBRTGhJdmtUM2oya3dHV1pRdmRtTC1CMFlQeWFMS1h5cTJpdjlzYmpJaWpsSl9GbFVCdDlFXzdGMkJfbndhZHlWUkc1RVRpNHN2REhLaVhjdVYySzcxOGlyaVo1bDZEMjN6UzlMeU5PZXdsbk5YNEExaFI2VnZtZFdR?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "funding",
+"c": [
+"c-droneshield"
 ]
 },
 {
@@ -1374,6 +1414,36 @@
 "k": "news",
 "c": [
 "c-ouster"
+]
+},
+{
+"t": "SK hynix Inc. filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526496654/0001193125-26-496654-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-15",
+"k": "filing",
+"c": [
+"c-sk-hynix"
+]
+},
+{
+"t": "VNET Group, Inc. filed SEC Form SCHEDULE 13G",
+"u": "https://www.sec.gov/Archives/edgar/data/1508475/000110465926137439/0001104659-26-137439-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-15",
+"k": "stake",
+"c": [
+"c-vnet-group"
+]
+},
+{
+"t": "EHang Holdings Ltd filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1759783/000119312526496760/0001193125-26-496760-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-15",
+"k": "filing",
+"c": [
+"c-ehang"
 ]
 },
 {
@@ -3218,76 +3288,6 @@
 "k": "funding",
 "c": [
 "c-firestorm-labs"
-]
-},
-{
-"t": "SYNOPSYS INC filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/0001193125-26-491035-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-08",
-"k": "filing",
-"c": [
-"c-synopsys"
-]
-},
-{
-"t": "AeroVironment Inc filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/0001104659-26-135575-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-08",
-"k": "filing",
-"c": [
-"c-aerovironment"
-]
-},
-{
-"t": "DroneShield Books ~190 FY26 Orders as RfRecon Sells 43% of Debut Run - ad-hoc-news.de",
-"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTWFqNXBWSGViTWRhdzJTd0VSMEY0RHlXbVB6cElyM1g3U3J0LVV3NE5mWW9ZTktXUmFiZjlaNWFvOEVaMF9XSW10RkhjNHM2QVdmcUxEUEdXS28yOTVxNWtBWHRGUDhmMVVYOVZOREdEdTdXUGVjVG0wb2xVcWVVWWEzMEJqVEY5VVBORWJ3bzlpWmxLVGFwaW0waHgtWEFNTHBCM0RJS2o3Y01mR3h6OVp0Ri1CbmRCbEVYMXhvOXlvQldkcmJVNDZZQnVTaHBwUGk3TVU3Y3BmX1hxU1Vz?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ipo",
-"c": [
-"c-droneshield"
-]
-},
-{
-"t": "In Syria , joyful crowds mark 2 years since Assad fall amid a stubborn economic reality",
-"u": "http://www.stardem.com/ap/world/in-syria-joyful-crowds-mark-2-years-since-assads-fall-amid-a-stubborn-economic-reality/article_30d58e51-bad1-5c76-aec9-8d4b3ca1250a.html",
-"s": "stardem.com",
-"d": "2026-12-08",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "newsroomamerica . com",
-"u": "https://newsroomamerica.com/?before=128249",
-"s": "newsroomamerica.com",
-"d": "2026-12-08",
-"k": "news",
-"c": [
-"c-nvidia"
-]
-},
-{
-"t": "AMD Acquires Robotec.ai to Add Robotics and Autonomous Vehicle Simulation to Its Physical AI Portfolio",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ1NlOERXTHVxVnRsaGNZVzQyMUxOUHVmRW1LdklHYi1yLVlEZXhJTWFGcDNOYV83UWNwYkdDLV9pUjBrVUdSTUNnemtyS0kyYXJiU1doUjNqWXJySDN3YlFrQlBhLTZDQkExVTNyVHZxOGFmb1lTTERHa2ZUa2JXcGNYMXBnYzBJSFdwa2NCRkJUY2R20gGaAUFVX3lxTE9OLXpnMk1HU3BvZWQxSlpLcTNYRDg3d2dwaE91OFdHR0ROZk5FMGhtUlFqRnZoQ2VYZXZKNjhtTDRpUjZUT19iZzVlMERMU1ZZY3pXRW1tczNjbTd3RndQMGJZcUprVGU3RTZKanNvV2RISkJVWGs5RGR3TVBsN2VaYTZsLVd0VUZTZlp3R3NBbEtRbjFZbG5jRVE?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd"
-]
-},
-{
-"t": "Cathie Wood buys $7 million in AMD stock following robotics acquisition",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObEpEX3Y5WWZzeExMNU43NDlKY0szeER0VHhnV24zUkRNRUtWRU02NFlUdmhsME5ZaHpWdGRHUmJFa3dMNWhVeEVtUUtKdG56MTZ5QnJTUEQtUllvVDFKakVvXzQxT2hZdjhmOUZXN0FiUXZWRmMyY2hqRm1YdEgyeHhONHNIWHZ1SXlqdXdsZ1dMYjN1VWhiakpRdDZlSlBMMVF4Z1JSMWkwSmpFSjFMM0RlSEN2X1JnNzJiNXhpOUlzNS1zOWtHa1BR?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd"
 ]
 },
 {
@@ -5988,6 +5988,30 @@
 ],
 "candidates": [
 {
+"t": "Robots Fail All The Time. This Startup Just Raised $6 Million To Monetize That",
+"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORjdDOHRTR1k5WTg3Q0RxOVBXbElQOTVfQUhEOGMtdGFtVGMzaGZ0azhOUm5xWnc4b3BWSi15Nkx5OFJucmdEZEFyUjVmWV9wYlRoQTFxVWM2ZjFDc05HRnd5eG5TTGl6NE92UzU4c3M1U19OMUVMNG8zU1R5NEVZaTB0Q0IwQnUtVGZEU05wUVVrMXJTOHR3cFUtQWE1S3hHZmY3UEExMjI4VkVObFhNakZVdDdQTXVGOEoweENOTExFdnpzZjd0Mkh3?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "funding",
+"c": []
+},
+{
+"t": "AIR buys Michigan's Elite to add robot simulation and India engineering",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRlg0ZklPWWVoRmlkcWozd1BZSUViZXJZR0lTUUg4WTljOGw3Z1pQZ1h5MUNZV2NZcjBhSzVRcDkwNzlQNnhSWHR1N1FxUGpMOGVCWmF4VUJBbFZHMUR0Z08xQ0NtY3YyVjNZMnBpaVFWX0ozZmpEWHVJd2p4VVAzSk44QW50SHEtWXgwZ3ZYRkFQWHdQTHlsWHk5OWlqS25xRHc0MmVQSmM?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ma",
+"c": []
+},
+{
+"t": "Automated Industrial Robotics Acquires Elite Automated Solutions",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ3pudmFtVWY0X3puNDR2XzU2YkhCLXp1eTFPT3UwRlFHSmhCQmVHYXpBMURyZHF2ZVc1V3FibW8zd2xTUHpkUkVsYWdsVFpfS25wZ2U2Q3k0TTBTVmtwdWhIR2c4VWNJRFRRaUc5c2dFeDljbE1ZSElWTmJxUGMtUDkycEROV0NVdUI5eEk0VXA3QWRhQWJpbEV5YWJXTUR3a1lseVhB?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ma",
+"c": []
+},
+{
 "t": "China's Tianma Intelligent Control to Acquire 8% Stake in 58 Intelligent via State Fund Consortium, Entering Embodied Intelligence Sector",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1taTlwZTZJYkxEUGR2OVFBTFZNdFZvWTBXdERoS3BlVDNNMDB1N0h2MGtaTmZ2NXMtTmJJUmxHTEFBWl9WT1gzVXdNdHR6b0d6NHpVVjdtUlZaX3pKLW9UYkhlSFk0ekVzMGdrdGVGREtNdnc1VlE?oc=5",
 "s": "Google News",
@@ -6280,30 +6304,6 @@
 "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ERVJkZU9XaDktcThCSXpha2V6ZDFMalEyVGtXY0hjVWExSUJZVURvV3lJSlNFazE5Slp1T0toRWJDeTA3S0ZVVnB4Q1FVNkJhYTNYNnJIajA2dG8teHFlcDI1RVhXU1YzREk1dFFUSGJwbHRXNHBLY1hDOVBodw?oc=5",
 "s": "Google News",
 "d": "2026-12-07",
-"k": "funding",
-"c": []
-},
-{
-"t": "Robotics chip startup Weifan raises hundreds of millions of yuan in angel funding",
-"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVI0VDVpejFiV0M4Uzd0MlR1ZExuMURYX2h5c0lyNDRyTkI4cnlsTmhzYWpObmhVckRid2tjLWNjOXctbUVIWnIyQXZ0YnE2eVJ0UmdDRmtieXF2am5hRjFnWE5IOV9Tc2RsRFBvaUx5akZQUF9sOHZRUWJXN0hfNllEMnJuTFJnYlpOZnp2dHNYX2ZHR0ozc1dGMXByRURLNS0xYW1rX1NBNENBLWl0UnNJdHQ?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "funding",
-"c": []
-},
-{
-"t": "Enchanted Tools enters liquidation, seeks buyer",
-"u": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
-"s": "The Robot Report",
-"d": "2026-12-02",
-"k": "shutdown",
-"c": []
-},
-{
-"t": "Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdUo2LVUycjMzcmxfQUE1XzEyRXUxWF9rbThOcFJIUFItQ3RCU0Q4Tm9nVXNXUVVYOWh6Zy01UDZCcFR2VVpodGZGbWZSS3hxSlJLTl9lVC02NVVoeXg1anFxRnNQcEhwOE9IM3NmSWpPYjY3U1VTUnZVYnRVOU9YaUFiQW9VVllYT2RqRlBadHNFQ1piNzF5TFczcHVFcU9zN0JZZ2ZrM0hhLUdsUXA4eGswOTlhZTA?oc=5",
-"s": "Google News",
-"d": "2026-11-18",
 "k": "funding",
 "c": []
 }
@@ -33001,6 +33001,26 @@
 "region": "cn",
 "news": [
 {
+"t": "Unitree Robotics Approves Up to 3.5 Billion Yuan in IPO Proceeds for Cash Management",
+"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX0lCS0lSS2tRd0VKSjF2Q3ZETUdpZGVWdGc2aFdVOXVmU2VaUXplYlJ5RFF1YmhIVnlzQklPRjdFZHUwU0E5YmlDTDA4ejZ0QU9vQ0ZiaEZwOE1VYlJmbVBPM1o5akFtNVJsam02NmpyaW9yVkVlY0w5V1Q5QVhsUHpZNkNrd0dRRFdjSmpCMVIwUGtIeVQtWHZ3N2txVjZkZTJjNHlRLW1PcWp2Z1FNeDhGU0JUUTVZZTZma0hLal92VUVoTXVYS1FORklJdDVyRGhZ?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-unitree-robotics"
+]
+},
+{
+"t": "Unitree Robotics Plans to Park $523 Million in Idle IPO Cash for Now",
+"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEVxNUxxMUVNZWNtRU5ubXpMSFhTRkh3VldCbWZrMmpfSnpqSWdrSWNhTzVsT0F3UGhJVFhIcW51YVh4Z01JUDQwWDRtZUFJYkpmcC1MeFZxRTFLUGV6QWs0NkpwTmpVYXd4UW0tMG5qcXdYLTlQWWZLTkljU0ZoY1JFS3ZaVXZ6RU1CcVBSVlNiUmk1RHBnNHA3Q3NTTkVLLXRfZENpeTFmaU9ZLVhtOEZaSC1xdVJQWVhJaW1vdmVqQQ?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ipo",
+"c": [
+"c-unitree-robotics"
+]
+},
+{
 "t": "China's Unitree Robotics to Put Up to 3.5 Billion Yuan of Idle IPO Proceeds Into Principal-Protected Cash Management Products",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43eHRHcGtnZUlxWl9QQ1VFdDJwNDBseXR1cE9zMEtvbTZ1U2ZIZHFKcElaczc0S0ZzLW1FeFNvM3E3VGVNWEpvTHE3MDBxcjNUNnYyTVpPZEFacnlSMjJvcm5WWTlJTThDWDVpOEZuRTNjakp1UGc?oc=5",
 "s": "Google News",
@@ -33079,46 +33099,15 @@
 "c-sharpa",
 "c-unitree-robotics"
 ]
-},
-{
-"t": "Atlas Robot’s New Hand May Outperform Humanlike Designs",
-"u": "https://spectrum.ieee.org/robust-robot-hand",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-10-01",
-"k": "news",
-"c": [
-"c-boston-dynamics",
-"c-humanoid-skl-robotics",
-"c-unitree-robotics"
-]
-},
-{
-"t": "Video Friday: Life’s Better With a Little Robot Goose",
-"u": "https://spectrum.ieee.org/video-friday-goose-household-robots",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-09-25",
-"k": "news",
-"c": [
-"c-amazon",
-"c-astribot",
-"c-boston-dynamics",
-"c-hugging-face-lerobot",
-"c-humanoid-skl-robotics",
-"c-limx-dynamics",
-"c-pickle-robot",
-"c-skydio",
-"c-unitree-robotics",
-"c-universal-robots-teradyne-robotics"
-]
 }
 ],
 "val_usd": null,
 "round_ym": "2026-08",
 "activity": {
-"n30": 3,
-"n90": 8,
-"deals90": 2,
-"score": 7.55
+"n30": 5,
+"n90": 10,
+"deals90": 4,
+"score": 13.48
 }
 },
 {
@@ -37674,6 +37663,16 @@
 "c": [
 "c-firestorm-labs"
 ]
+},
+{
+"t": "Firestorm Labs raises $82M to take drone factories into the field",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVTNEWTExNnBvWWZtU0gxMkpIc3lYR1B3QTVKNFJLUVZGR3pNT3c3WTUzNGFobmlocFE0eEtZNnE1emM3TkhoV2JsbVFFVVB6QUUxYVQxdEtoQzlKTlBCSVphUFVCUXBTVWkyNUp5Zm53OWg0WnExWDhyenJuNVNCN0dMQndSNENZblFZdWl2Qzl6Y2NUZmpoRTRVTElnajVv?oc=5",
+"s": "Google News",
+"d": "2026-04-29",
+"k": "funding",
+"c": [
+"c-firestorm-labs"
+]
 }
 ],
 "val_usd": null,
@@ -38705,7 +38704,18 @@
 }
 }
 ],
-"news": [],
+"news": [
+{
+"t": "EHang Holdings Ltd filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1759783/000119312526496760/0001193125-26-496760-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-15",
+"k": "filing",
+"c": [
+"c-ehang"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:EH",
 "parent": "",
@@ -38714,10 +38724,10 @@
 "val_usd": null,
 "round_ym": "2026-08",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.47
 }
 },
 {
@@ -56462,7 +56472,18 @@
 }
 ],
 "founded": 1996,
-"news": [],
+"news": [
+{
+"t": "VNET Group, Inc. filed SEC Form SCHEDULE 13G",
+"u": "https://www.sec.gov/Archives/edgar/data/1508475/000110465926137439/0001104659-26-137439-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-15",
+"k": "stake",
+"c": [
+"c-vnet-group"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:VNET",
 "parent": "",
@@ -56471,10 +56492,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.95
 }
 },
 {
@@ -65957,6 +65978,16 @@
 "news": [
 {
 "t": "SK hynix Inc. filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526496654/0001193125-26-496654-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-15",
+"k": "filing",
+"c": [
+"c-sk-hynix"
+]
+},
+{
+"t": "SK hynix Inc. filed SEC Form 6-K",
 "u": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526492655/0001193125-26-492655-index.htm",
 "s": "SEC EDGAR",
 "d": "2026-12-10",
@@ -65984,10 +66015,10 @@
 "val_usd": null,
 "round_ym": "2026-10",
 "activity": {
-"n30": 2,
-"n90": 2,
+"n30": 3,
+"n90": 3,
 "deals90": 0,
-"score": 2.55
+"score": 4.02
 }
 },
 {
@@ -70172,6 +70203,26 @@
 ],
 "news": [
 {
+"t": "DroneShield's Valuation Gap: Jefferies and Canaccord Diverge as Options Dilution and U.S. Delivery L",
+"u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZFdmd3p4S2pVTnlrN1dNYUtFTXpOcGhjdU9sTTJTWkhmRnRpREd4ZWFLSnN0b1FjWUNJNWdNSVZIOEJlRVl1NndKa1FHaGNCdW1HWFJkQjFUNl9KdVdDaHhvNWQ3S0xUV3BIQng4cGE2MzVTck81UG9xRzVPMTJNQkI0b0V0dGhMMWtvTDBSZzFYWjM2b3ExVUUzVE9fNlRLTUludFhXNFdRM3c5RldoU0pTeDJjQ1F3N21Sd1pMejJha3pNTWRCeWZMTnpkaklTdUdLOGpWMFdjSE9XZjJycl8tYWFIcDAxRmZMaXNHVUZ4ZExod1BWc1VJaWo?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "funding",
+"c": [
+"c-droneshield"
+]
+},
+{
+"t": "DroneShield Stock And 2 Defense AI Plays Backed By Rising Military Software Demand",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZm9ITFo4Z29PMDMzSDcwRFVUeUNEZTRKOFBRTGhJdmtUM2oya3dHV1pRdmRtTC1CMFlQeWFMS1h5cTJpdjlzYmpJaWpsSl9GbFVCdDlFXzdGMkJfbndhZHlWUkc1RVRpNHN2REhLaVhjdVYySzcxOGlyaVo1bDZEMjN6UzlMeU5PZXdsbk5YNEExaFI2VnZtZFdR?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "funding",
+"c": [
+"c-droneshield"
+]
+},
+{
 "t": "DroneShield Books ~190 FY26 Orders as RfRecon Sells 43% of Debut Run - ad-hoc-news.de",
 "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTWFqNXBWSGViTWRhdzJTd0VSMEY0RHlXbVB6cElyM1g3U3J0LVV3NE5mWW9ZTktXUmFiZjlaNWFvOEVaMF9XSW10RkhjNHM2QVdmcUxEUEdXS28yOTVxNWtBWHRGUDhmMVVYOVZOREdEdTdXUGVjVG0wb2xVcWVVWWEzMEJqVEY5VVBORWJ3bzlpWmxLVGFwaW0waHgtWEFNTHBCM0RJS2o3Y01mR3h6OVp0Ri1CbmRCbEVYMXhvOXlvQldkcmJVNDZZQnVTaHBwUGk3TVU3Y3BmX1hxU1Vz?oc=5",
 "s": "Google News",
@@ -70190,10 +70241,10 @@
 "val_usd": null,
 "round_ym": "2026-08",
 "activity": {
-"n30": 1,
-"n90": 1,
-"deals90": 1,
-"score": 2.49
+"n30": 3,
+"n90": 3,
+"deals90": 3,
+"score": 8.36
 }
 },
 {
