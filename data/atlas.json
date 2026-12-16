@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-16",
 "audit_as_of": "2026-12-16T09:00:42Z",
-"refreshed": "2026-12-16T12:09:10Z",
+"refreshed": "2026-12-16T12:52:23Z",
 "reviewed": "2026-12-06",
-"events": 331,
+"events": 332,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,16 @@
 }
 ],
 "feed": [
+{
+"t": "JABIL INC filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/0001628280-26-079456-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-16",
+"k": "filing",
+"c": [
+"c-jabil"
+]
+},
 {
 "t": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
 "u": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
@@ -3274,16 +3284,6 @@
 {
 "t": "AMD Acquires Robotec.ai to Expand Physical AI and Robotics Simulation Capabilities",
 "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS2hLU3NCYTY4YTN1TTMycGRxQjhVYlJDTEVZTWp0LWlHcUhGQ20xTC1lem9WYS1EMjMtWkF1M0h5LVVkRm1kUTlzLWV4QmF2bDA3M3I0NTc0MFR4U1BCa090YjhRV0F1c2d4R1hhakdKT0dOblNWSUhFY1ZoWWxxRHc3dUlveFViY3Jjb2tiWk80eXRpb1UzWE8tT3IzTU8tSUJxZTMxLVVqQjN4dUZXV1Z0YXE2bWJ4MTlYeWE0TFZOS3ZuVHlSRkVaMVBlYWxCSlVj?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "ma",
-"c": [
-"c-amd"
-]
-},
-{
-"t": "AMD Acquires Robotics Simulation Firm Robotec.ai",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TUXRxQ2d0NmlNVHhRVEQzTkZvQzYyS2JCNWVUNF9WZzhoS05nVS1EM2JCTHpjY25aXzlXN3FSUl8ySjVWUmhFTmp4U3FrbnlFMTZmTk5HZDI2M0lzckZ0RnhDQ25wWjg?oc=5",
 "s": "Google News",
 "d": "2026-12-09",
 "k": "ma",
@@ -34508,6 +34508,16 @@
 "region": "us",
 "news": [
 {
+"t": "JABIL INC filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/0001628280-26-079456-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-16",
+"k": "filing",
+"c": [
+"c-jabil"
+]
+},
+{
 "t": "JABIL INC filed SEC Form DEFA14A",
 "u": "https://www.sec.gov/Archives/edgar/data/898293/000162828026078413/0001628280-26-078413-index.htm",
 "s": "SEC EDGAR",
@@ -34536,10 +34546,10 @@
 "val_usd": null,
 "round_ym": "2025-02",
 "activity": {
-"n30": 2,
-"n90": 2,
+"n30": 3,
+"n90": 3,
 "deals90": 0,
-"score": 2.61
+"score": 4.11
 }
 },
 {
