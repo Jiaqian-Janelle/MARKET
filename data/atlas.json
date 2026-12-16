@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-16",
 "audit_as_of": "2026-12-16T09:00:42Z",
-"refreshed": "2026-12-16T07:29:48Z",
+"refreshed": "2026-12-16T09:51:34Z",
 "reviewed": "2026-12-06",
-"events": 326,
+"events": 329,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1283,6 +1283,16 @@
 ]
 },
 {
+"t": "高通完成收購aiMotive 擴大自駕軟體版圖 - 財經",
+"u": "https://www.chinatimes.com/realtimenews/20261216001851-260410",
+"s": "chinatimes.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-qualcomm"
+]
+},
+{
 "t": "Lapse of Ganga Waters Treaty Could Have Serious Fallout for India",
 "u": "https://theshillongtimes.com/2026/12/16/lapse-of-ganga-waters-treaty-could-have-serious-fallout-for-india/",
 "s": "theshillongtimes.com",
@@ -1293,6 +1303,16 @@
 ]
 },
 {
+"t": "1,911 Parcels an Hour: X Square Robot Brings High-Speed Logistics Technology to CES Debut",
+"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU2ZFdGo2VnIxSFl3cHNSTl9UYXpBcjNwRnU4NHRicEhUdXI5YmtfZzVPcWstcS1iaWU4YVhCSy1ZUE90djl0MW5zTDJPUDhkMWp2Rkhmc3RKS01za0l4Q2YwdDZzR204WTczV0U2d3FrUFJqNWFaS05WRGo5cldnT1NXcHpFeTRDQmpfTE55dVM0VllHSW9qUmNFVHF2TlVfd2FrNDMzMC1ydTBFbFlvRkdVeGNPYXdWMFJqbW9QUDUwWHAzVG1Hb1NyNUFmYk5xaFlMUDYzLVFSamFmdlhEcHd0azVxNEZ0ZE8xWGtPU3TSAfYBQVVfeXFMTU90ZzhLa0hQWTRjQS1ieV9QZVRBc21jVFZYWno1azVTcFBWaFotTHNhN05aM3FOaWhFb3lXSHlTUXlWaVU2TW5qQ1dTcnhoODNkOWtnZ1lmbmdnZmR3ZEt5Rlg2N3E2Qzl0RU9mbnNsa0UxaFFLR2FrVnJfZ0ZyMk1BWkNCTnE1bzJEYjY3TDhHX3NHdHNyaFhFUjRNZzNDdElHMDlOeU5sQWwxQ3hScl8yMDRGUzNPSFJRcm1ZNVYyUUUzUnBPQ3kzQ3l1WGpLMmJtM2h5aGF2OUpJakZUWVlyVmFUeWVYbGtqWk1vX2ZOSlAzbjFn?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-x-square-robot"
+]
+},
+{
 "t": "Unitree Robotics Approves Up to 3.5 Billion Yuan in IPO Proceeds for Cash Management",
 "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX0lCS0lSS2tRd0VKSjF2Q3ZETUdpZGVWdGc2aFdVOXVmU2VaUXplYlJ5RFF1YmhIVnlzQklPRjdFZHUwU0E5YmlDTDA4ejZ0QU9vQ0ZiaEZwOE1VYlJmbVBPM1o5akFtNVJsam02NmpyaW9yVkVlY0w5V1Q5QVhsUHpZNkNrd0dRRFdjSmpCMVIwUGtIeVQtWHZ3N2txVjZkZTJjNHlRLW1PcWp2Z1FNeDhGU0JUUTVZZTZma0hLal92VUVoTXVYS1FORklJdDVyRGhZ?oc=5",
 "s": "Google News",
@@ -1300,6 +1320,17 @@
 "k": "ipo",
 "c": [
 "c-unitree-robotics"
+]
+},
+{
+"t": "Neolix Deploys Autonomous Fleet Nine Times Waymo's Size, Gears Up for Hong Kong IPO Next Year",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43b3NFRlpPcUNVclIyM3dZcUZXVlA0MjdUT25JUXNqTzEtSXFzTElqeFZubzZqaUhtSUxtUnZHMGpMOENtRzhiY3JMNkE2anNLdkdjampadkNFXzdtVVE?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-neolix",
+"c-waymo"
 ]
 },
 {
@@ -3258,36 +3289,6 @@
 "k": "funding",
 "c": [
 "c-mecka-ai"
-]
-},
-{
-"t": "Why biomechanical accuracy matters more than photorealism in humanoid training",
-"u": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
-"s": "The Robot Report",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "NVIDIA CORP filed SEC Form 10-Q",
-"u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-09",
-"k": "filing",
-"c": [
-"c-nvidia"
-]
-},
-{
-"t": "ASE Technology Holding Co., Ltd. filed SEC Form 6-K",
-"u": "https://www.sec.gov/Archives/edgar/data/1122411/000095010326019019/0000950103-26-019019-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-09",
-"k": "filing",
-"c": [
-"c-ase-technology-holding"
 ]
 },
 {
@@ -5988,6 +5989,14 @@
 ],
 "candidates": [
 {
+"t": "Galaxy bets on AI, robotics to hedge G-Dragon risk ahead of IPO",
+"u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8yX2IyZ1NPTDBOQjNpRThOdTlCMXV0LVBtbWc4cjluSHBOWkhTaEQ2TXhKNEcxaVIwamhB?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": []
+},
+{
 "t": "Robots Fail All The Time. This Startup Just Raised $6 Million To Monetize That",
 "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORjdDOHRTR1k5WTg3Q0RxOVBXbElQOTVfQUhEOGMtdGFtVGMzaGZ0azhOUm5xWnc4b3BWSi15Nkx5OFJucmdEZEFyUjVmWV9wYlRoQTFxVWM2ZjFDc05HRnd5eG5TTGl6NE92UzU4c3M1U19OMUVMNG8zU1R5NEVZaTB0Q0IwQnUtVGZEU05wUVVrMXJTOHR3cFUtQWE1S3hHZmY3UEExMjI4VkVObFhNakZVdDdQTXVGOEoweENOTExFdnpzZjd0Mkh3?oc=5",
 "s": "Google News",
@@ -6294,14 +6303,6 @@
 {
 "t": "Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup",
 "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWENpYjVOUVRLcnZPaS1wbzY4MEItdDVsVzl2QWxQYS01RUl6RndOemZ0LTFsVTE1S01INXhILU1fbUlveHNJaEtfbW5LTXRadlViMmM0eDh3NTd5MmR5N2hqcDd5d2NTalUxdmNaSm52SGJkRVZCdzEtT3JYbkxVOTcwbHR0Wjl6N29MWnQ0ME9oWGVIUWFRNmlvVXNnTnRJQ1ZzUA?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "funding",
-"c": []
-},
-{
-"t": "Record Robotics Funding Puts Pressure on Stealth Startup Websites",
-"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ERVJkZU9XaDktcThCSXpha2V6ZDFMalEyVGtXY0hjVWExSUJZVURvV3lJSlNFazE5Slp1T0toRWJDeTA3S0ZVVnB4Q1FVNkJhYTNYNnJIajA2dG8teHFlcDI1RVhXU1YzREk1dFFUSGJwbHRXNHBLY1hDOVBodw?oc=5",
 "s": "Google News",
 "d": "2026-12-07",
 "k": "funding",
@@ -23557,6 +23558,16 @@
 "region": "us",
 "news": [
 {
+"t": "高通完成收購aiMotive 擴大自駕軟體版圖 - 財經",
+"u": "https://www.chinatimes.com/realtimenews/20261216001851-260410",
+"s": "chinatimes.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-qualcomm"
+]
+},
+{
 "t": "VVIET Graduation Day on Dec . 12 - Star of Mysore",
 "u": "https://starofmysore.com/vviet-graduation-day-on-dec-12/",
 "s": "starofmysore.com",
@@ -23615,10 +23626,10 @@
 "val_usd": null,
 "round_ym": "2025-10",
 "activity": {
-"n30": 1,
-"n90": 5,
+"n30": 2,
+"n90": 6,
 "deals90": 4,
-"score": 2.98
+"score": 3.98
 }
 },
 {
@@ -35608,6 +35619,17 @@
 "founded": 2009,
 "news": [
 {
+"t": "Neolix Deploys Autonomous Fleet Nine Times Waymo's Size, Gears Up for Hong Kong IPO Next Year",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43b3NFRlpPcUNVclIyM3dZcUZXVlA0MjdUT25JUXNqTzEtSXFzTElqeFZubzZqaUhtSUxtUnZHMGpMOENtRzhiY3JMNkE2anNLdkdjampadkNFXzdtVVE?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-neolix",
+"c-waymo"
+]
+},
+{
 "t": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
 "u": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
 "s": "IEEE Spectrum Robotics",
@@ -35668,10 +35690,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 3,
-"n90": 4,
-"deals90": 1,
-"score": 4.5
+"n30": 4,
+"n90": 5,
+"deals90": 2,
+"score": 7.5
 }
 },
 {
@@ -38969,14 +38991,26 @@
 }
 ],
 "founded": 2018,
-"news": [],
+"news": [
+{
+"t": "Neolix Deploys Autonomous Fleet Nine Times Waymo's Size, Gears Up for Hong Kong IPO Next Year",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43b3NFRlpPcUNVclIyM3dZcUZXVlA0MjdUT25JUXNqTzEtSXFzTElqeFZubzZqaUhtSUxtUnZHMGpMOENtRzhiY3JMNkE2anNLdkdjampadkNFXzdtVVE?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-neolix",
+"c-waymo"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2026-10",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 3.0
 }
 },
 {
@@ -50478,14 +50512,25 @@
 }
 ],
 "founded": 2023,
-"news": [],
+"news": [
+{
+"t": "1,911 Parcels an Hour: X Square Robot Brings High-Speed Logistics Technology to CES Debut",
+"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU2ZFdGo2VnIxSFl3cHNSTl9UYXpBcjNwRnU4NHRicEhUdXI5YmtfZzVPcWstcS1iaWU4YVhCSy1ZUE90djl0MW5zTDJPUDhkMWp2Rkhmc3RKS01za0l4Q2YwdDZzR204WTczV0U2d3FrUFJqNWFaS05WRGo5cldnT1NXcHpFeTRDQmpfTE55dVM0VllHSW9qUmNFVHF2TlVfd2FrNDMzMC1ydTBFbFlvRkdVeGNPYXdWMFJqbW9QUDUwWHAzVG1Hb1NyNUFmYk5xaFlMUDYzLVFSamFmdlhEcHd0azVxNEZ0ZE8xWGtPU3TSAfYBQVVfeXFMTU90ZzhLa0hQWTRjQS1ieV9QZVRBc21jVFZYWno1azVTcFBWaFotTHNhN05aM3FOaWhFb3lXSHlTUXlWaVU2TW5qQ1dTcnhoODNkOWtnZ1lmbmdnZmR3ZEt5Rlg2N3E2Qzl0RU9mbnNsa0UxaFFLR2FrVnJfZ0ZyMk1BWkNCTnE1bzJEYjY3TDhHX3NHdHNyaFhFUjRNZzNDdElHMDlOeU5sQWwxQ3hScl8yMDRGUzNPSFJRcm1ZNVYyUUUzUnBPQ3kzQ3l1WGpLMmJtM2h5aGF2OUpJakZUWVlyVmFUeWVYbGtqWk1vX2ZOSlAzbjFn?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-x-square-robot"
+]
+}
+],
 "val_usd": 2800000000.0,
 "round_ym": "2026-06",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 3.0
 }
 },
 {
