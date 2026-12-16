@@ -85,6 +85,7 @@
   "by": "Frazzini & Pedersen (AQR)",
   "yr": "2014",
   "src": "J. Financial Economics 111(1)",
+  "url": "https://www.nber.org/papers/w16601",
   "idea": "Leverage-constrained investors bid up high-beta assets; go long leveraged low-beta, short high-beta for alpha."
  },
  {
@@ -93,9 +94,43 @@
   "by": "Asness · Frazzini · Pedersen (AQR)",
   "yr": "2019",
   "src": "Review of Accounting Studies 24(1)",
+  "url": "https://papers.ssrn.com/abstract=2312432",
   "idea": "Profitable, growing, safe, well-managed 'quality' firms beat 'junk' risk-adjusted; investors underpay for quality.",
   "live": true,
   "key": "quality"
+ },
+ {
+  "fam": "factor",
+  "n": "Value & Momentum Everywhere",
+  "by": "Asness · Moskowitz · Pedersen (AQR)",
+  "yr": "2013",
+  "src": "J. Finance 68(3)",
+  "url": "https://pages.stern.nyu.edu/~lpederse/papers/ValMomEverywhere.pdf",
+  "idea": "Value and momentum earn premia in every asset class and share a common global factor structure — and are negatively correlated, so they pair well."
+ },
+ {
+  "fam": "factor",
+  "n": "Idiosyncratic volatility puzzle",
+  "by": "Ang · Hodrick · Xing · Zhang",
+  "yr": "2006",
+  "src": "J. Finance",
+  "idea": "Stocks with high idiosyncratic volatility have earned abnormally low returns — a puzzle still debated."
+ },
+ {
+  "fam": "factor",
+  "n": "Fama–MacBeth regression",
+  "by": "Eugene Fama & James MacBeth",
+  "yr": "1973",
+  "src": "J. Political Economy",
+  "idea": "The standard two-pass cross-sectional regression for estimating and testing factor risk premia; methodology behind the whole factor zoo."
+ },
+ {
+  "fam": "factor",
+  "n": "Seasonality & calendar effects",
+  "by": "Rozeff–Kinney · Bouman–Jacobsen",
+  "yr": "1976 / 2002",
+  "src": "turn-of-month, 'Sell in May'",
+  "idea": "Recurring calendar patterns (turn-of-the-month, January, Halloween indicator) in average returns; some persist, many fade once known."
  },
  {
   "fam": "factor",
@@ -248,6 +283,22 @@
   "idea": "Keep an ETF or index future in line with its underlying basket via create/redeem — the core high-frequency market-making trade."
  },
  {
+  "fam": "arb",
+  "n": "Fixed-income relative value",
+  "by": "convergence desks (LTCM lineage)",
+  "yr": "—",
+  "src": "on/off-the-run, swap spreads",
+  "idea": "Bet that related bonds/rates converge to fair value with heavy leverage; high Sharpe in calm markets, tail-risky when liquidity vanishes (LTCM 1998)."
+ },
+ {
+  "fam": "arb",
+  "n": "Treasury basis trade",
+  "by": "relative-value / macro funds",
+  "yr": "—",
+  "src": "cash-vs-futures basis",
+  "idea": "Arbitrage the small gap between a Treasury and its future with large leverage; a known systemic-risk flashpoint in stressed markets."
+ },
+ {
   "fam": "alloc",
   "n": "Mean-variance optimization",
   "by": "Harry Markowitz",
@@ -300,6 +351,7 @@
   "by": "Marcos López de Prado",
   "yr": "2016",
   "src": "J. Portfolio Management",
+  "url": "https://papers.ssrn.com/abstract=2708678",
   "idea": "Cluster assets by correlation and allocate down the tree — no matrix inversion, more stable out-of-sample than Markowitz."
  },
  {
@@ -343,11 +395,62 @@
   "idea": "A simple 10-month moving-average trend rule across asset classes that sidesteps big drawdowns — accessible tactical allocation."
  },
  {
+  "fam": "alloc",
+  "n": "Maximum diversification",
+  "by": "Choueifaty & Coignard (TOBAM)",
+  "yr": "2008",
+  "src": "J. Portfolio Management",
+  "idea": "Maximize the 'diversification ratio' (weighted-average vol ÷ portfolio vol) — hold the most genuinely diversified mix."
+ },
+ {
+  "fam": "alloc",
+  "n": "CPPI (portfolio insurance)",
+  "by": "Black & Jones · Perold",
+  "yr": "1987",
+  "src": "Constant Proportion Portfolio Insurance",
+  "idea": "Dynamically shift between a risky asset and a safe floor to guarantee a minimum value — systematic downside protection."
+ },
+ {
+  "fam": "exec",
+  "n": "Almgren–Chriss optimal execution",
+  "by": "Robert Almgren & Neil Chriss",
+  "yr": "2000",
+  "src": "Journal of Risk",
+  "url": "https://www.risk.net/journal-risk/2161150/optimal-execution-portfolio-transactions",
+  "idea": "Schedule a large order to trade off market-impact cost against timing risk along an efficient frontier — the basis of modern execution algos."
+ },
+ {
+  "fam": "exec",
+  "n": "Avellaneda–Stoikov market making",
+  "by": "Marco Avellaneda & Sasha Stoikov",
+  "yr": "2008",
+  "src": "Quantitative Finance 8(3)",
+  "url": "https://math.nyu.edu/~avellane/HighFrequencyTrading.pdf",
+  "idea": "Set optimal bid/ask quotes around a reservation price that accounts for inventory risk — the canonical quantitative market-making model."
+ },
+ {
+  "fam": "exec",
+  "n": "Implementation shortfall",
+  "by": "André Perold",
+  "yr": "1988",
+  "src": "J. Portfolio Management",
+  "idea": "Measure (and then minimize) the gap between the paper price when a decision is made and the actual realized execution price."
+ },
+ {
+  "fam": "exec",
+  "n": "VWAP / TWAP scheduling",
+  "by": "broker execution algos",
+  "yr": "—",
+  "src": "volume/time-weighted average price",
+  "idea": "Slice an order to track the volume- or time-weighted average price, minimizing footprint — the workhorse benchmark execution algorithms."
+ },
+ {
   "fam": "quant",
   "n": "101 Formulaic Alphas",
   "by": "Kakushadze (WorldQuant)",
   "yr": "2016",
   "src": "arXiv 1601.00991",
+  "url": "https://arxiv.org/abs/1601.00991",
   "idea": "101 explicit, public short-horizon alpha formulas from a leading quant firm — a rare open window into real signal construction."
  },
  {
