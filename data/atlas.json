@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-16",
 "audit_as_of": "2026-12-16T21:26:19Z",
-"refreshed": "2026-12-16T21:54:54Z",
+"refreshed": "2026-12-16T22:56:40Z",
 "reviewed": "2026-12-06",
-"events": 346,
+"events": 396,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -1264,6 +1264,17 @@
 ],
 "feed": [
 {
+"t": "Pudu Robotics to debut humanoid robots at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFVBZm9UUFRLMTRyRWl2M2p4X0tLbkt2aHctYUJBcFgwcmhnalhsdDMzaURPZkVFYW9lcUI1M3JBbkFfUzJzY3BJM29QUFptUU9VWVZRdmJKUEhsSnZ4QTh3V2xieGpPZ0U5YjFlSnk3dHhfWkp6dnl4TTNPaU43a2tKZVhQcDY1OXp0a0tkZEZnRHVYdFhrbGVVOEUyX2c?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics",
+"c-pudu-robotics"
+]
+},
+{
 "t": "Agility Robotics, Inc. filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/0001437749-26-040038-index.htm",
 "s": "SEC EDGAR",
@@ -1271,6 +1282,128 @@
 "k": "filing",
 "c": [
 "c-agility-robotics"
+]
+},
+{
+"t": "They dont have appropriate precaution : NH among states suing AI companies over safety",
+"u": "https://www.capeandislands.org/2026-12-16/nh-newhampshire-states-sue-ai-companies-over-safety",
+"s": "capeandislands.org",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "中日友好医院来广营院区门诊 12月20日正式开诊运行",
+"u": "https://beijing.qianlong.com/2026/1217/8764161.shtml",
+"s": "beijing.qianlong.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Google , 1 milyar dolarlık uzlaşma kapsamında , çocuklara yapay zekasız arama seçeneği sunacak",
+"u": "https://www.aa.com.tr/tr/bilim-teknoloji/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak/4161954",
+"s": "aa.com.tr",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "前11月全市规上工业增加值同比增长7 . 5 % 以  新  为舵 北京产业积蓄向上动能 - 千龙网 · 中国首都网",
+"u": "https://beijing.qianlong.com/2026/1217/8764179.shtml",
+"s": "beijing.qianlong.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "AI companies sued by 4 states seeking more safety measures before  high - risk  technology is released – One America News Network",
+"u": "https://www.oann.com/tech/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/",
+"s": "oann.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "科技兴农  论文  这样写在京华大地上 - 千龙网 · 中国首都网",
+"u": "https://beijing.qianlong.com/2026/1217/8764167.shtml",
+"s": "beijing.qianlong.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "北京朝阳明年新开设15个科技园",
+"u": "https://beijing.qianlong.com/2026/1217/8764169.shtml",
+"s": "beijing.qianlong.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "أرسلوا روبوتاً إلى أعمق كهف مائي .. والمفاجأة كانت في الأسفل",
+"u": "https://www.albayan.ae/culture-art/miscellaneous/1572436",
+"s": "albayan.ae",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Google , çocuklara yapay zekasız arama seçeneği sunacak",
+"u": "https://www.haberturk.com/ekonomi/google-cocuklara-yapay-zekasiz-arama-secenegi-sunacak-3935556",
+"s": "haberturk.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "今日数据精选 ： 新国标充电宝卖到400多元 ； 黄河以南大范围雨雪冰冻来袭 _ 东方财富网",
+"u": "https://finance.eastmoney.com/a/202612173957267180.html",
+"s": "finance.eastmoney.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Anthropic und Arm : Standard für KI - Agenten an Geräten",
+"u": "https://www.drweb.de/anthropic-arm-model-hardware-standard/",
+"s": "drweb.de",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-anthropic",
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Amazon tests robots in Texas that can assist delivery drivers",
+"u": "https://www.retaildive.com/news/amazon-tests-robots-texas-assist-delivery-drivers/877199/",
+"s": "retaildive.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-amazon",
+"c-hugging-face-lerobot"
 ]
 },
 {
@@ -1370,6 +1503,186 @@
 ]
 },
 {
+"t": "Humanoid Robot Valuation Premium Awaits Validation as JPMorgan Cuts Minth Group Price Target to HK$31",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4MGhmMjUzVUdoMWpWYm1qVFdOTkhqZ0dEVGFLQjlyQ0Nlc0d2eGg5Sk1MTzRUbFV0VmxtN3JWWFE4SU92QjZvMWtNeFhhOXhFUzBuQkJUbFRzc2xlc3QzdFJ2d3lhNmlveFhrVmE4ODV4WHFYdnc?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Evropa schválila miliardy na vlastní vesmírný program | Svět",
+"u": "https://www.lidovky.cz/svet/evropa-vesmir-evropska-kosmicka-agentura-mars-mesic.A261216_070035_ln_zahranici_rkj",
+"s": "lidovky.cz",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "创业板指收盘涨超1 % 机器人与光模块概念股走强 _ 东方财富网",
+"u": "https://finance.eastmoney.com/a/202612163956822157.html",
+"s": "finance.eastmoney.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "收评 ： 创指涨超1 % 算力硬件 、 人形机器人板块走强",
+"u": "https://finance.sina.com.cn/tob/2026-12-16/doc-inkeieyu1278162.shtml",
+"s": "finance.sina.com.cn",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "欧洲将发展自主载人航天能力拟送宇航员上太空",
+"u": "https://www.tmtpost.com/nictation/8243005.html",
+"s": "tmtpost.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "欧洲将发展自主载人航天能力 拟送宇航员上太空 - 新华网",
+"u": "https://www.news.cn/world/20261216/237489d3dfcf4960aa6f67e5028669f1/c.html",
+"s": "news.cn",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Канье Уэст встал на колени перед обнаженной куклой Бьянки Цензори",
+"u": "https://lenta.ru/news/2026/12/16/kanie-uest-vstal-na-koleni-pered-obnazhennoy-kukloy-byanki-tsenzori/",
+"s": "lenta.ru",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "和椿打造機器人數據採集中心 ， 人形機器人進廠前怎麼訓練 ？ |數位時代 BusinessNext",
+"u": "https://www.bnext.com.tw/article/93526/2026--aurotek-corporation-humanoid-robot",
+"s": "bnext.com.tw",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Raketni napad na Permski kraj u Rusiji , prijavljen požar u fabrici baruta",
+"u": "https://informer.rs/planeta/vesti/1179127/fabrika-baruta-rusija-perm-napad",
+"s": "informer.rs",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "芯片之外 ， 中国正用机器人等出口管制争夺下一个技术咽喉",
+"u": "https://original.ifeng.com/c/8yu0zEurxK5",
+"s": "original.ifeng.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "迅策启动A股上市辅导 构建  H+A  双资本平台 _ 东方财富网",
+"u": "https://finance.eastmoney.com/a/202612163956801427.html",
+"s": "finance.eastmoney.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "马斯克把三星墙脚挖塌了 - 钛媒体官方网站",
+"u": "https://www.tmtpost.com/8242788.html",
+"s": "tmtpost.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "화인로보틱스 , 릴리오와 휴머노이드 로봇 시연",
+"u": "https://www.newspim.com/news/view/20261216000997",
+"s": "newspim.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "2026年1 - 11月北京经济运行情况发布 ： 总体延续平稳运行态势",
+"u": "https://c.m.163.com/news/a/LE8VTAF40001899O.html",
+"s": "c.m.163.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "OpenAI新工具Skydive  闯入  机器人领域 ， 77项实验密集涌现 ！ 无需专项训练就能操控机械臂 ， 有专家称它似乎通过了  物理图灵测试",
+"u": "https://www.nbd.com.cn/articles/2026-12-16/4679728.html",
+"s": "nbd.com.cn",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "欧洲将发展自主载人航天能力 ， 拟送宇航员上太空",
+"u": "https://www.163.com/dy/article/LE9EOA0B055040N3.html",
+"s": "163.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "四大支柱行业  三增一降 ， 北京工业生产平稳较快增长 - 千龙网 · 中国首都网",
+"u": "https://beijing.qianlong.com/2026/1216/8763845.shtml",
+"s": "beijing.qianlong.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "【 风口研报 】 光芯片龙头再获大单 ! 新一代全国产超节点发布 光模块高景气度有望延续 _ 东方财富网",
+"u": "https://finance.eastmoney.com/a/202612163956829451.html",
+"s": "finance.eastmoney.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
 "t": "Erasing Bangladesh , erasing India : The dangerous politics of 1971",
 "u": "https://scroll.in/article/1097770/erasing-bangladesh-erasing-india-the-dangerous-politics-of-1971",
 "s": "scroll.in",
@@ -1377,6 +1690,97 @@
 "k": "news",
 "c": [
 "c-ouster"
+]
+},
+{
+"t": "定义新标准 ， 卡萨帝×中家院发布首部 《 AI智慧家电白皮书 》- 钛媒体官方网站",
+"u": "https://www.tmtpost.com/8242852.html",
+"s": "tmtpost.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Free Will Astrology ( Week of December 10 )",
+"u": "https://lasvegasweekly.com/ae/2026/dec/10/free-will-astrology-week-of-december-10/",
+"s": "lasvegasweekly.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "群核科技黄晓煌 ： 具身没有寒冬 ， 是硬件热 、 大脑冷",
+"u": "https://www.stcn.com/article/detail/4383255.html",
+"s": "stcn.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "TSMC , Taiwan Bull Case For 2032 – NextBigFuture . com",
+"u": "https://www.nextbigfuture.com/2026/12/tsmc-taiwan-bull-case-for-2032.html",
+"s": "nextbigfuture.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot",
+"c-tsmc-taiwan-semiconductor-manufacturing-company"
+]
+},
+{
+"t": "一篇贴文引发的血案 ？ 数采大牛股接连跳水 、 机器人板块分化 一图速览JEPA _ 东方财富网",
+"u": "https://finance.eastmoney.com/a/202612163956753711.html",
+"s": "finance.eastmoney.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "我国加速推进人工智能赋能科学研究",
+"u": "http://news.cyol.com/gb/keji/articles/2026-12/16/content_3nJPNVuwy3.html",
+"s": "news.cyol.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "11月国民经济成绩单公布  新  在哪里 ？ 优  在何处 ？",
+"u": "https://www.farmer.com.cn/general/0/NEWS1395717FMEQWPXTWPHBK",
+"s": "farmer.com.cn",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "韩国  全民人工智能  服务正式上线 _ 广州日报大洋网",
+"u": "https://news.dayoo.com/world/202612/16/139998_55034262.htm",
+"s": "news.dayoo.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "大众透明工厂将改为芯片研发中心",
+"u": "https://k.sina.com.cn/article_5953740931_162dee083067047tx4.html",
+"s": "k.sina.com.cn",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
 ]
 },
 {
@@ -1390,6 +1794,66 @@
 ]
 },
 {
+"t": "无人机图传及组网功能如何实现 ？ 适用频段有哪些 ？ 传输模块如何选",
+"u": "https://www.163.com/dy/article/LE97T9RB0521A9BH.html",
+"s": "163.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Atomberg Technologies IPO : What are your chances of share allotment ?",
+"u": "https://www.businesstoday.in/markets/ipo-corner/story/atomberg-technologies-ipo-allotment-chances-of-share-allotment-listing-date-gmp-573595-2026-12-16",
+"s": "businesstoday.in",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "马斯克称未来拥有车辆将成可选项 Robotaxi更便捷经济 _ 新闻频道 _ 中华网",
+"u": "https://news.china.com/socialgd/10000169/20261216/50049568.html",
+"s": "news.china.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "缅怀中国AI先驱 ！ 汤晓鸥逝世3周年 ， 48岁的徐一华也走了",
+"u": "https://www.163.com/dy/article/LE9731QK0511ABV6.html",
+"s": "163.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "中国脑机接口科研成果加速走向临床应用 -- 健康 · 生活 -- 人民网",
+"u": "http://health.people.com.cn/n1/2026/1216/c14739-40852138.html",
+"s": "health.people.com.cn",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "从温室到实验室 智能育种提速种业振兴",
+"u": "https://www.farmer.com.cn/general/0/NEWS1395701XCRGPTWIWLQOQ",
+"s": "farmer.com.cn",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
 "t": "Gases terribly toxic : Silkyara fame Australian rescuer Arnold Dix warns of more explosions in Bengal mine",
 "u": "https://www.hindustantimes.com/india-news/gases-terribly-toxic-silkyara-fame-australian-rescuer-arnold-dix-warns-of-more-explosions-in-bengal-mine-101797392520173.html",
 "s": "hindustantimes.com",
@@ -1400,12 +1864,23 @@
 ]
 },
 {
+"t": "AI如何更聪明 ？ 从拉框打点到场景研判 ， 数据标注的进阶之路 _ 东方财富网",
+"u": "https://finance.eastmoney.com/a/202612163956752964.html",
+"s": "finance.eastmoney.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
 "t": "高通完成收購aiMotive 擴大自駕軟體版圖 - 財經",
 "u": "https://www.chinatimes.com/realtimenews/20261216001851-260410",
 "s": "chinatimes.com",
 "d": "2026-12-16",
 "k": "news",
 "c": [
+"c-hugging-face-lerobot",
 "c-qualcomm"
 ]
 },
@@ -1417,6 +1892,36 @@
 "k": "news",
 "c": [
 "c-ouster"
+]
+},
+{
+"t": "创业板指上涨1 . 83 % 科技股领涨 大消费板块回调 _ 基金动态 _ 基金 _ 中金在线",
+"u": "http://fund.cnfol.com/jijindongtai/20261216/32447847.shtml",
+"s": "fund.cnfol.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Warum Roboterpionier Ishiguro niemals ein Baby neben einen Humanoiden setzen würde",
+"u": "https://www.handelsblatt.com/technik/ki/warum-roboterpionier-ishiguro-niemals-ein-baby-neben-einen-humanoiden-setzen-wuerde/100276615.html",
+"s": "handelsblatt.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Куда звонить , если не чистят дороги в Подмосковье : инструкция",
+"u": "https://regions.ru/zhkh/chetyre-chasa-na-trassy-shest-na-dvory-kak-ubirajut-sneg-v-podmoskove",
+"s": "regions.ru",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
 ]
 },
 {
@@ -2787,513 +3292,6 @@
 "k": "funding",
 "c": [
 "c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Black Forest Labs Acquires Robotics Firm to Challenge China",
-"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcWVTSWI3NWEyWkxxLVlfUWxtNmo3M0JiSG40d051UTdMVEFPVkVncjc4NVBIbzJrZmJHN1ozd2MyeHpsNXpwdEtzNFljYWtqOEN5X1hsTC03bmprclpZWTZOZzVzcTdhaHNXaVRqcDFoM0RiX190TlZZa3pybkplWWRuaXFGd2c5VDdEM0JPbUhUYmNRam5N?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-black-forest-labs"
-]
-},
-{
-"t": "Black Forest Labs buys mimic in Europe's largest robotics-startup deal",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYjlhR1NCdGhUM1psR1dQTWpuckJEcVFoOXQ2OVl6VmZsNjhOTG51Rl83cTl2TWM2SmNZZlBIS0piZndwQ1lLM29uZ1Q0SUJBTlZmVmlpYnhGeHFEYXZ1TzhfOG5mUHpFU2hoSHVvYzZBNThab2dTM2NSWHlKLVVRUFRfb21xS3hfMXU0eV9iSmt4bzViYnd1YTRMTmsxX2VaV2RJUWctNA?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-black-forest-labs",
-"c-mimic"
-]
-},
-{
-"t": "Black Forest Labs Buys Robotics Startup Mimic in Nine-Figure Deal",
-"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xTDYxUEM0SDUxQWVhZGVVeUpTODhiVkpBUlhLaFZxTGszdldZZjI4Nm5iQm1pWHZlWWJTUjR2OUswRGdScmJOTXdZZE1pUFhOdVZnSVVtZklvczdvX2MwcUJFUDZIZTJNY1E5SUZrM2ZhWHM5?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-black-forest-labs",
-"c-mimic"
-]
-},
-{
-"t": "Black Forest Labs Buys Mimic Robotics in Factory AI Push",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb2NGVHFqOEhIWkEwand0d1YyVk91T2MtblJ0dUZyQWFlZjczNnVLNXl4QkNSSmp2VEhEeEtBbWZHRFFxYXIxNzItVEo1N0dVUXhJNDVvUlpUanFQQ19ic3hSQWpwRmd2MlFMSkdGWFJlbXhoanhqd1RTc1czeWt5dXByTjZjY0stU3pLbldGNzJVbFRB?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-black-forest-labs",
-"c-mimic"
-]
-},
-{
-"t": "Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa21HS3UwUGhJSGRldTNzWmdiUGFjdVNjR3dYazN2NEpkMVpnMkM3NXJsMHZWRWtQRDhhVGFqaG5yWTJqNmlNSHRZWGRWaXFpUmVLR1VLT2dWVHZGVW1NcHd4ak5MbEhEZW9oMGhGTFpNejNlb2pidWpBZ2VhaS1nLTdvSEg2cXQ1aEY4bzFJZzQ3SFJud2pmTWgxdFJnWUEwLWk0N18xOVRjQTV4ZVZycDlR?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-black-forest-labs",
-"c-mimic"
-]
-},
-{
-"t": "Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOFctZmlNY3daTXBjNnM4SGgta1kzdE1DdFFvMDJmd2xEamlUSTBvbkRLRU4xelIxdWVKYldMZWpHTmJXLUlvREV3V2NUc1dibUw1cXZFZ3Y0UnNHdHctTTA3R3RuNExPNklDbU41V3hDOWNXZTNFS0JUYzFEMmwtaGpFTlhCNGhyTXdiT0lzcERxb0FfczVhS1VKdlhoNXJzY3VVSVhyUUIwMExET3FaUg?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-black-forest-labs",
-"c-mimic"
-]
-},
-{
-"t": "Auterion raises $150M Series C to tackle vendor lock-in in autonomous defence systems",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTDk1SHVzb2h6SHltN01PYlZ1cktSUC1kY3dIZDBCUDdiOXZ1YlhmUHJERHBFMlVDSEhmQVZlOFRsMVdKeENHMlFrSDJzdU9QVkJITk0wQjM0R05BblJ6aDN3Yzd3cUg5OWhBUlFUTUM3YVlVYThLVUFOc1lBM0FieW1Eb1VvOWFaT1dxV1hpc3FlWUVQRG9uMEhtNU5OeGN3UXROSWs5MzlrMmV5bXJUMWlR?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "funding",
-"c": [
-"c-auterion"
-]
-},
-{
-"t": "Auterion, the Android of drone systems, confirms a raise of $150M on a $1.75B valuation",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY3JTaTlwbjdLaVFrVUJlWUpXQjFYU0hjV043Zzk5eDQ5V3I1OTBIUlNkTm9ObEd2ZEJjZ05VYm9ReUdLYkw5SWw4X2NhQzBjZUo2aU1OUHQxRHowajRCT0JOX1JPbnVWNXR2Y2UzSTZLU3p4MS1sa1RCSFl1eTdEazZyWVFNVjBSRFdYeDJmUGFrSXpJSFVzTWpVRXUzRmJ1alkxMG5Sa211bHdSbm9xQQ?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "funding",
-"c": [
-"c-auterion"
-]
-},
-{
-"t": "Drone Swarm Start-Up Auterion Triples Valuation To $1.75 Billion - FT",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc19keGJ1OGRWeEFJcFhndld2UW1wbFp0WU1YWFBfdV9aaTdMaUpFbjJkcHZva2FCNTltOGpXNF9oTi1SQzB0elBHeEg0WjI4SlZlM0VkLWNHa0VLaUlDWU9DNGp5c2xtQV9QM1BDYWJWSkNwSmg5aFg0TTl1NlowTUJ0dkhfc0JZVFlKaC1lMlZXd2ROQVpvWC1venVwTVVXYjZjQVZ3NExlMmxmZWczRVVSeHBsY1h1NWhLeTNwYjJHOG1zM0lOZUs2enQ2UlRha2c?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "funding",
-"c": [
-"c-auterion"
-]
-},
-{
-"t": "Anthropic job listing signals development of custom-built robots",
-"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IVlQ3RXNwMndCX1h3VEhFdS1rZWJrd0JOMjUtWkVpZ3Qwd1BXdmgxU0ZUazFfbjkxZ1dMSzFMVjRHdHZ0NFlkZnRtNnFFSkZjT3J3VzBYb3J2Z1ZEcXcyY01XUmY2T0FYR0I1Tk1Ic0NOcG9kLTFFZGVn0gGOAUFVX3lxTE5QN2NBTjBqcUJDMWE5YloxU2VVVWpQNnZwTWZzenNnM0wzaFd5QV9jQTBYM2NFa3VlN09wLXBhN092RHFRQW5HY2E5OERSenNQa1hNV2h6a1ZRX3dwM1pDYzhESXFjRzEwRDBVdXNVRTZ2c3AydV8xUDZvWE96T0VQZDJONVVIa2UwYXBmLXc?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ipo",
-"c": [
-"c-anthropic"
-]
-},
-{
-"t": "SoftBank and Nvidia lead $500 million funding round for Agile Robots",
-"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13OG1SS3d0NjY1UnJBNlNkTUwwRGpRS2VMUHFHQUhFTThqamJ0UDh0bnF5dGtwdmVObjlNcFJvc3hsQWF0eXNyby1KSklyTjJQVUhmV3RDVWlnTTVybTlDcXROeDJUU3lVY0dmYnNFUFExbmxIaVpyQjdjNGxrUQ?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "funding",
-"c": [
-"c-agile-robots",
-"c-nvidia"
-]
-},
-{
-"t": "South Korea's Rainbow Robotics Jumps 7% as Samsung Partnership Structure Clarifies, Price Target Raised to approximately $520",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92dzFWTFJyWGpoZTRkTVpiclhfX2FkZ3l0WnlnVFRJbEVrS0sxYVlWeUN5SUNwcVdONDJRR2lzOVZIakZsZUlRODVyRHNFZWVoeWVGMlVxS0RnOXpCX3Y4TDdBZkowcm5XUnBVdHBxbHQwWmpCT2c?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "funding",
-"c": [
-"c-rainbow-robotics"
-]
-},
-{
-"t": "Marvell Technology, Inc. filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/0001628280-26-078397-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-10",
-"k": "filing",
-"c": [
-"c-marvell-technology"
-]
-},
-{
-"t": "SK hynix Inc. filed SEC Form 6-K",
-"u": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526492655/0001193125-26-492655-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-10",
-"k": "filing",
-"c": [
-"c-sk-hynix"
-]
-},
-{
-"t": "创新既要  造锤子 ， 也要  找钉子 （ 人民时评 ） |机器人",
-"u": "https://www.163.com/dy/article/LDP5C67V0514R9M0.html",
-"s": "163.com",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Ginette Kolinka , France most prominent remaining survivor of Auschwitz , dies at 101",
-"u": "https://www.wsls.com/news/world/2026/12/09/ginette-kolinka-frances-most-prominent-remaining-survivor-of-auschwitz-dies-at-101/",
-"s": "wsls.com",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "GPT - 6 . 3猛龙出洞 ！ OpenAl首曝下一代内部模型 ， 跑分惊人",
-"u": "https://www.163.com/dy/article/LDP5UB1M0511ABV6.html",
-"s": "163.com",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Amazon начал испытания шагающего робота - курьера :: Новости дня / ВЗГЛЯД",
-"u": "https://vz.ru/news/2026/12/10/1486869.html",
-"s": "vz.ru",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Women clean America homes . AI robots could take their jobs . – 106 . 7 The Eagle",
-"u": "https://www.eaglesanantonio.com/news/women-clean-americas/TWTFSSQ2MM3YZBZSZM7ICJFTPU/",
-"s": "eaglesanantonio.com",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Women clean America homes . AI robots could take their jobs . – Hits 105 . 3 San Antonio Hottest Music",
-"u": "https://www.hits1053sanantonio.com/news/women-clean-americas/TWTFSSQ2MM3YZBZSZM7ICJFTPU/",
-"s": "hits1053sanantonio.com",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Ben Gvir vows protests  on steroid as Eisenkot ouster of Netanyahu nears",
-"u": "https://www.middleeasteye.net/live-blog/live-blog-update/ben-gvir-vows-protests-steroids-eisenkots-ouster-netanyahu-nears",
-"s": "middleeasteye.net",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Estudiantes del Conalep Veracruz exhiben proyectos tecnológicos y ambientales",
-"u": "https://www.eldictamen.mx/estudiantes-del-conalep-veracruz-exhiben-proyectos-tecnologicos-y-ambientales/",
-"s": "eldictamen.mx",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Misalignment  Failure : How AI Firms Coopt Safety , Security",
-"u": "https://www.bankinfosecurity.com/misalignment-failure-how-ai-firms-coopt-safety-security-a-33657",
-"s": "bankinfosecurity.com",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "湖北 ： 科技保险为创新撑起  防护伞",
-"u": "https://baijiahao.baidu.com/s?id=1883996743446418786",
-"s": "baijiahao.baidu.com",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-"u": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-"s": "techcrunch.com",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Dell says AI governance & costs will shape adoption",
-"u": "https://itbrief.co.nz/story/dell-says-ai-governance-costs-will-shape-adoption",
-"s": "itbrief.co.nz",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-scale-ai-physical-ai"
-]
-},
-{
-"t": "Robots para repartos ya están funcionando en Austin",
-"u": "https://www.telemundo40.com/noticias/texas/robots-para-repartos-amazon-ya-funcionan-austin-texas/2562817/",
-"s": "telemundo40.com",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "3个月36篇 ！ 港中文等18校综述 ： 视频模型集体变 「 生成式渲染器 」",
-"u": "https://www.163.com/dy/article/LDP5VI6N0511ABV6.html",
-"s": "163.com",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Ginette Kolinka , France most prominent remaining survivor of Auschwitz , dies at 101 | World",
-"u": "http://www.cecildaily.com/ap/world/ginette-kolinka-france-s-most-prominent-remaining-survivor-of-auschwitz-dies-at-101/article_5c7053d0-a12f-5995-b60e-9cf81f890785.html",
-"s": "cecildaily.com",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "OpenAI 在 ChatGPT 中上线新的干预机制 ， 可自动发出警告并终止有害对话",
-"u": "https://finance.sina.com.cn/tech/digi/2026-12-10/doc-inkcqznp5976780.shtml",
-"s": "finance.sina.com.cn",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Ugh : AI Agents Now Allegedly Communicating In Language Unintelligible to Humans",
-"u": "https://sfist.com/2026/12/09/ugh-ai-agents-now-allegedly-communicating-in-language-unintelligible-to-humans/",
-"s": "sfist.com",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Premji Invest names Ravi Kiran Vadapally as successor to Kurien",
-"u": "https://americanbazaaronline.com/2026/12/09/premji-invest-names-ravi-kiran-vadapally-as-successor-to-kurien-494254/",
-"s": "americanbazaaronline.com",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "NVIDIA CORP filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-09",
-"k": "filing",
-"c": [
-"c-nvidia"
-]
-},
-{
-"t": "Broadcom Inc. filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-09",
-"k": "filing",
-"c": [
-"c-broadcom"
-]
-},
-{
-"t": "X-Energy, Inc. filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000012/0002088896-26-000012-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-09",
-"k": "filing",
-"c": [
-"c-x-energy"
-]
-},
-{
-"t": "MICROSOFT CORP filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/0001193125-26-492053-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-09",
-"k": "filing",
-"c": [
-"c-microsoft"
-]
-},
-{
-"t": "CoreWeave, Inc. filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/0001769628-26-000490-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-09",
-"k": "filing",
-"c": [
-"c-coreweave"
-]
-},
-{
-"t": "Path Robotics Columbus Raises $300M at $2.45B Valuation",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHREQWNsWVgydXhhUXozTWtZYU5aRFhZZkthcGItS0g4YjczUnByQmF4aFhYSFNCS0NaSVloRXdzQTQ0UlE4cjVCQUw1aWQ4NVRTOFhzZEhsUXE2QXZuNWEzejhxcENUR1Uyd0ZqUGNnQ0VueUlmd1JMcExSYXd6RTBFdHJhaG1IYmppSW0taHdicGIzR2huWU1fakp3RVh3U0E?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "funding",
-"c": [
-"c-path-robotics"
-]
-},
-{
-"t": "Path Robotics Raises $300 Million at $2.45 Billion Valuation in Columbus-Led Round",
-"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWGQ3QVVzbWNWSjhWbFhOQVJfZWZoaVdpSTdfZ0xROWJnbnM1MVFaTEtPc1RnTFNoMlAxN2Z1clZDT01PM2gxQWs1LVQ3YzNWVzNQd2VRbGpJNUV3OUJmcVhfZTFVM1REbExPY3JsVGgtT25KaHMtQ1RvcVVqSU5zWmJURjhwZjFLeGs0YllhTUY0QnhmaUs0WTdPYw?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "funding",
-"c": [
-"c-path-robotics"
-]
-},
-{
-"t": "Path Robotics Raises $300M at a $2.45 Billion Valuation to End the Welder Crunch",
-"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSkNHZTk5a2d0cVlGQXFRcWRIQlBTM0NTUWRBbGM2UDExalBKM0RTQzBuMUJmbW5MYTNvZHdHMmpkZncwVWVGa2xFYl9PYTdPbWpMTzR3XzFsZzhWVVl3dzR1MnNIVXU2cFJ1NzRBUWhlZXJpNWNaMTF5aXppc09kTnhuVlc?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "funding",
-"c": [
-"c-path-robotics"
-]
-},
-{
-"t": "FORT Robotics Appoints Manisha Patel as CFO Ahead of Planned Nasdaq Listing",
-"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzBJRFRROGd5MWJBN0VELXZndTZzUEJfTHZ3Y090dGVvSU93cDJ3RXpLaXAzelExODhxRGpFdVVNang0RnZ6RE0wcGxzSXZwZXFRWUNSTllxZUE0TnVJS0JUVnM4M1lZejNFcjhSUExUb3VSaGhFUkN5eG51Z29KeXc2TEV4ZXFUbVJjXzBQb2RmNFhPQzFZVFc1akFIRTRBaW41bl8waGZpMmcyN1Q0NFE2WVc?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "ipo",
-"c": [
-"c-fort-robotics"
-]
-},
-{
-"t": "La Cina produce quasi un terzo di tutto",
-"u": "https://www.ilpost.it/2026/12/09/la-cina-produce-quasi-un-terzo-di-tutto/",
-"s": "ilpost.it",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "אייפד על זרוע רובוטית : ההימור הגדול הבא של אפל",
-"u": "https://www.ynet.co.il/digital/technews/article/rke1r28xml",
-"s": "ynet.co.il",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "韧性强 活力足 透视前11个月我国外贸成绩单",
-"u": "http://news.china.com.cn/2026-12/09/content_118806612.shtml",
-"s": "news.china.com.cn",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Bee Eclipse Review : A $100 AI Note - Taker With Lots Of Room For Improvement",
-"u": "https://www.engadget.com/2340613/bee-eclipse-review-ai-note-taker-with-room-to-improve/",
-"s": "engadget.com",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "FORT Robotics names new CFO ahead of planned Nasdaq listing",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY21VMXA4a0NqT3Z0RHZXYnhWZVk2ci1jbU92NE81MTBwTlMtcjVEbzVSOHhESFZvbVdPWExhNzVKVDAwU3J4T0xvaDVpbkhVQndtOTlPeDBjUUNsRXYwVlNWNjcwMFJUSjl3NWVQQTRWWGEzLXJTdzhFblhKNXJMNDhJSnI3VlR6QjVNR196bXN0UU9JRjhUTmk2czE5a1hNaVlTaFRSdU40X3p4b1JEeVY1WllFOWs?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "ipo",
-"c": [
-"c-fort-robotics"
-]
-},
-{
-"t": "Poland Buys Dozens of Ground Drones From ARX Robotics",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12YkhkS2hJLXRlbDlSTmJqMXI2bEtoaEd4d0ZuTVUtUkRvekdnR2ZBd3JQX0YtNTR5ZHdTT1NwQ1BncUJEYVN5TlJOZk5Oc2lVcjJZSko1UVh4MGFIWjdFSml1d3ppTncwVlhrRDY4VDQ?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "ma",
-"c": [
-"c-arx-robotics"
-]
-},
-{
-"t": "Constellation Energy Corp filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/0001868275-26-000125-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-09",
-"k": "filing",
-"c": [
-"c-constellation-energy"
-]
-},
-{
-"t": "Rokae Robotics (HKEX IPO 5 Months Prior, HK$14B Market Cap) Accelerates A-Share Listing Push",
-"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oVDVITmxLbjFzREt1b1g0LUNEZjZWcUswY3M2NE9LVVdMSnlkTGhqbGZmS2RxTHRtZ3FTX1VKU3B6WTJHaDA0dmtvV3dST3VueGtV?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "ipo",
-"c": [
-"c-rokae"
-]
-},
-{
-"t": "AMD Buys Warsaw Start-Up Robotec.ai to Take On Nvidia in Robot Simulation",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80RnpOcEh1VDV4RXFqQmhDZFVzNTZ5R3VRUnR6X3RNMklzbF9teWJVWThvTjZsYlliSWhaWmZNS3NOYWU5d2tPb0xsQnBiT2hlS3NqZXM4QkJTeXBGelkwcU9uSXlTWUg4?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "ma",
-"c": [
-"c-amd",
-"c-nvidia"
 ]
 },
 {
@@ -6005,6 +6003,22 @@
 ],
 "candidates": [
 {
+"t": "Aktoria Robotics raises $6 million for real-world robot training data",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNakpmMzNrWHh6V181VnFNNXBvVldlZlIzZWl6NHZNRkU4cmtLTkpHd1lNTlIwSkV3OXV1bmJ5b0ZHTTlwT3NWM2pvT0JSelhMU3lGR3NsaFFJYlRNV2FZY0E5YVBCc3k1a2pPRmZFZHpIUXd3cHRIZWdSYTNlQ0ZSRzJvU201Sjl4eHpWbm5INi1ZWFJlY3pnVFd2MTd5LUVtc05uOVZoWQ?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": []
+},
+{
+"t": "Industry Insights: Robotics Raises: LatentWorlds, Mecka, Overland AI, Reflection Robotics, Slip Robotics",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObTZCNE5BOFlwMG5HYXBNUHNYcWcxRzVzYndxN21GYzRseWQ4UXphbGlJb2FNVVhuZ2FuRUthTUtFYjdBVUpKODJ1ZEtVNDBzYlJoczRpWmdLdlZhRTN6RjRYZThqQ0VkVHA0NEJfVTRnZlZXdzM1WjJHdmpnY3hMMDF3TzZwNlFoMklnV2wzY3VoT3F5S3pjcW9FeUtRMlZ3WGdRVDRjZ0o5LTZiTkFEWW1MdzVvTlZWSmhCWXBWbUwzVktNVXZQaHRCR2dibF8yNEE?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": []
+},
+{
 "t": "Industry Insights: Robotics Raises: LatentWorlds, Mecka, Overland AI, Reflection Robotics, Slip Robotics",
 "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb3p0NFZpTGRqcDVJRVotS1hVVnJGZ3hXOEp3eFIzRHlja3ZwSEd3Ul83U3NLWTVJTWNOYm5FT0hGWVA0d1dXTHpFaDRSQjN5RklabHBLc0NxNUJJa1A5SXZaRWFGdmxYZFhTRWVGVEJXeTZpZEw4YThKZmdpY2N2SV9tY3BYVzJKTW9mY2RVNFBiQlphZUtCaWlEQThWT1EyRHRyeEx6VWp6aHlzZHJ4aEc5MDU2bmdSUHEwWThvbkFnb1l1TkFJN3A3ZUI?oc=5",
 "s": "Google News",
@@ -6306,22 +6320,6 @@
 "s": "Google News",
 "d": "2026-12-09",
 "k": "ipo",
-"c": []
-},
-{
-"t": "Lunate’s Robotics ETF Leads ADX Fund Trading With AED 1.25 Million on Debut",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15ZDN1bTZMbnNNbVYySkNLdUJTczFzX2dpSXQ2Mm1SeFltWFNTNGVvTVdQdDc2c25aUjlrcnVOemVvOUZCX2pBak9Sd01aR2dTNnkzNEpId1Vqd2RUWmdraW1wa3prQi1YSVRvaWZR?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ipo",
-"c": []
-},
-{
-"t": "Uber Faces Valuation Pressure From Debt and Robotaxi Costs",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4ZjFSR1g1TFlxaXhRRHNVU0tjYVZIT05abmVDekZCOWNSUExkSnlINklWb3JudEZuUHJnalhSTlpsQ1c3eVlsNE1OX2FyVVJoUDdBbVJEZ0dUR3V1TXhXbGxRcG12X082NS13?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "funding",
 "c": []
 }
 ],
@@ -23583,6 +23581,7 @@
 "d": "2026-12-16",
 "k": "news",
 "c": [
+"c-hugging-face-lerobot",
 "c-qualcomm"
 ]
 },
@@ -25372,80 +25371,80 @@
 "founded": 2016,
 "news": [
 {
-"t": "Ginette Kolinka , France most prominent remaining survivor of Auschwitz , dies at 101",
-"u": "https://www.texarkanagazette.com/news/2026/dec/10/ginette-kolinka-frances-most-prominent-remaining/",
-"s": "texarkanagazette.com",
-"d": "2026-12-10",
+"t": "They dont have appropriate precaution : NH among states suing AI companies over safety",
+"u": "https://www.capeandislands.org/2026-12-16/nh-newhampshire-states-sue-ai-companies-over-safety",
+"s": "capeandislands.org",
+"d": "2026-12-16",
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
 ]
 },
 {
-"t": "大湾区最大AI顶会 ： 第二批嘉宾名单公布丨GAIR 2026",
-"u": "https://www.163.com/dy/article/LDQQJMOM05118HA4.html",
-"s": "163.com",
-"d": "2026-12-10",
+"t": "中日友好医院来广营院区门诊 12月20日正式开诊运行",
+"u": "https://beijing.qianlong.com/2026/1217/8764161.shtml",
+"s": "beijing.qianlong.com",
+"d": "2026-12-16",
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
 ]
 },
 {
-"t": "逆势增长 中国外贸新动能从何而来 _ 广州日报大洋网",
-"u": "https://news.dayoo.com/china/202612/10/139997_55032566.htm",
-"s": "news.dayoo.com",
-"d": "2026-12-10",
+"t": "Google , 1 milyar dolarlık uzlaşma kapsamında , çocuklara yapay zekasız arama seçeneği sunacak",
+"u": "https://www.aa.com.tr/tr/bilim-teknoloji/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak/4161954",
+"s": "aa.com.tr",
+"d": "2026-12-16",
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
 ]
 },
 {
-"t": "Τρεις σκύλοι - ρομπότ στη Δημοτική Αστυνομία Αθηνών για έρευνες",
-"u": "https://techblog.gr/gadgets/treis-skyloi-robot-sti-dimotiki-astynomia-athinon-gia-erevnes/",
-"s": "techblog.gr",
-"d": "2026-12-10",
+"t": "前11月全市规上工业增加值同比增长7 . 5 % 以  新  为舵 北京产业积蓄向上动能 - 千龙网 · 中国首都网",
+"u": "https://beijing.qianlong.com/2026/1217/8764179.shtml",
+"s": "beijing.qianlong.com",
+"d": "2026-12-16",
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
 ]
 },
 {
-"t": "İnsanlık adına rövanşı aldı : IShowSpeed , Boltu yenen insansı robotu solladı !",
-"u": "https://www.milliyet.com.tr/dunya/insanlik-adina-rovansi-aldi-ishowspeed-boltu-yenen-insansi-robotu-solladi-7719003",
-"s": "milliyet.com.tr",
-"d": "2026-12-10",
+"t": "AI companies sued by 4 states seeking more safety measures before  high - risk  technology is released – One America News Network",
+"u": "https://www.oann.com/tech/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/",
+"s": "oann.com",
+"d": "2026-12-16",
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
 ]
 },
 {
-"t": "东博会帮助企业读懂AI  生意经 - 广西新闻网",
-"u": "http://www.gxnews.com.cn/staticpages/20261210/newgx6b1a89d3-22025087.shtml",
-"s": "gxnews.com.cn",
-"d": "2026-12-10",
+"t": "科技兴农  论文  这样写在京华大地上 - 千龙网 · 中国首都网",
+"u": "https://beijing.qianlong.com/2026/1217/8764167.shtml",
+"s": "beijing.qianlong.com",
+"d": "2026-12-16",
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
 ]
 },
 {
-"t": "广州9项工程荣获鲁班奖 ！ 白云站 、 南沙港四期 、 三馆合一  等上榜 _ 广州日报大洋网",
-"u": "https://news.dayoo.com/guangzhou/202612/10/139995_55032425.htm",
-"s": "news.dayoo.com",
-"d": "2026-12-10",
+"t": "北京朝阳明年新开设15个科技园",
+"u": "https://beijing.qianlong.com/2026/1217/8764169.shtml",
+"s": "beijing.qianlong.com",
+"d": "2026-12-16",
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
 ]
 },
 {
-"t": "West Ferris hosting LEGO League robot challenge event : My North Bay Now",
-"u": "https://www.mynorthbaynow.com/121120/news/education/west-ferris-hosting-lego-league-robot-challenge-event/",
-"s": "mynorthbaynow.com",
-"d": "2026-12-10",
+"t": "أرسلوا روبوتاً إلى أعمق كهف مائي .. والمفاجأة كانت في الأسفل",
+"u": "https://www.albayan.ae/culture-art/miscellaneous/1572436",
+"s": "albayan.ae",
+"d": "2026-12-16",
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
@@ -25455,10 +25454,10 @@
 "val_usd": null,
 "round_ym": null,
 "activity": {
-"n30": 49,
-"n90": 50,
-"deals90": 1,
-"score": 43.85
+"n30": 98,
+"n90": 99,
+"deals90": 2,
+"score": 94.85
 }
 },
 {
@@ -31958,6 +31957,17 @@
 "region": "us",
 "news": [
 {
+"t": "Amazon tests robots in Texas that can assist delivery drivers",
+"u": "https://www.retaildive.com/news/amazon-tests-robots-texas-assist-delivery-drivers/877199/",
+"s": "retaildive.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-amazon",
+"c-hugging-face-lerobot"
+]
+},
+{
 "t": "Amazon acquired Fauna Robotics to develop home-...",
 "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZWktbGM5bVNZUTNVSnIzMjMxWHFyRFpxQ2RvaEc1YU55ckFDZ0QtTW9RUjVEUFZNWnJrY0ktVUhFbzhWR0w4RnJXaE9JcEhUVlpoaFhtQzk4eF85c21QTC05XzdyMlhBd1lpa2h5UnBGUGRpYzVuSXpn?oc=5",
 "s": "Google News",
@@ -32046,17 +32056,6 @@
 "c": [
 "c-amazon"
 ]
-},
-{
-"t": "Robotics startup backed by Nvidia, Amazon and others raises $1.4B",
-"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMmViWlZUNGNwZHFvTU9namNIMHRLcWR4dXhYQ2VVd1dwdERJWlZmSlBsXzRIdWtvcE9BNkdDU2pXcWcxOFNHM0lFTG5LNVRubGhUd1VDN1NzOXJQNXc0c3NGamlBZ19KeFBwcVV2WUdjNWJNM1ItR00xVXJlZGp0REhKSGQ2T2l2S0JlZ3pEdWZfc29YOEU3aUVWUTY1MFFndzZsUmhVS1pJaDhWWElHX3huU1NzcFVFT2V3VmJLMm5kcUpzREE?oc=5",
-"s": "Google News",
-"d": "2026-06-15",
-"k": "funding",
-"c": [
-"c-amazon",
-"c-nvidia"
-]
 }
 ],
 "ticker": {
@@ -32067,10 +32066,10 @@
 "val_usd": null,
 "round_ym": null,
 "activity": {
-"n30": 1,
-"n90": 6,
+"n30": 2,
+"n90": 7,
 "deals90": 1,
-"score": 4.43
+"score": 5.43
 }
 },
 {
@@ -47820,6 +47819,17 @@
 ],
 "news": [
 {
+"t": "Anthropic und Arm : Standard für KI - Agenten an Geräten",
+"u": "https://www.drweb.de/anthropic-arm-model-hardware-standard/",
+"s": "drweb.de",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-anthropic",
+"c-hugging-face-lerobot"
+]
+},
+{
 "t": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
 "u": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
 "s": "Crunchbase News",
@@ -47888,25 +47898,15 @@
 "c": [
 "c-anthropic"
 ]
-},
-{
-"t": "Q&A: Mars Perseverance Rover Sets a Distance Record",
-"u": "https://spectrum.ieee.org/mars-rover-distance-record",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-10-13",
-"k": "news",
-"c": [
-"c-anthropic"
-]
 }
 ],
 "val_usd": 965000000000.0,
 "round_ym": "2026-05",
 "activity": {
-"n30": 7,
-"n90": 8,
+"n30": 8,
+"n90": 9,
 "deals90": 7,
-"score": 18.41
+"score": 19.41
 },
 "key_people": [
 {
@@ -51759,14 +51759,26 @@
 }
 ],
 "founded": 2016,
-"news": [],
+"news": [
+{
+"t": "Pudu Robotics to debut humanoid robots at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFVBZm9UUFRLMTRyRWl2M2p4X0tLbkt2aHctYUJBcFgwcmhnalhsdDMzaURPZkVFYW9lcUI1M3JBbkFfUzJzY3BJM29QUFptUU9VWVZRdmJKUEhsSnZ4QTh3V2xieGpPZ0U5YjFlSnk3dHhfWkp6dnl4TTNPaU43a2tKZVhQcDY1OXp0a0tkZEZnRHVYdFhrbGVVOEUyX2c?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics",
+"c-pudu-robotics"
+]
+}
+],
 "val_usd": 1500000000.0,
 "round_ym": "2026-04",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 3.0
 },
 "key_people": [
 {
@@ -64331,6 +64343,17 @@
 "founded": 2024,
 "news": [
 {
+"t": "Pudu Robotics to debut humanoid robots at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFVBZm9UUFRLMTRyRWl2M2p4X0tLbkt2aHctYUJBcFgwcmhnalhsdDMzaURPZkVFYW9lcUI1M3JBbkFfUzJzY3BJM29QUFptUU9VWVZRdmJKUEhsSnZ4QTh3V2xieGpPZ0U5YjFlSnk3dHhfWkp6dnl4TTNPaU43a2tKZVhQcDY1OXp0a0tkZEZnRHVYdFhrbGVVOEUyX2c?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics",
+"c-pudu-robotics"
+]
+},
+{
 "t": "Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT",
 "u": "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/",
 "s": "The Robot Report",
@@ -64353,6 +64376,16 @@
 "c-humanoid-skl-robotics",
 "c-nvidia",
 "c-unitree-robotics"
+]
+},
+{
+"t": "Humanoid Robot Valuation Premium Awaits Validation as JPMorgan Cuts Minth Group Price Target to HK$31",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4MGhmMjUzVUdoMWpWYm1qVFdOTkhqZ0dEVGFLQjlyQ0Nlc0d2eGg5Sk1MTzRUbFV0VmxtN3JWWFE4SU92QjZvMWtNeFhhOXhFUzBuQkJUbFRzc2xlc3QzdFJ2d3lhNmlveFhrVmE4ODV4WHFYdnc?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": [
+"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -64396,35 +64429,15 @@
 "c": [
 "c-humanoid-skl-robotics"
 ]
-},
-{
-"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzc1Vld3ZTZUeEhidkhaOXZFRXFDWXNVUGQ0WXY2RGJyMUJLTTlkWG9oR2kwRW9PQS05RVRjazN6VUt6SGFMVVlBMGVzMTYxRFlreHlhZW9MTXpoWmZUUERwS2dIekdFMUtweDlPc1VsMDJRb1p6Y28wR2Y5SVBoX3ZiSUZWbmpuTDg4d2FVVzRfOFk?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSkNVVHpfbXhHN0V2S2tqRXo2WThQUlZ2QUxNbXY2b1NVYkduVXdsRWlrZzNvRjRLeTBpTk9VUEJvVUNaTHJMbWpiNFlHZWpWaWhSbTBpU0VIX2FVdkQ4SHc1YkRud2NubXNjalJyeU5obWZFQTR0YUNMNkNNeGtQb2hSREFDc3ZEVHRiZjF6SGNNWjd6Snc?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 39,
-"n90": 55,
-"deals90": 29,
-"score": 88.45
+"n30": 41,
+"n90": 57,
+"deals90": 31,
+"score": 94.45
 }
 },
 {
@@ -66179,7 +66192,19 @@
 "pid": "p-c-c-wei"
 }
 ],
-"news": [],
+"news": [
+{
+"t": "TSMC , Taiwan Bull Case For 2032 – NextBigFuture . com",
+"u": "https://www.nextbigfuture.com/2026/12/tsmc-taiwan-bull-case-for-2032.html",
+"s": "nextbigfuture.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot",
+"c-tsmc-taiwan-semiconductor-manufacturing-company"
+]
+}
+],
 "ticker": {
 "tv": "TWSE:2330",
 "parent": "",
@@ -66188,10 +66213,10 @@
 "val_usd": null,
 "round_ym": "2026-10",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.0
 }
 },
 {
