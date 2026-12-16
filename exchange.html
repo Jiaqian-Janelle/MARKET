@@ -198,13 +198,18 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 .cat-meta{color:#9fb0c0;font-size:11px;font-weight:600;margin:3px 0 7px}
 .cat-src{font-size:10.5px;color:var(--mut);margin-top:2px}.cat-src span{text-transform:uppercase;letter-spacing:.06em;font-size:9px;opacity:.75;margin-right:5px}
 .cg{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;opacity:.8}
+.hc-top{margin:8px 0 6px;border-top:1px solid var(--line);padding-top:7px}
+.hc-row{display:flex;justify-content:space-between;font-size:11.5px;color:#cdd9e6;padding:1.5px 0}
+.hc-ch{font-size:10.5px;color:#9fb0c0;margin-top:5px;line-height:1.4}
+.hc-lbl{display:inline-block;font-size:8.5px;font-weight:700;letter-spacing:.05em;border-radius:3px;padding:1px 5px;margin-right:6px}
+.hc-lbl.up{color:var(--up);border:1px solid #1c7c4a}.hc-lbl.dn{color:var(--dn);border:1px solid #7c2a2a}
 .cmp-tags{display:flex;flex-wrap:wrap;gap:4px;max-width:260px}
 #cmptbl .ftag{font-size:9px;padding:1px 6px}
 .hide{display:none}
 </style></head><body><div class="wrap">
 <header>
   <div class="logo">PHYSICAL AI <b>EXCHANGE</b></div>
-  <nav class="tabs"><a data-view="trade" class="on">Trade</a><a data-view="analytics">Analysis</a><a data-view="learn">Strategies</a><a data-view="firms">Firms</a><a data-view="compare">Compare</a><a data-view="terminal">Sectors</a><a data-view="battle">Battlefield</a><a data-view="data">Data &amp; model</a></nav>
+  <nav class="tabs"><a data-view="trade" class="on">Trade</a><a data-view="analytics">Analysis</a><a data-view="learn">Strategies</a><a data-view="firms">Firms</a><a data-view="holdings">13F</a><a data-view="compare">Compare</a><a data-view="terminal">Sectors</a><a data-view="battle">Battlefield</a><a data-view="data">Data &amp; model</a></nav>
   <span class="pill live"><i></i>LIVE SIMULATION</span>
   <span class="badge" id="cond"></span>
   <span class="clock mono" id="clock"></span>
@@ -259,6 +264,7 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 
 <div id="view-learn" class="hide"></div>
 <div id="view-firms" class="hide"></div>
+<div id="view-holdings" class="hide"></div>
 <div id="view-compare" class="hide">
   <p style="color:#c4d2e0;margin:14px 0 4px">Head-to-head <b>effectiveness</b>. Each firm is run as an equal-weight blend of its signature strategies on the <b>same</b> Monte-Carlo paths from the price model, under a chosen regime, and ranked on risk-adjusted return. Diversification across a firm's strategies is modelled, so a multi-approach shop can beat any single strategy. This is the arena our own model will enter — <b>in ~1–2 months</b>; for now this is the observation phase.</p>
   <div class="stratbar" id="cmp-scen"></div>
@@ -737,7 +743,7 @@ function renderData(){
   document.getElementById('strattbl').innerHTML='<tbody>'+Object.keys(STRATS).map(k=>`<tr><td><b>${esc(STRATS[k].name)}</b></td><td style="text-align:left">${esc(STRATS[k].desc)}</td></tr>`).join('')+'</tbody>';
 }
 
-const VIEWS=['trade','analytics','learn','firms','compare','terminal','battle','data'];
+const VIEWS=['trade','analytics','learn','firms','holdings','compare','terminal','battle','data'];
 let catQ='',catFam='all',catLive=false,catView='list';
 const CATFAMS=['factor','trend','carry','arb','alloc','exec','quant'];
 function catMatch(c){const q=catQ.trim().toLowerCase();return (catFam==='all'||c.fam===catFam)&&(!catLive||c.live)&&(!q||(c.n+' '+c.by+' '+c.idea+' '+c.src).toLowerCase().includes(q));}
@@ -784,6 +790,29 @@ function renderCatList(){let total=0,h='';
 function gotoStrat(key){catFam='all';catLive=false;catQ='';const t=document.querySelector('.tabs a[data-view="learn"]');if(t)t.click();setTimeout(()=>{const el=document.getElementById('cat-'+key);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600);}},80);}
 function gotoFirm(id){const t=document.querySelector('.tabs a[data-view="firms"]');if(t)t.click();setTimeout(()=>{const el=document.getElementById('firm-'+id);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600);}},80);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-gostrat]');if(g){gotoStrat(g.dataset.gostrat);return;}const f=e.target.closest('[data-firm]');if(f){gotoFirm(f.dataset.firm);}});
+let REALOPS=null;
+function fB(v){return v>=1e9?'$'+(v/1e9).toFixed(1)+'B':v>=1e6?'$'+(v/1e6).toFixed(0)+'M':'$'+Math.round(v).toLocaleString();}
+function firmName(id){const f=FIRMS.find(x=>x.id===id);return f?f.name.split(' (')[0].split(' · ')[0]:id;}
+function firmChip(id){return `<a class="rbtag" data-firm="${id}">${esc(firmName(id))}</a>`;}
+function renderHoldings(){const host=document.getElementById('view-holdings');
+  if(REALOPS){return drawHoldings(REALOPS);}
+  host.innerHTML='<p class="note" style="margin:16px 0">Loading real 13F holdings…</p>';
+  fetch('data/realops.json').then(r=>r.json()).then(d=>{REALOPS=d;drawHoldings(d);}).catch(()=>{host.innerHTML='<p class="note" style="margin:16px 0">Real-holdings data is fetched from <code>data/realops.json</code> on the live site.</p>';});}
+function drawHoldings(d){const host=document.getElementById('view-holdings');
+  let h=`<p style="color:#c4d2e0;margin:14px 0 4px">Real reported positions from <b>SEC 13F-HR</b> filings — the only genuinely real operational data for these funds. <b>What this is not:</b> a live book or their actual strategy/alpha. 13F is <b>quarterly, filed up to 45 days after quarter-end, and covers only US-listed long equity &amp; options</b> (no shorts, no cash, no non-US, no private positions). Read it as a lagged footprint.</p>`;
+  if(d.pending||!d.firms||!d.firms.length){h+=`<div class="card" style="margin-top:10px"><h2>Awaiting first pull</h2><p class="note">The 13F collector runs in CI (daily check; the filings themselves are quarterly). Once it runs, each fund's reported holdings, quarter-over-quarter changes, crowding and portfolio overlap populate here. Source: SEC EDGAR.</p></div>`;host.innerHTML=h;return;}
+  h+=`<p class="note" style="margin:0 0 10px">${d.firms.length} funds · reported period <b>${esc(d.firms[0].period)}</b> · SEC EDGAR · pulled ${esc(d.asof||'')}</p>`;
+  if(d.atlas_hits&&d.atlas_hits.length){h+=`<div class="sect"><h2>Our tracked names they hold <span class="note" style="font-weight:400">· ${d.atlas_hits.length}</span></h2><p class="note" style="margin:-2px 0 8px">Public AI/robotics names from our Atlas that actually appear in these funds' 13F books.</p><table class="board"><thead><tr><th>Name</th><th>Ticker</th><th>#</th><th>Held by</th><th>Total 13F value</th></tr></thead><tbody>`+d.atlas_hits.map(a=>`<tr><td class="sym">${esc(a.label)}</td><td class="mono">${esc(a.symbol)}</td><td class="mono">${a.n_firms}</td><td>${a.firms.map(firmChip).join(' ')}</td><td class="mono">${fB(a.total_value)}</td></tr>`).join('')+`</tbody></table></div>`;}
+  if(d.consensus&&d.consensus.length){h+=`<div class="sect"><h2>Most crowded names <span class="note" style="font-weight:400">· held by ≥2 tracked funds</span></h2><table class="board"><thead><tr><th>Issuer</th><th>#</th><th>Held by</th><th>Combined value</th></tr></thead><tbody>`+d.consensus.slice(0,20).map(c=>`<tr><td class="sym">${esc(c.issuer)}</td><td class="mono">${c.n_firms}</td><td>${c.firms.map(firmChip).join(' ')}</td><td class="mono">${fB(c.total_value)}</td></tr>`).join('')+`</tbody></table></div>`;}
+  if(d.overlap&&d.overlap.length){h+=`<div class="sect"><h2>Portfolio overlap <span class="note" style="font-weight:400">· Jaccard on reported holdings</span></h2><div class="learn-grid">`+d.overlap.slice(0,8).map(o=>`<div class="lcard"><div class="lc-h"><b>${esc(firmName(o.a))} ↔ ${esc(firmName(o.b))}</b></div><div class="cat-meta">${o.shared} shared names · Jaccard ${o.jaccard.toFixed(2)}</div></div>`).join('')+`</div></div>`;}
+  h+=`<div class="sect"><h2>Fund footprints</h2><div class="firm-grid">`+d.firms.map(f=>{const ch=f.changes||{};
+    const row=(arr,lbl,cls)=>arr&&arr.length?`<div class="hc-ch"><span class="hc-lbl ${cls}">${lbl}</span>${arr.slice(0,4).map(x=>esc(x.issuer.split(' ').slice(0,2).join(' '))).join(', ')}</div>`:'';
+    return `<div class="fcard" id="hold-${f.firm}"><div class="fc-h"><b>${esc(f.name)}</b><span class="cg" style="color:#9fb0c0">${esc(f.period)}</span></div>
+      <div class="fc-rows"><div class="fr"><span class="frk">Book</span><span class="frv mono">${fB(f.total_value)} · ${f.n_positions} pos${f.n_options?' · '+f.n_options+' opt':''}</span></div>
+      <div class="fr"><span class="frk">Conc</span><span class="frv mono">top10 ${f.top10_pct}% · HHI ${f.hhi}</span></div></div>
+      <div class="hc-top">${f.top.slice(0,6).map(t=>`<div class="hc-row"><span>${esc(t.issuer.split(' ').slice(0,3).join(' '))}</span><span class="mono">${t.pct}%</span></div>`).join('')}</div>
+      ${row(ch.new,'NEW','up')}${row(ch.added,'ADD','up')}${row(ch.trimmed,'TRIM','dn')}${row(ch.exited,'EXIT','dn')}</div>`;}).join('')+`</div></div>`;
+  host.innerHTML=h;}
 function stratTag(k){const s=STRATS[k];if(!s)return '';const c=SCAT[s.cat];return `<span class="ftag ftag-go" data-gostrat="${k}" style="color:${c};border-color:${c}55" title="${esc(s.desc)} — click to see it in the library">${esc(s.name)}</span>`;}
 function renderFirms(){const order=['quant','factor','multi','mm'];
   let h='<p style="color:#c4d2e0;margin:14px 0 4px">Profiles of the firms that actually run systematic money — grouped by model, with current size and 2025 performance. Each firm is tagged with the strategies from our <b>library</b> that best describe how it trades, so the same approaches you see in the <b>Strategies</b>, <b>Autopilot</b> and <b>Battlefield</b> trace back to real shops.</p>';
@@ -805,7 +834,7 @@ function renderFirms(){const order=['quant','factor','multi','mm'];
 document.querySelectorAll('.tabs a').forEach(a=>a.addEventListener('click',()=>{
   document.querySelectorAll('.tabs a').forEach(x=>x.classList.toggle('on',x===a));const v=a.dataset.view;
   VIEWS.forEach(x=>document.getElementById('view-'+x).classList.toggle('hide',x!==v));
-  if(v==='battle')runAndRenderBattle();if(v==='analytics')renderAnalytics();if(v==='learn')renderLearn();if(v==='firms')renderFirms();if(v==='compare')renderCompare();}));
+  if(v==='battle')runAndRenderBattle();if(v==='analytics')renderAnalytics();if(v==='learn')renderLearn();if(v==='firms')renderFirms();if(v==='holdings')renderHoldings();if(v==='compare')renderCompare();}));
 document.querySelectorAll('[data-shock]').forEach(b=>b.addEventListener('click',()=>applyShock(b.dataset.shock)));
 document.getElementById('asof').textContent='as of '+EX.as_of;
 const foot='Prices are an Ornstein–Uhlenbeck + GARCH + jump simulation around each segment’s field value — a <b>sandbox</b>, not real-time trading or a forecast. Shocks re-rate via the factor-beta model (Data &amp; model tab). Strategy overlays are standard systematic methods computed live. Data: Physical AI Atlas + field.json + macro (FRED).';
