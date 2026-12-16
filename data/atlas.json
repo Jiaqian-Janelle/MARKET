@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-16",
 "audit_as_of": "2026-12-16T09:00:42Z",
-"refreshed": "2026-12-16T18:05:52Z",
+"refreshed": "2026-12-16T20:30:43Z",
 "reviewed": "2026-12-06",
-"events": 339,
+"events": 345,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,26 @@
 ],
 "feed": [
 {
+"t": "Physical Intelligence raises $1.5B at $20.6B to build robot brains",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGFWdGJHOFA0eGtSY0k2cFRpcVlxNWU0SF9LaXEzV196S1pyMW9JUGo0UDFseWczSmZod3B5MTBEM3NNRmY5MExYcWliWUIzZDFOa3hjUFAzajA4YXJBTkZCNzRubWI5bzVmMXlIRE5VMHlxaXU0bk9LT2p5bUV1d1duSDhnbFJxZ2pEekhPTW9XYVVXZXY0ekhWYldYUHc?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": [
+"c-physical-intelligence"
+]
+},
+{
+"t": "Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU9CNnJqMXhya3haM1FqMnNhRGNBUERnWmFGbXc3Nm4yaXVpRWZ4cEwyeUI1WEFjVjdwT3pYaElBckViSUpUTTdZRWszUmM2U1VaVFhnN0dfLTFnVXljX0haODBGMkZQLWUwalRTcDN4ZEs1RC11QUtmMTBudDJWRkc3V1lzTERBNnNRSTZuWjNNM243YmwtOFR1OWc5RnNCUzlEOXVESmE0emt4cWthUk8tWEtENmhqSHBjOW5RblYtRHFJcTJr?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": [
+"c-physical-intelligence"
+]
+},
+{
 "t": "SEER Robotics terrain-adaptive AMRs to make U.S. debut at MODEX",
 "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzRLc2F3SW81cFpHZXhJQk13TGlnMEJwZE45ckdBTC1VOTlIbkhMbGFTRnluaC1mNWhqbHlBcXNPOGVSNWhVQUhpdFFEamlSM2R3RTJVbkdtdXh1TUozUWx3bk01YUZnWGR3Zy1uT2Y1SFlmaGVyM1o3NUg2QVU0THBkMzcxVW1XcENOZDRRNUtaUQ?oc=5",
 "s": "Google News",
@@ -1281,6 +1301,17 @@
 "c": [
 "c-openai",
 "c-physical-intelligence"
+]
+},
+{
+"t": "Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT",
+"u": "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/",
+"s": "The Robot Report",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-agibot",
+"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -1325,6 +1356,16 @@
 "k": "ipo",
 "c": [
 "c-anthropic"
+]
+},
+{
+"t": "Erasing Bangladesh , erasing India : The dangerous politics of 1971",
+"u": "https://scroll.in/article/1097770/erasing-bangladesh-erasing-india-the-dangerous-politics-of-1971",
+"s": "scroll.in",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-ouster"
 ]
 },
 {
@@ -1439,6 +1480,16 @@
 ]
 },
 {
+"t": "Human delivery drivers are showing Spot the way",
+"u": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+"s": "The Robot Report",
+"d": "2026-12-15",
+"k": "news",
+"c": [
+"c-boston-dynamics"
+]
+},
+{
 "t": "DroneShield Stock And 2 Defense AI Plays Backed By Rising Military Software Demand",
 "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZm9ITFo4Z29PMDMzSDcwRFVUeUNEZTRKOFBRTGhJdmtUM2oya3dHV1pRdmRtTC1CMFlQeWFMS1h5cTJpdjlzYmpJaWpsSl9GbFVCdDlFXzdGMkJfbndhZHlWUkc1RVRpNHN2REhLaVhjdVYySzcxOGlyaVo1bDZEMjN6UzlMeU5PZXdsbk5YNEExaFI2VnZtZFdR?oc=5",
 "s": "Google News",
@@ -1535,6 +1586,16 @@
 {
 "t": "China's Seres hits limit-up in afternoon trading as physical AI brand AIROB debut ignites humanoid robot sector",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQ01kUFROVUo5V1pXVy1PN0d3SjlDS1NxUGtmd2lzRjlXdHFkN1F4TU9kV0FocnIwdG82Unp6WTh1cXBlWnhSZFc0WHVzazkwbTFPY3hTTlhhdDhGRTN0a3U3STNyZnZvUWNQVWhpWEFsUEREZHc?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LM0NLd2tURmhQSDBFd3M1Zm14M1AxNml5NnlOTzEzZm9Odkp4cEpPc3RLUmJxczMxQUVTMUFmb2s3VEIwX29zMGx3ZFl2Rzc2b0ViendVWkR1QWxV?oc=5",
 "s": "Google News",
 "d": "2026-12-15",
 "k": "ipo",
@@ -3232,68 +3293,6 @@
 "k": "ipo",
 "c": [
 "c-humanoid-skl-robotics"
-]
-},
-{
-"t": "AMD acquires Robotec.ai, challenges Nvidia's full-stack robotics system",
-"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSEx5VU1yUnNpblNaRE9sb1ptSVJuN0tyeGw3YjdOOFB5Q0FGZENGbVFYdUU1R2NqckVDZUNYcmtUOHRIVUcyS3JRQVRGbEprcExqTzlGOEZac1pJajB6TDB5M0VLTmN0SC1LcWx6b2wxa1BqMFJnNW9yZ0JSODFCRTdodVZkUUhPWmw3OU9SQXA?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "ma",
-"c": [
-"c-amd",
-"c-nvidia"
-]
-},
-{
-"t": "Si apre il portellone del bus Studentessa di 21 anni cade e viene investita",
-"u": "https://www.zazoom.it/2026-12-09/si-apre-il-portellone-del-bus-studentessa-di-21-anni-cade-e-viene-investita/20031964/",
-"s": "zazoom.it",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "开源鸿蒙的六年 ， 与它的下一站 _ 记者观察 _ 智能制造新闻 _ 新闻 _ e - works数字化企业网",
-"u": "https://news.e-works.net.cn/category912/news142015.htm",
-"s": "news.e-works.net.cn",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "니어솔루션 ,  2026 물류상생 Meet - up  기술경진대회서 우수상 받아",
-"u": "https://biz.heraldcorp.com/article/10964325",
-"s": "biz.heraldcorp.com",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "十年筑基 ， 中国网谷  何以成谷 ？ - 即时新闻",
-"u": "http://news.fjsen.com/2026-12/09/content_32296469.htm",
-"s": "news.fjsen.com",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "DeepSeek开源推理代码叠加黄仁勋复职 ， 人工智能ETF易方达 （ 159819 ） 催化不断",
-"u": "https://fund.jrj.com.cn/2026/12/09135659428321.shtml",
-"s": "fund.jrj.com.cn",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-deepseek",
-"c-hugging-face-lerobot"
 ]
 },
 {
@@ -5994,6 +5993,14 @@
 ],
 "candidates": [
 {
+"t": "Industry Insights: Robotics Raises: LatentWorlds, Mecka, Overland AI, Reflection Robotics, Slip Robotics",
+"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb3p0NFZpTGRqcDVJRVotS1hVVnJGZ3hXOEp3eFIzRHlja3ZwSEd3Ul83U3NLWTVJTWNOYm5FT0hGWVA0d1dXTHpFaDRSQjN5RklabHBLc0NxNUJJa1A5SXZaRWFGdmxYZFhTRWVGVEJXeTZpZEw4YThKZmdpY2N2SV9tY3BYVzJKTW9mY2RVNFBiQlphZUtCaWlEQThWT1EyRHRyeEx6VWp6aHlzZHJ4aEc5MDU2bmdSUHEwWThvbkFnb1l1TkFJN3A3ZUI?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": []
+},
+{
 "t": "Polarity Surgical raises $10.5m for oncologic MRI-robotic platform advance",
 "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2RkV2NrTGYzMkVld0NTRU5JM3hLbFk3c0NRLUNVcm0wQmV2U3NOVzRKQVJSbnZiN1Etb2NndmVESWR0RHowZEFUcTJkZGZwM0dzLUtfMHdKMndxT1RNSFFFWnVLRmk3b1BFeFRrUGZaVnRRb29VbFFfOXJPaTd5SFBHblJWZDduUnpOSjY0LVE1eDFSa0c1aTZjTU85UTBUSDYzQjRkckRoaE1OcUxOemNkcG93WDA?oc=5",
 "s": "Google News",
@@ -6303,14 +6310,6 @@
 "s": "Google News",
 "d": "2026-12-08",
 "k": "funding",
-"c": []
-},
-{
-"t": "Youibot’s Hong Kong IPO: How Its Robots Entered Semiconductor Factories",
-"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcXUyeWVVOXFSbkgzZTM2NTlkQWhIREE4XzFPSVlXY2hfcWktdTQ5eUxjbDJqcm9vWUFtWnAycnI0ODROQjJPTjFMLUpqZDdNaU5OSnQ4Y2lGdjM5RDd5V3Zsby14bElnY0tTUlVqbGJUQVFfUVV2UmgzMkZtZzlSMA?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ipo",
 "c": []
 }
 ],
@@ -24115,6 +24114,16 @@
 "region": "us",
 "news": [
 {
+"t": "Erasing Bangladesh , erasing India : The dangerous politics of 1971",
+"u": "https://scroll.in/article/1097770/erasing-bangladesh-erasing-india-the-dangerous-politics-of-1971",
+"s": "scroll.in",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
 "t": "Despite councillor tough questions , TTC board soft on CEO",
 "u": "https://torontosun.com/news/local-news/ttc-board-mandeep-lali-octa-partners",
 "s": "torontosun.com",
@@ -24183,16 +24192,6 @@
 "c": [
 "c-ouster"
 ]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://big1065.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "big1065.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
 }
 ],
 "ticker": {
@@ -24203,10 +24202,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 33,
-"n90": 33,
+"n30": 34,
+"n90": 34,
 "deals90": 1,
-"score": 33.18
+"score": 34.18
 }
 },
 {
@@ -27130,6 +27129,26 @@
 "founded": 2024,
 "news": [
 {
+"t": "Physical Intelligence raises $1.5B at $20.6B to build robot brains",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGFWdGJHOFA0eGtSY0k2cFRpcVlxNWU0SF9LaXEzV196S1pyMW9JUGo0UDFseWczSmZod3B5MTBEM3NNRmY5MExYcWliWUIzZDFOa3hjUFAzajA4YXJBTkZCNzRubWI5bzVmMXlIRE5VMHlxaXU0bk9LT2p5bUV1d1duSDhnbFJxZ2pEekhPTW9XYVVXZXY0ekhWYldYUHc?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": [
+"c-physical-intelligence"
+]
+},
+{
+"t": "Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU9CNnJqMXhya3haM1FqMnNhRGNBUERnWmFGbXc3Nm4yaXVpRWZ4cEwyeUI1WEFjVjdwT3pYaElBckViSUpUTTdZRWszUmM2U1VaVFhnN0dfLTFnVXljX0haODBGMkZQLWUwalRTcDN4ZEs1RC11QUtmMTBudDJWRkc3V1lzTERBNnNRSTZuWjNNM243YmwtOFR1OWc5RnNCUzlEOXVESmE0emt4cWthUk8tWEtENmhqSHBjOW5RblYtRHFJcTJr?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": [
+"c-physical-intelligence"
+]
+},
+{
 "t": "Physical Intelligence unveils π1 robot brain days after OpenAI’s Skydive debut",
 "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnZVphdXNOZEM2S1ZXNk9GZEdTRzB6YWpkZHBZUFEtUFQtVURSN0dqZEwzTE95V2h2ZVRCNEpvcW10ZWowcThXNFE1VTZFQmV5VDJwUXl4ZFYxcHlEWjZSMW95Z1pmYzhaUDM5UnFtYzN1S0dxNEVqYUxuTmtCdw?oc=5",
 "s": "Google News",
@@ -27172,10 +27191,10 @@
 "val_usd": 5600000000.0,
 "round_ym": "2026-05",
 "activity": {
-"n30": 2,
-"n90": 3,
-"deals90": 1,
-"score": 4.15
+"n30": 4,
+"n90": 5,
+"deals90": 3,
+"score": 10.15
 }
 },
 {
@@ -28916,6 +28935,17 @@
 "founded": 2023,
 "news": [
 {
+"t": "Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT",
+"u": "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/",
+"s": "The Robot Report",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-agibot",
+"c-humanoid-skl-robotics"
+]
+},
+{
 "t": "China Physical AI Roundup: AgiBot Reportedly Raises Billions of Yuan at $9B Valuation, Plus Simate's $100M and Microintelligence's $58M IPO",
 "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaDhTTDZ3TmRQSncxeVRVZlNwRXcxbkhES0NfMGZxdXdkbnZYdXBmZ1ZuVWRTcHlDRmVCdmJWakJ4NzhBRGJJNUFZZ2g4SVdKNFI5MjI5RjZzZVVEYi1La0VoNjlRNi1nUTdHdFBUdW9BOE5IbFUtRlZXWmp2S0xXMEYwVndTaHZFQkhRZ2lDQVZwelU4cmVCNG4xdWhmaEZIN2p6SnlkS1BzbGJnUTdoaFY0Y0VEbWp3eVZ4aVpkcjA1ZV9feWo1WUh2MTU2SEZxTl9HeE1xQXdNYzY2MVd4OEVJclpCaVdmUDU0OWhYQjItRHZzM2dOd2NLVTZpTzg?oc=5",
 "s": "Google News",
@@ -28929,10 +28959,10 @@
 "val_usd": null,
 "round_ym": "2026-07",
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 1,
-"score": 2.44
+"score": 3.44
 },
 "key_people": [
 {
@@ -29834,6 +29864,16 @@
 "region": "us",
 "news": [
 {
+"t": "Human delivery drivers are showing Spot the way",
+"u": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+"s": "The Robot Report",
+"d": "2026-12-15",
+"k": "news",
+"c": [
+"c-boston-dynamics"
+]
+},
+{
 "t": "Video Friday: The Robot You’ll Want to Hug",
 "u": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
 "s": "IEEE Spectrum Robotics",
@@ -29934,25 +29974,6 @@
 "c-humanoid-skl-robotics",
 "c-unitree-robotics"
 ]
-},
-{
-"t": "Video Friday: Life’s Better With a Little Robot Goose",
-"u": "https://spectrum.ieee.org/video-friday-goose-household-robots",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-09-25",
-"k": "news",
-"c": [
-"c-amazon",
-"c-astribot",
-"c-boston-dynamics",
-"c-hugging-face-lerobot",
-"c-humanoid-skl-robotics",
-"c-limx-dynamics",
-"c-pickle-robot",
-"c-skydio",
-"c-unitree-robotics",
-"c-universal-robots-teradyne-robotics"
-]
 }
 ],
 "ticker": {
@@ -29963,10 +29984,10 @@
 "val_usd": null,
 "round_ym": null,
 "activity": {
-"n30": 3,
-"n90": 8,
+"n30": 4,
+"n90": 9,
 "deals90": 0,
-"score": 3.13
+"score": 4.11
 }
 },
 {
@@ -64162,6 +64183,17 @@
 "founded": 2024,
 "news": [
 {
+"t": "Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT",
+"u": "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/",
+"s": "The Robot Report",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-agibot",
+"c-humanoid-skl-robotics"
+]
+},
+{
 "t": "Ping-Pong Robot Is a Breakthrough for Humanoids",
 "u": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
 "s": "IEEE Spectrum Robotics",
@@ -64209,6 +64241,16 @@
 },
 {
 "t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LM0NLd2tURmhQSDBFd3M1Zm14M1AxNml5NnlOTzEzZm9Odkp4cEpPc3RLUmJxczMxQUVTMUFmb2s3VEIwX29zMGx3ZFl2Rzc2b0ViendVWkR1QWxV?oc=5",
+"s": "Google News",
+"d": "2026-12-15",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
 "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzc1Vld3ZTZUeEhidkhaOXZFRXFDWXNVUGQ0WXY2RGJyMUJLTTlkWG9oR2kwRW9PQS05RVRjazN6VUt6SGFMVVlBMGVzMTYxRFlreHlhZW9MTXpoWmZUUERwS2dIekdFMUtweDlPc1VsMDJRb1p6Y28wR2Y5SVBoX3ZiSUZWbmpuTDg4d2FVVzRfOFk?oc=5",
 "s": "Google News",
 "d": "2026-12-14",
@@ -64226,35 +64268,15 @@
 "c": [
 "c-humanoid-skl-robotics"
 ]
-},
-{
-"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTG80anlxYzRtSEVUZ1plTnAwMXAxeWpDLWFmZ3NKOTE4X1dGMHN5T0Y1bzAzbkh1VlhTTlc0aWdCdWpvaFg0aVRObjNWR042M2E3am0wVFhyX3RVTzBDWk5DWW13emk0SkhiSDJ3a2NjajlpMmxOalhTNVR3ZTZ5Z3ZPakRKRFVhY1BXQm5BNDZyYU5xT2xwWnI5N3l6TzIxR3pVYy1B?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNzg5Zmxmam9lVDRLYmJZalZucW43dEdCWDZ6bmNDNmltNHBzODYxN0ozNnRJTUhuMXpoclhsUEtmOHpIc25FdEVuOUJOZmx0RUhKN3d1b2l4RlI3OUV6T0g2Z3ZyNDVEUzlNc2FFQ0pXWFJHdzFGUHBFRUtHWFZBNWtHOTgwU0ZmbzJqSzQ4X212dXNOQmZVSHQwWlRMTC1MaVpvMDd3SW9zUnRtVDg5VVdB?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 37,
-"n90": 53,
-"deals90": 28,
-"score": 84.52
+"n30": 39,
+"n90": 55,
+"deals90": 29,
+"score": 88.45
 }
 },
 {
