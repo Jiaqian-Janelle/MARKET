@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-16",
 "audit_as_of": "2026-12-16T09:00:42Z",
-"refreshed": "2026-12-16T09:51:34Z",
+"refreshed": "2026-12-16T12:03:19Z",
 "reviewed": "2026-12-06",
-"events": 329,
+"events": 330,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -28176,14 +28176,25 @@
 }
 ],
 "founded": 2024,
-"news": [],
+"news": [
+{
+"t": "Dyna Robotics, the startup behind Din Tai Fung's napkin-folding robots, eyes $3 billion valuation",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnRUZjVOVXd6WUx0cTdzTmhPM18tU3FrV1NmampPemFnRE00X1NTVkpjeEJhdTMwdkZTMDVibWVfSy12RkR5VzExemczcGpaQk9FSkdMRWpzSXdHT3lYT3c4MmlpNUtwaGkzZ1ZCVkF6cFVLZTJwQTlON2NGTnk1ckZWc2FHWC1EUkN2cm9Ydw?oc=5",
+"s": "Google News",
+"d": "2026-12-02",
+"k": "funding",
+"c": [
+"c-dyna-robotics"
+]
+}
+],
 "val_usd": 600000000.0,
 "round_ym": "2025-09",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 2.17
 }
 },
 {
