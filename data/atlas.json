@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-16",
 "audit_as_of": "2026-12-16T06:09:21Z",
-"refreshed": "2026-12-16T05:22:29Z",
+"refreshed": "2026-12-16T07:29:48Z",
 "reviewed": "2026-12-06",
-"events": 323,
+"events": 326,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,36 @@
 }
 ],
 "feed": [
+{
+"t": "Despite councillor tough questions , TTC board soft on CEO",
+"u": "https://torontosun.com/news/local-news/ttc-board-mandeep-lali-octa-partners",
+"s": "torontosun.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Gases terribly toxic : Silkyara fame Australian rescuer Arnold Dix warns of more explosions in Bengal mine",
+"u": "https://www.hindustantimes.com/india-news/gases-terribly-toxic-silkyara-fame-australian-rescuer-arnold-dix-warns-of-more-explosions-in-bengal-mine-101797392520173.html",
+"s": "hindustantimes.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Lapse of Ganga Waters Treaty Could Have Serious Fallout for India",
+"u": "https://theshillongtimes.com/2026/12/16/lapse-of-ganga-waters-treaty-could-have-serious-fallout-for-india/",
+"s": "theshillongtimes.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
 {
 "t": "Unitree Robotics Approves Up to 3.5 Billion Yuan in IPO Proceeds for Cash Management",
 "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX0lCS0lSS2tRd0VKSjF2Q3ZETUdpZGVWdGc2aFdVOXVmU2VaUXplYlJ5RFF1YmhIVnlzQklPRjdFZHUwU0E5YmlDTDA4ejZ0QU9vQ0ZiaEZwOE1VYlJmbVBPM1o5akFtNVJsam02NmpyaW9yVkVlY0w5V1Q5QVhsUHpZNkNrd0dRRFdjSmpCMVIwUGtIeVQtWHZ3N2txVjZkZTJjNHlRLW1PcWp2Z1FNeDhGU0JUUTVZZTZma0hLal92VUVoTXVYS1FORklJdDVyRGhZ?oc=5",
@@ -3258,36 +3288,6 @@
 "k": "filing",
 "c": [
 "c-ase-technology-holding"
-]
-},
-{
-"t": "AeroVironment Inc filed SEC Form 10-Q",
-"u": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135657/0001104659-26-135657-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-09",
-"k": "filing",
-"c": [
-"c-aerovironment"
-]
-},
-{
-"t": "Anthropic is building robots in-house, a job posting revealed. It took the listing down after we asked.",
-"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1RmSnFjTHNlWGEtNy1NSXZnLVNlbFVRdWVtczYyZkdMSjFUTkpsQUpBalBzRV9Mc1l2MnVoazN1WVl5S0FjcTc0QkY4NTBPZ2dHZDV5TU00UjhUWDFZc3NST2JKaEFRUUFPMnZVRnJETlNiSGJJZGQ3SGFVTFJMSnNvOWRxMnRUSFpKMksyVnpCOVk2MjhtU3BDcTlTMVFuRE5KaHFMYlY?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ipo",
-"c": [
-"c-anthropic"
-]
-},
-{
-"t": "Firestorm Labs, Inc. filed SEC Form D",
-"u": "https://www.sec.gov/Archives/edgar/data/1964095/000196409526000003/0001964095-26-000003-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-08",
-"k": "funding",
-"c": [
-"c-firestorm-labs"
 ]
 },
 {
@@ -24096,6 +24096,36 @@
 "region": "us",
 "news": [
 {
+"t": "Despite councillor tough questions , TTC board soft on CEO",
+"u": "https://torontosun.com/news/local-news/ttc-board-mandeep-lali-octa-partners",
+"s": "torontosun.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Gases terribly toxic : Silkyara fame Australian rescuer Arnold Dix warns of more explosions in Bengal mine",
+"u": "https://www.hindustantimes.com/india-news/gases-terribly-toxic-silkyara-fame-australian-rescuer-arnold-dix-warns-of-more-explosions-in-bengal-mine-101797392520173.html",
+"s": "hindustantimes.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Lapse of Ganga Waters Treaty Could Have Serious Fallout for India",
+"u": "https://theshillongtimes.com/2026/12/16/lapse-of-ganga-waters-treaty-could-have-serious-fallout-for-india/",
+"s": "theshillongtimes.com",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
 "t": "Iranian Army spokesman : US era of domination in West Asia is over",
 "u": "https://www.presstv.co.uk/Detail/2026/12/15/783204/iranian-army-us-era-of-domination-in-west-asia-is-over",
 "s": "presstv.co.uk",
@@ -24144,36 +24174,6 @@
 "c": [
 "c-ouster"
 ]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://alt987fm.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "alt987fm.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://realradio.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "realradio.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://933theeagle.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "933theeagle.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
 }
 ],
 "ticker": {
@@ -24184,10 +24184,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 30,
-"n90": 30,
+"n30": 33,
+"n90": 33,
 "deals90": 1,
-"score": 30.18
+"score": 33.18
 }
 },
 {
