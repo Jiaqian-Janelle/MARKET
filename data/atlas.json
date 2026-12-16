@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-16",
 "audit_as_of": "2026-12-16T21:26:19Z",
-"refreshed": "2026-12-16T20:30:43Z",
+"refreshed": "2026-12-16T21:54:54Z",
 "reviewed": "2026-12-06",
-"events": 345,
+"events": 346,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -1263,6 +1263,16 @@
 }
 ],
 "feed": [
+{
+"t": "Agility Robotics, Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/0001437749-26-040038-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-16",
+"k": "filing",
+"c": [
+"c-agility-robotics"
+]
+},
 {
 "t": "Physical Intelligence raises $1.5B at $20.6B to build robot brains",
 "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGFWdGJHOFA0eGtSY0k2cFRpcVlxNWU0SF9LaXEzV196S1pyMW9JUGo0UDFseWczSmZod3B5MTBEM3NNRmY5MExYcWliWUIzZDFOa3hjUFAzajA4YXJBTkZCNzRubWI5bzVmMXlIRE5VMHlxaXU0bk9LT2p5bUV1d1duSDhnbFJxZ2pEekhPTW9XYVVXZXY0ekhWYldYUHc?oc=5",
@@ -3284,16 +3294,6 @@
 "c": [
 "c-amd",
 "c-nvidia"
-]
-},
-{
-"t": "Geekplus Gino 1 Humanoid Robot Ships in Batches Less Than Five Months After Debut",
-"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQenFwSUVpYnJHbUh2cVF4cXR2eFRIVVVWbEpWbWgyOFotQ25iRng5QzVoTC15c0NtbHpyQ1Y5MzQ3dDBQUDVaczUzelFZZ2pLU2tXZUZXYlVxZUpPckQ3SXBySW9Jb21mOGVRRTY4VC0xYWpyTXFJcjMwRHpibmtyM0xWRG0wQQ?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -29383,6 +29383,16 @@
 "region": "us",
 "news": [
 {
+"t": "Agility Robotics, Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/0001437749-26-040038-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-16",
+"k": "filing",
+"c": [
+"c-agility-robotics"
+]
+},
+{
 "t": "What Lifted Agility Robotics (NASDAQ:AGLT) by 23.51% in a Single Week After Its Debut?",
 "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMFdNVWR0bUdhbVFJbGRISW1uNUdwdXUyN2JJMXpQVm9ZdkpkNGxuTHZ6eURMcFVmaFFuQi1zbFdDc3FPZFlINTMzWmQxTDRpdTdaWl9Sdk81QVVqa0FfU1I0c1ZaX014amk2aEczQU5ldnBobUpaZ3ZFZXY4SW01YU4wTVFmb05aSnBtdWxleE5SVzBUV1JFdGxCZmd2OFZEajFZTVFfUTZPdVFXSEQtd0lSWkZyNVBHZnNV?oc=5",
 "s": "Google News",
@@ -29453,20 +29463,6 @@
 "c-dusty-robotics",
 "c-humanoid-skl-robotics"
 ]
-},
-{
-"t": "The Robot I Didn’t Expect to Build",
-"u": "https://spectrum.ieee.org/agility-robotics-digit-5-redesign",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-10-19",
-"k": "news",
-"c": [
-"c-agility-robotics",
-"c-amazon",
-"c-dexterity",
-"c-foundation",
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "ticker": {
@@ -29477,10 +29473,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 6,
-"n90": 8,
+"n30": 7,
+"n90": 9,
 "deals90": 6,
-"score": 17.28
+"score": 18.78
 }
 },
 {
