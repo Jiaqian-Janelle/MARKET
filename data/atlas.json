@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-16",
 "audit_as_of": "2026-12-16T09:00:42Z",
-"refreshed": "2026-12-16T12:52:23Z",
+"refreshed": "2026-12-16T18:05:52Z",
 "reviewed": "2026-12-06",
-"events": 332,
+"events": 339,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,51 @@
 ],
 "feed": [
 {
+"t": "SEER Robotics terrain-adaptive AMRs to make U.S. debut at MODEX",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzRLc2F3SW81cFpHZXhJQk13TGlnMEJwZE45ckdBTC1VOTlIbkhMbGFTRnluaC1mNWhqbHlBcXNPOGVSNWhVQUhpdFFEamlSM2R3RTJVbkdtdXh1TUozUWx3bk01YUZnWGR3Zy1uT2Y1SFlmaGVyM1o3NUg2QVU0THBkMzcxVW1XcENOZDRRNUtaUQ?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-seer-robotics"
+]
+},
+{
+"t": "Physical Intelligence unveils π1 robot brain days after OpenAI’s Skydive debut",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnZVphdXNOZEM2S1ZXNk9GZEdTRzB6YWpkZHBZUFEtUFQtVURSN0dqZEwzTE95V2h2ZVRCNEpvcW10ZWowcThXNFE1VTZFQmV5VDJwUXl4ZFYxcHlEWjZSMW95Z1pmYzhaUDM5UnFtYzN1S0dxNEVqYUxuTmtCdw?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-openai",
+"c-physical-intelligence"
+]
+},
+{
+"t": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+"u": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-foundation",
+"c-google-deepmind",
+"c-humanoid-skl-robotics",
+"c-nvidia",
+"c-unitree-robotics"
+]
+},
+{
+"t": "Flexxbotics Announces New Investment Round Led by Momenta to Accelerate Manufacturing Autonomy",
+"u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV2VjQS02QmFxd3NibUxCdGpaNkdaYUpyX0ZMZ0FwQzhmYm1QdDlPZFpRRHJJMHlSUUJiVFFqZkZ6V0xyMmtxOGxyWmdGUERsdVdLRzI3WGdnSmpzX29xeUMtN2xiVVo5TTQwWkcyMFNmRVkxS3JQVUV4dEVfS3BnSVhLV1p2OER6OUxHZmlxUm5Sc1BJYmw5UUhBTFNPTzNfRUxlUUp4Zl9GLV9CdmpVS0RqWm9iTE1lYkZYdEVlaHZaT0d2ZkdTbll0N3lVVXlUTjFFaGJYUWk2MlZwV0ppUzBDTVQ?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": [
+"c-momenta"
+]
+},
+{
 "t": "JABIL INC filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/0001628280-26-079456-index.htm",
 "s": "SEC EDGAR",
@@ -1325,6 +1370,16 @@
 {
 "t": "1,911 Parcels an Hour: X Square Robot Brings High-Speed Logistics Technology to CES Debut",
 "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU2ZFdGo2VnIxSFl3cHNSTl9UYXpBcjNwRnU4NHRicEhUdXI5YmtfZzVPcWstcS1iaWU4YVhCSy1ZUE90djl0MW5zTDJPUDhkMWp2Rkhmc3RKS01za0l4Q2YwdDZzR204WTczV0U2d3FrUFJqNWFaS05WRGo5cldnT1NXcHpFeTRDQmpfTE55dVM0VllHSW9qUmNFVHF2TlVfd2FrNDMzMC1ydTBFbFlvRkdVeGNPYXdWMFJqbW9QUDUwWHAzVG1Hb1NyNUFmYk5xaFlMUDYzLVFSamFmdlhEcHd0azVxNEZ0ZE8xWGtPU3TSAfYBQVVfeXFMTU90ZzhLa0hQWTRjQS1ieV9QZVRBc21jVFZYWno1azVTcFBWaFotTHNhN05aM3FOaWhFb3lXSHlTUXlWaVU2TW5qQ1dTcnhoODNkOWtnZ1lmbmdnZmR3ZEt5Rlg2N3E2Qzl0RU9mbnNsa0UxaFFLR2FrVnJfZ0ZyMk1BWkNCTnE1bzJEYjY3TDhHX3NHdHNyaFhFUjRNZzNDdElHMDlOeU5sQWwxQ3hScl8yMDRGUzNPSFJRcm1ZNVYyUUUzUnBPQ3kzQ3l1WGpLMmJtM2h5aGF2OUpJakZUWVlyVmFUeWVYbGtqWk1vX2ZOSlAzbjFn?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-x-square-robot"
+]
+},
+{
+"t": "1,911 Parcels an Hour: X Square Robot Brings High-Speed Logistics Technology to CES Debut",
+"u": "https://news.google.com/rss/articles/CBMingJBVV95cUxNcmFZanJVUjdTTGR1bFdRakpFWEtJN2pHWG5vMWc0T1I1UWJGa3dVZUtIcXlZRXhHUHBJcHlGZHZnUm9rUHE4di1Rb0pwNDlIdkcxeTMzdzdydlZxbWxuQ183V1BsQ196b2hxSGNxQWVicDhIZkViaWg2UUFUMW5BbzBJeVNxUk1CVTlrWDdfcEpPMlNXcVJ3MlcwdDlfOGRfZ3VOeFlZLThWUy1GdmNIdjZqaE5WRC1BNVFQN3dXbzhsaDRFV0hVWUpabE00Rlg5Y3hrYUctZVVaaXdaVnVNM3FvRzA0Z2hRMmNYeFNJSXJmYzVYa2FFc05rVlY4YTBndFVyM0ZFMEhqRHRidldISXJJa01rSThDQTlwaEZR?oc=5",
 "s": "Google News",
 "d": "2026-12-16",
 "k": "ipo",
@@ -1548,6 +1603,16 @@
 ]
 },
 {
+"t": "Symbotic to acquire Advanced Systems and Robotics unit from Walmart in $200M deal",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYnRDaXhBWVVDZEI5d1cwcWozem0xNUtuN2d2Z1BETlF2Mjd0M01nOXhWWjJQWi0zR1NoRk1FX2dMX0JsLXQwTHZOdGZKT3hjUUhPRU5ETElPR0Nqa1U0c2lZYmhMZWtqSGR0QVJkci1pR3llN25sX09BNGFkcVRfMVQwMUxZdkxGbC10WFBYNEYwdzR6TG8xUHcweFBvR0tmMTh5R3A4U3MyZXd4?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "ma",
+"c": [
+"c-symbotic"
+]
+},
+{
 "t": "Ouster (OUST) Stock Slides 7% as Lidar Peers Fall, Valuation Stays Stretched",
 "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXlWTC1iUnkwYk1WTk51WExBMUw0VlVWU3NjaU9lUXI5a2tFbGpuUFVHV2RTNTlkZ1IzMHlFRUo4RFNPMHJGLWtOcFNrS3l2d0lhM0FxcGtyWXYzLW5GeTBlN1BVeDZGUVpRTmxxOUJxMDYwNi1qNFhXVTl6ZGlVVWxvOVhDaGx2eFNXY0ZZdVkxU2dZQXFCRXNheGxCNWpRSEJ6QjhwZXRmTklRRDNvSg?oc=5",
 "s": "Google News",
@@ -1555,6 +1620,16 @@
 "k": "funding",
 "c": [
 "c-ouster"
+]
+},
+{
+"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzc1Vld3ZTZUeEhidkhaOXZFRXFDWXNVUGQ0WXY2RGJyMUJLTTlkWG9oR2kwRW9PQS05RVRjazN6VUt6SGFMVVlBMGVzMTYxRFlreHlhZW9MTXpoWmZUUERwS2dIekdFMUtweDlPc1VsMDJRb1p6Y28wR2Y5SVBoX3ZiSUZWbmpuTDg4d2FVVzRfOFk?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -3219,76 +3294,6 @@
 "c": [
 "c-deepseek",
 "c-hugging-face-lerobot"
-]
-},
-{
-"t": "【 物理AI 】 低开高走 ！ 机器人ETF招商 ( 560770 ) 被连买3日 ， 盘中延续升势 ！ 恒立液压 、 拓普集团领衔",
-"u": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpici6360846.shtml",
-"s": "finance.sina.com.cn",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Promocja na małe AGD w Lidlu . Air fryer i robot planetarny w nowych cenach",
-"u": "https://www.komputerswiat.pl/dom/agd/promocja-na-male-agd-w-lidlu-air-fryer-i-robot-planetarny-w-nowych-cenach/2g0bv8m",
-"s": "komputerswiat.pl",
-"d": "2026-12-09",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Mecka raises $126 million to scale AI robotics training data",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RYnBaNWp6V0tQLW9LakFFZkl4dVZUMkQ2cjU4ZGU4Yk9iRVQwc2VGY2U4amJ0UnRPNmNKR0gxY1dDdXdxODFLUUZUZU16dlFxU01IRzlCbTM2WG5mQXFnZV9aVWoydkhIOG5r?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "funding",
-"c": [
-"c-scale-ai-physical-ai"
-]
-},
-{
-"t": "DeepSeek reportedly takes small stake in months-old robotics startup, widening its embodied AI bets",
-"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEwtNi1scDduMWZoSG9WVWlvbzRUX3ptMWxKUkk0Yy00cUl1aTMyMTYtTEIzM2haemF1YmJleExUMXJyb1hWNEsyNzlYMjN3Qklkb0t1NENBUUVfX3ZNa2hZNUNKZ1NGTUt4V0dsdEtoWHU1MmZhN3d4WVNPVHRnSTRtcVVCenZCVkE?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "ma",
-"c": [
-"c-deepseek"
-]
-},
-{
-"t": "Geekplus Gino 1 Humanoid Robot Ships in Batches Less Than Five Months After Debut | Corporate",
-"u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRjJ2YnJYU2w2S2RxMVJMZFFFSHU5VWJ3VkxheTRObFFDOGd2ZGJQSHVfX1E4X2wwTDYtcm8zUWJGTGRLMDU1LW1GbWZ5WU8xdzBjdzlSY0dlX3FzczBEVGp2M3VwUkh2X19GZVFjeVd0a0x0bWVLMXExb2o0UUE2QjhSN3UweERrWlZWRGZKQ2pTdTlYN3RQUDB4ZmdWb3FjeXo3T0UzVWNCa1A0UzFVQmpTbVRDQjN3MXFIMGlOOEJJdVFSakVFU1dQQkNlbmFJSWU5eDdlRUEtS3Aza3U3T1JRN2t5c2x3OUJGRnFNbTJ2Z1k?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "[Video] China’s military humanoid robot makes debut at Zhuhai air show",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVlZWSUU4M2k5TjVGRHRLT3Y1WFhhbXVZU1J3bG84ZzRwWGpLemNkWlc4MjRsOXRLNHNTRmFHNE5sUmMtZjVWR3RsbE0tQ2V4MWFJTW1wNUg2b0FvSXRnNFEtMEdmUmYyOGd5WFV4aGxZSjEyZndGMzZYbzNaaExKQ0hneFBtMnZzN3hLb01lMFVlaTY2VHI5aFcxOEE4aHo3dTlkcHhrcw?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "AMD Acquires Robotec.ai to Expand Physical AI and Robotics Simulation Capabilities",
-"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS2hLU3NCYTY4YTN1TTMycGRxQjhVYlJDTEVZTWp0LWlHcUhGQ20xTC1lem9WYS1EMjMtWkF1M0h5LVVkRm1kUTlzLWV4QmF2bDA3M3I0NTc0MFR4U1BCa090YjhRV0F1c2d4R1hhakdKT0dOblNWSUhFY1ZoWWxxRHc3dUlveFViY3Jjb2tiWk80eXRpb1UzWE8tT3IzTU8tSUJxZTMxLVVqQjN4dUZXV1Z0YXE2bWJ4MTlYeWE0TFZOS3ZuVHlSRkVaMVBlYWxCSlVj?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "ma",
-"c": [
-"c-amd"
 ]
 },
 {
@@ -5989,6 +5994,22 @@
 ],
 "candidates": [
 {
+"t": "Polarity Surgical raises $10.5m for oncologic MRI-robotic platform advance",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2RkV2NrTGYzMkVld0NTRU5JM3hLbFk3c0NRLUNVcm0wQmV2U3NOVzRKQVJSbnZiN1Etb2NndmVESWR0RHowZEFUcTJkZGZwM0dzLUtfMHdKMndxT1RNSFFFWnVLRmk3b1BFeFRrUGZaVnRRb29VbFFfOXJPaTd5SFBHblJWZDduUnpOSjY0LVE1eDFSa0c1aTZjTU85UTBUSDYzQjRkckRoaE1OcUxOemNkcG93WDA?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": []
+},
+{
+"t": "Galaxy bets on AI, robotics to hedge G-Dragon risk ahead of IPO",
+"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6cXVXdmtlaEVPcmxObXZ3emlrYlRQcF93SEEtRnBsaFYtSnoxUlJwLWN2Z2dlMFdqc2lmcTlqbXJrd2c2clBPTkdaM3MyY3dCWlBVa1BZUQ?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": []
+},
+{
 "t": "Galaxy bets on AI, robotics to hedge G-Dragon risk ahead of IPO",
 "u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8yX2IyZ1NPTDBOQjNpRThOdTlCMXV0LVBtbWc4cjluSHBOWkhTaEQ2TXhKNEcxaVIwamhB?oc=5",
 "s": "Google News",
@@ -6071,6 +6092,14 @@
 {
 "t": "Slip Robotics raises Series B financing for truck loading robots",
 "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWx4WlFFMVdrSEhEMFliNkVUSk5ORTFaQmtqVG04LU1XTmxpV1ZSNm9Yd1YzMGRHU2FrdE4tbnhEN2VrQXdKck5mOW9qajVTUzhoZHN5blBLMlhtTGhSODVmVS0xNE40UzVGbVZtZ183c0h3eVRTS1NoMG4xa3J1dXpfcUQtZWJnOHU5cVg0WG1tbWtKU0VCUzlNR0U?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "funding",
+"c": []
+},
+{
+"t": "Pipedream raises $13M to scale underground delivery robots",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOGtjNUY4QWdDT1NZdWFUNXpEcFdrSFhpN294blkxQVpyV0Z1RmFtVk5XaC1mS3FYSjJYdFVLRDZFMUN4bV9ucjh4bzE0TDlSeE1VQ1phek9XT1dKZHEtU2VVaDVybjZ3MVFoUW1LUzVHSlBGQm9nY1NqNkQ5dEhTMG9pYTlpV0xsMzNfNzdleklqelE?oc=5",
 "s": "Google News",
 "d": "2026-12-14",
 "k": "funding",
@@ -6282,30 +6311,6 @@
 "s": "Google News",
 "d": "2026-12-08",
 "k": "ipo",
-"c": []
-},
-{
-"t": "Innok Robotics Confirms Listing Completion and Plans Xetra Move",
-"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLWNKQTlBZWcxbXI2SG9reGZNSWVOUFhFN2FOTHFYVm1jZlFWdFlxamtwTHA0MHpzam11MEFKRUpXdEtseUVKcEt0YW1FdkFyWG5yZ3BWVFM0R1pkZkRmVVhoN2Iwc2pwTXdURVpNdGVHV295TVVpMDJXa0h4YmdCdFNoVi13Yk5DVzl3NGhR?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ipo",
-"c": []
-},
-{
-"t": "Art, Robotics Education Business Heads for Listing at 28 Cents",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1NMU0tlUnI2aEpaSk5vTmJWczBPdXpTbTVJemk4Rk9mNUtqemFqWlFqUng1cGk2aW9pWFJpdzZ5cF80QnZTRzBZYmVUOVBWWUlabjFBVzIwR1p4emljS25wMzVfQU9hOVJTNnh0Mkc0RWlEZWlzV2lfOEFMNC1RbXduT3BkSzhuZTE4XzdyNzN1RnZBbFZESUpjbU9JODlSRjFlYkZVdnV4VVNmY2Z1MWVCRWVkM3NfSlRUTW9YcVY4Wm5VNU5IMHNR?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ipo",
-"c": []
-},
-{
-"t": "Kraken Robotics Stock Faces Selling Pressure as Reduced Financial Guidance and Acquisition Costs Weigh on Sentiment",
-"u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdW9rLXpVaWVtU1ZCQUhMM21UakhvSzBTbjQ1QklTY2dqaW95OHZseFpJWVdiclRqMEI2aVBjTHJpbUJaVC1ob1BiY24tcXZ0MmVOT29Pb3VKNVdOaENwblJRNS1CUDhTZVc4RnpmQmpuaFZadVZCUXNKTWVybVFEZG5VTUJYeDA3ejlGOWRkWnAwellOeVpaUXdncERlS1NxMHhuRFpnejJfRzV2dndFejZMNVVIVXpMNWZ6Nmt1alFkdmU1QXpRbTQxaTRBazFOQjNrRUxxaWdudmkxZXJnME9sUDc?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ma",
 "c": []
 }
 ],
@@ -23361,6 +23366,20 @@
 "region": "us",
 "news": [
 {
+"t": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+"u": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-foundation",
+"c-google-deepmind",
+"c-humanoid-skl-robotics",
+"c-nvidia",
+"c-unitree-robotics"
+]
+},
+{
 "t": "Huang Secret Hearing Today Could Save Nvidia ( Nasdaq : NVDA ) or Sink It",
 "u": "https://www.investorideas.com/news/2026/technology/12101-huangs-secret-hearing-today-could-save-nvidia-nasdaq-nvda-or-sink-it.asp",
 "s": "investorideas.com",
@@ -23432,17 +23451,6 @@
 "c": [
 "c-nvidia"
 ]
-},
-{
-"t": "AMD Acquires Robotec.ai To Challenge NVIDIA In Physical AI",
-"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYmRad0NjLVlRUlUwREprTFZMN2k5VVBhLUdRZWcxc2xUYkxxQ0RkTlNjV1RZZkU2YnVFdDZHQ1h1TWw5T2o2cUVvXzhmR25nTzRqa2dsNkhQMEI1Umx3U3cxOTAxQk1xMEoyOWxhZVdjQzFYQ0pDTDhWUm9YZ0REMS16cF9iR3FpSnNBVzAyTQ?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd",
-"c-nvidia"
-]
 }
 ],
 "ticker": {
@@ -23453,10 +23461,10 @@
 "val_usd": null,
 "round_ym": "2025-08",
 "activity": {
-"n30": 16,
-"n90": 22,
+"n30": 17,
+"n90": 23,
 "deals90": 8,
-"score": 27.17
+"score": 28.17
 }
 },
 {
@@ -27122,6 +27130,17 @@
 "founded": 2024,
 "news": [
 {
+"t": "Physical Intelligence unveils π1 robot brain days after OpenAI’s Skydive debut",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnZVphdXNOZEM2S1ZXNk9GZEdTRzB6YWpkZHBZUFEtUFQtVURSN0dqZEwzTE95V2h2ZVRCNEpvcW10ZWowcThXNFE1VTZFQmV5VDJwUXl4ZFYxcHlEWjZSMW95Z1pmYzhaUDM5UnFtYzN1S0dxNEVqYUxuTmtCdw?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-openai",
+"c-physical-intelligence"
+]
+},
+{
 "t": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
 "u": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
 "s": "IEEE Spectrum Robotics",
@@ -27153,10 +27172,10 @@
 "val_usd": 5600000000.0,
 "round_ym": "2026-05",
 "activity": {
-"n30": 1,
-"n90": 2,
-"deals90": 0,
-"score": 1.15
+"n30": 2,
+"n90": 3,
+"deals90": 1,
+"score": 4.15
 }
 },
 {
@@ -31518,6 +31537,20 @@
 "region": "us",
 "news": [
 {
+"t": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+"u": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-foundation",
+"c-google-deepmind",
+"c-humanoid-skl-robotics",
+"c-nvidia",
+"c-unitree-robotics"
+]
+},
+{
 "t": "Video Friday: When Two Robots Become One",
 "u": "https://spectrum.ieee.org/video-friday-reconfigurable-robots",
 "s": "IEEE Spectrum Robotics",
@@ -31553,10 +31586,10 @@
 "val_usd": null,
 "round_ym": "2026-07",
 "activity": {
-"n30": 0,
-"n90": 1,
+"n30": 1,
+"n90": 2,
 "deals90": 0,
-"score": 0.24
+"score": 1.24
 }
 },
 {
@@ -31776,6 +31809,17 @@
 "region": "us",
 "news": [
 {
+"t": "Physical Intelligence unveils π1 robot brain days after OpenAI’s Skydive debut",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnZVphdXNOZEM2S1ZXNk9GZEdTRzB6YWpkZHBZUFEtUFQtVURSN0dqZEwzTE95V2h2ZVRCNEpvcW10ZWowcThXNFE1VTZFQmV5VDJwUXl4ZFYxcHlEWjZSMW95Z1pmYzhaUDM5UnFtYzN1S0dxNEVqYUxuTmtCdw?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-openai",
+"c-physical-intelligence"
+]
+},
+{
 "t": "Former OpenAI science lead launches Warp Science to automate wet labs with robots",
 "u": "https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/",
 "s": "TechCrunch Robotics",
@@ -31789,10 +31833,10 @@
 "val_usd": null,
 "round_ym": "2026-09",
 "activity": {
-"n30": 0,
-"n90": 1,
-"deals90": 0,
-"score": 0.28
+"n30": 1,
+"n90": 2,
+"deals90": 1,
+"score": 3.28
 }
 },
 {
@@ -33023,6 +33067,20 @@
 "region": "cn",
 "news": [
 {
+"t": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+"u": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-foundation",
+"c-google-deepmind",
+"c-humanoid-skl-robotics",
+"c-nvidia",
+"c-unitree-robotics"
+]
+},
+{
 "t": "Unitree Robotics Approves Up to 3.5 Billion Yuan in IPO Proceeds for Cash Management",
 "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX0lCS0lSS2tRd0VKSjF2Q3ZETUdpZGVWdGc2aFdVOXVmU2VaUXplYlJ5RFF1YmhIVnlzQklPRjdFZHUwU0E5YmlDTDA4ejZ0QU9vQ0ZiaEZwOE1VYlJmbVBPM1o5akFtNVJsam02NmpyaW9yVkVlY0w5V1Q5QVhsUHpZNkNrd0dRRFdjSmpCMVIwUGtIeVQtWHZ3N2txVjZkZTJjNHlRLW1PcWp2Z1FNeDhGU0JUUTVZZTZma0hLal92VUVoTXVYS1FORklJdDVyRGhZ?oc=5",
 "s": "Google News",
@@ -33105,31 +33163,15 @@
 "c-sanctuary-ai",
 "c-unitree-robotics"
 ]
-},
-{
-"t": "Video Friday: Albatross Falls, Spins, Self-Rights, and Sails Away",
-"u": "https://spectrum.ieee.org/video-friday-bioinspired-robotics",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-10-02",
-"k": "news",
-"c": [
-"c-boston-dynamics",
-"c-dexterity",
-"c-humanoid-skl-robotics",
-"c-physical-intelligence",
-"c-sanctuary-ai",
-"c-sharpa",
-"c-unitree-robotics"
-]
 }
 ],
 "val_usd": null,
 "round_ym": "2026-08",
 "activity": {
-"n30": 5,
-"n90": 10,
+"n30": 6,
+"n90": 11,
 "deals90": 4,
-"score": 13.48
+"score": 14.48
 }
 },
 {
@@ -36807,7 +36849,18 @@
 }
 ],
 "founded": 2016,
-"news": [],
+"news": [
+{
+"t": "Flexxbotics Announces New Investment Round Led by Momenta to Accelerate Manufacturing Autonomy",
+"u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV2VjQS02QmFxd3NibUxCdGpaNkdaYUpyX0ZMZ0FwQzhmYm1QdDlPZFpRRHJJMHlSUUJiVFFqZkZ6V0xyMmtxOGxyWmdGUERsdVdLRzI3WGdnSmpzX29xeUMtN2xiVVo5TTQwWkcyMFNmRVkxS3JQVUV4dEVfS3BnSVhLV1p2OER6OUxHZmlxUm5Sc1BJYmw5UUhBTFNPTzNfRUxlUUp4Zl9GLV9CdmpVS0RqWm9iTE1lYkZYdEVlaHZaT0d2ZkdTbll0N3lVVXlUTjFFaGJYUWk2MlZwV0ppUzBDTVQ?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": [
+"c-momenta"
+]
+}
+],
 "ticker": {
 "tv": "HKEX:6880",
 "parent": "",
@@ -36816,10 +36869,10 @@
 "val_usd": null,
 "round_ym": "2026-07",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 3.0
 }
 },
 {
@@ -41375,7 +41428,18 @@
 }
 ],
 "founded": 2020,
-"news": [],
+"news": [
+{
+"t": "SEER Robotics terrain-adaptive AMRs to make U.S. debut at MODEX",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzRLc2F3SW81cFpHZXhJQk13TGlnMEJwZE45ckdBTC1VOTlIbkhMbGFTRnluaC1mNWhqbHlBcXNPOGVSNWhVQUhpdFFEamlSM2R3RTJVbkdtdXh1TUozUWx3bk01YUZnWGR3Zy1uT2Y1SFlmaGVyM1o3NUg2QVU0THBkMzcxVW1XcENOZDRRNUtaUQ?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-seer-robotics"
+]
+}
+],
 "ticker": {
 "tv": "HKEX:6106",
 "parent": "",
@@ -41384,10 +41448,10 @@
 "val_usd": null,
 "round_ym": "2026-06",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 3.0
 }
 },
 {
@@ -42327,6 +42391,20 @@
 "founded": 2024,
 "news": [
 {
+"t": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+"u": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-foundation",
+"c-google-deepmind",
+"c-humanoid-skl-robotics",
+"c-nvidia",
+"c-unitree-robotics"
+]
+},
+{
 "t": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
 "u": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
 "s": "IEEE Spectrum Robotics",
@@ -42382,10 +42460,10 @@
 "val_usd": 3000000000.0,
 "round_ym": "2026-01",
 "activity": {
-"n30": 3,
-"n90": 4,
+"n30": 4,
+"n90": 5,
 "deals90": 1,
-"score": 4.62
+"score": 5.62
 }
 },
 {
@@ -50553,15 +50631,25 @@
 "c": [
 "c-x-square-robot"
 ]
+},
+{
+"t": "1,911 Parcels an Hour: X Square Robot Brings High-Speed Logistics Technology to CES Debut",
+"u": "https://news.google.com/rss/articles/CBMingJBVV95cUxNcmFZanJVUjdTTGR1bFdRakpFWEtJN2pHWG5vMWc0T1I1UWJGa3dVZUtIcXlZRXhHUHBJcHlGZHZnUm9rUHE4di1Rb0pwNDlIdkcxeTMzdzdydlZxbWxuQ183V1BsQ196b2hxSGNxQWVicDhIZkViaWg2UUFUMW5BbzBJeVNxUk1CVTlrWDdfcEpPMlNXcVJ3MlcwdDlfOGRfZ3VOeFlZLThWUy1GdmNIdjZqaE5WRC1BNVFQN3dXbzhsaDRFV0hVWUpabE00Rlg5Y3hrYUctZVVaaXdaVnVNM3FvRzA0Z2hRMmNYeFNJSXJmYzVYa2FFc05rVlY4YTBndFVyM0ZFMEhqRHRidldISXJJa01rSThDQTlwaEZR?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-x-square-robot"
+]
 }
 ],
 "val_usd": 2800000000.0,
 "round_ym": "2026-06",
 "activity": {
-"n30": 1,
-"n90": 1,
-"deals90": 1,
-"score": 3.0
+"n30": 2,
+"n90": 2,
+"deals90": 2,
+"score": 6.0
 }
 },
 {
@@ -52952,6 +53040,16 @@
 "founded": 2007,
 "news": [
 {
+"t": "Symbotic to acquire Advanced Systems and Robotics unit from Walmart in $200M deal",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYnRDaXhBWVVDZEI5d1cwcWozem0xNUtuN2d2Z1BETlF2Mjd0M01nOXhWWjJQWi0zR1NoRk1FX2dMX0JsLXQwTHZOdGZKT3hjUUhPRU5ETElPR0Nqa1U0c2lZYmhMZWtqSGR0QVJkci1pR3llN25sX09BNGFkcVRfMVQwMUxZdkxGbC10WFBYNEYwdzR6TG8xUHcweFBvR0tmMTh5R3A4U3MyZXd4?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
+"k": "ma",
+"c": [
+"c-symbotic"
+]
+},
+{
 "t": "Symbotic Inc. filed SEC Form SCHEDULE 13D/A",
 "u": "https://www.sec.gov/Archives/edgar/data/1837240/000149315226056398/0001493152-26-056398-index.htm",
 "s": "SEC EDGAR",
@@ -52980,10 +53078,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 2,
-"n90": 2,
-"deals90": 0,
-"score": 3.03
+"n30": 3,
+"n90": 3,
+"deals90": 1,
+"score": 5.89
 }
 },
 {
@@ -64064,6 +64162,20 @@
 "founded": 2024,
 "news": [
 {
+"t": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+"u": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-foundation",
+"c-google-deepmind",
+"c-humanoid-skl-robotics",
+"c-nvidia",
+"c-unitree-robotics"
+]
+},
+{
 "t": "ALLEX-02: Mobile humanoid robot that can lift 66 pounds to debut at CES 2027",
 "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdGFBRGxLRG80bjBndFZpYXpsdjlWMEVOY251S2N5cTduUzh6VXdMSW1KV29NRXJHWng1WnBMUHpiN0xtQ3laZjNyVGw3eUd0ckFBYTFDb294UEdxaWRwWXNfZ0VtS0JQaWJJRkcwN3QtQ0pud0RTMm5wbjFpZ1dWQ3IxM3ZvSXhqTVVhV0E3WHdFQQ?oc=5",
 "s": "Google News",
@@ -64090,6 +64202,16 @@
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQ01kUFROVUo5V1pXVy1PN0d3SjlDS1NxUGtmd2lzRjlXdHFkN1F4TU9kV0FocnIwdG82Unp6WTh1cXBlWnhSZFc0WHVzazkwbTFPY3hTTlhhdDhGRTN0a3U3STNyZnZvUWNQVWhpWEFsUEREZHc?oc=5",
 "s": "Google News",
 "d": "2026-12-15",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzc1Vld3ZTZUeEhidkhaOXZFRXFDWXNVUGQ0WXY2RGJyMUJLTTlkWG9oR2kwRW9PQS05RVRjazN6VUt6SGFMVVlBMGVzMTYxRFlreHlhZW9MTXpoWmZUUERwS2dIekdFMUtweDlPc1VsMDJRb1p6Y28wR2Y5SVBoX3ZiSUZWbmpuTDg4d2FVVzRfOFk?oc=5",
+"s": "Google News",
+"d": "2026-12-14",
 "k": "ipo",
 "c": [
 "c-humanoid-skl-robotics"
@@ -64124,36 +64246,15 @@
 "c": [
 "c-humanoid-skl-robotics"
 ]
-},
-{
-"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnFBaGNsYml4N1JmV0g4Vi0yRWt1RkNVdDZnVEpIbnI3M3RuMk5JWEZ0cW9UVHpwRTdnMDNTek43NjFxRVJfbGh5MHZDVVc0SnQwemtJM04wRFFKZW44YzVIcjN5Wm9XcFBHMm5fRE0wS0NrdGNhd1ZURDBwUTFhcE9VWjdOQ3ZqT09mc2w4MmNrVlpOcENNUmE2MVl6aTNfYy0yNUZn?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Goldman Sachs Research Flags Warning: Humanoid Robot Shipments Seen Reaching 200,000 Units by 2027, Unitree Robotics Rated Sell on Stretched Valuation",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBncnVlMjlRNFZWSVNUMUh3VWdwNWZ2WXVxRWJjWXZoeS15QVJld0lNRnh4WTJ0TklQNUZCc0N6dzZvT0dxNVJlczd2MnRjOC1nZ0dkR0RhTnl2MHhDSUZaa1l1TUNCNmkzZ1BqYkNVUUhpTGF6VHc?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "funding",
-"c": [
-"c-humanoid-skl-robotics",
-"c-unitree-robotics"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 35,
-"n90": 51,
-"deals90": 27,
-"score": 80.65
+"n30": 37,
+"n90": 53,
+"deals90": 28,
+"score": 84.52
 }
 },
 {
