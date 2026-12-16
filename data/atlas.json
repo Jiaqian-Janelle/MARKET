@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-16",
 "audit_as_of": "2026-12-16T09:00:42Z",
-"refreshed": "2026-12-16T12:03:19Z",
+"refreshed": "2026-12-16T12:09:10Z",
 "reviewed": "2026-12-06",
-"events": 330,
+"events": 331,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -1263,6 +1263,16 @@
 }
 ],
 "feed": [
+{
+"t": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+"u": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
+"s": "Crunchbase News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-anthropic"
+]
+},
 {
 "t": "Despite councillor tough questions , TTC board soft on CEO",
 "u": "https://torontosun.com/news/local-news/ttc-board-mandeep-lali-octa-partners",
@@ -3280,16 +3290,6 @@
 "k": "ma",
 "c": [
 "c-amd"
-]
-},
-{
-"t": "Mecka AI announces $126M Series C. Robots, show your work.",
-"u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9FNll5eXJRcThzTVhtTmowMko0ZWctRVF2dWF4MXc3SUNrWG9HMVowVmtTbmlRWmptdG9yNjk4RjNCQQ?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "funding",
-"c": [
-"c-mecka-ai"
 ]
 },
 {
@@ -6009,6 +6009,14 @@
 "c": []
 },
 {
+"t": "Anyo Robotics Inc. filed SEC Form D",
+"u": "https://www.sec.gov/Archives/edgar/data/2170372/000217037226000001/0002170372-26-000001-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-16",
+"k": "funding",
+"c": []
+},
+{
 "t": "Robots Fail All The Time. This Startup Just Raised $6 Million To Monetize That",
 "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORjdDOHRTR1k5WTg3Q0RxOVBXbElQOTVfQUhEOGMtdGFtVGMzaGZ0azhOUm5xWnc4b3BWSi15Nkx5OFJucmdEZEFyUjVmWV9wYlRoQTFxVWM2ZjFDc05HRnd5eG5TTGl6NE92UzU4c3M1U19OMUVMNG8zU1R5NEVZaTB0Q0IwQnUtVGZEU05wUVVrMXJTOHR3cFUtQWE1S3hHZmY3UEExMjI4VkVObFhNakZVdDdQTXVGOEoweENOTExFdnpzZjd0Mkh3?oc=5",
 "s": "Google News",
@@ -6310,14 +6318,6 @@
 "s": "Google News",
 "d": "2026-12-07",
 "k": "ma",
-"c": []
-},
-{
-"t": "Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup",
-"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWENpYjVOUVRLcnZPaS1wbzY4MEItdDVsVzl2QWxQYS01RUl6RndOemZ0LTFsVTE1S01INXhILU1fbUlveHNJaEtfbW5LTXRadlViMmM0eDh3NTd5MmR5N2hqcDd5d2NTalUxdmNaSm52SGJkRVZCdzEtT3JYbkxVOTcwbHR0Wjl6N29MWnQ0ME9oWGVIUWFRNmlvVXNnTnRJQ1ZzUA?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "funding",
 "c": []
 }
 ],
@@ -47715,6 +47715,16 @@
 ],
 "news": [
 {
+"t": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+"u": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
+"s": "Crunchbase News",
+"d": "2026-12-16",
+"k": "ipo",
+"c": [
+"c-anthropic"
+]
+},
+{
 "t": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
 "u": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
 "s": "Crunchbase News",
@@ -47788,10 +47798,10 @@
 "val_usd": 965000000000.0,
 "round_ym": "2026-05",
 "activity": {
-"n30": 6,
-"n90": 7,
-"deals90": 6,
-"score": 15.41
+"n30": 7,
+"n90": 8,
+"deals90": 7,
+"score": 18.41
 },
 "key_people": [
 {
