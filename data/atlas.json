@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-15",
 "audit_as_of": "2026-12-15T14:51:29Z",
-"refreshed": "2026-12-15T23:00:23Z",
+"refreshed": "2026-12-16T01:30:59Z",
 "reviewed": "2026-12-06",
-"events": 314,
+"events": 315,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -1263,6 +1263,16 @@
 }
 ],
 "feed": [
+{
+"t": "X-Energy, Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000015/0002088896-26-000015-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-15",
+"k": "filing",
+"c": [
+"c-x-energy"
+]
+},
 {
 "t": "Black Forest Labs buys robot maker Mimic",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9abHZzUHpVaHo2RHZla0sxTlVvYkxWT3ZzbVNnWE1RVThIZlNEZUR3XzdWa0FPVi1qdWNvVWQ1eGJWZGMwZDNsbUh0Z001ZXhIVWtJRE9vSUl4MTlfUkZMTW5ZUndfZlA4amh6VHQzekQ4RExHdGc?oc=5",
@@ -3279,16 +3289,6 @@
 "k": "ma",
 "c": [
 "c-amd"
-]
-},
-{
-"t": "NTWO: Newbury Street II amends merger deal with Fort Robotics",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX2tOUHdBUmhLTTk3alVVS0RUZjdjT2VzUXhTb3BsNFJ2aGk5ck1JemxPM2RKeENrbVp6Nkp0RlJ5N21fVExUSk80cXRwaUM3VkEyaW5tam5za3R5Y1IzUVh0a1NPWEZnVzl5YlJxTzZzS1hiN08weXpXYVE0alZiUXNRRVU5RFZZX0tjT1h2NXdjQ1p1cG40blBCVm5HY3lL?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-fort-robotics"
 ]
 },
 {
@@ -46439,6 +46439,16 @@
 "news": [
 {
 "t": "X-Energy, Inc. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000015/0002088896-26-000015-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-15",
+"k": "filing",
+"c": [
+"c-x-energy"
+]
+},
+{
+"t": "X-Energy, Inc. filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000012/0002088896-26-000012-index.htm",
 "s": "SEC EDGAR",
 "d": "2026-12-09",
@@ -46451,10 +46461,10 @@
 "val_usd": null,
 "round_ym": "2025-11",
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 1.31
+"score": 2.81
 }
 },
 {
