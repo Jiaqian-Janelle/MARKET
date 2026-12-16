@@ -1,0 +1,68 @@
+{
+ "firms": [
+  {
+   "firm": "citadel",
+   "name": "Citadel Advisors",
+   "period": "2026-09-30",
+   "filed": "2026-11-16",
+   "total_value": 182485092392,
+   "n_positions": 6483
+  },
+  {
+   "firm": "millennium",
+   "name": "Millennium Management",
+   "period": "2026-09-30",
+   "filed": "2026-11-16",
+   "total_value": 137135797528,
+   "n_positions": 4090
+  },
+  {
+   "firm": "twosigma",
+   "name": "Two Sigma Investments",
+   "period": "2026-09-30",
+   "filed": "2026-11-16",
+   "total_value": 137680177265,
+   "n_positions": 3877
+  },
+  {
+   "firm": "deshaw",
+   "name": "D. E. Shaw",
+   "period": "2026-09-30",
+   "filed": "2026-11-16",
+   "total_value": 159060325155,
+   "n_positions": 3525
+  },
+  {
+   "firm": "point72",
+   "name": "Point72 Asset Management",
+   "period": "2026-09-30",
+   "filed": "2026-11-16",
+   "total_value": 63478901618,
+   "n_positions": 1978
+  },
+  {
+   "firm": "aqr",
+   "name": "AQR Capital Management",
+   "period": "2026-09-30",
+   "filed": "2026-11-16",
+   "total_value": 337406348561,
+   "n_positions": 4057
+  },
+  {
+   "firm": "bridgewater",
+   "name": "Bridgewater Associates",
+   "period": "2026-09-30",
+   "filed": "2026-11-16",
+   "total_value": 22985792515,
+   "n_positions": 974
+  },
+  {
+   "firm": "rentec",
+   "name": "Renaissance Technologies",
+   "period": "2026-09-30",
+   "filed": "2026-11-12",
+   "total_value": 73424247652,
+   "n_positions": 3151
+  }
+ ]
+}
