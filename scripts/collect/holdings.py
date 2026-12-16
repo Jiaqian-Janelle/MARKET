@@ -93,7 +93,7 @@ def parse_info_table(raw, value_mult):
         for ch in el:
             lt = _local(ch.tag)
             if lt == 'nameOfIssuer':
-                issuer = (ch.text or '').strip()
+                issuer = ' '.join((ch.text or '').split())  # collapse the padding SEC filers leave in names
             elif lt == 'cusip':
                 cusip = (ch.text or '').strip().upper()
             elif lt == 'value':

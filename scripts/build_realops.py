@@ -23,6 +23,19 @@ def norm(s):
     return re.sub(r'\s+', ' ', s).strip()
 
 
+def clean(s):  # collapse padding whitespace SEC filers leave inside issuer names
+    return ' '.join((s or '').split())
+
+
+def tidy(doc):
+    for h in doc.get('top', []):
+        h['issuer'] = clean(h.get('issuer'))
+    for arr in doc.get('changes', {}).values():
+        for x in arr:
+            x['issuer'] = clean(x.get('issuer'))
+    return doc
+
+
 def atlas_keys():
     """Return {match_key: {symbol, names:set}} for public (ticker-bearing) Atlas companies."""
     try:
@@ -61,7 +74,7 @@ def run():
     for it in index:
         f = HOLD / f"{it['firm']}.json"
         if f.exists():
-            firms.append(json.loads(f.read_text()))
+            firms.append(tidy(json.loads(f.read_text())))
     if not firms:
         return
 

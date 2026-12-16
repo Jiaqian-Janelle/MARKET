@@ -145,20 +145,20 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "329",
+      "v": "341",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
       "v": "152",
-      "pct": 46,
+      "pct": 45,
       "hi": false
      },
      {
       "k": "Chips",
-      "v": "136",
-      "pct": 41,
+      "v": "137",
+      "pct": 40,
       "hi": false
      },
      {
@@ -177,19 +177,19 @@
    },
    "foot": [
     {
+     "k": "Physical Intelligence raises $1.5B at $20.6B to build robot brains",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGFWdGJHOFA0eGtSY0k2cFRpcVlxNWU0SF9LaXEzV196S1pyMW9JUGo0UDFseWczSmZod3B5MTBEM3NNRmY5MExYcWliWUIzZDFOa3hjUFAzajA4YXJBTkZCNzRubWI5bzVmMXlIRE5VMHlxaXU0bk9LT2p5bUV1d1duSDhnbFJxZ2pEekhPTW9XYVVXZXY0ekhWYldYUHc?oc=5"
+    },
+    {
+     "k": "Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6…",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU9CNnJqMXhya3haM1FqMnNhRGNBUERnWmFGbXc3Nm4yaXVpRWZ4cEwyeUI1WEFjVjdwT3pYaElBckViSUpUTTdZRWszUmM2U1VaVFhnN0dfLTFnVXljX0haODBGMkZQLWUwalRTcDN4ZEs1RC11QUtmMTBudDJWRkc3V1lzTERBNnNRSTZuWjNNM243YmwtOFR1OWc5RnNCUzlEOXVESmE0emt4cWthUk8tWEtENmhqSHBjOW5RblYtRHFJcTJr?oc=5"
+    },
+    {
      "k": "SEER Robotics terrain-adaptive AMRs to make U.S. debut at MODEX",
      "v": "Listing · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzRLc2F3SW81cFpHZXhJQk13TGlnMEJwZE45ckdBTC1VOTlIbkhMbGFTRnluaC1mNWhqbHlBcXNPOGVSNWhVQUhpdFFEamlSM2R3RTJVbkdtdXh1TUozUWx3bk01YUZnWGR3Zy1uT2Y1SFlmaGVyM1o3NUg2QVU0THBkMzcxVW1XcENOZDRRNUtaUQ?oc=5"
-    },
-    {
-     "k": "Physical Intelligence unveils π1 robot brain days after OpenAI’s…",
-     "v": "Listing · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnZVphdXNOZEM2S1ZXNk9GZEdTRzB6YWpkZHBZUFEtUFQtVURSN0dqZEwzTE95V2h2ZVRCNEpvcW10ZWowcThXNFE1VTZFQmV5VDJwUXl4ZFYxcHlEWjZSMW95Z1pmYzhaUDM5UnFtYzN1S0dxNEVqYUxuTmtCdw?oc=5"
-    },
-    {
-     "k": "Flexxbotics Announces New Investment Round Led by Momenta to…",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV2VjQS02QmFxd3NibUxCdGpaNkdaYUpyX0ZMZ0FwQzhmYm1QdDlPZFpRRHJJMHlSUUJiVFFqZkZ6V0xyMmtxOGxyWmdGUERsdVdLRzI3WGdnSmpzX29xeUMtN2xiVVo5TTQwWkcyMFNmRVkxS3JQVUV4dEVfS3BnSVhLV1p2OER6OUxHZmlxUm5Sc1BJYmw5UUhBTFNPTzNfRUxlUUp4Zl9GLV9CdmpVS0RqWm9iTE1lYkZYdEVlaHZaT0d2ZkdTbll0N3lVVXlUTjFFaGJYUWk2MlZwV0ppUzBDTVQ?oc=5"
     }
    ]
   }
