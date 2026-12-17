@@ -64,6 +64,12 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 .mz .m{border:1px solid var(--line);border-radius:8px;padding:9px;background:var(--panel2)}
 .mz .m .k{color:var(--mut);font-size:10px;font-weight:600}.mz .m .v{font-size:15px;font-weight:600;margin-top:3px}.mz .m .c{font-size:10px;margin-top:2px}
 .tapej{margin-top:14px}
+.house{margin:14px 0}.house .hk{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;padding:10px 12px}
+.house .hk div{border:1px solid var(--line);border-radius:8px;padding:8px 10px}.house .hk b{display:block;font-family:var(--mono);font-size:18px;color:#e8f0f8}.house .hk span{font-size:11px;color:var(--mut)}
+.house .hgrid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;padding:4px 12px 4px}.house .hlab{font-size:11px;color:var(--mut);margin:4px 0 6px}
+.house svg{width:100%;height:220px;display:block}.house .hleg{display:flex;gap:14px;font-size:11px;color:var(--mut);margin-top:4px}.house .hleg i{display:inline-block;width:12px;height:3px;margin-right:5px;vertical-align:middle}
+.house .cv{display:grid;grid-template-columns:58px 1fr 40px;gap:6px;align-items:center;font-size:11px;color:var(--mut);margin:3px 0}.house .cv .bar{height:8px;background:#1b2734;border-radius:3px;position:relative}.house .cv .bar i{position:absolute;left:0;top:0;bottom:0;background:#3fa7ff;border-radius:3px}.house .cv .bar u{position:absolute;left:80%;top:-3px;bottom:-3px;border-left:1px dashed #c4d2e0}
+@media (max-width:760px){.house .hgrid{grid-template-columns:minmax(0,1fr)}}
 .bench{margin:0 0 10px}.bench h2{margin-bottom:6px}#tr-bench{min-height:72px}
 .tr-real{border-top:1px solid var(--line);padding:8px 10px 10px}.tr-real .rh{display:flex;gap:8px;align-items:baseline;font-size:12px;color:var(--mut);margin:0 0 6px;flex-wrap:wrap}.tr-real .rh b{color:#e8f0f8}.tr-real .tvbox{height:300px}
 .deal a{color:inherit;text-decoration:none}.deal a:hover{text-decoration:underline}.deal .dt{color:var(--mut);font-size:11px;white-space:nowrap}
@@ -314,6 +320,11 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 </div>
 
 <div id="view-battle" class="hide">
+  <div class="card house" id="house"><h2>House model · real prices <span style="color:var(--mut);text-transform:none;letter-spacing:0;font-weight:500" id="house-meta"></span></h2>
+    <div class="hk" id="house-kpis"></div>
+    <div class="hgrid"><div><div class="hlab">Portfolio value, rebased to 1 · weekly</div><svg id="house-nav" viewBox="0 0 640 220" preserveAspectRatio="none" role="img" aria-label="House model against the equal-weight benchmark"></svg><div class="hleg"><span><i style="background:var(--acc)"></i>House model</span><span><i style="background:#7a8ea3"></i>Equal-weight benchmark</span></div></div>
+      <div><div class="hlab">How often the 80% forecast range held, by month</div><div id="house-cov"></div></div></div>
+    <p class="foot" id="house-note" style="padding:0 12px 10px"></p></div>
   <p style="color:#c4d2e0;margin:14px 0 4px">Pit the standard models against each other. Each allocation rule is run over a Monte-Carlo set of simulated paths from the price model, under a chosen regime, and ranked on core metrics. This is the arena our own model will enter — in ~1–2 months.</p>
   <div class="stratbar" id="scenbar"></div>
   <div class="card"><h2>Leaderboard <span id="bf-meta" style="color:var(--mut);text-transform:none;letter-spacing:0;font-weight:500"></span></h2>
@@ -584,7 +595,18 @@ function renderCompareAll(){const regs=Object.keys(SCEN),firms=FIRMS.filter(f=>f
       ${regs.map(rg=>cell(byF[f.id][rg])).join('')}</tr>`;}).join('')
     +`<tr style="opacity:.55"><td class="sym">★ Our model <span style="color:var(--mut);font-weight:400">· coming</span></td><td colspan="${3+regs.length}" style="text-align:left;color:var(--mut)">benchmarked here for all-weather consistency once live</td></tr>`;
 }
-function runAndRenderBattle(){
+let HOUSE=null;
+function renderHouse(){const d=HOUSE;if(!d){document.getElementById('house').style.display='none';return;}
+  const pc=v=>(v>=0?'+':'')+(v*100).toFixed(1)+'%',h=d.house,b=d.bench;
+  document.getElementById('house-meta').textContent=`· out of sample ${d.window[0]} to ${d.window[1]} · ${d.rebalances} weekly rebalances · ${d.universe} US-listed companies`;
+  document.getElementById('house-kpis').innerHTML=[['Total return',pc(h.total),'benchmark '+pc(b.total)],['Sharpe',h.sharpe.toFixed(2),'benchmark '+b.sharpe.toFixed(2)],['Max drawdown',pc(h.maxdd),'benchmark '+pc(b.maxdd)],['Annual volatility',pc(h.vol).replace('+',''),'benchmark '+pc(b.vol).replace('+','')],['80% range held',(d.coverage.realised*100).toFixed(1)+'%','of forecasts, target 80%'],['Excess vs benchmark',pc(d.excess_ann)+'/yr','t = '+d.excess_t.toFixed(2)]].map(([k,v,s])=>`<div><span>${k}</span><b>${v}</b><span>${s}</span></div>`).join('');
+  const W=640,Hh=220,p=8,xs=d.weekly.d.length-1,all=d.weekly.house.concat(d.weekly.bench),lo=Math.min(...all),hi=Math.max(...all),y=v=>Hh-p-(v-lo)/((hi-lo)||1)*(Hh-2*p),x=i=>p+i/xs*(W-2*p);
+  const path=a=>a.map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join(' ');
+  document.getElementById('house-nav').innerHTML=`<line x1="${p}" x2="${W-p}" y1="${y(1)}" y2="${y(1)}" stroke="#2a3a4a" stroke-dasharray="3 3"/><path d="${path(d.weekly.bench)}" fill="none" stroke="#7a8ea3" stroke-width="1.5"/><path d="${path(d.weekly.house)}" fill="none" stroke="var(--acc)" stroke-width="2"/><text x="${p+2}" y="14" fill="#7a8ea3" font-size="11">${d.weekly.d[0]}</text><text x="${W-p-2}" y="14" fill="#7a8ea3" font-size="11" text-anchor="end">${d.weekly.d[xs]}</text>`;
+  document.getElementById('house-cov').innerHTML=d.coverage.by_month.map(([m,v])=>`<div class="cv"><span>${m}</span><span class="bar"><i style="width:${(v*100).toFixed(0)}%"></i><u></u></span><span class="mono">${(v*100).toFixed(0)}%</span></div>`).join('');
+  document.getElementById('house-note').innerHTML=`${esc(d.note)} The excess over the benchmark is not statistically significant yet (t = ${d.excess_t.toFixed(2)}): this is a live track record, not a claim of skill. Updated ${esc(d.as_of)}.`;}
+fetch('data/house_track.json').then(r=>r.ok?r.json():null).then(j=>{HOUSE=j;if(document.getElementById('house'))renderHouse();}).catch(()=>{});
+function runAndRenderBattle(){renderHouse();
   document.getElementById('scenbar').innerHTML=Object.keys(SCEN).map(k=>`<span class="sb${k===scen?' on':''}" data-scen="${k}">${SCEN[k].name}</span>`).join('')+'<span class="sb" id="bf-run" style="border-color:var(--acc);color:var(--acc)">↻ Run again</span>';
   document.querySelectorAll('[data-scen]').forEach(b=>b.addEventListener('click',()=>{scen=b.dataset.scen;runAndRenderBattle();}));
   document.getElementById('bf-run').addEventListener('click',runAndRenderBattle);
