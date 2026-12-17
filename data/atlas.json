@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-17",
 "audit_as_of": "2026-12-17T01:09:22Z",
-"refreshed": "2026-12-17T12:24:42Z",
+"refreshed": "2026-12-17T16:54:04Z",
 "reviewed": "2026-12-06",
-"events": 413,
+"events": 415,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,26 @@
 }
 ],
 "feed": [
+{
+"t": "How to win your first customers in robotics",
+"u": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
+"s": "The Robot Report",
+"d": "2026-12-17",
+"k": "news",
+"c": [
+"c-chef-robotics"
+]
+},
+{
+"t": "SYNOPSYS INC filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/0001193125-26-500401-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-17",
+"k": "filing",
+"c": [
+"c-synopsys"
+]
+},
 {
 "t": "First Hydrogen Takes 15% Stake in RoboticsCo to Tap Humanoid Robotics Actuation Market",
 "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaFdXUjBEUUpZOE5SeVE1ZzdRVVVNUnE3MlByTUFvdnpHY2tYekI0M0ZwV01Sbkh1UEFRUUFxRWFNYnJpbWtiSVBQSTFkcm5QMDBKMnBJQ2xnclNfRTY5OWFuNnh5UjE3Ulp4UXdVV09PZTJPVlVRUXc1T2hXWlAyMFoxRDhwd09aVUJZbzMzRTkySnhoc1FIdWdldFAtQTRTVGpjR0xWQnlocHNWcm03Y05kbWNKcGljMHc?oc=5",
@@ -3269,26 +3289,6 @@
 "t": "张奥平 ： 中央经济工作会议释放哪些关键信号 ？",
 "u": "https://stock.jrj.com.cn/2026/12/10215859450155.shtml",
 "s": "stock.jrj.com.cn",
-"d": "2026-12-10",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Ευρώπη : Αλγόριθμοι - αφεντικά , ακραίοι καύσωνες και γήρανση - Η « τέλεια καταιγίδα » που απειλεί τους εργαζόμενους",
-"u": "https://www.in.gr/2026/12/10/economy/diethnis-oikonomia/eyropi-algorithmoi-afentika-akraioi-kaysones-kai-giransi-i-teleia-kataigida-pou-apeilei-tous-ergazomenous/",
-"s": "in.gr",
-"d": "2026-12-10",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Φρουροί - ρομπότ περιπολούν στην Ελλάδα",
-"u": "https://www.kathimerini.gr/life/technology/564645418/froyroi-rompot-peripoloyn-stin-ellada/",
-"s": "kathimerini.gr",
 "d": "2026-12-10",
 "k": "news",
 "c": [
@@ -42127,14 +42127,25 @@
 }
 ],
 "founded": 2019,
-"news": [],
+"news": [
+{
+"t": "How to win your first customers in robotics",
+"u": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
+"s": "The Robot Report",
+"d": "2026-12-17",
+"k": "news",
+"c": [
+"c-chef-robotics"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2025-03",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.0
 }
 },
 {
@@ -57217,6 +57228,16 @@
 "news": [
 {
 "t": "SYNOPSYS INC filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/0001193125-26-500401-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-17",
+"k": "filing",
+"c": [
+"c-synopsys"
+]
+},
+{
+"t": "SYNOPSYS INC filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/0001193125-26-496038-index.htm",
 "s": "SEC EDGAR",
 "d": "2026-12-14",
@@ -57244,10 +57265,10 @@
 "val_usd": null,
 "round_ym": "2026-08",
 "activity": {
-"n30": 2,
-"n90": 2,
+"n30": 3,
+"n90": 3,
 "deals90": 0,
-"score": 2.62
+"score": 4.12
 }
 },
 {
