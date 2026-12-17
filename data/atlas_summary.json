@@ -76,7 +76,7 @@
    "tag": "Who sells robot data",
    "color": "acc",
    "main": {
-    "value": "378",
+    "value": "390",
     "label": "Companies and open datasets producing data for robot learning",
     "source": "Physical AI Atlas · robot data directory",
     "url": "https://jiaqian-janelle.github.io/MARKET/#robotdata"
@@ -86,32 +86,32 @@
     "rows": [
      {
       "k": "Open datasets: egocentric and human video",
-      "v": "98",
+      "v": "99",
       "pct": 100,
       "hi": true
      },
      {
       "k": "Open datasets",
-      "v": "68",
-      "pct": 69,
+      "v": "75",
+      "pct": 76,
       "hi": false
      },
      {
       "k": "Simulation benchmarks with demonstrations",
       "v": "43",
-      "pct": 44,
+      "pct": 43,
       "hi": false
      },
      {
       "k": "Open datasets: simulation and synthetic",
-      "v": "31",
-      "pct": 32,
+      "v": "34",
+      "pct": 34,
       "hi": false
      },
      {
       "k": "Egocentric video",
       "v": "26",
-      "pct": 27,
+      "pct": 26,
       "hi": false
      }
     ]
@@ -119,7 +119,7 @@
    "foot": [
     {
      "k": "Hours published",
-     "v": "413k",
+     "v": "430k",
      "url": "https://jiaqian-janelle.github.io/MARKET/#robotdata"
     },
     {

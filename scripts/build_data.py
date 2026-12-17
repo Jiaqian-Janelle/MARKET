@@ -538,10 +538,18 @@ if _rd.exists():
                 _r['license'] = _x['license']
             _have = {s['url'] for s in _r.get('sources', [])}
             _r['sources'] = _r.get('sources', []) + [s for s in _x.get('sources', []) if s['url'] not in _have]
+    # records found after the last census export (same whitelist and gate)
+    _rx = ROOT / 'data' / 'source' / 'robot_data_extra.json'
+    if _rx.exists():
+        _ids = {r['id'] for r in _rdd.get('records', [])}
+        _rdd['records'] += [r for r in json.loads(_rx.read_text()).get('records', []) if r['id'] not in _ids]
     _bad = _crd.check(_rdd)
     if _bad:
         raise SystemExit('robot_data_public.json failed the public gate:\n' + '\n'.join(_bad))
     out['robotdata'] = _rdd
+    _ro = ROOT / 'data' / 'source' / 'robot_data_overview.json'
+    if _ro.exists():
+        out['rdoverview'] = json.loads(_ro.read_text())
 (ROOT / 'data').mkdir(exist_ok=True)
 json.dump(out, open(ROOT / 'data' / 'atlas.json', 'w'), ensure_ascii=False, indent=0)
 import sys as _s2; _s2.path.insert(0, str(ROOT / 'scripts')); import atlas_summary as _as

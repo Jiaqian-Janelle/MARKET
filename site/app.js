@@ -49,7 +49,7 @@ function boot(data) {
   A.investors.forEach(i => { i.type = 'investor'; byId[i.id] = i; });
   A.corporates.forEach(k => { k.type = 'corporate'; byId[k.id] = k; });
   A.edges.forEach(e => { (adj[e.s] = adj[e.s] || []).push(e); (adj[e.t] = adj[e.t] || []).push(e); });
-  renderHero(); renderNews(); renderTerminal(); renderMarketState(); renderAnalysis(); renderPredict(); renderRobotData(); renderTalent(); renderLearn(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
+  renderHero(); renderNews(); renderTerminal(); renderMarketState(); renderAnalysis(); renderPredict(); renderRobotData(); renderDataOverview(); renderTalent(); renderLearn(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
   route();  // show the right view first, so the graph is only fitted when it is visible
   initGraph();
   window.addEventListener('hashchange', () => { route(); if (location.hash === '#about') window.scrollTo(0, 0); });
@@ -57,10 +57,10 @@ function boot(data) {
 }
 
 // ---------- routing ----------
-const VIEWS = ['terminal', 'analysis', 'exchange', 'predict', 'robotdata', 'talent', 'learn', 'explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
+const VIEWS = ['terminal', 'analysis', 'exchange', 'predict', 'robotdata', 'dataov', 'talent', 'learn', 'explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
 function route() {
   let v = (location.hash || '#terminal').slice(1);
-  if (!VIEWS.includes(v) || (v === 'robotdata' && !A.robotdata)) v = 'terminal';
+  if (!VIEWS.includes(v) || (v === 'robotdata' && !A.robotdata) || (v === 'dataov' && !A.rdoverview)) v = 'terminal';
   VIEWS.forEach(x => { const el = document.getElementById('v-' + x); if (el) el.hidden = x !== v; });
   document.querySelectorAll('nav.tabs a').forEach(a => a.setAttribute('aria-current', a.dataset.v === v ? 'page' : 'false'));
   if (v === 'exchange') { const f = document.getElementById('xc-frame'); if (f && !f.getAttribute('src')) f.setAttribute('src', 'exchange.html'); }
@@ -149,6 +149,45 @@ function renderRobotData() {
     $('#rd-models').innerHTML = M.slice().sort((a, b) => String(b.released).localeCompare(String(a.released)) || a.model.localeCompare(b.model)).map(m => `<tr><td><span class="cname">${esc(m.model)}</span></td><td>${esc(m.org || '')}</td><td>${esc(m.released || '')}</td>${DT.map(t => `<td class="c">${m.data_types.includes(t) ? '●' : ''}</td>`).join('')}</tr>`).join('');
     $('#rd-models-src').innerHTML = `Source: <a href="${esc(M[0].source.url)}" target="_blank" rel="noopener">${esc(M[0].source.title)} ↗</a>`;
   }
+}
+
+// ---------- robot data overview (public facts with sources) ----------
+function renderDataOverview() {
+  const O = A.rdoverview, R = A.robotdata; if (!O || !R) return;
+  document.querySelector('nav.tabs a[data-v="dataov"]').hidden = false;
+  const L = R.records || [];
+  const fmtN = n => n == null ? '—' : n >= 1e6 ? (n / 1e6).toFixed(1) + 'M' : n >= 1e4 ? Math.round(n / 1e3) + 'k' : n >= 1e3 ? (n / 1e3).toFixed(1) + 'k' : String(Math.round(n * 10) / 10);
+  const srcA = s => [].concat(s || []).map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.title)}">${esc(x.title.replace(/\s*\(.*?\)\s*$/, ''))} ↗</a>`).join('<br>');
+  const byName = {}; L.forEach(r => { byName[r.name.toLowerCase()] = r; });
+  const find = n => byName[n.toLowerCase()] || L.find(r => r.name.toLowerCase().startsWith(n.toLowerCase()));
+  const rlink = r => r && (r.open_url || r.website || ((r.sources || [])[0] || {}).url);
+  const nameLink = n => { const r = find(n), u = rlink(r); return u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>` : esc(n); };
+  $('#dv-asof').textContent = O.as_of; $('#dv-lede').textContent = O.lede;
+  // 1 composition
+  const lay = O.layers.map(l => { const rs = L.filter(r => l.cats.includes(r.category)); return Object.assign({ n: rs.length, h: rs.reduce((a, r) => a + (r.hours || 0), 0), e: rs.reduce((a, r) => a + (r.episodes || 0), 0) }, l); });
+  const mh = Math.max(...lay.map(l => l.h), 1);
+  $('#dv-kpis').innerHTML = [[L.length, 'companies and datasets in the directory'], [lay.filter(l => l.key !== 'infra').reduce((a, l) => a + l.n, 0), 'data sources across four layers'], [O.formats.length, 'common file formats'], [O.robots.length, 'robot designs profiled'], [O.mixes.length, 'model training mixes traced']].map(([v, k]) => `<div class="kpi"><div class="v mono">${esc(v)}</div><div class="k">${esc(k)}</div></div>`).join('');
+  $('#dv-layers').innerHTML = lay.map(l => `<div class="dv-layer dv-${l.key}"><div class="dv-lh"><h3>${esc(l.name)}</h3><div class="rd-st"><span><b>${l.n}</b> listed</span>${l.h ? `<span><b>${fmtN(l.h)}</b> hours published</span>` : ''}${l.e ? `<span><b>${fmtN(l.e)}</b> episodes published</span>` : ''}</div></div>`
+    + (l.key !== 'infra' ? `<div class="bt dv-bar"><i style="width:${Math.max(l.h / mh * 100, l.h ? 1 : 0)}%"></i></div>` : '')
+    + `<dl class="dv-gl"><dt>Gives</dt><dd>${esc(l.gives)}</dd><dt>Missing</dt><dd>${esc(l.lacks)}</dd><dt>Examples</dt><dd>${l.eg.split(', ').map(nameLink).join(', ')}</dd></dl></div>`).join('');
+  // 2 structure
+  $('#dv-tree').innerHTML = O.structure.levels.map(([k, d], i) => `<div class="dv-lv" style="margin-left:${i * 18}px"><b>${esc(k)}</b><span>${esc(d)}</span></div>`).join('');
+  $('#dv-streams').innerHTML = O.structure.streams.map(([k, d, e]) => `<tr><td><span class="cname">${esc(k)}</span></td><td>${esc(d)}</td><td class="note">${esc(e)}</td></tr>`).join('');
+  $('#dv-struct-src').innerHTML = 'Sources: ' + O.structure.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a>`).join(' · ');
+  // 3 formats
+  $('#dv-formats').innerHTML = O.formats.map(f => `<tr><td><span class="cname">${esc(f.name)}</span></td><td style="min-width:260px">${esc(f.layout)}</td><td class="note">${esc(f.video)}</td><td style="min-width:200px">${esc(f.used_by)}</td><td class="note">${srcA(f.src)}</td></tr>`).join('');
+  // 4 relations
+  $('#dv-derived').innerHTML = O.derived.map(([a, rel, b, s]) => `<tr><td><span class="cname">${nameLink(a)}</span></td><td class="note">${esc(rel)}</td><td>${esc(b)}</td><td class="note">${srcA(s)}</td></tr>`).join('');
+  const ds = {}; O.mixes.forEach(m => m.uses.forEach(u => { ds[u] = (ds[u] || 0) + 1; }));
+  const rows = Object.entries(ds).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  $('#dv-mix').innerHTML = `<thead><tr><th>Dataset</th><th class="c">Mixes</th>${O.mixes.map(m => `<th class="c dv-mh"><a href="${esc(m.src.url)}" target="_blank" rel="noopener" title="${esc(m.src.title)}">${esc(m.model)}</a></th>`).join('')}</tr></thead><tbody>`
+    + rows.map(([d, n]) => `<tr><td>${nameLink(d)}</td><td class="c mono">${n}</td>${O.mixes.map(m => `<td class="c">${m.uses.includes(d) ? '●' : ''}</td>`).join('')}</tr>`).join('') + '</tbody>';
+  // 5 measures
+  $('#dv-desc').innerHTML = O.descriptors.map(([k, d, e, s]) => `<tr><td><span class="cname">${esc(k)}</span></td><td>${esc(d)}</td><td>${esc(e)}</td><td class="note">${srcA(s)}</td></tr>`).join('');
+  $('#dv-bench').innerHTML = O.benchmarks.map(([n, t]) => { const r = find(n), u = rlink(r); return `<tr><td><span class="cname">${esc(n)}</span></td><td>${esc(t || (r && r.one_line) || 'See the benchmark page')}</td><td class="note">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">Open ↗</a>` : n === 'ABC-Eval' ? srcA(O.benchmark_src) : '—'}</td></tr>`; }).join('');
+  // 6 robots and methods
+  $('#dv-robots').innerHTML = O.robots.map(r => `<tr><td><span class="cname">${esc(r.robot)}</span></td><td>${esc(r.type)}</td><td>${esc(r.arms)}</td><td>${esc(r.hand)}</td><td>${r.datasets.split(', ').map(x => nameLink(x.replace(/\s*\(sim\)$/, '')) + (/\(sim\)$/.test(x) ? ' <span class="note">sim</span>' : '')).join(', ')}</td><td class="note">${srcA(r.src)}</td></tr>`).join('');
+  $('#dv-methods').innerHTML = O.methods.map(([k, d, e, s]) => `<div class="rd-ovc"><h3>${esc(k)}</h3><p class="rd-inc">${esc(d)}</p><div class="rg">${e.split(', ').map(x => nameLink(x.replace(/ on .*$/, '')) + (/ on /.test(x) ? esc(x.slice(x.indexOf(' on '))) : '')).join(', ')} · ${srcA(s)}</div></div>`).join('');
 }
 
 // ---------- hero ----------

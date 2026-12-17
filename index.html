@@ -21,6 +21,7 @@
     <a href="#investors" data-v="investors">Investors</a>
     <a href="#talent" data-v="talent">Talent</a>
     <a href="#robotdata" data-v="robotdata" hidden>Robot data</a>
+    <a href="#dataov" data-v="dataov" hidden>Data overview</a>
     <a href="#learn" data-v="learn">Learn</a>
     <a href="#pro" data-v="pro">Pro</a>
   </nav>
@@ -195,6 +196,33 @@
   </table></div>
 </section>
 
+<section class="view" id="v-dataov" aria-label="Robot data overview" hidden>
+  <div class="prose"><div class="eyebrow">Robot data overview · updated <span id="dv-asof"></span></div>
+  <h2>How robot-learning data is built</h2>
+  <p class="muted" id="dv-lede"></p></div>
+  <div class="kpis small" id="dv-kpis"></div>
+  <div class="panel dv-p"><div class="p-head"><h2>1 · Composition</h2><span class="note">where the data comes from · counts and published hours from the <a href="#robotdata">directory</a></span></div>
+    <div class="dv-layers" id="dv-layers"></div></div>
+  <div class="panel dv-p"><div class="p-head"><h2>2 · Data structure</h2><span class="note">how one dataset is laid out, from release down to each recorded step</span></div>
+    <div class="dv-tree" id="dv-tree"></div>
+    <div class="tbl-wrap"><table class="dense"><thead><tr><th>Stream</th><th>What it holds</th><th>Examples</th></tr></thead><tbody id="dv-streams"></tbody></table></div>
+    <p class="note dv-src" id="dv-struct-src"></p></div>
+  <div class="panel dv-p"><div class="p-head"><h2>3 · Formats</h2><span class="note">the file formats that carry it</span></div>
+    <div class="tbl-wrap"><table class="dense"><thead><tr><th>Format</th><th>Layout on disk</th><th>Video</th><th>Used by</th><th>Source</th></tr></thead><tbody id="dv-formats"></tbody></table></div></div>
+  <div class="panel dv-p"><div class="p-head"><h2>4 · How datasets connect</h2><span class="note">datasets built from other datasets, and which datasets published model mixes train on</span></div>
+    <div class="tbl-wrap"><table class="dense"><thead><tr><th>Dataset</th><th>Relation</th><th>To</th><th>Source</th></tr></thead><tbody id="dv-derived"></tbody></table></div>
+    <h3 class="dv-h3">Datasets in published training mixes</h3>
+    <div class="tbl-wrap"><table class="dense dv-mx" id="dv-mix"></table></div>
+    <p class="note dv-src">A dot means the model's report names the dataset in its training data. Click a model for its report.</p></div>
+  <div class="panel dv-p"><div class="p-head"><h2>5 · How it is measured</h2><span class="note">what each dataset publishes about itself, and the benchmarks that test policies trained on it</span></div>
+    <div class="tbl-wrap"><table class="dense"><thead><tr><th>Measure</th><th>What is reported</th><th>Example</th><th>Source</th></tr></thead><tbody id="dv-desc"></tbody></table></div>
+    <h3 class="dv-h3">Policy benchmarks that ship demonstrations</h3>
+    <div class="tbl-wrap"><table class="dense"><thead><tr><th>Benchmark</th><th>What it measures</th><th>Link</th></tr></thead><tbody id="dv-bench"></tbody></table></div></div>
+  <div class="panel dv-p"><div class="p-head"><h2>6 · Robots and collection methods</h2><span class="note">the hardware that records the data decides which streams a dataset can contain</span></div>
+    <div class="tbl-wrap"><table class="dense"><thead><tr><th>Robot</th><th>Type</th><th>Arms</th><th>End effector</th><th>Datasets recorded on it</th><th>Source</th></tr></thead><tbody id="dv-robots"></tbody></table></div>
+    <h3 class="dv-h3">How demonstrations are collected</h3>
+    <div class="dv-methods" id="dv-methods"></div></div>
+</section>
 <section class="view" id="v-robotdata" aria-label="Robot data" hidden>
   <div class="prose"><div class="eyebrow">Robot data directory · updated <span id="rd-asof"></span></div>
   <h2>Who produces data for robot learning</h2>
