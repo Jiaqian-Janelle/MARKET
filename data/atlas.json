@@ -118201,7 +118201,7 @@
 ],
 "rdoverview": {
 "as_of": "2026-12-17",
-"lede": "How robot-learning data is put together: where it comes from, how a dataset is laid out on disk, which formats carry it, how datasets and policies are measured, and which robots record it. Counts are summed from our directory of companies and datasets. The directory itself is shared on request.",
+"lede": "How robot-learning data is put together: where it comes from, how a dataset is laid out on disk, which formats carry it, how datasets and policies are measured, and which robots record it. Counts come from our private census of companies and datasets and from a structure scan of Hugging Face. Names are shared on request.",
 "layers": [
 {
 "key": "real",
@@ -118232,11 +118232,18 @@
 "eg": "Ego4D, EgoDex"
 },
 {
-"key": "infra",
-"name": "Assets, platforms and marketplaces",
-"gives": "3D objects and scenes, tooling to store and label data, places to buy and sell it",
-"lacks": "Not training data on its own",
-"eg": "Objaverse"
+"key": "mixed",
+"name": "Mixed sources",
+"gives": "Releases that combine several of the layers above",
+"lacks": "Each part has to be read on its own terms",
+"eg": "Mixed real and handheld releases"
+},
+{
+"key": "unclassified",
+"name": "Being classified",
+"gives": "Datasets added in the latest sweep, now being assigned to a layer",
+"lacks": "Layer not yet confirmed",
+"eg": "—"
 }
 ],
 "structure": {
@@ -118636,109 +118643,148 @@ null
 ],
 "counts": {
 "as_of": "2026-12-17",
-"total": 390,
-"companies": 81,
-"open_datasets": 309,
-"hours": 430305,
-"regions": 8,
+"datasets": 883,
+"distinct_datasets": 780,
+"companies": 676,
+"robots": 78,
+"hours": null,
+"hours_note": "Hours are being deduplicated and checked against primary sources. Pooled datasets that repeat other datasets are counted once. Totals are published after that check.",
 "layers": [
 {
 "key": "real",
-"n": 97,
-"h": 46731,
-"e": 11858279
+"n": 205
 },
 {
 "key": "handheld",
-"n": 41,
-"h": 40094,
-"e": 9682416
+"n": 40
 },
 {
 "key": "sim",
-"n": 89,
-"h": 7834,
-"e": 3174042
+"n": 126
 },
 {
 "key": "ego",
-"n": 125,
-"h": 335647,
-"e": 38473845
+"n": 101
 },
 {
-"key": "infra",
-"n": 38,
-"h": 0,
-"e": 0
+"key": "mixed",
+"n": 5
+},
+{
+"key": "unclassified",
+"n": 303
 }
 ],
-"categories": [
+"scan": {
+"repos": 5655,
+"readable": 5526,
+"gated": 118,
+"errors": 11,
+"formats": [
 [
-"Open egocentric datasets",
-99
+"LeRobot",
+4867
 ],
 [
-"Open real-robot datasets",
-75
+"Other Parquet",
+336
 ],
 [
-"Simulation benchmarks",
-43
+"Other",
+85
 ],
 [
-"Open simulation datasets",
-34
+"Not recognised",
+70
 ],
 [
-"Egocentric video companies",
-26
+"Archive files",
+52
 ],
 [
-"Open handheld datasets",
-26
+"Video only",
+48
 ],
 [
-"3D assets",
-18
+"HDF5",
+47
 ],
 [
-"Platforms and annotation",
-17
+"RLDS",
+9
 ],
 [
-"Teleop and data factories",
-14
-],
-[
-"Wearables and mocap",
+"Zarr",
 8
 ],
 [
-"Open motion and touch",
-7
-],
-[
-"Grasp datasets",
-7
-],
-[
-"Simulation companies",
-5
-],
-[
-"In-house labs",
-5
-],
-[
-"China data factories",
-3
-],
-[
-"Marketplaces",
-3
+"MCAP",
+4
 ]
+],
+"lerobot_versions": [
+[
+"v3.0",
+3640
+],
+[
+"v2.1",
+1136
+],
+[
+"v2.0",
+86
+],
+[
+"Other or missing",
+5
 ]
+],
+"robot_types": [
+[
+"SO-100 follower (so_follower)",
+1366
+],
+[
+"AgileX (agilex)",
+283
+],
+[
+"SO-101 follower (so101_follower)",
+246
+],
+[
+"Franka (franka)",
+201
+],
+[
+"OpenArms follower (openarms_follower)",
+185
+],
+[
+"Panda (panda)",
+128
+],
+[
+"YAM (yam)",
+107
+],
+[
+"Cross-embodiment (cross_embodiment)",
+90
+],
+[
+"AgileX Cobot Magic (agilex_cobot_decoupled_magic)",
+83
+],
+[
+"Grabette (grabette)",
+70
+]
+],
+"no_robot_type": 825,
+"method": "Read on 2026-12-17 from each repository's file list and meta/info.json on Hugging Face, without downloading the data. Robot types are as each uploader wrote them."
+}
 },
 "access": "https://repererobotics.com/#contact"
 }

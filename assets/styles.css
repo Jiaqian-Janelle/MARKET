@@ -491,3 +491,8 @@ header.bar .wrap{flex-wrap:nowrap}
 .dv-p table.dense td{white-space:normal}
 .dv-p table.dense td .cname{white-space:normal}
 .dv-mx td:first-child{white-space:nowrap}
+.dv-scan{border:1px solid var(--line);border-radius:8px;background:var(--sunk);padding:12px 14px;display:grid;gap:10px}
+.dv-scan-h{display:flex;flex-direction:column;gap:2px}
+.dv-scan-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.dv-unclassified{--c:#5b6672} .dv-mixed{--c:#d28e05}
+.dv-scan .bv{min-width:104px;white-space:nowrap;text-align:right}
