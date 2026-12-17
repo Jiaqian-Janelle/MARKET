@@ -1,0 +1,35 @@
+name: daily-prices
+# Daily closing prices for the listed companies in the Atlas, appended to data/history/prices/ (the price database)
+# and summarised in data/prices.json for the Exchange. Runs after the US close on weekdays, with a backup run.
+on:
+  schedule:
+    - cron: '41 22 * * 1-5'   # 22:41 UTC, after the US close
+    - cron: '13 3 * * 2-6'    # backup, also picks up Asian closes of the next session
+  workflow_dispatch: {}
+  push:
+    branches: [prices-test]
+    paths: [scripts/collect/prices.py, .github/workflows/prices.yml]
+permissions:
+  contents: write
+concurrency:
+  group: collect
+  cancel-in-progress: false
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Collect prices
+        run: python3 scripts/collect/prices.py
+      - name: Commit
+        run: |
+          git config user.name "atlas-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/prices.json data/history/prices || true
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "data: daily prices $(date -u +%F)"
+          git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" || true
+          git push origin HEAD:"${GITHUB_REF_NAME}"
