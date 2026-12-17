@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-17",
 "audit_as_of": "2026-12-17T18:05:46Z",
-"refreshed": "2026-12-17T17:23:56Z",
+"refreshed": "2026-12-17T21:28:46Z",
 "reviewed": "2026-12-06",
-"events": 420,
+"events": 421,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,16 @@
 }
 ],
 "feed": [
+{
+"t": "MICRON TECHNOLOGY INC filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-17",
+"k": "filing",
+"c": [
+"c-micron-technology"
+]
+},
 {
 "t": "How to win your first customers in robotics",
 "u": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
@@ -3277,16 +3287,6 @@
 "t": "West Ferris hosting LEGO League robot challenge event : My North Bay Now",
 "u": "https://www.mynorthbaynow.com/121120/news/education/west-ferris-hosting-lego-league-robot-challenge-event/",
 "s": "mynorthbaynow.com",
-"d": "2026-12-10",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "8 Most Ambitious Game Boy JRPGs",
-"u": "https://www.dualshockers.com/most-ambitious-game-boy-jrpgs/",
-"s": "dualshockers.com",
 "d": "2026-12-10",
 "k": "news",
 "c": [
@@ -57778,7 +57778,18 @@
 }
 ],
 "founded": 1978,
-"news": [],
+"news": [
+{
+"t": "MICRON TECHNOLOGY INC filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-17",
+"k": "filing",
+"c": [
+"c-micron-technology"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:MU",
 "parent": "",
@@ -57787,10 +57798,10 @@
 "val_usd": null,
 "round_ym": "2026-09",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.5
 }
 },
 {
