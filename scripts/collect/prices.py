@@ -25,9 +25,13 @@ CCY = {'us': 'USD', 'hk': 'HKD', 'jp': 'JPY', 'uk': 'GBP', 'de': 'EUR'}
 
 
 def stooq_symbols(tv):
+    tv = tv.split('·')[0].split(',')[0].strip()
     if ':' not in tv:
         return []
     ex, code = tv.split(':', 1)
+    ex, code = ex.strip(), code.strip()
+    if not code.replace('.', '').replace('-', '').isalnum():
+        return []
     sfx = SUFFIX.get(ex.upper())
     if not sfx:
         return []
@@ -80,7 +84,7 @@ def run():
         for s in syms:
             try:
                 rows, head = fetch(s, 20 if len(old) > 200 else BACKFILL_DAYS)
-            except (urllib.error.URLError, TimeoutError, OSError) as err:
+            except Exception as err:  # any one ticker failing must not stop the run
                 head, rows = repr(err)[:120], []
             if len(rows) >= 5:
                 got = (s, rows)
