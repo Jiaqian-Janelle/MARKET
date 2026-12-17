@@ -39,11 +39,11 @@
 ],
 "meta": {
 "title": "Physical AI Atlas",
-"as_of": "2026-12-16",
-"audit_as_of": "2026-12-16T21:26:19Z",
-"refreshed": "2026-12-16T22:56:40Z",
+"as_of": "2026-12-17",
+"audit_as_of": "2026-12-17T01:09:22Z",
+"refreshed": "2026-12-17T02:14:16Z",
 "reviewed": "2026-12-06",
-"events": 396,
+"events": 400,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -1263,6 +1263,36 @@
 }
 ],
 "feed": [
+{
+"t": "Dexterity raises $95M as it tests trailer loading robots",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXZselJzTDFFM0I5ZzAtX3o0T0VPMlRKcHZabGlvaTQ0NUFvQ0VYVEN5ZWNvVHh2S2pFcE1qVUxUWTd0cFRDOTlmeVlqb0dKUFlfTkxRaHpPb0ladjY0XzR4UUFGdUNCTHdYNWl5aVdCWHVRaWNrZzh4c2NBbzN6UVFnekJqd3FYV0w4?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "funding",
+"c": [
+"c-dexterity"
+]
+},
+{
+"t": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B",
+"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaG04OWViZE8wcW9OVEZJUHg4cFJJQ3hwQ2E4RXFYb3EwSnQ4WUo0MEtPWHpyZzdXcnIwLVVVMDR4NERiWmNuczV5YmtqN2FDTF9iVU4wTXhEVUk4Y3p5ZDFDT05kTjU2LWpZU3RpSmJNdXRuN3N4OTljR0Z0RHM0WkNDeFlrS0ZvaDlucFJON3RHcDFKOHhwMjJlcUVBRWtobzI0ZVNRZmQ1alE1Q2FIUnhDT3FLOHhFUm1wMjlZQ2JQMURiVk9vek9sR3I?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": [
+"c-physical-intelligence"
+]
+},
+{
+"t": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
+"u": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+"s": "The Robot Report",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-agility-robotics"
+]
+},
 {
 "t": "Pudu Robotics to debut humanoid robots at CES 2027",
 "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFVBZm9UUFRLMTRyRWl2M2p4X0tLbkt2aHctYUJBcFgwcmhnalhsdDMzaURPZkVFYW9lcUI1M3JBbkFfUzJzY3BJM29QUFptUU9VWVZRdmJKUEhsSnZ4QTh3V2xieGpPZ0U5YjFlSnk3dHhfWkp6dnl4TTNPaU43a2tKZVhQcDY1OXp0a0tkZEZnRHVYdFhrbGVVOEUyX2c?oc=5",
@@ -3260,36 +3290,6 @@
 "s": "Google News",
 "d": "2026-12-10",
 "k": "ma",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Drone Maker Tekever Valued at $6.4 Billion After $580 Million Series D Round",
-"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSWtMV0ZfeGQ3T3ZZSXE4NkFDTkx2SXlsWkZvUGJGaDNadW9LSE1nbzNGd0lrUDJqQ1hIUHZqOWRXY3hVdjU3bERxcnpQcUpGcDZSenJZX00xUzh3M1pfOGQ1c01MdGRGU1YwRlB0NENoNk4xeG9WLUNxVFU0UDF0cERiNA?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "funding",
-"c": [
-"c-tekever"
-]
-},
-{
-"t": "Auterion raises $150M at a reported $1.75B valuation to unify military drones on one open platform",
-"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelBsMVo3RWlCOWtFaFV6VFAtTS1GamZMU1hlTm1fUjdwbUdKV19ycWd6UmVWOVhndFIzVjdtRGVHZzZQRjl2dDZfY1RxNk9uTHFFMnhFQ1BFWGg4cHozNDJyR2NPVUVZRWxPa3FxMUxEbjRxMXhweEZXQ3BzS0ZmUE5ncFBvMlk1blJMck5OMDhHZEhvMGNRaHJWNzRSelNfTnlyNTQtclpqcmhGM2prWElaQ2VFS283bEYxRTMzVDRGUnM?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "funding",
-"c": [
-"c-auterion"
-]
-},
-{
-"t": "Robotics funding hit $4.05 billion in November as humanoid prices remain opaque",
-"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeHpla1gzMnUtZVR1NVFjNWpUZ0sxNmZ5YXJuTGtscmtXNy1nS1hXNnNEcmpoMXBiTGVfbEVQd2YyTG5zZnVBYWRMYmRhSVUyZjhVeGN6MVBrRlprMHdrOXZFZi04ZXAtRldiT2FKdHNhUUtpcXphRXdmM0RtN3NmQU9NUV9CVFJWVDFiNXVoV3laUWIyR2puaE5OWEhGaDkza2xWOFlwdkxUeG1PSHZ2Q2dPVzVKWUc3TGg3aG8ybXB2U0JZQXo0MXc4OGZ5a2Ut?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "funding",
 "c": [
 "c-humanoid-skl-robotics"
 ]
@@ -23331,7 +23331,7 @@
 },
 "audit": {
 "cik": 1045810,
-"fetched": "2026-12-16T21:25:49Z",
+"fetched": "2026-12-17T01:08:46Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -23470,10 +23470,10 @@
 "val_usd": null,
 "round_ym": "2025-08",
 "activity": {
-"n30": 17,
+"n30": 16,
 "n90": 23,
 "deals90": 8,
-"score": 28.17
+"score": 27.52
 }
 },
 {
@@ -23540,7 +23540,7 @@
 },
 "audit": {
 "cik": 804328,
-"fetched": "2026-12-16T21:25:50Z",
+"fetched": "2026-12-17T01:08:47Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/0000804328-26-000128-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=804328&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -23647,7 +23647,7 @@
 "n30": 2,
 "n90": 6,
 "deals90": 4,
-"score": 3.98
+"score": 3.89
 }
 },
 {
@@ -24087,7 +24087,7 @@
 },
 "audit": {
 "cik": 1816581,
-"fetched": "2026-12-16T21:25:50Z",
+"fetched": "2026-12-17T01:08:47Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026013313/0001628280-26-013313-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1816581&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -24216,7 +24216,7 @@
 "n30": 34,
 "n90": 34,
 "deals90": 1,
-"score": 34.18
+"score": 33.4
 }
 },
 {
@@ -24369,7 +24369,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 4.12
+"score": 4.03
 }
 },
 {
@@ -24516,7 +24516,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 1.57
+"score": 1.54
 }
 },
 {
@@ -24662,7 +24662,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.4
+"score": 3.32
 }
 },
 {
@@ -24909,7 +24909,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.81
+"score": 0.79
 }
 },
 {
@@ -25457,7 +25457,7 @@
 "n30": 98,
 "n90": 99,
 "deals90": 2,
-"score": 94.85
+"score": 92.68
 }
 },
 {
@@ -25539,7 +25539,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.49
+"score": 2.44
 }
 },
 {
@@ -25694,7 +25694,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.81
+"score": 0.79
 },
 "key_people": [
 {
@@ -26471,7 +26471,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.72
+"score": 0.71
 }
 },
 {
@@ -26746,7 +26746,7 @@
 "n30": 11,
 "n90": 11,
 "deals90": 11,
-"score": 27.63
+"score": 27.0
 },
 "key_people": [
 {
@@ -27140,6 +27140,16 @@
 "founded": 2024,
 "news": [
 {
+"t": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B",
+"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaG04OWViZE8wcW9OVEZJUHg4cFJJQ3hwQ2E4RXFYb3EwSnQ4WUo0MEtPWHpyZzdXcnIwLVVVMDR4NERiWmNuczV5YmtqN2FDTF9iVU4wTXhEVUk4Y3p5ZDFDT05kTjU2LWpZU3RpSmJNdXRuN3N4OTljR0Z0RHM0WkNDeFlrS0ZvaDlucFJON3RHcDFKOHhwMjJlcUVBRWtobzI0ZVNRZmQ1alE1Q2FIUnhDT3FLOHhFUm1wMjlZQ2JQMURiVk9vek9sR3I?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": [
+"c-physical-intelligence"
+]
+},
+{
 "t": "Physical Intelligence raises $1.5B at $20.6B to build robot brains",
 "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGFWdGJHOFA0eGtSY0k2cFRpcVlxNWU0SF9LaXEzV196S1pyMW9JUGo0UDFseWczSmZod3B5MTBEM3NNRmY5MExYcWliWUIzZDFOa3hjUFAzajA4YXJBTkZCNzRubWI5bzVmMXlIRE5VMHlxaXU0bk9LT2p5bUV1d1duSDhnbFJxZ2pEekhPTW9XYVVXZXY0ekhWYldYUHc?oc=5",
 "s": "Google News",
@@ -27202,10 +27212,10 @@
 "val_usd": 5600000000.0,
 "round_ym": "2026-05",
 "activity": {
-"n30": 4,
-"n90": 5,
-"deals90": 3,
-"score": 10.15
+"n30": 5,
+"n90": 6,
+"deals90": 4,
+"score": 12.85
 }
 },
 {
@@ -27717,6 +27727,16 @@
 ]
 },
 {
+"t": "Genesis AI Raises $500M Series A: Glove-Trained Robot Hands Last Only Weeks",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNm5qdE4yRkd0VnlHMWx2ZkJPaS16R0tTMmNwUWY2WmtndkhRcmI1VEdVQnAzWDBydTJtWkVyT24zamxDaDdia2RmdlFadUt0VWkxbTVnc0l1ei1TZzg1clBoVmtleGdkM00waklkNFRxOG9pVDRMNVlNYTc2NE80YXRNRUdTVWNJby0zdXktNkFGSm03Yno3TGZMcG9xZjdiUlM5VzdZSUVYTGN2QXRjYmdDZGloV1JOSGhFN2FjVndsX00x?oc=5",
+"s": "Google News",
+"d": "2026-11-18",
+"k": "funding",
+"c": [
+"c-genesis-ai"
+]
+},
+{
 "t": "Genesis AI raises $500M to deploy glove-wearing robots",
 "u": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/",
 "s": "TechCrunch Robotics",
@@ -27766,25 +27786,15 @@
 "c": [
 "c-genesis-ai"
 ]
-},
-{
-"t": "Exclusive | Genesis AI, a Robotics Startup, Raises $500 Million",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTWFFQXhWNzlaWHRMZ2E5dWdTY0pIa2dVci0wa0VETFVvZXRzS2Z3Vm9uenBueTdiNFVpQmxXTHBGUm1IS04tdEJuaTJKY0hoVHhsSWVhOGNFeUcyc09LSlV3aG05bzMycGZDa29JM3hvRFp1bm1UV1ZLblBFdzBMdVdMSzh4Zlk3M1drZm8tNUIyQ00?oc=5",
-"s": "Google News",
-"d": "2026-11-17",
-"k": "funding",
-"c": [
-"c-genesis-ai"
-]
 }
 ],
 "val_usd": 3000000000.0,
 "round_ym": "2025-07",
 "activity": {
-"n30": 10,
-"n90": 10,
-"deals90": 10,
-"score": 15.61
+"n30": 11,
+"n90": 11,
+"deals90": 11,
+"score": 16.79
 },
 "key_people": [
 {
@@ -28243,7 +28253,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.17
+"score": 2.12
 }
 },
 {
@@ -28463,7 +28473,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 2,
-"score": 1.78
+"score": 1.74
 }
 },
 {
@@ -28611,7 +28621,7 @@
 "core_tech": "AI-trained pose estimation, auto-generated collision-free motion planning and real-time force and torque sensor-based control for industrial robots.",
 "audit": {
 "cik": 1652044,
-"fetched": "2026-12-16T21:25:50Z",
+"fetched": "2026-12-17T01:08:48Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/0001652044-26-000018-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -28671,7 +28681,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.43
+"score": 0.42
 }
 },
 {
@@ -28973,7 +28983,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.44
+"score": 3.36
 },
 "key_people": [
 {
@@ -29250,7 +29260,7 @@
 },
 "audit": {
 "cik": 1318605,
-"fetched": "2026-12-16T21:25:51Z",
+"fetched": "2026-12-17T01:08:49Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/0001628280-26-003952-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1318605&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -29382,6 +29392,16 @@
 "region": "us",
 "news": [
 {
+"t": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
+"u": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+"s": "The Robot Report",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-agility-robotics"
+]
+},
+{
 "t": "Agility Robotics, Inc. filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/0001437749-26-040038-index.htm",
 "s": "SEC EDGAR",
@@ -29450,18 +29470,6 @@
 "c": [
 "c-agility-robotics"
 ]
-},
-{
-"t": "Video Friday: Room-Scale Cable-Driven Home Robot Tidies Up",
-"u": "https://spectrum.ieee.org/video-friday-home-cable-robot",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-11-06",
-"k": "news",
-"c": [
-"c-agility-robotics",
-"c-dusty-robotics",
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "ticker": {
@@ -29472,10 +29480,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 7,
-"n90": 9,
+"n30": 8,
+"n90": 10,
 "deals90": 6,
-"score": 18.78
+"score": 19.33
 }
 },
 {
@@ -29610,7 +29618,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.71
+"score": 0.69
 },
 "key_people": [
 {
@@ -29994,7 +30002,7 @@
 "n30": 4,
 "n90": 9,
 "deals90": 0,
-"score": 4.11
+"score": 4.02
 }
 },
 {
@@ -30815,7 +30823,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.38
+"score": 0.37
 }
 },
 {
@@ -31227,7 +31235,7 @@
 "n30": 4,
 "n90": 4,
 "deals90": 4,
-"score": 10.09
+"score": 9.86
 },
 "key_people": [
 {
@@ -31370,6 +31378,16 @@
 ],
 "news": [
 {
+"t": "Dexterity raises $95M as it tests trailer loading robots",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXZselJzTDFFM0I5ZzAtX3o0T0VPMlRKcHZabGlvaTQ0NUFvQ0VYVEN5ZWNvVHh2S2pFcE1qVUxUWTd0cFRDOTlmeVlqb0dKUFlfTkxRaHpPb0ladjY0XzR4UUFGdUNCTHdYNWl5aVdCWHVRaWNrZzh4c2NBbzN6UVFnekJqd3FYV0w4?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "funding",
+"c": [
+"c-dexterity"
+]
+},
+{
 "t": "Why humanoids need more than position feedback",
 "u": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
 "s": "The Robot Report",
@@ -31438,10 +31456,10 @@
 "val_usd": 1650000000.0,
 "round_ym": "2025-03",
 "activity": {
-"n30": 3,
-"n90": 5,
-"deals90": 1,
-"score": 3.21
+"n30": 4,
+"n90": 6,
+"deals90": 2,
+"score": 6.14
 },
 "key_people": [
 {
@@ -31531,7 +31549,7 @@
 },
 "audit": {
 "cik": 1652044,
-"fetched": "2026-12-16T21:25:50Z",
+"fetched": "2026-12-17T01:08:48Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/0001652044-26-000018-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -31617,7 +31635,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.24
+"score": 1.22
 }
 },
 {
@@ -31684,7 +31702,7 @@
 },
 "audit": {
 "cik": 1045810,
-"fetched": "2026-12-16T21:25:49Z",
+"fetched": "2026-12-17T01:08:46Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -31767,7 +31785,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.43
+"score": 0.42
 }
 },
 {
@@ -31864,7 +31882,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 1,
-"score": 3.28
+"score": 3.21
 }
 },
 {
@@ -31923,7 +31941,7 @@
 },
 "audit": {
 "cik": 1018724,
-"fetched": "2026-12-16T21:25:51Z",
+"fetched": "2026-12-17T01:08:50Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -32069,7 +32087,7 @@
 "n30": 2,
 "n90": 7,
 "deals90": 1,
-"score": 5.43
+"score": 5.3
 }
 },
 {
@@ -32132,7 +32150,7 @@
 },
 "audit": {
 "cik": 1326801,
-"fetched": "2026-12-16T21:25:52Z",
+"fetched": "2026-12-17T01:08:50Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/0001628280-26-003942-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -32207,10 +32225,10 @@
 "val_usd": null,
 "round_ym": "2026-05",
 "activity": {
-"n30": 1,
+"n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.5
+"score": 0.49
 }
 },
 {
@@ -32273,7 +32291,7 @@
 },
 "audit": {
 "cik": 789019,
-"fetched": "2026-12-16T21:25:52Z",
+"fetched": "2026-12-17T01:08:50Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -32328,7 +32346,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.28
+"score": 1.25
 }
 },
 {
@@ -32863,7 +32881,7 @@
 "n30": 16,
 "n90": 17,
 "deals90": 15,
-"score": 40.75
+"score": 39.82
 }
 },
 {
@@ -33199,7 +33217,7 @@
 "n30": 6,
 "n90": 11,
 "deals90": 4,
-"score": 14.48
+"score": 14.15
 }
 },
 {
@@ -33428,7 +33446,7 @@
 },
 "audit": {
 "cik": 1801368,
-"fetched": "2026-12-16T21:25:53Z",
+"fetched": "2026-12-17T01:08:51Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/0001801368-26-000008-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1801368&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -33954,7 +33972,7 @@
 },
 "audit": {
 "cik": 1861737,
-"fetched": "2026-12-16T21:25:53Z",
+"fetched": "2026-12-17T01:08:51Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1861737/000110465926048025/0001104659-26-048025-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1861737&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -34019,7 +34037,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.47
+"score": 2.42
 }
 },
 {
@@ -34095,7 +34113,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.22
+"score": 3.14
 },
 "key_people": [
 {
@@ -34237,7 +34255,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.78
+"score": 0.76
 }
 },
 {
@@ -34396,7 +34414,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.42
+"score": 0.41
 }
 },
 {
@@ -34546,7 +34564,7 @@
 },
 "audit": {
 "cik": 898293,
-"fetched": "2026-12-16T21:25:54Z",
+"fetched": "2026-12-17T01:08:52Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/0001628280-26-067038-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=898293&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -34619,7 +34637,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 0,
-"score": 4.11
+"score": 4.02
 }
 },
 {
@@ -34845,7 +34863,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 1,
-"score": 1.19
+"score": 1.16
 }
 },
 {
@@ -34922,7 +34940,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.21
+"score": 0.2
 }
 },
 {
@@ -34974,7 +34992,7 @@
 },
 "audit": {
 "cik": 97210,
-"fetched": "2026-12-16T21:25:54Z",
+"fetched": "2026-12-17T01:08:53Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/97210/000119312526059002/0001193125-26-059002-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=97210&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -35065,7 +35083,7 @@
 "n30": 2,
 "n90": 3,
 "deals90": 0,
-"score": 1.78
+"score": 1.74
 }
 },
 {
@@ -35529,7 +35547,7 @@
 "n30": 0,
 "n90": 3,
 "deals90": 0,
-"score": 0.95
+"score": 0.93
 },
 "key_people": [
 {
@@ -35924,7 +35942,7 @@
 "n30": 4,
 "n90": 5,
 "deals90": 2,
-"score": 7.5
+"score": 7.33
 }
 },
 {
@@ -36052,7 +36070,7 @@
 },
 "audit": {
 "cik": 1828108,
-"fetched": "2026-12-16T21:25:55Z",
+"fetched": "2026-12-17T01:08:53Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1828108/000182810826000016/0001828108-26-000016-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1828108&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -36166,7 +36184,7 @@
 },
 "audit": {
 "cik": 1853138,
-"fetched": "2026-12-16T21:25:56Z",
+"fetched": "2026-12-17T01:08:53Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1853138/000162828026016910/0001628280-26-016910-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1853138&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -36720,7 +36738,7 @@
 },
 "audit": {
 "cik": 1969302,
-"fetched": "2026-12-16T21:25:56Z",
+"fetched": "2026-12-17T01:08:54Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926046406/0001104659-26-046406-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1969302&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -36830,7 +36848,7 @@
 },
 "audit": {
 "cik": 1867729,
-"fetched": "2026-12-16T21:25:57Z",
+"fetched": "2026-12-17T01:08:54Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1867729/000119312525062519/0001193125-25-062519-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1867729&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -37040,7 +37058,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 3.0
+"score": 2.93
 }
 },
 {
@@ -37413,7 +37431,7 @@
 "n30": 2,
 "n90": 4,
 "deals90": 2,
-"score": 5.86
+"score": 5.73
 },
 "key_people": [
 {
@@ -37945,7 +37963,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.49
+"score": 2.44
 },
 "key_people": [
 {
@@ -38018,7 +38036,7 @@
 },
 "audit": {
 "cik": 1368622,
-"fetched": "2026-12-16T21:25:57Z",
+"fetched": "2026-12-17T01:08:55Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926078906/0001104659-26-078906-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1368622&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -38114,7 +38132,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.52
+"score": 2.47
 }
 },
 {
@@ -38166,7 +38184,7 @@
 },
 "audit": {
 "cik": 1069258,
-"fetched": "2026-12-16T21:25:58Z",
+"fetched": "2026-12-17T01:08:55Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000013/0001069258-26-000013-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1069258&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -38282,7 +38300,7 @@
 },
 "audit": {
 "cik": 748268,
-"fetched": "2026-12-16T21:25:58Z",
+"fetched": "2026-12-17T01:08:56Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/748268/000162828026019861/0001628280-26-019861-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=748268&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -38446,10 +38464,10 @@
 "val_usd": 15000000000.0,
 "round_ym": null,
 "activity": {
-"n30": 1,
+"n30": 0,
 "n90": 1,
 "deals90": 1,
-"score": 1.5
+"score": 1.47
 }
 },
 {
@@ -38914,7 +38932,7 @@
 },
 "audit": {
 "cik": 1759783,
-"fetched": "2026-12-16T21:25:59Z",
+"fetched": "2026-12-17T01:08:56Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1759783/000119312526226608/0001193125-26-226608-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1759783&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -38991,7 +39009,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.47
+"score": 1.43
 }
 },
 {
@@ -39252,7 +39270,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 3.0
+"score": 2.93
 }
 },
 {
@@ -39692,7 +39710,7 @@
 "n30": 4,
 "n90": 4,
 "deals90": 3,
-"score": 8.63
+"score": 8.43
 }
 },
 {
@@ -39979,7 +39997,7 @@
 },
 "audit": {
 "cik": 1577552,
-"fetched": "2026-12-16T21:25:59Z",
+"fetched": "2026-12-17T01:08:57Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526231755/0001193125-26-231755-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1577552&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -41432,7 +41450,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.87
+"score": 0.85
 }
 },
 {
@@ -41619,7 +41637,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 3.0
+"score": 2.93
 }
 },
 {
@@ -42063,7 +42081,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 1,
-"score": 3.01
+"score": 2.95
 }
 },
 {
@@ -42358,7 +42376,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.76
+"score": 0.74
 }
 },
 {
@@ -42631,7 +42649,7 @@
 "n30": 4,
 "n90": 5,
 "deals90": 1,
-"score": 5.62
+"score": 5.5
 }
 },
 {
@@ -42761,7 +42779,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.29
+"score": 0.28
 }
 },
 {
@@ -43037,7 +43055,7 @@
 },
 "audit": {
 "cik": 1588978,
-"fetched": "2026-12-16T21:26:00Z",
+"fetched": "2026-12-17T01:08:57Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/0001588978-26-000009-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1588978&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -43159,7 +43177,7 @@
 },
 "audit": {
 "cik": 1832483,
-"fetched": "2026-12-16T21:26:00Z",
+"fetched": "2026-12-17T01:08:58Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1832483/000183248326000010/0001832483-26-000010-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1832483&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -43264,7 +43282,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.28
+"score": 1.25
 }
 },
 {
@@ -45197,7 +45215,7 @@
 },
 "audit": {
 "cik": 1970622,
-"fetched": "2026-12-16T21:26:00Z",
+"fetched": "2026-12-17T01:08:58Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/0001970622-26-000021-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1970622&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -45266,7 +45284,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.43
+"score": 1.4
 }
 },
 {
@@ -45491,7 +45509,7 @@
 },
 "audit": {
 "cik": 915913,
-"fetched": "2026-12-16T21:26:01Z",
+"fetched": "2026-12-17T01:08:58Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000018/0000915913-26-000018-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=915913&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -45564,7 +45582,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.22
+"score": 1.19
 }
 },
 {
@@ -45612,7 +45630,7 @@
 },
 "audit": {
 "cik": 831259,
-"fetched": "2026-12-16T21:26:01Z",
+"fetched": "2026-12-17T01:08:59Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/0000831259-26-000012-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=831259&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -45705,7 +45723,7 @@
 },
 "audit": {
 "cik": 1101302,
-"fetched": "2026-12-16T21:26:02Z",
+"fetched": "2026-12-17T01:08:59Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/0001101302-26-000012-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1101302&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -45813,7 +45831,7 @@
 },
 "audit": {
 "cik": 1868275,
-"fetched": "2026-12-16T21:26:02Z",
+"fetched": "2026-12-17T01:09:00Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000032/0001868275-26-000032-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1868275&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -45896,7 +45914,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.61
+"score": 2.55
 }
 },
 {
@@ -45944,7 +45962,7 @@
 },
 "audit": {
 "cik": 1692819,
-"fetched": "2026-12-16T21:26:02Z",
+"fetched": "2026-12-17T01:09:00Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/0001692819-26-000006-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1692819&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -46061,7 +46079,7 @@
 },
 "audit": {
 "cik": 1622536,
-"fetched": "2026-12-16T21:26:03Z",
+"fetched": "2026-12-17T01:09:01Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000017/0001622536-26-000017-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1622536&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -46156,7 +46174,7 @@
 },
 "audit": {
 "cik": 1996810,
-"fetched": "2026-12-16T21:26:03Z",
+"fetched": "2026-12-17T01:09:01Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/0001996810-26-000015-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1996810&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -46273,7 +46291,7 @@
 },
 "audit": {
 "cik": 1849056,
-"fetched": "2026-12-16T21:26:03Z",
+"fetched": "2026-12-17T01:09:01Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026018698/0001628280-26-018698-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1849056&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -46379,7 +46397,7 @@
 },
 "audit": {
 "cik": 1822966,
-"fetched": "2026-12-16T21:26:04Z",
+"fetched": "2026-12-17T01:09:02Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000018/0001822966-26-000018-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1822966&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -46623,7 +46641,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.74
+"score": 2.68
 }
 },
 {
@@ -47111,7 +47129,7 @@
 },
 "audit": {
 "cik": 1050915,
-"fetched": "2026-12-16T21:26:04Z",
+"fetched": "2026-12-17T01:09:03Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1050915/000105091526000006/0001050915-26-000006-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1050915&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -47276,7 +47294,7 @@
 },
 "audit": {
 "cik": 1868941,
-"fetched": "2026-12-16T21:26:05Z",
+"fetched": "2026-12-17T01:09:04Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000057/0001868941-26-000057-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1868941&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -47569,7 +47587,7 @@
 },
 "audit": {
 "cik": 1674101,
-"fetched": "2026-12-16T21:26:05Z",
+"fetched": "2026-12-17T01:09:04Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/0001674101-26-000008-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1674101&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -47685,7 +47703,7 @@
 },
 "audit": {
 "cik": 1664703,
-"fetched": "2026-12-16T21:26:06Z",
+"fetched": "2026-12-17T01:09:05Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/0001628280-26-006516-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1664703&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -47906,7 +47924,7 @@
 "n30": 8,
 "n90": 9,
 "deals90": 7,
-"score": 19.41
+"score": 18.96
 },
 "key_people": [
 {
@@ -49823,7 +49841,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.0
+"score": 0.98
 }
 },
 {
@@ -50640,7 +50658,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.7
+"score": 0.68
 }
 },
 {
@@ -50818,7 +50836,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 6.0
+"score": 5.86
 }
 },
 {
@@ -51468,7 +51486,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.22
+"score": 5.11
 }
 },
 {
@@ -51574,7 +51592,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.87
+"score": 0.85
 }
 },
 {
@@ -51778,7 +51796,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 3.0
+"score": 2.93
 },
 "key_people": [
 {
@@ -51968,7 +51986,7 @@
 "n30": 0,
 "n90": 4,
 "deals90": 0,
-"score": 1.05
+"score": 1.02
 }
 },
 {
@@ -52156,7 +52174,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.55
+"score": 0.54
 },
 "key_people": [
 {
@@ -52399,7 +52417,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.27
+"score": 0.26
 },
 "key_people": [
 {
@@ -52603,7 +52621,7 @@
 "n30": 2,
 "n90": 3,
 "deals90": 0,
-"score": 2.07
+"score": 2.03
 },
 "key_people": [
 {
@@ -53155,7 +53173,7 @@
 },
 "audit": {
 "cik": 1837240,
-"fetched": "2026-12-16T21:26:06Z",
+"fetched": "2026-12-17T01:09:05Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/0001837240-26-000049-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1837240&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -53262,7 +53280,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 1,
-"score": 5.89
+"score": 5.76
 }
 },
 {
@@ -53457,10 +53475,10 @@
 "val_usd": 1000000000.0,
 "round_ym": "2024-10",
 "activity": {
-"n30": 1,
+"n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.5
+"score": 0.49
 }
 },
 {
@@ -53746,7 +53764,7 @@
 },
 "audit": {
 "cik": 1035267,
-"fetched": "2026-12-16T21:26:06Z",
+"fetched": "2026-12-17T01:09:06Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/0001035267-26-000010-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1035267&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -53875,10 +53893,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 1,
+"n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.5
+"score": 0.49
 }
 },
 {
@@ -54495,7 +54513,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.67
+"score": 2.61
 }
 },
 {
@@ -54623,7 +54641,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.4
+"score": 0.39
 }
 },
 {
@@ -56781,7 +56799,7 @@
 },
 "audit": {
 "cik": 1508475,
-"fetched": "2026-12-16T21:26:07Z",
+"fetched": "2026-12-17T01:09:06Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1508475/000110465926044361/0001104659-26-044361-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1508475&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -56850,7 +56868,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.95
+"score": 1.91
 }
 },
 {
@@ -56898,7 +56916,7 @@
 },
 "audit": {
 "cik": 6951,
-"fetched": "2026-12-16T21:26:07Z",
+"fetched": "2026-12-17T01:09:07Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/0001628280-26-078645-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=6951&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -57020,7 +57038,7 @@
 },
 "audit": {
 "cik": 707549,
-"fetched": "2026-12-16T21:26:08Z",
+"fetched": "2026-12-17T01:09:07Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/0000707549-26-000037-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=707549&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -57140,7 +57158,7 @@
 },
 "audit": {
 "cik": 319201,
-"fetched": "2026-12-16T21:26:08Z",
+"fetched": "2026-12-17T01:09:07Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/0000319201-26-000027-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=319201&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -57247,7 +57265,7 @@
 },
 "audit": {
 "cik": 883241,
-"fetched": "2026-12-16T21:26:08Z",
+"fetched": "2026-12-17T01:09:08Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/0000883241-25-000028-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=883241&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -57339,7 +57357,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.68
+"score": 2.62
 }
 },
 {
@@ -57387,7 +57405,7 @@
 },
 "audit": {
 "cik": 813672,
-"fetched": "2026-12-16T21:26:09Z",
+"fetched": "2026-12-17T01:09:09Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/0000813672-26-000016-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=813672&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -57501,7 +57519,7 @@
 },
 "audit": {
 "cik": 50863,
-"fetched": "2026-12-16T21:26:09Z",
+"fetched": "2026-12-17T01:09:09Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/0000050863-26-000011-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=50863&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -57577,7 +57595,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.76
+"score": 0.74
 }
 },
 {
@@ -57625,7 +57643,7 @@
 },
 "audit": {
 "cik": 1047127,
-"fetched": "2026-12-16T21:26:10Z",
+"fetched": "2026-12-17T01:09:10Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/0001047127-26-000014-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1047127&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -57742,7 +57760,7 @@
 },
 "audit": {
 "cik": 723125,
-"fetched": "2026-12-16T21:26:10Z",
+"fetched": "2026-12-17T01:09:11Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -57857,7 +57875,7 @@
 },
 "audit": {
 "cik": 2023554,
-"fetched": "2026-12-16T21:26:11Z",
+"fetched": "2026-12-17T01:09:11Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/0001628280-26-057406-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2023554&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -57991,7 +58009,7 @@
 },
 "audit": {
 "cik": 2488,
-"fetched": "2026-12-16T21:26:11Z",
+"fetched": "2026-12-17T01:09:11Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2488&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -58142,7 +58160,7 @@
 "n30": 19,
 "n90": 20,
 "deals90": 19,
-"score": 48.04
+"score": 46.95
 }
 },
 {
@@ -58186,26 +58204,35 @@
 },
 "audit": {
 "cik": 1730168,
-"fetched": "2026-12-16T21:26:11Z",
-"filing": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
+"fetched": "2026-12-17T01:09:12Z",
+"filing": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730168&type=10-K&dateb=&owner=include&count=40",
-"flags": [],
+"flags": [
+[
+"Days sales outstanding up more than 20%",
+"l-fin"
+],
+[
+"Beneish M-score above −1.78: earnings deserve a closer look",
+"l-red"
+]
+],
 "metrics": {
-"accn": "0001730168-25-000121",
-"accruals": -0.0262,
-"cash_conversion": 1.1907,
-"cfo": 27537000000,
+"accn": "0001730168-26-000094",
+"accruals": -0.0095,
+"cash_conversion": 1.039,
+"cfo": 47239000000,
 "currency": "USD",
-"dso": 40.8209,
-"dso_prev": 31.253,
-"fy_end": "2025-11-02",
-"gross_margin": 0.6777,
-"m_score": -2.1401,
-"net_income": 23126000000,
-"op_margin": 0.3989,
-"rev_growth": 0.2387,
-"revenue": 63887000000,
-"z2": 2.6382,
+"dso": 68.2163,
+"dso_prev": 40.8209,
+"fy_end": "2026-11-01",
+"gross_margin": 0.6854,
+"m_score": -1.2341,
+"net_income": 45466000000,
+"op_margin": 0.5139,
+"rev_growth": 0.6675,
+"revenue": 106531000000,
+"z2": 5.0975,
 "z2_zone": "safe"
 },
 "quarter": {
@@ -58263,7 +58290,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.28
+"score": 1.25
 }
 },
 {
@@ -58311,7 +58338,7 @@
 },
 "audit": {
 "cik": 1835632,
-"fetched": "2026-12-16T21:26:11Z",
+"fetched": "2026-12-17T01:09:12Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/0001835632-26-000011-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835632&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -58406,7 +58433,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.53
+"score": 3.45
 }
 },
 {
@@ -59309,7 +59336,7 @@
 },
 "audit": {
 "cik": 97476,
-"fetched": "2026-12-16T21:26:12Z",
+"fetched": "2026-12-17T01:09:13Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/0000097476-26-000059-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=97476&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -59418,7 +59445,7 @@
 },
 "audit": {
 "cik": 1596532,
-"fetched": "2026-12-16T21:26:13Z",
+"fetched": "2026-12-17T01:09:14Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/0001596532-26-000013-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1596532&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -59533,7 +59560,7 @@
 },
 "audit": {
 "cik": 1736297,
-"fetched": "2026-12-16T21:26:13Z",
+"fetched": "2026-12-17T01:09:14Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000010/0001736297-26-000010-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1736297&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -59643,7 +59670,7 @@
 },
 "audit": {
 "cik": 1807794,
-"fetched": "2026-12-16T21:26:13Z",
+"fetched": "2026-12-17T01:09:14Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/0001628280-26-043303-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1807794&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -59766,7 +59793,7 @@
 },
 "audit": {
 "cik": 820318,
-"fetched": "2026-12-16T21:26:13Z",
+"fetched": "2026-12-17T01:09:15Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/0000820318-26-000020-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=820318&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -59845,7 +59872,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.22
+"score": 1.19
 }
 },
 {
@@ -60258,7 +60285,7 @@
 },
 "audit": {
 "cik": 1375365,
-"fetched": "2026-12-16T21:26:14Z",
+"fetched": "2026-12-17T01:09:15Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/0001375365-26-000022-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1375365&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -60381,7 +60408,7 @@
 },
 "audit": {
 "cik": 1769628,
-"fetched": "2026-12-16T21:26:14Z",
+"fetched": "2026-12-17T01:09:16Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/0001769628-26-000104-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -60477,7 +60504,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.71
+"score": 2.65
 }
 },
 {
@@ -61623,7 +61650,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.34
+"score": 1.31
 }
 },
 {
@@ -61660,7 +61687,7 @@
 "old_layer": "compute",
 "audit": {
 "cik": 1513845,
-"fetched": "2026-12-16T21:26:14Z",
+"fetched": "2026-12-17T01:09:16Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/0001104659-26-052948-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1513845&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -61983,7 +62010,7 @@
 "old_layer": "compute",
 "audit": {
 "cik": 937966,
-"fetched": "2026-12-16T21:26:15Z",
+"fetched": "2026-12-17T01:09:17Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/0001628280-26-011378-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=937966&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -62080,7 +62107,7 @@
 "old_layer": "compute",
 "audit": {
 "cik": 1973239,
-"fetched": "2026-12-16T21:26:15Z",
+"fetched": "2026-12-17T01:09:17Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/0001973239-26-000097-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1973239&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -62725,7 +62752,7 @@
 "old_layer": "compute",
 "audit": {
 "cik": 932787,
-"fetched": "2026-12-16T21:26:16Z",
+"fetched": "2026-12-17T01:09:18Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/0000932787-26-000009-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=932787&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -62822,7 +62849,7 @@
 "old_layer": "compute",
 "audit": {
 "cik": 1413447,
-"fetched": "2026-12-16T21:26:16Z",
+"fetched": "2026-12-17T01:09:19Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000008/0001413447-26-000008-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1413447&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -63249,7 +63276,7 @@
 "n30": 15,
 "n90": 15,
 "deals90": 15,
-"score": 40.0
+"score": 39.09
 }
 },
 {
@@ -63747,7 +63774,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.61
+"score": 2.55
 }
 },
 {
@@ -63843,7 +63870,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.34
+"score": 0.33
 }
 },
 {
@@ -64051,7 +64078,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.61
+"score": 2.55
 }
 },
 {
@@ -64198,7 +64225,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.16
+"score": 5.05
 }
 },
 {
@@ -64434,10 +64461,10 @@
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 41,
+"n30": 40,
 "n90": 57,
 "deals90": 31,
-"score": 94.45
+"score": 92.29
 }
 },
 {
@@ -64638,7 +64665,7 @@
 "n30": 9,
 "n90": 9,
 "deals90": 9,
-"score": 23.81
+"score": 23.27
 }
 },
 {
@@ -64874,7 +64901,7 @@
 "old_layer": "compute",
 "audit": {
 "cik": 1910139,
-"fetched": "2026-12-16T21:26:17Z",
+"fetched": "2026-12-17T01:09:19Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/0001104659-26-014300-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1910139&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -65328,7 +65355,7 @@
 "old_layer": "compute",
 "audit": {
 "cik": 1027664,
-"fetched": "2026-12-16T21:26:17Z",
+"fetched": "2026-12-17T01:09:20Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/0001027664-26-000005-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1027664&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -65404,7 +65431,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.68
+"score": 2.62
 }
 },
 {
@@ -65437,7 +65464,7 @@
 "old_layer": "compute",
 "audit": {
 "cik": 928876,
-"fetched": "2026-12-16T21:26:17Z",
+"fetched": "2026-12-17T01:09:20Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/0001178913-26-002318-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=928876&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -65536,7 +65563,7 @@
 "old_layer": "compute",
 "audit": {
 "cik": 1835654,
-"fetched": "2026-12-16T21:26:18Z",
+"fetched": "2026-12-17T01:09:21Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1835654/000117891326000724/0001178913-26-000724-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835654&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -65688,7 +65715,7 @@
 "old_layer": "compute",
 "audit": {
 "cik": 1109345,
-"fetched": "2026-12-16T21:26:18Z",
+"fetched": "2026-12-17T01:09:21Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1109345/000117891326000504/0001178913-26-000504-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1109345&type=10-K&dateb=&owner=include&count=40",
 "flags": [],
@@ -65756,7 +65783,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.13
+"score": 0.12
 }
 },
 {
@@ -66216,7 +66243,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.0
+"score": 0.98
 }
 },
 {
@@ -66390,7 +66417,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 0,
-"score": 4.02
+"score": 3.93
 }
 },
 {
@@ -66664,7 +66691,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.28
+"score": 1.25
 }
 },
 {
@@ -67399,7 +67426,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.32
+"score": 2.27
 }
 },
 {
@@ -67623,7 +67650,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.61
+"score": 2.55
 }
 },
 {
@@ -68071,7 +68098,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.43
+"score": 0.42
 }
 },
 {
@@ -69286,7 +69313,7 @@
 "old_layer": "compute",
 "audit": {
 "cik": 1993431,
-"fetched": "2026-12-16T21:26:19Z",
+"fetched": "2026-12-17T01:09:22Z",
 "filing": "https://www.sec.gov/Archives/edgar/data/1993431/000121390025040772/0001213900-25-040772-index.htm",
 "filings": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1993431&type=10-K&dateb=&owner=include&count=40",
 "flags": [
@@ -70616,7 +70643,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 3,
-"score": 8.36
+"score": 8.17
 }
 },
 {
