@@ -158,6 +158,9 @@ def gdelt(query, timespan='2d', n=50):
     if GD['off'] or time.time() - GD['start'] > GD_BUDGET_S:
         if not GD['off']:
             print('gdelt: time budget used up, stopping for today')
+            # intermittent 429s keep resetting the failure count, so GDELT can burn its budget on a few
+            # companies; treat an unfinished pass as blocked so Google News covers the rest
+            GD['blocked'] = True
         GD['off'] = True
         return []
     # GDELT rejects quoted phrases of 4 characters or fewer ("The specified phrase is too short"), e.g. "XDOF";
