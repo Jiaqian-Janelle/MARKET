@@ -1,67 +1,41 @@
 {
  "as_of": "2026-12-17",
- "lede": "How open robot-learning data is put together: where it comes from, how a dataset is laid out on disk, which formats carry it, how datasets feed each other and the models trained on them, how datasets and policies are measured, and which robots record it. Every fact links to its source.",
+ "lede": "How robot-learning data is put together: where it comes from, how a dataset is laid out on disk, which formats carry it, how datasets and policies are measured, and which robots record it. Counts are summed from our directory of companies and datasets. The directory itself is shared on request.",
  "layers": [
   {
    "key": "real",
    "name": "Real-robot demonstrations",
-   "cats": [
-    "open_dataset",
-    "teleop_factory",
-    "cn_data_factory",
-    "inhouse_lab"
-   ],
    "gives": "Real robot actions, camera views and joint states on a specific robot",
    "lacks": "Expensive per hour and tied to one robot design",
-   "eg": "DROID, AgiBot World, ABC-130K, RoboMIND 2.0"
+   "eg": "DROID, Open X-Embodiment, AgiBot World"
   },
   {
    "key": "handheld",
    "name": "Handheld, wearable and motion capture",
-   "cats": [
-    "open_umi",
-    "wearable_mocap",
-    "open_motion"
-   ],
    "gives": "End-effector or hand trajectories recorded without a robot, often with touch",
    "lacks": "Actions must be retargeted to a robot before training",
-   "eg": "UMI, FastUMI-100K, RealOmni-Open, Daimon-Infinity"
+   "eg": "UMI"
   },
   {
    "key": "sim",
    "name": "Simulation and synthetic",
-   "cats": [
-    "open_sim",
-    "open_bench",
-    "sim_synthetic",
-    "open_grasp"
-   ],
    "gives": "Full simulator state, replayable episodes and automatic success checks at scale",
    "lacks": "Physics and rendering differ from the real world",
-   "eg": "MimicGen, RoboCasa, MolmoBot data, LIBERO"
+   "eg": "MimicGen, LIBERO, RoboCasa"
   },
   {
    "key": "ego",
    "name": "Human egocentric video",
-   "cats": [
-    "open_ego",
-    "egocentric_human"
-   ],
    "gives": "Thousands of hours of people doing real tasks, often with hand pose",
    "lacks": "No robot actions or robot state",
-   "eg": "Ego4D, EgoDex, EgoVerse, Xperience-10M"
+   "eg": "Ego4D, EgoDex"
   },
   {
    "key": "infra",
    "name": "Assets, platforms and marketplaces",
-   "cats": [
-    "open_assets",
-    "platform_annotation",
-    "marketplace"
-   ],
    "gives": "3D objects and scenes, tooling to store and label data, places to buy and sell it",
    "lacks": "Not training data on its own",
-   "eg": "Objaverse, HSSD-200, annotation platforms"
+   "eg": "Objaverse"
   }
  ],
  "structure": {
@@ -91,7 +65,7 @@
    [
     "Images",
     "1 to 4 cameras, head or third person plus wrist, stored as video per episode or as frames",
-    "DROID, ABC-130K, LeRobot datasets"
+    "DROID, most LeRobot datasets"
    ],
    [
     "Robot state",
@@ -106,22 +80,22 @@
    [
     "Language",
     "Task instruction, sometimes subtask labels with start and end times",
-    "DROID, Galaxea Open-World, ABC-130K"
+    "DROID"
    ],
    [
     "Outcome flags",
     "Success at the end of an episode, sometimes failure, recovery or intervention markers",
-    "RoboMIND, TouchAtlas, BC-Z"
+    "Fewer datasets, mostly recent ones"
    ],
    [
     "Extra sensors",
     "Depth, force-torque, tactile images or pressure, audio, IMU, gaze",
-    "RH20T, RoboMIND 2.0, Daimon-Infinity, HumanCOIN"
+    "Fewer datasets, mostly recent ones"
    ],
    [
     "Metadata",
     "Robot type, control rate, camera calibration, operator ID, collection time",
-    "ABC-130K, LeRobot meta/info.json"
+    "LeRobot meta/info.json"
    ]
   ],
   "sources": [
@@ -134,10 +108,6 @@
     "url": "https://github.com/google-research/rlds"
    },
    {
-    "title": "ABC-130k dataset card (Hugging Face)",
-    "url": "https://huggingface.co/datasets/XDOF/ABC-130K"
-   },
-   {
     "title": "DROID (arXiv 2403.12945)",
     "url": "https://arxiv.org/abs/2403.12945"
    }
@@ -148,7 +118,7 @@
    "name": "RLDS (TFDS / TFRecord)",
    "layout": "Episodes of steps in TFRecord shards, read through TensorFlow Datasets builders",
    "video": "Frames encoded per step",
-   "used_by": "Open X-Embodiment, DROID, BridgeData V2",
+   "used_by": "Open X-Embodiment, DROID",
    "src": {
     "title": "RLDS: Reinforcement Learning Datasets (Google Research)",
     "url": "https://github.com/google-research/rlds"
@@ -158,7 +128,7 @@
    "name": "LeRobot v2.x",
    "layout": "One Parquet file per episode for state and action, one MP4 per camera per episode, meta/info.json describes features and fps",
    "video": "MP4 per camera per episode",
-   "used_by": "Most LeRobot datasets on Hugging Face",
+   "used_by": "LeRobot datasets on Hugging Face",
    "src": {
     "title": "LeRobot repository and dataset format (Hugging Face)",
     "url": "https://github.com/huggingface/lerobot"
@@ -168,7 +138,7 @@
    "name": "LeRobot v3.0",
    "layout": "Many episodes packed into each Parquet and MP4 file, an episode index table maps episodes to file offsets",
    "video": "Shared MP4 files with offsets",
-   "used_by": "Newer large uploads. The version is in codebase_version in meta/info.json",
+   "used_by": "Newer large Hugging Face uploads",
    "src": {
     "title": "LeRobot repository and dataset format (Hugging Face)",
     "url": "https://github.com/huggingface/lerobot"
@@ -178,7 +148,7 @@
    "name": "HDF5 (robomimic style)",
    "layout": "One file per dataset or episode with groups such as data/demo_k/obs, actions, rewards and dones",
    "video": "Frames inside the file or separate video",
-   "used_by": "robomimic, LIBERO, MimicGen, RoboCasa, ALOHA, RoboMIND, AgiBot World",
+   "used_by": "robomimic, LIBERO, ALOHA",
    "src": {
     "title": "robomimic datasets overview",
     "url": "https://robomimic.github.io/docs/datasets/overview.html"
@@ -188,7 +158,7 @@
    "name": "Zarr",
    "layout": "Chunked arrays in a replay buffer, episodes marked by end indices",
    "video": "Compressed frame arrays",
-   "used_by": "Diffusion Policy and UMI pipelines",
+   "used_by": "UMI and Diffusion Policy pipelines",
    "src": {
     "title": "Universal Manipulation Interface (arXiv 2402.10329)",
     "url": "https://arxiv.org/abs/2402.10329"
@@ -198,7 +168,7 @@
    "name": "MCAP",
    "layout": "Time-stamped multi-topic log, one file per episode, ROS 2 native",
    "video": "Compressed video per camera topic",
-   "used_by": "ABC-130K",
+   "used_by": "ROS 2 based recording pipelines",
    "src": {
     "title": "MCAP file format",
     "url": "https://mcap.dev"
@@ -208,310 +178,83 @@
    "name": "Video plus pose files",
    "layout": "MP4 per clip with per-frame hand, body or camera pose in HDF5 or JSON",
    "video": "MP4",
-   "used_by": "EgoDex, Ego4D, EgoVerse, Open-AoE",
+   "used_by": "Ego4D, EgoDex",
    "src": {
     "title": "EgoDex (arXiv 2505.11709)",
     "url": "https://arxiv.org/abs/2505.11709"
    }
   }
  ],
- "derived": [
-  [
-   "Open X-Embodiment",
-   "aggregates",
-   "about 60 datasets from 34 labs, including RT-1 (Fractal), BridgeData and BC-Z",
-   {
-    "title": "Open X-Embodiment (arXiv 2310.08864)",
-    "url": "https://arxiv.org/abs/2310.08864"
-   }
-  ],
-  [
-   "MolmoAct2-DROID",
-   "filtered subset of",
-   "DROID",
-   {
-    "title": "MolmoAct2 (arXiv 2605.02881)",
-    "url": "https://arxiv.org/abs/2605.02881"
-   }
-  ],
-  [
-   "MolmoAct2-SO100/101",
-   "filtered subset of",
-   "community SO-100 and SO-101 uploads",
-   {
-    "title": "MolmoAct2 (arXiv 2605.02881)",
-    "url": "https://arxiv.org/abs/2605.02881"
-   }
-  ],
-  [
-   "RoboMIND 2.0",
-   "extends",
-   "RoboMIND, adding tactile, mobile and digital-twin splits",
-   {
-    "title": "RoboMIND 2.0 (arXiv 2512.24653)",
-    "url": "https://arxiv.org/abs/2512.24653"
-   }
-  ],
-  [
-   "AgiBot World 2026",
-   "follows",
-   "AgiBot World Beta, on the newer G2 robot",
-   {
-    "title": "AGIBOT WORLD 2026 release (OSCHINA)",
-    "url": "https://www.oschina.net/news/418254"
-   }
-  ],
-  [
-   "RoboAtom-Data",
-   "aggregates",
-   "ABC-130K, Galaxea Open-World, InternData-A1, LIBERO, RoboCOIN, RoboCasa, RoboMIND, RoboMIND 2.0, RoboTwin 2.0, RH20T, AgiBot World Beta and AgiBot World 2026",
-   {
-    "title": "RoboAtom (arXiv 2610.40207)",
-    "url": "https://arxiv.org/pdf/2610.40207"
-   }
-  ],
-  [
-   "MimicGen",
-   "generates from",
-   "about 200 human demonstrations, expanded into tens of thousands in simulation",
-   {
-    "title": "MimicGen (arXiv 2310.17596)",
-    "url": "https://arxiv.org/abs/2310.17596"
-   }
-  ],
-  [
-   "ABC sim-teleop",
-   "pairs with",
-   "ABC-130K, the same tasks in simulation for sim-to-real comparison",
-   {
-    "title": "Scalable Behavior Cloning with Open Data, Training, and Evaluation (arXiv 2606.27375)",
-    "url": "https://arxiv.org/abs/2606.27375"
-   }
-  ]
- ],
- "mixes": [
-  {
-   "model": "OpenVLA",
-   "org": "Stanford and partners",
-   "src": {
-    "title": "OpenVLA (arXiv 2406.09246)",
-    "url": "https://arxiv.org/abs/2406.09246"
-   },
-   "uses": [
-    "Open X-Embodiment"
-   ]
-  },
-  {
-   "model": "GR00T N1.5",
-   "org": "NVIDIA",
-   "src": {
-    "title": "GR00T N1.5 (NVIDIA Research)",
-    "url": "https://research.nvidia.com/labs/gear/gr00t-n1_5/index.html"
-   },
-   "uses": [
-    "Open X-Embodiment",
-    "AgiBot World Beta",
-    "DexMimicGen",
-    "DreamGen"
-   ]
-  },
-  {
-   "model": "GR00T N1.7",
-   "org": "NVIDIA",
-   "src": {
-    "title": "Isaac GR00T N1.7 repository (NVIDIA)",
-    "url": "https://github.com/NVIDIA/Isaac-GR00T"
-   },
-   "uses": [
-    "EgoScale human video"
-   ]
-  },
-  {
-   "model": "RLDX-1",
-   "org": "see report",
-   "src": {
-    "title": "RLDX-1 Technical Report (arXiv 2605.03269)",
-    "url": "https://arxiv.org/pdf/2605.03269"
-   },
-   "uses": [
-    "Open X-Embodiment",
-    "Galaxea Open-World",
-    "AgiBot World Beta"
-   ]
-  },
-  {
-   "model": "Qwen-RobotManip",
-   "org": "Alibaba Qwen",
-   "src": {
-    "title": "Qwen-RobotManip Technical Report (arXiv 2606.17846)",
-    "url": "https://arxiv.org/pdf/2606.17846"
-   },
-   "uses": [
-    "Open X-Embodiment",
-    "AgiBot World Beta",
-    "RoboMIND",
-    "RoboMIND 2.0",
-    "Galaxea Open-World",
-    "RoboCOIN",
-    "DROID",
-    "EgoDex",
-    "EgoVerse",
-    "Ego4D",
-    "EPIC-KITCHENS"
-   ]
-  },
-  {
-   "model": "RxBrain",
-   "org": "see report",
-   "src": {
-    "title": "RxBrain (arXiv 2607.14187)",
-    "url": "https://arxiv.org/pdf/2607.14187"
-   },
-   "uses": [
-    "RealOmni-Open",
-    "Galaxea Open-World",
-    "AgiBot World 2026",
-    "MolmoAct2-BimanualYAM",
-    "RoboMIND",
-    "LET-Base-Dataset",
-    "RoboCOIN"
-   ]
-  },
-  {
-   "model": "WLA3",
-   "org": "see report",
-   "src": {
-    "title": "WLA3 (arXiv 2609.15870)",
-    "url": "https://arxiv.org/pdf/2609.15870"
-   },
-   "uses": [
-    "ABC-130K",
-    "LET-Base-Dataset",
-    "Baihu Dataset",
-    "MolmoAct2-BimanualYAM"
-   ]
-  },
-  {
-   "model": "VioLA",
-   "org": "see report",
-   "src": {
-    "title": "VioLA (arXiv 2610.12435)",
-    "url": "https://arxiv.org/pdf/2610.12435"
-   },
-   "uses": [
-    "EgoSuite-Open100K",
-    "Humanoid Everyday",
-    "PsiBot SynData / ExusData",
-    "Unitree UnifoLM-WBT"
-   ]
-  }
- ],
  "descriptors": [
   [
    "Scale",
    "Hours, episodes and frames recorded",
-   "ABC-130K: 3,553 hours, 134,806 episodes",
-   {
-    "title": "Scalable Behavior Cloning with Open Data, Training, and Evaluation (arXiv 2606.27375)",
-    "url": "https://arxiv.org/abs/2606.27375"
-   }
+   "Reported by almost every dataset"
   ],
   [
    "Diversity",
    "Tasks, scenes, objects, robots and people involved",
-   "EgoVerse: 1,965 tasks, 240 scenes, 2,087 demonstrators",
-   {
-    "title": "EgoVerse (arXiv 2604.07607)",
-    "url": "https://arxiv.org/abs/2604.07607"
-   }
+   "Reported unevenly, often as task and scene counts"
   ],
   [
    "Modalities",
    "Which sensors are recorded: cameras, depth, force-torque, touch, audio",
-   "RoboMIND 2.0: 12K episodes with touch, 20K mobile episodes",
-   {
-    "title": "RoboMIND 2.0 (arXiv 2512.24653)",
-    "url": "https://arxiv.org/abs/2512.24653"
-   }
+   "Cameras and joint states are near universal, touch and force are rare"
   ],
   [
    "Action definition",
    "Joint or end-effector space, absolute or relative, control rate",
-   "Set per dataset in its metadata, for example LeRobot meta/info.json",
-   {
-    "title": "LeRobot repository and dataset format (Hugging Face)",
-    "url": "https://github.com/huggingface/lerobot"
-   }
+   "Set per dataset in its metadata"
   ],
   [
    "Annotation",
    "Task language, subtask segments, success and failure labels, interventions",
-   "ABC-130K: subtask labels on 43,090 episodes",
-   {
-    "title": "ABC-130k dataset card (Hugging Face)",
-    "url": "https://huggingface.co/datasets/XDOF/ABC-130K"
-   }
+   "Language is common, failure labels are rare"
   ],
   [
    "Collection record",
    "Operator IDs, timestamps, collection device and whether failed attempts are kept",
-   "LingYu releases successful episodes only. AgiBot World 2026 keeps error-correction trajectories",
-   [
-    {
-     "title": "LingYu Real-World Robotics Dataset (Hugging Face blog)",
-     "url": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-bimanual-first"
-    },
-    {
-     "title": "AGIBOT WORLD 2026 release (OSCHINA)",
-     "url": "https://www.oschina.net/news/418254"
-    }
-   ]
+   "Rarely published"
   ],
   [
    "Access",
    "Licence, gating, hosting and file size",
-   "ABC-130K is gated on Hugging Face and over a terabyte",
-   {
-    "title": "ABC-130k dataset card (Hugging Face)",
-    "url": "https://huggingface.co/datasets/XDOF/ABC-130K"
-   }
+   "Licences range from open to non-commercial or gated"
   ]
  ],
  "benchmarks": [
   [
    "LIBERO",
-   "Success rate across four suites of simulated tasks"
+   "Success rate across four suites of simulated tasks",
+   {
+    "title": "LIBERO (arXiv 2306.03310)",
+    "url": "https://arxiv.org/abs/2306.03310"
+   }
   ],
   [
    "SIMPLER",
-   "Success rate in simulation chosen to track real-robot results"
+   "Success rate in simulation set up to track real-robot results",
+   {
+    "title": "SIMPLER (arXiv 2405.05941)",
+    "url": "https://arxiv.org/abs/2405.05941"
+   }
   ],
   [
-   "RoboCasa365",
-   ""
-  ],
-  [
-   "RoboTwin 2.0",
-   ""
+   "RoboCasa",
+   "Success rate on simulated kitchen tasks",
+   {
+    "title": "RoboCasa (arXiv 2406.02523)",
+    "url": "https://arxiv.org/abs/2406.02523"
+   }
   ],
   [
    "BEHAVIOR-1K",
-   ""
-  ],
-  [
-   "RobotArena ∞",
-   ""
-  ],
-  [
-   "ABC-Eval",
-   "Real-robot policy rollouts released with evaluation scores and rubrics"
+   "Success on long household activities in simulation",
+   {
+    "title": "BEHAVIOR-1K (arXiv 2403.09227)",
+    "url": "https://arxiv.org/abs/2403.09227"
+   }
   ]
- ],
- "benchmark_src": [
-  {
-   "title": "Scalable Behavior Cloning with Open Data, Training, and Evaluation (arXiv 2606.27375)",
-   "url": "https://arxiv.org/abs/2606.27375"
-  }
  ],
  "robots": [
   {
@@ -519,7 +262,6 @@
    "type": "Single arm",
    "arms": "1 × 7-DoF",
    "hand": "Parallel gripper",
-   "datasets": "DROID, RoboMIND, LIBERO (sim), MolmoBot data (sim), Axis Sim",
    "src": {
     "title": "DROID (arXiv 2403.12945)",
     "url": "https://arxiv.org/abs/2403.12945"
@@ -530,7 +272,6 @@
    "type": "Single arm, low cost",
    "arms": "1 × 6-DoF",
    "hand": "Parallel gripper",
-   "datasets": "BridgeData V2",
    "src": {
     "title": "BridgeData V2 (arXiv 2308.12952)",
     "url": "https://arxiv.org/abs/2308.12952"
@@ -541,7 +282,6 @@
    "type": "Mobile manipulator",
    "arms": "1 arm",
    "hand": "Gripper",
-   "datasets": "RT-1 (Fractal)",
    "src": {
     "title": "RT-1 (arXiv 2212.06817)",
     "url": "https://arxiv.org/abs/2212.06817"
@@ -552,7 +292,6 @@
    "type": "Bimanual, leader-follower",
    "arms": "2 × 6-DoF",
    "hand": "Parallel grippers",
-   "datasets": "ALOHA, Mobile ALOHA, ALOHA Unleashed",
    "src": {
     "title": "ALOHA: Learning Fine-Grained Bimanual Manipulation (arXiv 2304.13705)",
     "url": "https://arxiv.org/abs/2304.13705"
@@ -563,7 +302,6 @@
    "type": "Bimanual",
    "arms": "2 × 6-DoF",
    "hand": "Parallel-jaw grippers, top and two wrist cameras",
-   "datasets": "ABC-130K, MolmoAct2-BimanualYAM",
    "src": {
     "title": "ABC-130k dataset card (Hugging Face)",
     "url": "https://huggingface.co/datasets/XDOF/ABC-130K"
@@ -574,7 +312,6 @@
    "type": "Single arm, low cost",
    "arms": "1 arm, 6 motors including gripper",
    "hand": "Gripper",
-   "datasets": "MolmoAct2-SO100/101, LeRobot community data",
    "src": {
     "title": "SO-ARM100 repository (The Robot Studio)",
     "url": "https://github.com/TheRobotStudio/SO-ARM100"
@@ -585,7 +322,6 @@
    "type": "Bimanual mobile",
    "arms": "23-DoF in total",
    "hand": "Grippers",
-   "datasets": "Galaxea Open-World",
    "src": {
     "title": "RLDX-1 Technical Report (arXiv 2605.03269)",
     "url": "https://arxiv.org/pdf/2605.03269"
@@ -596,7 +332,6 @@
    "type": "Dual-arm mobile humanoid",
    "arms": "2 arms",
    "hand": "Parallel grippers or 6-DoF hands",
-   "datasets": "AgiBot World Beta, 100+ robots",
    "src": {
     "title": "RLDX-1 Technical Report (arXiv 2605.03269)",
     "url": "https://arxiv.org/pdf/2605.03269"
@@ -607,7 +342,6 @@
    "type": "Humanoid",
    "arms": "Whole-body joints recorded",
    "hand": "see release",
-   "datasets": "AgiBot World 2026",
    "src": {
     "title": "AGIBOT WORLD 2026 release (OSCHINA)",
     "url": "https://www.oschina.net/news/418254"
@@ -618,21 +352,9 @@
    "type": "Humanoid",
    "arms": "2 × 7-DoF",
    "hand": "Dex3 dexterous hands",
-   "datasets": "Unitree datasets, UnifoLM-WBT",
    "src": {
     "title": "guijicankao dataset library",
     "url": "https://www.guijicankao.com/datasets"
-   }
-  },
-  {
-   "robot": "Franka, UR5e, AgileX dual-arm, Tien Kung",
-   "type": "Four embodiments in one dataset",
-   "arms": "Single arm, dual arm and humanoid",
-   "hand": "Grippers and hands",
-   "datasets": "RoboMIND",
-   "src": {
-    "title": "RxBrain (arXiv 2607.14187)",
-    "url": "https://arxiv.org/pdf/2607.14187"
    }
   },
   {
@@ -640,7 +362,6 @@
    "type": "No robot",
    "arms": "Human arm",
    "hand": "Gripper with fisheye wrist camera, sometimes tactile",
-   "datasets": "UMI, FastUMI-100K, RealOmni-Open, Daimon-Infinity",
    "src": {
     "title": "Universal Manipulation Interface (arXiv 2402.10329)",
     "url": "https://arxiv.org/abs/2402.10329"
@@ -651,7 +372,7 @@
   [
    "VR or headset teleoperation",
    "Operator steers the robot from a headset or VR controllers",
-   "DROID, AgiBot World, LingYu",
+   "DROID",
    {
     "title": "DROID (arXiv 2403.12945)",
     "url": "https://arxiv.org/abs/2403.12945"
@@ -660,25 +381,22 @@
   [
    "Leader-follower arms",
    "Operator moves a matching small arm and the robot copies it joint by joint",
-   "ALOHA, YAM stations",
+   "ALOHA",
    {
-    "title": "ALOHA: Learning Fine-Grained Bimanual Manipulation (arXiv 2304.13705)",
+    "title": "ALOHA (arXiv 2304.13705)",
     "url": "https://arxiv.org/abs/2304.13705"
    }
   ],
   [
    "SpaceMouse or haptic device",
    "Operator drives the end effector with a 6-axis input or a force-feedback device",
-   "FMB, RH20T, REASSEMBLE",
-   {
-    "title": "Data Pyramid for Embodied Manipulation: A Survey (arXiv 2607.24744)",
-    "url": "https://arxiv.org/pdf/2607.24744"
-   }
+   "Common in lab setups",
+   null
   ],
   [
    "Handheld gripper",
    "Person holds a gripper with cameras, the robot is matched later",
-   "UMI, FastUMI-100K, RealOmni-Open, Daimon-Infinity",
+   "UMI",
    {
     "title": "Universal Manipulation Interface (arXiv 2402.10329)",
     "url": "https://arxiv.org/abs/2402.10329"
@@ -687,38 +405,139 @@
   [
    "Gloves and motion capture",
    "Hand and body motion recorded with gloves, exoskeletons or optical markers",
-   "DexUMI, Dexora, ChingMu MotionDecode",
-   {
-    "title": "Data Pyramid for Embodied Manipulation: A Survey (arXiv 2607.24744)",
-    "url": "https://arxiv.org/pdf/2607.24744"
-   }
+   "Dexterous and humanoid work",
+   null
   ],
   [
    "Egocentric capture",
    "People wear a headset or phone and do tasks while hands are tracked",
-   "EgoDex on Vision Pro, Open-AoE on smartphones",
+   "Ego4D, EgoDex",
    {
-    "title": "Open-AoE (arXiv 2607.14183)",
-    "url": "https://arxiv.org/html/2607.14183v1"
+    "title": "EgoDex (arXiv 2505.11709)",
+    "url": "https://arxiv.org/abs/2505.11709"
    }
   ],
   [
    "Simulation generation",
    "A few human demonstrations are expanded or scenes are generated procedurally",
-   "MimicGen, MolmoBot data, RoboCasa",
+   "MimicGen",
    {
-    "title": "MolmoBot (arXiv 2603.16861)",
-    "url": "https://arxiv.org/abs/2603.16861"
+    "title": "MimicGen (arXiv 2310.17596)",
+    "url": "https://arxiv.org/abs/2310.17596"
    }
   ],
   [
    "Autonomous rollouts",
    "The robot collects its own attempts, labelled by success",
-   "QT-Opt, RoboNet, ABC-Eval rollouts",
-   {
-    "title": "Data Pyramid for Embodied Manipulation: A Survey (arXiv 2607.24744)",
-    "url": "https://arxiv.org/pdf/2607.24744"
-   }
+   "QT-Opt",
+   null
   ]
- ]
+ ],
+ "counts": {
+  "as_of": "2026-12-17",
+  "total": 390,
+  "companies": 81,
+  "open_datasets": 309,
+  "hours": 430305,
+  "regions": 8,
+  "layers": [
+   {
+    "key": "real",
+    "n": 97,
+    "h": 46731,
+    "e": 11858279
+   },
+   {
+    "key": "handheld",
+    "n": 41,
+    "h": 40094,
+    "e": 9682416
+   },
+   {
+    "key": "sim",
+    "n": 89,
+    "h": 7834,
+    "e": 3174042
+   },
+   {
+    "key": "ego",
+    "n": 125,
+    "h": 335647,
+    "e": 38473845
+   },
+   {
+    "key": "infra",
+    "n": 38,
+    "h": 0,
+    "e": 0
+   }
+  ],
+  "categories": [
+   [
+    "Open egocentric datasets",
+    99
+   ],
+   [
+    "Open real-robot datasets",
+    75
+   ],
+   [
+    "Simulation benchmarks",
+    43
+   ],
+   [
+    "Open simulation datasets",
+    34
+   ],
+   [
+    "Egocentric video companies",
+    26
+   ],
+   [
+    "Open handheld datasets",
+    26
+   ],
+   [
+    "3D assets",
+    18
+   ],
+   [
+    "Platforms and annotation",
+    17
+   ],
+   [
+    "Teleop and data factories",
+    14
+   ],
+   [
+    "Wearables and mocap",
+    8
+   ],
+   [
+    "Open motion and touch",
+    7
+   ],
+   [
+    "Grasp datasets",
+    7
+   ],
+   [
+    "Simulation companies",
+    5
+   ],
+   [
+    "In-house labs",
+    5
+   ],
+   [
+    "China data factories",
+    3
+   ],
+   [
+    "Marketplaces",
+    3
+   ]
+  ]
+ },
+ "access": "https://repererobotics.com/#contact"
 }

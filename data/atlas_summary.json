@@ -73,43 +73,43 @@
   {
    "key": "atlas-data",
    "label": "Robot data market",
-   "tag": "Who sells robot data",
+   "tag": "Who supplies robot data",
    "color": "acc",
    "main": {
     "value": "390",
     "label": "Companies and open datasets producing data for robot learning",
-    "source": "Physical AI Atlas · robot data directory",
-    "url": "https://jiaqian-janelle.github.io/MARKET/#robotdata"
+    "source": "Physical AI Atlas · robot data overview",
+    "url": "https://jiaqian-janelle.github.io/MARKET/#dataov"
    },
    "viz": {
     "type": "bars",
     "rows": [
      {
-      "k": "Open datasets: egocentric and human video",
+      "k": "Open egocentric datasets",
       "v": "99",
       "pct": 100,
       "hi": true
      },
      {
-      "k": "Open datasets",
+      "k": "Open real-robot datasets",
       "v": "75",
       "pct": 76,
       "hi": false
      },
      {
-      "k": "Simulation benchmarks with demonstrations",
+      "k": "Simulation benchmarks",
       "v": "43",
       "pct": 43,
       "hi": false
      },
      {
-      "k": "Open datasets: simulation and synthetic",
+      "k": "Open simulation datasets",
       "v": "34",
       "pct": 34,
       "hi": false
      },
      {
-      "k": "Egocentric video",
+      "k": "Egocentric video companies",
       "v": "26",
       "pct": 26,
       "hi": false
@@ -120,12 +120,12 @@
     {
      "k": "Hours published",
      "v": "430k",
-     "url": "https://jiaqian-janelle.github.io/MARKET/#robotdata"
+     "url": "https://jiaqian-janelle.github.io/MARKET/#dataov"
     },
     {
      "k": "Categories tracked",
      "v": "16",
-     "url": "https://jiaqian-janelle.github.io/MARKET/#robotdata"
+     "url": "https://jiaqian-janelle.github.io/MARKET/#dataov"
     }
    ]
   },
