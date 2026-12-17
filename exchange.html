@@ -64,6 +64,15 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 .mz .m{border:1px solid var(--line);border-radius:8px;padding:9px;background:var(--panel2)}
 .mz .m .k{color:var(--mut);font-size:10px;font-weight:600}.mz .m .v{font-size:15px;font-weight:600;margin-top:3px}.mz .m .c{font-size:10px;margin-top:2px}
 .tapej{margin-top:14px}
+.house{margin:14px 0}.house .hk{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;padding:10px 12px}
+.house .hk div{border:1px solid var(--line);border-radius:8px;padding:8px 10px}.house .hk b{display:block;font-family:var(--mono);font-size:18px;color:#e8f0f8}.house .hk span{font-size:11px;color:var(--mut)}
+.house .hgrid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;padding:4px 12px 4px}.house .hlab{font-size:11px;color:var(--mut);margin:4px 0 6px}
+.house svg{width:100%;height:220px;display:block}.house .hleg{display:flex;gap:14px;font-size:11px;color:var(--mut);margin-top:4px}.house .hleg i{display:inline-block;width:12px;height:3px;margin-right:5px;vertical-align:middle}
+.house .cv{display:grid;grid-template-columns:58px 1fr 40px;gap:6px;align-items:center;font-size:11px;color:var(--mut);margin:3px 0}.house .cv .bar{height:8px;background:#1b2734;border-radius:3px;position:relative}.house .cv .bar i{position:absolute;left:0;top:0;bottom:0;background:#3fa7ff;border-radius:3px}.house .cv .bar u{position:absolute;left:80%;top:-3px;bottom:-3px;border-left:1px dashed #c4d2e0}
+@media (max-width:760px){.house .hgrid{grid-template-columns:minmax(0,1fr)}}
+.bench{margin:0 0 10px}.bench h2{margin-bottom:6px}#tr-bench{min-height:72px}
+.tr-real{border-top:1px solid var(--line);padding:8px 10px 10px}.tr-real .rh{display:flex;gap:8px;align-items:baseline;font-size:12px;color:var(--mut);margin:0 0 6px;flex-wrap:wrap}.tr-real .rh b{color:#e8f0f8}.tr-real .tvbox{height:300px}
+.deal a{color:inherit;text-decoration:none}.deal a:hover{text-decoration:underline}.deal .dt{color:var(--mut);font-size:11px;white-space:nowrap}
 .deal{display:grid;grid-template-columns:72px 1fr auto auto;gap:12px;padding:8px 14px;border-top:1px solid var(--line);align-items:center;animation:rise .5s ease}
 @keyframes rise{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 .deal .sm{font-weight:700;letter-spacing:.04em;font-size:11px;padding:2px 0;text-align:center;border-radius:4px}
@@ -217,6 +226,7 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 
 <div id="view-trade">
   <div class="mz" id="tr-top" style="grid-template-columns:repeat(6,1fr);margin-top:10px"></div>
+  <div class="card bench"><h2>Real-world benchmarks <span style="color:var(--mut);text-transform:none;letter-spacing:0;font-weight:500">listed robotics, AI and chip funds · live quotes by TradingView</span></h2><div id="tr-bench"></div></div>
   <div class="tr-sectors" id="tr-sectors"></div>
   <div class="tr-grid">
     <div class="card tr-wl"><h2>Watchlist <input id="tr-q" placeholder="filter"></h2>
@@ -224,6 +234,7 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
       <div id="tr-list"></div></div>
     <div class="card"><div class="tr-ihead" id="tr-ihead"></div>
       <div class="tr-chart"><svg id="tr-candles" viewBox="0 0 600 220" preserveAspectRatio="none"></svg></div>
+      <div class="tr-real" id="tr-real"></div>
       <div class="tr-ticket" id="tr-ticket">
         <div class="tr-side"><button class="tr-buy on" data-side="buy">Buy</button><button class="tr-sell" data-side="sell">Sell</button></div>
         <div class="tr-otype"><button class="on" data-otype="market">Market</button><button data-otype="limit">Limit</button></div>
@@ -303,12 +314,17 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
     <div class="alloc" id="alloc"></div>
   </div></div>
 
-<div class="card tapej"><h2>Deal tape <span style="color:var(--mut)">simulated flow from tracked rounds · a round jumps its segment</span></h2>
+<div class="card tapej"><h2>Deal tape <span style="color:var(--mut)">real funding, M&amp;A and listing news from the Atlas collection · newest first · each links to its source</span></h2>
   <div id="deals"></div></div>
 <div class="foot" id="foot"></div>
 </div>
 
 <div id="view-battle" class="hide">
+  <div class="card house" id="house"><h2>House model · real prices <span style="color:var(--mut);text-transform:none;letter-spacing:0;font-weight:500" id="house-meta"></span></h2>
+    <div class="hk" id="house-kpis"></div>
+    <div class="hgrid"><div><div class="hlab">Portfolio value, rebased to 1 · weekly</div><svg id="house-nav" viewBox="0 0 640 220" preserveAspectRatio="none" role="img" aria-label="House model against the equal-weight benchmark"></svg><div class="hleg"><span><i style="background:var(--acc)"></i>House model</span><span><i style="background:#7a8ea3"></i>Equal-weight benchmark</span></div></div>
+      <div><div class="hlab">How often the 80% forecast range held, by month</div><div id="house-cov"></div></div></div>
+    <p class="foot" id="house-note" style="padding:0 12px 10px"></p></div>
   <p style="color:#c4d2e0;margin:14px 0 4px">Pit the standard models against each other. Each allocation rule is run over a Monte-Carlo set of simulated paths from the price model, under a chosen regime, and ranked on core metrics. This is the arena our own model will enter — in ~1–2 months.</p>
   <div class="stratbar" id="scenbar"></div>
   <div class="card"><h2>Leaderboard <span id="bf-meta" style="color:var(--mut);text-transform:none;letter-spacing:0;font-weight:500"></span></h2>
@@ -468,6 +484,8 @@ document.getElementById('strat-desc').textContent=STRATS[strat].desc;
 // ---- deal tape (jumps its segment) ----
 const withRounds=EX.companies.filter(c=>c.ym).sort((a,b)=>(b.ym||'').localeCompare(a.ym||''));
 let dptr=0;
+function renderDeals(){const el=document.getElementById('deals');const E=EX.events||[];
+  el.innerHTML=E.length?E.slice(0,40).map(e=>`<div class="deal"><span class="sm g-${e.g||'ecosystem'}" style="color:#06121f">${esc(e.kl)}</span><span class="nm"><a href="${esc(e.u)}" target="_blank" rel="noopener">${esc(e.t)}</a></span><span class="dt mono">${esc(e.d)}</span><span class="rd">${esc(e.s||'')}</span></div>`).join(''):'<p class="note" style="padding:10px">No events collected yet.</p>';}
 function pushDeal(){if(!withRounds.length)return;const c=withRounds[dptr%withRounds.length];dptr++;
   const seg=SEG.find(s=>s.id===c.g); if(seg){seg.disp=clamp(seg.disp+0.8,1,100); seg.ret+=0.8; seg.sig2*=1.4;}  // jump
   const el=document.getElementById('deals'),row=document.createElement('div');row.className='deal';
@@ -577,7 +595,18 @@ function renderCompareAll(){const regs=Object.keys(SCEN),firms=FIRMS.filter(f=>f
       ${regs.map(rg=>cell(byF[f.id][rg])).join('')}</tr>`;}).join('')
     +`<tr style="opacity:.55"><td class="sym">★ Our model <span style="color:var(--mut);font-weight:400">· coming</span></td><td colspan="${3+regs.length}" style="text-align:left;color:var(--mut)">benchmarked here for all-weather consistency once live</td></tr>`;
 }
-function runAndRenderBattle(){
+let HOUSE=null;
+function renderHouse(){const d=HOUSE;if(!d){document.getElementById('house').style.display='none';return;}
+  const pc=v=>(v>=0?'+':'')+(v*100).toFixed(1)+'%',h=d.house,b=d.bench;
+  document.getElementById('house-meta').textContent=`· out of sample ${d.window[0]} to ${d.window[1]} · ${d.rebalances} weekly rebalances · ${d.universe} US-listed companies`;
+  document.getElementById('house-kpis').innerHTML=[['Total return',pc(h.total),'benchmark '+pc(b.total)],['Sharpe',h.sharpe.toFixed(2),'benchmark '+b.sharpe.toFixed(2)],['Max drawdown',pc(h.maxdd),'benchmark '+pc(b.maxdd)],['Annual volatility',pc(h.vol).replace('+',''),'benchmark '+pc(b.vol).replace('+','')],['80% range held',(d.coverage.realised*100).toFixed(1)+'%','of forecasts, target 80%'],['Excess vs benchmark',pc(d.excess_ann)+'/yr','t = '+d.excess_t.toFixed(2)]].map(([k,v,s])=>`<div><span>${k}</span><b>${v}</b><span>${s}</span></div>`).join('');
+  const W=640,Hh=220,p=8,xs=d.weekly.d.length-1,all=d.weekly.house.concat(d.weekly.bench),lo=Math.min(...all),hi=Math.max(...all),y=v=>Hh-p-(v-lo)/((hi-lo)||1)*(Hh-2*p),x=i=>p+i/xs*(W-2*p);
+  const path=a=>a.map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join(' ');
+  document.getElementById('house-nav').innerHTML=`<line x1="${p}" x2="${W-p}" y1="${y(1)}" y2="${y(1)}" stroke="#2a3a4a" stroke-dasharray="3 3"/><path d="${path(d.weekly.bench)}" fill="none" stroke="#7a8ea3" stroke-width="1.5"/><path d="${path(d.weekly.house)}" fill="none" stroke="var(--acc)" stroke-width="2"/><text x="${p+2}" y="14" fill="#7a8ea3" font-size="11">${d.weekly.d[0]}</text><text x="${W-p-2}" y="14" fill="#7a8ea3" font-size="11" text-anchor="end">${d.weekly.d[xs]}</text>`;
+  document.getElementById('house-cov').innerHTML=d.coverage.by_month.map(([m,v])=>`<div class="cv"><span>${m}</span><span class="bar"><i style="width:${(v*100).toFixed(0)}%"></i><u></u></span><span class="mono">${(v*100).toFixed(0)}%</span></div>`).join('');
+  document.getElementById('house-note').innerHTML=`${esc(d.note)} The excess over the benchmark is not statistically significant yet (t = ${d.excess_t.toFixed(2)}): this is a live track record, not a claim of skill. Updated ${esc(d.as_of)}.`;}
+fetch('data/house_track.json').then(r=>r.ok?r.json():null).then(j=>{HOUSE=j;if(document.getElementById('house'))renderHouse();}).catch(()=>{});
+function runAndRenderBattle(){renderHouse();
   document.getElementById('scenbar').innerHTML=Object.keys(SCEN).map(k=>`<span class="sb${k===scen?' on':''}" data-scen="${k}">${SCEN[k].name}</span>`).join('')+'<span class="sb" id="bf-run" style="border-color:var(--acc);color:var(--acc)">↻ Run again</span>';
   document.querySelectorAll('[data-scen]').forEach(b=>b.addEventListener('click',()=>{scen=b.dataset.scen;runAndRenderBattle();}));
   document.getElementById('bf-run').addEventListener('click',runAndRenderBattle);
@@ -593,13 +622,14 @@ function runAndRenderBattle(){
 }
 
 // ========== TRADE TERMINAL (instrument level) ==========
+const tvSym=k=>(k||'').split('·')[0].split(',')[0].trim();
 const SECNAME={models:'AI models',machines:'Robotics',semis:'Semis',compute:'Compute',energy:'Energy',materials:'Materials',ecosystem:'Ecosystem'};
 const fUSD=v=>v==null?'—':v>=1e12?'$'+(v/1e12).toFixed(2)+'T':v>=1e9?'$'+(v/1e9).toFixed(1)+'B':v>=1e6?'$'+(v/1e6).toFixed(0)+'M':'$'+Math.round(v).toLocaleString();
 function tickerOf(name,used){let b=(name.replace(/[^A-Za-z ]/g,' ').trim().split(/\s+/).map(w=>w[0]).join('')||name.slice(0,3)).toUpperCase().slice(0,4);if(b.length<2)b=(name.replace(/[^A-Za-z]/g,'').toUpperCase()+'XX').slice(0,3);let s=b,i=1;while(used.has(s)){s=b.slice(0,3)+i;i++;}used.add(s);return s;}
-const TINST=(()=>{const u=new Set();return EX.companies.filter(c=>c.v).slice(0,120).map(c=>{const fair=clamp(10+8*Math.log10(c.v/1e8),5,800);
+const TINST=(()=>{const u=new Set();const pv=EX.companies.filter(c=>c.v&&!c.tkr).slice(0,120),ls=EX.companies.filter(c=>c.tkr&&!c.parent);return ls.concat(pv).map(c=>{const fair=c.v?clamp(10+8*Math.log10(c.v/1e8),5,800):100;
   const ohlc=[];let pp=fair*(0.86+Math.random()*0.1);for(let i=0;i<26;i++){const o=pp,r=(Math.random()-0.47)*0.028,cl=Math.max(0.5,o*(1+r)),h=Math.max(o,cl)*(1+Math.random()*0.009),l=Math.min(o,cl)*(1-Math.random()*0.009);ohlc.push({o,h,l,c:cl});pp=cl;}
   const last=ohlc[ohlc.length-1].c;
-  return{sym:tickerOf(c.n,u),name:c.n,g:c.g,sec:SECNAME[c.g]||c.g,val:c.v,stage:c.stage,hq:c.hq,tkr:c.tkr,rev:c.rev,growth:c.growth,px:last,fair,prevpx:last,open:ohlc[0].o,hi:Math.max(...ohlc.map(b=>b.h)),lo:Math.min(...ohlc.map(b=>b.l)),vol:Math.round(Math.random()*6e5),sig2:0.0004,lastret:0,lim:0,bar:{o:last,h:last,l:last,c:last},barn:0,ohlc};});})();
+  return{sym:c.tkr?(()=>{let k=tvSym(c.tkr).split(':').pop().toUpperCase().slice(0,6),x=k,i=1;while(u.has(x)){x=k+'.'+i;i++;}u.add(x);return x;})():tickerOf(c.n,u),name:c.n,g:c.g,sec:SECNAME[c.g]||c.g,val:c.v,stage:c.stage,hq:c.hq,tkr:c.tkr,parent:c.parent,rev:c.rev,growth:c.growth,px:last,fair,prevpx:last,open:ohlc[0].o,hi:Math.max(...ohlc.map(b=>b.h)),lo:Math.min(...ohlc.map(b=>b.l)),vol:Math.round(Math.random()*6e5),sig2:0.0004,lastret:0,lim:0,bar:{o:last,h:last,l:last,c:last},barn:0,ohlc};});})();
 const tbyS={};TINST.forEach(t=>tbyS[t.sym]=t);
 let tsel=TINST[0],tside='buy',totype='market',cash=1000000,positions={},blotter=[],openOrders=[];
 let LEV=2, realizedTotal=0, nTrades=0, nWins=0, equityHist=[], autoOn=false, autoStrat='momentum', autoCtr=0, evCtr=0;
@@ -658,6 +688,16 @@ function autopilot(){if(!autoOn)return;const X=SEG.map(s=>s.disp),sig2=SEG.map(s
     const tgtVal=w[i]*budget, tgtQty=Math.round(tgtVal/proxy.px), cur=positions[proxy.sym]?positions[proxy.sym].qty:0, d=tgtQty-cur;
     if(Math.abs(d)*proxy.px>budget*0.02){const bk=bookOf(proxy);fill(proxy,d>0?'buy':'sell',Math.abs(d),d>0?bk.ask:bk.bid,'AUTO');}});}
 function liquidate(reason){const m=marks();Object.values(positions).forEach(p=>{if(!p.qty)return;const t=tbyS[p.sym];if(!t)return;const bk=bookOf(t);fill(t,p.qty>0?'sell':'buy',Math.abs(p.qty),p.qty>0?bk.bid:bk.ask,'LIQ');});toast(reason);}
+function tvWidget(el,kind,cfg){el.innerHTML='';const box=document.createElement('div');box.className='tradingview-widget-container';box.style.height='100%';
+  const inner=document.createElement('div');inner.className='tradingview-widget-container__widget';inner.style.height='100%';box.appendChild(inner);
+  const sc=document.createElement('script');sc.src='https://s3.tradingview.com/external-embedding/embed-widget-'+kind+'.js';sc.async=true;sc.textContent=JSON.stringify(cfg);box.appendChild(sc);el.appendChild(box);}
+let realFor=null;
+function renderReal(t){const el=document.getElementById('tr-real');if(!el||realFor===t.sym)return;realFor=t.sym;
+  if(!t.tkr){el.innerHTML=`<div class="rh"><b>Private company</b><span>No public share price. The candles above are a simulated paper-trading index anchored to its last valuation${t.val?' ('+fUSD(t.val)+')':''}.</span></div>`;return;}
+  const sym=tvSym(t.tkr);el.innerHTML=`<div class="rh"><b>Real market · ${esc(sym)}</b><span>${t.parent?'quoted through its parent '+esc(t.parent)+' · ':''}daily chart by TradingView · the candles above stay a paper-trading simulation</span><a href="https://www.tradingview.com/symbols/${esc(sym.replace(':','-'))}/" target="_blank" rel="noopener" style="margin-left:auto;color:var(--acc)">Open on TradingView ↗</a></div><div class="tvbox" id="tr-tv"></div>`;
+  tvWidget(document.getElementById('tr-tv'),'symbol-overview',{symbols:[[t.name,sym+'|12M']],chartOnly:false,width:'100%',height:'100%',locale:'en',colorTheme:'dark',autosize:true,showVolume:true,hideDateRanges:false,scalePosition:'right',scaleMode:'Normal',chartType:'candlesticks',isTransparent:true,dateFormat:'yyyy-MM-dd'});}
+function renderBench(){const el=document.getElementById('tr-bench');if(!el||el.dataset.done)return;el.dataset.done='1';
+  tvWidget(el,'tickers',{symbols:[{proName:'NASDAQ:BOTZ',title:'Robotics & AI (BOTZ)'},{proName:'AMEX:ROBO',title:'Robotics & automation (ROBO)'},{proName:'NASDAQ:SOXX',title:'Semiconductors (SOXX)'},{proName:'NASDAQ:SMH',title:'Semiconductors (SMH)'},{proName:'NASDAQ:QQQ',title:'Nasdaq 100 (QQQ)'}],isTransparent:true,showSymbolLogo:true,colorTheme:'dark',locale:'en'});}
 function drawCandles(t){const o=t.ohlc.slice(-48);if(!o.length){document.getElementById('tr-candles').innerHTML='';return;}
   const W=600,H=220,lo=Math.min(...o.map(c=>c.l)),hi=Math.max(...o.map(c=>c.h)),rng=(hi-lo)||1,pad=rng*0.08,y=v=>H-6-((v-lo+pad)/(rng+2*pad))*(H-12),cw=W/o.length;let h='';
   o.forEach((c,i)=>{const x=i*cw+cw/2,up=c.c>=c.o,col=up?'var(--up)':'var(--dn)';
@@ -677,8 +717,8 @@ function renderTrade(){
   const t=tsel;if(!t)return;const bk=bookOf(t),ch=(t.px/t.open-1)*100;
   const limb=t.lim>0?'<span class="limbadge up">LIMIT UP</span>':t.lim<0?'<span class="limbadge dn">LIMIT DOWN</span>':'';
   document.getElementById('tr-ihead').innerHTML=`<div class="ih1"><span class="nm">${t.sym}</span><span class="sub">${esc(t.name)} · ${esc(t.sec)}</span><span class="lp mono ${t.px>=t.prevpx?'up':'dn'}">${t.px.toFixed(2)}</span><span class="mono ${ch>=0?'up':'dn'}">${ch>=0?'+':''}${ch.toFixed(2)}%</span>${limb}<span class="sub" style="margin-left:auto">bid <span class="mono up">${bk.bid.toFixed(2)}</span> · ask <span class="mono dn">${bk.ask.toFixed(2)}</span> · day <span class="mono">${t.lo.toFixed(2)}–${t.hi.toFixed(2)}</span> · vol <span class="mono">${t.vol.toLocaleString()}</span></span></div>
-    <div class="sub ih2">${t.tkr?'<b>'+esc(t.tkr)+'</b> · ':''}val/mkt&nbsp;cap <b>${fUSD(t.val)}</b>${t.stage?' · '+esc(t.stage):''}${t.hq?' · '+esc(t.hq):''}${t.rev?' · rev '+esc(t.rev):''}${t.growth?' '+esc(t.growth):''} <span style="opacity:.55">· price = simulated index anchored to valuation</span></div>`;
-  drawCandles(t);
+    <div class="sub ih2">${t.tkr?'<b>'+esc(tvSym(t.tkr))+'</b> · ':''}val/mkt&nbsp;cap <b>${fUSD(t.val)}</b>${t.stage?' · '+esc(t.stage):''}${t.hq?' · '+esc(t.hq):''}${t.rev?' · rev '+esc(t.rev):''}${t.growth?' '+esc(t.growth):''} <span style="opacity:.55">· paper-trading price, simulated around valuation${t.tkr?' · real chart below':''}</span></div>`;
+  drawCandles(t);renderReal(t);
   const maxc=Math.max(bk.asks[7].cum,bk.bids[7].cum)||1;
   document.getElementById('tr-spread').textContent='spread '+bk.spr.toFixed(2)+' ('+((bk.spr/t.px)*1e4).toFixed(0)+' bps)';
   document.getElementById('tr-book').innerHTML=bk.asks.slice().reverse().map(l=>`<div class="bookrow ask"><span class="cum mono">${l.cum.toLocaleString()}</span><span class="px mono">${l.px.toFixed(2)}</span><span class="sz mono">${l.sz}</span><i class="bar" style="width:${(l.cum/maxc*100).toFixed(0)}%"></i></div>`).join('')+`<div class="bookmid"><span>mid ${t.px.toFixed(2)}</span><span>spread ${bk.spr.toFixed(2)}</span></div>`+bk.bids.map(l=>`<div class="bookrow bid"><span class="cum mono">${l.cum.toLocaleString()}</span><span class="px mono">${l.px.toFixed(2)}</span><span class="sz mono">${l.sz}</span><i class="bar" style="width:${(l.cum/maxc*100).toFixed(0)}%"></i></div>`).join('');
@@ -731,7 +771,8 @@ function renderData(){
     ['Physical AI Atlas','company graph',`<b>${o.companies} companies</b>, 991 investors and relations — HQ, stage, rounds, valuations, products. Daily in CI from SEC/EDGAR + news RSS.`,'<code>data/atlas.json</code> · <code>build_data.py</code>'],
     ['Field layer','derived',`Per-segment <b>temperature</b>, concentration, momentum and per-company reads, in the Atlas 7-group taxonomy. The board’s fair values.`,'<code>data/field.json</code> · <code>docs/FIELD.md</code>'],
     ['External macro','FRED',`Rates, VIX, HY spread, Nasdaq keyless from FRED, with a conditions regime. 10Y ${S.ust10y.latest}% · VIX ${S.vix.latest} · HY ${S.hy_oas.latest}%.`,'<code>data/macro.json</code> · <code>collect/macro.py</code>'],
-    ['Deal tape','real rounds',`Actual tracked funding rounds (label, date, valuation), newest first. ${withRounds.length} in the set; each prints and jumps its segment.`,'from <code>atlas.json</code>'],
+    ['Deal tape','real events',`Funding, M&amp;A, IPO and stake news from the daily Atlas collection, newest first, each linked to its source. ${(EX.events||[]).length} in the set.`,'from <code>atlas.json</code>'],
+    ['Real charts','TradingView',`Listed companies show their real daily chart in a TradingView widget under the paper-trading candles. Benchmarks: BOTZ, ROBO, SOXX, SMH, QQQ. Display only, the data stays with TradingView.`,'<a href="https://www.tradingview.com" target="_blank" rel="noopener">tradingview.com</a>'],
     ['Quant firm profiles','curated',`<b>${FIRMS.length} systematic firms</b> — size, 2025 performance and signature strategies, each mapped to the live strategy library. See the <b>Firms</b> tab. Figures carry as-of dates; hand-curated from public filings &amp; reporting.`,'<code>data/firms.json</code>'],
     ['Strategy catalogue','curated',`<b>${CATALOG.length} recognized public strategies &amp; models</b> across 6 families, each with author/firm, year and original source. See the <b>Strategies</b> tab; ${CATALOG.filter(c=>c.live).length} run live in the engine. Observation layer — sourced from the original papers/books.`,'<code>data/catalog.json</code>'],
   ];
@@ -840,8 +881,8 @@ document.getElementById('asof').textContent='as of '+EX.as_of;
 const foot='Prices are an Ornstein–Uhlenbeck + GARCH + jump simulation around each segment’s field value — a <b>sandbox</b>, not real-time trading or a forecast. Shocks re-rate via the factor-beta model (Data &amp; model tab). Strategy overlays are standard systematic methods computed live. Data: Physical AI Atlas + field.json + macro (FRED).';
 document.getElementById('foot').innerHTML=foot;document.getElementById('foot2').innerHTML=foot;
 render();updateTapeValues();renderData();renderStrat();initTrade();
-setInterval(tick,900);setInterval(trTick,800);setInterval(pushDeal,1600);setInterval(clock,1000);clock();
-for(let i=0;i<6;i++)pushDeal();
+setInterval(tick,900);setInterval(trTick,800);renderDeals();setInterval(clock,1000);clock();
+renderBench();
 }
 
 function buildEX(field, atlas){
@@ -850,9 +891,12 @@ function buildEX(field, atlas){
   const fc=field.companies||{}, l2g={}; (atlas.layers||[]).forEach(l=>l2g[l.key]=l.group);
   let rows=[]; (atlas.companies||[]).forEach(c=>{const g=c.group||l2g[c.layer]; if(!g)return; const f=fc[c.id]||{}, fin=c.financials||{}, tk=c.ticker||{};
     rows.push({n:c.name,g:g,sym:SYM[g]||'?',v:(typeof c.val_usd==='number'?c.val_usd:null),round:(c.round||'').slice(0,70),ym:c.round_ym,
-      stage:c.stage_label||c.stage,hq:c.hq,tkr:(tk&&tk.tv)||null,rev:fin.revenue,growth:fin.growth,founded:c.founded,pct:f.val_pctile,read:f.context_read});});
-  rows=rows.filter(r=>r.v||r.ym).sort((a,b)=>(b.v||0)-(a.v||0)).slice(0,160);
-  return {as_of:field.as_of, overall:field.overall, segments:segs, macro:field.macro, companies:rows};
+      stage:c.stage_label||c.stage,hq:c.hq,tkr:(tk&&tk.tv)||null,parent:(tk&&tk.parent)||'',rev:fin.revenue,growth:fin.growth,founded:c.founded,pct:f.val_pctile,read:f.context_read});});
+  const listed=rows.filter(r=>r.tkr);rows=rows.filter(r=>!r.tkr&&(r.v||r.ym)).sort((a,b)=>(b.v||0)-(a.v||0)).slice(0,160).concat(listed);
+  const c2g={};(atlas.companies||[]).forEach(c=>{c2g[c.id]=c.group||l2g[c.layer];});
+  const KL={funding:'Funding',ma:'M&A',ipo:'IPO',stake:'Stake',shutdown:'Shutdown'};
+  const events=(atlas.feed||[]).filter(e=>KL[e.k]&&e.u&&/^https:\/\//.test(e.u)).sort((a,b)=>(b.d||'').localeCompare(a.d||'')).map(e=>({t:e.t,u:e.u,s:e.s,d:e.d,kl:KL[e.k],g:c2g[(e.c||[])[0]]}));
+  return {as_of:field.as_of, overall:field.overall, segments:segs, macro:field.macro, companies:rows, events};
 }
 Promise.all([fetch('data/field.json').then(r=>r.ok?r.json():null),fetch('data/atlas.json').then(r=>r.ok?r.json():null)]).then(([f,a])=>{if(f&&a&&f.macro){run(buildEX(f,a));}else{document.body.insertAdjacentHTML('beforeend','<p style="color:#7a8ea3;padding:20px">Could not load data/field.json.</p>');}});
 </script></body></html>

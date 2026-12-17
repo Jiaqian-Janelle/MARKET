@@ -493,6 +493,8 @@ header.bar .wrap{flex-wrap:nowrap}
 .dv-mx td:first-child{white-space:nowrap}
 .dv-scan{border:1px solid var(--line);border-radius:8px;background:var(--sunk);padding:12px 14px;display:grid;gap:10px}
 .dv-scan-h{display:flex;flex-direction:column;gap:2px}
-.dv-scan-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.dv-scan-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
 .dv-unclassified{--c:#5b6672} .dv-mixed{--c:#d28e05}
-.dv-scan .bv{min-width:104px;white-space:nowrap;text-align:right}
+.dv-scan .mbar{grid-template-columns:minmax(0,190px) minmax(40px,1fr) 92px}
+.dv-scan .bv{white-space:nowrap;text-align:right}
+.dv-scan-g>div{min-width:0}
