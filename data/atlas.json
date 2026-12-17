@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-17",
 "audit_as_of": "2026-12-17T01:09:22Z",
-"refreshed": "2026-12-17T02:14:16Z",
+"refreshed": "2026-12-17T12:02:12Z",
 "reviewed": "2026-12-06",
-"events": 400,
+"events": 406,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,36 @@
 ],
 "feed": [
 {
+"t": "Could you get £150 off your energy bill this winter ?",
+"u": "https://metro.co.uk/2026/12/17/get-150-off-energy-bill-this-winter-29830045/",
+"s": "metro.co.uk",
+"d": "2026-12-17",
+"k": "news",
+"c": [
+"c-foxglove"
+]
+},
+{
+"t": "My Ranking of the  Magnificent Seven  Stocks for 2027 : Here Where Nvidia Stands .",
+"u": "https://www.fool.com/investing/2026/12/17/my-ranking-of-the-magnificent-seven-stocks-for-2027-here-s-where-nvidia-stands/",
+"s": "fool.com",
+"d": "2026-12-17",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
+"t": "Ukraine : Analyst Bortnik Says ,  Trump Might Try to Oust Zelensky from the Presidency  • Vivere San Benedetto",
+"u": "https://www.viveresanbenedetto.it/altrigiornali/7/233175-2026",
+"s": "viveresanbenedetto.it",
+"d": "2026-12-17",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
 "t": "Dexterity raises $95M as it tests trailer loading robots",
 "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXZselJzTDFFM0I5ZzAtX3o0T0VPMlRKcHZabGlvaTQ0NUFvQ0VYVEN5ZWNvVHh2S2pFcE1qVUxUWTd0cFRDOTlmeVlqb0dKUFlfTkxRaHpPb0ladjY0XzR4UUFGdUNCTHdYNWl5aVdCWHVRaWNrZzh4c2NBbzN6UVFnekJqd3FYV0w4?oc=5",
 "s": "Google News",
@@ -1992,6 +2022,36 @@
 "c": [
 "c-neolix",
 "c-waymo"
+]
+},
+{
+"t": "Broadcom Inc. filed SEC Form 10-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-16",
+"k": "filing",
+"c": [
+"c-broadcom"
+]
+},
+{
+"t": "newcleo plc filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2131813/000095010326019365/0000950103-26-019365-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-16",
+"k": "filing",
+"c": [
+"c-newcleo"
+]
+},
+{
+"t": "Fervo Energy Co filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/0001628280-26-079475-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-16",
+"k": "filing",
+"c": [
+"c-fervo-energy"
 ]
 },
 {
@@ -3230,67 +3290,6 @@
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
-]
-},
-{
-"t": "Elite Magazin ➤ Trotz Automatisierung bleiben Menschen wichtig",
-"u": "https://www.topagrar.com/rind/news/kommentar-automatisierung-nur-mit-menschen-20030570.html",
-"s": "topagrar.com",
-"d": "2026-12-10",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "A new bid to seize the GOP from Trump pick tests his sway over the party | Politics",
-"u": "https://www.kten.com/news/politics/a-new-bid-to-seize-the-gop-from-trump-s-pick-tests-his-sway-over/article_61c420f5-8ca2-5f82-8eab-6c6bf697deb7.html",
-"s": "kten.com",
-"d": "2026-12-10",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Black Forest Labs Buys Zurich's mimic robotics in Nine-Figure Deal, Launches Robotics Division",
-"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFNUWUtTWU1IaGdUWnZ3WjRvektaU1E2elMybU1vZmFzT2xSWXJNZ1BITzlNVVJ3MGRzc3c2M25YbnU3UFZxcDBiQnNac09EaUFhdW1YbFRBZk5uaWlIYkhiU0dLaGR4MmlOX1JoWC0zc25mVmRJRGpmRDlOeC02ODBhVFRvN0E5M3NEQ05wdjRmUllxSE1RQjYzMmJOWGVNRURZ?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-black-forest-labs",
-"c-mimic"
-]
-},
-{
-"t": "Ogier advises on $2.5 billion Agility Robotics merger",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWt6X0lwbVZZOEcxN0RZMXdWSV9rOUZLWElEXzMwRVZOR3JaM3dwM3JHVkh3UjBFUEdsWWM4LVpjRzlXcm9CNEhUMlhLcFQ5SjNJRW5HT2Y4ZHhyRlY3Yy1CdmRub2NEeHh3UlZnc2dyS0FRdHhXWE1zWE01V1pTd1I4YzJxWDF4bF9TYTFaSkxoZ1k?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-agility-robotics"
-]
-},
-{
-"t": "Poland acquires its first GEREON unmanned ground vehicles from the German firm ARX Robotics",
-"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MaXB5akRyTC1SUzEyd05wek9yVmxmRlJWUU9nOEJHajRESnJxb2JJbVNWN2pUdHlHQmMzYkRRUTJaTFBEUVdjbnJCSThqV0M0MHdIR3NRblRCTXFIdjJtMV9ONjB4Q0JZSmR6SU9JQVp1cGxncDdHeTBB?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-arx-robotics"
-]
-},
-{
-"t": "An industrial equipment company buys a humanoid robot to explore factory uses",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbVdRN0h4VmljcmFtUW90bHJ3eWt0bWxHTGF2dDd0dHB6ejIzR1loNkU5YU93RlNZVmg0M2VhNDhpRGtkbGxDbW1zdTZuQ3NzeER1LUZRS0ZJVnhURE9xSTlFd2FjbGRHdTF2b0M3Z09ZeE04R1hFV3ZIaV9tSTVjeGFMc2s2Y3pvZG9VUnF1ZnQ2eHVwY2JZa29Gb0J1aG1DRDBQNkJWRk52ejc3ZHhndzVzTkhsZUE?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -23363,6 +23362,16 @@
 "region": "us",
 "news": [
 {
+"t": "My Ranking of the  Magnificent Seven  Stocks for 2027 : Here Where Nvidia Stands .",
+"u": "https://www.fool.com/investing/2026/12/17/my-ranking-of-the-magnificent-seven-stocks-for-2027-here-s-where-nvidia-stands/",
+"s": "fool.com",
+"d": "2026-12-17",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
 "t": "Ping-Pong Robot Is a Breakthrough for Humanoids",
 "u": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
 "s": "IEEE Spectrum Robotics",
@@ -23438,16 +23447,6 @@
 "c": [
 "c-nvidia"
 ]
-},
-{
-"t": "newsroomamerica . com",
-"u": "https://newsroomamerica.com/?before=128249",
-"s": "newsroomamerica.com",
-"d": "2026-12-08",
-"k": "news",
-"c": [
-"c-nvidia"
-]
 }
 ],
 "ticker": {
@@ -23458,10 +23457,10 @@
 "val_usd": null,
 "round_ym": "2025-08",
 "activity": {
-"n30": 16,
-"n90": 23,
+"n30": 17,
+"n90": 24,
 "deals90": 8,
-"score": 27.52
+"score": 28.52
 }
 },
 {
@@ -24113,6 +24112,16 @@
 "region": "us",
 "news": [
 {
+"t": "Ukraine : Analyst Bortnik Says ,  Trump Might Try to Oust Zelensky from the Presidency  • Vivere San Benedetto",
+"u": "https://www.viveresanbenedetto.it/altrigiornali/7/233175-2026",
+"s": "viveresanbenedetto.it",
+"d": "2026-12-17",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
 "t": "Erasing Bangladesh , erasing India : The dangerous politics of 1971",
 "u": "https://scroll.in/article/1097770/erasing-bangladesh-erasing-india-the-dangerous-politics-of-1971",
 "s": "scroll.in",
@@ -24181,16 +24190,6 @@
 "c": [
 "c-ouster"
 ]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://real923la.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "real923la.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
 }
 ],
 "ticker": {
@@ -24201,10 +24200,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 34,
-"n90": 34,
+"n30": 35,
+"n90": 35,
 "deals90": 1,
-"score": 33.4
+"score": 34.4
 }
 },
 {
@@ -25011,14 +25010,25 @@
 }
 ],
 "founded": 2021,
-"news": [],
+"news": [
+{
+"t": "Could you get £150 off your energy bill this winter ?",
+"u": "https://metro.co.uk/2026/12/17/get-150-off-energy-bill-this-winter-29830045/",
+"s": "metro.co.uk",
+"d": "2026-12-17",
+"k": "news",
+"c": [
+"c-foxglove"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2025-11",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.0
 }
 },
 {
@@ -46917,7 +46927,18 @@
 }
 ],
 "founded": 2017,
-"news": [],
+"news": [
+{
+"t": "Fervo Energy Co filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/0001628280-26-079475-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-16",
+"k": "filing",
+"c": [
+"c-fervo-energy"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:FRVO",
 "parent": "",
@@ -46926,10 +46947,10 @@
 "val_usd": null,
 "round_ym": "2026-05",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.47
 }
 },
 {
@@ -58117,6 +58138,16 @@
 ],
 "news": [
 {
+"t": "Broadcom Inc. filed SEC Form 10-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-16",
+"k": "filing",
+"c": [
+"c-broadcom"
+]
+},
+{
 "t": "Broadcom Inc. filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.htm",
 "s": "SEC EDGAR",
@@ -58135,10 +58166,10 @@
 "val_usd": null,
 "round_ym": "2026-09",
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 1.25
+"score": 2.71
 }
 },
 {
@@ -61483,6 +61514,16 @@
 "news": [
 {
 "t": "newcleo plc filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2131813/000095010326019365/0000950103-26-019365-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-16",
+"k": "filing",
+"c": [
+"c-newcleo"
+]
+},
+{
+"t": "newcleo plc filed SEC Form 6-K",
 "u": "https://www.sec.gov/Archives/edgar/data/2131813/000095010326019170/0000950103-26-019170-index.htm",
 "s": "SEC EDGAR",
 "d": "2026-12-11",
@@ -61495,10 +61536,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 1.31
+"score": 2.77
 }
 },
 {
