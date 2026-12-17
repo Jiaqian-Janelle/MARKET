@@ -145,19 +145,19 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "373",
+      "v": "380",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
-      "v": "207",
-      "pct": 55,
+      "v": "213",
+      "pct": 56,
       "hi": false
      },
      {
       "k": "Chips",
-      "v": "141",
+      "v": "143",
       "pct": 38,
       "hi": false
      },
@@ -170,26 +170,26 @@
      {
       "k": "Energy",
       "v": "9",
-      "pct": 3,
+      "pct": 2,
       "hi": false
      }
     ]
    },
    "foot": [
     {
+     "k": "Diligent Robotics secures $10M in series A funding",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmpSbnZ5WTQ2MkxqenRaSXI2azI4ZmY4a0FSbkxISnBMdVhxelpZODRuQlNxRzNMU2R3b0RvQW44dzZxVmoydi1EZlpvaEZxWnZFR0N6bHR6dzdobGp4a3ZLU2drOG5teTZzY29yd1hzdl95MEpNOFAwdUx2Ump2V3kzZXFueHFz?oc=5"
+    },
+    {
+     "k": "DeepSeek's First Bet on a Post-95 Founder: China's Grid Robotics…",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ba0ZCRFlKUFY4eW1HY2tMcElpRndmVDQ2dlZXRVJLUFpMNVlmYk5IbTQtbk53UV9yZGpVczRGWGVueGpFVUhsRGh5WVk2WTBYQk1xYzUtRVlteUdfQjlYLTRKLUJjUHR6NV9Ba2J1R1BkZlpQQWc?oc=5"
+    },
+    {
      "k": "First Hydrogen Takes 15% Stake in RoboticsCo to Tap Humanoid Robotics…",
      "v": "M&A · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaFdXUjBEUUpZOE5SeVE1ZzdRVVVNUnE3MlByTUFvdnpHY2tYekI0M0ZwV01Sbkh1UEFRUUFxRWFNYnJpbWtiSVBQSTFkcm5QMDBKMnBJQ2xnclNfRTY5OWFuNnh5UjE3Ulp4UXdVV09PZTJPVlVRUXc1T2hXWlAyMFoxRDhwd09aVUJZbzMzRTkySnhoc1FIdWdldFAtQTRTVGpjR0xWQnlocHNWcm03Y05kbWNKcGljMHc?oc=5"
-    },
-    {
-     "k": "Black Forest Labs Acquires Mimic Robotics in Nine-Figure Deal…",
-     "v": "M&A · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSVptbGxOTUFwSlVTUjQtTFdzQjM1RTZQUWYza2M5MkdjcmZweGRjdUFaV2hWUnBCWUY4XzVtazFtS2d4SjFPWU1IRE1vcE85NHk3LXhhQm5sMGZOX0piZGJLQjZNb3p4QU04cDBrNEVSS0tINGtpckREU1oza0szSWZzZWFtWmJnS0VkOWR1MXZIUzJhc0xCX0cxZ1JHQ1lGQVJZa1hxc0V6MnlXTm1FU0diRTBfZUxDSXRJdWFUSnVCMmJIcXNLc1RBVUxCYlUwRXc?oc=5"
-    },
-    {
-     "k": "Physical Intelligence Unveils π1 Robot AI Model, Raises $1.5B at…",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDZrdEo2ZE9Tc2VaY3kzaTRWNHlJX1M5dnhFVTNSUF9VZmpfOWUtSEJqZUhuWTNyU1JaaE5JM2NoN0c5b3p4SWFBUnktaHpucFRaa3E3WTRCODZmYm1Id0c1SDZoTnpsT0ZOdXZDNXRoakJmX0FHWWpuenc0YlQyU0ZreGxGMGpNT1kzZG1rQXFHMzlxZjZTem50WjE5TE9nUXRwbXZ1bUFzcXBaQlNlZG85LUJSNXQwN09XSXFR?oc=5"
     }
    ]
   }

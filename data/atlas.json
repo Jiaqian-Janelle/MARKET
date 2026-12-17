@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-17",
 "audit_as_of": "2026-12-17T01:09:22Z",
-"refreshed": "2026-12-17T16:54:04Z",
+"refreshed": "2026-12-17T17:23:56Z",
 "reviewed": "2026-12-06",
-"events": 415,
+"events": 420,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1273,6 +1273,26 @@
 ]
 },
 {
+"t": "Diligent Robotics secures $10M in series A funding",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmpSbnZ5WTQ2MkxqenRaSXI2azI4ZmY4a0FSbkxISnBMdVhxelpZODRuQlNxRzNMU2R3b0RvQW44dzZxVmoydi1EZlpvaEZxWnZFR0N6bHR6dzdobGp4a3ZLU2drOG5teTZzY29yd1hzdl95MEpNOFAwdUx2Ump2V3kzZXFueHFz?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "funding",
+"c": [
+"c-diligent-robotics"
+]
+},
+{
+"t": "DeepSeek's First Bet on a Post-95 Founder: China's Grid Robotics Raises Angel Round One Month After Founding at $70 Million Valuation",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ba0ZCRFlKUFY4eW1HY2tMcElpRndmVDQ2dlZXRVJLUFpMNVlmYk5IbTQtbk53UV9yZGpVczRGWGVueGpFVUhsRGh5WVk2WTBYQk1xYzUtRVlteUdfQjlYLTRKLUJjUHR6NV9Ba2J1R1BkZlpQQWc?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "funding",
+"c": [
+"c-deepseek"
+]
+},
+{
 "t": "SYNOPSYS INC filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/0001193125-26-500401-index.htm",
 "s": "SEC EDGAR",
@@ -1344,6 +1364,16 @@
 ]
 },
 {
+"t": "Pudu Robotics to debut D9 bipedal, D7 and TOMO S at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVGEtdEQwcGI1MDdGR1FUd20tVzVRb3RIZ29uNFM1amVHOVZoRU8zSDNnLXVhZC0xYkZaejh6Rmk2SHJxTURDbTM2RlY2LW94dWJxTkFnb2NoV2duSGQyb3d3LTl6UVlPWUNOT25Za1lqQjROUUhYQTJGYW9HN3dra2w0Nm5zUlBudjRUajZiZw?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "ipo",
+"c": [
+"c-pudu-robotics"
+]
+},
+{
 "t": "Cognition to Acquire Security Research Firm Zellic, Autonomous Security System V12",
 "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMFp2YWs4bmRXVVQyN0JBTVQ3MjB3b2VKOWRPdzBNc0VVeXhyemwyYVdZaTJ6UXo2QVdIcmJJUnZLa1MwV3JuV3lVWjVCUW1zOE5KMjZzb212S0ZfUzAzQmE4V3c1Yzh2QUNiTkdOcWEyZWNCVnp4MFQtcS1ES2Rnc0Q0SFNfYnlWeFJuODlOS1F2Q29zcnc?oc=5",
 "s": "Google News",
@@ -1362,6 +1392,16 @@
 "c": [
 "c-humanoid-skl-robotics",
 "c-unitree-robotics"
+]
+},
+{
+"t": "Cognition to acquire crypto security firm Zellic and its autonomous security system V12",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXSE9SOVIzRzNIZHdPZnNBRzJxX3BmVEhiSEN1bVp5RmtMZTZQNHM4clNiSThZYlFSUWt3eXdyaHVGSzdfbDZzbHVIaFlUMGJKcEcyNEpzM1h5ZENKTHoxaFl1STF3Vm1GRmc?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "ma",
+"c": [
+"c-cognition"
 ]
 },
 {
@@ -3247,48 +3287,6 @@
 "t": "8 Most Ambitious Game Boy JRPGs",
 "u": "https://www.dualshockers.com/most-ambitious-game-boy-jrpgs/",
 "s": "dualshockers.com",
-"d": "2026-12-10",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Black Forest Labs acquires mimic robotics , robot hands and all · Digg",
-"u": "https://digg.com/ai/d3e5hir9",
-"s": "digg.com",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-black-forest-labs",
-"c-hugging-face-lerobot",
-"c-mimic"
-]
-},
-{
-"t": "VVIET Graduation Day on Dec . 12 - Star of Mysore",
-"u": "https://starofmysore.com/vviet-graduation-day-on-dec-12/",
-"s": "starofmysore.com",
-"d": "2026-12-10",
-"k": "news",
-"c": [
-"c-qualcomm"
-]
-},
-{
-"t": "小米18 标准版发布 ， 多款可穿戴 、 智能家电集中亮相",
-"u": "https://mobile.zol.com.cn/1282/12822657.html",
-"s": "mobile.zol.com.cn",
-"d": "2026-12-10",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "张奥平 ： 中央经济工作会议释放哪些关键信号 ？",
-"u": "https://stock.jrj.com.cn/2026/12/10215859450155.shtml",
-"s": "stock.jrj.com.cn",
 "d": "2026-12-10",
 "k": "news",
 "c": [
@@ -5993,6 +5991,14 @@
 ],
 "candidates": [
 {
+"t": "China Buys an Army of UVD Robots to fight Coronavirus Infection",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWFltRVpia3UzUU9ldTBLczJ4OGZFbURkNjZ2MVdYU3FCRWxNQ2UxWUtpRVdubUdOTHRoNW85a2tYbURHN2RjRjFpRHhsX1dVQklKWlhINDZPcmxSNEIwVDhUQUt1LV9ZZmF1M0M0b3Y2T3Z1MEVGR09FSkNQY1BNaUFTVElkWXNpT1gtZ0RhdFBJb0hxd1VCSFlXSQ?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "ma",
+"c": []
+},
+{
 "t": "12 charged over allegations of using insider info on Samsung acquisition of robotics firm to reap $1.78M",
 "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWGZCSlZXSkloY0tSWjFVWFVLU0E5M0NXU3F1bzhDX1g5NXEtaWItYUZLOHM0TEhGcHRlOEt1MDhHNkZDVkpLQW1leFpVbmNVdnJYWGJXRjF6R1pjRTF2eDJpaXRDa3dyQUQwMEVSYXRSb2dHUGV6Y3lkb1c5a2Z4MHpFS24tSmwxMXVKWWs1T1JEM2VXTkY1eHczSHByUlNXMld3a0ZfeXFHUWdrV0JELTAxUWE2MXc3b0NNbGd3ZjVSbjAwUzFTRGhZc0hWXzdtb3djYS04alh3My0zd2Y4RlNZWm5CcTJEcTVN?oc=5",
 "s": "Google News",
@@ -6299,14 +6305,6 @@
 {
 "t": "LatentWorlds Raises $31M Seed to Build the Modern Data Infrastructure Stack for Physical AI",
 "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQUxYV1A5d2FmVEVBNHRraHhiWWJxX1VpNzNCSll1ZndqeFI0b3RwbjdlMUV0Z1dVel9uaXVyYmF2Y1l3NnpkMHkxWXJEV0tJMjJ0YjByZzRQSWxCaVhZSndFTkNuM25LY1V6eE1qOC0tSnpTT1RNUjE2LVU5M0hzZXlrYzRsZWJremwzdVViQzNhWktnR3R1dVViMXozTnJiZXRZNE50UVd6S2Y1cXNMMVdDNkx4NnhIRVRVNDJPcUI0N1k1UTljSU1KbGNsRUhMelVYNTdXX25NbE5Fc0Z0S0l1cDJHUFRfTVI5by1qVXJRWjI4MzMwZg?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "funding",
-"c": []
-},
-{
-"t": "Robotics startup Microagi in talks to raise over $100 million at $1.1 billion valuation",
-"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFFtWXA0R3FmaHBBWTA5S1FGVlpycS1HYm5WampreGdsZ1luNkRPVWtBOV9CZVVmT24wbE5CTDVNTzdkRlNxTVNHbEgtaUotRm8wSVRaajhWWHV0VGNVQzZqX3FIY0ZVWW9ZSWViZEFOS3NYMHg2eWpNaEtidG9xMTk4Y2Z4eW1l?oc=5",
 "s": "Google News",
 "d": "2026-12-09",
 "k": "funding",
@@ -23586,6 +23584,16 @@
 ]
 },
 {
+"t": "Qualcomm + PickNik + Layoffs = The Robotics Segment’s Stakes Are Starting To Feel A Bit More Real",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMk94UEdkME0ycWJsMkFadEJNSVZIWWNpanYtdExDYklXR2pnT284MktvSFNVR0xNeDFNUkhfMHpPZTdOaXRkWW83dzBxM2VJYUNmQWtpR1FLUFFKMGdOZmtTVThYTXp5SS1FS0laSmVKZ1BjWVpaUUhHcW5IV0tfenY2Ulc1dzhOYW9BcjFrYnpieG9K?oc=5",
+"s": "Google News",
+"d": "2026-10-22",
+"k": "shutdown",
+"c": [
+"c-qualcomm"
+]
+},
+{
 "t": "Can Qualcomm's PickNik Acquisition Strengthen Its Robotics Edge?",
 "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQjdLUEVMVkZfaU1tRTBLTTRLU084cmZOR3VSRTZfelhuSlgzMnNVX2NJdE0zRng1aGN6ZnFDR0hJdlVCbmJQNHJHQnFqSzVKdklUUXRIRENLUEJYNDdjeXM4WXY0aGdPX2VKZV9qLUJ0eXRWeHpJNEJlaGluWHFWS1BvS21ETm0xcnZSWTI1QjE0enpEQmtvUkdIUVAyMndGdUgyQnBqemd4b3ZlTlBqNU9mWQ?oc=5",
 "s": "Google News",
@@ -23635,9 +23643,9 @@
 "round_ym": "2025-10",
 "activity": {
 "n30": 2,
-"n90": 6,
-"deals90": 4,
-"score": 3.89
+"n90": 7,
+"deals90": 5,
+"score": 4.71
 }
 },
 {
@@ -39531,6 +39539,16 @@
 "founded": 2023,
 "news": [
 {
+"t": "DeepSeek's First Bet on a Post-95 Founder: China's Grid Robotics Raises Angel Round One Month After Founding at $70 Million Valuation",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ba0ZCRFlKUFY4eW1HY2tMcElpRndmVDQ2dlZXRVJLUFpMNVlmYk5IbTQtbk53UV9yZGpVczRGWGVueGpFVUhsRGh5WVk2WTBYQk1xYzUtRVlteUdfQjlYLTRKLUJjUHR6NV9Ba2J1R1BkZlpQQWc?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "funding",
+"c": [
+"c-deepseek"
+]
+},
+{
 "t": "DeepSeek Eyes US$250 Billion IPO, Beijing Puts Households and Property First, Robot Stocks Rally",
 "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52MFVLSks1TWFrX0xTZ0NibGhjSE1TeEhrTmlrY1RaV1ZLdGVEZTlVUFlmXzlzdE90Yl9GdEo2anJpaU9nN2dRdm5VaFZfb3RQQTlvV1pNVl9CZzFQeG0tYXBzT2JIT2w1SmR1R1I3NXJ4dDBpV2JNSFA2dGc?oc=5",
 "s": "Google News",
@@ -39575,10 +39593,10 @@
 "val_usd": 50000000000.0,
 "round_ym": "2026-06",
 "activity": {
-"n30": 4,
-"n90": 4,
-"deals90": 3,
-"score": 8.43
+"n30": 5,
+"n90": 5,
+"deals90": 4,
+"score": 11.43
 }
 },
 {
@@ -42233,6 +42251,16 @@
 "founded": 2017,
 "news": [
 {
+"t": "Diligent Robotics secures $10M in series A funding",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmpSbnZ5WTQ2MkxqenRaSXI2azI4ZmY4a0FSbkxISnBMdVhxelpZODRuQlNxRzNMU2R3b0RvQW44dzZxVmoydi1EZlpvaEZxWnZFR0N6bHR6dzdobGp4a3ZLU2drOG5teTZzY29yd1hzdl95MEpNOFAwdUx2Ump2V3kzZXFueHFz?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "funding",
+"c": [
+"c-diligent-robotics"
+]
+},
+{
 "t": "Video Friday: The Robot You’ll Want to Hug",
 "u": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
 "s": "IEEE Spectrum Robotics",
@@ -42252,10 +42280,10 @@
 "val_usd": null,
 "round_ym": "2026-01",
 "activity": {
-"n30": 1,
-"n90": 1,
-"deals90": 0,
-"score": 0.74
+"n30": 2,
+"n90": 2,
+"deals90": 1,
+"score": 3.74
 }
 },
 {
@@ -48784,15 +48812,25 @@
 "c": [
 "c-cognition"
 ]
+},
+{
+"t": "Cognition to acquire crypto security firm Zellic and its autonomous security system V12",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXSE9SOVIzRzNIZHdPZnNBRzJxX3BmVEhiSEN1bVp5RmtMZTZQNHM4clNiSThZYlFSUWt3eXdyaHVGSzdfbDZzbHVIaFlUMGJKcEcyNEpzM1h5ZENKTHoxaFl1STF3Vm1GRmc?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "ma",
+"c": [
+"c-cognition"
+]
 }
 ],
 "val_usd": 48000000000.0,
 "round_ym": "2026-09",
 "activity": {
-"n30": 1,
-"n90": 1,
-"deals90": 1,
-"score": 3.0
+"n30": 2,
+"n90": 2,
+"deals90": 2,
+"score": 6.0
 },
 "key_people": [
 {
@@ -51680,6 +51718,16 @@
 "founded": 2016,
 "news": [
 {
+"t": "Pudu Robotics to debut D9 bipedal, D7 and TOMO S at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVGEtdEQwcGI1MDdGR1FUd20tVzVRb3RIZ29uNFM1amVHOVZoRU8zSDNnLXVhZC0xYkZaejh6Rmk2SHJxTURDbTM2RlY2LW94dWJxTkFnb2NoV2duSGQyb3d3LTl6UVlPWUNOT25Za1lqQjROUUhYQTJGYW9HN3dra2w0Nm5zUlBudjRUajZiZw?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "ipo",
+"c": [
+"c-pudu-robotics"
+]
+},
+{
 "t": "Pudu Robotics to debut humanoid robots at CES 2027",
 "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFVBZm9UUFRLMTRyRWl2M2p4X0tLbkt2aHctYUJBcFgwcmhnalhsdDMzaURPZkVFYW9lcUI1M3JBbkFfUzJzY3BJM29QUFptUU9VWVZRdmJKUEhsSnZ4QTh3V2xieGpPZ0U5YjFlSnk3dHhfWkp6dnl4TTNPaU43a2tKZVhQcDY1OXp0a0tkZEZnRHVYdFhrbGVVOEUyX2c?oc=5",
 "s": "Google News",
@@ -51694,10 +51742,10 @@
 "val_usd": 1500000000.0,
 "round_ym": "2026-04",
 "activity": {
-"n30": 1,
-"n90": 1,
-"deals90": 1,
-"score": 2.93
+"n30": 2,
+"n90": 2,
+"deals90": 2,
+"score": 5.93
 },
 "key_people": [
 {
