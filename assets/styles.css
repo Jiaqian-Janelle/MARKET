@@ -461,3 +461,33 @@ header.bar .wrap{flex-wrap:nowrap}
 .chg.warn{color:#e8705a}
 .chg.ok{color:#4bb36b}
 .chg.flat{color:var(--muted)}
+
+/* robot data overview */
+.dv-p{padding:14px;margin-top:14px;display:grid;gap:12px}
+.dv-p .p-head{margin:0}
+.dv-h3{font-size:14px;font-weight:600;margin:6px 0 0}
+.dv-src{margin:0}
+.dv-layers{display:grid;gap:10px}
+.dv-layer{border:1px solid var(--line);border-left:4px solid var(--c,var(--line2));border-radius:8px;padding:10px 14px;background:var(--sunk);display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:6px 20px;align-items:start}
+.dv-real{--c:#338ced} .dv-handheld{--c:#00a888} .dv-sim{--c:#9887ef} .dv-ego{--c:#e76624} .dv-infra{--c:#8E9AA6}
+.dv-lh h3{font-size:14px;font-weight:600;margin:0 0 4px}
+.dv-lh .rd-st{display:flex;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--soft)}
+.dv-lh .rd-st b{color:var(--fg);font-weight:600}
+.dv-bar{grid-column:1/-1;height:8px;border-radius:4px;background:var(--line);overflow:hidden;display:block}
+.dv-bar i{display:block;height:100%;background:var(--c)}
+.dv-gl{display:grid;grid-template-columns:76px minmax(0,1fr);gap:3px 10px;margin:0;font-size:12.5px;grid-row:1;grid-column:2}
+.dv-gl dt{color:var(--muted)} .dv-gl dd{margin:0;color:var(--soft)}
+.dv-tree{display:grid;gap:6px}
+.dv-lv{display:flex;gap:12px;align-items:baseline;border-left:2px solid var(--line2);padding:4px 10px;font-size:13px}
+.dv-lv b{min-width:72px;font-weight:600}
+.dv-lv span{color:var(--soft)}
+.dv-mx th.dv-mh{writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;padding:8px 4px;font-size:12px}
+.dv-mx td.c,.dv-mx th.c{text-align:center}
+.dv-methods{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+@media (max-width:720px){.dv-layer{grid-template-columns:minmax(0,1fr)}.dv-gl{grid-row:auto;grid-column:auto}.dv-lv{margin-left:0!important}}
+.dv-p td.note a{display:inline-block;max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom}
+.dv-p .rg a{max-width:none}
+.dv-p table{width:100%}
+.dv-p table.dense td{white-space:normal}
+.dv-p table.dense td .cname{white-space:normal}
+.dv-mx td:first-child{white-space:nowrap}
