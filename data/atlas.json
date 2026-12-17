@@ -39,11 +39,11 @@
 ],
 "meta": {
 "title": "Physical AI Atlas",
-"as_of": "2026-12-16",
+"as_of": "2026-12-17",
 "audit_as_of": "2026-12-17T01:09:22Z",
-"refreshed": "2026-12-16T22:56:40Z",
+"refreshed": "2026-12-17T02:14:16Z",
 "reviewed": "2026-12-06",
-"events": 396,
+"events": 400,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,36 @@
 }
 ],
 "feed": [
+{
+"t": "Dexterity raises $95M as it tests trailer loading robots",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXZselJzTDFFM0I5ZzAtX3o0T0VPMlRKcHZabGlvaTQ0NUFvQ0VYVEN5ZWNvVHh2S2pFcE1qVUxUWTd0cFRDOTlmeVlqb0dKUFlfTkxRaHpPb0ladjY0XzR4UUFGdUNCTHdYNWl5aVdCWHVRaWNrZzh4c2NBbzN6UVFnekJqd3FYV0w4?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "funding",
+"c": [
+"c-dexterity"
+]
+},
+{
+"t": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B",
+"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaG04OWViZE8wcW9OVEZJUHg4cFJJQ3hwQ2E4RXFYb3EwSnQ4WUo0MEtPWHpyZzdXcnIwLVVVMDR4NERiWmNuczV5YmtqN2FDTF9iVU4wTXhEVUk4Y3p5ZDFDT05kTjU2LWpZU3RpSmJNdXRuN3N4OTljR0Z0RHM0WkNDeFlrS0ZvaDlucFJON3RHcDFKOHhwMjJlcUVBRWtobzI0ZVNRZmQ1alE1Q2FIUnhDT3FLOHhFUm1wMjlZQ2JQMURiVk9vek9sR3I?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": [
+"c-physical-intelligence"
+]
+},
+{
+"t": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
+"u": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+"s": "The Robot Report",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-agility-robotics"
+]
+},
 {
 "t": "Pudu Robotics to debut humanoid robots at CES 2027",
 "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFVBZm9UUFRLMTRyRWl2M2p4X0tLbkt2aHctYUJBcFgwcmhnalhsdDMzaURPZkVFYW9lcUI1M3JBbkFfUzJzY3BJM29QUFptUU9VWVZRdmJKUEhsSnZ4QTh3V2xieGpPZ0U5YjFlSnk3dHhfWkp6dnl4TTNPaU43a2tKZVhQcDY1OXp0a0tkZEZnRHVYdFhrbGVVOEUyX2c?oc=5",
@@ -3259,36 +3289,6 @@
 "s": "Google News",
 "d": "2026-12-10",
 "k": "ma",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Drone Maker Tekever Valued at $6.4 Billion After $580 Million Series D Round",
-"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSWtMV0ZfeGQ3T3ZZSXE4NkFDTkx2SXlsWkZvUGJGaDNadW9LSE1nbzNGd0lrUDJqQ1hIUHZqOWRXY3hVdjU3bERxcnpQcUpGcDZSenJZX00xUzh3M1pfOGQ1c01MdGRGU1YwRlB0NENoNk4xeG9WLUNxVFU0UDF0cERiNA?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "funding",
-"c": [
-"c-tekever"
-]
-},
-{
-"t": "Auterion raises $150M at a reported $1.75B valuation to unify military drones on one open platform",
-"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelBsMVo3RWlCOWtFaFV6VFAtTS1GamZMU1hlTm1fUjdwbUdKV19ycWd6UmVWOVhndFIzVjdtRGVHZzZQRjl2dDZfY1RxNk9uTHFFMnhFQ1BFWGg4cHozNDJyR2NPVUVZRWxPa3FxMUxEbjRxMXhweEZXQ3BzS0ZmUE5ncFBvMlk1blJMck5OMDhHZEhvMGNRaHJWNzRSelNfTnlyNTQtclpqcmhGM2prWElaQ2VFS283bEYxRTMzVDRGUnM?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "funding",
-"c": [
-"c-auterion"
-]
-},
-{
-"t": "Robotics funding hit $4.05 billion in November as humanoid prices remain opaque",
-"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeHpla1gzMnUtZVR1NVFjNWpUZ0sxNmZ5YXJuTGtscmtXNy1nS1hXNnNEcmpoMXBiTGVfbEVQd2YyTG5zZnVBYWRMYmRhSVUyZjhVeGN6MVBrRlprMHdrOXZFZi04ZXAtRldiT2FKdHNhUUtpcXphRXdmM0RtN3NmQU9NUV9CVFJWVDFiNXVoV3laUWIyR2puaE5OWEhGaDkza2xWOFlwdkxUeG1PSHZ2Q2dPVzVKWUc3TGg3aG8ybXB2U0JZQXo0MXc4OGZ5a2Ut?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "funding",
 "c": [
 "c-humanoid-skl-robotics"
 ]
@@ -23458,10 +23458,10 @@
 "val_usd": null,
 "round_ym": "2025-08",
 "activity": {
-"n30": 17,
+"n30": 16,
 "n90": 23,
 "deals90": 8,
-"score": 28.17
+"score": 27.52
 }
 },
 {
@@ -23635,7 +23635,7 @@
 "n30": 2,
 "n90": 6,
 "deals90": 4,
-"score": 3.98
+"score": 3.89
 }
 },
 {
@@ -24204,7 +24204,7 @@
 "n30": 34,
 "n90": 34,
 "deals90": 1,
-"score": 34.18
+"score": 33.4
 }
 },
 {
@@ -24357,7 +24357,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 4.12
+"score": 4.03
 }
 },
 {
@@ -24504,7 +24504,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 1.57
+"score": 1.54
 }
 },
 {
@@ -24650,7 +24650,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.4
+"score": 3.32
 }
 },
 {
@@ -24897,7 +24897,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.81
+"score": 0.79
 }
 },
 {
@@ -25445,7 +25445,7 @@
 "n30": 98,
 "n90": 99,
 "deals90": 2,
-"score": 94.85
+"score": 92.68
 }
 },
 {
@@ -25527,7 +25527,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.49
+"score": 2.44
 }
 },
 {
@@ -25682,7 +25682,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.81
+"score": 0.79
 },
 "key_people": [
 {
@@ -26459,7 +26459,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.72
+"score": 0.71
 }
 },
 {
@@ -26734,7 +26734,7 @@
 "n30": 11,
 "n90": 11,
 "deals90": 11,
-"score": 27.63
+"score": 27.0
 },
 "key_people": [
 {
@@ -27128,6 +27128,16 @@
 "founded": 2024,
 "news": [
 {
+"t": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B",
+"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaG04OWViZE8wcW9OVEZJUHg4cFJJQ3hwQ2E4RXFYb3EwSnQ4WUo0MEtPWHpyZzdXcnIwLVVVMDR4NERiWmNuczV5YmtqN2FDTF9iVU4wTXhEVUk4Y3p5ZDFDT05kTjU2LWpZU3RpSmJNdXRuN3N4OTljR0Z0RHM0WkNDeFlrS0ZvaDlucFJON3RHcDFKOHhwMjJlcUVBRWtobzI0ZVNRZmQ1alE1Q2FIUnhDT3FLOHhFUm1wMjlZQ2JQMURiVk9vek9sR3I?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": [
+"c-physical-intelligence"
+]
+},
+{
 "t": "Physical Intelligence raises $1.5B at $20.6B to build robot brains",
 "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGFWdGJHOFA0eGtSY0k2cFRpcVlxNWU0SF9LaXEzV196S1pyMW9JUGo0UDFseWczSmZod3B5MTBEM3NNRmY5MExYcWliWUIzZDFOa3hjUFAzajA4YXJBTkZCNzRubWI5bzVmMXlIRE5VMHlxaXU0bk9LT2p5bUV1d1duSDhnbFJxZ2pEekhPTW9XYVVXZXY0ekhWYldYUHc?oc=5",
 "s": "Google News",
@@ -27190,10 +27200,10 @@
 "val_usd": 5600000000.0,
 "round_ym": "2026-05",
 "activity": {
-"n30": 4,
-"n90": 5,
-"deals90": 3,
-"score": 10.15
+"n30": 5,
+"n90": 6,
+"deals90": 4,
+"score": 12.85
 }
 },
 {
@@ -27705,6 +27715,16 @@
 ]
 },
 {
+"t": "Genesis AI Raises $500M Series A: Glove-Trained Robot Hands Last Only Weeks",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNm5qdE4yRkd0VnlHMWx2ZkJPaS16R0tTMmNwUWY2WmtndkhRcmI1VEdVQnAzWDBydTJtWkVyT24zamxDaDdia2RmdlFadUt0VWkxbTVnc0l1ei1TZzg1clBoVmtleGdkM00waklkNFRxOG9pVDRMNVlNYTc2NE80YXRNRUdTVWNJby0zdXktNkFGSm03Yno3TGZMcG9xZjdiUlM5VzdZSUVYTGN2QXRjYmdDZGloV1JOSGhFN2FjVndsX00x?oc=5",
+"s": "Google News",
+"d": "2026-11-18",
+"k": "funding",
+"c": [
+"c-genesis-ai"
+]
+},
+{
 "t": "Genesis AI raises $500M to deploy glove-wearing robots",
 "u": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/",
 "s": "TechCrunch Robotics",
@@ -27754,25 +27774,15 @@
 "c": [
 "c-genesis-ai"
 ]
-},
-{
-"t": "Exclusive | Genesis AI, a Robotics Startup, Raises $500 Million",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTWFFQXhWNzlaWHRMZ2E5dWdTY0pIa2dVci0wa0VETFVvZXRzS2Z3Vm9uenBueTdiNFVpQmxXTHBGUm1IS04tdEJuaTJKY0hoVHhsSWVhOGNFeUcyc09LSlV3aG05bzMycGZDa29JM3hvRFp1bm1UV1ZLblBFdzBMdVdMSzh4Zlk3M1drZm8tNUIyQ00?oc=5",
-"s": "Google News",
-"d": "2026-11-17",
-"k": "funding",
-"c": [
-"c-genesis-ai"
-]
 }
 ],
 "val_usd": 3000000000.0,
 "round_ym": "2025-07",
 "activity": {
-"n30": 10,
-"n90": 10,
-"deals90": 10,
-"score": 15.61
+"n30": 11,
+"n90": 11,
+"deals90": 11,
+"score": 16.79
 },
 "key_people": [
 {
@@ -28231,7 +28241,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.17
+"score": 2.12
 }
 },
 {
@@ -28451,7 +28461,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 2,
-"score": 1.78
+"score": 1.74
 }
 },
 {
@@ -28659,7 +28669,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.43
+"score": 0.42
 }
 },
 {
@@ -28961,7 +28971,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.44
+"score": 3.36
 },
 "key_people": [
 {
@@ -29370,6 +29380,16 @@
 "region": "us",
 "news": [
 {
+"t": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
+"u": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+"s": "The Robot Report",
+"d": "2026-12-16",
+"k": "news",
+"c": [
+"c-agility-robotics"
+]
+},
+{
 "t": "Agility Robotics, Inc. filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/0001437749-26-040038-index.htm",
 "s": "SEC EDGAR",
@@ -29438,18 +29458,6 @@
 "c": [
 "c-agility-robotics"
 ]
-},
-{
-"t": "Video Friday: Room-Scale Cable-Driven Home Robot Tidies Up",
-"u": "https://spectrum.ieee.org/video-friday-home-cable-robot",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-11-06",
-"k": "news",
-"c": [
-"c-agility-robotics",
-"c-dusty-robotics",
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "ticker": {
@@ -29460,10 +29468,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 7,
-"n90": 9,
+"n30": 8,
+"n90": 10,
 "deals90": 6,
-"score": 18.78
+"score": 19.33
 }
 },
 {
@@ -29598,7 +29606,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.71
+"score": 0.69
 },
 "key_people": [
 {
@@ -29982,7 +29990,7 @@
 "n30": 4,
 "n90": 9,
 "deals90": 0,
-"score": 4.11
+"score": 4.02
 }
 },
 {
@@ -30803,7 +30811,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.38
+"score": 0.37
 }
 },
 {
@@ -31215,7 +31223,7 @@
 "n30": 4,
 "n90": 4,
 "deals90": 4,
-"score": 10.09
+"score": 9.86
 },
 "key_people": [
 {
@@ -31358,6 +31366,16 @@
 ],
 "news": [
 {
+"t": "Dexterity raises $95M as it tests trailer loading robots",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXZselJzTDFFM0I5ZzAtX3o0T0VPMlRKcHZabGlvaTQ0NUFvQ0VYVEN5ZWNvVHh2S2pFcE1qVUxUWTd0cFRDOTlmeVlqb0dKUFlfTkxRaHpPb0ladjY0XzR4UUFGdUNCTHdYNWl5aVdCWHVRaWNrZzh4c2NBbzN6UVFnekJqd3FYV0w4?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "funding",
+"c": [
+"c-dexterity"
+]
+},
+{
 "t": "Why humanoids need more than position feedback",
 "u": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
 "s": "The Robot Report",
@@ -31426,10 +31444,10 @@
 "val_usd": 1650000000.0,
 "round_ym": "2025-03",
 "activity": {
-"n30": 3,
-"n90": 5,
-"deals90": 1,
-"score": 3.21
+"n30": 4,
+"n90": 6,
+"deals90": 2,
+"score": 6.14
 },
 "key_people": [
 {
@@ -31605,7 +31623,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.24
+"score": 1.22
 }
 },
 {
@@ -31755,7 +31773,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.43
+"score": 0.42
 }
 },
 {
@@ -31852,7 +31870,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 1,
-"score": 3.28
+"score": 3.21
 }
 },
 {
@@ -32057,7 +32075,7 @@
 "n30": 2,
 "n90": 7,
 "deals90": 1,
-"score": 5.43
+"score": 5.3
 }
 },
 {
@@ -32195,10 +32213,10 @@
 "val_usd": null,
 "round_ym": "2026-05",
 "activity": {
-"n30": 1,
+"n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.5
+"score": 0.49
 }
 },
 {
@@ -32316,7 +32334,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.28
+"score": 1.25
 }
 },
 {
@@ -32851,7 +32869,7 @@
 "n30": 16,
 "n90": 17,
 "deals90": 15,
-"score": 40.75
+"score": 39.82
 }
 },
 {
@@ -33187,7 +33205,7 @@
 "n30": 6,
 "n90": 11,
 "deals90": 4,
-"score": 14.48
+"score": 14.15
 }
 },
 {
@@ -34007,7 +34025,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.47
+"score": 2.42
 }
 },
 {
@@ -34083,7 +34101,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.22
+"score": 3.14
 },
 "key_people": [
 {
@@ -34225,7 +34243,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.78
+"score": 0.76
 }
 },
 {
@@ -34384,7 +34402,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.42
+"score": 0.41
 }
 },
 {
@@ -34607,7 +34625,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 0,
-"score": 4.11
+"score": 4.02
 }
 },
 {
@@ -34833,7 +34851,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 1,
-"score": 1.19
+"score": 1.16
 }
 },
 {
@@ -34910,7 +34928,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.21
+"score": 0.2
 }
 },
 {
@@ -35053,7 +35071,7 @@
 "n30": 2,
 "n90": 3,
 "deals90": 0,
-"score": 1.78
+"score": 1.74
 }
 },
 {
@@ -35377,7 +35395,7 @@
 "n30": 0,
 "n90": 3,
 "deals90": 0,
-"score": 0.95
+"score": 0.93
 },
 "key_people": [
 {
@@ -35772,7 +35790,7 @@
 "n30": 4,
 "n90": 5,
 "deals90": 2,
-"score": 7.5
+"score": 7.33
 }
 },
 {
@@ -36888,7 +36906,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 3.0
+"score": 2.93
 }
 },
 {
@@ -37261,7 +37279,7 @@
 "n30": 2,
 "n90": 4,
 "deals90": 2,
-"score": 5.86
+"score": 5.73
 },
 "key_people": [
 {
@@ -37793,7 +37811,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.49
+"score": 2.44
 },
 "key_people": [
 {
@@ -37962,7 +37980,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.52
+"score": 2.47
 }
 },
 {
@@ -38294,10 +38312,10 @@
 "val_usd": 15000000000.0,
 "round_ym": null,
 "activity": {
-"n30": 1,
+"n30": 0,
 "n90": 1,
 "deals90": 1,
-"score": 1.5
+"score": 1.47
 }
 },
 {
@@ -38839,7 +38857,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.47
+"score": 1.43
 }
 },
 {
@@ -39100,7 +39118,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 3.0
+"score": 2.93
 }
 },
 {
@@ -39540,7 +39558,7 @@
 "n30": 4,
 "n90": 4,
 "deals90": 3,
-"score": 8.63
+"score": 8.43
 }
 },
 {
@@ -41280,7 +41298,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.87
+"score": 0.85
 }
 },
 {
@@ -41467,7 +41485,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 3.0
+"score": 2.93
 }
 },
 {
@@ -41911,7 +41929,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 1,
-"score": 3.01
+"score": 2.95
 }
 },
 {
@@ -42206,7 +42224,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.76
+"score": 0.74
 }
 },
 {
@@ -42479,7 +42497,7 @@
 "n30": 4,
 "n90": 5,
 "deals90": 1,
-"score": 5.62
+"score": 5.5
 }
 },
 {
@@ -42609,7 +42627,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.29
+"score": 0.28
 }
 },
 {
@@ -43112,7 +43130,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.28
+"score": 1.25
 }
 },
 {
@@ -45114,7 +45132,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.43
+"score": 1.4
 }
 },
 {
@@ -45412,7 +45430,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.22
+"score": 1.19
 }
 },
 {
@@ -45744,7 +45762,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.61
+"score": 2.55
 }
 },
 {
@@ -46471,7 +46489,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.74
+"score": 2.68
 }
 },
 {
@@ -47754,7 +47772,7 @@
 "n30": 8,
 "n90": 9,
 "deals90": 7,
-"score": 19.41
+"score": 18.96
 },
 "key_people": [
 {
@@ -49671,7 +49689,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.0
+"score": 0.98
 }
 },
 {
@@ -50488,7 +50506,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.7
+"score": 0.68
 }
 },
 {
@@ -50666,7 +50684,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 6.0
+"score": 5.86
 }
 },
 {
@@ -51316,7 +51334,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.22
+"score": 5.11
 }
 },
 {
@@ -51422,7 +51440,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.87
+"score": 0.85
 }
 },
 {
@@ -51626,7 +51644,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 3.0
+"score": 2.93
 },
 "key_people": [
 {
@@ -51816,7 +51834,7 @@
 "n30": 0,
 "n90": 4,
 "deals90": 0,
-"score": 1.05
+"score": 1.02
 }
 },
 {
@@ -52004,7 +52022,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.55
+"score": 0.54
 },
 "key_people": [
 {
@@ -52247,7 +52265,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.27
+"score": 0.26
 },
 "key_people": [
 {
@@ -52451,7 +52469,7 @@
 "n30": 2,
 "n90": 3,
 "deals90": 0,
-"score": 2.07
+"score": 2.03
 },
 "key_people": [
 {
@@ -53110,7 +53128,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 1,
-"score": 5.89
+"score": 5.76
 }
 },
 {
@@ -53305,10 +53323,10 @@
 "val_usd": 1000000000.0,
 "round_ym": "2024-10",
 "activity": {
-"n30": 1,
+"n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.5
+"score": 0.49
 }
 },
 {
@@ -53723,10 +53741,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 1,
+"n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.5
+"score": 0.49
 }
 },
 {
@@ -54343,7 +54361,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.67
+"score": 2.61
 }
 },
 {
@@ -54471,7 +54489,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.4
+"score": 0.39
 }
 },
 {
@@ -56698,7 +56716,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.95
+"score": 1.91
 }
 },
 {
@@ -57187,7 +57205,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.68
+"score": 2.62
 }
 },
 {
@@ -57425,7 +57443,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.76
+"score": 0.74
 }
 },
 {
@@ -57990,7 +58008,7 @@
 "n30": 19,
 "n90": 20,
 "deals90": 19,
-"score": 48.04
+"score": 46.95
 }
 },
 {
@@ -58120,7 +58138,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.28
+"score": 1.25
 }
 },
 {
@@ -58263,7 +58281,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.53
+"score": 3.45
 }
 },
 {
@@ -59702,7 +59720,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.22
+"score": 1.19
 }
 },
 {
@@ -60334,7 +60352,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.71
+"score": 2.65
 }
 },
 {
@@ -61480,7 +61498,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.34
+"score": 1.31
 }
 },
 {
@@ -63106,7 +63124,7 @@
 "n30": 15,
 "n90": 15,
 "deals90": 15,
-"score": 40.0
+"score": 39.09
 }
 },
 {
@@ -63604,7 +63622,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.61
+"score": 2.55
 }
 },
 {
@@ -63700,7 +63718,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.34
+"score": 0.33
 }
 },
 {
@@ -63908,7 +63926,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.61
+"score": 2.55
 }
 },
 {
@@ -64055,7 +64073,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.16
+"score": 5.05
 }
 },
 {
@@ -64291,10 +64309,10 @@
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 41,
+"n30": 40,
 "n90": 57,
 "deals90": 31,
-"score": 94.45
+"score": 92.29
 }
 },
 {
@@ -64495,7 +64513,7 @@
 "n30": 9,
 "n90": 9,
 "deals90": 9,
-"score": 23.81
+"score": 23.27
 }
 },
 {
@@ -65261,7 +65279,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.68
+"score": 2.62
 }
 },
 {
@@ -65613,7 +65631,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.13
+"score": 0.12
 }
 },
 {
@@ -66073,7 +66091,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.0
+"score": 0.98
 }
 },
 {
@@ -66247,7 +66265,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 0,
-"score": 4.02
+"score": 3.93
 }
 },
 {
@@ -66521,7 +66539,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.28
+"score": 1.25
 }
 },
 {
@@ -67256,7 +67274,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.32
+"score": 2.27
 }
 },
 {
@@ -67480,7 +67498,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.61
+"score": 2.55
 }
 },
 {
@@ -67928,7 +67946,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.43
+"score": 0.42
 }
 },
 {
@@ -70473,7 +70491,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 3,
-"score": 8.36
+"score": 8.17
 }
 },
 {
