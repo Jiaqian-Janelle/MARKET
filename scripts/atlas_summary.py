@@ -64,12 +64,14 @@ def build(A):
     # 2. robot data market
     RC = (A.get('rdoverview') or {}).get('counts')
     if RC:
-        cs = RC['categories'][:5]
+        NM = {'real': 'Real-robot', 'handheld': 'Handheld and wearable', 'sim': 'Simulation', 'ego': 'Egocentric video', 'mixed': 'Mixed', 'unclassified': 'Being classified'}
+        cs = sorted([(NM.get(l['key'], l['key']), l['n']) for l in RC['layers'] if l['key'] != 'unclassified'], key=lambda x: -x[1])[:5]
+        sc = RC.get('scan') or {}
         cards.append(dict(key='atlas-data', label='Robot data market', tag='Who supplies robot data', color='acc',
-            main=dict(value=str(RC['total']), label='Companies and open datasets producing data for robot learning', source='Physical AI Atlas · robot data overview', url=ATLAS + '#dataov'),
+            main=dict(value=f"{RC['datasets']:,}", label=f"Robot-learning datasets in our census, plus {RC['companies']:,} data companies", source='Physical AI Atlas · robot data overview', url=ATLAS + '#dataov'),
             viz=dict(type='bars', rows=[dict(k=k, v=str(n), pct=round(n / cs[0][1] * 100), hi=i == 0) for i, (k, n) in enumerate(cs)]),
-            foot=[dict(k='Hours published', v=hrs(RC['hours']), url=ATLAS + '#dataov'),
-                  dict(k='Categories tracked', v=str(len(RC['categories'])), url=ATLAS + '#dataov')]))
+            foot=[dict(k='Hugging Face repos scanned', v=f"{sc.get('repos', 0):,}", url=ATLAS + '#dataov'),
+                  dict(k='Robot designs profiled', v=str(RC['robots']), url=ATLAS + '#dataov')]))
 
     # 3. segment momentum and the latest deals
     act = {}
