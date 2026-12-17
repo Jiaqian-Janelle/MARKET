@@ -49,7 +49,7 @@ function boot(data) {
   A.investors.forEach(i => { i.type = 'investor'; byId[i.id] = i; });
   A.corporates.forEach(k => { k.type = 'corporate'; byId[k.id] = k; });
   A.edges.forEach(e => { (adj[e.s] = adj[e.s] || []).push(e); (adj[e.t] = adj[e.t] || []).push(e); });
-  renderHero(); renderNews(); renderTerminal(); renderMarketState(); renderAnalysis(); renderPredict(); renderRobotData(); renderDataOverview(); renderTalent(); renderLearn(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
+  renderHero(); renderNews(); renderTerminal(); renderMarketState(); renderAnalysis(); renderPredict(); renderDataOverview(); renderTalent(); renderLearn(); renderMarket(); renderCompanies(); renderInvestors(); renderForecasts(); renderPro(); renderAbout();
   route();  // show the right view first, so the graph is only fitted when it is visible
   initGraph();
   window.addEventListener('hashchange', () => { route(); if (location.hash === '#about') window.scrollTo(0, 0); });
@@ -57,10 +57,11 @@ function boot(data) {
 }
 
 // ---------- routing ----------
-const VIEWS = ['terminal', 'analysis', 'exchange', 'predict', 'robotdata', 'dataov', 'talent', 'learn', 'explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
+const VIEWS = ['terminal', 'analysis', 'exchange', 'predict', 'dataov', 'talent', 'learn', 'explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
 function route() {
   let v = (location.hash || '#terminal').slice(1);
-  if (!VIEWS.includes(v) || (v === 'robotdata' && !A.robotdata) || (v === 'dataov' && !A.rdoverview)) v = 'terminal';
+  if (v === 'robotdata') v = 'dataov';  // old links to the former directory tab
+  if (!VIEWS.includes(v) || (v === 'dataov' && !A.rdoverview)) v = 'terminal';
   VIEWS.forEach(x => { const el = document.getElementById('v-' + x); if (el) el.hidden = x !== v; });
   document.querySelectorAll('nav.tabs a').forEach(a => a.setAttribute('aria-current', a.dataset.v === v ? 'page' : 'false'));
   if (v === 'exchange') { const f = document.getElementById('xc-frame'); if (f && !f.getAttribute('src')) f.setAttribute('src', 'exchange.html'); }
@@ -71,123 +72,31 @@ function route() {
   Analytics.track('view', { view: v });
 }
 
-// ---------- robot data directory (public subset of the private census) ----------
-function renderRobotData() {
-  const R = A.robotdata; if (!R) return;
-  document.querySelector('nav.tabs a[data-v="robotdata"]').hidden = false;
-  const L = R.records || [], CAT = R.categories || {};
-  $('#rd-asof').textContent = R.as_of || '';
-  const fmtN = n => n == null ? '—' : n >= 1e6 ? (n / 1e6).toFixed(1) + 'M' : n >= 1e4 ? Math.round(n / 1e3) + 'k' : n >= 1e3 ? (n / 1e3).toFixed(1) + 'k' : String(n);
-  const hrs = L.reduce((a, r) => a + (r.hours || 0), 0), open = L.filter(r => r.license).length;
-  $('#rd-kpis').innerHTML = [[L.length, 'companies and datasets'], [Object.keys(CAT).length, 'categories'], [new Set(L.map(r => r.region)).size, 'regions'], [fmtN(hrs), 'hours published'], [open, 'with a stated licence'], [L.filter(r => r.funding).length, 'with disclosed funding']].map(([v, k]) => `<div class="kpi"><div class="v mono">${esc(v)}</div><div class="k">${esc(k)}</div></div>`).join('');
-  const byCat = Object.keys(CAT).map(k => { const rs = L.filter(r => r.category === k); return [k, rs.length, rs.reduce((a, r) => a + (r.hours || 0), 0)]; }).sort((a, b) => b[1] - a[1]);
-  const mx = Math.max(...byCat.map(x => x[1]), 1);
-  $('#rd-mix').innerHTML = byCat.map(([k, n, h]) => `<div class="mbar"><span class="bl">${esc(CAT[k])}</span><span class="bt"><i style="width:${n / mx * 100}%"></i></span><span class="bv">${n}</span></div><div class="note" style="margin:-4px 0 2px">${h ? fmtN(h) + ' hours published' : 'no hours published'}</div>`).join('');
-  $('#rd-cta').innerHTML = R.access ? `<a class="btn primary" href="${esc(R.access)}" target="_blank" rel="noopener">Request access</a> <span class="note">Access is granted case by case.</span>` : '<span class="note">Access is granted case by case. Contact the maintainer through the homepage linked below.</span>';
-  $('#rd-cat').innerHTML = '<option value="">All categories</option>' + Object.entries(CAT).map(([k, n]) => `<option value="${esc(k)}">${esc(n)}</option>`).join('');
-  $('#rd-reg').innerHTML = '<option value="">All regions</option>' + [...new Set(L.map(r => r.region).filter(Boolean))].sort().map(r => `<option>${esc(r)}</option>`).join('');
-  // ---- landscape map, category overview and open datasets (public facts only) ----
-  const REG_C = { 'US': '#338ced', 'China': '#e76624', 'Europe and UK': '#00a888', 'Global': '#9887ef', 'Middle East': '#d28e05', 'Japan': '#c2410c', 'Other': '#e24d8b', 'Not stated': '#8E9AA6' };
-  const regC = g => REG_C[g] || '#8E9AA6';
-  const CAT_D = {
-    teleop_factory: 'Operators drive real robots to record demonstrations, sold as data or as a collection service.',
-    egocentric_human: 'First-person video of people doing real tasks, recorded with head- or chest-mounted cameras.',
-    wearable_mocap: 'Gloves, wristbands and motion-capture rigs that record hand and body motion.',
-    sim_synthetic: 'Simulated scenes and generated trajectories used alongside or instead of real data.',
-    platform_annotation: 'Software to store, label, curate and manage robot and sensor data.',
-    cn_data_factory: 'Large company-run or state-backed collection centres in China.',
-    inhouse_lab: 'Robot developers collecting their own data at scale for their own models.',
-    open_dataset: 'Real-robot demonstration datasets anyone can download, under the licence each one states.',
-    open_umi: 'Data recorded with handheld grippers and UMI-style devices instead of a full robot.',
-    open_ego: 'Open first-person and human video datasets used to pre-train robot models.',
-    open_motion: 'Open human motion, hand pose and touch datasets.',
-    open_sim: 'Open datasets of simulated or generated robot trajectories.',
-    open_bench: 'Simulation benchmarks that ship demonstration data.',
-    open_assets: 'Open 3D objects and scenes used to build simulations.',
-    open_grasp: 'Open grasp datasets.',
-    marketplace: 'Exchanges where robot data is listed, bought and sold.',
-  };
-  const link = r => r.open_url || r.website || ((r.sources || [])[0] || {}).url || '';
-  const byHours = (a, b) => (b.hours || 0) - (a.hours || 0) || (b.episodes || 0) - (a.episodes || 0) || a.name.localeCompare(b.name);
-  const regs = [...new Set(L.map(r => r.region || 'Not stated'))].sort((a, b) => L.filter(r => r.region === b).length - L.filter(r => r.region === a).length);
-  $('#rd-legend').innerHTML = regs.map(g => `<span><i style="background:${regC(g)}"></i>${esc(g)} · ${L.filter(r => (r.region || 'Not stated') === g).length}</span>`).join('');
-  $('#rd-map').innerHTML = byCat.map(([k, n, h]) => {
-    const rs = L.filter(r => r.category === k).sort(byHours);
-    return `<div class="rd-cat"><h3>${esc(CAT[k])}<span>${n}${h ? ' · ' + fmtN(h) + ' h' : ''}</span></h3><p class="d">${esc(CAT_D[k] || '')}</p><div class="rd-chips">${rs.map(r => {
-      const u = link(r), lbl = `${esc(r.name)}${r.hours ? ` <small>${fmtN(r.hours)} h</small>` : ''}`;
-      const tip = esc(r.name + ' · ' + (r.region || 'Not stated') + (r.one_line ? ' · ' + r.one_line : ''));
-      return u ? `<a class="rd-chip" href="${esc(u)}" target="_blank" rel="noopener" title="${tip}"><i style="background:${regC(r.region)}"></i>${r.hours || r.episodes ? '<b>' + lbl + '</b>' : lbl}</a>`
-               : `<span class="rd-chip" title="${tip}"><i style="background:${regC(r.region)}"></i>${lbl}</span>`;
-    }).join('')}</div></div>`;
-  }).join('');
-  $('#rd-ov').innerHTML = byCat.map(([k, n, h]) => {
-    const rs = L.filter(r => r.category === k), top = rs.filter(r => r.hours || r.episodes).sort(byHours).slice(0, 4);
-    const rc = {}; rs.forEach(r => { const g = r.region || 'Not stated'; rc[g] = (rc[g] || 0) + 1; });
-    const lic = rs.filter(r => r.license).length, fund = rs.filter(r => r.funding).length;
-    return `<div class="rd-ovc"><h3>${esc(CAT[k])}</h3><div class="rd-st"><span><b>${n}</b> listed</span>${h ? `<span><b>${fmtN(h)}</b> hours published</span>` : ''}${lic ? `<span><b>${lic}</b> with a licence</span>` : ''}${fund ? `<span><b>${fund}</b> with funding disclosed</span>` : ''}</div>`
-      + (top.length ? `<ol>${top.map(r => `<li>${link(r) ? `<a href="${esc(link(r))}" target="_blank" rel="noopener">${esc(r.name)}</a>` : esc(r.name)} · ${r.hours ? fmtN(r.hours) + ' h' : fmtN(r.episodes) + ' episodes'}</li>`).join('')}</ol>` : `<p class="rd-inc">Includes ${rs.slice().sort((a, b) => a.name.localeCompare(b.name)).slice(0, 8).map(r => link(r) ? `<a href="${esc(link(r))}" target="_blank" rel="noopener">${esc(r.name)}</a>` : esc(r.name)).join(', ')}${rs.length > 8 ? ` and ${rs.length - 8} more` : ''}. No scale figures published.</p>`)
-      + `<div class="rg">${Object.entries(rc).sort((a, b) => b[1] - a[1]).map(([g, c]) => `${esc(g)} ${c}`).join(' · ')}</div></div>`;
-  }).join('');
-  const OPEN = k => k.startsWith('open_');
-  $('#rd-open-n').textContent = L.filter(r => OPEN(r.category)).length + ' open datasets';
-  $('#rd-open').innerHTML = L.filter(r => OPEN(r.category)).sort(byHours).map(r => {
-    const u = r.open_url || link(r); let host = ''; try { host = new URL(u).hostname.replace(/^www\./, ''); } catch (e) { }
-    return `<tr><td><span class="cname">${esc(r.name)}</span>${r.one_line ? `<div class="note">${esc(r.one_line)}</div>` : ''}</td><td>${esc(CAT[r.category] || '').replace('Open datasets: ', '')}</td><td class="rd-dl">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host || 'Open')} ↗</a>` : '—'}</td><td class="n">${fmtN(r.hours)}</td><td class="n">${fmtN(r.episodes)}</td><td>${esc(r.license || 'See dataset page')}</td><td>${esc(r.region || '')}</td></tr>`;
-  }).join('');
-  const draw = () => {
-    const q = $('#rd-q').value.toLowerCase(), c = $('#rd-cat').value, g = $('#rd-reg').value;
-    const rows = L.filter(r => (!c || r.category === c) && (!g || r.region === g) && (!q || (r.name + ' ' + (r.one_line || '')).toLowerCase().includes(q))).sort((a, b) => (b.hours || 0) - (a.hours || 0) || a.name.localeCompare(b.name));
-    $('#rd-count').textContent = rows.length + ' shown';
-    $('#rd-rows').innerHTML = rows.map(r => `<tr><td><span class="cname">${r.website ? `<a href="${esc(r.website)}" target="_blank" rel="noopener">${esc(r.name)}</a>` : esc(r.name)}</span>${r.one_line ? `<div class="note">${esc(r.one_line)}</div>` : ''}</td><td>${esc(CAT[r.category] || r.category)}</td><td>${esc(r.region || '')}</td><td class="n">${fmtN(r.hours)}</td><td class="n">${fmtN(r.episodes)}</td><td>${esc(r.license || '—')}</td><td>${esc(r.funding || '—')}</td><td class="rd-links">${r.open_url ? `<a href="${esc(r.open_url)}" target="_blank" rel="noopener">Data ↗</a>` : ''}${(r.sources || []).slice(0, 3).map((u, i) => `<a href="${esc(u.url)}" target="_blank" rel="noopener" title="${esc(u.title || '')}">[${i + 1}]</a>`).join(' ')}</td></tr>`).join('');
-  };
-  ['#rd-q', '#rd-cat', '#rd-reg'].forEach(s => $(s).addEventListener('input', draw)); draw();
-  const M = R.models || [], DT = ['Real robot', 'Egocentric human', 'Simulation', 'Handheld / UMI', 'General web data'];
-  $('#rd-models-p').hidden = !M.length;
-  if (M.length) {
-    const cnt = DT.map(t => [t, M.filter(m => m.data_types.includes(t)).length]);
-    $('#rd-models-sum').innerHTML = cnt.map(([t, n]) => `<span><b>${n}</b> of ${M.length} use ${esc(t.replace(/^(\w)/, c => c.toLowerCase()).replace('general', 'general'))}</span>`).join('');
-    $('#rd-models').innerHTML = M.slice().sort((a, b) => String(b.released).localeCompare(String(a.released)) || a.model.localeCompare(b.model)).map(m => `<tr><td><span class="cname">${esc(m.model)}</span></td><td>${esc(m.org || '')}</td><td>${esc(m.released || '')}</td>${DT.map(t => `<td class="c">${m.data_types.includes(t) ? '●' : ''}</td>`).join('')}</tr>`).join('');
-    $('#rd-models-src').innerHTML = `Source: <a href="${esc(M[0].source.url)}" target="_blank" rel="noopener">${esc(M[0].source.title)} ↗</a>`;
-  }
-}
-
-// ---------- robot data overview (public facts with sources) ----------
+// ---------- robot data overview (name-free counts, public facts with sources) ----------
 function renderDataOverview() {
-  const O = A.rdoverview, R = A.robotdata; if (!O || !R) return;
+  const O = A.rdoverview; if (!O || !O.counts) return;
   document.querySelector('nav.tabs a[data-v="dataov"]').hidden = false;
-  const L = R.records || [];
+  const C = O.counts;
   const fmtN = n => n == null ? '—' : n >= 1e6 ? (n / 1e6).toFixed(1) + 'M' : n >= 1e4 ? Math.round(n / 1e3) + 'k' : n >= 1e3 ? (n / 1e3).toFixed(1) + 'k' : String(Math.round(n * 10) / 10);
-  const srcA = s => [].concat(s || []).map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.title)}">${esc(x.title.replace(/\s*\(.*?\)\s*$/, ''))} ↗</a>`).join('<br>');
-  const byName = {}; L.forEach(r => { byName[r.name.toLowerCase()] = r; });
-  const find = n => byName[n.toLowerCase()] || L.find(r => r.name.toLowerCase().startsWith(n.toLowerCase()));
-  const rlink = r => r && (r.open_url || r.website || ((r.sources || [])[0] || {}).url);
-  const nameLink = n => { const r = find(n), u = rlink(r); return u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>` : esc(n); };
+  const srcA = s => [].concat(s || []).filter(Boolean).map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.title)}">${esc(x.title.replace(/\s*\(.*?\)\s*$/, ''))} ↗</a>`).join('<br>') || '—';
   $('#dv-asof').textContent = O.as_of; $('#dv-lede').textContent = O.lede;
-  // 1 composition
-  const lay = O.layers.map(l => { const rs = L.filter(r => l.cats.includes(r.category)); return Object.assign({ n: rs.length, h: rs.reduce((a, r) => a + (r.hours || 0), 0), e: rs.reduce((a, r) => a + (r.episodes || 0), 0) }, l); });
-  const mh = Math.max(...lay.map(l => l.h), 1);
-  $('#dv-kpis').innerHTML = [[L.length, 'companies and datasets in the directory'], [lay.filter(l => l.key !== 'infra').reduce((a, l) => a + l.n, 0), 'data sources across four layers'], [O.formats.length, 'common file formats'], [O.robots.length, 'robot designs profiled'], [O.mixes.length, 'model training mixes traced']].map(([v, k]) => `<div class="kpi"><div class="v mono">${esc(v)}</div><div class="k">${esc(k)}</div></div>`).join('');
-  $('#dv-layers').innerHTML = lay.map(l => `<div class="dv-layer dv-${l.key}"><div class="dv-lh"><h3>${esc(l.name)}</h3><div class="rd-st"><span><b>${l.n}</b> listed</span>${l.h ? `<span><b>${fmtN(l.h)}</b> hours published</span>` : ''}${l.e ? `<span><b>${fmtN(l.e)}</b> episodes published</span>` : ''}</div></div>`
-    + (l.key !== 'infra' ? `<div class="bt dv-bar"><i style="width:${Math.max(l.h / mh * 100, l.h ? 1 : 0)}%"></i></div>` : '')
-    + `<dl class="dv-gl"><dt>Gives</dt><dd>${esc(l.gives)}</dd><dt>Missing</dt><dd>${esc(l.lacks)}</dd><dt>Examples</dt><dd>${l.eg.split(', ').map(nameLink).join(', ')}</dd></dl></div>`).join('');
-  // 2 structure
+  $('#dv-kpis').innerHTML = [[C.total, 'companies and datasets counted'], [C.open_datasets, 'open datasets'], [C.companies, 'companies'], [fmtN(C.hours), 'hours published'], [C.regions, 'regions'], [O.formats.length, 'common file formats']].map(([v, k]) => `<div class="kpi"><div class="v mono">${esc(v)}</div><div class="k">${esc(k)}</div></div>`).join('');
+  const cnt = {}; C.layers.forEach(l => { cnt[l.key] = l; });
+  const mh = Math.max(...C.layers.map(l => l.h), 1);
+  $('#dv-layers').innerHTML = O.layers.map(l => { const c = cnt[l.key] || { n: 0, h: 0, e: 0 }; return `<div class="dv-layer dv-${l.key}"><div class="dv-lh"><h3>${esc(l.name)}</h3><div class="rd-st"><span><b>${c.n}</b> counted</span>${c.h ? `<span><b>${fmtN(c.h)}</b> hours published</span>` : ''}${c.e ? `<span><b>${fmtN(c.e)}</b> episodes published</span>` : ''}</div></div>`
+    + (l.key !== 'infra' ? `<div class="bt dv-bar"><i style="width:${Math.max(c.h / mh * 100, c.h ? 1 : 0)}%"></i></div>` : '')
+    + `<dl class="dv-gl"><dt>Gives</dt><dd>${esc(l.gives)}</dd><dt>Missing</dt><dd>${esc(l.lacks)}</dd><dt>Known examples</dt><dd>${esc(l.eg)}</dd></dl></div>`; }).join('');
   $('#dv-tree').innerHTML = O.structure.levels.map(([k, d], i) => `<div class="dv-lv" style="margin-left:${i * 18}px"><b>${esc(k)}</b><span>${esc(d)}</span></div>`).join('');
   $('#dv-streams').innerHTML = O.structure.streams.map(([k, d, e]) => `<tr><td><span class="cname">${esc(k)}</span></td><td>${esc(d)}</td><td class="note">${esc(e)}</td></tr>`).join('');
   $('#dv-struct-src').innerHTML = 'Sources: ' + O.structure.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a>`).join(' · ');
-  // 3 formats
   $('#dv-formats').innerHTML = O.formats.map(f => `<tr><td><span class="cname">${esc(f.name)}</span></td><td style="min-width:260px">${esc(f.layout)}</td><td class="note">${esc(f.video)}</td><td style="min-width:200px">${esc(f.used_by)}</td><td class="note">${srcA(f.src)}</td></tr>`).join('');
-  // 4 relations
-  $('#dv-derived').innerHTML = O.derived.map(([a, rel, b, s]) => `<tr><td><span class="cname">${nameLink(a)}</span></td><td class="note">${esc(rel)}</td><td>${esc(b)}</td><td class="note">${srcA(s)}</td></tr>`).join('');
-  const ds = {}; O.mixes.forEach(m => m.uses.forEach(u => { ds[u] = (ds[u] || 0) + 1; }));
-  const rows = Object.entries(ds).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-  $('#dv-mix').innerHTML = `<thead><tr><th>Dataset</th><th class="c">Mixes</th>${O.mixes.map(m => `<th class="c dv-mh"><a href="${esc(m.src.url)}" target="_blank" rel="noopener" title="${esc(m.src.title)}">${esc(m.model)}</a></th>`).join('')}</tr></thead><tbody>`
-    + rows.map(([d, n]) => `<tr><td>${nameLink(d)}</td><td class="c mono">${n}</td>${O.mixes.map(m => `<td class="c">${m.uses.includes(d) ? '●' : ''}</td>`).join('')}</tr>`).join('') + '</tbody>';
-  // 5 measures
-  $('#dv-desc').innerHTML = O.descriptors.map(([k, d, e, s]) => `<tr><td><span class="cname">${esc(k)}</span></td><td>${esc(d)}</td><td>${esc(e)}</td><td class="note">${srcA(s)}</td></tr>`).join('');
-  $('#dv-bench').innerHTML = O.benchmarks.map(([n, t]) => { const r = find(n), u = rlink(r); return `<tr><td><span class="cname">${esc(n)}</span></td><td>${esc(t || (r && r.one_line) || 'See the benchmark page')}</td><td class="note">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">Open ↗</a>` : n === 'ABC-Eval' ? srcA(O.benchmark_src) : '—'}</td></tr>`; }).join('');
-  // 6 robots and methods
-  $('#dv-robots').innerHTML = O.robots.map(r => `<tr><td><span class="cname">${esc(r.robot)}</span></td><td>${esc(r.type)}</td><td>${esc(r.arms)}</td><td>${esc(r.hand)}</td><td>${r.datasets.split(', ').map(x => nameLink(x.replace(/\s*\(sim\)$/, '')) + (/\(sim\)$/.test(x) ? ' <span class="note">sim</span>' : '')).join(', ')}</td><td class="note">${srcA(r.src)}</td></tr>`).join('');
-  $('#dv-methods').innerHTML = O.methods.map(([k, d, e, s]) => `<div class="rd-ovc"><h3>${esc(k)}</h3><p class="rd-inc">${esc(d)}</p><div class="rg">${e.split(', ').map(x => nameLink(x.replace(/ on .*$/, '')) + (/ on /.test(x) ? esc(x.slice(x.indexOf(' on '))) : '')).join(', ')} · ${srcA(s)}</div></div>`).join('');
+  const mc = Math.max(...C.categories.map(c => c[1]), 1);
+  $('#dv-cats').innerHTML = `<div class="bars">${C.categories.map(([k, n]) => `<div class="mbar"><span class="bl">${esc(k)}</span><span class="bt"><i style="width:${n / mc * 100}%"></i></span><span class="bv">${n}</span></div>`).join('')}</div>`;
+  $('#dv-cta').innerHTML = O.access ? `<a class="btn primary" href="${esc(O.access)}" target="_blank" rel="noopener">Request access</a> <span class="note">Access is granted case by case.</span>` : '';
+  $('#dv-desc').innerHTML = O.descriptors.map(([k, d, e]) => `<tr><td><span class="cname">${esc(k)}</span></td><td>${esc(d)}</td><td class="note">${esc(e)}</td></tr>`).join('');
+  $('#dv-bench').innerHTML = O.benchmarks.map(([n, t, s]) => `<tr><td><span class="cname">${esc(n)}</span></td><td>${esc(t)}</td><td class="note">${srcA(s)}</td></tr>`).join('');
+  $('#dv-robots').innerHTML = O.robots.map(r => `<tr><td><span class="cname">${esc(r.robot)}</span></td><td>${esc(r.type)}</td><td>${esc(r.arms)}</td><td>${esc(r.hand)}</td><td class="note">${srcA(r.src)}</td></tr>`).join('');
+  $('#dv-methods').innerHTML = O.methods.map(([k, d, e, s]) => `<div class="rd-ovc"><h3>${esc(k)}</h3><p class="rd-inc">${esc(d)}</p><div class="rg">${esc(e)}${s ? ' · ' + srcA(s) : ''}</div></div>`).join('');
 }
 
 // ---------- hero ----------

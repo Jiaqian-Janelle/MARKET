@@ -514,42 +514,12 @@ out = dict(verify_labels=AD.VERIFY_LABEL, groups=[dict(key=k, name=n) for k, n i
            layers=lay, feed=feed, candidates=cand_out, questions=QS, people=PEOPLE, talent_flow=[[o, g, n] for (o, g), n in flow.most_common()], stages=STAGES, status=STATUS, companies=companies,
            investors=list(inv.values()), corporates=list(corps.values()), edges=edges,
            sources=[[t.replace(';', ','), u] for t, u in dict.fromkeys(tuple(x) for c in companies for x in c['sources'])])
-# Robot data directory: public subset exported from the private census (absent until released)
-_rd = ROOT / 'data' / 'robot_data_public.json'
-if _rd.exists():
-    import sys as _s; _s.path.insert(0, str(ROOT / 'scripts')); import check_robot_data as _crd
-    _rdd = json.loads(_rd.read_text())
-    # verified official links for open datasets, kept outside the exported file so a re-export does not drop them
-    _rl = ROOT / 'data' / 'source' / 'robot_data_links.json'
-    if _rl.exists():
-        _links = json.loads(_rl.read_text()).get('links', {})
-        for _r in _rdd.get('records', []):
-            _x = _links.get(_r['id'])
-            if not _x:
-                continue
-            _r['open_url'] = _x['open_url'] if _x.get('figures') else (_r.get('open_url') or _x['open_url'])
-            _f = _x.get('figures')
-            if _f and (_f.get('hours') or 0) > (_r.get('hours') or 0):  # newer, larger published release with its own source
-                for _k in ('hours', 'episodes'):
-                    if _f.get(_k) is not None:
-                        _r[_k] = _f[_k]
-                _x = dict(_x, sources=_x.get('sources', []) + _f.get('sources', []))
-            if _x.get('license') and not _r.get('license'):
-                _r['license'] = _x['license']
-            _have = {s['url'] for s in _r.get('sources', [])}
-            _r['sources'] = _r.get('sources', []) + [s for s in _x.get('sources', []) if s['url'] not in _have]
-    # records found after the last census export (same whitelist and gate)
-    _rx = ROOT / 'data' / 'source' / 'robot_data_extra.json'
-    if _rx.exists():
-        _ids = {r['id'] for r in _rdd.get('records', [])}
-        _rdd['records'] += [r for r in json.loads(_rx.read_text()).get('records', []) if r['id'] not in _ids]
-    _bad = _crd.check(_rdd)
-    if _bad:
-        raise SystemExit('robot_data_public.json failed the public gate:\n' + '\n'.join(_bad))
-    out['robotdata'] = _rdd
-    _ro = ROOT / 'data' / 'source' / 'robot_data_overview.json'
-    if _ro.exists():
-        out['rdoverview'] = json.loads(_ro.read_text())
+# Robot data: the directory of companies and datasets is private (shared on request). Only a name-free overview is public.
+if (ROOT / 'data' / 'robot_data_public.json').exists():
+    raise SystemExit('data/robot_data_public.json must not be in the public repo. The robot data list is private. Publish counts through data/source/robot_data_overview.json only.')
+_ro = ROOT / 'data' / 'source' / 'robot_data_overview.json'
+if _ro.exists():
+    out['rdoverview'] = json.loads(_ro.read_text())
 (ROOT / 'data').mkdir(exist_ok=True)
 json.dump(out, open(ROOT / 'data' / 'atlas.json', 'w'), ensure_ascii=False, indent=0)
 import sys as _s2; _s2.path.insert(0, str(ROOT / 'scripts')); import atlas_summary as _as

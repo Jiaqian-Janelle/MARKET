@@ -20,7 +20,6 @@
     <a href="#companies" data-v="companies">Companies</a>
     <a href="#investors" data-v="investors">Investors</a>
     <a href="#talent" data-v="talent">Talent</a>
-    <a href="#robotdata" data-v="robotdata" hidden>Robot data</a>
     <a href="#dataov" data-v="dataov" hidden>Data overview</a>
     <a href="#learn" data-v="learn">Learn</a>
     <a href="#pro" data-v="pro">Pro</a>
@@ -201,7 +200,7 @@
   <h2>How robot-learning data is built</h2>
   <p class="muted" id="dv-lede"></p></div>
   <div class="kpis small" id="dv-kpis"></div>
-  <div class="panel dv-p"><div class="p-head"><h2>1 · Composition</h2><span class="note">where the data comes from · counts and published hours from the <a href="#robotdata">directory</a></span></div>
+  <div class="panel dv-p"><div class="p-head"><h2>1 · Composition</h2><span class="note">where the data comes from · counts and published hours summed from our directory · names shared on request</span></div>
     <div class="dv-layers" id="dv-layers"></div></div>
   <div class="panel dv-p"><div class="p-head"><h2>2 · Data structure</h2><span class="note">how one dataset is laid out, from release down to each recorded step</span></div>
     <div class="dv-tree" id="dv-tree"></div>
@@ -209,43 +208,18 @@
     <p class="note dv-src" id="dv-struct-src"></p></div>
   <div class="panel dv-p"><div class="p-head"><h2>3 · Formats</h2><span class="note">the file formats that carry it</span></div>
     <div class="tbl-wrap"><table class="dense"><thead><tr><th>Format</th><th>Layout on disk</th><th>Video</th><th>Used by</th><th>Source</th></tr></thead><tbody id="dv-formats"></tbody></table></div></div>
-  <div class="panel dv-p"><div class="p-head"><h2>4 · How datasets connect</h2><span class="note">datasets built from other datasets, and which datasets published model mixes train on</span></div>
-    <div class="tbl-wrap"><table class="dense"><thead><tr><th>Dataset</th><th>Relation</th><th>To</th><th>Source</th></tr></thead><tbody id="dv-derived"></tbody></table></div>
-    <h3 class="dv-h3">Datasets in published training mixes</h3>
-    <div class="tbl-wrap"><table class="dense dv-mx" id="dv-mix"></table></div>
-    <p class="note dv-src">A dot means the model's report names the dataset in its training data. Click a model for its report.</p></div>
+  <div class="panel dv-p dv-access"><div class="p-head"><h2>4 · The directory</h2><span class="note">by request</span></div>
+    <div class="dv-cats" id="dv-cats"></div>
+    <p class="take">The full directory names every company and dataset counted here, with links, published scale, licences and how each one is used in published model training mixes. It is shared case by case.</p>
+    <p id="dv-cta"></p></div>
   <div class="panel dv-p"><div class="p-head"><h2>5 · How it is measured</h2><span class="note">what each dataset publishes about itself, and the benchmarks that test policies trained on it</span></div>
-    <div class="tbl-wrap"><table class="dense"><thead><tr><th>Measure</th><th>What is reported</th><th>Example</th><th>Source</th></tr></thead><tbody id="dv-desc"></tbody></table></div>
-    <h3 class="dv-h3">Policy benchmarks that ship demonstrations</h3>
+    <div class="tbl-wrap"><table class="dense"><thead><tr><th>Measure</th><th>What is reported</th><th>How often it is published</th></tr></thead><tbody id="dv-desc"></tbody></table></div>
+    <h3 class="dv-h3">Common policy benchmarks</h3>
     <div class="tbl-wrap"><table class="dense"><thead><tr><th>Benchmark</th><th>What it measures</th><th>Link</th></tr></thead><tbody id="dv-bench"></tbody></table></div></div>
   <div class="panel dv-p"><div class="p-head"><h2>6 · Robots and collection methods</h2><span class="note">the hardware that records the data decides which streams a dataset can contain</span></div>
-    <div class="tbl-wrap"><table class="dense"><thead><tr><th>Robot</th><th>Type</th><th>Arms</th><th>End effector</th><th>Datasets recorded on it</th><th>Source</th></tr></thead><tbody id="dv-robots"></tbody></table></div>
+    <div class="tbl-wrap"><table class="dense"><thead><tr><th>Robot</th><th>Type</th><th>Arms</th><th>End effector</th><th>Source</th></tr></thead><tbody id="dv-robots"></tbody></table></div>
     <h3 class="dv-h3">How demonstrations are collected</h3>
     <div class="dv-methods" id="dv-methods"></div></div>
-</section>
-<section class="view" id="v-robotdata" aria-label="Robot data" hidden>
-  <div class="prose"><div class="eyebrow">Robot data directory · updated <span id="rd-asof"></span></div>
-  <h2>Who produces data for robot learning</h2>
-  <p class="muted">Companies and datasets that collect, generate, label or host data used to train robot models: teleoperation and data factories, egocentric human video, wearables and motion capture, simulation and synthetic data, platforms and annotation, and Chinese data training grounds. Figures are as published by each company or dataset card.</p></div>
-  <div class="kpis small" id="rd-kpis"></div>
-  <div class="panel rd-map-p"><div class="p-head"><h2>Landscape map</h2><span class="note">every company and dataset in the directory, grouped by what it supplies · colour = region · click a name to open it</span></div>
-    <div class="rd-legend" id="rd-legend"></div>
-    <div class="rd-map" id="rd-map"></div></div>
-  <div class="panel rd-ov-p"><div class="p-head"><h2>Overview by category</h2><span class="note">published facts only · largest by published hours</span></div>
-    <div class="rd-ov" id="rd-ov"></div></div>
-  <div class="panel rd-open-p"><div class="p-head"><h2>Open datasets</h2><span class="note"><b id="rd-open-n"></b> · direct links to each dataset's official page, Hugging Face, GitHub or ModelScope · check each licence before use</span></div>
-    <div class="tbl-wrap"><table><thead><tr><th>Dataset</th><th>Type</th><th>Get the data</th><th class="num">Hours</th><th class="num">Episodes</th><th>Licence</th><th>Region</th></tr></thead><tbody id="rd-open"></tbody></table></div></div>
-  <div class="panel rd-models-p" id="rd-models-p" hidden><div class="p-head"><h2>Which data recent robot models train on</h2><span class="note" id="rd-models-src"></span></div>
-    <div class="rd-st" id="rd-models-sum"></div>
-    <div class="tbl-wrap" style="max-height:520px"><table class="dense"><thead><tr><th>Model</th><th>Organisation</th><th>Released</th><th class="c">Real robot</th><th class="c">Egocentric human</th><th class="c">Simulation</th><th class="c">Handheld / UMI</th><th class="c">General web data</th></tr></thead><tbody id="rd-models"></tbody></table></div></div>
-  <div class="t-grid two">
-  <div class="panel" style="padding:14px"><div class="p-head"><h2>By category</h2><span class="note">companies and datasets, hours published</span></div><div class="bars" id="rd-mix"></div></div>
-  <div class="panel" style="padding:14px"><div class="p-head"><h2>Private edition</h2><span class="note">by request</span></div>
-    <p class="take">This directory covers who supplies robot data and what each has published. Our own assessment of vendors and datasets is kept in a private edition and shared case by case.</p>
-    <p id="rd-cta"></p></div>
-  </div>
-  <div class="filters"><input type="search" id="rd-q" placeholder="Search companies and datasets" aria-label="Search"><select id="rd-cat" aria-label="Category"></select><select id="rd-reg" aria-label="Region"></select><span class="count" id="rd-count"></span></div>
-  <div class="tbl-wrap"><table><thead><tr><th>Company or dataset</th><th>Category</th><th>Region</th><th class="num">Hours</th><th class="num">Episodes</th><th>Licence</th><th>Funding</th><th>Links</th></tr></thead><tbody id="rd-rows"></tbody></table></div>
 </section>
 
 <section class="view" id="v-talent" aria-label="Talent" hidden>

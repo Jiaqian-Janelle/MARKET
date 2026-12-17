@@ -62,19 +62,14 @@ def build(A):
             foot=[dict(k=clean(c['name'], 40), v=f"{money(c['val_usd'])} · {c['round_ym']}", url=ATLAS + '#companies') for c in recent]))
 
     # 2. robot data market
-    R = A.get('robotdata')
-    if R and R.get('records'):
-        recs, cats = R['records'], R.get('categories', {})
-        cnt = {}
-        for r in recs:
-            cnt[r['category']] = cnt.get(r['category'], 0) + 1
-        cs = sorted(cnt.items(), key=lambda x: -x[1])[:5]
-        h = sum(r.get('hours') or 0 for r in recs)
-        cards.append(dict(key='atlas-data', label='Robot data market', tag='Who sells robot data', color='acc',
-            main=dict(value=str(len(recs)), label='Companies and open datasets producing data for robot learning', source='Physical AI Atlas · robot data directory', url=ATLAS + '#robotdata'),
-            viz=dict(type='bars', rows=[dict(k=SC.get(k, cats.get(k, k)), v=str(n), pct=round(n / cs[0][1] * 100), hi=i == 0) for i, (k, n) in enumerate(cs)]),
-            foot=[dict(k='Hours published', v=hrs(h), url=ATLAS + '#robotdata'),
-                  dict(k='Categories tracked', v=str(len(cnt)), url=ATLAS + '#robotdata')]))
+    RC = (A.get('rdoverview') or {}).get('counts')
+    if RC:
+        cs = RC['categories'][:5]
+        cards.append(dict(key='atlas-data', label='Robot data market', tag='Who supplies robot data', color='acc',
+            main=dict(value=str(RC['total']), label='Companies and open datasets producing data for robot learning', source='Physical AI Atlas · robot data overview', url=ATLAS + '#dataov'),
+            viz=dict(type='bars', rows=[dict(k=k, v=str(n), pct=round(n / cs[0][1] * 100), hi=i == 0) for i, (k, n) in enumerate(cs)]),
+            foot=[dict(k='Hours published', v=hrs(RC['hours']), url=ATLAS + '#dataov'),
+                  dict(k='Categories tracked', v=str(len(RC['categories'])), url=ATLAS + '#dataov')]))
 
     # 3. segment momentum and the latest deals
     act = {}
