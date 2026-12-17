@@ -47,7 +47,7 @@ def fetch(sym, days=400):
     d1 = d2 - datetime.timedelta(days=days)
     req = urllib.request.Request(URL.format(s=sym, d1=d1.strftime('%Y%m%d'), d2=d2.strftime('%Y%m%d')),
                                  headers={'User-Agent': 'PhysicalAIAtlas/1.0 (+github actions)'})
-    with urllib.request.urlopen(req, timeout=30) as r:
+    with urllib.request.urlopen(req, timeout=12) as r:
         text = r.read().decode('utf-8', 'replace')
     rows = []
     for row in csv.DictReader(io.StringIO(text)):
@@ -92,7 +92,13 @@ def run():
             time.sleep(0.4)
         if not got:
             miss[tv] = 'no data returned: ' + head.replace('\n', ' ')[:80]
+            print('  miss', tv, miss[tv], flush=True)
+            fails = sum(1 for v in miss.values() if v.startswith('no data'))
+            if fails >= 12 and not series:
+                print('prices: source is not answering, stopping early', flush=True)
+                return
             continue
+        print('  ok', tv, got[0], len(got[1]), flush=True)
         s, rows = got
         merged = {r[0]: r for r in old}
         merged.update({r[0]: [r[0]] + [f'{x:.4f}' for x in r[1:5]] + [str(int(r[5]))] for r in rows})
