@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-18",
 "audit_as_of": "2026-12-17T23:11:25Z",
-"refreshed": "2026-12-18T01:13:59Z",
+"refreshed": "2026-12-18T11:52:00Z",
 "reviewed": "2026-12-06",
-"events": 455,
+"events": 456,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,16 @@
 }
 ],
 "feed": [
+{
+"t": "KLA CORP filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/0001193125-26-501779-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-18",
+"k": "filing",
+"c": [
+"c-kla"
+]
+},
 {
 "t": "MICRON TECHNOLOGY INC filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm",
@@ -3279,16 +3289,6 @@
 "c-sony-sony-semiconductor-solutions",
 "c-sunday",
 "c-waymo"
-]
-},
-{
-"t": "‘Massive Call Options,’ Says Wells Fargo’s Ken Gawrelski of Tesla’s Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart",
-"u": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOUG9ZYU1yRERVTHhjQXpaUGJPRk5tR1VnUkR5TGpSNUlnZmFLblZhZWY4Mm4xci1qYzFla3lpc054WHVzZ19oWjJMSm5yaEJtNm9HQWc2NkFORzVNWUUyTXlNa0M4eXQ3U0xjdVItbjI1M1R3OUdOSzY0UGdVT1lRSEpTMUFBMDBrZWhCbUw4T1ljdmg2X0lVajJpQTV3d2szZGVneGd5NS04VTdyQ1lsM2IxazJPdC0zZWdNN2dEOFVlWWxHckFWYnhZem1lZmhtODlCNUJBZGlZQWc0cnNJQzBobXQwOWV6U0VCZTVFOTRPQ1RpU3lhZzNEaG5EMEhiYkpoWUswa1N1SGNGZ0xtd2s1eEQtNF81MG5LSHh3SXlHemNhLUJuTGd5UERzcWVPVGZhcGZuNFVKLThQSDZtUGNXWDRoQUk4bUc5X0lmZnRoNVgxR05UdU1Rc2Q4WTcxTmxfX3V6cw?oc=5",
-"s": "Google News",
-"d": "2026-12-11",
-"k": "ma",
-"c": [
-"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -57170,7 +57170,18 @@
 }
 }
 ],
-"news": [],
+"news": [
+{
+"t": "KLA CORP filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/0001193125-26-501779-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-18",
+"k": "filing",
+"c": [
+"c-kla"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:KLAC",
 "parent": "",
@@ -57179,10 +57190,10 @@
 "val_usd": null,
 "round_ym": "2026-10",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.5
 }
 },
 {
