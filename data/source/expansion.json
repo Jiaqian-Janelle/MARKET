@@ -2146,7 +2146,7 @@
  },
  {
   "name": "ShengShu Technology (生数科技)",
-  "industry": "world_models_sim",
+  "industry": "gen_video",
   "region": "cn",
   "hq": "Beijing, China",
   "founded": 2023,
@@ -6172,7 +6172,7 @@
  },
  {
   "name": "Luma AI",
-  "industry": "world_models_sim",
+  "industry": "gen_video",
   "region": "us",
   "hq": "Palo Alto, CA",
   "founded": null,
@@ -12845,7 +12845,7 @@
  },
  {
   "name": "ElevenLabs",
-  "industry": "agents",
+  "industry": "gen_audio",
   "region": "eu",
   "hq": "London, UK",
   "founded": 2022,
@@ -13195,7 +13195,7 @@
  },
  {
   "name": "Black Forest Labs",
-  "industry": "open_models",
+  "industry": "gen_image",
   "region": "eu",
   "hq": "Freiburg, Germany",
   "founded": 2024,
@@ -18506,6 +18506,517 @@
    [
     "TechCrunch — Ati Motors raises $20M as India's robotics industry grows (2025-01-22)",
     "https://techcrunch.com/2025/01/22/ati-motors-raises-20m-as-indias-robotics-industry-grows/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Fish Audio",
+  "industry": "gen_audio",
+  "region": "us",
+  "hq": "Palo Alto, CA",
+  "founded": 2025,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$52M seed · Jul 2026",
+  "round_date": "2026-07",
+  "valuation": "$208M (Jul 2026, Dealroom)",
+  "valuation_usd": 208000000.0,
+  "leads": [],
+  "investors": [
+   "359 Capital",
+   "Carya Venture Partners",
+   "HF0",
+   "Bayhouse Capital"
+  ],
+  "desc": "Text-to-speech, voice cloning and speech-to-text models, grown from the open-source Fish Speech project. Reports $21M annual recurring revenue in its first year.",
+  "website": "fish.audio",
+  "founders": [],
+  "sources": [
+   [
+    "TechCrunch — Fish Audio raises $50M seed (2026-07-28)",
+    "https://techcrunch.com/2026/07/28/fish-audio-raises-50m-seed-to-build-ai-voice-models-for-creators-and-enterprises"
+   ],
+   [
+    "Dealroom — Fish Audio",
+    "https://dealroom.co/companies/fish-audio/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Suno",
+  "industry": "gen_audio",
+  "region": "us",
+  "hq": "Cambridge, MA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "Round at a $5.4B valuation · 2026",
+  "round_date": "2026",
+  "valuation": "$5.4B (2026)",
+  "valuation_usd": 5400000000.0,
+  "leads": [],
+  "investors": [],
+  "desc": "AI music generation app that turns text prompts into full songs with vocals.",
+  "website": "suno.com",
+  "founders": [],
+  "sources": [
+   [
+    "Landbase — Creative AI startups hiring fastest in 2026",
+    "https://www.landbase.com/blog/voice-video-creative-ai-startups-2026"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Cartesia",
+  "industry": "gen_audio",
+  "region": "us",
+  "hq": "San Francisco, CA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$64M Series A · Mar 2025 (Kleiner Perkins lead)",
+  "round_date": "2025-03",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Kleiner Perkins"
+  ],
+  "investors": [],
+  "desc": "Real-time voice models and infrastructure for low-latency voice agents.",
+  "website": "cartesia.ai",
+  "founders": [],
+  "sources": [
+   [
+    "New Market Pitch — AI voice agents funding analysis",
+    "https://newmarketpitch.com/blogs/news/ai-voice-agents-funding-analysis"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Sesame",
+  "industry": "gen_audio",
+  "region": "us",
+  "hq": "San Francisco, CA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$250M Series B · Oct 2025",
+  "round_date": "2025-10",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [
+   "Andreessen Horowitz"
+  ],
+  "desc": "Expressive conversational voice AI and consumer voice assistants.",
+  "website": "sesame.com",
+  "founders": [],
+  "sources": [
+   [
+    "New Market Pitch — Most valuable generative AI startups",
+    "https://newmarketpitch.com/blogs/news/generative-ai-top-startups-valuation"
+   ],
+   [
+    "New Market Pitch — AI voice agents funding analysis",
+    "https://newmarketpitch.com/blogs/news/ai-voice-agents-funding-analysis"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Hume AI",
+  "industry": "gen_audio",
+  "region": "us",
+  "hq": "New York, NY",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$50M Series B · Mar 2024",
+  "round_date": "2024-03",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Emotionally expressive voice AI models.",
+  "website": "hume.ai",
+  "founders": [],
+  "sources": [
+   [
+    "New Market Pitch — Most valuable AI voice agent startups",
+    "https://newmarketpitch.com/blogs/news/ai-voice-agents-top-startups-valuation"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Deepgram",
+  "industry": "gen_audio",
+  "region": "us",
+  "hq": "San Francisco, CA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$130M Series C · Q1 2026",
+  "round_date": "2026-01",
+  "valuation": "$1.3B (Jan 2026)",
+  "valuation_usd": 1300000000.0,
+  "leads": [],
+  "investors": [],
+  "desc": "Speech recognition and voice AI infrastructure for developers and voice agents.",
+  "website": "deepgram.com",
+  "founders": [],
+  "sources": [
+   [
+    "CallSphere — Voice AI funding rounds Q1 2026",
+    "https://callsphere.ai/blog/vw9c-voice-ai-funding-rounds-q1-2026-real-dollar-amounts"
+   ],
+   [
+    "New Market Pitch — Most valuable AI voice agent startups",
+    "https://newmarketpitch.com/blogs/news/ai-voice-agents-top-startups-valuation"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Runway",
+  "industry": "gen_video",
+  "region": "us",
+  "hq": "New York, NY",
+  "founded": 2018,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$315M Series E · Feb 2026 (General Atlantic lead)",
+  "round_date": "2026-02",
+  "valuation": "$5.3B (Feb 2026)",
+  "valuation_usd": 5300000000.0,
+  "leads": [
+   "General Atlantic"
+  ],
+  "investors": [
+   "NVIDIA",
+   "Fidelity",
+   "AllianceBernstein",
+   "Mirae Asset"
+  ],
+  "desc": "Generative video models and editing tools, moving toward general world models.",
+  "website": "runwayml.com",
+  "founders": [],
+  "sources": [
+   [
+    "OpusClip — AI video news, April 2026",
+    "https://www.opus.pro/blog/ai-video-news-april-2026"
+   ],
+   [
+    "Bot Memo — Top AI video generation startups",
+    "https://botmemo.com/top-ai-video-generation-startups"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Higgsfield AI",
+  "industry": "gen_video",
+  "region": "us",
+  "hq": "San Francisco, CA",
+  "founded": 2023,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "Series B extension · Oct 2026",
+  "round_date": "2026-10",
+  "valuation": "$5.4B (Aug 2026)",
+  "valuation_usd": 5400000000.0,
+  "leads": [],
+  "investors": [],
+  "desc": "Cinematic AI video and image generation platform founded by former Snap AI chief Alex Mashrabov.",
+  "website": "higgsfield.ai",
+  "founders": [],
+  "sources": [
+   [
+    "Wikipedia — Higgsfield AI",
+    "https://en.wikipedia.org/wiki/Higgsfield_AI"
+   ],
+   [
+    "New Market Pitch — Most valuable AI video generation startups",
+    "https://newmarketpitch.com/blogs/news/ai-video-generation-top-startups-valuation"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Synthesia",
+  "industry": "gen_video",
+  "region": "eu",
+  "hq": "London, UK",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$200M Series E · Jan 2026 (GV lead)",
+  "round_date": "2026-01",
+  "valuation": "$4B (Jan 2026)",
+  "valuation_usd": 4000000000.0,
+  "leads": [
+   "GV"
+  ],
+  "investors": [],
+  "desc": "Enterprise AI avatar video for training, sales and internal communication.",
+  "website": "synthesia.io",
+  "founders": [],
+  "sources": [
+   [
+    "Mean CEO — AI video startup statistics",
+    "https://blog.mean.ceo/ai-video-startup-statistics/"
+   ],
+   [
+    "Free AI Video Hub — AI video market size 2026",
+    "https://www.freeaivideohub.com/ai-video-market-size-2026"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "HeyGen",
+  "industry": "gen_video",
+  "region": "us",
+  "hq": "Los Angeles, CA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$60M Series A",
+  "round_date": "—",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "AI avatar video that turns a photo or clip into a speaking digital presenter in many languages.",
+  "website": "heygen.com",
+  "founders": [],
+  "sources": [
+   [
+    "Bot Memo — Top AI video generation startups",
+    "https://botmemo.com/top-ai-video-generation-startups"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Moonvalley",
+  "industry": "gen_video",
+  "region": "row",
+  "hq": "Toronto, Canada",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "$84M Series B · Jul 2025 (General Catalyst lead)",
+  "round_date": "2025-07",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "General Catalyst"
+  ],
+  "investors": [],
+  "desc": "Generative video foundation models trained on licensed data for professional production.",
+  "website": "moonvalley.com",
+  "founders": [],
+  "sources": [
+   [
+    "Bot Memo — Top AI video generation startups",
+    "https://botmemo.com/top-ai-video-generation-startups"
+   ],
+   [
+    "New Market Pitch — AI video generation fundraising",
+    "https://newmarketpitch.com/blogs/news/ai-video-generation-top-startups-fundraising"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Pika",
+  "industry": "gen_video",
+  "region": "us",
+  "hq": "Palo Alto, CA",
+  "founded": 2023,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$80M Series B · Jun 2024",
+  "round_date": "2024-06",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "AI video generation and effects for creators.",
+  "website": "pika.art",
+  "founders": [],
+  "sources": [
+   [
+    "New Market Pitch — AI video generation fundraising",
+    "https://newmarketpitch.com/blogs/news/ai-video-generation-top-startups-fundraising"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Lightricks",
+  "industry": "gen_video",
+  "region": "il",
+  "hq": "Jerusalem, Israel",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "—",
+  "round_date": "—",
+  "valuation": "$1.8B (latest round, LeadWave)",
+  "valuation_usd": 1800000000.0,
+  "leads": [],
+  "investors": [],
+  "desc": "Creative apps and the open LTX video generation models.",
+  "website": "lightricks.com",
+  "founders": [],
+  "sources": [
+   [
+    "LeadWave — Top AI video companies, November 2026",
+    "https://getleadwave.io/ai-video-companies"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Stability AI",
+  "industry": "gen_image",
+  "region": "eu",
+  "hq": "London, UK",
+  "founded": 2019,
+  "listed": false,
+  "ticker": null,
+  "stage": "late",
+  "status": "c",
+  "round": "Series B · Aug 2026 (Tracxn)",
+  "round_date": "2026-08",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Open image, video and audio generation models, the original Stable Diffusion developer.",
+  "website": "stability.ai",
+  "founders": [],
+  "sources": [
+   [
+    "Tracxn — AI image generation sector",
+    "https://tracxn.com/d/trending-business-models/startups-in-ai-image-generation/__MO-7My74Hsc-pVTsqvWnfcHTLMwbCS-5HApfbA4cezo"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Midjourney",
+  "industry": "gen_image",
+  "region": "us",
+  "hq": "San Francisco, CA",
+  "founded": 2021,
+  "listed": false,
+  "ticker": null,
+  "stage": "undisc",
+  "status": "c",
+  "round": "Self-funded",
+  "round_date": "—",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "Independent, community-funded lab behind the Midjourney image and video generator, sold by subscription.",
+  "website": "midjourney.com",
+  "founders": [],
+  "sources": [
+   [
+    "AI Startups — Top image generation startups 2026",
+    "https://www.ai-startups.pro/top/image_generation/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Krea",
+  "industry": "gen_image",
+  "region": "us",
+  "hq": "San Francisco, CA",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$83M raised in total",
+  "round_date": "—",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [],
+  "investors": [],
+  "desc": "AI design suite that brings many image and video models into one creative tool.",
+  "website": "krea.ai",
+  "founders": [],
+  "sources": [
+   [
+    "AI Startups — Top image generation startups 2026",
+    "https://www.ai-startups.pro/top/image_generation/"
+   ]
+  ],
+  "verify": "S"
+ },
+ {
+  "name": "Ideogram",
+  "industry": "gen_image",
+  "region": "us",
+  "hq": "Toronto, Canada",
+  "founded": null,
+  "listed": false,
+  "ticker": null,
+  "stage": "early",
+  "status": "c",
+  "round": "$80M Series A · Feb 2024 (Andreessen Horowitz, Index Ventures)",
+  "round_date": "2024-02",
+  "valuation": "—",
+  "valuation_usd": null,
+  "leads": [
+   "Andreessen Horowitz"
+  ],
+  "investors": [
+   "Index Ventures"
+  ],
+  "desc": "Image generation known for accurate text inside images.",
+  "website": "ideogram.ai",
+  "founders": [],
+  "sources": [
+   [
+    "New Market Pitch — AI creative tools fundraising",
+    "https://newmarketpitch.com/blogs/news/ai-creative-tools-top-startups-fundraising"
    ]
   ],
   "verify": "S"

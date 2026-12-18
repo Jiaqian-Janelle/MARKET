@@ -162,6 +162,24 @@
    ]
   },
   {
+   "key": "generative",
+   "name": "Generative media models",
+   "industries": [
+    [
+     "gen_audio",
+     "Voice, speech and music"
+    ],
+    [
+     "gen_video",
+     "Video generation"
+    ],
+    [
+     "gen_image",
+     "Image and design generation"
+    ]
+   ]
+  },
+  {
    "key": "machines",
    "name": "Autonomous machines",
    "industries": [

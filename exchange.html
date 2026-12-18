@@ -46,7 +46,7 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 .sym{font-weight:700;letter-spacing:.04em}
 .dot{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:8px;vertical-align:middle}
 .g-models{background:#5aa9ff}.g-machines{background:#34d399}.g-semis{background:#f2b705}.g-compute{background:#a78bfa}
-.g-energy{background:#fb923c}.g-materials{background:#f472b6}.g-ecosystem{background:#64748b}
+.g-energy{background:#fb923c}.g-materials{background:#f472b6}.g-ecosystem{background:#64748b}.g-generative{background:#ff9f43}
 .price{font-size:15px;font-weight:600}
 .spark{width:88px;height:24px;vertical-align:middle}
 .flash-up{background:#0b2a1a!important}.flash-dn{background:#2a1010!important}
@@ -369,7 +369,7 @@ const sign=x=>x>0?'+':'';
 let g_spare=null;
 function gauss(){ if(g_spare!=null){const s=g_spare;g_spare=null;return s;} let u=0,v=0;while(!u)u=Math.random();while(!v)v=Math.random();const m=Math.sqrt(-2*Math.log(u));g_spare=m*Math.sin(2*Math.PI*v);return m*Math.cos(2*Math.PI*v);}
 
-const CAPINT={compute:1.0,energy:1.0,materials:0.9,semis:0.85,machines:0.8,models:0.35,ecosystem:0.5};
+const CAPINT={compute:1.0,energy:1.0,materials:0.9,semis:0.85,machines:0.8,models:0.35,generative:0.4,ecosystem:0.5};
 const SEG = EX.segments.map(s=>({...s, base:s.temp, target:s.temp, disp:s.temp, prev:s.temp, hist:Array(40).fill(s.temp), sig2:0.25, ret:0}));
 // factor betas
 const lv=SEG.map(s=>Math.log10(s.med||3e8)), lmin=Math.min(...lv), lmax=Math.max(...lv);
@@ -643,7 +643,7 @@ function runAndRenderBattle(){renderHouse();
 
 // ========== TRADE TERMINAL (instrument level) ==========
 const tvSym=k=>(k||'').split('·')[0].split(',')[0].trim();
-const SECNAME={models:'AI models',machines:'Robotics',semis:'Semis',compute:'Compute',energy:'Energy',materials:'Materials',ecosystem:'Ecosystem'};
+const SECNAME={models:'AI models',generative:'Generative media',machines:'Robotics',semis:'Semis',compute:'Compute',energy:'Energy',materials:'Materials',ecosystem:'Ecosystem'};
 const fUSD=v=>v==null?'—':v>=1e12?'$'+(v/1e12).toFixed(2)+'T':v>=1e9?'$'+(v/1e9).toFixed(1)+'B':v>=1e6?'$'+(v/1e6).toFixed(0)+'M':'$'+Math.round(v).toLocaleString();
 function tickerOf(name,used){let b=(name.replace(/[^A-Za-z ]/g,' ').trim().split(/\s+/).map(w=>w[0]).join('')||name.slice(0,3)).toUpperCase().slice(0,4);if(b.length<2)b=(name.replace(/[^A-Za-z]/g,'').toUpperCase()+'XX').slice(0,3);let s=b,i=1;while(used.has(s)){s=b.slice(0,3)+i;i++;}used.add(s);return s;}
 const TINST=(()=>{const u=new Set();const pv=EX.companies.filter(c=>c.v&&!c.tkr).slice(0,120),ls=EX.companies.filter(c=>c.tkr&&!c.parent);return ls.concat(pv).map(c=>{const fair=c.v?clamp(10+8*Math.log10(c.v/1e8),5,800):100;
@@ -906,7 +906,7 @@ renderBench();
 }
 
 function buildEX(field, atlas){
-  const SYM={models:'AIM',machines:'ROB',semis:'SEM',compute:'CMP',energy:'PWR',materials:'MAT',ecosystem:'ECO'};
+  const SYM={models:'AIM',generative:'GEN',machines:'ROB',semis:'SEM',compute:'CMP',energy:'PWR',materials:'MAT',ecosystem:'ECO'};
   const segs=Object.entries(field.segments||{}).map(([g,s])=>({id:g,sym:SYM[g]||g.slice(0,3).toUpperCase(),label:s.label,temp:s.temperature,share:+(((s.val_share||0)*100).toFixed(1)),cos:s.companies,priced:s.priced,med:s.val_median_usd,fresh:Math.round((s.fresh12_share||0)*100),act:s.activity_mean}));
   const fc=field.companies||{}, l2g={}; (atlas.layers||[]).forEach(l=>l2g[l.key]=l.group);
   let rows=[]; (atlas.companies||[]).forEach(c=>{const g=c.group||l2g[c.layer]; if(!g)return; const f=fc[c.id]||{}, fin=c.financials||{}, tk=c.ticker||{};

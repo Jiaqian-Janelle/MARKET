@@ -38,7 +38,7 @@ def clean(s, n=90):
 
 def build(A):
     G = {g['key']: g['name'] for g in A['groups']}
-    SG = {'materials': 'Materials', 'energy': 'Energy', 'semis': 'Chips', 'compute': 'Compute', 'models': 'AI models', 'machines': 'Machines', 'ecosystem': 'Ecosystem'}
+    SG = {'materials': 'Materials', 'energy': 'Energy', 'semis': 'Chips', 'compute': 'Compute', 'models': 'AI models', 'generative': 'Generative media', 'machines': 'Machines', 'ecosystem': 'Ecosystem'}
     SC = {'egocentric_human': 'Egocentric video', 'open_dataset': 'Open datasets', 'platform_annotation': 'Platforms', 'teleop_factory': 'Teleoperation',
           'wearable_mocap': 'Wearables', 'sim_synthetic': 'Simulation', 'inhouse_lab': 'In-house labs', 'cn_data_factory': 'China factories', 'marketplace': 'Marketplaces'}
     C = A['companies']
