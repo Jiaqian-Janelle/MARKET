@@ -67,7 +67,13 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 .house{margin:14px 0}.house .hk{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;padding:10px 12px}
 .house .hk div{border:1px solid var(--line);border-radius:8px;padding:8px 10px}.house .hk b{display:block;font-family:var(--mono);font-size:18px;color:#e8f0f8}.house .hk span{font-size:11px;color:var(--mut)}
 .house .hgrid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;padding:4px 12px 4px}.house .hlab{font-size:11px;color:var(--mut);margin:4px 0 6px}
-.house svg{width:100%;height:220px;display:block}.house .hleg{display:flex;gap:14px;font-size:11px;color:var(--mut);margin-top:4px}.house .hleg i{display:inline-block;width:12px;height:3px;margin-right:5px;vertical-align:middle}
+.house svg{width:100%;height:200px;display:block}
+.house .htbl{overflow-x:auto;padding:6px 12px}.house table{border-collapse:collapse;width:100%;font-size:12px;font-variant-numeric:tabular-nums}
+.house th{color:var(--mut);font-weight:500;text-align:right;padding:5px 8px;border-bottom:1px solid var(--line);white-space:nowrap}.house th:first-child,.house td:first-child{text-align:left}
+.house td{text-align:right;padding:5px 8px;border-bottom:1px solid #18222d;white-space:nowrap}.house tr.me td{color:#e8f0f8;font-weight:600}.house .pos{color:#3ecf8e}.house .neg{color:#ff6b6b}
+.house .hgrid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;padding:4px 12px}
+.house table.hm td{min-width:44px;font-size:11px;color:#06121f}.house table.hm td:first-child{color:var(--mut)}
+.house .hleg{padding:2px 12px;flex-wrap:wrap}.house .hleg{display:flex;gap:14px;font-size:11px;color:var(--mut);margin-top:4px}.house .hleg i{display:inline-block;width:12px;height:3px;margin-right:5px;vertical-align:middle}
 .house .cv{display:grid;grid-template-columns:58px 1fr 40px;gap:6px;align-items:center;font-size:11px;color:var(--mut);margin:3px 0}.house .cv .bar{height:8px;background:#1b2734;border-radius:3px;position:relative}.house .cv .bar i{position:absolute;left:0;top:0;bottom:0;background:#3fa7ff;border-radius:3px}.house .cv .bar u{position:absolute;left:80%;top:-3px;bottom:-3px;border-left:1px dashed #c4d2e0}
 @media (max-width:760px){.house .hgrid{grid-template-columns:minmax(0,1fr)}}
 .bench{margin:0 0 10px}.bench h2{margin-bottom:6px}#tr-bench{min-height:72px}
@@ -277,7 +283,7 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 <div id="view-firms" class="hide"></div>
 <div id="view-holdings" class="hide"></div>
 <div id="view-compare" class="hide">
-  <p style="color:#c4d2e0;margin:14px 0 4px">Head-to-head <b>effectiveness</b>. Each firm is run as an equal-weight blend of its signature strategies on the <b>same</b> Monte-Carlo paths from the price model, under a chosen regime, and ranked on risk-adjusted return. Diversification across a firm's strategies is modelled, so a multi-approach shop can beat any single strategy. This is the arena our own model will enter — <b>in ~1–2 months</b>; for now this is the observation phase.</p>
+  <p style="color:#c4d2e0;margin:14px 0 4px">Head-to-head <b>effectiveness</b>. Each firm is run as an equal-weight blend of its signature strategies on the <b>same</b> Monte-Carlo paths from the price model, under a chosen regime, and ranked on risk-adjusted return. Diversification across a firm's strategies is modelled, so a multi-approach shop can beat any single strategy. Above, the house model trades real prices. Below, the textbook models are stress-tested on simulated paths.; for now this is the observation phase.</p>
   <div class="stratbar" id="cmp-scen"></div>
   <div class="card"><h2>Firm leaderboard <span id="cmp-meta" style="color:var(--mut);text-transform:none;letter-spacing:0;font-weight:500"></span></h2>
     <table class="board" id="cmptbl"><thead id="cmp-head"></thead><tbody></tbody></table></div>
@@ -320,12 +326,16 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 </div>
 
 <div id="view-battle" class="hide">
-  <div class="card house" id="house"><h2>House model · real prices <span style="color:var(--mut);text-transform:none;letter-spacing:0;font-weight:500" id="house-meta"></span></h2>
-    <div class="hk" id="house-kpis"></div>
-    <div class="hgrid"><div><div class="hlab">Portfolio value, rebased to 1 · weekly</div><svg id="house-nav" viewBox="0 0 640 220" preserveAspectRatio="none" role="img" aria-label="House model against the equal-weight benchmark"></svg><div class="hleg"><span><i style="background:var(--acc)"></i>House model</span><span><i style="background:#7a8ea3"></i>Equal-weight benchmark</span></div></div>
-      <div><div class="hlab">How often the 80% forecast range held, by month</div><div id="house-cov"></div></div></div>
-    <p class="foot" id="house-note" style="padding:0 12px 10px"></p></div>
-  <p style="color:#c4d2e0;margin:14px 0 4px">Pit the standard models against each other. Each allocation rule is run over a Monte-Carlo set of simulated paths from the price model, under a chosen regime, and ranked on core metrics. This is the arena our own model will enter — in ~1–2 months.</p>
+  <div class="card house" id="house"><h2>House model vs textbook strategies · real prices <span style="color:var(--mut);text-transform:none;letter-spacing:0;font-weight:500" id="house-meta"></span></h2>
+    <div class="htbl"><table class="lb"><thead><tr><th>Strategy</th><th>1D</th><th>1W</th><th>1M</th><th>3M</th><th>Total</th><th>CAGR</th><th>Vol</th><th>Sharpe</th><th>Max DD</th><th>Up days</th><th>Best month</th><th>Worst month</th></tr></thead><tbody id="house-lb"></tbody></table></div>
+    <div class="hleg" id="house-leg"></div>
+    <div class="hgrid3"><div><div class="hlab">Value, rebased to 1</div><svg id="house-nav" viewBox="0 0 400 200" preserveAspectRatio="none" role="img" aria-label="Strategy values"></svg></div>
+      <div><div class="hlab">Drawdown from the running peak</div><svg id="house-dd" viewBox="0 0 400 200" preserveAspectRatio="none" role="img" aria-label="Strategy drawdowns"></svg></div>
+      <div><div class="hlab">Rolling 3-month Sharpe</div><svg id="house-rs" viewBox="0 0 400 200" preserveAspectRatio="none" role="img" aria-label="Rolling Sharpe"></svg></div></div>
+    <div class="hlab" style="padding:0 12px">Monthly returns</div><div class="htbl"><table class="hm" id="house-hm"></table></div>
+    <div class="hgrid"><div><div class="hlab">How often the house model's 80% forecast range held, by month</div><div id="house-cov"></div></div><div><p class="foot" id="house-note" style="padding:18px 0 0"></p></div></div>
+  </div>
+  <p style="color:#c4d2e0;margin:14px 0 4px">Pit the standard models against each other. Each allocation rule is run over a Monte-Carlo set of simulated paths from the price model, under a chosen regime, and ranked on core metrics. Above, the house model trades real prices. Below, the textbook models are stress-tested on simulated paths.</p>
   <div class="stratbar" id="scenbar"></div>
   <div class="card"><h2>Leaderboard <span id="bf-meta" style="color:var(--mut);text-transform:none;letter-spacing:0;font-weight:500"></span></h2>
     <table class="board" id="bftbl"><thead><tr><th>Model</th><th>Sharpe</th><th></th><th>Return</th><th>Vol</th><th>Max DD</th><th>Win rate</th></tr></thead><tbody></tbody></table></div>
@@ -596,16 +606,24 @@ function renderCompareAll(){const regs=Object.keys(SCEN),firms=FIRMS.filter(f=>f
     +`<tr style="opacity:.55"><td class="sym">★ Our model <span style="color:var(--mut);font-weight:400">· coming</span></td><td colspan="${3+regs.length}" style="text-align:left;color:var(--mut)">benchmarked here for all-weather consistency once live</td></tr>`;
 }
 let HOUSE=null;
-function renderHouse(){const d=HOUSE;if(!d){document.getElementById('house').style.display='none';return;}
-  const pc=v=>(v>=0?'+':'')+(v*100).toFixed(1)+'%',h=d.house,b=d.bench;
-  document.getElementById('house-meta').textContent=`· out of sample ${d.window[0]} to ${d.window[1]} · ${d.rebalances} weekly rebalances · ${d.universe} US-listed companies`;
-  document.getElementById('house-kpis').innerHTML=[['Total return',pc(h.total),'benchmark '+pc(b.total)],['Sharpe',h.sharpe.toFixed(2),'benchmark '+b.sharpe.toFixed(2)],['Max drawdown',pc(h.maxdd),'benchmark '+pc(b.maxdd)],['Annual volatility',pc(h.vol).replace('+',''),'benchmark '+pc(b.vol).replace('+','')],['80% range held',(d.coverage.realised*100).toFixed(1)+'%','of forecasts, target 80%'],['Excess vs benchmark',pc(d.excess_ann)+'/yr','t = '+d.excess_t.toFixed(2)]].map(([k,v,s])=>`<div><span>${k}</span><b>${v}</b><span>${s}</span></div>`).join('');
-  const W=640,Hh=220,p=8,xs=d.weekly.d.length-1,all=d.weekly.house.concat(d.weekly.bench),lo=Math.min(...all),hi=Math.max(...all),y=v=>Hh-p-(v-lo)/((hi-lo)||1)*(Hh-2*p),x=i=>p+i/xs*(W-2*p);
-  const path=a=>a.map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join(' ');
-  document.getElementById('house-nav').innerHTML=`<line x1="${p}" x2="${W-p}" y1="${y(1)}" y2="${y(1)}" stroke="#2a3a4a" stroke-dasharray="3 3"/><path d="${path(d.weekly.bench)}" fill="none" stroke="#7a8ea3" stroke-width="1.5"/><path d="${path(d.weekly.house)}" fill="none" stroke="var(--acc)" stroke-width="2"/><text x="${p+2}" y="14" fill="#7a8ea3" font-size="11">${d.weekly.d[0]}</text><text x="${W-p-2}" y="14" fill="#7a8ea3" font-size="11" text-anchor="end">${d.weekly.d[xs]}</text>`;
+const HC={'House model':'var(--acc)','Momentum':'#f2a623','Short-term reversal':'#b38cff','Low volatility':'#3ecf8e','Equal weight':'#7a8ea3'};
+function renderHouse(){const d=HOUSE,box=document.getElementById('house');if(!d){box.style.display='none';return;}
+  const S=d.strategies,names=Object.keys(S),pc=v=>v==null?'—':(v>=0?'+':'')+(v*100).toFixed(1)+'%',cl=v=>v==null?'':v>=0?'pos':'neg';
+  document.getElementById('house-meta').textContent=`· out of sample ${d.start} to ${d.as_of} · ${d.universe} US-listed companies · same simulated exchange for all`;
+  document.getElementById('house-lb').innerHTML=names.map(n=>{const x=S[n];return `<tr class="${n==='House model'?'me':''}"><td><i style="display:inline-block;width:10px;height:3px;margin-right:6px;vertical-align:middle;background:${HC[n]}"></i>${esc(n)}</td>`+
+    [x.r1d,x.r1w,x.r1m,x.r3m,x.total,x.cagr].map(v=>`<td class="${cl(v)}">${pc(v)}</td>`).join('')+`<td>${(x.vol*100).toFixed(1)}%</td><td>${x.sharpe.toFixed(2)}</td><td class="neg">${pc(x.maxdd)}</td><td>${(x.win_days*100).toFixed(0)}%</td><td class="pos">${pc(x.best_month)}</td><td class="neg">${pc(x.worst_month)}</td></tr>`;}).join('');
+  document.getElementById('house-leg').innerHTML=names.map(n=>`<span><i style="background:${HC[n]}"></i>${esc(n)}</span>`).join('');
+  const W=400,Hh=200,p=8,N=d.dates.length-1,x=i=>p+i/N*(W-2*p);
+  const chart=(id,key,ref,fmt)=>{const all=names.flatMap(n=>S[n][key].filter(v=>v!=null)),lo=Math.min(...all,ref),hi=Math.max(...all,ref),y=v=>Hh-p-(v-lo)/((hi-lo)||1)*(Hh-2*p);
+    const path=a=>{let o='',m='M';a.forEach((v,i)=>{if(v==null){m='M';return;}o+=m+x(i).toFixed(1)+' '+y(v).toFixed(1);m='L';});return o;};
+    document.getElementById(id).innerHTML=`<line x1="${p}" x2="${W-p}" y1="${y(ref)}" y2="${y(ref)}" stroke="#2a3a4a" stroke-dasharray="3 3"/>`+names.slice().reverse().map(n=>`<path d="${path(S[n][key])}" fill="none" stroke="${HC[n]}" stroke-width="${n==='House model'?2.2:1.3}"/>`).join('')+
+      `<text x="${p+2}" y="13" fill="#7a8ea3" font-size="11">${fmt(hi)}</text><text x="${p+2}" y="${Hh-11}" fill="#7a8ea3" font-size="11">${fmt(lo)}</text><text x="${W-p-2}" y="${Hh-11}" fill="#7a8ea3" font-size="11" text-anchor="end">${d.dates[N]}</text>`;};
+  chart('house-nav','nav',1,v=>v.toFixed(2));chart('house-dd','dd',0,v=>(v*100).toFixed(0)+'%');chart('house-rs','roll_sharpe',0,v=>v.toFixed(1));
+  const months=Object.keys(S[names[0]].months),col=v=>{const a=Math.min(1,Math.abs(v)/0.15);return v>=0?`rgba(62,207,142,${0.15+0.85*a})`:`rgba(255,107,107,${0.15+0.85*a})`;};
+  document.getElementById('house-hm').innerHTML=`<tr><th>Strategy</th>${months.map(m=>`<th>${m.slice(2)}</th>`).join('')}</tr>`+names.map(n=>`<tr><td>${esc(n)}</td>${months.map(m=>{const v=S[n].months[m];return `<td style="background:${col(v)}" title="${n} ${m}">${(v*100).toFixed(0)}</td>`;}).join('')}</tr>`).join('');
   document.getElementById('house-cov').innerHTML=d.coverage.by_month.map(([m,v])=>`<div class="cv"><span>${m}</span><span class="bar"><i style="width:${(v*100).toFixed(0)}%"></i><u></u></span><span class="mono">${(v*100).toFixed(0)}%</span></div>`).join('');
-  document.getElementById('house-note').innerHTML=`${esc(d.note)} The excess over the benchmark is not statistically significant yet (t = ${d.excess_t.toFixed(2)}): this is a live track record, not a claim of skill. Updated ${esc(d.as_of)}.`;}
-fetch('data/house_track.json').then(r=>r.ok?r.json():null).then(j=>{HOUSE=j;if(document.getElementById('house'))renderHouse();}).catch(()=>{});
+  document.getElementById('house-note').innerHTML=`${esc(d.note)} The house model's 80% range held ${(d.coverage.realised*100).toFixed(1)}% of the time. Its lead or lag against these strategies is not yet statistically significant: this is a live track record, not a claim of skill. Monthly cells are returns in percent. Updated ${esc(d.as_of)}.`;}
+fetch('data/battlefield.json').then(r=>r.ok?r.json():null).then(j=>{HOUSE=j;if(document.getElementById('house'))renderHouse();}).catch(()=>{});
 function runAndRenderBattle(){renderHouse();
   document.getElementById('scenbar').innerHTML=Object.keys(SCEN).map(k=>`<span class="sb${k===scen?' on':''}" data-scen="${k}">${SCEN[k].name}</span>`).join('')+'<span class="sb" id="bf-run" style="border-color:var(--acc);color:var(--acc)">↻ Run again</span>';
   document.querySelectorAll('[data-scen]').forEach(b=>b.addEventListener('click',()=>{scen=b.dataset.scen;runAndRenderBattle();}));

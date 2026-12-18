@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "title": "From the Physical AI Atlas",
  "lead": "Our open market map tracks 483 companies and 1008 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
  "link": "https://jiaqian-janelle.github.io/MARKET/",
@@ -145,25 +145,25 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "380",
+      "v": "372",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
-      "v": "213",
-      "pct": 56,
+      "v": "242",
+      "pct": 65,
       "hi": false
      },
      {
       "k": "Chips",
-      "v": "145",
+      "v": "142",
       "pct": 38,
       "hi": false
      },
      {
       "k": "Ecosystem",
-      "v": "12",
+      "v": "13",
       "pct": 3,
       "hi": false
      },
