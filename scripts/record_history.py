@@ -20,7 +20,7 @@ LEDGER = HIST / "ledger.jsonl"
 DB = HIST / "exchange.db"
 SUMMARY = HIST / "summary.json"
 
-SEG_KEYS = ["materials", "energy", "semis", "compute", "models", "generative", "machines", "ecosystem"]
+SEG_KEYS = ["materials", "energy", "semis", "compute", "models", "machines", "ecosystem"]
 
 
 def snapshot():
