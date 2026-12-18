@@ -336,6 +336,14 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
     <div class="hlab" style="padding:0 12px">Monthly returns</div><div class="htbl"><table class="hm" id="house-hm"></table></div>
     <div class="hgrid"><div><div class="hlab">How often the house model's 80% forecast range held, by month</div><div id="house-cov"></div></div><div><p class="foot" id="house-note" style="padding:18px 0 0"></p></div></div>
   </div>
+  <div class="card house" id="links"><h2>Market linkages · do the dominoes fall? <span style="color:var(--mut);text-transform:none;letter-spacing:0;font-weight:500" id="links-meta"></span></h2>
+    <div class="hk" id="links-kpi"></div>
+    <div class="hgrid"><div><div class="hlab">Same-day correlation of segment returns</div><div class="htbl" style="padding:0"><table class="hm" id="links-corr"></table></div></div>
+      <div><div class="hlab">Linked companies vs random pairs, correlation after removing the market</div><div id="links-edge"></div></div></div>
+    <div class="hgrid"><div><div class="hlab">On a segment's worst 5% of days, what the others did · same day and next 3 days vs normal</div><div class="htbl" style="padding:0"><table class="hm" id="links-stress"></table></div></div>
+      <div><div class="hlab">Average pairwise correlation, rolling 60 days</div><svg id="links-roll" viewBox="0 0 400 200" preserveAspectRatio="none" role="img" aria-label="Rolling average correlation"></svg></div></div>
+    <p class="foot" id="links-note" style="padding:6px 12px 10px"></p>
+  </div>
   <p style="color:#c4d2e0;margin:14px 0 4px">Pit the standard models against each other. Each allocation rule is run over a Monte-Carlo set of simulated paths from the price model, under a chosen regime, and ranked on core metrics. Above, the house model trades real prices. Below, the textbook models are stress-tested on simulated paths.</p>
   <div class="stratbar" id="scenbar"></div>
   <div class="card"><h2>Leaderboard <span id="bf-meta" style="color:var(--mut);text-transform:none;letter-spacing:0;font-weight:500"></span></h2>
@@ -625,6 +633,33 @@ function renderHouse(){const d=HOUSE,box=document.getElementById('house');if(!d)
   document.getElementById('house-hm').innerHTML=`<tr><th>Strategy</th>${months.map(m=>`<th>${m.slice(2)}</th>`).join('')}</tr>`+names.map(n=>`<tr><td>${esc(n)}</td>${months.map(m=>{const v=S[n].months[m];return `<td style="background:${col(v)}" title="${n} ${m}">${(v*100).toFixed(0)}</td>`;}).join('')}</tr>`).join('');
   document.getElementById('house-cov').innerHTML=d.coverage.by_month.map(([m,v])=>`<div class="cv"><span>${m}</span><span class="bar"><i style="width:${(v*100).toFixed(0)}%"></i><u></u></span><span class="mono">${(v*100).toFixed(0)}%</span></div>`).join('');
   document.getElementById('house-note').innerHTML=`${esc(d.note)} The house model's 80% range held ${(d.coverage.realised*100).toFixed(1)}% of the time. Its lead or lag against these strategies is not yet statistically significant: this is a live track record, not a claim of skill. Monthly cells are returns in percent. Updated ${esc(d.as_of)}.`;}
+let LINKS=null;
+function renderLinks(){const d=LINKS,box=document.getElementById('links');if(!box)return;if(!d){box.style.display='none';return;}
+ const f=(x,n=2)=>x==null?'—':(+x).toFixed(n),pc=x=>(x>0?'+':'')+(+x).toFixed(1)+'%';
+ document.getElementById('links-meta').textContent=`· ${d.tickers} listed companies · ${d.days} trading days · to ${d.as_of} · preliminary`;
+ const lt=d.leadlag_t.flat().filter(x=>x!=null),mx=Math.max(...lt.map(Math.abs));
+ const E=Object.fromEntries(d.edges.map(e=>[e.group,e])),R=Object.fromEntries(d.regimes.map(r=>[r.regime,r.avg_corr]));
+ const sd=d.stress.map(s=>s.same_day),nx=d.stress.map(s=>Math.abs(s.t));
+ document.getElementById('links-kpi').innerHTML=[
+  [f(R['high volatility (top third)'])+' vs '+f(R['low volatility (bottom third)']),'avg correlation, turbulent vs calm markets'],
+  [pc(Math.min(...sd)),'worst same-day hit to another segment on a shock day'],
+  [f(mx,1),'largest next-day lead-lag t-stat between segments (below 2 = no reliable lead)'],
+  [f(E['all linked'].resid_corr)+' vs '+f(E['random unlinked'].resid_corr),'linked vs random pairs, correlation beyond the market']
+ ].map(([b,t])=>`<div><b>${b}</b><span>${t}</span></div>`).join('');
+ const S=d.segments,cc=v=>{const a=Math.min(1,Math.abs(v));return v>=0?`rgba(56,189,248,${a*.8})`:`rgba(248,113,113,${a*.8})`};
+ document.getElementById('links-corr').innerHTML='<tr><th></th>'+S.map(s=>`<th>${s}</th>`).join('')+'</tr>'+S.map((a,i)=>`<tr><th>${a}</th>`+S.map((b,j)=>`<td style="background:${i==j?'transparent':cc(d.corr_same_day[i][j])};text-align:center">${i==j?'':f(d.corr_same_day[i][j])}</td>`).join('')+'</tr>').join('');
+ const st={};d.stress.forEach(s=>{(st[s.shock]=st[s.shock]||{})[s.receiver]=s});
+ const sc=v=>{const a=Math.min(1,Math.abs(v)/6);return v<0?`rgba(248,113,113,${a})`:`rgba(52,211,153,${a})`};
+ document.getElementById('links-stress').innerHTML='<tr><th>Shock in ↓ · effect on →</th>'+S.map(s=>`<th>${s}</th>`).join('')+'</tr>'+S.map(a=>`<tr><th>${a}</th>`+S.map(b=>{const x=(st[a]||{})[b];return x?`<td style="background:${sc(x.same_day)};text-align:center;white-space:nowrap" title="next 3 days vs normal ${pc(x.next3)}, t ${f(x.t,1)}">${pc(x.same_day)}<br><span style="color:rgba(6,18,31,.8);font-size:10px">${pc(x.next3)}</span></td>`:'<td></td>'}).join('')+'</tr>').join('');
+ const eg=['all linked','random unlinked','linked · customer','linked · partner'].filter(g=>E[g]),mxe=Math.max(...eg.map(g=>Math.max(E[g].resid_corr,E[g].corr_down,0.01)));
+ document.getElementById('links-edge').innerHTML=eg.map(g=>{const e=E[g];return `<div style="margin:6px 0"><div style="font-size:12px">${g} <span style="color:var(--mut)">· ${e.pairs} pairs</span></div>`+
+  [['beyond market',e.resid_corr,'#38bdf8'],['on market down days',e.corr_down,'#f59e0b']].map(([l,v,c])=>`<div style="display:grid;grid-template-columns:130px minmax(40px,1fr) 44px;gap:6px;align-items:center;font-size:11px;color:var(--mut)"><span>${l}</span><span style="height:8px;border-radius:0 4px 4px 0;background:${c};width:${Math.max(2,Math.max(0,v)/mxe*100)}%"></span><span class="mono" style="text-align:right">${f(v)}</span></div>`).join('')+'</div>'}).join('');
+ const P=d.corr_rolling,ys=P.map(p=>p[1]),lo=Math.min(...ys),hi=Math.max(...ys),X=i=>i/(P.length-1)*400,Y=v=>190-(v-lo)/(hi-lo||1)*175;
+ document.getElementById('links-roll').innerHTML=`<path d="${P.map((p,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(p[1]).toFixed(1)).join('')}" fill="none" stroke="#38bdf8" stroke-width="2" vector-effect="non-scaling-stroke"/>`+
+  `<text x="4" y="12" fill="#8aa0b4" font-size="10">${f(hi)}</text><text x="4" y="198" fill="#8aa0b4" font-size="10">${f(lo)}</text><text x="396" y="198" fill="#8aa0b4" font-size="10" text-anchor="end">${P[P.length-1][0]}</text><text x="4" y="198" dx="30" fill="#8aa0b4" font-size="10">${P[0][0]}</text>`;
+ document.getElementById('links-note').textContent='Preliminary reading. Shocks spread across segments on the same day, but no segment reliably leads another on the next day, so the dominoes fall together rather than in sequence. Correlation roughly doubles in turbulent markets, which is when diversification is needed most. Companies linked in the Atlas (customers, partners, stakes) move together more than random pairs even after removing the market, and more so on down days. '+d.note+' Company-level results are kept private.';
+}
+fetch('data/contagion.json').then(r=>r.ok?r.json():null).then(j=>{LINKS=j;renderLinks();}).catch(()=>{});
 fetch('data/battlefield.json').then(r=>r.ok?r.json():null).then(j=>{HOUSE=j;if(document.getElementById('house'))renderHouse();}).catch(()=>{});
 function runAndRenderBattle(){renderHouse();
   document.getElementById('scenbar').innerHTML=Object.keys(SCEN).map(k=>`<span class="sb${k===scen?' on':''}" data-scen="${k}">${SCEN[k].name}</span>`).join('')+'<span class="sb" id="bf-run" style="border-color:var(--acc);color:var(--acc)">↻ Run again</span>';
