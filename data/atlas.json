@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-18",
 "audit_as_of": "2026-12-18T17:55:03Z",
-"refreshed": "2026-12-18T19:58:16Z",
+"refreshed": "2026-12-18T23:03:10Z",
 "reviewed": "2026-12-06",
-"events": 467,
+"events": 470,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -1264,6 +1264,16 @@
 ],
 "feed": [
 {
+"t": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+"u": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+"s": "The Robot Report",
+"d": "2026-12-18",
+"k": "news",
+"c": [
+"c-boston-dynamics"
+]
+},
+{
 "t": "Physical Intelligence Raises $1.5 Billion for a Robot Brain",
 "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mc0FBLS1nd29ocW9FcUJ4dlkwVll3T3pNZUEteVZrdWx0X2MtSkUtUTRaVWdUYWNnSDZCRUU5d0VXRGZvTXdDOUwxNHZtdjhLbFhNMmtnQVhmMW9IM3FSV3ZsVDhkU1VONnluc3VhRjd0UQ?oc=5",
 "s": "Google News",
@@ -1291,6 +1301,26 @@
 "k": "filing",
 "c": [
 "c-micron-technology"
+]
+},
+{
+"t": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
+"u": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+"s": "The Robot Report",
+"d": "2026-12-17",
+"k": "news",
+"c": [
+"c-mimic"
+]
+},
+{
+"t": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
+"u": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
+"s": "The Robot Report",
+"d": "2026-12-17",
+"k": "news",
+"c": [
+"c-intel-intel-foundry"
 ]
 },
 {
@@ -3255,36 +3285,6 @@
 "k": "ma",
 "c": [
 "c-amazon"
-]
-},
-{
-"t": "Could Bukele Haiti Gambit Work ? - The American Conservative",
-"u": "https://www.theamericanconservative.com/could-bukeles-haiti-gambit-work/",
-"s": "theamericanconservative.com",
-"d": "2026-12-12",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Amit Shah dials Sharad Pawar , extends wishes on 86th birthday",
-"u": "http://www.bignewsnetwork.com/news/279499148/amit-shah-dials-sharad-pawar-extends-wishes-on-86th-birthday",
-"s": "bignewsnetwork.com",
-"d": "2026-12-12",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Manisha Patel named CFO of FORT Robotics ahead of Nasdaq Listing",
-"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdXRvbHVnSWVDenN1WDZqS0xESHRmSXdEdUdrUDU0d2F4M3Rfd2Y1SnpEZUtLNVBYeTlNYnVYVEMtcmtPUmVZYlBJemFKTkdRaG1rYVZzSU9CQ3EwRmZnbWl4aUZZbnJlUFpndFBlLUEzVW1lWTFkN0dQbXdEVENWWnlnT3lJMmYxV0h3WDExcjc0Zl9PUWdPYzBZdzRMVk1BbDRyTEFNdUJnNmRsWm9r?oc=5",
-"s": "Google News",
-"d": "2026-12-12",
-"k": "ipo",
-"c": [
-"c-fort-robotics"
 ]
 },
 {
@@ -29936,6 +29936,16 @@
 "region": "us",
 "news": [
 {
+"t": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+"u": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+"s": "The Robot Report",
+"d": "2026-12-18",
+"k": "news",
+"c": [
+"c-boston-dynamics"
+]
+},
+{
 "t": "Human delivery drivers are showing Spot the way",
 "u": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
 "s": "The Robot Report",
@@ -30034,18 +30044,6 @@
 "c-sharpa",
 "c-unitree-robotics"
 ]
-},
-{
-"t": "Atlas Robot’s New Hand May Outperform Humanlike Designs",
-"u": "https://spectrum.ieee.org/robust-robot-hand",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-10-01",
-"k": "news",
-"c": [
-"c-boston-dynamics",
-"c-humanoid-skl-robotics",
-"c-unitree-robotics"
-]
 }
 ],
 "ticker": {
@@ -30056,10 +30054,10 @@
 "val_usd": null,
 "round_ym": null,
 "activity": {
-"n30": 4,
-"n90": 9,
+"n30": 5,
+"n90": 10,
 "deals90": 0,
-"score": 3.92
+"score": 4.92
 }
 },
 {
@@ -32838,6 +32836,16 @@
 "founded": 2024,
 "news": [
 {
+"t": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
+"u": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+"s": "The Robot Report",
+"d": "2026-12-17",
+"k": "news",
+"c": [
+"c-mimic"
+]
+},
+{
 "t": "Black Forest Labs Acquires Mimic Robotics in Nine-Figure Deal, Creates Industrial Robotics Division",
 "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSVptbGxOTUFwSlVTUjQtTFdzQjM1RTZQUWYza2M5MkdjcmZweGRjdUFaV2hWUnBCWUY4XzVtazFtS2d4SjFPWU1IRE1vcE85NHk3LXhhQm5sMGZOX0piZGJLQjZNb3p4QU04cDBrNEVSS0tINGtpckREU1oza0szSWZzZWFtWmJnS0VkOWR1MXZIUzJhc0xCX0cxZ1JHQ1lGQVJZa1hxc0V6MnlXTm1FU0diRTBfZUxDSXRJdWFUSnVCMmJIcXNLc1RBVUxCYlUwRXc?oc=5",
 "s": "Google News",
@@ -32913,25 +32921,15 @@
 "c-black-forest-labs",
 "c-mimic"
 ]
-},
-{
-"t": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
-"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMjhfTHpuZGFTcjRaaXNxNDMzaUcydF93cVJrN0dKbTItcjFkTVhhS3JjcU40WjJwZDRKbEhXVFNhb0FWNkRWUHBHOEdIUmJmeFJiTnhGX0FDVldJYkZ5MzR3SG1vUURkaDB1ck1pNzY1YTl0cXB0SGxiODBXYmlka0k4ekFaaDk2d18yRUswWkM0cm5SalJXQnNlYnh6U3g1d2ZuY0tHNThDamQ1OUd2OTNUb0NBdk1KcEdicEZ3?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
-"c": [
-"c-mimic"
-]
 }
 ],
 "val_usd": null,
 "round_ym": "2025-11",
 "activity": {
-"n30": 17,
-"n90": 18,
+"n30": 18,
+"n90": 19,
 "deals90": 16,
-"score": 41.85
+"score": 42.82
 }
 },
 {
@@ -57740,6 +57738,16 @@
 "founded": 1968,
 "news": [
 {
+"t": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
+"u": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
+"s": "The Robot Report",
+"d": "2026-12-17",
+"k": "news",
+"c": [
+"c-intel-intel-foundry"
+]
+},
+{
 "t": "Put the right intelligence in the right place",
 "u": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
 "s": "The Robot Report",
@@ -57758,10 +57766,10 @@
 "val_usd": null,
 "round_ym": "2026-10",
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 0.72
+"score": 1.7
 }
 },
 {
