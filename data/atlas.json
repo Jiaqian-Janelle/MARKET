@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-18",
 "audit_as_of": "2026-12-18T12:04:56Z",
-"refreshed": "2026-12-18T12:00:39Z",
+"refreshed": "2026-12-18T17:07:06Z",
 "reviewed": "2026-12-06",
-"events": 464,
+"events": 465,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -5984,6 +5984,22 @@
 ],
 "candidates": [
 {
+"t": "AIFU to acquire mobile charging robot firm in $11.93M stock deal",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelZDQUpOVjI3SGk3QVVhajdVUk1jdUV3X1I3RzB1eU5sS0VIaFBPTVhBbko1WDRpam1pQmR3Q1FpNzJhN1dRLVNwbmFNSGtYWFdDN0R4cFFGaFVLSjY2ajluLWR1RVhfeWtncjVONlFCRkJKTUVLRFZjcXlnMm1tN0plWll2UnJscUs2eF9kZmtKQ1E2bDdKWjdpQmpEYXIycUw4WEUzbHcyRlRrdkRFdUlTRG96LXBpWG8w?oc=5",
+"s": "Google News",
+"d": "2026-12-18",
+"k": "ma",
+"c": []
+},
+{
+"t": "AIFU Announces Proposed Acquisition of TY Management, Expanding into the Mobile Charging Robot Business",
+"u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQX0k4clUzMVN6MThuOFFhUUVBMTNHX0hxOFpXaFNaQk90M3ozakpDdS0wdXljMkhnVHlleWk4dXpNZWxJLW5Pa0gyV3hZLWFXNHZockl4RnNpU09jRlZHOEFWRFY4eEJvcTdmNUkya2poQ3NKNHgwYU0wMm5PeFh5bVd0ZnJCMG56TmdKOVRxRENrNGlwdW5Cd3R6SzlzN2NoRlBpN1JsdkVCaFRTNzduMl9uVXNyTFVGUy1zdXB2dU1XQ2tlZGpfUXJ5d2FqV3hPZ1NtZHNwYUdIT0FNUTNZMnAyTnQ1UE5mWmZ4RVJROTRTdktKQzQ0MEJxU2ROQlBxVm56Qw?oc=5",
+"s": "Google News",
+"d": "2026-12-18",
+"k": "ma",
+"c": []
+},
+{
 "t": "Chinese robot maker Lumos Robotics eyes 2028 IPO",
 "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNemNNX29QRUJRNkc5WkZkWUZXNWRUbDVZS1ZLbVlLbUlJb250VnI2LXN6OXZpSWU1LXVGVFpfZ3lpMFRRNUQxQnlmSnJ5RGN6Znp3NHM0aHM3UTN2Q2RMWTlLRzZvUGM0cVJoVXpDZDhsX3lhVFFxajlYMm1hSTcweEFxYWxxWXNiRnFtTXBFaFBYTUltRFBfRTdBODdpU2Ff?oc=5",
 "s": "Google News",
@@ -6285,22 +6301,6 @@
 "s": "Google News",
 "d": "2026-12-10",
 "k": "funding",
-"c": []
-},
-{
-"t": "FEV Advanced Robotics Conference 2026: Successful debut as a key forum for Europe’s robotics industry",
-"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZjVZY09xSWJOYkYxT0lFZE1PTTBmVGhDVlFwUHVETVJyWGpvaUluTEFPR3pILWJCQlhzbUl6ZGFmYm5ULWhCQVFLWkVnWHRhNDhuVXdpVGxocGlTVFZXT0NCX2pFM09felNmLUpKaW54NTZPWm9GbkpGV3dvQjBLUmhqMm1YN1FNdVhPeDdkekdhdUxmckRFT2RUWkZFVHhzb2ctLUxnZktRSkg4UUg1ZEZFSGt5UGZjUDRkNThhWGtKZXBYRkhWN29TZ0ZCclNvNzdhSVhR?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ipo",
-"c": []
-},
-{
-"t": "DeLaval expands farm automation range with acquisition of Austrian robotics specialist Hetwin",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTC1vSk90bjloeWpWTkp4OFRoMzFMbmhPTEpWVmN4M1EzRzRFQkdUTFBQWldac3lBOHhEU2VTQWJQa0dvVVJaaHRxSi00bTF5RnFVcWdDdTBkTGRuUGlsbDF6aFlwb0dsUTBiQjgxVFVXdmdRZFFjMzNmVHVaeWJrOFFQcnRjcGJtVk04UHREdGFLcDZ3XzVuZlZ6VjFQcnpE?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
 "c": []
 }
 ],
@@ -29526,9 +29526,9 @@
 "round_ym": "2026-11",
 "activity": {
 "n30": 8,
-"n90": 10,
-"deals90": 6,
-"score": 18.89
+"n90": 11,
+"deals90": 7,
+"score": 20.0
 }
 },
 {
@@ -32078,6 +32078,17 @@
 ]
 },
 {
+"t": "Agility Robotics co-founder on its Nasdaq debut, lessons from Amazon, and the future of work",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHl1UXVmSUktSXl4cy1OWFJaMDJSSTRTLTZwRmRMcUp4dVJONjBlRXA2NUliN0FkR3d0dFlrdU4xZ0tHOHliUzRJUTZvWm9sYUxHOW5pY0MzZVpYUTdsVjNFSnYtdEhQcXA1TDJvV3ZKWWpFMlhzck1DWEgtQVd3RlZzc2hqaGh5QjRsSmVSTUhLYWY0ajdxNU1pcUZ3d180VGdmSGtOSWVvMjRaVHFDUzR4emNBUFBFTU1TRjFB?oc=5",
+"s": "Google News",
+"d": "2026-11-05",
+"k": "ipo",
+"c": [
+"c-agility-robotics",
+"c-amazon"
+]
+},
+{
 "t": "Are Drone Ports the Next Annoying Tech Neighbor?",
 "u": "https://spectrum.ieee.org/drone-delivery-noise",
 "s": "IEEE Spectrum Robotics",
@@ -32101,25 +32112,6 @@
 "c-foundation",
 "c-humanoid-skl-robotics"
 ]
-},
-{
-"t": "Video Friday: Life’s Better With a Little Robot Goose",
-"u": "https://spectrum.ieee.org/video-friday-goose-household-robots",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-09-25",
-"k": "news",
-"c": [
-"c-amazon",
-"c-astribot",
-"c-boston-dynamics",
-"c-hugging-face-lerobot",
-"c-humanoid-skl-robotics",
-"c-limx-dynamics",
-"c-pickle-robot",
-"c-skydio",
-"c-unitree-robotics",
-"c-universal-robots-teradyne-robotics"
-]
 }
 ],
 "ticker": {
@@ -32131,9 +32123,9 @@
 "round_ym": null,
 "activity": {
 "n30": 3,
-"n90": 8,
-"deals90": 1,
-"score": 6.16
+"n90": 9,
+"deals90": 2,
+"score": 7.27
 }
 },
 {
