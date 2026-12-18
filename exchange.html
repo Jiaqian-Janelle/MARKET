@@ -660,7 +660,7 @@ function renderLinks(){const d=LINKS,box=document.getElementById('links');if(!bo
  document.getElementById('links-note').textContent='Preliminary reading. Shocks spread across segments on the same day, but no segment reliably leads another on the next day, so the dominoes fall together rather than in sequence. Correlation roughly doubles in turbulent markets, which is when diversification is needed most. Companies linked in the Atlas (customers, partners, stakes) move together more than random pairs even after removing the market, and more so on down days. '+d.note+' Company-level results are kept private.';
 }
 fetch('data/contagion.json').then(r=>r.ok?r.json():null).then(j=>{LINKS=j;renderLinks();}).catch(()=>{});
-fetch('data/battlefield.json').then(r=>r.ok?r.json():null).then(j=>{HOUSE=j;if(document.getElementById('house'))renderHouse();}).catch(()=>{});
+fetch('data/battlefield.json').then(r=>r.ok?r.json():null).then(j=>{HOUSE=j;if(j&&j.links&&(!LINKS||j.links.as_of>=LINKS.as_of)){LINKS=j.links;renderLinks();}if(document.getElementById('house'))renderHouse();}).catch(()=>{});
 function runAndRenderBattle(){renderHouse();
   document.getElementById('scenbar').innerHTML=Object.keys(SCEN).map(k=>`<span class="sb${k===scen?' on':''}" data-scen="${k}">${SCEN[k].name}</span>`).join('')+'<span class="sb" id="bf-run" style="border-color:var(--acc);color:var(--acc)">↻ Run again</span>';
   document.querySelectorAll('[data-scen]').forEach(b=>b.addEventListener('click',()=>{scen=b.dataset.scen;runAndRenderBattle();}));
