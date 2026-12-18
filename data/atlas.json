@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-18",
 "audit_as_of": "2026-12-18T17:55:03Z",
-"refreshed": "2026-12-18T17:07:06Z",
+"refreshed": "2026-12-18T19:58:16Z",
 "reviewed": "2026-12-06",
-"events": 465,
+"events": 467,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -5992,6 +5992,14 @@
 "c": []
 },
 {
+"t": "Cleaning robot maker LionsBot raises $84.4M to expand development",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFhmczhUOG1IV1JOa0ZhMXhDOVczaXJYQ1ZXUXB6SC10ZldMSG14M2piWlBfMWxucXVKa1hrTkNkUlNKN3lvUFN1aURqY0tmZnVqSDJFb1dudmY2bE9OMGQzNXBja0pxYVoyX3Boblp2Rk5fb2s0dkpFczA0YU5fTDNMLW5GYzc4MzJUYWpuSE5xT1U2ZU5OZDRHb3VGUDJhRS1r?oc=5",
+"s": "Google News",
+"d": "2026-12-18",
+"k": "funding",
+"c": []
+},
+{
 "t": "AIFU to acquire mobile charging robot firm in $11.93M stock deal",
 "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelZDQUpOVjI3SGk3QVVhajdVUk1jdUV3X1I3RzB1eU5sS0VIaFBPTVhBbko1WDRpam1pQmR3Q1FpNzJhN1dRLVNwbmFNSGtYWFdDN0R4cFFGaFVLSjY2ajluLWR1RVhfeWtncjVONlFCRkJKTUVLRFZjcXlnMm1tN0plWll2UnJscUs2eF9kZmtKQ1E2bDdKWjdpQmpEYXIycUw4WEUzbHcyRlRrdkRFdUlTRG96LXBpWG8w?oc=5",
 "s": "Google News",
@@ -6293,14 +6301,6 @@
 "s": "Google News",
 "d": "2026-12-11",
 "k": "funding",
-"c": []
-},
-{
-"t": "MySize (Nasdaq: MYSZ) Signs Definitive Agreement to Acquire Guardian Autonomy Solutions, Entering Autonomous and Unmanned Systems Market",
-"u": "https://news.google.com/rss/articles/CBMingJBVV95cUxNQTBFSUpidXNBZjF3NF9wYTN5RnBjdU9CVHZIWmFxbDhuazZlZzhLUEdDazFSUWpRWHJwR2JESmxsOVM2SERIdDZ6eG5PeUlaNWxoSUZlSER5WTV1RlFsR29KVHoxRkZuMUxjTVZDR0FTMEJfWnZHUng2aWtXSnFnVFhaRG5OLUxPeF9vNzFkZ1pZbzM0bGFCZ3o5dHVkRE5UbjJXbG01YXdCQWdMREZrM1pMTXhTRC10RDJNaE4xSmRLMy15aWVhWnJkQ0JNQVZ3MHlaVnkyVWN5QWo3cEhxdzNsUXloUm5ZT2NpbmpsS3ROR0QtbmhESTVRSGRWblhmTndlMFRmbjJMV3M4U2hCOExhNlUwVTdMRG05T1Fn?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ma",
 "c": []
 }
 ],
@@ -23452,9 +23452,9 @@
 "round_ym": "2025-08",
 "activity": {
 "n30": 16,
-"n90": 24,
-"deals90": 8,
-"score": 27.87
+"n90": 26,
+"deals90": 10,
+"score": 30.48
 }
 },
 {
@@ -63810,15 +63810,37 @@
 "c-agile-robots",
 "c-nvidia"
 ]
+},
+{
+"t": "SoftBank, Nvidia back Germany's Agile Robots at $8.5 billion valuation",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNejV6UjB3dnh4R0JIQ0JQcHlxdG1JS0VrZkNNaXpiVEZtRlFVcEJYYjNSV0xEX3NQVkI3ZEs4c19Xc191SWs2WTg5WkI0ZktBSHFmaTJLX0lQVGFhM2ZLdjlVUHpyNmR1ZUI5TlJvUElNMkw5VW85bDRwRGdfZFJNREtORDNFNXVkSG9scmR6Y3dIVGRURXBRbDNGcWd6TkU1RFVJRFZoVEQ2ZW1mOXFHbVRLc01mWmxzb2dua2NoWQ?oc=5",
+"s": "Google News",
+"d": "2026-11-12",
+"k": "funding",
+"c": [
+"c-agile-robots",
+"c-nvidia"
+]
+},
+{
+"t": "Germany’s Agile Robots Raises $500 Million From Softbank, Nvidia At $8.5 Billion Valuation",
+"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN2taQlMzeE15Nl8xM1F3c3JHbDNyNks4UEI3YVFCNERUX0NVeTh5akdMMm9GN21JcFk5bk1DT0hlbGs2QmFoVlRtT2N4NDZqRDM5SWtMQi1IeXZwTXBPek5NbnRxTE0yLUlsZFJoa2RoMWhCbkt0Q0ZjY3J0ZFV0UkllcHBKSWhxYUxNeTIxYW8xb3hBRXdlZnBWQjdsaHpfNEprcFdJQWFZeG9KOEs1WkxwVXR2MFRLd0JJRlpvZjlTV2Qtb3BmNzZJX3Uxb3hLUms4MkFn?oc=5",
+"s": "Google News",
+"d": "2026-11-12",
+"k": "funding",
+"c": [
+"c-agile-robots",
+"c-nvidia"
+]
 }
 ],
 "val_usd": 8500000000.0,
 "round_ym": "2026-11",
 "activity": {
 "n30": 1,
-"n90": 1,
-"deals90": 1,
-"score": 2.49
+"n90": 3,
+"deals90": 3,
+"score": 5.11
 }
 },
 {
