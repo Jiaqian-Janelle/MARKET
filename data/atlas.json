@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-18",
 "audit_as_of": "2026-12-17T23:11:25Z",
-"refreshed": "2026-12-18T11:52:00Z",
+"refreshed": "2026-12-18T12:00:39Z",
 "reviewed": "2026-12-06",
-"events": 456,
+"events": 464,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,16 @@
 ],
 "feed": [
 {
+"t": "Physical Intelligence Raises $1.5 Billion for a Robot Brain",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mc0FBLS1nd29ocW9FcUJ4dlkwVll3T3pNZUEteVZrdWx0X2MtSkUtUTRaVWdUYWNnSDZCRUU5d0VXRGZvTXdDOUwxNHZtdjhLbFhNMmtnQVhmMW9IM3FSV3ZsVDhkU1VONnluc3VhRjd0UQ?oc=5",
+"s": "Google News",
+"d": "2026-12-18",
+"k": "funding",
+"c": [
+"c-physical-intelligence"
+]
+},
+{
 "t": "KLA CORP filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/0001193125-26-501779-index.htm",
 "s": "SEC EDGAR",
@@ -1799,6 +1809,46 @@
 ]
 },
 {
+"t": "ELBIT SYSTEMS LTD filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005752/0001178913-26-005752-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-17",
+"k": "filing",
+"c": [
+"c-elbit-systems"
+]
+},
+{
+"t": "SK hynix Inc. filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526500255/0001193125-26-500255-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-17",
+"k": "filing",
+"c": [
+"c-sk-hynix"
+]
+},
+{
+"t": "ELBIT SYSTEMS LTD filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005760/0001178913-26-005760-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-17",
+"k": "filing",
+"c": [
+"c-elbit-systems"
+]
+},
+{
+"t": "SYNOPSYS INC filed SEC Form 10-K",
+"u": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/0000883241-26-000027-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-17",
+"k": "filing",
+"c": [
+"c-synopsys"
+]
+},
+{
 "t": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B",
 "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaG04OWViZE8wcW9OVEZJUHg4cFJJQ3hwQ2E4RXFYb3EwSnQ4WUo0MEtPWHpyZzdXcnIwLVVVMDR4NERiWmNuczV5YmtqN2FDTF9iVU4wTXhEVUk4Y3p5ZDFDT05kTjU2LWpZU3RpSmJNdXRuN3N4OTljR0Z0RHM0WkNDeFlrS0ZvaDlucFJON3RHcDFKOHhwMjJlcUVBRWtobzI0ZVNRZmQ1alE1Q2FIUnhDT3FLOHhFUm1wMjlZQ2JQMURiVk9vek9sR3I?oc=5",
 "s": "Google News",
@@ -1982,6 +2032,16 @@
 ]
 },
 {
+"t": "Intrinsic acquires Open Source Robotics Corp",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTl8wUjlpVW96ZTctekVnRFpoTmV2c3NqOWxNU1V4RVlNWGF4MEpnbDdaQS16VlpXbEE0ckVXWVJCejVKVjU3ak9vVUdYeU0tWDhPN2dHLU9DWDRJWkgyeWJtcHNTWDJxcThuRVFBYzZGUDFPUUtxWURRY2ZYcUFOdTJB?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ma",
+"c": [
+"c-intrinsic"
+]
+},
+{
 "t": "SEER Robotics terrain-adaptive AMRs to make U.S. debut at MODEX",
 "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzRLc2F3SW81cFpHZXhJQk13TGlnMEJwZE45ckdBTC1VOTlIbkhMbGFTRnluaC1mNWhqbHlBcXNPOGVSNWhVQUhpdFFEamlSM2R3RTJVbkdtdXh1TUozUWx3bk01YUZnWGR3Zy1uT2Y1SFlmaGVyM1o3NUg2QVU0THBkMzcxVW1XcENOZDRRNUtaUQ?oc=5",
 "s": "Google News",
@@ -2030,6 +2090,16 @@
 {
 "t": "Flexxbotics Announces New Investment Round Led by Momenta to Accelerate Manufacturing Autonomy",
 "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV2VjQS02QmFxd3NibUxCdGpaNkdaYUpyX0ZMZ0FwQzhmYm1QdDlPZFpRRHJJMHlSUUJiVFFqZkZ6V0xyMmtxOGxyWmdGUERsdVdLRzI3WGdnSmpzX29xeUMtN2xiVVo5TTQwWkcyMFNmRVkxS3JQVUV4dEVfS3BnSVhLV1p2OER6OUxHZmlxUm5Sc1BJYmw5UUhBTFNPTzNfRUxlUUp4Zl9GLV9CdmpVS0RqWm9iTE1lYkZYdEVlaHZaT0d2ZkdTbll0N3lVVXlUTjFFaGJYUWk2MlZwV0ppUzBDTVQ?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": [
+"c-momenta"
+]
+},
+{
+"t": "Flexxbotics Announces New Investment Round Led by Momenta to Accelerate Manufacturing Autonomy",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWDVZd1dnd29MWGRwaGNEdkZSd09oUnliUk4tck0zVkpkTkp1cWVwOGFrTjQtdFMtamN2X3VFYkt2dDUwYWxfd3g2U0N1ZUZRUnBHMVJLRFcxSzZfYWpLQnpCNWUxbWR0RGRidVZBem5DT084ODFLRXdicmtkVVdnUVBGNzRwZnhLMUdxMUdrYmtkWk9SSGp6THIwSzdVTWRmM05yZVNqUHFPZw?oc=5",
 "s": "Google News",
 "d": "2026-12-16",
 "k": "funding",
@@ -3214,81 +3284,6 @@
 "k": "ipo",
 "c": [
 "c-fort-robotics"
-]
-},
-{
-"t": "DeepSeek Eyes US$250 Billion IPO, Beijing Puts Households and Property First, Robot Stocks Rally",
-"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52MFVLSks1TWFrX0xTZ0NibGhjSE1TeEhrTmlrY1RaV1ZLdGVEZTlVUFlmXzlzdE90Yl9GdEo2anJpaU9nN2dRdm5VaFZfb3RQQTlvV1pNVl9CZzFQeG0tYXBzT2JIT2w1SmR1R1I3NXJ4dDBpV2JNSFA2dGc?oc=5",
-"s": "Google News",
-"d": "2026-12-12",
-"k": "ipo",
-"c": [
-"c-deepseek"
-]
-},
-{
-"t": "Robotics Startup Backed by Eric Trump Discussed Supplying Israeli Military With 1,000 Humanoid Robots",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMV9WUTdtR3RsNnoxSzNzVjNpZjhvQl92SFpRc3luNFVnQVlVamZ5QXpfM0Z4ZEtKY19nZHNxTzYwNWNDVzh6c1RYU1EtdmtKQVBzRTJDT1BtVHZlTGktaWxkNXpxMUJZWUN4VU5HTVltam55MFdnUklfc2t3azVaM3dJdFF6QlNjWnRxZVA1b1JVdw?oc=5",
-"s": "Google News",
-"d": "2026-12-11",
-"k": "funding",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Symbotic Inc. filed SEC Form SCHEDULE 13D/A",
-"u": "https://www.sec.gov/Archives/edgar/data/1837240/000149315226056398/0001493152-26-056398-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-11",
-"k": "stake",
-"c": [
-"c-symbotic"
-]
-},
-{
-"t": "Manisha Patel named CFO of FORT Robotics ahead of Nasdaq Listing",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaXg3UEFYSERVWDR5Yy1VTUxLNFAzVjZmZVlVVTA4Qi1QOTI5R1VDeDNnQUR4S193QXZCNnNDYWFLXzBOeWpRTVlGVUZLSV9CS2pFbHhJaXdtMUZMLUhNbURIS1E3NU82SnlicXVFNVZWNzI0dk55WUltT2htVTU0Q2xoY0lyTmFWLXNxN05FWGdzZlZ3ZHZLc3hJU20xaE1IbGJNWTY1N1VlLURhZmh5al9B?oc=5",
-"s": "Google News",
-"d": "2026-12-11",
-"k": "ipo",
-"c": [
-"c-fort-robotics"
-]
-},
-{
-"t": "Agility Robotics Shares Rise 14% to $10.42 on Nasdaq Debut Week Follow-Up Trading",
-"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMkFaT2NQdktYanpsblBHUWVDU21idXdvZ0FSbnBqeUVsUk5LSDhvc2ZoaFEwN29xRUpKSWlFQ1NhLU55bkZHV3pnR3NsdFNBRi1DaDVhSndvcHBnSzktS3ItZFI4T3NsWFRQc1Nydmc0NjNGOHVUal9yS01VaEJVNnJvNA?oc=5",
-"s": "Google News",
-"d": "2026-12-11",
-"k": "ipo",
-"c": [
-"c-agility-robotics"
-]
-},
-{
-"t": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
-"u": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
-"s": "Crunchbase News",
-"d": "2026-12-11",
-"k": "funding",
-"c": [
-"c-origin"
-]
-},
-{
-"t": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
-"u": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-12-11",
-"k": "news",
-"c": [
-"c-foundation",
-"c-humanoid-skl-robotics",
-"c-serve-robotics",
-"c-sony-sony-semiconductor-solutions",
-"c-sunday",
-"c-waymo"
 ]
 },
 {
@@ -5989,11 +5984,27 @@
 ],
 "candidates": [
 {
+"t": "Chinese robot maker Lumos Robotics eyes 2028 IPO",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNemNNX29QRUJRNkc5WkZkWUZXNWRUbDVZS1ZLbVlLbUlJb250VnI2LXN6OXZpSWU1LXVGVFpfZ3lpMFRRNUQxQnlmSnJ5RGN6Znp3NHM0aHM3UTN2Q2RMWTlLRzZvUGM0cVJoVXpDZDhsX3lhVFFxajlYMm1hSTcweEFxYWxxWXNiRnFtTXBFaFBYTUltRFBfRTdBODdpU2Ff?oc=5",
+"s": "Google News",
+"d": "2026-12-18",
+"k": "ipo",
+"c": []
+},
+{
 "t": "China Buys an Army of UVD Robots to fight Coronavirus Infection",
 "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWFltRVpia3UzUU9ldTBLczJ4OGZFbURkNjZ2MVdYU3FCRWxNQ2UxWUtpRVdubUdOTHRoNW85a2tYbURHN2RjRjFpRHhsX1dVQklKWlhINDZPcmxSNEIwVDhUQUt1LV9ZZmF1M0M0b3Y2T3Z1MEVGR09FSkNQY1BNaUFTVElkWXNpT1gtZ0RhdFBJb0hxd1VCSFlXSQ?oc=5",
 "s": "Google News",
 "d": "2026-12-17",
 "k": "ma",
+"c": []
+},
+{
+"t": "Persim Labs Raises $12M in Seed Funding to Train Robots Using Human Videos and Simulation",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3djOWVxM2RBVzlzaHFSaGxSdTBHMmtsSzU2cTdrZHVqMWx3Ni1EaTZ5SUVHU1NTUHBKeHZzLUx3WHNMUkNxSHNWWklpZ05nNDZ4cG56VEJUYTBJdG8tZkctSkt2U1VOVDNTb0V4VFM3bHRIUndtZF9hdVdHb1FXWDUzMjZnbUhBWE9ucS1RNHFIZUdYek92ajJTQnBhTGpxZmVZSV9WWG05OU9nZ2VUUElBMWEyeGZxQUhNM21kTF81Vktv?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "funding",
 "c": []
 },
 {
@@ -6005,9 +6016,25 @@
 "c": []
 },
 {
+"t": "First Hydrogen Acquires Initial 15% Stake in RoboticsCo",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMzdZTkFVYWx0dTBRX1pLS1lpOWxwUGI5OUk0aDJlZWIwUzVBaUtqNG05STZQN0cwX2I2NW9LUElDNldET1FLbEZuVjQ0bmVhUkJDVHl1c1MyMnJoXzdpdFNjMlRlME81UHFqbzFiOGpjdlVFRnh4S0Z2M1pCeURUQ0lDUWs2djZVTlVkZmFnQzRESGZuWEpLSzhEeUV2RllU?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "ma",
+"c": []
+},
+{
 "t": "Robots That Think and Cook: U.S. Startup Valued at 27.8 Trillion Won",
 "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3RKQy1VejhPTldWSk9BaU9vMnpsZlFkQ0pDS19BZC14WlZ2bzRXNkJDNU5ZUXJkOFVXWi1rMENabFFwNkxuNVdUbU1OakZsLWVvYkJkNGJycmpxQ2otdTQxa2FTb2U1LUV0dE5pRmtxcEtxSE05RFpHa2lueEJ4SnFkMUxjcGFNQ1NuY2Z1MjlXUVMtdmlUMTFR?oc=5",
 "s": "Google News",
+"d": "2026-12-17",
+"k": "funding",
+"c": []
+},
+{
+"t": "Nuvion Physical AI VIII a Series of CGF2026 LLC filed SEC Form D",
+"u": "https://www.sec.gov/Archives/edgar/data/2166283/000216628326000001/0002166283-26-000001-index.htm",
+"s": "SEC EDGAR",
 "d": "2026-12-17",
 "k": "funding",
 "c": []
@@ -6274,38 +6301,6 @@
 "s": "Google News",
 "d": "2026-12-10",
 "k": "ma",
-"c": []
-},
-{
-"t": "Galaxy Corporation to Debut K-Pop Robot Idol at CES 2027",
-"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aTEN4U1A1VUhCTjF4Y3dTQXZBU0ZzcE1DUmZ0ODhmV2FLTUh4NDBHUzlTQmhSanVVZEZ2UC0tS1phdy1sZVlUTGppdzQ0anJVZF8zV01HY0Y?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "ipo",
-"c": []
-},
-{
-"t": "MultiDyne buys Poland's SlideKamera, deepening camera-robotics push",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTC1MMVM1VXp5bW1FNlZWLUp4MTI4YlV1Yy1kcThJUGlYbVlXcV96ZDhoeWhHMThRVTcwRzJ1UWdDM3BPVFljU2FoT0ZYOXBSYzlvaHlJZ0ZJd0ZNcHVrYTRaQUpaWmplWkhsdlpFUUx4ZjBob1FiMktHTlBDWXZFbno0bm93Ujg4TF9mbDBjeUJ5VW9DMnFkcko0VW9PWnN0RUE?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "ma",
-"c": []
-},
-{
-"t": "LatentWorlds Raises $31M Seed to Build the Modern Data Infrastructure Stack for Physical AI",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmllV2gzNFROS3NPTGlJbzktSndnVm5xbzZaRDJ2SWhmN0ZDcnpoVTFqUlVndG1URGpjRjJfSEFNNmlfNHVhWEFFdXZVaVNRWFBFellpTE1lblJzbUVBNXMtcVk3aDNqbG5UWHpyY25zaVNsV1RlcVU5ckh2bmpKS2pjUm1XS08zMHpNMExOZG5OdW53RW1WV0lTbzdTek5wSU1XRzA3Z0dqX1NsTjNMMkk4X1dEUXo5MUE?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "funding",
-"c": []
-},
-{
-"t": "LatentWorlds Raises $31M Seed to Build the Modern Data Infrastructure Stack for Physical AI",
-"u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQUxYV1A5d2FmVEVBNHRraHhiWWJxX1VpNzNCSll1ZndqeFI0b3RwbjdlMUV0Z1dVel9uaXVyYmF2Y1l3NnpkMHkxWXJEV0tJMjJ0YjByZzRQSWxCaVhZSndFTkNuM25LY1V6eE1qOC0tSnpTT1RNUjE2LVU5M0hzZXlrYzRsZWJremwzdVViQzNhWktnR3R1dVViMXozTnJiZXRZNE50UVd6S2Y1cXNMMVdDNkx4NnhIRVRVNDJPcUI0N1k1UTljSU1KbGNsRUhMelVYNTdXX25NbE5Fc0Z0S0l1cDJHUFRfTVI5by1qVXJRWjI4MzMwZg?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "funding",
 "c": []
 }
 ],
@@ -27160,6 +27155,16 @@
 "founded": 2024,
 "news": [
 {
+"t": "Physical Intelligence Raises $1.5 Billion for a Robot Brain",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mc0FBLS1nd29ocW9FcUJ4dlkwVll3T3pNZUEteVZrdWx0X2MtSkUtUTRaVWdUYWNnSDZCRUU5d0VXRGZvTXdDOUwxNHZtdjhLbFhNMmtnQVhmMW9IM3FSV3ZsVDhkU1VONnluc3VhRjd0UQ?oc=5",
+"s": "Google News",
+"d": "2026-12-18",
+"k": "funding",
+"c": [
+"c-physical-intelligence"
+]
+},
+{
 "t": "Physical Intelligence Unveils π1 Robot AI Model, Raises $1.5B at $20.6B Valuation",
 "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDZrdEo2ZE9Tc2VaY3kzaTRWNHlJX1M5dnhFVTNSUF9VZmpfOWUtSEJqZUhuWTNyU1JaaE5JM2NoN0c5b3p4SWFBUnktaHpucFRaa3E3WTRCODZmYm1Id0c1SDZoTnpsT0ZOdXZDNXRoakJmX0FHWWpuenc0YlQyU0ZreGxGMGpNT1kzZG1rQXFHMzlxZjZTem50WjE5TE9nUXRwbXZ1bUFzcXBaQlNlZG85LUJSNXQwN09XSXFR?oc=5",
 "s": "Google News",
@@ -27242,10 +27247,10 @@
 "val_usd": 5600000000.0,
 "round_ym": "2026-05",
 "activity": {
-"n30": 6,
-"n90": 7,
-"deals90": 5,
-"score": 15.49
+"n30": 7,
+"n90": 8,
+"deals90": 6,
+"score": 18.49
 }
 },
 {
@@ -28685,6 +28690,16 @@
 "region": "us",
 "news": [
 {
+"t": "Intrinsic acquires Open Source Robotics Corp",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTl8wUjlpVW96ZTctekVnRFpoTmV2c3NqOWxNU1V4RVlNWGF4MEpnbDdaQS16VlpXbEE0ckVXWVJCejVKVjU3ak9vVUdYeU0tWDhPN2dHLU9DWDRJWkgyeWJtcHNTWDJxcThuRVFBYzZGUDFPUUtxWURRY2ZYcUFOdTJB?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "ma",
+"c": [
+"c-intrinsic"
+]
+},
+{
 "t": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
 "u": "https://spectrum.ieee.org/agentic-robotics",
 "s": "IEEE Spectrum Robotics",
@@ -28708,10 +28723,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 0,
-"n90": 1,
-"deals90": 0,
-"score": 0.41
+"n30": 1,
+"n90": 2,
+"deals90": 1,
+"score": 3.27
 }
 },
 {
@@ -36933,6 +36948,16 @@
 "c": [
 "c-momenta"
 ]
+},
+{
+"t": "Flexxbotics Announces New Investment Round Led by Momenta to Accelerate Manufacturing Autonomy",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWDVZd1dnd29MWGRwaGNEdkZSd09oUnliUk4tck0zVkpkTkp1cWVwOGFrTjQtdFMtamN2X3VFYkt2dDUwYWxfd3g2U0N1ZUZRUnBHMVJLRFcxSzZfYWpLQnpCNWUxbWR0RGRidVZBem5DT084ODFLRXdicmtkVVdnUVBGNzRwZnhLMUdxMUdrYmtkWk9SSGp6THIwSzdVTWRmM05yZVNqUHFPZw?oc=5",
+"s": "Google News",
+"d": "2026-12-16",
+"k": "funding",
+"c": [
+"c-momenta"
+]
 }
 ],
 "ticker": {
@@ -36943,10 +36968,10 @@
 "val_usd": null,
 "round_ym": "2026-07",
 "activity": {
-"n30": 1,
-"n90": 1,
-"deals90": 1,
-"score": 2.86
+"n30": 2,
+"n90": 2,
+"deals90": 2,
+"score": 5.73
 }
 },
 {
@@ -42909,6 +42934,16 @@
 ],
 "founded": 2016,
 "news": [
+{
+"t": "Built Robotics, Unicontrol Announce Acquisition, Distribution",
+"u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdUVBd0FGQktqbXhScHl0MGcwSDJuOE9LVjk2bHJTaTN2a0dQNXQ3ZlVveDVTXzVXM1IyMkNGTm9OLTZ6WUtzSFlXemlkVElWZDNkQmdJelZsZGRwNk9wSDE2SGVaMV9SU0ZhNUR5blNQV3dwejRvY3NNZHNSNEZoRDZXd2Q0ZWIwN3M1cHJiblpXSkRROHduUm5jTzI4YTFySHM5TjJ3bWNOUHJrYzlPOHN2RHYyRjZ6U2gtX1VVTWR6bTBCNmNrVHhMT1NZS1pkUWE1VW9DdTIwRkg0WEZnaGtWeXZiOHh2aGdpSFdweWVvODk1dDB4MmcxT1JDQjdDbUxHUg?oc=5",
+"s": "Google News",
+"d": "2023-01-24",
+"k": "ma",
+"c": [
+"c-built-robotics"
+]
+},
 {
 "t": "Built Robotics Raises $64M to Transform Excavators into Robots",
 "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU1E0MlZsSzJLQlJ5TnUtbTl1ek85TTNVdXhkakFBTVQ0aFhoZDhCbW95VlpKd3lYOTZoeC1ubjVQYVRkbjM0cno3OC0wc0dsSVVYbFZHeFFWSVZmeG53SnFtNXhwYUR4NDhVdFEtSi1Qb0VfVlBfT0RobnpzZV9lR3JUbldHVlRRczBRTm9lOW4xb0EwMTJmY2U1dnlsRThfOFlaU0pWRDRDem10MUVzVXJ4RktySWJJ?oc=5",
@@ -57303,6 +57338,16 @@
 ]
 },
 {
+"t": "SYNOPSYS INC filed SEC Form 10-K",
+"u": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/0000883241-26-000027-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-17",
+"k": "filing",
+"c": [
+"c-synopsys"
+]
+},
+{
 "t": "SYNOPSYS INC filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/0001193125-26-496038-index.htm",
 "s": "SEC EDGAR",
@@ -57331,10 +57376,10 @@
 "val_usd": null,
 "round_ym": "2026-08",
 "activity": {
-"n30": 3,
-"n90": 3,
+"n30": 4,
+"n90": 4,
 "deals90": 0,
-"score": 4.02
+"score": 5.49
 }
 },
 {
@@ -65408,6 +65453,26 @@
 "news": [
 {
 "t": "ELBIT SYSTEMS LTD filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005752/0001178913-26-005752-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-17",
+"k": "filing",
+"c": [
+"c-elbit-systems"
+]
+},
+{
+"t": "ELBIT SYSTEMS LTD filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005760/0001178913-26-005760-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-17",
+"k": "filing",
+"c": [
+"c-elbit-systems"
+]
+},
+{
+"t": "ELBIT SYSTEMS LTD filed SEC Form 6-K",
 "u": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005670/0001178913-26-005670-index.htm",
 "s": "SEC EDGAR",
 "d": "2026-12-14",
@@ -65435,10 +65500,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 2,
-"n90": 2,
+"n30": 4,
+"n90": 4,
 "deals90": 0,
-"score": 2.56
+"score": 5.49
 }
 },
 {
@@ -66396,6 +66461,16 @@
 "news": [
 {
 "t": "SK hynix Inc. filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526500255/0001193125-26-500255-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-17",
+"k": "filing",
+"c": [
+"c-sk-hynix"
+]
+},
+{
+"t": "SK hynix Inc. filed SEC Form 6-K",
 "u": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526496654/0001193125-26-496654-index.htm",
 "s": "SEC EDGAR",
 "d": "2026-12-15",
@@ -66433,10 +66508,10 @@
 "val_usd": null,
 "round_ym": "2026-10",
 "activity": {
-"n30": 3,
-"n90": 3,
+"n30": 4,
+"n90": 4,
 "deals90": 0,
-"score": 3.84
+"score": 5.3
 }
 },
 {
