@@ -2,14 +2,14 @@
  "schema": 1,
  "updated": "2026-12-18",
  "title": "From the Physical AI Atlas",
- "lead": "Our open market map tracks 496 companies and 994 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
+ "lead": "Our open market map tracks 480 companies and 991 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
  "link": "https://jiaqian-janelle.github.io/MARKET/",
  "link_label": "Open the Physical AI Atlas",
  "cards": [
   {
    "key": "atlas-capital",
    "label": "Capital and valuation",
-   "tag": "131 private companies",
+   "tag": "125 private companies",
    "color": "violet",
    "main": {
     "value": "$2.1T",
@@ -22,7 +22,7 @@
     "rows": [
      {
       "k": "AI models",
-      "v": "69%",
+      "v": "71%",
       "pct": 100,
       "hi": true
      },
@@ -35,7 +35,7 @@
      {
       "k": "Compute",
       "v": "5%",
-      "pct": 8,
+      "pct": 7,
       "hi": false
      },
      {
@@ -45,9 +45,9 @@
       "hi": false
      },
      {
-      "k": "Generative media",
-      "v": "2%",
-      "pct": 3,
+      "k": "Energy",
+      "v": "1%",
+      "pct": 1,
       "hi": false
      }
     ]
@@ -151,8 +151,8 @@
      },
      {
       "k": "AI models",
-      "v": "200",
-      "pct": 54,
+      "v": "242",
+      "pct": 65,
       "hi": false
      },
      {
@@ -162,15 +162,15 @@
       "hi": false
      },
      {
-      "k": "Generative media",
-      "v": "42",
-      "pct": 11,
-      "hi": false
-     },
-     {
       "k": "Ecosystem",
       "v": "13",
       "pct": 3,
+      "hi": false
+     },
+     {
+      "k": "Energy",
+      "v": "9",
+      "pct": 2,
       "hi": false
      }
     ]
