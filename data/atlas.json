@@ -29,6 +29,10 @@
 "name": "AI models, agents and software"
 },
 {
+"key": "generative",
+"name": "Generative media models"
+},
+{
 "key": "machines",
 "name": "Autonomous machines"
 },
@@ -44,10 +48,10 @@
 "refreshed": "2026-12-18T01:13:59Z",
 "reviewed": "2026-12-06",
 "events": 455,
-"companies": 483,
-"investors": 1008,
+"companies": 499,
+"investors": 1011,
 "corporates": 90,
-"edges": 2037
+"edges": 2047
 },
 "layers": [
 {
@@ -638,17 +642,17 @@
 "name": "Open models and model platforms",
 "desc": "",
 "group": "models",
-"count": 11,
+"count": 10,
 "us": 2,
 "stages": {
-"late": 6,
+"late": 5,
 "big": 3,
 "undisc": 2
 },
 "top_investors": [
 [
 "c-nvidia",
-4
+3
 ],
 [
 "i-high-flyer",
@@ -677,38 +681,38 @@
 "name": "World models and simulation",
 "desc": "",
 "group": "models",
-"count": 11,
-"us": 7,
+"count": 8,
+"us": 5,
 "stages": {
 "acq": 1,
-"late": 7,
+"late": 4,
 "early": 2,
 "seed": 1
 },
 "top_investors": [
 [
 "c-nvidia",
-6
-],
-[
-"c-amd",
 4
 ],
 [
-"i-fidelity",
-2
-],
-[
-"i-andreessen-horowitz-a16z",
-2
-],
-[
-"i-adobe-ventures",
+"c-amd",
 2
 ],
 [
 "i-toyota-woven-capital-toyota-ventures",
 2
+],
+[
+"i-samsung",
+2
+],
+[
+"i-general-catalyst",
+2
+],
+[
+"i-autodesk",
+1
 ]
 ]
 },
@@ -717,18 +721,14 @@
 "name": "AI agents and agent platforms",
 "desc": "",
 "group": "models",
-"count": 19,
+"count": 18,
 "us": 9,
 "stages": {
-"late": 15,
+"late": 14,
 "early": 3,
 "public": 1
 },
 "top_investors": [
-[
-"i-andreessen-horowitz-a16z",
-5
-],
 [
 "i-tencent",
 4
@@ -738,16 +738,20 @@
 4
 ],
 [
-"i-lightspeed-venture-partners",
-4
-],
-[
-"i-sequoia-capital",
+"i-andreessen-horowitz-a16z",
 4
 ],
 [
 "i-accel",
 4
+],
+[
+"c-nvidia",
+4
+],
+[
+"i-hongshan",
+3
 ]
 ]
 },
@@ -787,6 +791,121 @@
 ],
 [
 "i-sequoia-capital",
+1
+]
+]
+},
+{
+"key": "gen_audio",
+"name": "Voice, speech and music",
+"desc": "",
+"group": "generative",
+"count": 7,
+"us": 6,
+"stages": {
+"late": 4,
+"early": 3
+},
+"top_investors": [
+[
+"i-andreessen-horowitz-a16z",
+2
+],
+[
+"i-sequoia-capital",
+1
+],
+[
+"i-iconiq",
+1
+],
+[
+"i-lightspeed-venture-partners",
+1
+],
+[
+"i-bond",
+1
+],
+[
+"i-nfdg",
+1
+]
+]
+},
+{
+"key": "gen_video",
+"name": "Video generation",
+"desc": "",
+"group": "generative",
+"count": 9,
+"us": 5,
+"stages": {
+"late": 7,
+"early": 2
+},
+"top_investors": [
+[
+"c-nvidia",
+2
+],
+[
+"c-amd",
+2
+],
+[
+"i-general-atlantic",
+1
+],
+[
+"i-fidelity",
+1
+],
+[
+"i-adobe-ventures",
+1
+],
+[
+"i-alibaba-cloud",
+1
+]
+]
+},
+{
+"key": "gen_image",
+"name": "Image and design generation",
+"desc": "",
+"group": "generative",
+"count": 5,
+"us": 3,
+"stages": {
+"late": 2,
+"undisc": 1,
+"early": 2
+},
+"top_investors": [
+[
+"i-andreessen-horowitz-a16z",
+2
+],
+[
+"i-salesforce-ventures",
+1
+],
+[
+"i-anjney-midha",
+1
+],
+[
+"c-nvidia",
+1
+],
+[
+"i-general-catalyst",
+1
+],
+[
+"i-northzone",
 1
 ]
 ]
@@ -3546,6 +3665,17 @@
 "rec": true
 },
 {
+"t": "Higgsfield AI: Series B extension",
+"u": "https://en.wikipedia.org/wiki/Higgsfield_AI",
+"s": "Atlas record · S",
+"d": "2026-10",
+"k": "funding",
+"c": [
+"c-higgsfield-ai"
+],
+"rec": true
+},
+{
 "t": "SiMa.ai: $150M Series C",
 "u": "https://www.businesswire.com/news/home/20260928291227/en/SiMa.ai-Reaches-$1.45B-Valuation-with-$500-Million-in-Total-Funding-to-Scale-Physical-AI-in-Humanoids-Automotive-and-Drones",
 "s": "Atlas record · V",
@@ -3887,6 +4017,17 @@
 "rec": true
 },
 {
+"t": "Stability AI: Series B",
+"u": "https://tracxn.com/d/trending-business-models/startups-in-ai-image-generation/__MO-7My74Hsc-pVTsqvWnfcHTLMwbCS-5HApfbA4cezo",
+"s": "Atlas record · S",
+"d": "2026-08",
+"k": "funding",
+"c": [
+"c-stability-ai"
+],
+"rec": true
+},
+{
 "t": "AgiBot: Hong Kong IPO process started",
 "u": "https://www.caixinglobal.com/2026-07-24/agibot-begins-hong-kong-ipo-process-as-chinas-embodied-ai-startups-race-to-list-102467856.html",
 "s": "Atlas record · S",
@@ -4147,6 +4288,17 @@
 "k": "funding",
 "c": [
 "c-turing"
+],
+"rec": true
+},
+{
+"t": "Fish Audio: $52M seed",
+"u": "https://techcrunch.com/2026/07/28/fish-audio-raises-50m-seed-to-build-ai-voice-models-for-creators-and-enterprises",
+"s": "Atlas record · S",
+"d": "2026-07",
+"k": "funding",
+"c": [
+"c-fish-audio"
 ],
 "rec": true
 },
@@ -5152,6 +5304,17 @@
 "rec": true
 },
 {
+"t": "Synthesia: $200M Series E",
+"u": "https://blog.mean.ceo/ai-video-startup-statistics/",
+"s": "Atlas record · S",
+"d": "2026-01",
+"k": "funding",
+"c": [
+"c-synthesia"
+],
+"rec": true
+},
+{
 "t": "Radiant Industries: >$300M Series D",
 "u": "https://www.orrick.com/fr-FR/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding",
 "s": "Atlas record · S",
@@ -5335,6 +5498,17 @@
 "k": "funding",
 "c": [
 "c-carbon-robotics"
+],
+"rec": true
+},
+{
+"t": "Sesame: $250M Series B",
+"u": "https://newmarketpitch.com/blogs/news/generative-ai-top-startups-valuation",
+"s": "Atlas record · S",
+"d": "2025-10",
+"k": "funding",
+"c": [
+"c-sesame"
 ],
 "rec": true
 },
@@ -5526,6 +5700,17 @@
 "rec": true
 },
 {
+"t": "Moonvalley: $84M Series B",
+"u": "https://botmemo.com/top-ai-video-generation-startups",
+"s": "Atlas record · S",
+"d": "2025-07",
+"k": "funding",
+"c": [
+"c-moonvalley"
+],
+"rec": true
+},
+{
 "t": "Applied Intuition: $600M Series F",
 "u": "https://www.appliedintuition.com/news/series-f",
 "s": "Atlas record · V",
@@ -5665,6 +5850,17 @@
 "k": "ipo",
 "c": [
 "c-micropolis-holding-micropolis-robotics"
+],
+"rec": true
+},
+{
+"t": "Cartesia: $64M Series A",
+"u": "https://newmarketpitch.com/blogs/news/ai-voice-agents-funding-analysis",
+"s": "Atlas record · S",
+"d": "2025-03",
+"k": "funding",
+"c": [
+"c-cartesia"
 ],
 "rec": true
 },
@@ -5834,6 +6030,17 @@
 "rec": true
 },
 {
+"t": "Pika: $80M Series B",
+"u": "https://newmarketpitch.com/blogs/news/ai-video-generation-top-startups-fundraising",
+"s": "Atlas record · S",
+"d": "2024-06",
+"k": "funding",
+"c": [
+"c-pika"
+],
+"rec": true
+},
+{
 "t": "H Company: $220M seed",
 "u": "https://en.wikipedia.org/wiki/H_(company)",
 "s": "Atlas record · S",
@@ -5863,6 +6070,28 @@
 "k": "funding",
 "c": [
 "c-peaq"
+],
+"rec": true
+},
+{
+"t": "Hume AI: $50M Series B",
+"u": "https://newmarketpitch.com/blogs/news/ai-voice-agents-top-startups-valuation",
+"s": "Atlas record · S",
+"d": "2024-03",
+"k": "funding",
+"c": [
+"c-hume-ai"
+],
+"rec": true
+},
+{
+"t": "Ideogram: $80M Series A",
+"u": "https://newmarketpitch.com/blogs/news/ai-creative-tools-top-startups-fundraising",
+"s": "Atlas record · S",
+"d": "2024-02",
+"k": "funding",
+"c": [
+"c-ideogram"
 ],
 "rec": true
 },
@@ -22069,7 +22298,7 @@
 [
 "Google",
 "models",
-12
+11
 ],
 [
 "Meta",
@@ -22127,11 +22356,6 @@
 4
 ],
 [
-"Stability AI",
-"models",
-4
-],
-[
 "Quora",
 "models",
 3
@@ -22174,6 +22398,11 @@
 [
 "Leaf Labs",
 "machines",
+3
+],
+[
+"Stability AI",
+"generative",
 3
 ],
 [
@@ -22299,11 +22528,6 @@
 [
 "Google",
 "semis",
-2
-],
-[
-"Palantir",
-"models",
 2
 ],
 [
@@ -23087,6 +23311,21 @@
 1
 ],
 [
+"Palantir",
+"generative",
+1
+],
+[
+"Google",
+"generative",
+1
+],
+[
+"Palantir",
+"models",
+1
+],
+[
 "German Federal Ministry of Defence",
 "machines",
 1
@@ -23184,6 +23423,11 @@
 [
 "AMD",
 "semis",
+1
+],
+[
+"Stability AI",
+"models",
 1
 ],
 [
@@ -25577,7 +25821,7 @@
 {
 "id": "c-runway",
 "name": "Runway",
-"layer": "world_models_sim",
+"layer": "gen_video",
 "hq": "New York",
 "us": true,
 "round": "$315M Series E · Feb 2026",
@@ -25624,8 +25868,8 @@
 "tags": [],
 "verify": "V",
 "audit_note": "Series E $315M at $5.3B led by General Atlantic confirmed by TechCrunch and Sacra. GWM Robotics variant (policy eval, synthetic data) confirmed on Runway's page. No newer round found in Dec 2026 search.",
-"std": "Software: simulation and world models",
-"group": "models",
+"std": "Video generation",
+"group": "generative",
 "old_layer": "sim",
 "core_tech": "Proprietary video generation models extended into general world models that simulate robot actions. Runs on CoreWeave GB300 NVL72 systems.",
 "financials": {
@@ -40450,7 +40694,7 @@
 {
 "id": "c-shengshu-technology",
 "name": "ShengShu Technology (生数科技)",
-"layer": "world_models_sim",
+"layer": "gen_video",
 "hq": "Beijing, China",
 "us": false,
 "round": "$500M Series C · Jul 2026",
@@ -40482,8 +40726,8 @@
 "tags": [],
 "verify": "V",
 "audit_note": "",
-"std": "World models and simulation",
-"group": "models",
+"std": "Video generation",
+"group": "generative",
 "old_layer": "compute",
 "core_tech": "Video diffusion models extended into a unified world model for perception, prediction and action in robots.",
 "tier": "growth",
@@ -48640,7 +48884,7 @@
 {
 "id": "c-luma-ai",
 "name": "Luma AI",
-"layer": "world_models_sim",
+"layer": "gen_video",
 "hq": "Palo Alto, CA",
 "us": true,
 "round": "$900M Series C · Nov 2025 (HUMAIN lead)",
@@ -48662,8 +48906,8 @@
 "tags": [],
 "verify": "V",
 "audit_note": "",
-"std": "World models and simulation",
-"group": "models",
+"std": "Video generation",
+"group": "generative",
 "old_layer": "compute",
 "tier": "growth",
 "region": "us",
@@ -62700,7 +62944,7 @@
 {
 "id": "c-elevenlabs",
 "name": "ElevenLabs",
-"layer": "agents",
+"layer": "gen_audio",
 "hq": "London, UK",
 "us": false,
 "round": "$300M employee tender · Sep 2026 (after $500M Series D Feb 2026, Sequoia lead)",
@@ -62734,8 +62978,8 @@
 "tags": [],
 "verify": "V",
 "audit_note": "",
-"std": "AI agents and agent platforms",
-"group": "models",
+"std": "Voice, speech and music",
+"group": "generative",
 "old_layer": "compute",
 "tier": "growth",
 "region": "eu",
@@ -63233,7 +63477,7 @@
 {
 "id": "c-black-forest-labs",
 "name": "Black Forest Labs",
-"layer": "open_models",
+"layer": "gen_image",
 "hq": "Freiburg, Germany",
 "us": false,
 "round": "$300M Series B · Dec 2025 (Salesforce Ventures and Anjney Midha lead)",
@@ -63263,8 +63507,8 @@
 "tags": [],
 "verify": "V",
 "audit_note": "",
-"std": "Open models and model platforms",
-"group": "models",
+"std": "Image and design generation",
+"group": "generative",
 "old_layer": "compute",
 "tier": "growth",
 "region": "eu",
@@ -71232,6 +71476,680 @@
 "deals90": 0,
 "score": 0
 }
+},
+{
+"id": "c-fish-audio",
+"name": "Fish Audio",
+"layer": "gen_audio",
+"hq": "Palo Alto, CA",
+"us": true,
+"round": "$52M seed · Jul 2026",
+"valuation": "$208M (Jul 2026, Dealroom)",
+"investors_raw": "359 Capital, Carya Venture Partners, HF0, Bayhouse Capital",
+"desc": "Text-to-speech, voice cloning and speech-to-text models, grown from the open-source Fish Speech project. Reports $21M annual recurring revenue in its first year.",
+"status": "c",
+"status_label": "Closed round",
+"website": "fish.audio",
+"stage": "early",
+"stage_label": "Series A–B",
+"profile": {},
+"sources": [
+[
+"TechCrunch — Fish Audio raises $50M seed (2026-07-28)",
+"https://techcrunch.com/2026/07/28/fish-audio-raises-50m-seed-to-build-ai-voice-models-for-creators-and-enterprises"
+],
+[
+"Dealroom — Fish Audio",
+"https://dealroom.co/companies/fish-audio/"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Voice, speech and music",
+"group": "generative",
+"old_layer": "compute",
+"tier": "early",
+"region": "us",
+"founders": [],
+"founded": 2025,
+"news": [],
+"val_usd": 208000000.0,
+"round_ym": "2026-07",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-suno",
+"name": "Suno",
+"layer": "gen_audio",
+"hq": "Cambridge, MA",
+"us": true,
+"round": "Round at a $5.4B valuation · 2026",
+"valuation": "$5.4B (2026)",
+"investors_raw": "—",
+"desc": "AI music generation app that turns text prompts into full songs with vocals.",
+"status": "c",
+"status_label": "Closed round",
+"website": "suno.com",
+"stage": "late",
+"stage_label": "Series C+ / growth",
+"profile": {},
+"sources": [
+[
+"Landbase — Creative AI startups hiring fastest in 2026",
+"https://www.landbase.com/blog/voice-video-creative-ai-startups-2026"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Voice, speech and music",
+"group": "generative",
+"old_layer": "compute",
+"tier": "growth",
+"region": "us",
+"news": [],
+"val_usd": 5400000000.0,
+"round_ym": null,
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-cartesia",
+"name": "Cartesia",
+"layer": "gen_audio",
+"hq": "San Francisco, CA",
+"us": true,
+"round": "$64M Series A · Mar 2025 (Kleiner Perkins lead)",
+"valuation": "—",
+"investors_raw": "Kleiner Perkins (lead)",
+"desc": "Real-time voice models and infrastructure for low-latency voice agents.",
+"status": "c",
+"status_label": "Closed round",
+"website": "cartesia.ai",
+"stage": "early",
+"stage_label": "Series A–B",
+"profile": {},
+"sources": [
+[
+"New Market Pitch — AI voice agents funding analysis",
+"https://newmarketpitch.com/blogs/news/ai-voice-agents-funding-analysis"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Voice, speech and music",
+"group": "generative",
+"old_layer": "compute",
+"tier": "early",
+"region": "us",
+"news": [],
+"val_usd": null,
+"round_ym": "2025-03",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-sesame",
+"name": "Sesame",
+"layer": "gen_audio",
+"hq": "San Francisco, CA",
+"us": true,
+"round": "$250M Series B · Oct 2025",
+"valuation": "—",
+"investors_raw": "Andreessen Horowitz",
+"desc": "Expressive conversational voice AI and consumer voice assistants.",
+"status": "c",
+"status_label": "Closed round",
+"website": "sesame.com",
+"stage": "late",
+"stage_label": "Series C+ / growth",
+"profile": {},
+"sources": [
+[
+"New Market Pitch — Most valuable generative AI startups",
+"https://newmarketpitch.com/blogs/news/generative-ai-top-startups-valuation"
+],
+[
+"New Market Pitch — AI voice agents funding analysis",
+"https://newmarketpitch.com/blogs/news/ai-voice-agents-funding-analysis"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Voice, speech and music",
+"group": "generative",
+"old_layer": "compute",
+"tier": "growth",
+"region": "us",
+"news": [],
+"val_usd": null,
+"round_ym": "2025-10",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-hume-ai",
+"name": "Hume AI",
+"layer": "gen_audio",
+"hq": "New York, NY",
+"us": true,
+"round": "$50M Series B · Mar 2024",
+"valuation": "—",
+"investors_raw": "—",
+"desc": "Emotionally expressive voice AI models.",
+"status": "c",
+"status_label": "Closed round",
+"website": "hume.ai",
+"stage": "early",
+"stage_label": "Series A–B",
+"profile": {},
+"sources": [
+[
+"New Market Pitch — Most valuable AI voice agent startups",
+"https://newmarketpitch.com/blogs/news/ai-voice-agents-top-startups-valuation"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Voice, speech and music",
+"group": "generative",
+"old_layer": "compute",
+"tier": "early",
+"region": "us",
+"news": [],
+"val_usd": null,
+"round_ym": "2024-03",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-deepgram",
+"name": "Deepgram",
+"layer": "gen_audio",
+"hq": "San Francisco, CA",
+"us": true,
+"round": "$130M Series C · Q1 2026",
+"valuation": "$1.3B (Jan 2026)",
+"investors_raw": "—",
+"desc": "Speech recognition and voice AI infrastructure for developers and voice agents.",
+"status": "c",
+"status_label": "Closed round",
+"website": "deepgram.com",
+"stage": "late",
+"stage_label": "Series C+ / growth",
+"profile": {},
+"sources": [
+[
+"CallSphere — Voice AI funding rounds Q1 2026",
+"https://callsphere.ai/blog/vw9c-voice-ai-funding-rounds-q1-2026-real-dollar-amounts"
+],
+[
+"New Market Pitch — Most valuable AI voice agent startups",
+"https://newmarketpitch.com/blogs/news/ai-voice-agents-top-startups-valuation"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Voice, speech and music",
+"group": "generative",
+"old_layer": "compute",
+"tier": "growth",
+"region": "us",
+"news": [],
+"val_usd": 1300000000.0,
+"round_ym": null,
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-higgsfield-ai",
+"name": "Higgsfield AI",
+"layer": "gen_video",
+"hq": "San Francisco, CA",
+"us": true,
+"round": "Series B extension · Oct 2026",
+"valuation": "$5.4B (Aug 2026)",
+"investors_raw": "—",
+"desc": "Cinematic AI video and image generation platform founded by former Snap AI chief Alex Mashrabov.",
+"status": "c",
+"status_label": "Closed round",
+"website": "higgsfield.ai",
+"stage": "late",
+"stage_label": "Series C+ / growth",
+"profile": {},
+"sources": [
+[
+"Wikipedia — Higgsfield AI",
+"https://en.wikipedia.org/wiki/Higgsfield_AI"
+],
+[
+"New Market Pitch — Most valuable AI video generation startups",
+"https://newmarketpitch.com/blogs/news/ai-video-generation-top-startups-valuation"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Video generation",
+"group": "generative",
+"old_layer": "compute",
+"tier": "growth",
+"region": "us",
+"founders": [],
+"founded": 2023,
+"news": [],
+"val_usd": 5400000000.0,
+"round_ym": "2026-10",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-synthesia",
+"name": "Synthesia",
+"layer": "gen_video",
+"hq": "London, UK",
+"us": false,
+"round": "$200M Series E · Jan 2026 (GV lead)",
+"valuation": "$4B (Jan 2026)",
+"investors_raw": "GV (lead)",
+"desc": "Enterprise AI avatar video for training, sales and internal communication.",
+"status": "c",
+"status_label": "Closed round",
+"website": "synthesia.io",
+"stage": "late",
+"stage_label": "Series C+ / growth",
+"profile": {},
+"sources": [
+[
+"Mean CEO — AI video startup statistics",
+"https://blog.mean.ceo/ai-video-startup-statistics/"
+],
+[
+"Free AI Video Hub — AI video market size 2026",
+"https://www.freeaivideohub.com/ai-video-market-size-2026"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Video generation",
+"group": "generative",
+"old_layer": "compute",
+"tier": "growth",
+"region": "eu",
+"news": [],
+"val_usd": 4000000000.0,
+"round_ym": "2026-01",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-heygen",
+"name": "HeyGen",
+"layer": "gen_video",
+"hq": "Los Angeles, CA",
+"us": true,
+"round": "$60M Series A",
+"valuation": "—",
+"investors_raw": "—",
+"desc": "AI avatar video that turns a photo or clip into a speaking digital presenter in many languages.",
+"status": "c",
+"status_label": "Closed round",
+"website": "heygen.com",
+"stage": "early",
+"stage_label": "Series A–B",
+"profile": {},
+"sources": [
+[
+"Bot Memo — Top AI video generation startups",
+"https://botmemo.com/top-ai-video-generation-startups"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Video generation",
+"group": "generative",
+"old_layer": "compute",
+"tier": "early",
+"region": "us",
+"news": [],
+"val_usd": null,
+"round_ym": null,
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-moonvalley",
+"name": "Moonvalley",
+"layer": "gen_video",
+"hq": "Toronto, Canada",
+"us": false,
+"round": "$84M Series B · Jul 2025 (General Catalyst lead)",
+"valuation": "—",
+"investors_raw": "General Catalyst (lead)",
+"desc": "Generative video foundation models trained on licensed data for professional production.",
+"status": "c",
+"status_label": "Closed round",
+"website": "moonvalley.com",
+"stage": "late",
+"stage_label": "Series C+ / growth",
+"profile": {},
+"sources": [
+[
+"Bot Memo — Top AI video generation startups",
+"https://botmemo.com/top-ai-video-generation-startups"
+],
+[
+"New Market Pitch — AI video generation fundraising",
+"https://newmarketpitch.com/blogs/news/ai-video-generation-top-startups-fundraising"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Video generation",
+"group": "generative",
+"old_layer": "compute",
+"tier": "growth",
+"region": "other",
+"news": [],
+"val_usd": null,
+"round_ym": "2025-07",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-pika",
+"name": "Pika",
+"layer": "gen_video",
+"hq": "Palo Alto, CA",
+"us": true,
+"round": "$80M Series B · Jun 2024",
+"valuation": "—",
+"investors_raw": "—",
+"desc": "AI video generation and effects for creators.",
+"status": "c",
+"status_label": "Closed round",
+"website": "pika.art",
+"stage": "early",
+"stage_label": "Series A–B",
+"profile": {},
+"sources": [
+[
+"New Market Pitch — AI video generation fundraising",
+"https://newmarketpitch.com/blogs/news/ai-video-generation-top-startups-fundraising"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Video generation",
+"group": "generative",
+"old_layer": "compute",
+"tier": "early",
+"region": "us",
+"founders": [],
+"founded": 2023,
+"news": [],
+"val_usd": null,
+"round_ym": "2024-06",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-lightricks",
+"name": "Lightricks",
+"layer": "gen_video",
+"hq": "Jerusalem, Israel",
+"us": false,
+"round": "—",
+"valuation": "$1.8B (latest round, LeadWave)",
+"investors_raw": "—",
+"desc": "Creative apps and the open LTX video generation models.",
+"status": "c",
+"status_label": "Closed round",
+"website": "lightricks.com",
+"stage": "late",
+"stage_label": "Series C+ / growth",
+"profile": {},
+"sources": [
+[
+"LeadWave — Top AI video companies, November 2026",
+"https://getleadwave.io/ai-video-companies"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Video generation",
+"group": "generative",
+"old_layer": "compute",
+"tier": "growth",
+"region": "il",
+"news": [],
+"val_usd": 1800000000.0,
+"round_ym": null,
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-stability-ai",
+"name": "Stability AI",
+"layer": "gen_image",
+"hq": "London, UK",
+"us": false,
+"round": "Series B · Aug 2026 (Tracxn)",
+"valuation": "—",
+"investors_raw": "—",
+"desc": "Open image, video and audio generation models, the original Stable Diffusion developer.",
+"status": "c",
+"status_label": "Closed round",
+"website": "stability.ai",
+"stage": "late",
+"stage_label": "Series C+ / growth",
+"profile": {},
+"sources": [
+[
+"Tracxn — AI image generation sector",
+"https://tracxn.com/d/trending-business-models/startups-in-ai-image-generation/__MO-7My74Hsc-pVTsqvWnfcHTLMwbCS-5HApfbA4cezo"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Image and design generation",
+"group": "generative",
+"old_layer": "compute",
+"tier": "growth",
+"region": "eu",
+"founders": [],
+"founded": 2019,
+"news": [],
+"val_usd": null,
+"round_ym": "2026-08",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-midjourney",
+"name": "Midjourney",
+"layer": "gen_image",
+"hq": "San Francisco, CA",
+"us": true,
+"round": "Self-funded",
+"valuation": "—",
+"investors_raw": "—",
+"desc": "Independent, community-funded lab behind the Midjourney image and video generator, sold by subscription.",
+"status": "c",
+"status_label": "Closed round",
+"website": "midjourney.com",
+"stage": "undisc",
+"stage_label": "Undisclosed",
+"profile": {},
+"sources": [
+[
+"AI Startups — Top image generation startups 2026",
+"https://www.ai-startups.pro/top/image_generation/"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Image and design generation",
+"group": "generative",
+"old_layer": "compute",
+"tier": "other",
+"region": "us",
+"founders": [],
+"founded": 2021,
+"news": [],
+"val_usd": null,
+"round_ym": null,
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-krea",
+"name": "Krea",
+"layer": "gen_image",
+"hq": "San Francisco, CA",
+"us": true,
+"round": "$83M raised in total",
+"valuation": "—",
+"investors_raw": "—",
+"desc": "AI design suite that brings many image and video models into one creative tool.",
+"status": "c",
+"status_label": "Closed round",
+"website": "krea.ai",
+"stage": "early",
+"stage_label": "Series A–B",
+"profile": {},
+"sources": [
+[
+"AI Startups — Top image generation startups 2026",
+"https://www.ai-startups.pro/top/image_generation/"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Image and design generation",
+"group": "generative",
+"old_layer": "compute",
+"tier": "early",
+"region": "us",
+"news": [],
+"val_usd": null,
+"round_ym": null,
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
+},
+{
+"id": "c-ideogram",
+"name": "Ideogram",
+"layer": "gen_image",
+"hq": "Toronto, Canada",
+"us": true,
+"round": "$80M Series A · Feb 2024 (Andreessen Horowitz, Index Ventures)",
+"valuation": "—",
+"investors_raw": "Andreessen Horowitz (lead), Index Ventures",
+"desc": "Image generation known for accurate text inside images.",
+"status": "c",
+"status_label": "Closed round",
+"website": "ideogram.ai",
+"stage": "early",
+"stage_label": "Series A–B",
+"profile": {},
+"sources": [
+[
+"New Market Pitch — AI creative tools fundraising",
+"https://newmarketpitch.com/blogs/news/ai-creative-tools-top-startups-fundraising"
+]
+],
+"tags": [],
+"verify": "S",
+"audit_note": "",
+"std": "Image and design generation",
+"group": "generative",
+"old_layer": "compute",
+"tier": "early",
+"region": "us",
+"news": [],
+"val_usd": null,
+"round_ym": "2024-02",
+"activity": {
+"n30": 0,
+"n90": 0,
+"deals90": 0,
+"score": 0
+}
 }
 ],
 "investors": [
@@ -71255,7 +72173,8 @@
 },
 "groups": {
 "semis": 3,
-"models": 2,
+"models": 1,
+"generative": 1,
 "machines": 5,
 "compute": 2
 },
@@ -71605,10 +72524,11 @@
 "listed": 1
 },
 "groups": {
-"models": 9,
+"models": 8,
 "machines": 8,
 "energy": 1,
-"semis": 1
+"semis": 1,
+"generative": 1
 },
 "regions": {
 "us": 15,
@@ -71893,28 +72813,29 @@
 "id": "i-andreessen-horowitz-a16z",
 "name": "Andreessen Horowitz (a16z)",
 "kind": "fund",
-"deals": 24,
-"leads": 7,
+"deals": 26,
+"leads": 8,
 "note": "",
 "note_src": "",
 "profile": {
-"n": 24,
-"leads": 7,
-"lead_rate": 0.29,
+"n": 26,
+"leads": 8,
+"lead_rate": 0.31,
 "tiers": {
-"early": 5,
+"early": 6,
 "other": 1,
-"growth": 17,
+"growth": 18,
 "listed": 1
 },
 "groups": {
-"models": 14,
+"models": 11,
 "machines": 8,
 "energy": 1,
+"generative": 5,
 "semis": 1
 },
 "regions": {
-"us": 21,
+"us": 23,
 "eu": 3
 },
 "median_val": 15500000000.0,
@@ -72075,26 +72996,27 @@
 "id": "i-hf0",
 "name": "HF0",
 "kind": "fund",
-"deals": 1,
+"deals": 2,
 "leads": 0,
 "note": "",
 "note_src": "",
 "profile": {
-"n": 1,
+"n": 2,
 "leads": 0,
 "lead_rate": 0.0,
 "tiers": {
-"early": 1
+"early": 2
 },
 "groups": {
-"models": 1
+"models": 1,
+"generative": 1
 },
 "regions": {
-"us": 1
+"us": 2
 },
-"median_val": null,
+"median_val": 208000000.0,
 "labels": [
-"Generalist"
+"Early-stage"
 ]
 }
 },
@@ -72459,14 +73381,15 @@
 "growth": 1
 },
 "groups": {
-"models": 2
+"models": 1,
+"generative": 1
 },
 "regions": {
 "us": 2
 },
 "median_val": null,
 "labels": [
-"AI models, agents and software specialist"
+"Generalist"
 ]
 }
 },
@@ -72582,28 +73505,30 @@
 "id": "i-gv",
 "name": "GV",
 "kind": "fund",
-"deals": 6,
-"leads": 2,
+"deals": 7,
+"leads": 3,
 "note": "",
 "note_src": "",
 "profile": {
-"n": 6,
-"leads": 2,
-"lead_rate": 0.33,
+"n": 7,
+"leads": 3,
+"lead_rate": 0.43,
 "tiers": {
 "early": 2,
 "listed": 1,
-"growth": 3
+"growth": 4
 },
 "groups": {
 "models": 4,
 "machines": 1,
-"compute": 1
+"compute": 1,
+"generative": 1
 },
 "regions": {
-"us": 6
+"us": 6,
+"eu": 1
 },
-"median_val": 30000000000.0,
+"median_val": 4400000000.0,
 "labels": [
 "Corporate strategic",
 "Cross-stack"
@@ -72792,7 +73717,7 @@
 "growth": 3
 },
 "groups": {
-"models": 1,
+"generative": 1,
 "machines": 1,
 "semis": 1
 },
@@ -72824,15 +73749,15 @@
 "growth": 2
 },
 "groups": {
-"models": 2
+"generative": 1,
+"models": 1
 },
 "regions": {
 "us": 2
 },
 "median_val": 5300000000.0,
 "labels": [
-"Growth-stage",
-"AI models, agents and software specialist"
+"Growth-stage"
 ]
 }
 },
@@ -73092,7 +74017,8 @@
 "growth": 2
 },
 "groups": {
-"models": 2,
+"models": 1,
+"generative": 1,
 "machines": 1
 },
 "regions": {
@@ -73101,7 +74027,8 @@
 },
 "median_val": 3250000000.0,
 "labels": [
-"Growth-stage"
+"Growth-stage",
+"Cross-stack"
 ]
 }
 },
@@ -73316,26 +74243,27 @@
 "id": "i-kleiner-perkins",
 "name": "Kleiner Perkins",
 "kind": "fund",
-"deals": 10,
-"leads": 3,
+"deals": 11,
+"leads": 4,
 "note": "",
 "note_src": "",
 "profile": {
-"n": 10,
-"leads": 3,
-"lead_rate": 0.3,
+"n": 11,
+"leads": 4,
+"lead_rate": 0.36,
 "tiers": {
 "growth": 7,
-"early": 2,
+"early": 3,
 "listed": 1
 },
 "groups": {
 "models": 4,
 "machines": 5,
-"semis": 1
+"semis": 1,
+"generative": 1
 },
 "regions": {
-"us": 9,
+"us": 10,
 "other": 1
 },
 "median_val": 15000000000.0,
@@ -73349,26 +74277,28 @@
 "id": "i-general-catalyst",
 "name": "General Catalyst",
 "kind": "fund",
-"deals": 9,
-"leads": 2,
+"deals": 10,
+"leads": 3,
 "note": "",
 "note_src": "",
 "profile": {
-"n": 9,
-"leads": 2,
-"lead_rate": 0.22,
+"n": 10,
+"leads": 3,
+"lead_rate": 0.3,
 "tiers": {
-"growth": 8,
+"growth": 9,
 "early": 1
 },
 "groups": {
-"models": 5,
+"models": 4,
 "machines": 3,
-"compute": 1
+"compute": 1,
+"generative": 2
 },
 "regions": {
 "us": 7,
-"eu": 2
+"eu": 2,
+"other": 1
 },
 "median_val": 7200000000.0,
 "labels": [
@@ -73539,9 +74469,10 @@
 "listed": 2
 },
 "groups": {
-"models": 3,
+"models": 2,
 "machines": 7,
-"semis": 2
+"semis": 2,
+"generative": 1
 },
 "regions": {
 "eu": 2,
@@ -74100,29 +75031,32 @@
 "id": "i-index-ventures",
 "name": "Index Ventures",
 "kind": "fund",
-"deals": 3,
+"deals": 4,
 "leads": 2,
 "note": "",
 "note_src": "",
 "profile": {
-"n": 3,
+"n": 4,
 "leads": 2,
-"lead_rate": 0.67,
+"lead_rate": 0.5,
 "tiers": {
-"growth": 3
+"growth": 3,
+"early": 1
 },
 "groups": {
 "machines": 1,
-"models": 2
+"models": 2,
+"generative": 1
 },
 "regions": {
-"us": 2,
+"us": 3,
 "eu": 1
 },
 "median_val": 4500000000.0,
 "labels": [
 "Leads rounds",
-"Growth-stage"
+"Growth-stage",
+"Cross-stack"
 ]
 }
 },
@@ -74145,9 +75079,10 @@
 "groups": {
 "machines": 3,
 "energy": 1,
-"models": 2,
+"models": 1,
 "semis": 1,
 "compute": 1,
+"generative": 1,
 "materials": 1
 },
 "regions": {
@@ -74709,7 +75644,8 @@
 },
 "groups": {
 "machines": 3,
-"models": 5
+"models": 4,
+"generative": 1
 },
 "regions": {
 "us": 2,
@@ -74720,7 +75656,8 @@
 "median_val": 3250000000.0,
 "labels": [
 "Corporate strategic",
-"Growth-stage"
+"Growth-stage",
+"Cross-stack"
 ]
 }
 },
@@ -77811,7 +78748,8 @@
 "listed": 1
 },
 "groups": {
-"models": 2,
+"models": 1,
+"generative": 1,
 "semis": 1
 },
 "regions": {
@@ -77820,7 +78758,8 @@
 "median_val": 18000000000.0,
 "labels": [
 "Corporate strategic",
-"Growth-stage"
+"Growth-stage",
+"Cross-stack"
 ]
 }
 },
@@ -77927,7 +78866,8 @@
 "listed": 1
 },
 "groups": {
-"models": 2,
+"models": 1,
+"generative": 1,
 "semis": 1
 },
 "regions": {
@@ -77935,7 +78875,8 @@
 },
 "median_val": 18000000000.0,
 "labels": [
-"Growth-stage"
+"Growth-stage",
+"Cross-stack"
 ]
 }
 },
@@ -77986,7 +78927,7 @@
 },
 "groups": {
 "machines": 1,
-"models": 1
+"generative": 1
 },
 "regions": {
 "cn": 1,
@@ -79960,7 +80901,8 @@
 },
 "groups": {
 "machines": 1,
-"models": 2
+"models": 1,
+"generative": 1
 },
 "regions": {
 "cn": 1,
@@ -79969,7 +80911,8 @@
 },
 "median_val": 22000000000.0,
 "labels": [
-"Growth-stage"
+"Growth-stage",
+"Cross-stack"
 ]
 }
 },
@@ -81201,7 +82144,7 @@
 },
 "groups": {
 "machines": 3,
-"models": 1
+"generative": 1
 },
 "regions": {
 "cn": 4
@@ -82633,7 +83576,7 @@
 "growth": 1
 },
 "groups": {
-"models": 1
+"generative": 1
 },
 "regions": {
 "cn": 1
@@ -82660,7 +83603,7 @@
 "growth": 1
 },
 "groups": {
-"models": 1
+"generative": 1
 },
 "regions": {
 "cn": 1
@@ -86189,8 +87132,9 @@
 },
 "groups": {
 "energy": 1,
-"models": 6,
+"models": 5,
 "semis": 2,
+"generative": 1,
 "machines": 3
 },
 "regions": {
@@ -86523,7 +87467,7 @@
 },
 "groups": {
 "energy": 1,
-"models": 1,
+"generative": 1,
 "machines": 1
 },
 "regions": {
@@ -86995,9 +87939,10 @@
 "early": 2
 },
 "groups": {
-"models": 2,
+"models": 1,
 "machines": 2,
-"semis": 1
+"semis": 1,
+"generative": 1
 },
 "regions": {
 "us": 4,
@@ -87243,7 +88188,8 @@
 "growth": 3
 },
 "groups": {
-"models": 2,
+"models": 1,
+"generative": 1,
 "machines": 1
 },
 "regions": {
@@ -87252,7 +88198,8 @@
 },
 "median_val": 18000000000.0,
 "labels": [
-"Growth-stage"
+"Growth-stage",
+"Cross-stack"
 ]
 }
 },
@@ -91223,7 +92170,7 @@
 },
 "groups": {
 "semis": 1,
-"models": 1
+"generative": 1
 },
 "regions": {
 "us": 1,
@@ -93493,7 +94440,7 @@
 "growth": 1
 },
 "groups": {
-"models": 1
+"generative": 1
 },
 "regions": {
 "eu": 1
@@ -93520,7 +94467,7 @@
 "growth": 1
 },
 "groups": {
-"models": 1
+"generative": 1
 },
 "regions": {
 "eu": 1
@@ -93547,7 +94494,7 @@
 "growth": 1
 },
 "groups": {
-"models": 1
+"generative": 1
 },
 "regions": {
 "eu": 1
@@ -93574,15 +94521,15 @@
 "growth": 2
 },
 "groups": {
-"models": 2
+"generative": 1,
+"models": 1
 },
 "regions": {
 "eu": 2
 },
 "median_val": 22000000000.0,
 "labels": [
-"Growth-stage",
-"AI models, agents and software specialist"
+"Growth-stage"
 ]
 }
 },
@@ -93710,7 +94657,7 @@
 "growth": 1
 },
 "groups": {
-"models": 1
+"generative": 1
 },
 "regions": {
 "eu": 1
@@ -93737,7 +94684,7 @@
 "growth": 1
 },
 "groups": {
-"models": 1
+"generative": 1
 },
 "regions": {
 "eu": 1
@@ -93764,7 +94711,7 @@
 "growth": 1
 },
 "groups": {
-"models": 1
+"generative": 1
 },
 "regions": {
 "eu": 1
@@ -93791,7 +94738,7 @@
 "growth": 1
 },
 "groups": {
-"models": 1
+"generative": 1
 },
 "regions": {
 "eu": 1
@@ -93818,7 +94765,7 @@
 "growth": 1
 },
 "groups": {
-"models": 1
+"generative": 1
 },
 "regions": {
 "eu": 1
@@ -93845,7 +94792,7 @@
 "growth": 1
 },
 "groups": {
-"models": 1
+"generative": 1
 },
 "regions": {
 "eu": 1
@@ -93872,7 +94819,7 @@
 "growth": 1
 },
 "groups": {
-"models": 1
+"generative": 1
 },
 "regions": {
 "eu": 1
@@ -94088,7 +95035,8 @@
 "growth": 3
 },
 "groups": {
-"models": 2,
+"models": 1,
+"generative": 1,
 "machines": 1
 },
 "regions": {
@@ -94097,7 +95045,8 @@
 },
 "median_val": 18000000000.0,
 "labels": [
-"Growth-stage"
+"Growth-stage",
+"Cross-stack"
 ]
 }
 },
@@ -94663,7 +95612,7 @@
 },
 "groups": {
 "energy": 1,
-"models": 1,
+"generative": 1,
 "machines": 1
 },
 "regions": {
@@ -99146,6 +100095,87 @@
 "other": 1
 },
 "median_val": null,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-359-capital",
+"name": "359 Capital",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"generative": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 208000000.0,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-carya-venture-partners",
+"name": "Carya Venture Partners",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"generative": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 208000000.0,
+"labels": [
+"Generalist"
+]
+}
+},
+{
+"id": "i-bayhouse-capital",
+"name": "Bayhouse Capital",
+"kind": "fund",
+"deals": 1,
+"leads": 0,
+"note": "",
+"note_src": "",
+"profile": {
+"n": 1,
+"leads": 0,
+"lead_rate": 0.0,
+"tiers": {
+"early": 1
+},
+"groups": {
+"generative": 1
+},
+"regions": {
+"us": 1
+},
+"median_val": 208000000.0,
 "labels": [
 "Generalist"
 ]
@@ -111451,6 +112481,76 @@
 "note": "named as lead in round text"
 },
 {
+"s": "i-359-capital",
+"t": "c-fish-audio",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-carya-venture-partners",
+"t": "c-fish-audio",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-hf0",
+"t": "c-fish-audio",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-bayhouse-capital",
+"t": "c-fish-audio",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-kleiner-perkins",
+"t": "c-cartesia",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-andreessen-horowitz-a16z",
+"t": "c-sesame",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
+"s": "i-gv",
+"t": "c-synthesia",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-general-catalyst",
+"t": "c-moonvalley",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-andreessen-horowitz-a16z",
+"t": "c-ideogram",
+"type": "lead",
+"talks": false,
+"note": "lead"
+},
+{
+"s": "i-index-ventures",
+"t": "c-ideogram",
+"type": "invest",
+"talks": false,
+"note": ""
+},
+{
 "s": "k-microchip",
 "t": "c-hailo",
 "type": "acquired",
@@ -119059,6 +120159,74 @@
 [
 "TechCrunch — Ati Motors raises $20M as India's robotics industry grows (2025-01-22)",
 "https://techcrunch.com/2025/01/22/ati-motors-raises-20m-as-indias-robotics-industry-grows/"
+],
+[
+"TechCrunch — Fish Audio raises $50M seed (2026-07-28)",
+"https://techcrunch.com/2026/07/28/fish-audio-raises-50m-seed-to-build-ai-voice-models-for-creators-and-enterprises"
+],
+[
+"Dealroom — Fish Audio",
+"https://dealroom.co/companies/fish-audio/"
+],
+[
+"Landbase — Creative AI startups hiring fastest in 2026",
+"https://www.landbase.com/blog/voice-video-creative-ai-startups-2026"
+],
+[
+"New Market Pitch — AI voice agents funding analysis",
+"https://newmarketpitch.com/blogs/news/ai-voice-agents-funding-analysis"
+],
+[
+"New Market Pitch — Most valuable generative AI startups",
+"https://newmarketpitch.com/blogs/news/generative-ai-top-startups-valuation"
+],
+[
+"New Market Pitch — Most valuable AI voice agent startups",
+"https://newmarketpitch.com/blogs/news/ai-voice-agents-top-startups-valuation"
+],
+[
+"CallSphere — Voice AI funding rounds Q1 2026",
+"https://callsphere.ai/blog/vw9c-voice-ai-funding-rounds-q1-2026-real-dollar-amounts"
+],
+[
+"Wikipedia — Higgsfield AI",
+"https://en.wikipedia.org/wiki/Higgsfield_AI"
+],
+[
+"New Market Pitch — Most valuable AI video generation startups",
+"https://newmarketpitch.com/blogs/news/ai-video-generation-top-startups-valuation"
+],
+[
+"Mean CEO — AI video startup statistics",
+"https://blog.mean.ceo/ai-video-startup-statistics/"
+],
+[
+"Free AI Video Hub — AI video market size 2026",
+"https://www.freeaivideohub.com/ai-video-market-size-2026"
+],
+[
+"Bot Memo — Top AI video generation startups",
+"https://botmemo.com/top-ai-video-generation-startups"
+],
+[
+"New Market Pitch — AI video generation fundraising",
+"https://newmarketpitch.com/blogs/news/ai-video-generation-top-startups-fundraising"
+],
+[
+"LeadWave — Top AI video companies, November 2026",
+"https://getleadwave.io/ai-video-companies"
+],
+[
+"Tracxn — AI image generation sector",
+"https://tracxn.com/d/trending-business-models/startups-in-ai-image-generation/__MO-7My74Hsc-pVTsqvWnfcHTLMwbCS-5HApfbA4cezo"
+],
+[
+"AI Startups — Top image generation startups 2026",
+"https://www.ai-startups.pro/top/image_generation/"
+],
+[
+"New Market Pitch — AI creative tools fundraising",
+"https://newmarketpitch.com/blogs/news/ai-creative-tools-top-startups-fundraising"
 ]
 ],
 "rdoverview": {

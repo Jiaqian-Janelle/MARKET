@@ -33,7 +33,7 @@ LAYERS = [
 GROUPS = [('infra', 'Infrastructure'), ('supply', 'Hardware supply chain'), ('intel', 'Intelligence & software'), ('robots', 'Robots'), ('eco', 'Ecosystem')]
 sys.path.insert(0, str(ROOT / 'data' / 'source'))
 import additions as AD
-NEW_IND = {}
+NEW_IND = {'Runway': 'gen_video', 'ElevenLabs': 'gen_audio', 'Black Forest Labs': 'gen_image'}
 for c in D['CO']:
     c[1] = AD.RECLASS.get(c[0], AD.LAYER_MAP.get(c[1], c[1]))
     if c[0] in AD.EXTRA_INVESTORS:

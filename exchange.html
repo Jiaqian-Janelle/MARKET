@@ -46,7 +46,7 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 .sym{font-weight:700;letter-spacing:.04em}
 .dot{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:8px;vertical-align:middle}
 .g-models{background:#5aa9ff}.g-machines{background:#34d399}.g-semis{background:#f2b705}.g-compute{background:#a78bfa}
-.g-energy{background:#fb923c}.g-materials{background:#f472b6}.g-ecosystem{background:#64748b}
+.g-energy{background:#fb923c}.g-materials{background:#f472b6}.g-ecosystem{background:#64748b}.g-generative{background:#ff9f43}
 .price{font-size:15px;font-weight:600}
 .spark{width:88px;height:24px;vertical-align:middle}
 .flash-up{background:#0b2a1a!important}.flash-dn{background:#2a1010!important}
@@ -326,9 +326,10 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 </div>
 
 <div id="view-battle" class="hide">
-  <div class="card house" id="house"><h2>House model vs textbook strategies · real prices <span style="color:var(--mut);text-transform:none;letter-spacing:0;font-weight:500" id="house-meta"></span></h2>
+  <div class="card house" id="house"><h2>House model vs standard strategies · real prices <span style="color:var(--mut);text-transform:none;letter-spacing:0;font-weight:500" id="house-meta"></span></h2>
     <div class="htbl"><table class="lb"><thead><tr><th>Strategy</th><th>1D</th><th>1W</th><th>1M</th><th>3M</th><th>Total</th><th>CAGR</th><th>Vol</th><th>Sharpe</th><th>Max DD</th><th>Up days</th><th>Best month</th><th>Worst month</th></tr></thead><tbody id="house-lb"></tbody></table></div>
     <div class="hleg" id="house-leg"></div>
+    <div class="hlab" style="padding:8px 12px 0">Public strategies running with real money · factor and theme ETFs, live quotes by TradingView</div><div id="house-etf" style="min-height:72px;padding:0 12px"></div>
     <div class="hgrid3"><div><div class="hlab">Value, rebased to 1</div><svg id="house-nav" viewBox="0 0 400 200" preserveAspectRatio="none" role="img" aria-label="Strategy values"></svg></div>
       <div><div class="hlab">Drawdown from the running peak</div><svg id="house-dd" viewBox="0 0 400 200" preserveAspectRatio="none" role="img" aria-label="Strategy drawdowns"></svg></div>
       <div><div class="hlab">Rolling 3-month Sharpe</div><svg id="house-rs" viewBox="0 0 400 200" preserveAspectRatio="none" role="img" aria-label="Rolling Sharpe"></svg></div></div>
@@ -368,7 +369,7 @@ const sign=x=>x>0?'+':'';
 let g_spare=null;
 function gauss(){ if(g_spare!=null){const s=g_spare;g_spare=null;return s;} let u=0,v=0;while(!u)u=Math.random();while(!v)v=Math.random();const m=Math.sqrt(-2*Math.log(u));g_spare=m*Math.sin(2*Math.PI*v);return m*Math.cos(2*Math.PI*v);}
 
-const CAPINT={compute:1.0,energy:1.0,materials:0.9,semis:0.85,machines:0.8,models:0.35,ecosystem:0.5};
+const CAPINT={compute:1.0,energy:1.0,materials:0.9,semis:0.85,machines:0.8,models:0.35,generative:0.4,ecosystem:0.5};
 const SEG = EX.segments.map(s=>({...s, base:s.temp, target:s.temp, disp:s.temp, prev:s.temp, hist:Array(40).fill(s.temp), sig2:0.25, ret:0}));
 // factor betas
 const lv=SEG.map(s=>Math.log10(s.med||3e8)), lmin=Math.min(...lv), lmax=Math.max(...lv);
@@ -606,12 +607,13 @@ function renderCompareAll(){const regs=Object.keys(SCEN),firms=FIRMS.filter(f=>f
     +`<tr style="opacity:.55"><td class="sym">★ Our model <span style="color:var(--mut);font-weight:400">· coming</span></td><td colspan="${3+regs.length}" style="text-align:left;color:var(--mut)">benchmarked here for all-weather consistency once live</td></tr>`;
 }
 let HOUSE=null;
-const HC={'House model':'var(--acc)','Momentum':'#f2a623','Short-term reversal':'#b38cff','Low volatility':'#3ecf8e','Equal weight':'#7a8ea3'};
+const HC={'House model':'var(--acc)','Momentum':'#f2a623','Short-term reversal':'#b38cff','Low volatility':'#3ecf8e','Risk parity':'#ff8fb1','Trend + vol target':'#4dd0e1','Multi-factor long-short':'#c0ca33','Regime switch':'#ff7043','Equal weight':'#7a8ea3'};
 function renderHouse(){const d=HOUSE,box=document.getElementById('house');if(!d){box.style.display='none';return;}
   const S=d.strategies,names=Object.keys(S),pc=v=>v==null?'—':(v>=0?'+':'')+(v*100).toFixed(1)+'%',cl=v=>v==null?'':v>=0?'pos':'neg';
   document.getElementById('house-meta').textContent=`· out of sample ${d.start} to ${d.as_of} · ${d.universe} US-listed companies · same simulated exchange for all`;
   document.getElementById('house-lb').innerHTML=names.map(n=>{const x=S[n];return `<tr class="${n==='House model'?'me':''}"><td><i style="display:inline-block;width:10px;height:3px;margin-right:6px;vertical-align:middle;background:${HC[n]}"></i>${esc(n)}</td>`+
     [x.r1d,x.r1w,x.r1m,x.r3m,x.total,x.cagr].map(v=>`<td class="${cl(v)}">${pc(v)}</td>`).join('')+`<td>${(x.vol*100).toFixed(1)}%</td><td>${x.sharpe.toFixed(2)}</td><td class="neg">${pc(x.maxdd)}</td><td>${(x.win_days*100).toFixed(0)}%</td><td class="pos">${pc(x.best_month)}</td><td class="neg">${pc(x.worst_month)}</td></tr>`;}).join('');
+  const ef=document.getElementById('house-etf');if(ef&&!ef.dataset.done){ef.dataset.done='1';tvWidget(ef,'tickers',{symbols:[{proName:'BATS:MTUM',title:'Momentum factor (MTUM)'},{proName:'BATS:USMV',title:'Minimum volatility (USMV)'},{proName:'BATS:QUAL',title:'Quality factor (QUAL)'},{proName:'BATS:VLUE',title:'Value factor (VLUE)'},{proName:'NASDAQ:BOTZ',title:'Robotics & AI (BOTZ)'},{proName:'AMEX:ROBO',title:'Robotics (ROBO)'},{proName:'NASDAQ:SOXX',title:'Semiconductors (SOXX)'}],isTransparent:true,showSymbolLogo:true,colorTheme:'dark',locale:'en'});}
   document.getElementById('house-leg').innerHTML=names.map(n=>`<span><i style="background:${HC[n]}"></i>${esc(n)}</span>`).join('');
   const W=400,Hh=200,p=8,N=d.dates.length-1,x=i=>p+i/N*(W-2*p);
   const chart=(id,key,ref,fmt)=>{const all=names.flatMap(n=>S[n][key].filter(v=>v!=null)),lo=Math.min(...all,ref),hi=Math.max(...all,ref),y=v=>Hh-p-(v-lo)/((hi-lo)||1)*(Hh-2*p);
@@ -641,7 +643,7 @@ function runAndRenderBattle(){renderHouse();
 
 // ========== TRADE TERMINAL (instrument level) ==========
 const tvSym=k=>(k||'').split('·')[0].split(',')[0].trim();
-const SECNAME={models:'AI models',machines:'Robotics',semis:'Semis',compute:'Compute',energy:'Energy',materials:'Materials',ecosystem:'Ecosystem'};
+const SECNAME={models:'AI models',generative:'Generative media',machines:'Robotics',semis:'Semis',compute:'Compute',energy:'Energy',materials:'Materials',ecosystem:'Ecosystem'};
 const fUSD=v=>v==null?'—':v>=1e12?'$'+(v/1e12).toFixed(2)+'T':v>=1e9?'$'+(v/1e9).toFixed(1)+'B':v>=1e6?'$'+(v/1e6).toFixed(0)+'M':'$'+Math.round(v).toLocaleString();
 function tickerOf(name,used){let b=(name.replace(/[^A-Za-z ]/g,' ').trim().split(/\s+/).map(w=>w[0]).join('')||name.slice(0,3)).toUpperCase().slice(0,4);if(b.length<2)b=(name.replace(/[^A-Za-z]/g,'').toUpperCase()+'XX').slice(0,3);let s=b,i=1;while(used.has(s)){s=b.slice(0,3)+i;i++;}used.add(s);return s;}
 const TINST=(()=>{const u=new Set();const pv=EX.companies.filter(c=>c.v&&!c.tkr).slice(0,120),ls=EX.companies.filter(c=>c.tkr&&!c.parent);return ls.concat(pv).map(c=>{const fair=c.v?clamp(10+8*Math.log10(c.v/1e8),5,800):100;
@@ -904,7 +906,7 @@ renderBench();
 }
 
 function buildEX(field, atlas){
-  const SYM={models:'AIM',machines:'ROB',semis:'SEM',compute:'CMP',energy:'PWR',materials:'MAT',ecosystem:'ECO'};
+  const SYM={models:'AIM',generative:'GEN',machines:'ROB',semis:'SEM',compute:'CMP',energy:'PWR',materials:'MAT',ecosystem:'ECO'};
   const segs=Object.entries(field.segments||{}).map(([g,s])=>({id:g,sym:SYM[g]||g.slice(0,3).toUpperCase(),label:s.label,temp:s.temperature,share:+(((s.val_share||0)*100).toFixed(1)),cos:s.companies,priced:s.priced,med:s.val_median_usd,fresh:Math.round((s.fresh12_share||0)*100),act:s.activity_mean}));
   const fc=field.companies||{}, l2g={}; (atlas.layers||[]).forEach(l=>l2g[l.key]=l.group);
   let rows=[]; (atlas.companies||[]).forEach(c=>{const g=c.group||l2g[c.layer]; if(!g)return; const f=fc[c.id]||{}, fin=c.financials||{}, tk=c.ticker||{};

@@ -2,7 +2,7 @@
 :root{color-scheme:dark;
   --bg:#0E1216; --surface:#151B21; --sunk:#11161B; --fg:#E9EEF2; --muted:#8E9AA6; --soft:#C3CDD6; --line:#233039; --line2:#2E3D48;
   --accent:#F2B84B; --accent-strong:#E0A030; --accent-soft:#2B2414;
-  --g-materials:#338ced; --g-energy:#e76624; --g-semis:#00a888; --g-compute:#d28e05; --g-models:#e24d8b; --g-machines:#0aac23; --g-ecosystem:#9887ef;
+  --g-materials:#338ced; --g-energy:#e76624; --g-semis:#00a888; --g-compute:#d28e05; --g-models:#e24d8b; --g-generative:#ff9f43; --g-machines:#0aac23; --g-ecosystem:#9887ef;
   --inv:#5B6874; --corp:#8E9AA6; --edge:#2B3843; --edge-lead:#F2B84B;
   --r:12px; --rl:18px;
   --f-head:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
