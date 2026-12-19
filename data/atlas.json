@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-19",
 "audit_as_of": "2026-12-19T12:01:23Z",
-"refreshed": "2026-12-19T12:05:35Z",
+"refreshed": "2026-12-19T16:02:07Z",
 "reviewed": "2026-12-06",
-"events": 479,
+"events": 487,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,86 @@
 }
 ],
 "feed": [
+{
+"t": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | 100 . 7 MIX - FM | Today Hit Music",
+"u": "https://mymixfm.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster/",
+"s": "mymixfm.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "全球IC設計業者十強Q3營收年增81 % 客製化業務助博通增長居冠 | ETtoday財經雲",
+"u": "https://finance.ettoday.net/news/3291312",
+"s": "finance.ettoday.net",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-qualcomm"
+]
+},
+{
+"t": "US soldier convicted at trial over Polymarket bets on Maduro ouster",
+"u": "https://www.taylorvilledailynews.com/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster/",
+"s": "taylorvilledailynews.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Soldier convicted of fraud over bets on Maduro ouster | Honolulu Star - Advertiser",
+"u": "https://www.staradvertiser.com/2026/12/18/breaking-news/soldier-convicted-of-fraud-over-bets-on-maduros-ouster/",
+"s": "staradvertiser.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | 104 . 1 WIKY",
+"u": "https://wiky.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster/",
+"s": "wiky.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | HOT 96 | The Tri State # 1 Hit Music Station",
+"u": "https://hot96.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster/",
+"s": "hot96.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Abu Dhabi royal firm eyes  untapped potential  in Venezuela gold mines",
+"u": "https://www.mining.com/web/abu-dhabi-royals-firm-eyes-untapped-potential-in-venezuela-gold-mines/",
+"s": "mining.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro ouster in Venezuela",
+"u": "https://www.wmur.com/article/us-soldier-convicted-wire-fraud-polymarket-bets-maduro-venezuela/74747476",
+"s": "wmur.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
 {
 "t": "Op - Ed : Software vs Bootware",
 "u": "https://www.mining.com/op-ed-software-vs-bootware/",
@@ -3202,87 +3282,6 @@
 "k": "news",
 "c": [
 "c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://1051thewolf.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "1051thewolf.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://wsslfm.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "wsslfm.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://590kqnt.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "590kqnt.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNzg5Zmxmam9lVDRLYmJZalZucW43dEdCWDZ6bmNDNmltNHBzODYxN0ozNnRJTUhuMXpoclhsUEtmOHpIc25FdEVuOUJOZmx0RUhKN3d1b2l4RlI3OUV6T0g2Z3ZyNDVEUzlNc2FFQ0pXWFJHdzFGUHBFRUtHWFZBNWtHOTgwU0ZmbzJqSzQ4X212dXNOQmZVSHQwWlRMTC1MaVpvMDd3SW9zUnRtVDg5VVdB?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnFBaGNsYml4N1JmV0g4Vi0yRWt1RkNVdDZnVEpIbnI3M3RuMk5JWEZ0cW9UVHpwRTdnMDNTek43NjFxRVJfbGh5MHZDVVc0SnQwemtJM04wRFFKZW44YzVIcjN5Wm9XcFBHMm5fRE0wS0NrdGNhd1ZURDBwUTFhcE9VWjdOQ3ZqT09mc2w4MmNrVlpOcENNUmE2MVl6aTNfYy0yNUZn?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcEdVRlVsdXBIUW50YWx0YW1sQTJvMWJvQWNMS0tYZ1JPb2ZScnJiVEVOeWN2b1FWV09fd1JiYXlRVkxNNVJaejRiWnZDZUIxZGZmVlJ6RzhUcFFmNDI4dU1NVkF4ZWN3U2dOUGVuNXUwVW4ybVFDQXJZdzR4SHRyWHpTYktMRW9pOTQ3X3pJQ1BxRGlNQndHMFA1UDZqQzFVc3c?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "funding",
-"c": [
-"c-agility-robotics"
-]
-},
-{
-"t": "Goldman Sachs Research Flags Warning: Humanoid Robot Shipments Seen Reaching 200,000 Units by 2027, Unitree Robotics Rated Sell on Stretched Valuation",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBncnVlMjlRNFZWSVNUMUh3VWdwNWZ2WXVxRWJjWXZoeS15QVJld0lNRnh4WTJ0TklQNUZCc0N6dzZvT0dxNVJlczd2MnRjOC1nZ0dkR0RhTnl2MHhDSUZaa1l1TUNCNmkzZ1BqYkNVUUhpTGF6VHc?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "funding",
-"c": [
-"c-humanoid-skl-robotics",
-"c-unitree-robotics"
-]
-},
-{
-"t": "AMD Acquires Robotec.ai for Robotics Simulation",
-"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON0JpMHc5THg1MkJrMnYwV21IQXBBRXdVMHJMTVhJMzZyay1paVMxdUViNndhR0hLMktYelRPOGxRSUdWTkJoYkM5eW9yOTlwYUZOTjU5QUxDVmoxR3NoWlMzM2FFWXRScXJ6OG9xcGFiOEw4SkRra1JEOVQxb2FNdEJqTEFTOGR2WDdrY1NGcw?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "ma",
-"c": [
-"c-amd"
 ]
 },
 {
@@ -5983,6 +5982,14 @@
 ],
 "candidates": [
 {
+"t": "Blue Ocean Robotics Acquires Telepresence Robot Beam",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX1JaS09VQ05za1hXaGdpend4ZFNXaTFSSkNBaktVN3FuMGZ0RTUyRUZFR0R4aHBDTm1vdjhjcnQwUE1lbVZMRGxhTW5aTzZtRmVEWkplOWtrbnRQSHU1bmFZWk5FWnUzMWV4VU9tVlNTQzc1RnV5WHRybGZKelJLOTNlY3d3bzZqZlo3Ng?oc=5",
+"s": "Google News",
+"d": "2026-12-19",
+"k": "ma",
+"c": []
+},
+{
 "t": "San Francisco Robot Startup Raises $1.5B At $20.6B Valuation",
 "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRkJISHV0c3U0SzcxUXhVYmh1NXRfS2RUS1ZheVN2TXBkQWRoOG8zVHcweWZ5VlprakhMNlVNWlNJYkxHMndZeEk2TWhQTm5WVW9ISkNNaE92SHZCRHYzN3RMemdFZC1peG5NZ05fUU12R3pLSlY4SU91ZFVNU1R4R2dUcGtfSy1HaXN1QmxnRWxUUkhZMEExb2xYemtWdnFKTHptT2dqUTBOd1NfYXluUW10ckVCVjh4aFYtaE5udWJ4NWJkcjNueQ?oc=5",
 "s": "Google News",
@@ -6289,14 +6296,6 @@
 {
 "t": "LatentWorlds Raises $31M Seed to Build Data Infrastructure for Physical AI",
 "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBldjd6ZVNIVGgwUXdFRWh0SUgtYk04bnlWMWhyZjQtREhRSlhJbjBvLUV0QVlSN25aRExEN291ekJKSjdRVmtoQS1PNjhaeWx1VGxR?oc=5",
-"s": "Google News",
-"d": "2026-12-13",
-"k": "funding",
-"c": []
-},
-{
-"t": "Reflection Robotics Funding: $12M Seed for Precision Manufacturing Robot AI",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81MGY3MWdUQ2s5RFl2XzJFNFphdmdTOUdSMDExbUJsSmsxMDE5aGhPdi1Db19WY0Q2cV9KdE12X2JKOXY0dmJXMmhKLWRWQjJrV0MyQUZDUk5jMmxUREsxQ1lKNHR1ODYy?oc=5",
 "s": "Google News",
 "d": "2026-12-13",
 "k": "funding",
@@ -23555,6 +23554,16 @@
 "region": "us",
 "news": [
 {
+"t": "全球IC設計業者十強Q3營收年增81 % 客製化業務助博通增長居冠 | ETtoday財經雲",
+"u": "https://finance.ettoday.net/news/3291312",
+"s": "finance.ettoday.net",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-qualcomm"
+]
+},
+{
 "t": "高通完成收購aiMotive 擴大自駕軟體版圖 - 財經",
 "u": "https://www.chinatimes.com/realtimenews/20261216001851-260410",
 "s": "chinatimes.com",
@@ -23634,10 +23643,10 @@
 "val_usd": null,
 "round_ym": "2025-10",
 "activity": {
-"n30": 2,
-"n90": 7,
+"n30": 3,
+"n90": 8,
 "deals90": 5,
-"score": 4.5
+"score": 5.5
 }
 },
 {
@@ -24115,80 +24124,80 @@
 "region": "us",
 "news": [
 {
+"t": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | 100 . 7 MIX - FM | Today Hit Music",
+"u": "https://mymixfm.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster/",
+"s": "mymixfm.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "US soldier convicted at trial over Polymarket bets on Maduro ouster",
+"u": "https://www.taylorvilledailynews.com/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster/",
+"s": "taylorvilledailynews.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Soldier convicted of fraud over bets on Maduro ouster | Honolulu Star - Advertiser",
+"u": "https://www.staradvertiser.com/2026/12/18/breaking-news/soldier-convicted-of-fraud-over-bets-on-maduros-ouster/",
+"s": "staradvertiser.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | 104 . 1 WIKY",
+"u": "https://wiky.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster/",
+"s": "wiky.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | HOT 96 | The Tri State # 1 Hit Music Station",
+"u": "https://hot96.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster/",
+"s": "hot96.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Abu Dhabi royal firm eyes  untapped potential  in Venezuela gold mines",
+"u": "https://www.mining.com/web/abu-dhabi-royals-firm-eyes-untapped-potential-in-venezuela-gold-mines/",
+"s": "mining.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro ouster in Venezuela",
+"u": "https://www.wmur.com/article/us-soldier-convicted-wire-fraud-polymarket-bets-maduro-venezuela/74747476",
+"s": "wmur.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
 "t": "Ukraine : Analyst Bortnik Says ,  Trump Might Try to Oust Zelensky from the Presidency  • Vivere San Benedetto",
 "u": "https://www.viveresanbenedetto.it/altrigiornali/7/233175-2026",
 "s": "viveresanbenedetto.it",
 "d": "2026-12-17",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Erasing Bangladesh , erasing India : The dangerous politics of 1971",
-"u": "https://scroll.in/article/1097770/erasing-bangladesh-erasing-india-the-dangerous-politics-of-1971",
-"s": "scroll.in",
-"d": "2026-12-16",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Despite councillor tough questions , TTC board soft on CEO",
-"u": "https://torontosun.com/news/local-news/ttc-board-mandeep-lali-octa-partners",
-"s": "torontosun.com",
-"d": "2026-12-16",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Gases terribly toxic : Silkyara fame Australian rescuer Arnold Dix warns of more explosions in Bengal mine",
-"u": "https://www.hindustantimes.com/india-news/gases-terribly-toxic-silkyara-fame-australian-rescuer-arnold-dix-warns-of-more-explosions-in-bengal-mine-101797392520173.html",
-"s": "hindustantimes.com",
-"d": "2026-12-16",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Lapse of Ganga Waters Treaty Could Have Serious Fallout for India",
-"u": "https://theshillongtimes.com/2026/12/16/lapse-of-ganga-waters-treaty-could-have-serious-fallout-for-india/",
-"s": "theshillongtimes.com",
-"d": "2026-12-16",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Iranian Army spokesman : US era of domination in West Asia is over",
-"u": "https://www.presstv.co.uk/Detail/2026/12/15/783204/iranian-army-us-era-of-domination-in-west-asia-is-over",
-"s": "presstv.co.uk",
-"d": "2026-12-15",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Ouster (OUST) Stock Slides 7% as Lidar Peers Fall, Valuation Stays Stretched",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXlWTC1iUnkwYk1WTk51WExBMUw0VlVWU3NjaU9lUXI5a2tFbGpuUFVHV2RTNTlkZ1IzMHlFRUo4RFNPMHJGLWtOcFNrS3l2d0lhM0FxcGtyWXYzLW5GeTBlN1BVeDZGUVpRTmxxOUJxMDYwNi1qNFhXVTl6ZGlVVWxvOVhDaGx2eFNXY0ZZdVkxU2dZQXFCRXNheGxCNWpRSEJ6QjhwZXRmTklRRDNvSg?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "funding",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://y100.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "y100.iheart.com",
-"d": "2026-12-14",
 "k": "news",
 "c": [
 "c-ouster"
@@ -24203,10 +24212,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 35,
-"n90": 35,
+"n30": 42,
+"n90": 42,
 "deals90": 1,
-"score": 32.84
+"score": 39.84
 }
 },
 {
