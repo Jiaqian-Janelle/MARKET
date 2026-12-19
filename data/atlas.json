@@ -39,11 +39,11 @@
 ],
 "meta": {
 "title": "Physical AI Atlas",
-"as_of": "2026-12-18",
+"as_of": "2026-12-19",
 "audit_as_of": "2026-12-18T23:12:55Z",
-"refreshed": "2026-12-18T23:03:10Z",
+"refreshed": "2026-12-19T01:13:34Z",
 "reviewed": "2026-12-06",
-"events": 470,
+"events": 473,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -1264,6 +1264,16 @@
 ],
 "feed": [
 {
+"t": "Amazon Acquires Fauna Robotics, Gains Sprout Robot",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUJkd185UVdFekVoSG1xTnRRVS1TOVB1OHVZTGQteF9xWHZCZTNDVjRvNlFCZVZDY1N5ZU9FZUVJejNpMXdrTnA1bmhMbXdOSXBVUGxUU3E0dC1IV2Rlc2RxTlRqRHBlRDdiVWIwZE1IMG9sRVJ3NG85a1FBanR1WFRSNUFQSXc4bHk5d1ptX1hEVFplT0NhMzFFN1c?oc=5",
+"s": "Google News",
+"d": "2026-12-18",
+"k": "ma",
+"c": [
+"c-amazon"
+]
+},
+{
 "t": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
 "u": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
 "s": "The Robot Report",
@@ -1284,6 +1294,16 @@
 ]
 },
 {
+"t": "Clearpath Robotics Adds $5M in Series C Funding",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ3JsSFFRS0FUSTJ5VndCX3h1Y3ZQNndNREV2c19DcWZXRkQ5THpvMXczMTJ3NTktSXRWUWdjeTM3QUZ0cndJZDBRVEpuNGNwMUdOLUlVa2Rna1pFdU1USHlSR3o0Y2Y4a2pvRmRZX0tWUWs2TWpnMVg2ODFjRzVGUjFselk?oc=5",
+"s": "Google News",
+"d": "2026-12-18",
+"k": "funding",
+"c": [
+"c-clearpath-robotics-otto-motors"
+]
+},
+{
 "t": "KLA CORP filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/0001193125-26-501779-index.htm",
 "s": "SEC EDGAR",
@@ -1291,6 +1311,16 @@
 "k": "filing",
 "c": [
 "c-kla"
+]
+},
+{
+"t": "Physical Intelligence Raises $1.5 Billion on Robot AI Prowess",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOUlZejk1X3g3QkRUSXBZUEhKeXJib1BVNVE0dERvdkJDOUJPNEJUTWk0XzhGYlY4c3FkaG1iZHRnR0tzNlRzNDYtbUtPdW1MRmh3X1BobVdqQ01mUEx3VXJnd2tkRW1hcDM4VWNNWTFSLTBJcnE0bXFhNV9SdHBNNk1DSXRud0x5YlFqMVBubWQ3ZkhObHdPcWg5SmlGTnZiZ05N?oc=5",
+"s": "Google News",
+"d": "2026-12-18",
+"k": "funding",
+"c": [
+"c-physical-intelligence"
 ]
 },
 {
@@ -3254,37 +3284,6 @@
 "k": "ipo",
 "c": [
 "c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Report: Anthropic Posted Job Listing for AI Robot Security Researcher",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZXVQS3l5Xy1wWmpxX0t0b0pjeERfdHppRlR6dFNYMkJqZVNIdUVIXzFrczloWHNTSzc1ZGt0RmFFdEpCREVzcGpQRkI3NjNpZC00QmVVNUhPX1otOUt6MnpwcmZ4TTBybGJ0TXYxdF9oUmp3RUNqb1U2cUlTYVU2TGw1OVBKWk1vSEU0YWlvRkFOa0pYTTU1NU5KM1dFa1hZcVk2aWwtbDdwa2Fha2RYMA?oc=5",
-"s": "Google News",
-"d": "2026-12-13",
-"k": "ipo",
-"c": [
-"c-anthropic"
-]
-},
-{
-"t": "Black Forest Labs acquires mimic robotics and launches a robotics division. What it means for FLUX",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3BhemE4WE1QU1k3azd6cFA2WEk1X2gxWjJMSFhKYWRyTjVlRFAxNFI4bG9MNFpYUDVDdnNreUpQd1pfX0VKZjBWS3JMajdydXJZQkhkbm5YYmVmbUtYSW1RSWI4U0R4bW5Sbml3eGFTcm1NdFhhTllnelZSd0JlMlllcTlmOVJUYlp2cFpDREl3ZE1wNjNycENkTUFZN2xnTXc?oc=5",
-"s": "Google News",
-"d": "2026-12-12",
-"k": "ma",
-"c": [
-"c-black-forest-labs",
-"c-mimic"
-]
-},
-{
-"t": "Amazon acquired Fauna Robotics to develop home-...",
-"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZWktbGM5bVNZUTNVSnIzMjMxWHFyRFpxQ2RvaEc1YU55ckFDZ0QtTW9RUjVEUFZNWnJrY0ktVUhFbzhWR0w4RnJXaE9JcEhUVlpoaFhtQzk4eF85c21QTC05XzdyMlhBd1lpa2h5UnBGUGRpYzVuSXpn?oc=5",
-"s": "Google News",
-"d": "2026-12-12",
-"k": "ma",
-"c": [
-"c-amazon"
 ]
 },
 {
@@ -6020,11 +6019,35 @@
 "c": []
 },
 {
+"t": "AIFU Inc. to Acquire TY Management Company Limited in All-Stock Deal to Expand into Intelligent Manufacturing and Robotics",
+"u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdmF4TTl4QmFWbFlITkJiOTltYnB6OTZTNVlLQUNPMVZSRzM0UTMxNzRhMDVSTVJKNld5M0FsSkp6T3M1QjRsXzhMSkdfTHlBTE1udE85QW5KcGNQamMtVDN3N2szbDlnUmlQUDc4QVRhazhTcVJwV3piWGkzTnZOR1Jma3duQ2wxZXpKeVhydEM3ODhKcnE1N08wZUxRd3laLXdrV3VaZjFoUG0yajRYQ1otcnJyYzdXeWtQT3R4MjdFRXNaX09xZGV6bG85NGo2bWR1TG5mbk5PcHlXS3NWZlQxbHNvaTVmYTdn?oc=5",
+"s": "Google News",
+"d": "2026-12-18",
+"k": "ma",
+"c": []
+},
+{
+"t": "AIFU Announces Proposed Acquisition of TY Management, Expanding into the Mobile Charging Robot Business",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb1lCMy1tWGZMamx1N3MxUGpsVkdZdkczbmZ1MktrODBZS2Q4TVdIa3l2LXowcnViS1kxRVE2WVNnRC1TZjZ2VDZ6NFgyVi1LUFliNjZyYWN6Rnh3N3ptM05zQUFLX0JkNzVkZXBQMVQ3ZWVkbjZ3Q2lrNHhhaWpacm1wRTRMekF6MV9BZ1Y5c0k?oc=5",
+"s": "Google News",
+"d": "2026-12-18",
+"k": "ma",
+"c": []
+},
+{
 "t": "AIFU Announces Proposed Acquisition of TY Management, Expanding into the Mobile Charging Robot Business",
 "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQX0k4clUzMVN6MThuOFFhUUVBMTNHX0hxOFpXaFNaQk90M3ozakpDdS0wdXljMkhnVHlleWk4dXpNZWxJLW5Pa0gyV3hZLWFXNHZockl4RnNpU09jRlZHOEFWRFY4eEJvcTdmNUkya2poQ3NKNHgwYU0wMm5PeFh5bVd0ZnJCMG56TmdKOVRxRENrNGlwdW5Cd3R6SzlzN2NoRlBpN1JsdkVCaFRTNzduMl9uVXNyTFVGUy1zdXB2dU1XQ2tlZGpfUXJ5d2FqV3hPZ1NtZHNwYUdIT0FNUTNZMnAyTnQ1UE5mWmZ4RVJROTRTdktKQzQ0MEJxU2ROQlBxVm56Qw?oc=5",
 "s": "Google News",
 "d": "2026-12-18",
 "k": "ma",
+"c": []
+},
+{
+"t": "Velodyne Lidar Sees a Bright Future As It Goes Public",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOVJGam5kZC1UREhQWThvR3VuMXdXUG9uNmpwVnl0QUQ5ckhab09ha0hqQUFXWUpaLXlFRTEzc3MtNWNta0RkWnh3dWVsNDl0ZDVqSEV6dUFvWmI1ZUd0ZF91X1QzYUNPcTZRSDRWNkZ2Wmt1cmNFS0wzdEE2N0pua0FaRkJ3MUlZMDRxOXJB?oc=5",
+"s": "Google News",
+"d": "2026-12-18",
+"k": "ipo",
 "c": []
 },
 {
@@ -6041,6 +6064,14 @@
 "s": "Google News",
 "d": "2026-12-17",
 "k": "ma",
+"c": []
+},
+{
+"t": "Persim Labs Raises $12M to Train Robots on Human Video",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZk1MWXFvenhicVRnUGx6QTBXUndJMmdpeGNqamF6MEJmeXN3aWhmc1RYRE01a1dyczNxT2VjUGNxYXF4em1zb3VYV3hFdGFwNFhTTnhoWVZ6Y3pHZG5RbzdNQW5NMEpmMFkxMjA1YVZPZ1JwZUhBQnpnV2J6TDlTazlEQnM?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "funding",
 "c": []
 },
 {
@@ -6280,38 +6311,6 @@
 "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hMXFKUFp5dUFldUZxSnNrVUdOR2NDT3RlRklOMHFOa056ckdYOUxRR0JxR0pMX3cza0NIbEFxRDJ6Y3Zpcm56X0dOcmI3bUp6REk4?oc=5",
 "s": "Google News",
 "d": "2026-12-13",
-"k": "funding",
-"c": []
-},
-{
-"t": "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the country's 144th unicorn overall. The startup designs and man",
-"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YcC1RYmJ6SDRWcTFCU1M0TXluTnBwVEFRcGNraW9BS1BKTVFmUGRRTkRaUTdFWHEwUUJFZWV4VFlFVTJYSEZGZkVkZjFCUl9YbWc?oc=5",
-"s": "Google News",
-"d": "2026-12-12",
-"k": "funding",
-"c": []
-},
-{
-"t": "Mecka raises $126M at a $1.4B valuation for its robot data business",
-"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdFBfOThJQzd0Si1FZ1N0anAyc0ZiUi1WVGxMSFhaNTNrSzRXYzhNNW5fWGJRQUNRS0NhZFd1dnJ1UlM5NjZqTnZmN2hHbHlPUE9meVhjblVzMjdOY2RBTDVuSDJNNFRZX3oxdWZYVkJBY0dWb0UzMFlBVFBfWVdSNjhn?oc=5",
-"s": "Google News",
-"d": "2026-12-11",
-"k": "funding",
-"c": []
-},
-{
-"t": "World Mechanics Launches With $30M Pre-Seed Round Led by a16z to Advance Physical AI Interpretability",
-"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTm5WLUwxcXF6R1ZrX0VqREZZdDJrejFJbU1YTG0zYmtVT01WV2NzT0ZzdTE5dWt6RjBsSTJCRkFUQ1hIOWN1d2E1VS01dTJXdWE3X0JSNzBUc2xEWkZrS1Vma0ZJbEJ1M3AxVTZqR2RjN1RjMUtrYldGNzJ0SDUydnpWUWpDNlZseWdDLWV2cW16SXlIeHF6b1RkTmNYV3BfNVBmMWRjMFpLbkpYcndPTjVMdEo1eVRDUlBJYV83TWhUS3cySE5nRDkzVl95Zkp5NHB3SGhR?oc=5",
-"s": "Google News",
-"d": "2026-12-11",
-"k": "funding",
-"c": []
-},
-{
-"t": "Slip Robotics Raises $60M Series C to Expand Heavy-Load Automation",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUxyWG56czdVQmdmTlVmVWw5bGh5MC1mWUlMUVUtb1o3NjFaLW9iRTVMTzB3d0J1a1dpMWxSdGQwRy0zSW1TMWpxTDNIdGhXU0E4X3AyZ3hfdktpT1g4UWMtWU9lc1lhYUl5eTF0SGtFOWhvU3Q5ZXpKUTNoUm5jRmF6LVN3cDJxdVdyYzQwaDR2YkVodGhOZ1FNaE9JWHI2T1VLNE53?oc=5",
-"s": "Google News",
-"d": "2026-12-11",
 "k": "funding",
 "c": []
 }
@@ -23466,7 +23465,7 @@
 "n30": 16,
 "n90": 26,
 "deals90": 10,
-"score": 30.48
+"score": 29.79
 }
 },
 {
@@ -23650,7 +23649,7 @@
 "n30": 2,
 "n90": 7,
 "deals90": 5,
-"score": 4.6
+"score": 4.5
 }
 },
 {
@@ -24219,7 +24218,7 @@
 "n30": 35,
 "n90": 35,
 "deals90": 1,
-"score": 33.61
+"score": 32.84
 }
 },
 {
@@ -24369,10 +24368,10 @@
 "val_usd": 500000000.0,
 "round_ym": "2025-08",
 "activity": {
-"n30": 2,
+"n30": 1,
 "n90": 2,
 "deals90": 2,
-"score": 3.94
+"score": 3.85
 }
 },
 {
@@ -24516,10 +24515,10 @@
 "val_usd": null,
 "round_ym": "2026-06",
 "activity": {
-"n30": 1,
+"n30": 0,
 "n90": 1,
 "deals90": 1,
-"score": 1.5
+"score": 1.47
 }
 },
 {
@@ -24665,7 +24664,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.25
+"score": 3.17
 }
 },
 {
@@ -24912,7 +24911,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.78
+"score": 0.76
 }
 },
 {
@@ -25044,7 +25043,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.98
+"score": 0.95
 }
 },
 {
@@ -25160,7 +25159,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.98
+"score": 0.95
 }
 },
 {
@@ -25484,7 +25483,7 @@
 "n30": 132,
 "n90": 133,
 "deals90": 2,
-"score": 123.79
+"score": 120.96
 }
 },
 {
@@ -25566,7 +25565,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.38
+"score": 2.33
 }
 },
 {
@@ -25721,7 +25720,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.78
+"score": 0.76
 },
 "key_people": [
 {
@@ -26498,7 +26497,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.69
+"score": 0.68
 }
 },
 {
@@ -26773,7 +26772,7 @@
 "n30": 11,
 "n90": 11,
 "deals90": 11,
-"score": 26.38
+"score": 25.78
 },
 "key_people": [
 {
@@ -27177,6 +27176,16 @@
 ]
 },
 {
+"t": "Physical Intelligence Raises $1.5 Billion on Robot AI Prowess",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOUlZejk1X3g3QkRUSXBZUEhKeXJib1BVNVE0dERvdkJDOUJPNEJUTWk0XzhGYlY4c3FkaG1iZHRnR0tzNlRzNDYtbUtPdW1MRmh3X1BobVdqQ01mUEx3VXJnd2tkRW1hcDM4VWNNWTFSLTBJcnE0bXFhNV9SdHBNNk1DSXRud0x5YlFqMVBubWQ3ZkhObHdPcWg5SmlGTnZiZ05N?oc=5",
+"s": "Google News",
+"d": "2026-12-18",
+"k": "funding",
+"c": [
+"c-physical-intelligence"
+]
+},
+{
 "t": "Physical Intelligence Unveils π1 Robot AI Model, Raises $1.5B at $20.6B Valuation",
 "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDZrdEo2ZE9Tc2VaY3kzaTRWNHlJX1M5dnhFVTNSUF9VZmpfOWUtSEJqZUhuWTNyU1JaaE5JM2NoN0c5b3p4SWFBUnktaHpucFRaa3E3WTRCODZmYm1Id0c1SDZoTnpsT0ZOdXZDNXRoakJmX0FHWWpuenc0YlQyU0ZreGxGMGpNT1kzZG1rQXFHMzlxZjZTem50WjE5TE9nUXRwbXZ1bUFzcXBaQlNlZG85LUJSNXQwN09XSXFR?oc=5",
 "s": "Google News",
@@ -27238,31 +27247,15 @@
 "c-humanoid-skl-robotics",
 "c-physical-intelligence"
 ]
-},
-{
-"t": "Video Friday: Albatross Falls, Spins, Self-Rights, and Sails Away",
-"u": "https://spectrum.ieee.org/video-friday-bioinspired-robotics",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-10-02",
-"k": "news",
-"c": [
-"c-boston-dynamics",
-"c-dexterity",
-"c-humanoid-skl-robotics",
-"c-physical-intelligence",
-"c-sanctuary-ai",
-"c-sharpa",
-"c-unitree-robotics"
-]
 }
 ],
 "val_usd": 5600000000.0,
 "round_ym": "2026-05",
 "activity": {
-"n30": 7,
-"n90": 8,
-"deals90": 6,
-"score": 18.49
+"n30": 8,
+"n90": 9,
+"deals90": 7,
+"score": 21.0
 }
 },
 {
@@ -27838,10 +27831,10 @@
 "val_usd": 3000000000.0,
 "round_ym": "2025-07",
 "activity": {
-"n30": 3,
+"n30": 2,
 "n90": 11,
 "deals90": 11,
-"score": 16.41
+"score": 16.03
 },
 "key_people": [
 {
@@ -28300,7 +28293,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.07
+"score": 2.03
 }
 },
 {
@@ -28520,7 +28513,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 2,
-"score": 1.7
+"score": 1.67
 }
 },
 {
@@ -28738,7 +28731,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 1,
-"score": 3.27
+"score": 3.2
 }
 },
 {
@@ -29040,7 +29033,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.28
+"score": 3.21
 },
 "key_people": [
 {
@@ -29540,7 +29533,7 @@
 "n30": 8,
 "n90": 11,
 "deals90": 7,
-"score": 20.0
+"score": 19.54
 }
 },
 {
@@ -29675,7 +29668,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.68
+"score": 0.66
 },
 "key_people": [
 {
@@ -30057,7 +30050,7 @@
 "n30": 5,
 "n90": 10,
 "deals90": 0,
-"score": 4.92
+"score": 4.81
 }
 },
 {
@@ -30878,7 +30871,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.36
+"score": 0.35
 }
 },
 {
@@ -31290,7 +31283,7 @@
 "n30": 4,
 "n90": 4,
 "deals90": 4,
-"score": 9.64
+"score": 9.42
 },
 "key_people": [
 {
@@ -31514,7 +31507,7 @@
 "n30": 3,
 "n90": 6,
 "deals90": 2,
-"score": 6.0
+"score": 5.86
 },
 "key_people": [
 {
@@ -31690,7 +31683,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.19
+"score": 1.16
 }
 },
 {
@@ -31840,7 +31833,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.41
+"score": 0.4
 }
 },
 {
@@ -31937,7 +31930,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 1,
-"score": 3.13
+"score": 3.06
 }
 },
 {
@@ -32030,6 +32023,16 @@
 "region": "us",
 "news": [
 {
+"t": "Amazon Acquires Fauna Robotics, Gains Sprout Robot",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUJkd185UVdFekVoSG1xTnRRVS1TOVB1OHVZTGQteF9xWHZCZTNDVjRvNlFCZVZDY1N5ZU9FZUVJejNpMXdrTnA1bmhMbXdOSXBVUGxUU3E0dC1IV2Rlc2RxTlRqRHBlRDdiVWIwZE1IMG9sRVJ3NG85a1FBanR1WFRSNUFQSXc4bHk5d1ptX1hEVFplT0NhMzFFN1c?oc=5",
+"s": "Google News",
+"d": "2026-12-18",
+"k": "ma",
+"c": [
+"c-amazon"
+]
+},
+{
 "t": "Cadeau de fin dannée : le robot aspirateur laveur LEFANT M280 à moins de 270 € au lieu de 699 € avec ce code promo Amazon",
 "u": "https://www.ladepeche.fr/2026/12/17/cadeau-de-fin-dannee-le-robot-aspirateur-laveur-lefant-m280-a-moins-de-270-eur-au-lieu-de-699-eur-avec-ce-code-promo-amazon-13704531.php",
 "s": "ladepeche.fr",
@@ -32108,20 +32111,6 @@
 "c-amazon",
 "c-zipline"
 ]
-},
-{
-"t": "The Robot I Didn’t Expect to Build",
-"u": "https://spectrum.ieee.org/agility-robotics-digit-5-redesign",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-10-19",
-"k": "news",
-"c": [
-"c-agility-robotics",
-"c-amazon",
-"c-dexterity",
-"c-foundation",
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "ticker": {
@@ -32132,10 +32121,10 @@
 "val_usd": null,
 "round_ym": null,
 "activity": {
-"n30": 3,
-"n90": 9,
-"deals90": 2,
-"score": 7.27
+"n30": 4,
+"n90": 10,
+"deals90": 3,
+"score": 10.04
 }
 },
 {
@@ -32276,7 +32265,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.48
+"score": 0.47
 }
 },
 {
@@ -32394,7 +32383,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.22
+"score": 1.19
 }
 },
 {
@@ -32929,7 +32918,7 @@
 "n30": 18,
 "n90": 19,
 "deals90": 16,
-"score": 42.82
+"score": 41.85
 }
 },
 {
@@ -33262,7 +33251,7 @@
 "n30": 7,
 "n90": 12,
 "deals90": 5,
-"score": 16.76
+"score": 16.38
 }
 },
 {
@@ -34082,7 +34071,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.36
+"score": 2.31
 }
 },
 {
@@ -34158,7 +34147,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.07
+"score": 3.0
 },
 "key_people": [
 {
@@ -34300,7 +34289,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.74
+"score": 0.72
 }
 },
 {
@@ -34459,7 +34448,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.4
+"score": 0.39
 }
 },
 {
@@ -34682,7 +34671,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 0,
-"score": 3.93
+"score": 3.84
 }
 },
 {
@@ -34908,7 +34897,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 1,
-"score": 1.14
+"score": 1.11
 }
 },
 {
@@ -34985,7 +34974,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.2
+"score": 0.19
 }
 },
 {
@@ -35128,7 +35117,7 @@
 "n30": 2,
 "n90": 3,
 "deals90": 0,
-"score": 1.7
+"score": 1.66
 }
 },
 {
@@ -35592,7 +35581,7 @@
 "n30": 0,
 "n90": 3,
 "deals90": 0,
-"score": 0.91
+"score": 0.89
 },
 "key_people": [
 {
@@ -35987,7 +35976,7 @@
 "n30": 4,
 "n90": 5,
 "deals90": 2,
-"score": 7.16
+"score": 6.99
 }
 },
 {
@@ -37113,7 +37102,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.73
+"score": 5.6
 }
 },
 {
@@ -37486,7 +37475,7 @@
 "n30": 2,
 "n90": 4,
 "deals90": 2,
-"score": 5.6
+"score": 5.47
 },
 "key_people": [
 {
@@ -38018,7 +38007,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.38
+"score": 2.33
 },
 "key_people": [
 {
@@ -38187,7 +38176,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.41
+"score": 2.35
 }
 },
 {
@@ -38522,7 +38511,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 1,
-"score": 1.43
+"score": 1.4
 }
 },
 {
@@ -39064,7 +39053,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.4
+"score": 1.37
 }
 },
 {
@@ -39325,7 +39314,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.86
+"score": 2.8
 }
 },
 {
@@ -39775,7 +39764,7 @@
 "n30": 5,
 "n90": 5,
 "deals90": 4,
-"score": 11.17
+"score": 10.92
 }
 },
 {
@@ -41515,7 +41504,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.83
+"score": 0.81
 }
 },
 {
@@ -41702,7 +41691,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.86
+"score": 2.8
 }
 },
 {
@@ -42146,7 +42135,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 1,
-"score": 2.88
+"score": 2.81
 }
 },
 {
@@ -42342,7 +42331,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.98
+"score": 0.95
 }
 },
 {
@@ -42462,7 +42451,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.66
+"score": 3.57
 }
 },
 {
@@ -42735,7 +42724,7 @@
 "n30": 4,
 "n90": 5,
 "deals90": 1,
-"score": 5.37
+"score": 5.25
 }
 },
 {
@@ -43378,7 +43367,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.22
+"score": 1.19
 }
 },
 {
@@ -45380,7 +45369,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.37
+"score": 1.34
 }
 },
 {
@@ -45678,7 +45667,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.16
+"score": 1.14
 }
 },
 {
@@ -46010,7 +45999,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.49
+"score": 2.44
 }
 },
 {
@@ -46737,7 +46726,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.62
+"score": 2.56
 }
 },
 {
@@ -47188,7 +47177,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.43
+"score": 1.4
 }
 },
 {
@@ -48031,7 +48020,7 @@
 "n30": 8,
 "n90": 9,
 "deals90": 7,
-"score": 18.53
+"score": 18.11
 },
 "key_people": [
 {
@@ -49019,7 +49008,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.86
+"score": 5.73
 },
 "key_people": [
 {
@@ -49969,7 +49958,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.96
+"score": 0.94
 }
 },
 {
@@ -50786,7 +50775,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.67
+"score": 0.65
 }
 },
 {
@@ -50964,7 +50953,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.73
+"score": 5.6
 }
 },
 {
@@ -51614,7 +51603,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 4.99
+"score": 4.87
 }
 },
 {
@@ -51720,7 +51709,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.83
+"score": 0.81
 }
 },
 {
@@ -51934,7 +51923,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.8
+"score": 5.66
 },
 "key_people": [
 {
@@ -52124,7 +52113,7 @@
 "n30": 0,
 "n90": 3,
 "deals90": 0,
-"score": 0.88
+"score": 0.86
 }
 },
 {
@@ -52312,7 +52301,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.52
+"score": 0.51
 },
 "key_people": [
 {
@@ -52555,7 +52544,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.26
+"score": 0.25
 },
 "key_people": [
 {
@@ -52759,7 +52748,7 @@
 "n30": 2,
 "n90": 3,
 "deals90": 0,
-"score": 1.98
+"score": 1.94
 },
 "key_people": [
 {
@@ -53418,7 +53407,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 1,
-"score": 5.63
+"score": 5.5
 }
 },
 {
@@ -53616,7 +53605,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.48
+"score": 0.47
 }
 },
 {
@@ -54034,7 +54023,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.48
+"score": 0.47
 }
 },
 {
@@ -54651,7 +54640,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.55
+"score": 2.49
 }
 },
 {
@@ -54779,7 +54768,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.38
+"score": 0.37
 }
 },
 {
@@ -57006,7 +56995,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.87
+"score": 1.82
 }
 },
 {
@@ -57370,7 +57359,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.5
+"score": 1.47
 }
 },
 {
@@ -57521,7 +57510,7 @@
 "n30": 4,
 "n90": 4,
 "deals90": 0,
-"score": 5.49
+"score": 5.36
 }
 },
 {
@@ -57769,7 +57758,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 1.7
+"score": 1.66
 }
 },
 {
@@ -58016,7 +58005,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.47
+"score": 1.43
 }
 },
 {
@@ -58345,7 +58334,7 @@
 "n30": 19,
 "n90": 20,
 "deals90": 19,
-"score": 45.87
+"score": 44.83
 }
 },
 {
@@ -58485,7 +58474,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.65
+"score": 2.59
 }
 },
 {
@@ -58628,7 +58617,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.37
+"score": 3.29
 }
 },
 {
@@ -60067,7 +60056,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.16
+"score": 1.14
 }
 },
 {
@@ -60699,7 +60688,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.59
+"score": 2.53
 }
 },
 {
@@ -61855,7 +61844,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.71
+"score": 2.65
 }
 },
 {
@@ -63480,7 +63469,7 @@
 "n30": 16,
 "n90": 16,
 "deals90": 16,
-"score": 41.12
+"score": 40.18
 }
 },
 {
@@ -64000,7 +63989,7 @@
 "n30": 1,
 "n90": 3,
 "deals90": 3,
-"score": 5.11
+"score": 4.99
 }
 },
 {
@@ -64096,7 +64085,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.32
+"score": 0.31
 }
 },
 {
@@ -64304,7 +64293,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.49
+"score": 2.44
 }
 },
 {
@@ -64451,7 +64440,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 4.93
+"score": 4.82
 }
 },
 {
@@ -64690,7 +64679,7 @@
 "n30": 43,
 "n90": 59,
 "deals90": 33,
-"score": 96.9
+"score": 94.69
 }
 },
 {
@@ -64891,7 +64880,7 @@
 "n30": 9,
 "n90": 9,
 "deals90": 9,
-"score": 22.74
+"score": 22.22
 }
 },
 {
@@ -65677,7 +65666,7 @@
 "n30": 4,
 "n90": 4,
 "deals90": 0,
-"score": 5.49
+"score": 5.36
 }
 },
 {
@@ -66489,7 +66478,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.95
+"score": 0.93
 }
 },
 {
@@ -66566,7 +66555,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.93
+"score": 2.86
 }
 },
 {
@@ -66685,7 +66674,7 @@
 "n30": 4,
 "n90": 4,
 "deals90": 0,
-"score": 5.3
+"score": 5.18
 }
 },
 {
@@ -66959,7 +66948,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.22
+"score": 1.19
 }
 },
 {
@@ -67694,7 +67683,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.22
+"score": 2.17
 }
 },
 {
@@ -67939,7 +67928,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 3,
-"score": 8.36
+"score": 8.17
 }
 },
 {
@@ -68387,7 +68376,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.41
+"score": 0.4
 }
 },
 {
@@ -70272,7 +70261,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.37
+"score": 0.36
 }
 },
 {
@@ -70423,14 +70412,25 @@
 }
 ],
 "founded": 2009,
-"news": [],
+"news": [
+{
+"t": "Clearpath Robotics Adds $5M in Series C Funding",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ3JsSFFRS0FUSTJ5VndCX3h1Y3ZQNndNREV2c19DcWZXRkQ5THpvMXczMTJ3NTktSXRWUWdjeTM3QUZ0cndJZDBRVEpuNGNwMUdOLUlVa2Rna1pFdU1USHlSR3o0Y2Y4a2pvRmRZX0tWUWs2TWpnMVg2ODFjRzVGUjFselk?oc=5",
+"s": "Google News",
+"d": "2026-12-18",
+"k": "funding",
+"c": [
+"c-clearpath-robotics-otto-motors"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2023-10",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 2.93
 }
 },
 {
@@ -70932,7 +70932,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 3,
-"score": 7.98
+"score": 7.8
 }
 },
 {

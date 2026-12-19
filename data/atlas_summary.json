@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "title": "From the Physical AI Atlas",
  "lead": "Our open market map tracks 483 companies and 1008 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
  "link": "https://jiaqian-janelle.github.io/MARKET/",
@@ -145,25 +145,25 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "389",
+      "v": "386",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
-      "v": "242",
-      "pct": 62,
+      "v": "237",
+      "pct": 61,
       "hi": false
      },
      {
       "k": "Chips",
-      "v": "150",
+      "v": "146",
       "pct": 38,
       "hi": false
      },
      {
       "k": "Ecosystem",
-      "v": "14",
+      "v": "16",
       "pct": 4,
       "hi": false
      },
@@ -177,19 +177,19 @@
    },
    "foot": [
     {
+     "k": "Amazon Acquires Fauna Robotics, Gains Sprout Robot",
+     "v": "M&A · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUJkd185UVdFekVoSG1xTnRRVS1TOVB1OHVZTGQteF9xWHZCZTNDVjRvNlFCZVZDY1N5ZU9FZUVJejNpMXdrTnA1bmhMbXdOSXBVUGxUU3E0dC1IV2Rlc2RxTlRqRHBlRDdiVWIwZE1IMG9sRVJ3NG85a1FBanR1WFRSNUFQSXc4bHk5d1ptX1hEVFplT0NhMzFFN1c?oc=5"
+    },
+    {
      "k": "Physical Intelligence Raises $1.5 Billion for a Robot Brain",
      "v": "Funding · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mc0FBLS1nd29ocW9FcUJ4dlkwVll3T3pNZUEteVZrdWx0X2MtSkUtUTRaVWdUYWNnSDZCRUU5d0VXRGZvTXdDOUwxNHZtdjhLbFhNMmtnQVhmMW9IM3FSV3ZsVDhkU1VONnluc3VhRjd0UQ?oc=5"
     },
     {
-     "k": "Diligent Robotics secures $10M in series A funding",
+     "k": "Clearpath Robotics Adds $5M in Series C Funding",
      "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmpSbnZ5WTQ2MkxqenRaSXI2azI4ZmY4a0FSbkxISnBMdVhxelpZODRuQlNxRzNMU2R3b0RvQW44dzZxVmoydi1EZlpvaEZxWnZFR0N6bHR6dzdobGp4a3ZLU2drOG5teTZzY29yd1hzdl95MEpNOFAwdUx2Ump2V3kzZXFueHFz?oc=5"
-    },
-    {
-     "k": "DeepSeek's First Bet on a Post-95 Founder: China's Grid Robotics…",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ba0ZCRFlKUFY4eW1HY2tMcElpRndmVDQ2dlZXRVJLUFpMNVlmYk5IbTQtbk53UV9yZGpVczRGWGVueGpFVUhsRGh5WVk2WTBYQk1xYzUtRVlteUdfQjlYLTRKLUJjUHR6NV9Ba2J1R1BkZlpQQWc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ3JsSFFRS0FUSTJ5VndCX3h1Y3ZQNndNREV2c19DcWZXRkQ5THpvMXczMTJ3NTktSXRWUWdjeTM3QUZ0cndJZDBRVEpuNGNwMUdOLUlVa2Rna1pFdU1USHlSR3o0Y2Y4a2pvRmRZX0tWUWs2TWpnMVg2ODFjRzVGUjFselk?oc=5"
     }
    ]
   }
