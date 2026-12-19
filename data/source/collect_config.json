@@ -303,6 +303,28 @@
     "埃斯顿"
    ]
   },
+  "c-aitu-zhiyuan-embodied-intelligence": {
+   "q": "(\"艾图智元\" OR \"Aitu Zhiyuan\")",
+   "alias": [
+    "艾图智元",
+    "Aitu Zhiyuan",
+    "Aitu Embodied"
+   ]
+  },
+  "c-kling-ai": {
+   "q": "(\"Kling AI\" OR \"可灵\")",
+   "alias": [
+    "Kling AI",
+    "可灵",
+    "Beijing Kling"
+   ]
+  },
+  "c-pokebot": {
+   "q": "\"PokeBot\"",
+   "alias": [
+    "PokeBot"
+   ]
+  },
   "c-inspire-robots": {
    "q": "\"Inspire Robots\"",
    "alias": [
