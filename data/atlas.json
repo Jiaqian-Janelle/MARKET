@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-19",
 "audit_as_of": "2026-12-19T17:21:09Z",
-"refreshed": "2026-12-19T16:02:07Z",
+"refreshed": "2026-12-19T19:28:00Z",
 "reviewed": "2026-12-06",
-"events": 487,
+"events": 504,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,126 @@
 ],
 "feed": [
 {
+"t": "Bei Trigema ist man begeistert : „ Wir vereinen gerade zwei Welten",
+"u": "https://www.schwaebische.de/regional/zollernalb/dormettingen/bei-trigema-ist-man-begeistert-wir-vereinen-gerade-zwei-welten-5085050",
+"s": "schwaebische.de",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "El caso Mangione ya tiene su primera condena",
+"u": "https://www.larepublica.co/caja-fuerte/el-caso-mangione-ya-tiene-su-primera-condena-4550551",
+"s": "larepublica.co",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Κίνα : Ανθρωποειδή ρομπότ ρυθμίζουν την κυκλοφορία και καθοδηγούν πεζούς στους - 20°C",
+"u": "https://www.lifo.gr/now/world/kina-anthropoeidi-rompot-rythmizoyn-tin-kykloforia-kai-kathodigoyn-pezoys-stoys-20degc",
+"s": "lifo.gr",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "梁文锋投的项目 ， 一个都看不懂  |融资|王兴|具身",
+"u": "https://www.163.com/dy/article/LEH9OIAS05199LET.html",
+"s": "163.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Επένδυση $45 εκατ . σε εταιρεία με AI και συνεργεία για δίκτυα ενέργειας",
+"u": "https://www.inewsgr.com/500/ependysi-45-ekat-se-etaireia-me-AI-kai-synergeia-gia-diktya-energeias.htm",
+"s": "inewsgr.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "热钱退去 ， 具身智能回归商业现实 - 经济观察网 － 专业财经新闻网站",
+"u": "http://www.eeo.com.cn/2026/1219/1132329.shtml",
+"s": "eeo.com.cn",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "全球洞察 | 瑞典学者 ： 中国践行大国担当 推动与各国互利共赢",
+"u": "https://www.163.com/news/article/LEH88DML000189FH.html",
+"s": "163.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Личные мнения",
+"u": "https://autoreview.ru/articles/primeryaem-na-sebya/primerka-tenet-t4l",
+"s": "autoreview.ru",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "【 全球南方Z世代看北京 】 希望以后越来越好 ！ 外国博主对北京科技发展很期待|地标|赛博",
+"u": "https://www.163.com/news/article/LEH8FE3K000189FH.html",
+"s": "163.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "紫牛早新闻 | 今天江苏迎来本轮雨雪最强时段",
+"u": "https://www.yangtse.com/news/txs/202612/t20261219_423922.html",
+"s": "yangtse.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "新华财经早报 ： 12月19日 _ 东方财富网",
+"u": "https://finance.eastmoney.com/a/202612193959693933.html",
+"s": "finance.eastmoney.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "700亿赛力斯也上机器人牌桌了 _ 东方财富网",
+"u": "https://finance.eastmoney.com/a/202612193959693345.html",
+"s": "finance.eastmoney.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
 "t": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | 100 . 7 MIX - FM | Today Hit Music",
 "u": "https://mymixfm.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster/",
 "s": "mymixfm.com",
@@ -1279,6 +1399,7 @@
 "d": "2026-12-19",
 "k": "news",
 "c": [
+"c-hugging-face-lerobot",
 "c-qualcomm"
 ]
 },
@@ -1313,6 +1434,26 @@
 ]
 },
 {
+"t": "OnlyFans sta morendo per colpa dellintelligenza artificiale , Sophie Rain e i guadagni ( milionari ) calati del 35 % – Padovanews",
+"u": "https://www.padovanews.it/2026/12/19/onlyfans-sta-morendo-per-colpa-dellintelligenza-artificiale-sophie-rain-e-i-guadagni-milionari-calati-del-35/",
+"s": "padovanews.it",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "9天5板 龙头股暴涨 ！ 10万亿板块迎多重利好 _ 东方财富网",
+"u": "https://finance.eastmoney.com/a/202612193959687978.html",
+"s": "finance.eastmoney.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
 "t": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | HOT 96 | The Tri State # 1 Hit Music Station",
 "u": "https://hot96.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster/",
 "s": "hot96.com",
@@ -1333,6 +1474,27 @@
 ]
 },
 {
+"t": "突发 ， 法航一波音777客机紧急备降冰岛 ！ 以总理 ： 限哈马斯四个月解除武装 ； 美股存储股跳水 ， 美光科技跌超6 %； Anthropic涨超12 % ｜每经早参 _ 东方财富网",
+"u": "https://finance.eastmoney.com/a/202612193959689824.html",
+"s": "finance.eastmoney.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-anthropic",
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "汽车早报｜王兴在理想汽车的持股比例降至19 . 87 % 华境汽车获得独立造车资质",
+"u": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkermqu8886587.shtml",
+"s": "finance.sina.com.cn",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
 "t": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro ouster in Venezuela",
 "u": "https://www.wmur.com/article/us-soldier-convicted-wire-fraud-polymarket-bets-maduro-venezuela/74747476",
 "s": "wmur.com",
@@ -1349,7 +1511,18 @@
 "d": "2026-12-19",
 "k": "news",
 "c": [
+"c-hugging-face-lerobot",
 "c-nvidia"
+]
+},
+{
+"t": "Chinese humanoid developer ROBOTERA raises over $200M",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXEtU2gwQTZUZXJVNkVuZWR3QnFTMm1maWg0ZkhWQVFFZm1PRHhTSjk0RGVINDEyNFZua1BvaVNuM2hwS2FOcWhES1BwMzkwTG1oRTcyQnNOTnpFSXNtYWR1d3dXVzFyVV9jWS16cEpjTmE4Nl8tYktaMTQ3bS1HMkF3UUV0TVdMMlVLNQ?oc=5",
+"s": "Google News",
+"d": "2026-12-19",
+"k": "funding",
+"c": [
+"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -3108,176 +3281,6 @@
 "t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
 "u": "https://big1065.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
 "s": "big1065.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://alt987fm.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "alt987fm.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://realradio.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "realradio.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://933theeagle.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "933theeagle.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://q106.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "q106.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://1025wynr.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "1025wynr.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://z106.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "z106.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://kixcountry929.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "kixcountry929.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://95wxtk.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "95wxtk.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://1015theriver.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "1015theriver.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://kissfm1071.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "kissfm1071.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://wilm.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "wilm.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://wheb.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "wheb.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://961wtth.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "961wtth.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://us97.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "us97.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://gatorrocks.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "gatorrocks.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://tcrcountry.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "tcrcountry.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://newsradio1410.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "newsradio1410.iheart.com",
 "d": "2026-12-14",
 "k": "news",
 "c": [
@@ -23360,6 +23363,7 @@
 "d": "2026-12-19",
 "k": "news",
 "c": [
+"c-hugging-face-lerobot",
 "c-nvidia"
 ]
 },
@@ -23560,6 +23564,7 @@
 "d": "2026-12-19",
 "k": "news",
 "c": [
+"c-hugging-face-lerobot",
 "c-qualcomm"
 ]
 },
@@ -25393,81 +25398,80 @@
 "founded": 2016,
 "news": [
 {
-"t": "Ça valorise dix ans de travail et de recherche    : le CHU de Nîmes se classe troisième au palmarès des hôpitaux du Point pour la prothèse de hanche",
-"u": "https://www.midilibre.fr/2026/12/17/ca-valorise-dix-ans-de-travail-et-de-recherche-le-chu-de-nimes-se-classe-troisieme-au-palmares-des-hopitaux-du-point-pour-la-prothese-de-hanche-13706447.php",
-"s": "midilibre.fr",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot",
-"c-rerun"
-]
-},
-{
-"t": "Ρομπότ « κουράστηκε » από τη δουλειά και έπεσε στο χιόνι - Viral βίντεο από τη στιγμή της κατάρρευσης",
-"u": "https://www.newsit.gr/kosmos/rompot-kourastike-apo-ti-douleia-kai-epese-sto-xioni-viral-vinteo-apo-ti-stigmi-tis-katarreysis/4849723/",
-"s": "newsit.gr",
-"d": "2026-12-17",
+"t": "Bei Trigema ist man begeistert : „ Wir vereinen gerade zwei Welten",
+"u": "https://www.schwaebische.de/regional/zollernalb/dormettingen/bei-trigema-ist-man-begeistert-wir-vereinen-gerade-zwei-welten-5085050",
+"s": "schwaebische.de",
+"d": "2026-12-19",
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
 ]
 },
 {
-"t": "Ρομπότ « κουράστηκε » να καθαρίζει το χιόνι και κατέρρευσε ( βίντεο ) - HuffPost - Ειδήσεις και Απόψεις από την Ελλάδα και τον ΚόσμοΡομπότ « κουράστηκε » να καθαρίζει το χιόνι και κατέρρευσε ( βίντεο )",
-"u": "https://www.huffingtonpost.gr/diethnes/robot-kourastike-na-katharizei-to/",
-"s": "huffingtonpost.gr",
-"d": "2026-12-17",
+"t": "El caso Mangione ya tiene su primera condena",
+"u": "https://www.larepublica.co/caja-fuerte/el-caso-mangione-ya-tiene-su-primera-condena-4550551",
+"s": "larepublica.co",
+"d": "2026-12-19",
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
 ]
 },
 {
-"t": "高盛开始缩减招聘了 _ 新浪科技 _ 新浪网",
-"u": "https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkemupk6446119.shtml",
-"s": "finance.sina.com.cn",
-"d": "2026-12-17",
+"t": "Κίνα : Ανθρωποειδή ρομπότ ρυθμίζουν την κυκλοφορία και καθοδηγούν πεζούς στους - 20°C",
+"u": "https://www.lifo.gr/now/world/kina-anthropoeidi-rompot-rythmizoyn-tin-kykloforia-kai-kathodigoyn-pezoys-stoys-20degc",
+"s": "lifo.gr",
+"d": "2026-12-19",
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
 ]
 },
 {
-"t": "603893 ， 涨停后炸板 ， 巨量资金涌入 ！ _ 东方财富网",
-"u": "https://finance.eastmoney.com/a/202612173957973823.html",
-"s": "finance.eastmoney.com",
-"d": "2026-12-17",
+"t": "梁文锋投的项目 ， 一个都看不懂  |融资|王兴|具身",
+"u": "https://www.163.com/dy/article/LEH9OIAS05199LET.html",
+"s": "163.com",
+"d": "2026-12-19",
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
 ]
 },
 {
-"t": "Mega Man : Dual Override ya tiene fecha de lanzamiento",
-"u": "https://es.ign.com/mega-man-dual-override/236662/mega-man-dual-override-ya-tiene-fecha-de-lanzamiento",
-"s": "es.ign.com",
-"d": "2026-12-17",
+"t": "Επένδυση $45 εκατ . σε εταιρεία με AI και συνεργεία για δίκτυα ενέργειας",
+"u": "https://www.inewsgr.com/500/ependysi-45-ekat-se-etaireia-me-AI-kai-synergeia-gia-diktya-energeias.htm",
+"s": "inewsgr.com",
+"d": "2026-12-19",
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
 ]
 },
 {
-"t": "603893 ， 涨停后炸板 ， 巨量资金涌入 ！",
-"u": "https://www.stcn.com/article/detail/4385518.html",
-"s": "stcn.com",
-"d": "2026-12-17",
+"t": "热钱退去 ， 具身智能回归商业现实 - 经济观察网 － 专业财经新闻网站",
+"u": "http://www.eeo.com.cn/2026/1219/1132329.shtml",
+"s": "eeo.com.cn",
+"d": "2026-12-19",
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
 ]
 },
 {
-"t": "三星坚持CPU优先AI - RAN战略 ， KDDI明年开始商用部署",
-"u": "https://www.citnews.com.cn/news/225834",
-"s": "citnews.com.cn",
-"d": "2026-12-17",
+"t": "全球洞察 | 瑞典学者 ： 中国践行大国担当 推动与各国互利共赢",
+"u": "https://www.163.com/news/article/LEH88DML000189FH.html",
+"s": "163.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot"
+]
+},
+{
+"t": "Личные мнения",
+"u": "https://autoreview.ru/articles/primeryaem-na-sebya/primerka-tenet-t4l",
+"s": "autoreview.ru",
+"d": "2026-12-19",
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
@@ -25477,10 +25481,10 @@
 "val_usd": null,
 "round_ym": null,
 "activity": {
-"n30": 132,
-"n90": 133,
+"n30": 150,
+"n90": 151,
 "deals90": 2,
-"score": 120.96
+"score": 138.96
 }
 },
 {
@@ -47800,6 +47804,17 @@
 ],
 "news": [
 {
+"t": "突发 ， 法航一波音777客机紧急备降冰岛 ！ 以总理 ： 限哈马斯四个月解除武装 ； 美股存储股跳水 ， 美光科技跌超6 %； Anthropic涨超12 % ｜每经早参 _ 东方财富网",
+"u": "https://finance.eastmoney.com/a/202612193959689824.html",
+"s": "finance.eastmoney.com",
+"d": "2026-12-19",
+"k": "news",
+"c": [
+"c-anthropic",
+"c-hugging-face-lerobot"
+]
+},
+{
 "t": "Anthropic und Arm : Standard für KI - Agenten an Geräten",
 "u": "https://www.drweb.de/anthropic-arm-model-hardware-standard/",
 "s": "drweb.de",
@@ -47869,25 +47884,15 @@
 "c": [
 "c-anthropic"
 ]
-},
-{
-"t": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO",
-"u": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/",
-"s": "Crunchbase News",
-"d": "2026-12-01",
-"k": "ipo",
-"c": [
-"c-anthropic"
-]
 }
 ],
 "val_usd": 965000000000.0,
 "round_ym": "2026-05",
 "activity": {
-"n30": 8,
-"n90": 9,
+"n30": 9,
+"n90": 10,
 "deals90": 7,
-"score": 18.11
+"score": 19.11
 },
 "key_people": [
 {
@@ -64493,6 +64498,16 @@
 "founded": 2024,
 "news": [
 {
+"t": "Chinese humanoid developer ROBOTERA raises over $200M",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXEtU2gwQTZUZXJVNkVuZWR3QnFTMm1maWg0ZkhWQVFFZm1PRHhTSjk0RGVINDEyNFZua1BvaVNuM2hwS2FOcWhES1BwMzkwTG1oRTcyQnNOTnpFSXNtYWR1d3dXVzFyVV9jWS16cEpjTmE4Nl8tYktaMTQ3bS1HMkF3UUV0TVdMMlVLNQ?oc=5",
+"s": "Google News",
+"d": "2026-12-19",
+"k": "funding",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
 "t": "First Hydrogen Takes 15% Stake in RoboticsCo to Tap Humanoid Robotics Actuation Market",
 "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaFdXUjBEUUpZOE5SeVE1ZzdRVVVNUnE3MlByTUFvdnpHY2tYekI0M0ZwV01Sbkh1UEFRUUFxRWFNYnJpbWtiSVBQSTFkcm5QMDBKMnBJQ2xnclNfRTY5OWFuNnh5UjE3Ulp4UXdVV09PZTJPVlVRUXc1T2hXWlAyMFoxRDhwd09aVUJZbzMzRTkySnhoc1FIdWdldFAtQTRTVGpjR0xWQnlocHNWcm03Y05kbWNKcGljMHc?oc=5",
 "s": "Google News",
@@ -64569,25 +64584,15 @@
 "c": [
 "c-humanoid-skl-robotics"
 ]
-},
-{
-"t": "ALLEX-02: Mobile humanoid robot that can lift 66 pounds to debut at CES 2027",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdGFBRGxLRG80bjBndFZpYXpsdjlWMEVOY251S2N5cTduUzh6VXdMSW1KV29NRXJHWng1WnBMUHpiN0xtQ3laZjNyVGw3eUd0ckFBYTFDb294UEdxaWRwWXNfZ0VtS0JQaWJJRkcwN3QtQ0pud0RTMm5wbjFpZ1dWQ3IxM3ZvSXhqTVVhV0E3WHdFQQ?oc=5",
-"s": "Google News",
-"d": "2026-12-15",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 43,
-"n90": 59,
-"deals90": 33,
-"score": 94.69
+"n30": 44,
+"n90": 60,
+"deals90": 34,
+"score": 97.69
 }
 },
 {
