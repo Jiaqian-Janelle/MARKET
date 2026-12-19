@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-19",
 "audit_as_of": "2026-12-18T23:12:55Z",
-"refreshed": "2026-12-19T01:13:34Z",
+"refreshed": "2026-12-19T11:58:02Z",
 "reviewed": "2026-12-06",
-"events": 473,
+"events": 478,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -1324,6 +1324,46 @@
 ]
 },
 {
+"t": "ICON PLC filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1060955/000162828026080459/0001628280-26-080459-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-18",
+"k": "filing",
+"c": [
+"c-icon"
+]
+},
+{
+"t": "USA Rare Earth, Inc. filed SEC Form SCHEDULE 13G",
+"u": "https://www.sec.gov/Archives/edgar/data/1970622/000159588826000179/0001595888-26-000179-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-18",
+"k": "stake",
+"c": [
+"c-usa-rare-earth"
+]
+},
+{
+"t": "newcleo plc filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2131813/000095010326019485/0000950103-26-019485-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-18",
+"k": "filing",
+"c": [
+"c-newcleo"
+]
+},
+{
+"t": "MICRON TECHNOLOGY INC filed SEC Form 10-Q",
+"u": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/0000723125-26-000044-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-18",
+"k": "filing",
+"c": [
+"c-micron-technology"
+]
+},
+{
 "t": "MICRON TECHNOLOGY INC filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm",
 "s": "SEC EDGAR",
@@ -1381,6 +1421,16 @@
 "k": "funding",
 "c": [
 "c-deepseek"
+]
+},
+{
+"t": "Agile Robots Raises $500M at $8.5B Valuation [2026]",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeUNzMkV3bEJJMWxQY2pydUNDdTZYejNpREs5dFQtUEZyUm1FY1d6STBxaFh1UzYzNmZ4LV9rNXF3bGptVmd3dl9uQVVyN3EwUUc2cVVhdHk0WTVkT25LMzZhamVJaDdaSk9OWDhNb0dHNXNSb0hpd25vcERGZVZTdm9DR2xFOWJWc1EtUg?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "funding",
+"c": [
+"c-agile-robots"
 ]
 },
 {
@@ -3234,56 +3284,6 @@
 "k": "filing",
 "c": [
 "c-elbit-systems"
-]
-},
-{
-"t": "Sony Group Corp filed SEC Form 6-K",
-"u": "https://www.sec.gov/Archives/edgar/data/313838/000110465926136797/0001104659-26-136797-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-14",
-"k": "filing",
-"c": [
-"c-sony-sony-semiconductor-solutions"
-]
-},
-{
-"t": "CoreWeave, Inc. filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/0001769628-26-000496-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-14",
-"k": "filing",
-"c": [
-"c-coreweave"
-]
-},
-{
-"t": "USA Rare Earth, Inc. filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/0001213900-26-129151-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-14",
-"k": "filing",
-"c": [
-"c-usa-rare-earth"
-]
-},
-{
-"t": "Auterion Raises $150 Million for Military Drone Software",
-"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1dWSmwxQjY0T2ZRVWx0LVJSbXE4Y0JyZE8yNVBkSldscHlBUlFUMXI1M3U0WVFFSkkzRmRmT0ZsN2ZDc1RILXl3Z0xuMm0zNWszLU5NM2ZrM1pqUU1FOTBNazgxWjhCaDdKUzNBa1RQUHdGNnVZdV9wRnRIOEQ4T1ExNFZhT2gt?oc=5",
-"s": "Google News",
-"d": "2026-12-13",
-"k": "funding",
-"c": [
-"c-auterion"
-]
-},
-{
-"t": "LG Display to Debut Humanoid Real Face Display at CES 2027",
-"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IZ05keXBDYTVFQ2VEMXltREN2N0U0M1duYW90bkxRbDFyQnZVSkxuSmZtQkNGbWluUHc5YnlpX0s2TXhmc3Q1OU1obXpZSmU4MTB2UEkzUWw?oc=5",
-"s": "Google News",
-"d": "2026-12-13",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -5995,6 +5995,14 @@
 ],
 "candidates": [
 {
+"t": "San Francisco Robot Startup Raises $1.5B At $20.6B Valuation",
+"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRkJISHV0c3U0SzcxUXhVYmh1NXRfS2RUS1ZheVN2TXBkQWRoOG8zVHcweWZ5VlprakhMNlVNWlNJYkxHMndZeEk2TWhQTm5WVW9ISkNNaE92SHZCRHYzN3RMemdFZC1peG5NZ05fUU12R3pLSlY4SU91ZFVNU1R4R2dUcGtfSy1HaXN1QmxnRWxUUkhZMEExb2xYemtWdnFKTHptT2dqUTBOd1NfYXluUW10ckVCVjh4aFYtaE5udWJ4NWJkcjNueQ?oc=5",
+"s": "Google News",
+"d": "2026-12-19",
+"k": "funding",
+"c": []
+},
+{
 "t": "Mondio Robotics, Inc. filed SEC Form D",
 "u": "https://www.sec.gov/Archives/edgar/data/2170828/000217082826000001/0002170828-26-000001-index.htm",
 "s": "SEC EDGAR",
@@ -6301,14 +6309,6 @@
 {
 "t": "Reflection Robotics Funding: $12M Seed for Precision Manufacturing Robot AI",
 "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81MGY3MWdUQ2s5RFl2XzJFNFphdmdTOUdSMDExbUJsSmsxMDE5aGhPdi1Db19WY0Q2cV9KdE12X2JKOXY0dmJXMmhKLWRWQjJrV0MyQUZDUk5jMmxUREsxQ1lKNHR1ODYy?oc=5",
-"s": "Google News",
-"d": "2026-12-13",
-"k": "funding",
-"c": []
-},
-{
-"t": "Ground Autonomy Startup Overland AI Raises $360M Series B at $1.5B Valuation",
-"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hMXFKUFp5dUFldUZxSnNrVUdOR2NDT3RlRklOMHFOa056ckdYOUxRR0JxR0pMX3cza0NIbEFxRDJ6Y3Zpcm56X0dOcmI3bUp6REk4?oc=5",
 "s": "Google News",
 "d": "2026-12-13",
 "k": "funding",
@@ -45348,6 +45348,16 @@
 ],
 "news": [
 {
+"t": "USA Rare Earth, Inc. filed SEC Form SCHEDULE 13G",
+"u": "https://www.sec.gov/Archives/edgar/data/1970622/000159588826000179/0001595888-26-000179-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-18",
+"k": "stake",
+"c": [
+"c-usa-rare-earth"
+]
+},
+{
 "t": "USA Rare Earth, Inc. filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/0001213900-26-129151-index.htm",
 "s": "SEC EDGAR",
@@ -45366,10 +45376,10 @@
 "val_usd": null,
 "round_ym": "2026-03",
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 1.34
+"score": 3.29
 }
 },
 {
@@ -54426,14 +54436,25 @@
 "region": "us",
 "founders": [],
 "founded": 2017,
-"news": [],
+"news": [
+{
+"t": "ICON PLC filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1060955/000162828026080459/0001628280-26-080459-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-18",
+"k": "filing",
+"c": [
+"c-icon"
+]
+}
+],
 "val_usd": 1400000000.0,
 "round_ym": "2026-10",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.47
 }
 },
 {
@@ -57984,6 +58005,16 @@
 "founded": 1978,
 "news": [
 {
+"t": "MICRON TECHNOLOGY INC filed SEC Form 10-Q",
+"u": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/0000723125-26-000044-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-18",
+"k": "filing",
+"c": [
+"c-micron-technology"
+]
+},
+{
 "t": "MICRON TECHNOLOGY INC filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm",
 "s": "SEC EDGAR",
@@ -58002,10 +58033,10 @@
 "val_usd": null,
 "round_ym": "2026-09",
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 1.43
+"score": 2.9
 }
 },
 {
@@ -61819,6 +61850,16 @@
 "news": [
 {
 "t": "newcleo plc filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/2131813/000095010326019485/0000950103-26-019485-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-18",
+"k": "filing",
+"c": [
+"c-newcleo"
+]
+},
+{
+"t": "newcleo plc filed SEC Form 6-K",
 "u": "https://www.sec.gov/Archives/edgar/data/2131813/000095010326019365/0000950103-26-019365-index.htm",
 "s": "SEC EDGAR",
 "d": "2026-12-16",
@@ -61841,10 +61882,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 2,
-"n90": 2,
+"n30": 3,
+"n90": 3,
 "deals90": 0,
-"score": 2.65
+"score": 4.11
 }
 },
 {
@@ -63950,6 +63991,16 @@
 "founded": 2018,
 "news": [
 {
+"t": "Agile Robots Raises $500M at $8.5B Valuation [2026]",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeUNzMkV3bEJJMWxQY2pydUNDdTZYejNpREs5dFQtUEZyUm1FY1d6STBxaFh1UzYzNmZ4LV9rNXF3bGptVmd3dl9uQVVyN3EwUUc2cVVhdHk0WTVkT25LMzZhamVJaDdaSk9OWDhNb0dHNXNSb0hpd25vcERGZVZTdm9DR2xFOWJWc1EtUg?oc=5",
+"s": "Google News",
+"d": "2026-12-17",
+"k": "funding",
+"c": [
+"c-agile-robots"
+]
+},
+{
 "t": "SoftBank and Nvidia lead $500 million funding round for Agile Robots",
 "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13OG1SS3d0NjY1UnJBNlNkTUwwRGpRS2VMUHFHQUhFTThqamJ0UDh0bnF5dGtwdmVObjlNcFJvc3hsQWF0eXNyby1KSklyTjJQVUhmV3RDVWlnTTVybTlDcXROeDJUU3lVY0dmYnNFUFExbmxIaVpyQjdjNGxrUQ?oc=5",
 "s": "Google News",
@@ -63986,10 +64037,10 @@
 "val_usd": 8500000000.0,
 "round_ym": "2026-11",
 "activity": {
-"n30": 1,
-"n90": 3,
-"deals90": 3,
-"score": 4.99
+"n30": 2,
+"n90": 4,
+"deals90": 4,
+"score": 7.85
 }
 },
 {
