@@ -145,14 +145,14 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "393",
+      "v": "396",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
       "v": "250",
-      "pct": 64,
+      "pct": 63,
       "hi": false
      },
      {
@@ -177,6 +177,11 @@
    },
    "foot": [
     {
+     "k": "Nomagic raises funding to invest in AI for picking robots",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQelkzZk9nYkl5dVhIeVZXWnB3aWlUMUxpaHdvdk9DUUotV1Zidno2Q3ZRYUZIdURPZUF2X1F5S3BDUXJhaUxzcmF5Wi1pR1l6clRzZ3lIaUpJR1lwdnVsME5uYmIzQV9Ea21heG1EQk9kUVl2emV5SmxwT21nVUY3OEZyX0MtbE9UQ2h5cF9zNWhWQ1E?oc=5"
+    },
+    {
      "k": "Waymo and Uber “Might Even Join Forces and Merge,” Predicts Jason…",
      "v": "M&A · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT2JYb2FlQXFfSGl1MloxU2pxVjQtcV9oMFFSTXY0VnAwa2lvcjd2MjJIalJmcHpubmFUd09lbE9SN01yM1VtNHkzRGdxMEI4a3M5MXRONjhsdVRDTDZMS2cyUl9sRFFSSDlhVHhCYVRQZnBQbi1NbmM4MndmVkNGZDJpeWxXZjIyRE5icTc3WDYxTkxTdHUxNGRTS0FlVFdxVl81ZV9hbV9oc2ZCbEpjb1IxYURCakVyWGtFQXdUa3NNYXdNWkpmTUxjSk1SNEhwYmFaazhZYw?oc=5"
@@ -185,11 +190,6 @@
      "k": "Robot AI Developer Physical Intelligence Raises $1.5B at a $20.6B…",
      "v": "Funding · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12OGhmbTFxS0c3Tjk4b2V0ckpyY3JDalQ5SGoyWUJkcDV4eTBoalN1Zm1faVZaazZPeV9zSzdQaTVhRjlseF81TmhwNTlyX2hGdVZ3?oc=5"
-    },
-    {
-     "k": "Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6…",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRkJISHV0c3U0SzcxUXhVYmh1NXRfS2RUS1ZheVN2TXBkQWRoOG8zVHcweWZ5VlprakhMNlVNWlNJYkxHMndZeEk2TWhQTm5WVW9ISkNNaE92SHZCRHYzN3RMemdFZC1peG5NZ05fUU12R3pLSlY4SU91ZFVNU1R4R2dUcGtfSy1HaXN1QmxnRWxUUkhZMEExb2xYemtWdnFKTHptT2dqUTBOd1NfYXluUW10ckVCVjh4aFYtaE5udWJ4NWJkcjNueQ?oc=5"
     }
    ]
   }

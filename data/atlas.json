@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-20",
 "audit_as_of": "2026-12-20T17:31:54Z",
-"refreshed": "2026-12-20T16:17:44Z",
+"refreshed": "2026-12-20T19:31:13Z",
 "reviewed": "2026-12-06",
-"events": 507,
+"events": 508,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,16 @@
 }
 ],
 "feed": [
+{
+"t": "Nomagic raises funding to invest in AI for picking robots",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQelkzZk9nYkl5dVhIeVZXWnB3aWlUMUxpaHdvdk9DUUotV1Zidno2Q3ZRYUZIdURPZUF2X1F5S3BDUXJhaUxzcmF5Wi1pR1l6clRzZ3lIaUpJR1lwdnVsME5uYmIzQV9Ea21heG1EQk9kUVl2emV5SmxwT21nVUY3OEZyX0MtbE9UQ2h5cF9zNWhWQ1E?oc=5",
+"s": "Google News",
+"d": "2026-12-20",
+"k": "funding",
+"c": [
+"c-nomagic"
+]
+},
 {
 "t": "Waymo and Uber “Might Even Join Forces and Merge,” Predicts Jason Calacanis. Alphabet Needs a Fix for Its Robotaxi Gap",
 "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT2JYb2FlQXFfSGl1MloxU2pxVjQtcV9oMFFSTXY0VnAwa2lvcjd2MjJIalJmcHpubmFUd09lbE9SN01yM1VtNHkzRGdxMEI4a3M5MXRONjhsdVRDTDZMS2cyUl9sRFFSSDlhVHhCYVRQZnBQbi1NbmM4MndmVkNGZDJpeWxXZjIyRE5icTc3WDYxTkxTdHUxNGRTS0FlVFdxVl81ZV9hbV9oc2ZCbEpjb1IxYURCakVyWGtFQXdUa3NNYXdNWkpmTUxjSk1SNEhwYmFaazhZYw?oc=5",
@@ -3270,16 +3280,6 @@
 {
 "t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
 "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSkNVVHpfbXhHN0V2S2tqRXo2WThQUlZ2QUxNbXY2b1NVYkduVXdsRWlrZzNvRjRLeTBpTk9VUEJvVUNaTHJMbWpiNFlHZWpWaWhSbTBpU0VIX2FVdkQ4SHc1YkRud2NubXNjalJyeU5obWZFQTR0YUNMNkNNeGtQb2hSREFDc3ZEVHRiZjF6SGNNWjd6Snc?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTG80anlxYzRtSEVUZ1plTnAwMXAxeWpDLWFmZ3NKOTE4X1dGMHN5T0Y1bzAzbkh1VlhTTlc0aWdCdWpvaFg0aVRObjNWR042M2E3am0wVFhyX3RVTzBDWk5DWW13emk0SkhiSDJ3a2NjajlpMmxOalhTNVR3ZTZ5Z3ZPakRKRFVhY1BXQm5BNDZyYU5xT2xwWnI5N3l6TzIxR3pVYy1B?oc=5",
 "s": "Google News",
 "d": "2026-12-14",
 "k": "ipo",
@@ -64652,14 +64652,25 @@
 "pid": "p-kacper-nowicki"
 }
 ],
-"news": [],
+"news": [
+{
+"t": "Nomagic raises funding to invest in AI for picking robots",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQelkzZk9nYkl5dVhIeVZXWnB3aWlUMUxpaHdvdk9DUUotV1Zidno2Q3ZRYUZIdURPZUF2X1F5S3BDUXJhaUxzcmF5Wi1pR1l6clRzZ3lIaUpJR1lwdnVsME5uYmIzQV9Ea21heG1EQk9kUVl2emV5SmxwT21nVUY3OEZyX0MtbE9UQ2h5cF9zNWhWQ1E?oc=5",
+"s": "Google News",
+"d": "2026-12-20",
+"k": "funding",
+"c": [
+"c-nomagic"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2026-01",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 3.0
 }
 },
 {
