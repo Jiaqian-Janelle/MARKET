@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-20",
 "audit_as_of": "2026-12-19T22:37:14Z",
-"refreshed": "2026-12-20T00:15:47Z",
+"refreshed": "2026-12-20T16:17:44Z",
 "reviewed": "2026-12-06",
-"events": 505,
+"events": 507,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,26 @@
 }
 ],
 "feed": [
+{
+"t": "Waymo and Uber “Might Even Join Forces and Merge,” Predicts Jason Calacanis. Alphabet Needs a Fix for Its Robotaxi Gap",
+"u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT2JYb2FlQXFfSGl1MloxU2pxVjQtcV9oMFFSTXY0VnAwa2lvcjd2MjJIalJmcHpubmFUd09lbE9SN01yM1VtNHkzRGdxMEI4a3M5MXRONjhsdVRDTDZMS2cyUl9sRFFSSDlhVHhCYVRQZnBQbi1NbmM4MndmVkNGZDJpeWxXZjIyRE5icTc3WDYxTkxTdHUxNGRTS0FlVFdxVl81ZV9hbV9oc2ZCbEpjb1IxYURCakVyWGtFQXdUa3NNYXdNWkpmTUxjSk1SNEhwYmFaazhZYw?oc=5",
+"s": "Google News",
+"d": "2026-12-20",
+"k": "ma",
+"c": [
+"c-waymo"
+]
+},
+{
+"t": "Robot AI Developer Physical Intelligence Raises $1.5B at a $20.6B Valuation",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12OGhmbTFxS0c3Tjk4b2V0ckpyY3JDalQ5SGoyWUJkcDV4eTBoalN1Zm1faVZaazZPeV9zSzdQaTVhRjlseF81TmhwNTlyX2hGdVZ3?oc=5",
+"s": "Google News",
+"d": "2026-12-20",
+"k": "funding",
+"c": [
+"c-physical-intelligence"
+]
+},
 {
 "t": "Bei Trigema ist man begeistert : „ Wir vereinen gerade zwei Welten",
 "u": "https://www.schwaebische.de/regional/zollernalb/dormettingen/bei-trigema-ist-man-begeistert-wir-vereinen-gerade-zwei-welten-5085050",
@@ -3265,26 +3285,6 @@
 "k": "ipo",
 "c": [
 "c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://y100.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "y100.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her",
-"u": "https://real923la.iheart.com/content/2026-12-14-georgia-mayor-escorted-out-of-meeting-after-refusing-to-give-up-gavel-as-council-moved-to-oust-her/",
-"s": "real923la.iheart.com",
-"d": "2026-12-14",
-"k": "news",
-"c": [
-"c-ouster"
 ]
 },
 {
@@ -5985,6 +5985,38 @@
 ],
 "candidates": [
 {
+"t": "gulf investors ai robotics company acquisition fund",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOejdkb0pfUnRubks0Uk4xWkkxSFdfeEM2N1ZjOFZTM3J2YzE2N25vZ1pjYUthcFVGcXZjM3NPNXV3N3JxR1NmZ1FWRHh6YTFESWU0cE03U0tJWU1BUDVFNWtlcXk3dnBZZTZpSjRXY0ZHTHRtczNqNkRXa0pqWXkwbmdockJ1aDhpSDA0?oc=5",
+"s": "Google News",
+"d": "2026-12-20",
+"k": "ma",
+"c": []
+},
+{
+"t": "ABB acquires mobile robot vendor ASTI",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLLU56WnJfdFd2c2p0N292dGNadE8yVjVZM09pRHBtb01Xb3d6LWkwaUhzRWpLMGowR0IzcWNBTFJVS09MTXBRd282R25xRkNIQnBmY1Q0Y0Zhb3gxSkZLTUdlMkIwQXY3c2lwNGpPSVdxUThHNFBhRw?oc=5",
+"s": "Google News",
+"d": "2026-12-20",
+"k": "ma",
+"c": []
+},
+{
+"t": "LG Innotek to Debut Robot Sensors, Self-Driving Modules at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91a1MzbDQ1bEY5UlJpZU1GOE4wMWRkLThZT0hrQ2JaWFRmU1YxVU9Ea0haNDI3QTZqRUJJZFNhS3pLMHBvT0hld2pYeFVXa0RpS2txVlFHbkFtMVpYTThPd3MyeUhzNi04dm92UTk1MWNXQUkzTEE?oc=5",
+"s": "Google News",
+"d": "2026-12-20",
+"k": "ipo",
+"c": []
+},
+{
+"t": "U.S. Robot Actuator Maker Westmag Raises $80M Series A, Plans to Expand Capacity 10x",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzdGtwRFM1UnE5ZDdZYkJrcFNXNkRwT2lYQXJHcGI1UUNPMTNtRGxIdFl4S3VyNmQtMXJ1LU5BYWtzUlVGN0VfUVRnamRvVlhVWjcw?oc=5",
+"s": "Google News",
+"d": "2026-12-20",
+"k": "funding",
+"c": []
+},
+{
 "t": "Blue Ocean Robotics Acquires Telepresence Robot Beam",
 "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX1JaS09VQ05za1hXaGdpend4ZFNXaTFSSkNBaktVN3FuMGZ0RTUyRUZFR0R4aHBDTm1vdjhjcnQwUE1lbVZMRGxhTW5aTzZtRmVEWkplOWtrbnRQSHU1bmFZWk5FWnUzMWV4VU9tVlNTQzc1RnV5WHRybGZKelJLOTNlY3d3bzZqZlo3Ng?oc=5",
 "s": "Google News",
@@ -6270,38 +6302,6 @@
 "s": "Google News",
 "d": "2026-12-14",
 "k": "funding",
-"c": []
-},
-{
-"t": "PIROBOTICS a Series of CGF2026 LLC filed SEC Form D",
-"u": "https://www.sec.gov/Archives/edgar/data/2168356/000216835626000001/0002168356-26-000001-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-14",
-"k": "funding",
-"c": []
-},
-{
-"t": "Shalah Physical AI Fund I LLC filed SEC Form D",
-"u": "https://www.sec.gov/Archives/edgar/data/2170098/000217009826000001/0002170098-26-000001-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-14",
-"k": "funding",
-"c": []
-},
-{
-"t": "AGC Path Robotics I, a Series of AGC Parallax Fund I LLC filed SEC Form D",
-"u": "https://www.sec.gov/Archives/edgar/data/2170020/000217002026000001/0002170020-26-000001-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-14",
-"k": "funding",
-"c": []
-},
-{
-"t": "Merit Medical’s $750M Acquisition Leads as J&J Launches MONARCH Robotics and Medicare Proposes Broader CGM Coverage",
-"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSkR6ZE9uLURDRUNfc3R1Z21vbnl5N0VaYXduRExCcUsxMXBZUUstWmtWMm5kUndwNGxDdHNmbk1PVHMxSHFUblZOMzlJTU9hQzdVUXc1OGFHcC15ZXJLYk9aUm9wU1hNeW9zazZCYUszQjctZzlrUThkb1VXM192VA?oc=5",
-"s": "Google News",
-"d": "2026-12-13",
-"k": "ma",
 "c": []
 }
 ],
@@ -27167,6 +27167,16 @@
 "founded": 2024,
 "news": [
 {
+"t": "Robot AI Developer Physical Intelligence Raises $1.5B at a $20.6B Valuation",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12OGhmbTFxS0c3Tjk4b2V0ckpyY3JDalQ5SGoyWUJkcDV4eTBoalN1Zm1faVZaazZPeV9zSzdQaTVhRjlseF81TmhwNTlyX2hGdVZ3?oc=5",
+"s": "Google News",
+"d": "2026-12-20",
+"k": "funding",
+"c": [
+"c-physical-intelligence"
+]
+},
+{
 "t": "Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation",
 "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRkJISHV0c3U0SzcxUXhVYmh1NXRfS2RUS1ZheVN2TXBkQWRoOG8zVHcweWZ5VlprakhMNlVNWlNJYkxHMndZeEk2TWhQTm5WVW9ISkNNaE92SHZCRHYzN3RMemdFZC1peG5NZ05fUU12R3pLSlY4SU91ZFVNU1R4R2dUcGtfSy1HaXN1QmxnRWxUUkhZMEExb2xYemtWdnFKTHptT2dqUTBOd1NfYXluUW10ckVCVjh4aFYtaE5udWJ4NWJkcjNueQ?oc=5",
 "s": "Google News",
@@ -27235,26 +27245,15 @@
 "c": [
 "c-physical-intelligence"
 ]
-},
-{
-"t": "Physical Intelligence unveils π1 robot brain days after OpenAI’s Skydive debut",
-"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnZVphdXNOZEM2S1ZXNk9GZEdTRzB6YWpkZHBZUFEtUFQtVURSN0dqZEwzTE95V2h2ZVRCNEpvcW10ZWowcThXNFE1VTZFQmV5VDJwUXl4ZFYxcHlEWjZSMW95Z1pmYzhaUDM5UnFtYzN1S0dxNEVqYUxuTmtCdw?oc=5",
-"s": "Google News",
-"d": "2026-12-16",
-"k": "ipo",
-"c": [
-"c-openai",
-"c-physical-intelligence"
-]
 }
 ],
 "val_usd": 5600000000.0,
 "round_ym": "2026-05",
 "activity": {
-"n30": 9,
-"n90": 10,
-"deals90": 8,
-"score": 23.45
+"n30": 10,
+"n90": 11,
+"deals90": 9,
+"score": 26.45
 }
 },
 {
@@ -35761,6 +35760,16 @@
 "founded": 2009,
 "news": [
 {
+"t": "Waymo and Uber “Might Even Join Forces and Merge,” Predicts Jason Calacanis. Alphabet Needs a Fix for Its Robotaxi Gap",
+"u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT2JYb2FlQXFfSGl1MloxU2pxVjQtcV9oMFFSTXY0VnAwa2lvcjd2MjJIalJmcHpubmFUd09lbE9SN01yM1VtNHkzRGdxMEI4a3M5MXRONjhsdVRDTDZMS2cyUl9sRFFSSDlhVHhCYVRQZnBQbi1NbmM4MndmVkNGZDJpeWxXZjIyRE5icTc3WDYxTkxTdHUxNGRTS0FlVFdxVl81ZV9hbV9oc2ZCbEpjb1IxYURCakVyWGtFQXdUa3NNYXdNWkpmTUxjSk1SNEhwYmFaazhZYw?oc=5",
+"s": "Google News",
+"d": "2026-12-20",
+"k": "ma",
+"c": [
+"c-waymo"
+]
+},
+{
 "t": "Neolix Deploys Autonomous Fleet Nine Times Waymo's Size, Gears Up for Hong Kong IPO Next Year",
 "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43b3NFRlpPcUNVclIyM3dZcUZXVlA0MjdUT25JUXNqTzEtSXFzTElqeFZubzZqaUhtSUxtUnZHMGpMOENtRzhiY3JMNkE2anNLdkdjampadkNFXzdtVVE?oc=5",
 "s": "Google News",
@@ -35832,10 +35841,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 4,
-"n90": 5,
-"deals90": 2,
-"score": 6.83
+"n30": 5,
+"n90": 6,
+"deals90": 3,
+"score": 9.83
 }
 },
 {
