@@ -145,19 +145,19 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "406",
+      "v": "410",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
-      "v": "250",
-      "pct": 62,
+      "v": "282",
+      "pct": 69,
       "hi": false
      },
      {
       "k": "Chips",
-      "v": "153",
+      "v": "156",
       "pct": 38,
       "hi": false
      },
@@ -177,6 +177,11 @@
    },
    "foot": [
     {
+     "k": "Newbury Street II Seeks Shareholder Vote on Fort Robotics Merger",
+     "v": "M&A · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWh3c002UmgzUU1VX2VycGI2YmI0WlVPMWlsYk1DOHlhNUhabkdTbFRLbWJsQ2Rob0pHekRxdFZ4bVVHazRkY2Y0UDBmek9XN1RNXzI2YVlXRTVONEtaN1pyNENwdmJwSnF6QTUwaDdrLTdaMTQ4bTZfZmdNUUdWQWNyeWpzem9hZVlsRUdrc0VTa2tqalZqOENQeGtTbWJqSVFEMm13?oc=5"
+    },
+    {
      "k": "NTWO: SPAC Newbury Street II to merge with Fort Robotics, vote set…",
      "v": "M&A · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVJycmJ2Nm5XeXFLTGZFQk9ZNHYwQ1dvR01RQ3RJYTJQem5ERFF2ZDJsd29zOVJUaUR5cnpCS1ZWdHllS2lqS2hxdUx6Wm1uWm0taWpTNnZfZmZlZDlFMS1odGxnbzZXcnRoSXN5QlhVcjFaWm5DcFpoN1BCRXNkX1BiVV9IQjZaa3YwRk1fMnZjRklzWkVGVkNYejVpQQ?oc=5"
@@ -185,11 +190,6 @@
      "k": "NTWO: SPAC Newbury Street II to merge with Fort Robotics, vote set…",
      "v": "M&A · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMVhUeVFsTXU4a1NoaWFMYlZrdXlRSjZfZ3JGalBWVTdwQ3JoSlBjbmJTZjJtamhOTWgzWW5CbExCLWgydlhHQnY0aktuU2NTSjZKZ2Q1bVA1bExKR1pFZGt2WW9KM015UHJmVWJnN0tTb000ZExVM3UySmptMGRpaFJtR0JQdDFLcUZCTTNnNmk0QkRDajZheGdkNlRXMFJmdC1R?oc=5"
-    },
-    {
-     "k": "TDB signs Rs 151 crore funding agreement with ideaForge Technology…",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObWVFUHQ4S18wYV9rM2ppbzh5eno3UEJXeDdUaS1zdDNZQUxmX2ZQVDBmcEZrRkc0Y3U5Qk1mVXUyWGZURTc4bWE1YnlvbFZLWkw1LTNPOUpLMmdRbjVuT09KQkE2TTNWWk9neGlzU2VldWxheWFaN3RSZ0dMaXhJcTJOOGRsVTZITmszZzlyd01ZcWV3aHZ0eFVhdmtGSWpBMjI0MGdGNVVGU1hBaWxZQTd0MkI4eXpVaVczUjF4dVZMM3dYNmZZ?oc=5"
     }
    ]
   }
