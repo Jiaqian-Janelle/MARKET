@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-21",
 "audit_as_of": "2026-12-20T22:55:24Z",
-"refreshed": "2026-12-21T00:47:50Z",
+"refreshed": "2026-12-21T19:25:12Z",
 "reviewed": "2026-12-06",
-"events": 510,
+"events": 512,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,16 @@
 ],
 "feed": [
 {
+"t": "Vistra Corp. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/0001140361-26-048913-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-21",
+"k": "filing",
+"c": [
+"c-vistra"
+]
+},
+{
 "t": "Unitree Robotics’ Core Supplier Prepares for Upcoming IPO: Key Industry Insights & Market Impact",
 "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNaUZaVTRrbFZqODFiMDdfWE9wQVFIR1A1bUZaZG5yeThYRmVVY2Q1LVo4MWlERGRoSnVlZHZQTV9MX0prOWZwYWRReW1PX1VUZFBv?oc=5",
 "s": "Google News",
@@ -1603,6 +1613,21 @@
 "k": "news",
 "c": [
 "c-boston-dynamics"
+]
+},
+{
+"t": "Video Friday: All Terrain Quadruped Rocks Arms",
+"u": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-18",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-istituto-italiano-di-tecnologia-iit",
+"c-nvidia",
+"c-nvidia-gr00t-isaac"
 ]
 },
 {
@@ -3265,26 +3290,6 @@
 "k": "filing",
 "c": [
 "c-synopsys"
-]
-},
-{
-"t": "Symbotic to acquire Advanced Systems and Robotics unit from Walmart in $200M deal",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYnRDaXhBWVVDZEI5d1cwcWozem0xNUtuN2d2Z1BETlF2Mjd0M01nOXhWWjJQWi0zR1NoRk1FX2dMX0JsLXQwTHZOdGZKT3hjUUhPRU5ETElPR0Nqa1U0c2lZYmhMZWtqSGR0QVJkci1pR3llN25sX09BNGFkcVRfMVQwMUxZdkxGbC10WFBYNEYwdzR6TG8xUHcweFBvR0tmMTh5R3A4U3MyZXd4?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "ma",
-"c": [
-"c-symbotic"
-]
-},
-{
-"t": "Ouster (OUST) Stock Slides 7% as Lidar Peers Fall, Valuation Stays Stretched",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXlWTC1iUnkwYk1WTk51WExBMUw0VlVWU3NjaU9lUXI5a2tFbGpuUFVHV2RTNTlkZ1IzMHlFRUo4RFNPMHJGLWtOcFNrS3l2d0lhM0FxcGtyWXYzLW5GeTBlN1BVeDZGUVpRTmxxOUJxMDYwNi1qNFhXVTl6ZGlVVWxvOVhDaGx2eFNXY0ZZdVkxU2dZQXFCRXNheGxCNWpRSEJ6QjhwZXRmTklRRDNvSg?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "funding",
-"c": [
-"c-ouster"
 ]
 },
 {
@@ -23368,6 +23373,21 @@
 ]
 },
 {
+"t": "Video Friday: All Terrain Quadruped Rocks Arms",
+"u": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-18",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-istituto-italiano-di-tecnologia-iit",
+"c-nvidia",
+"c-nvidia-gr00t-isaac"
+]
+},
+{
 "t": "My Ranking of the  Magnificent Seven  Stocks for 2027 : Here Where Nvidia Stands .",
 "u": "https://www.fool.com/investing/2026/12/17/my-ranking-of-the-magnificent-seven-stocks-for-2027-here-s-where-nvidia-stands/",
 "s": "fool.com",
@@ -23432,17 +23452,6 @@
 "c-amd",
 "c-nvidia"
 ]
-},
-{
-"t": "AMD acquires Robotec.ai, challenges Nvidia's full-stack robotics system",
-"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSEx5VU1yUnNpblNaRE9sb1ptSVJuN0tyeGw3YjdOOFB5Q0FGZENGbVFYdUU1R2NqckVDZUNYcmtUOHRIVUcyS3JRQVRGbEprcExqTzlGOEZac1pJajB6TDB5M0VLTmN0SC1LcWx6b2wxa1BqMFJnNW9yZ0JSODFCRTdodVZkUUhPWmw3OU9SQXA?oc=5",
-"s": "Google News",
-"d": "2026-12-09",
-"k": "ma",
-"c": [
-"c-amd",
-"c-nvidia"
-]
 }
 ],
 "ticker": {
@@ -23453,10 +23462,10 @@
 "val_usd": null,
 "round_ym": "2025-08",
 "activity": {
-"n30": 17,
-"n90": 27,
+"n30": 18,
+"n90": 28,
 "deals90": 10,
-"score": 29.4
+"score": 30.33
 }
 },
 {
@@ -29937,6 +29946,21 @@
 ]
 },
 {
+"t": "Video Friday: All Terrain Quadruped Rocks Arms",
+"u": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-18",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-istituto-italiano-di-tecnologia-iit",
+"c-nvidia",
+"c-nvidia-gr00t-isaac"
+]
+},
+{
 "t": "Human delivery drivers are showing Spot the way",
 "u": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
 "s": "The Robot Report",
@@ -30019,22 +30043,6 @@
 "c-sharpa",
 "c-ubtech-robotics"
 ]
-},
-{
-"t": "Video Friday: Albatross Falls, Spins, Self-Rights, and Sails Away",
-"u": "https://spectrum.ieee.org/video-friday-bioinspired-robotics",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-10-02",
-"k": "news",
-"c": [
-"c-boston-dynamics",
-"c-dexterity",
-"c-humanoid-skl-robotics",
-"c-physical-intelligence",
-"c-sanctuary-ai",
-"c-sharpa",
-"c-unitree-robotics"
-]
 }
 ],
 "ticker": {
@@ -30045,10 +30053,10 @@
 "val_usd": null,
 "round_ym": null,
 "activity": {
-"n30": 4,
-"n90": 10,
+"n30": 5,
+"n90": 11,
 "deals90": 0,
-"score": 4.59
+"score": 5.53
 }
 },
 {
@@ -31792,6 +31800,21 @@
 "region": "us",
 "news": [
 {
+"t": "Video Friday: All Terrain Quadruped Rocks Arms",
+"u": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-18",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-istituto-italiano-di-tecnologia-iit",
+"c-nvidia",
+"c-nvidia-gr00t-isaac"
+]
+},
+{
 "t": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
 "u": "https://spectrum.ieee.org/agentic-robotics",
 "s": "IEEE Spectrum Robotics",
@@ -31828,10 +31851,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 0,
-"n90": 1,
+"n30": 1,
+"n90": 2,
 "deals90": 0,
-"score": 0.38
+"score": 1.31
 }
 },
 {
@@ -45978,7 +46001,18 @@
 }
 }
 ],
-"news": [],
+"news": [
+{
+"t": "Vistra Corp. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/0001140361-26-048913-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-21",
+"k": "filing",
+"c": [
+"c-vistra"
+]
+}
+],
 "ticker": {
 "tv": "NYSE:VST",
 "parent": "",
@@ -45987,10 +46021,10 @@
 "val_usd": null,
 "round_ym": "2026-01",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.5
 }
 },
 {
@@ -51923,6 +51957,21 @@
 "founded": 2017,
 "news": [
 {
+"t": "Video Friday: All Terrain Quadruped Rocks Arms",
+"u": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-18",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-istituto-italiano-di-tecnologia-iit",
+"c-nvidia",
+"c-nvidia-gr00t-isaac"
+]
+},
+{
 "t": "Video Friday: NASA PROMISEs a New Moon Rover",
 "u": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
 "s": "IEEE Spectrum Robotics",
@@ -51985,10 +52034,10 @@
 "val_usd": 1500000000.0,
 "round_ym": "2025-12",
 "activity": {
-"n30": 0,
-"n90": 3,
+"n30": 1,
+"n90": 4,
 "deals90": 0,
-"score": 0.82
+"score": 1.75
 }
 },
 {
@@ -64511,6 +64560,21 @@
 ]
 },
 {
+"t": "Video Friday: All Terrain Quadruped Rocks Arms",
+"u": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-18",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-istituto-italiano-di-tecnologia-iit",
+"c-nvidia",
+"c-nvidia-gr00t-isaac"
+]
+},
+{
 "t": "First Hydrogen Takes 15% Stake in RoboticsCo to Tap Humanoid Robotics Actuation Market",
 "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaFdXUjBEUUpZOE5SeVE1ZzdRVVVNUnE3MlByTUFvdnpHY2tYekI0M0ZwV01Sbkh1UEFRUUFxRWFNYnJpbWtiSVBQSTFkcm5QMDBKMnBJQ2xnclNfRTY5OWFuNnh5UjE3Ulp4UXdVV09PZTJPVlVRUXc1T2hXWlAyMFoxRDhwd09aVUJZbzMzRTkySnhoc1FIdWdldFAtQTRTVGpjR0xWQnlocHNWcm03Y05kbWNKcGljMHc?oc=5",
 "s": "Google News",
@@ -64577,25 +64641,15 @@
 "c-nvidia",
 "c-unitree-robotics"
 ]
-},
-{
-"t": "Humanoid Robot Valuation Premium Awaits Validation as JPMorgan Cuts Minth Group Price Target to HK$31",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4MGhmMjUzVUdoMWpWYm1qVFdOTkhqZ0dEVGFLQjlyQ0Nlc0d2eGg5Sk1MTzRUbFV0VmxtN3JWWFE4SU92QjZvMWtNeFhhOXhFUzBuQkJUbFRzc2xlc3QzdFJ2d3lhNmlveFhrVmE4ODV4WHFYdnc?oc=5",
-"s": "Google News",
-"d": "2026-12-16",
-"k": "funding",
-"c": [
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 42,
-"n90": 60,
+"n30": 43,
+"n90": 61,
 "deals90": 34,
-"score": 93.28
+"score": 94.21
 }
 },
 {
@@ -64999,14 +65053,30 @@
 "pid": "p-giorgio-metta"
 }
 ],
-"news": [],
+"news": [
+{
+"t": "Video Friday: All Terrain Quadruped Rocks Arms",
+"u": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-18",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-deep-robotics",
+"c-humanoid-skl-robotics",
+"c-istituto-italiano-di-tecnologia-iit",
+"c-nvidia",
+"c-nvidia-gr00t-isaac"
+]
+}
+],
 "val_usd": null,
 "round_ym": null,
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 0.93
 }
 },
 {
