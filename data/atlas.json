@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-21",
 "audit_as_of": "2026-12-20T22:55:24Z",
-"refreshed": "2026-12-21T19:25:12Z",
+"refreshed": "2026-12-21T20:25:32Z",
 "reviewed": "2026-12-06",
-"events": 512,
+"events": 520,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,36 @@
 ],
 "feed": [
 {
+"t": "NTWO: SPAC Newbury Street II to merge with Fort Robotics, vote set Jan 11",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVJycmJ2Nm5XeXFLTGZFQk9ZNHYwQ1dvR01RQ3RJYTJQem5ERFF2ZDJsd29zOVJUaUR5cnpCS1ZWdHllS2lqS2hxdUx6Wm1uWm0taWpTNnZfZmZlZDlFMS1odGxnbzZXcnRoSXN5QlhVcjFaWm5DcFpoN1BCRXNkX1BiVV9IQjZaa3YwRk1fMnZjRklzWkVGVkNYejVpQQ?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "ma",
+"c": [
+"c-fort-robotics"
+]
+},
+{
+"t": "NTWO: SPAC Newbury Street II to merge with Fort Robotics, vote set Jan 11",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMVhUeVFsTXU4a1NoaWFMYlZrdXlRSjZfZ3JGalBWVTdwQ3JoSlBjbmJTZjJtamhOTWgzWW5CbExCLWgydlhHQnY0aktuU2NTSjZKZ2Q1bVA1bExKR1pFZGt2WW9KM015UHJmVWJnN0tTb000ZExVM3UySmptMGRpaFJtR0JQdDFLcUZCTTNnNmk0QkRDajZheGdkNlRXMFJmdC1R?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "ma",
+"c": [
+"c-fort-robotics"
+]
+},
+{
+"t": "TDB signs Rs 151 crore funding agreement with ideaForge Technology for heavy-lift logistics drone YETI",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObWVFUHQ4S18wYV9rM2ppbzh5eno3UEJXeDdUaS1zdDNZQUxmX2ZQVDBmcEZrRkc0Y3U5Qk1mVXUyWGZURTc4bWE1YnlvbFZLWkw1LTNPOUpLMmdRbjVuT09KQkE2TTNWWk9neGlzU2VldWxheWFaN3RSZ0dMaXhJcTJOOGRsVTZITmszZzlyd01ZcWV3aHZ0eFVhdmtGSWpBMjI0MGdGNVVGU1hBaWxZQTd0MkI4eXpVaVczUjF4dVZMM3dYNmZZ?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "funding",
+"c": [
+"c-ideaforge-technology"
+]
+},
+{
 "t": "Vistra Corp. filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/0001140361-26-048913-index.htm",
 "s": "SEC EDGAR",
@@ -1270,6 +1300,37 @@
 "k": "filing",
 "c": [
 "c-vistra"
+]
+},
+{
+"t": "AMD Acquires Robotec.ai to Expand Physical AI Capabilities",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wSXYzOGU5ODZheUEtdE5UQ19qRWp6NDBmOG51VHFSMEJvVEVUTnJYNjlsSU5mLVhtQV9LcTlWRHZ3LU11VVFZekRnRG9lNDN5bDEzYV9PNWtvY0sxSjNTU250ZlhHdFI4V19qeXVXcjBHcHc?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "ma",
+"c": [
+"c-amd"
+]
+},
+{
+"t": "Amazon’s drone delivery bet raises a new dilemma for NYC",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX2FXeXRGdno1ckVXVUlhQTdBbVNiYUZqRzBERmctZ2lJc3JrMU1ZNmJRVHZ1d2EyYnNvVV9kaGl2cGYtZUQyYlRzVmRuOVlrVExBOEhDeHJnNkRPMWRlRVIzbWRjMmUybFFldUJUVlAzNVY4NWh5WE5MYzc2WHFoUE9laC1ZTkZKVENKWVVoQ2szNHo5X0lZ?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "funding",
+"c": [
+"c-amazon"
+]
+},
+{
+"t": "Why did Symbotic acquire Fox Robotics, and where will it go next?",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUHN4NWJ1YTR2NFR1dnBxY21yeW1Xck5GSjhFMWt3Y2NKX1E0d2tQU2J0dmtzdnhtMGJnaFZEdGVZbVJWNHJRNFY3Znlnd1kzLTZTV0QyWFRiZDJnQmVQMThhNEFDYW91aGx2VG9pcW1FQTRuSVk3N0JnVkpmQ2FjblNvTG96OVNRNVVTeEhOZjZ6VUpEMGlldktLcw?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "ma",
+"c": [
+"c-fox-robotics",
+"c-symbotic"
 ]
 },
 {
@@ -1300,6 +1361,26 @@
 "k": "funding",
 "c": [
 "c-nomagic"
+]
+},
+{
+"t": "SoftBank Leads $500 Million Round in Agile Robots at $8.5 Billion Valuation",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JN0UzRGw3UWZQQkxZaU1fUktrenBnVDlfc1hla0JiRDVDWUE4SUs0YTNxTjJnelgyX2hmUS12Z0pCajNSRElnZWRvMURBS2hpaGVfTExQZzFfbkVmZUxpdHB6QmVJLWIwcXZQNU83cXdQSzJHZ3c?oc=5",
+"s": "Google News",
+"d": "2026-12-20",
+"k": "funding",
+"c": [
+"c-agile-robots"
+]
+},
+{
+"t": "Amazon Quietly Acquires Swiss Robotics Firm Rivr, Betting on \"Last-Mile\" Automated Delivery",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91a3Bka3dNUGNrU0hGODFsbWkzUUxRd1htQURMUmZsSEN6cHo4VGtLd1RyNGg4eVIwY0l1WWJubE5waWxFa3hsb0ZaOTBReW1BbHlZc1h1UjRKRWNQMG54Mw?oc=5",
+"s": "Google News",
+"d": "2026-12-20",
+"k": "ma",
+"c": [
+"c-amazon"
 ]
 },
 {
@@ -3210,86 +3291,6 @@
 "c-foundation",
 "c-humanoid-skl-robotics",
 "c-physical-intelligence"
-]
-},
-{
-"t": "China's Seres hits limit-up in afternoon trading as physical AI brand AIROB debut ignites humanoid robot sector",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQ01kUFROVUo5V1pXVy1PN0d3SjlDS1NxUGtmd2lzRjlXdHFkN1F4TU9kV0FocnIwdG82Unp6WTh1cXBlWnhSZFc0WHVzazkwbTFPY3hTTlhhdDhGRTN0a3U3STNyZnZvUWNQVWhpWEFsUEREZHc?oc=5",
-"s": "Google News",
-"d": "2026-12-15",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
-"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LM0NLd2tURmhQSDBFd3M1Zm14M1AxNml5NnlOTzEzZm9Odkp4cEpPc3RLUmJxczMxQUVTMUFmb2s3VEIwX29zMGx3ZFl2Rzc2b0ViendVWkR1QWxV?oc=5",
-"s": "Google News",
-"d": "2026-12-15",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Iranian Army spokesman : US era of domination in West Asia is over",
-"u": "https://www.presstv.co.uk/Detail/2026/12/15/783204/iranian-army-us-era-of-domination-in-west-asia-is-over",
-"s": "presstv.co.uk",
-"d": "2026-12-15",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "SK hynix Inc. filed SEC Form 6-K",
-"u": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526496654/0001193125-26-496654-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-15",
-"k": "filing",
-"c": [
-"c-sk-hynix"
-]
-},
-{
-"t": "VNET Group, Inc. filed SEC Form SCHEDULE 13G",
-"u": "https://www.sec.gov/Archives/edgar/data/1508475/000110465926137439/0001104659-26-137439-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-15",
-"k": "stake",
-"c": [
-"c-vnet-group"
-]
-},
-{
-"t": "EHang Holdings Ltd filed SEC Form 6-K",
-"u": "https://www.sec.gov/Archives/edgar/data/1759783/000119312526496760/0001193125-26-496760-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-15",
-"k": "filing",
-"c": [
-"c-ehang"
-]
-},
-{
-"t": "Pickle Robot secures $50M Series B, orders for over 30 unloading systems",
-"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWxoMkJZYS1HMWU0bHdxQmwxZWhTMHhFdEZsVmo4aEJVR3ZWclZlU3FNWU5CcEZaQV9PVjRtWnVqWm9jeDkxczlqQ3k0cjVYR2QwUzY4dUxNSjFQMXpLV1BZVXdSMk1wVkhKcHFfS3FETkEtSmdHekRBZTZwTzVtX2VLNERSTE1DNW1HTHNkemp1azRqTTY4UXlaeTFmSjRCVjd3VQ?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "funding",
-"c": [
-"c-pickle-robot"
-]
-},
-{
-"t": "SYNOPSYS INC filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/0001193125-26-496038-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-14",
-"k": "filing",
-"c": [
-"c-synopsys"
 ]
 },
 {
@@ -5990,6 +5991,38 @@
 ],
 "candidates": [
 {
+"t": "Saudi robotics startup Robots raises $95,800 pre-seed",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV25CZUMzSTBnX0RtbkRRTFN3UGRWZGdRX2xLU0Y2dVM3VW5tWEpFTnJubEZvS1RKWmFDTnhhRS0zZkFUWjYwWmFteDNZZlppN3VnR29ZeUhEYzBzdHpxM1BYUVREZGFpelFEdWRRRXpFMENqb0NfQXNwVXNFWC13dTE3c0ttOURzQ09ndlVNSQ?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "funding",
+"c": []
+},
+{
+"t": "How Are AI Chips and Robotics Driving China's Latest IPO Push? Four Firms Target $275 Million",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeUhERXRHeUdaUXQ0UWpqYXVwZklLSml1cXhvSE5mU002ckI3RUFYRnFiSXZwSnVGa3NfeUhuUTlDbERpTGdxcnotVWNjTGtoV2g4VWw0aU56T0tlTUJ1dG01VFJ6ZzcwSEhLOXRVcXNLOWFKal9VQXlMQ1lCZ2xrVmxIWjQ2TmtkVlB6WlhVQmRNQ3hvVEVxSDdtb3BNc0dkWXkyX3M2WkYxanZuRmRnX09mdXRyWGduY2w2dTJYZw?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "ipo",
+"c": []
+},
+{
+"t": "Cobalt Robotics closes $13 Million in series A funding",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUF9vOFJxekV2REhoaFNQbFhjaC0tOGxobXl2Yld2MnRrNTlWTHpuS1N1SHpTSHI5enpKYVc2cVpSYUpJMzNGczJ6eGtjYWsyU3dscUVjTTYwN24wb3RBTTdKZ2lneVBmc1hmYU1TT3hTX3p6X2Z0UUs3alN5T01kZVJwcUczSFdtNWd0U0x3?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "funding",
+"c": []
+},
+{
+"t": "AIFU To Acquire TY Management In $11.93 Million All-Stock Deal For Mobile Charging Robots",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1dkOUVEcXNqZi1uZEwxbkY5QUxpMERTY3JRT2lYTUt3RkRndXhsTldXNXRwT21QQnRXd0N2QnRLWThqTUJzYldrdGpaZUI4cnZwbk96OXVYRkFlbFFzclFHRTBaRGluTFY5VDlrTXllVi1ZTjBBR2dwcjFhQ055N2xtdHoxcWVGaS0ydXNTYnJPYVYtakF5N3BqZDdnV0FPV1cwSUtjZUhoV2Ew?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "ma",
+"c": []
+},
+{
 "t": "Robotic Endoscope Maker Medintech Closes 43.8 Billion Won Series C",
 "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51dE0tUl83QnVaVEo2N2s5eks2X19zRnR5dGNaRUdQTVF4U0FWUlM2YTNsdFMwMGxaVnluRlZ5TENDU3JGX2RKUjNKT0sxSTlhakVv?oc=5",
 "s": "Google News",
@@ -6275,38 +6308,6 @@
 "s": "Google News",
 "d": "2026-12-15",
 "k": "ma",
-"c": []
-},
-{
-"t": "FF EAI Robotics Executive Chair Wang Acquires 250K Shares",
-"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYTJnNWhfTjNqbXlBaUo2cklORUVmVlhKWUY1R1hIYXY0aC1KTzBNcmFIWFl6aDROWEQ1ekdZZkpnYmNKMmFJcmp2aHNhZlZmR3EtcHo2SUEycWxSaE1MX2JQbThMNmV5UzFzaWhucGVEbEhHQjk2SVNHYThLNzY5X2Y3WU12Q015eWNPdzJfTWRweW1GajNFX0p0SmFEZVpwLW9POElKSjkxVUtrY2pqNERjUWhDUVNMc0ZrbmlzVQ?oc=5",
-"s": "Google News",
-"d": "2026-12-15",
-"k": "ma",
-"c": []
-},
-{
-"t": "Kraken Robotics Shares Face Downside Pressure Amid Earnings Uncertainty and Acquisition Risks",
-"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObGJSNW1mS1V0bzNEMVNxQmlYRWJJY21WUGstQVlfNWwxOVFlZkhyNk5ELUNhU2F2T0Nua3NkVzNpendOWXRwN05yVGVkS3hHMzlCRzh4dnUxdXVDVThEM3FCNmZ3MGxGR3B0cDNJNDhycjAwM2ltaU1SX3Q0LW5zc1JGQklSOUtWY2RRWWV3cDFwMHBpczNTRFNEYVRQbDZWbzlyQ0FSR1V4VzJTOXR6UkxBQ01rOVE0QUEwUHRlN1BjOElzcWMw?oc=5",
-"s": "Google News",
-"d": "2026-12-15",
-"k": "ma",
-"c": []
-},
-{
-"t": "China's Seres hits limit-up in afternoon trading, market cap nears 80 billion yuan, on physical AI brand debut and new car launch",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQ01kUFROVUo5V1pXVy1PN0d3SjlDS1NxUGtmd2lzRjlXdHFkN1F4TU9kV0FocnIwdG82Unp6WTh1cXBlWnhSZFc0WHVzazkwbTFPY3hTTlhhdDhGRTN0a3U3STNyZnZvUWNQVWhpWEFsUEREZHc?oc=5",
-"s": "Google News",
-"d": "2026-12-15",
-"k": "ipo",
-"c": []
-},
-{
-"t": "AVSF - Foundry Robotics 2026, LLC filed SEC Form D",
-"u": "https://www.sec.gov/Archives/edgar/data/2163681/000216368126000001/0002163681-26-000001-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-14",
-"k": "funding",
 "c": []
 }
 ],
@@ -26696,6 +26697,26 @@
 "founded": 2018,
 "news": [
 {
+"t": "NTWO: SPAC Newbury Street II to merge with Fort Robotics, vote set Jan 11",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVJycmJ2Nm5XeXFLTGZFQk9ZNHYwQ1dvR01RQ3RJYTJQem5ERFF2ZDJsd29zOVJUaUR5cnpCS1ZWdHllS2lqS2hxdUx6Wm1uWm0taWpTNnZfZmZlZDlFMS1odGxnbzZXcnRoSXN5QlhVcjFaWm5DcFpoN1BCRXNkX1BiVV9IQjZaa3YwRk1fMnZjRklzWkVGVkNYejVpQQ?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "ma",
+"c": [
+"c-fort-robotics"
+]
+},
+{
+"t": "NTWO: SPAC Newbury Street II to merge with Fort Robotics, vote set Jan 11",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMVhUeVFsTXU4a1NoaWFMYlZrdXlRSjZfZ3JGalBWVTdwQ3JoSlBjbmJTZjJtamhOTWgzWW5CbExCLWgydlhHQnY0aktuU2NTSjZKZ2Q1bVA1bExKR1pFZGt2WW9KM015UHJmVWJnN0tTb000ZExVM3UySmptMGRpaFJtR0JQdDFLcUZCTTNnNmk0QkRDajZheGdkNlRXMFJmdC1R?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "ma",
+"c": [
+"c-fort-robotics"
+]
+},
+{
 "t": "Manisha Patel named CFO of FORT Robotics ahead of Nasdaq Listing",
 "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdXRvbHVnSWVDenN1WDZqS0xESHRmSXdEdUdrUDU0d2F4M3Rfd2Y1SnpEZUtLNVBYeTlNYnVYVEMtcmtPUmVZYlBJemFKTkdRaG1rYVZzSU9CQ3EwRmZnbWl4aUZZbnJlUFpndFBlLUEzVW1lWTFkN0dQbXdEVENWWnlnT3lJMmYxV0h3WDExcjc0Zl9PUWdPYzBZdzRMVk1BbDRyTEFNdUJnNmRsWm9r?oc=5",
 "s": "Google News",
@@ -26754,35 +26775,15 @@
 "c": [
 "c-fort-robotics"
 ]
-},
-{
-"t": "FORT Robotics Announces New Board Members Ahead of Public Listing",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS2pWZzZ1M0ppZEdLb3ZxczBlT24tT2FvQ0pTX0J6T0Y1U041SUhOYzZEdHNqZVV1OGQxOFJtNXN1eGlETERhZE5VaDhHMVhhanBCUEw0eS1MSGVrMmlGeDBoRFdRRXRVRlAwa0NQOHVWSXYtRUkxMHZGTjRHSjJRR1FVNnVuM3BsRG1qLXN6b3Vxako4S0t2akxjM2E5ckpLMUFFY09oejVtNUZJ?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ipo",
-"c": [
-"c-fort-robotics"
-]
-},
-{
-"t": "FORT Robotics Announces New Board Members Ahead of Public Listing",
-"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUy1jaFE4SWtMMXA3OFU2ODY0TGRRNEFpbkl5OXZnQ29Ycm5tc0p2QjdqN2FrV01Vb051VjJHSTZ0NHl0LTFCY1J2YmtLRnB6cnNfOXI1emVZblRJWkU4N3FmUE1wSGRQVjNmX2ZyVnR1TW9xMWpVQk42MmF2THMyemhKRDI4WGQ3STZmc3d3Z2RWaG1vS1VIaHhsNG9PWVQ1eFltX3ktWlE1OXhDSDNvLVBnSnZQUEpNd3dtXzRKWnBNUWR0NHR5dWhFbmozVDkwTjdReXJn0gHbAUFVX3lxTE5DUmY2N1NkZmFULU1Id1NVWnVPNzFPMzVKQ19nNUFURDVBemkxcXl1N2lNZmRVd3pJRVotX0w0VkFsVlhlT1I5aHA1V1gzRmZTYWFta3ltTFNmOWJRZUp6bFlpaGUxaHlmYm5tQWUtQ1JrQ3YzZ0RRdXprb09nTnFiX0hUTFJpUDhVd1ppRHJmam1YZGtqSVBNNko0SGJIVmltVGVsc0VqSXRweFJBV0FPSG92czVOVmt5d1dSc0IxQXAxanltajNoWjNfSjVzX2ZWZnRPX1dVejIzMA?oc=5",
-"s": "Google News",
-"d": "2026-12-07",
-"k": "ipo",
-"c": [
-"c-fort-robotics"
-]
 }
 ],
 "val_usd": 556600000.0,
 "round_ym": "2026-11",
 "activity": {
-"n30": 11,
-"n90": 11,
-"deals90": 11,
-"score": 24.61
+"n30": 13,
+"n90": 13,
+"deals90": 13,
+"score": 30.61
 },
 "key_people": [
 {
@@ -32044,11 +32045,31 @@
 "region": "us",
 "news": [
 {
+"t": "Amazon’s drone delivery bet raises a new dilemma for NYC",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX2FXeXRGdno1ckVXVUlhQTdBbVNiYUZqRzBERmctZ2lJc3JrMU1ZNmJRVHZ1d2EyYnNvVV9kaGl2cGYtZUQyYlRzVmRuOVlrVExBOEhDeHJnNkRPMWRlRVIzbWRjMmUybFFldUJUVlAzNVY4NWh5WE5MYzc2WHFoUE9laC1ZTkZKVENKWVVoQ2szNHo5X0lZ?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "funding",
+"c": [
+"c-amazon"
+]
+},
+{
 "t": "Amazon founder Jeff Bezos-backed robot startup raises $1.5 billion at $20.6 billion valuation",
 "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUhKQUQzWGFCRHcybDFIQXB1VlBMZjkzYi1ZMktGVGdyY0Y4V0FxczJ3NWcwQkNMcC03eEJuS1JfTkFYM01kR3EyZmxZLVl4V09kZHBjVlB6MmlvVURfY3VRR2o2UVczdE9XX0xILXl2QXhtNDVheEdzNXFPOVVWR201MGdhOFM3aW84N1JTUjFJLTFZbGxIaEktM2RHUm1Vc1lQWTdrZGV2N1I1a000QWJENkNoTUhadm1QN1cwcjZacHJrTWV4a1lmdkVvZUh0?oc=5",
 "s": "Google News",
 "d": "2026-12-20",
 "k": "funding",
+"c": [
+"c-amazon"
+]
+},
+{
+"t": "Amazon Quietly Acquires Swiss Robotics Firm Rivr, Betting on \"Last-Mile\" Automated Delivery",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91a3Bka3dNUGNrU0hGODFsbWkzUUxRd1htQURMUmZsSEN6cHo4VGtLd1RyNGg4eVIwY0l1WWJubE5waWxFa3hsb0ZaOTBReW1BbHlZc1h1UjRKRWNQMG54Mw?oc=5",
+"s": "Google News",
+"d": "2026-12-20",
+"k": "ma",
 "c": [
 "c-amazon"
 ]
@@ -32110,27 +32131,6 @@
 "c-limx-dynamics",
 "c-waymo"
 ]
-},
-{
-"t": "Ring, known for its doorbell cameras, launches a home security drone and an enterprise security robot",
-"u": "https://techcrunch.com/2026/11/10/ring-known-for-its-doorbell-cameras-launches-a-home-security-drone-and-an-enterprise-security-robot/",
-"s": "TechCrunch Robotics",
-"d": "2026-11-10",
-"k": "news",
-"c": [
-"c-amazon"
-]
-},
-{
-"t": "Agility Robotics co-founder on its Nasdaq debut, lessons from Amazon, and the future of work",
-"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHl1UXVmSUktSXl4cy1OWFJaMDJSSTRTLTZwRmRMcUp4dVJONjBlRXA2NUliN0FkR3d0dFlrdU4xZ0tHOHliUzRJUTZvWm9sYUxHOW5pY0MzZVpYUTdsVjNFSnYtdEhQcXA1TDJvV3ZKWWpFMlhzck1DWEgtQVd3RlZzc2hqaGh5QjRsSmVSTUhLYWY0ajdxNU1pcUZ3d180VGdmSGtOSWVvMjRaVHFDUzR4emNBUFBFTU1TRjFB?oc=5",
-"s": "Google News",
-"d": "2026-11-05",
-"k": "ipo",
-"c": [
-"c-agility-robotics",
-"c-amazon"
-]
 }
 ],
 "ticker": {
@@ -32141,10 +32141,10 @@
 "val_usd": null,
 "round_ym": null,
 "activity": {
-"n30": 5,
-"n90": 11,
-"deals90": 4,
-"score": 12.51
+"n30": 7,
+"n90": 13,
+"deals90": 6,
+"score": 18.45
 }
 },
 {
@@ -53290,6 +53290,17 @@
 "founded": 2007,
 "news": [
 {
+"t": "Why did Symbotic acquire Fox Robotics, and where will it go next?",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUHN4NWJ1YTR2NFR1dnBxY21yeW1Xck5GSjhFMWt3Y2NKX1E0d2tQU2J0dmtzdnhtMGJnaFZEdGVZbVJWNHJRNFY3Znlnd1kzLTZTV0QyWFRiZDJnQmVQMThhNEFDYW91aGx2VG9pcW1FQTRuSVk3N0JnVkpmQ2FjblNvTG96OVNRNVVTeEhOZjZ6VUpEMGlldktLcw?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "ma",
+"c": [
+"c-fox-robotics",
+"c-symbotic"
+]
+},
+{
 "t": "Symbotic to acquire Advanced Systems and Robotics unit from Walmart in $200M deal",
 "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYnRDaXhBWVVDZEI5d1cwcWozem0xNUtuN2d2Z1BETlF2Mjd0M01nOXhWWjJQWi0zR1NoRk1FX2dMX0JsLXQwTHZOdGZKT3hjUUhPRU5ETElPR0Nqa1U0c2lZYmhMZWtqSGR0QVJkci1pR3llN25sX09BNGFkcVRfMVQwMUxZdkxGbC10WFBYNEYwdzR6TG8xUHcweFBvR0tmMTh5R3A4U3MyZXd4?oc=5",
 "s": "Google News",
@@ -53328,10 +53339,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 3,
-"n90": 3,
-"deals90": 1,
-"score": 5.25
+"n30": 4,
+"n90": 4,
+"deals90": 2,
+"score": 8.25
 }
 },
 {
@@ -53628,14 +53639,26 @@
 },
 "tier": "other",
 "region": "us",
-"news": [],
+"news": [
+{
+"t": "Why did Symbotic acquire Fox Robotics, and where will it go next?",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUHN4NWJ1YTR2NFR1dnBxY21yeW1Xck5GSjhFMWt3Y2NKX1E0d2tQU2J0dmtzdnhtMGJnaFZEdGVZbVJWNHJRNFY3Znlnd1kzLTZTV0QyWFRiZDJnQmVQMThhNEFDYW91aGx2VG9pcW1FQTRuSVk3N0JnVkpmQ2FjblNvTG96OVNRNVVTeEhOZjZ6VUpEMGlldktLcw?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "ma",
+"c": [
+"c-fox-robotics",
+"c-symbotic"
+]
+}
+],
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 3.0
 }
 },
 {
@@ -58185,6 +58208,16 @@
 "founded": 1969,
 "news": [
 {
+"t": "AMD Acquires Robotec.ai to Expand Physical AI Capabilities",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wSXYzOGU5ODZheUEtdE5UQ19qRWp6NDBmOG51VHFSMEJvVEVUTnJYNjlsSU5mLVhtQV9LcTlWRHZ3LU11VVFZekRnRG9lNDN5bDEzYV9PNWtvY0sxSjNTU250ZlhHdFI4V19qeXVXcjBHcHc?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "ma",
+"c": [
+"c-amd"
+]
+},
+{
 "t": "AMD Acquires Robotec.ai for Robotics Simulation",
 "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON0JpMHc5THg1MkJrMnYwV21IQXBBRXdVMHJMTVhJMzZyay1paVMxdUViNndhR0hLMktYelRPOGxRSUdWTkJoYkM5eW9yOTlwYUZOTjU5QUxDVmoxR3NoWlMzM2FFWXRScXJ6OG9xcGFiOEw4SkRra1JEOVQxb2FNdEJqTEFTOGR2WDdrY1NGcw?oc=5",
 "s": "Google News",
@@ -58255,17 +58288,6 @@
 "c": [
 "c-amd"
 ]
-},
-{
-"t": "AMD Acquires Robotec.ai To Challenge NVIDIA In Physical AI",
-"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYmRad0NjLVlRUlUwREprTFZMN2k5VVBhLUdRZWcxc2xUYkxxQ0RkTlNjV1RZZkU2YnVFdDZHQ1h1TWw5T2o2cUVvXzhmR25nTzRqa2dsNkhQMEI1Umx3U3cxOTAxQk1xMEoyOWxhZVdjQzFYQ0pDTDhWUm9YZ0REMS16cF9iR3FpSnNBVzAyTQ?oc=5",
-"s": "Google News",
-"d": "2026-12-08",
-"k": "ma",
-"c": [
-"c-amd",
-"c-nvidia"
-]
 }
 ],
 "ticker": {
@@ -58276,10 +58298,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 19,
-"n90": 20,
-"deals90": 19,
-"score": 42.8
+"n30": 20,
+"n90": 21,
+"deals90": 20,
+"score": 45.8
 }
 },
 {
@@ -63905,6 +63927,16 @@
 "founded": 2018,
 "news": [
 {
+"t": "SoftBank Leads $500 Million Round in Agile Robots at $8.5 Billion Valuation",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JN0UzRGw3UWZQQkxZaU1fUktrenBnVDlfc1hla0JiRDVDWUE4SUs0YTNxTjJnelgyX2hmUS12Z0pCajNSRElnZWRvMURBS2hpaGVfTExQZzFfbkVmZUxpdHB6QmVJLWIwcXZQNU83cXdQSzJHZ3c?oc=5",
+"s": "Google News",
+"d": "2026-12-20",
+"k": "funding",
+"c": [
+"c-agile-robots"
+]
+},
+{
 "t": "Agile Robots Raises $500M at $8.5B Valuation [2026]",
 "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeUNzMkV3bEJJMWxQY2pydUNDdTZYejNpREs5dFQtUEZyUm1FY1d6STBxaFh1UzYzNmZ4LV9rNXF3bGptVmd3dl9uQVVyN3EwUUc2cVVhdHk0WTVkT25LMzZhamVJaDdaSk9OWDhNb0dHNXNSb0hpd25vcERGZVZTdm9DR2xFOWJWc1EtUg?oc=5",
 "s": "Google News",
@@ -63951,10 +63983,10 @@
 "val_usd": 8500000000.0,
 "round_ym": "2026-11",
 "activity": {
-"n30": 2,
-"n90": 4,
-"deals90": 4,
-"score": 7.5
+"n30": 3,
+"n90": 5,
+"deals90": 5,
+"score": 10.43
 }
 },
 {
@@ -70658,7 +70690,18 @@
 "pid": "p-ankit-mehta"
 }
 ],
-"news": [],
+"news": [
+{
+"t": "TDB signs Rs 151 crore funding agreement with ideaForge Technology for heavy-lift logistics drone YETI",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObWVFUHQ4S18wYV9rM2ppbzh5eno3UEJXeDdUaS1zdDNZQUxmX2ZQVDBmcEZrRkc0Y3U5Qk1mVXUyWGZURTc4bWE1YnlvbFZLWkw1LTNPOUpLMmdRbjVuT09KQkE2TTNWWk9neGlzU2VldWxheWFaN3RSZ0dMaXhJcTJOOGRsVTZITmszZzlyd01ZcWV3aHZ0eFVhdmtGSWpBMjI0MGdGNVVGU1hBaWxZQTd0MkI4eXpVaVczUjF4dVZMM3dYNmZZ?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "funding",
+"c": [
+"c-ideaforge-technology"
+]
+}
+],
 "ticker": {
 "tv": "NSE:IDEAFORGE",
 "parent": "",
@@ -70667,10 +70710,10 @@
 "val_usd": null,
 "round_ym": "2026-05",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 3.0
 }
 },
 {
