@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "title": "From the Physical AI Atlas",
  "lead": "Our open market map tracks 480 companies and 991 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
  "link": "https://jiaqian-janelle.github.io/MARKET/",
@@ -145,26 +145,26 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "396",
+      "v": "390",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
-      "v": "250",
+      "v": "244",
       "pct": 63,
       "hi": false
      },
      {
       "k": "Chips",
-      "v": "153",
-      "pct": 39,
+      "v": "150",
+      "pct": 38,
       "hi": false
      },
      {
       "k": "Ecosystem",
-      "v": "16",
-      "pct": 4,
+      "v": "19",
+      "pct": 5,
       "hi": false
      },
      {
@@ -177,19 +177,19 @@
    },
    "foot": [
     {
+     "k": "Unitree Robotics’ Core Supplier Prepares for Upcoming IPO: Key…",
+     "v": "Listing · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNaUZaVTRrbFZqODFiMDdfWE9wQVFIR1A1bUZaZG5yeThYRmVVY2Q1LVo4MWlERGRoSnVlZHZQTV9MX0prOWZwYWRReW1PX1VUZFBv?oc=5"
+    },
+    {
+     "k": "Amazon founder Jeff Bezos-backed robot startup raises $1.5 billion at…",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUhKQUQzWGFCRHcybDFIQXB1VlBMZjkzYi1ZMktGVGdyY0Y4V0FxczJ3NWcwQkNMcC03eEJuS1JfTkFYM01kR3EyZmxZLVl4V09kZHBjVlB6MmlvVURfY3VRR2o2UVczdE9XX0xILXl2QXhtNDVheEdzNXFPOVVWR201MGdhOFM3aW84N1JTUjFJLTFZbGxIaEktM2RHUm1Vc1lQWTdrZGV2N1I1a000QWJENkNoTUhadm1QN1cwcjZacHJrTWV4a1lmdkVvZUh0?oc=5"
+    },
+    {
      "k": "Nomagic raises funding to invest in AI for picking robots",
      "v": "Funding · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQelkzZk9nYkl5dVhIeVZXWnB3aWlUMUxpaHdvdk9DUUotV1Zidno2Q3ZRYUZIdURPZUF2X1F5S3BDUXJhaUxzcmF5Wi1pR1l6clRzZ3lIaUpJR1lwdnVsME5uYmIzQV9Ea21heG1EQk9kUVl2emV5SmxwT21nVUY3OEZyX0MtbE9UQ2h5cF9zNWhWQ1E?oc=5"
-    },
-    {
-     "k": "Waymo and Uber “Might Even Join Forces and Merge,” Predicts Jason…",
-     "v": "M&A · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT2JYb2FlQXFfSGl1MloxU2pxVjQtcV9oMFFSTXY0VnAwa2lvcjd2MjJIalJmcHpubmFUd09lbE9SN01yM1VtNHkzRGdxMEI4a3M5MXRONjhsdVRDTDZMS2cyUl9sRFFSSDlhVHhCYVRQZnBQbi1NbmM4MndmVkNGZDJpeWxXZjIyRE5icTc3WDYxTkxTdHUxNGRTS0FlVFdxVl81ZV9hbV9oc2ZCbEpjb1IxYURCakVyWGtFQXdUa3NNYXdNWkpmTUxjSk1SNEhwYmFaazhZYw?oc=5"
-    },
-    {
-     "k": "Robot AI Developer Physical Intelligence Raises $1.5B at a $20.6B…",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12OGhmbTFxS0c3Tjk4b2V0ckpyY3JDalQ5SGoyWUJkcDV4eTBoalN1Zm1faVZaazZPeV9zSzdQaTVhRjlseF81TmhwNTlyX2hGdVZ3?oc=5"
     }
    ]
   }

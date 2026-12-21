@@ -39,11 +39,11 @@
 ],
 "meta": {
 "title": "Physical AI Atlas",
-"as_of": "2026-12-20",
+"as_of": "2026-12-21",
 "audit_as_of": "2026-12-20T22:55:24Z",
-"refreshed": "2026-12-20T19:31:13Z",
+"refreshed": "2026-12-21T00:47:50Z",
 "reviewed": "2026-12-06",
-"events": 508,
+"events": 510,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,26 @@
 }
 ],
 "feed": [
+{
+"t": "Unitree Robotics’ Core Supplier Prepares for Upcoming IPO: Key Industry Insights & Market Impact",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNaUZaVTRrbFZqODFiMDdfWE9wQVFIR1A1bUZaZG5yeThYRmVVY2Q1LVo4MWlERGRoSnVlZHZQTV9MX0prOWZwYWRReW1PX1VUZFBv?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "ipo",
+"c": [
+"c-unitree-robotics"
+]
+},
+{
+"t": "Amazon founder Jeff Bezos-backed robot startup raises $1.5 billion at $20.6 billion valuation",
+"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUhKQUQzWGFCRHcybDFIQXB1VlBMZjkzYi1ZMktGVGdyY0Y4V0FxczJ3NWcwQkNMcC03eEJuS1JfTkFYM01kR3EyZmxZLVl4V09kZHBjVlB6MmlvVURfY3VRR2o2UVczdE9XX0xILXl2QXhtNDVheEdzNXFPOVVWR201MGdhOFM3aW84N1JTUjFJLTFZbGxIaEktM2RHUm1Vc1lQWTdrZGV2N1I1a000QWJENkNoTUhadm1QN1cwcjZacHJrTWV4a1lmdkVvZUh0?oc=5",
+"s": "Google News",
+"d": "2026-12-20",
+"k": "funding",
+"c": [
+"c-amazon"
+]
+},
 {
 "t": "Nomagic raises funding to invest in AI for picking robots",
 "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQelkzZk9nYkl5dVhIeVZXWnB3aWlUMUxpaHdvdk9DUUotV1Zidno2Q3ZRYUZIdURPZUF2X1F5S3BDUXJhaUxzcmF5Wi1pR1l6clRzZ3lIaUpJR1lwdnVsME5uYmIzQV9Ea21heG1EQk9kUVl2emV5SmxwT21nVUY3OEZyX0MtbE9UQ2h5cF9zNWhWQ1E?oc=5",
@@ -3265,26 +3285,6 @@
 "k": "funding",
 "c": [
 "c-ouster"
-]
-},
-{
-"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzc1Vld3ZTZUeEhidkhaOXZFRXFDWXNVUGQ0WXY2RGJyMUJLTTlkWG9oR2kwRW9PQS05RVRjazN6VUt6SGFMVVlBMGVzMTYxRFlreHlhZW9MTXpoWmZUUERwS2dIekdFMUtweDlPc1VsMDJRb1p6Y28wR2Y5SVBoX3ZiSUZWbmpuTDg4d2FVVzRfOFk?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "WIRobotics to Debut ALLEX-02 Mobile Humanoid at CES 2027",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSkNVVHpfbXhHN0V2S2tqRXo2WThQUlZ2QUxNbXY2b1NVYkduVXdsRWlrZzNvRjRLeTBpTk9VUEJvVUNaTHJMbWpiNFlHZWpWaWhSbTBpU0VIX2FVdkQ4SHc1YkRud2NubXNjalJyeU5obWZFQTR0YUNMNkNNeGtQb2hSREFDc3ZEVHRiZjF6SGNNWjd6Snc?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "ipo",
-"c": [
-"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -5985,6 +5985,22 @@
 ],
 "candidates": [
 {
+"t": "Robotic Endoscope Maker Medintech Closes 43.8 Billion Won Series C",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51dE0tUl83QnVaVEo2N2s5eks2X19zRnR5dGNaRUdQTVF4U0FWUlM2YTNsdFMwMGxaVnluRlZ5TENDU3JGX2RKUjNKT0sxSTlhakVv?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "funding",
+"c": []
+},
+{
+"t": "Nexxis raises A$10.5 million to expand industrial inspection robotics business",
+"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeC1aUGZzeUpCVjNxN3k0VE1NdzJWRWNpclpvaHZ2MVVpZ1Z3cnlIRFowWE1xdFNTNUZjN1l2cm1CZHlMeUYzWlhEOWtGd2RLM3dZVDNGU3dkcTFMaEo3LW5mQnlBYzV3TElGc0ZtNkg1ZDJfc1kweDNUbFFUenpNaENTTFR3OHI0MHlScGkwMGdGdG5jbnN4amp0M1FqQ2xfLUJjbm1XeHlXZEtmZG9Ia19yaHV5STFObmtnWE9FYUFHYlo1NUFJc2FfQXZHOXc?oc=5",
+"s": "Google News",
+"d": "2026-12-20",
+"k": "funding",
+"c": []
+},
+{
 "t": "gulf investors ai robotics company acquisition fund",
 "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOejdkb0pfUnRubks0Uk4xWkkxSFdfeEM2N1ZjOFZTM3J2YzE2N25vZ1pjYUthcFVGcXZjM3NPNXV3N3JxR1NmZ1FWRHh6YTFESWU0cE03U0tJWU1BUDVFNWtlcXk3dnBZZTZpSjRXY0ZHTHRtczNqNkRXa0pqWXkwbmdockJ1aDhpSDA0?oc=5",
 "s": "Google News",
@@ -6014,6 +6030,14 @@
 "s": "Google News",
 "d": "2026-12-20",
 "k": "funding",
+"c": []
+},
+{
+"t": "Richtech Robotics to debut AI-driven pallet jack at Automate 2026",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1R3VjRNUHZwSjBiRmF4aDNtb0ZyLTBPbHBSNE1Sc1JwTmppX05SdHozNnJsY3YxYWh4SG1yZjlFQ3VzNWsxQkxwR2gxU0JWdUlLU3JvYVRhRVV5ZksxQXZuMmZXVnNaM0x6c0puWjFVQjhmdW5UOWNsTWs3czBvX1QtV2JLVjc0UFE5ZDFUSkpodGotQ0E?oc=5",
+"s": "Google News",
+"d": "2026-12-19",
+"k": "ipo",
 "c": []
 },
 {
@@ -6276,30 +6300,6 @@
 "t": "AVSF - Foundry Robotics 2026, LLC filed SEC Form D",
 "u": "https://www.sec.gov/Archives/edgar/data/2163681/000216368126000001/0002163681-26-000001-index.htm",
 "s": "SEC EDGAR",
-"d": "2026-12-14",
-"k": "funding",
-"c": []
-},
-{
-"t": "Slip Robotics raises Series B financing for truck loading robots",
-"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWx4WlFFMVdrSEhEMFliNkVUSk5ORTFaQmtqVG04LU1XTmxpV1ZSNm9Yd1YzMGRHU2FrdE4tbnhEN2VrQXdKck5mOW9qajVTUzhoZHN5blBLMlhtTGhSODVmVS0xNE40UzVGbVZtZ183c0h3eVRTS1NoMG4xa3J1dXpfcUQtZWJnOHU5cVg0WG1tbWtKU0VCUzlNR0U?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "funding",
-"c": []
-},
-{
-"t": "Pipedream raises $13M to scale underground delivery robots",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOGtjNUY4QWdDT1NZdWFUNXpEcFdrSFhpN294blkxQVpyV0Z1RmFtVk5XaC1mS3FYSjJYdFVLRDZFMUN4bV9ucjh4bzE0TDlSeE1VQ1phek9XT1dKZHEtU2VVaDVybjZ3MVFoUW1LUzVHSlBGQm9nY1NqNkQ5dEhTMG9pYTlpV0xsMzNfNzdleklqelE?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "funding",
-"c": []
-},
-{
-"t": "US News: Michigan team wins DoT funding for lidar-based junction safety system",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWWtxV2c5bjJ2S3JrYjc4bFFsc1Z2bUNnVmRGcDMwRF96UG9MVjU0eXVJN0lOV2VGcHV3UTlEekZFQUI2QTFnQm0tUlpoanZadXF5NEJtNjllR1lTcW1DemJUbGVzM3QzeGlBSjUxbURoU2xTQTMtVW9PY3A3YWtJN2dvN29KOHk0UWF0Z1hocURfczRjYkZtS1lfMVJZdFR3R2M4S1B6OA?oc=5",
-"s": "Google News",
 "d": "2026-12-14",
 "k": "funding",
 "c": []
@@ -23456,7 +23456,7 @@
 "n30": 17,
 "n90": 27,
 "deals90": 10,
-"score": 30.08
+"score": 29.4
 }
 },
 {
@@ -23651,7 +23651,7 @@
 "n30": 3,
 "n90": 8,
 "deals90": 5,
-"score": 5.37
+"score": 5.25
 }
 },
 {
@@ -24220,7 +24220,7 @@
 "n30": 42,
 "n90": 42,
 "deals90": 1,
-"score": 38.93
+"score": 38.05
 }
 },
 {
@@ -24373,7 +24373,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 2,
-"score": 3.76
+"score": 3.67
 }
 },
 {
@@ -24520,7 +24520,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 1,
-"score": 1.43
+"score": 1.4
 }
 },
 {
@@ -24666,7 +24666,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.1
+"score": 3.03
 }
 },
 {
@@ -24913,7 +24913,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.74
+"score": 0.72
 }
 },
 {
@@ -25045,7 +25045,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.93
+"score": 0.91
 }
 },
 {
@@ -25161,7 +25161,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.93
+"score": 0.91
 }
 },
 {
@@ -25484,7 +25484,7 @@
 "n30": 150,
 "n90": 151,
 "deals90": 2,
-"score": 135.79
+"score": 132.69
 }
 },
 {
@@ -25566,7 +25566,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.27
+"score": 2.22
 }
 },
 {
@@ -25721,7 +25721,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.74
+"score": 0.72
 },
 "key_people": [
 {
@@ -26498,7 +26498,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.66
+"score": 0.64
 }
 },
 {
@@ -26773,7 +26773,7 @@
 "n30": 11,
 "n90": 11,
 "deals90": 11,
-"score": 25.19
+"score": 24.61
 },
 "key_people": [
 {
@@ -27253,7 +27253,7 @@
 "n30": 10,
 "n90": 11,
 "deals90": 9,
-"score": 26.45
+"score": 25.85
 }
 },
 {
@@ -27832,7 +27832,7 @@
 "n30": 1,
 "n90": 11,
 "deals90": 11,
-"score": 15.67
+"score": 15.31
 },
 "key_people": [
 {
@@ -28291,7 +28291,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 1.98
+"score": 1.93
 }
 },
 {
@@ -28511,7 +28511,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 2,
-"score": 1.63
+"score": 1.59
 }
 },
 {
@@ -28729,7 +28729,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 1,
-"score": 3.12
+"score": 3.05
 }
 },
 {
@@ -29031,7 +29031,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.13
+"score": 3.06
 },
 "key_people": [
 {
@@ -29363,7 +29363,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.25
+"score": 0.24
 }
 },
 {
@@ -29531,7 +29531,7 @@
 "n30": 8,
 "n90": 11,
 "deals90": 7,
-"score": 19.1
+"score": 18.66
 }
 },
 {
@@ -29666,7 +29666,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.65
+"score": 0.63
 },
 "key_people": [
 {
@@ -30045,10 +30045,10 @@
 "val_usd": null,
 "round_ym": null,
 "activity": {
-"n30": 5,
+"n30": 4,
 "n90": 10,
 "deals90": 0,
-"score": 4.7
+"score": 4.59
 }
 },
 {
@@ -30869,7 +30869,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.35
+"score": 0.34
 }
 },
 {
@@ -31281,7 +31281,7 @@
 "n30": 4,
 "n90": 4,
 "deals90": 4,
-"score": 9.2
+"score": 8.99
 },
 "key_people": [
 {
@@ -31502,10 +31502,10 @@
 "val_usd": 1650000000.0,
 "round_ym": "2025-03",
 "activity": {
-"n30": 3,
+"n30": 2,
 "n90": 6,
 "deals90": 2,
-"score": 5.73
+"score": 5.6
 },
 "key_people": [
 {
@@ -31681,7 +31681,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.13
+"score": 1.11
 }
 },
 {
@@ -31831,7 +31831,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.39
+"score": 0.38
 }
 },
 {
@@ -31928,7 +31928,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 1,
-"score": 2.99
+"score": 2.92
 }
 },
 {
@@ -32021,6 +32021,16 @@
 "region": "us",
 "news": [
 {
+"t": "Amazon founder Jeff Bezos-backed robot startup raises $1.5 billion at $20.6 billion valuation",
+"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUhKQUQzWGFCRHcybDFIQXB1VlBMZjkzYi1ZMktGVGdyY0Y4V0FxczJ3NWcwQkNMcC03eEJuS1JfTkFYM01kR3EyZmxZLVl4V09kZHBjVlB6MmlvVURfY3VRR2o2UVczdE9XX0xILXl2QXhtNDVheEdzNXFPOVVWR201MGdhOFM3aW84N1JTUjFJLTFZbGxIaEktM2RHUm1Vc1lQWTdrZGV2N1I1a000QWJENkNoTUhadm1QN1cwcjZacHJrTWV4a1lmdkVvZUh0?oc=5",
+"s": "Google News",
+"d": "2026-12-20",
+"k": "funding",
+"c": [
+"c-amazon"
+]
+},
+{
 "t": "Amazon Acquires Fauna Robotics, Gains Sprout Robot",
 "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUJkd185UVdFekVoSG1xTnRRVS1TOVB1OHVZTGQteF9xWHZCZTNDVjRvNlFCZVZDY1N5ZU9FZUVJejNpMXdrTnA1bmhMbXdOSXBVUGxUU3E0dC1IV2Rlc2RxTlRqRHBlRDdiVWIwZE1IMG9sRVJ3NG85a1FBanR1WFRSNUFQSXc4bHk5d1ptX1hEVFplT0NhMzFFN1c?oc=5",
 "s": "Google News",
@@ -32098,17 +32108,6 @@
 "c-agility-robotics",
 "c-amazon"
 ]
-},
-{
-"t": "Are Drone Ports the Next Annoying Tech Neighbor?",
-"u": "https://spectrum.ieee.org/drone-delivery-noise",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-11-04",
-"k": "news",
-"c": [
-"c-amazon",
-"c-zipline"
-]
 }
 ],
 "ticker": {
@@ -32119,10 +32118,10 @@
 "val_usd": null,
 "round_ym": null,
 "activity": {
-"n30": 4,
-"n90": 10,
-"deals90": 3,
-"score": 9.81
+"n30": 5,
+"n90": 11,
+"deals90": 4,
+"score": 12.51
 }
 },
 {
@@ -32263,7 +32262,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.46
+"score": 0.45
 }
 },
 {
@@ -32381,7 +32380,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.16
+"score": 1.14
 }
 },
 {
@@ -32916,7 +32915,7 @@
 "n30": 18,
 "n90": 19,
 "deals90": 16,
-"score": 40.89
+"score": 39.96
 }
 },
 {
@@ -33148,6 +33147,16 @@
 "region": "cn",
 "news": [
 {
+"t": "Unitree Robotics’ Core Supplier Prepares for Upcoming IPO: Key Industry Insights & Market Impact",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNaUZaVTRrbFZqODFiMDdfWE9wQVFIR1A1bUZaZG5yeThYRmVVY2Q1LVo4MWlERGRoSnVlZHZQTV9MX0prOWZwYWRReW1PX1VUZFBv?oc=5",
+"s": "Google News",
+"d": "2026-12-21",
+"k": "ipo",
+"c": [
+"c-unitree-robotics"
+]
+},
+{
 "t": "Unitree Robotics Raised 6 Billion Yuan with 3.5 Billion Allocated to Wealth Management: Is the Humanoid Robot Giant Really Short of Funds?",
 "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WVG9ORkdRZ0prbmR1RlVPMlNGRWlkTkNhTnNqcmNqZUJpMTV1V0FDZE9yQlZmbGJKaks3V3A5TUN5dmo3bEowYkZmcWNaLWliYVVJ?oc=5",
 "s": "Google News",
@@ -33228,28 +33237,15 @@
 "c-unitree-robotics",
 "c-waymo"
 ]
-},
-{
-"t": "Video Friday: Quadruped Robot Solves Giant Rubik’s Cube by Itself",
-"u": "https://spectrum.ieee.org/video-friday-rubiks-cube-robot",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-10-23",
-"k": "news",
-"c": [
-"c-amd",
-"c-humanoid-skl-robotics",
-"c-persona-ai",
-"c-unitree-robotics"
-]
 }
 ],
 "val_usd": null,
 "round_ym": "2026-08",
 "activity": {
-"n30": 7,
-"n90": 12,
-"deals90": 5,
-"score": 16.0
+"n30": 8,
+"n90": 13,
+"deals90": 6,
+"score": 18.64
 }
 },
 {
@@ -34069,7 +34065,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.25
+"score": 2.2
 }
 },
 {
@@ -34145,7 +34141,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 2.93
+"score": 2.87
 },
 "key_people": [
 {
@@ -34287,7 +34283,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.71
+"score": 0.69
 }
 },
 {
@@ -34669,7 +34665,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 0,
-"score": 3.75
+"score": 3.66
 }
 },
 {
@@ -34895,7 +34891,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 1,
-"score": 1.09
+"score": 1.06
 }
 },
 {
@@ -35115,7 +35111,7 @@
 "n30": 2,
 "n90": 3,
 "deals90": 0,
-"score": 1.62
+"score": 1.58
 }
 },
 {
@@ -35439,7 +35435,7 @@
 "n30": 0,
 "n90": 3,
 "deals90": 0,
-"score": 0.87
+"score": 0.85
 },
 "key_people": [
 {
@@ -35844,7 +35840,7 @@
 "n30": 5,
 "n90": 6,
 "deals90": 3,
-"score": 9.83
+"score": 9.61
 }
 },
 {
@@ -36970,7 +36966,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.47
+"score": 5.35
 }
 },
 {
@@ -37343,7 +37339,7 @@
 "n30": 2,
 "n90": 4,
 "deals90": 2,
-"score": 5.34
+"score": 5.22
 },
 "key_people": [
 {
@@ -37875,7 +37871,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.27
+"score": 2.22
 },
 "key_people": [
 {
@@ -38044,7 +38040,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.3
+"score": 2.25
 }
 },
 {
@@ -38379,7 +38375,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 1,
-"score": 1.37
+"score": 1.34
 }
 },
 {
@@ -38921,7 +38917,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.34
+"score": 1.31
 }
 },
 {
@@ -39182,7 +39178,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.74
+"score": 2.67
 }
 },
 {
@@ -39632,7 +39628,7 @@
 "n30": 5,
 "n90": 5,
 "deals90": 4,
-"score": 10.67
+"score": 10.43
 }
 },
 {
@@ -41372,7 +41368,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.79
+"score": 0.78
 }
 },
 {
@@ -41559,7 +41555,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.74
+"score": 2.67
 }
 },
 {
@@ -42003,7 +41999,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 1,
-"score": 2.75
+"score": 2.69
 }
 },
 {
@@ -42199,7 +42195,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.93
+"score": 0.91
 }
 },
 {
@@ -42319,7 +42315,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.49
+"score": 3.41
 }
 },
 {
@@ -42592,7 +42588,7 @@
 "n30": 4,
 "n90": 5,
 "deals90": 1,
-"score": 5.13
+"score": 5.01
 }
 },
 {
@@ -43235,7 +43231,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 1.17
+"score": 1.14
 }
 },
 {
@@ -45247,7 +45243,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 3.22
+"score": 3.14
 }
 },
 {
@@ -45545,7 +45541,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.11
+"score": 1.09
 }
 },
 {
@@ -45877,7 +45873,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.38
+"score": 2.33
 }
 },
 {
@@ -46604,7 +46600,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.5
+"score": 2.44
 }
 },
 {
@@ -47055,7 +47051,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.37
+"score": 1.34
 }
 },
 {
@@ -47899,7 +47895,7 @@
 "n30": 9,
 "n90": 10,
 "deals90": 7,
-"score": 18.67
+"score": 18.24
 },
 "key_people": [
 {
@@ -48887,7 +48883,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.6
+"score": 5.47
 },
 "key_people": [
 {
@@ -49837,7 +49833,7 @@
 "n30": 1,
 "n90": 2,
 "deals90": 0,
-"score": 0.91
+"score": 0.89
 }
 },
 {
@@ -50651,10 +50647,10 @@
 "val_usd": null,
 "round_ym": "2026-06",
 "activity": {
-"n30": 1,
+"n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.64
+"score": 0.62
 }
 },
 {
@@ -50832,7 +50828,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.47
+"score": 5.35
 }
 },
 {
@@ -51482,7 +51478,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 4.76
+"score": 4.65
 }
 },
 {
@@ -51588,7 +51584,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.79
+"score": 0.78
 }
 },
 {
@@ -51802,7 +51798,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 5.53
+"score": 5.41
 },
 "key_people": [
 {
@@ -51992,7 +51988,7 @@
 "n30": 0,
 "n90": 3,
 "deals90": 0,
-"score": 0.84
+"score": 0.82
 }
 },
 {
@@ -52177,10 +52173,10 @@
 "val_usd": 1100000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 1,
+"n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.5
+"score": 0.49
 },
 "key_people": [
 {
@@ -52627,7 +52623,7 @@
 "n30": 2,
 "n90": 3,
 "deals90": 0,
-"score": 1.89
+"score": 1.85
 },
 "key_people": [
 {
@@ -53286,7 +53282,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 1,
-"score": 5.37
+"score": 5.25
 }
 },
 {
@@ -53484,7 +53480,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.46
+"score": 0.45
 }
 },
 {
@@ -53902,7 +53898,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.46
+"score": 0.45
 }
 },
 {
@@ -54323,7 +54319,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.43
+"score": 1.4
 }
 },
 {
@@ -54530,7 +54526,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.44
+"score": 2.38
 }
 },
 {
@@ -54658,7 +54654,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.36
+"score": 0.35
 }
 },
 {
@@ -56885,7 +56881,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.78
+"score": 1.74
 }
 },
 {
@@ -57249,7 +57245,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.43
+"score": 1.4
 }
 },
 {
@@ -57400,7 +57396,7 @@
 "n30": 4,
 "n90": 4,
 "deals90": 0,
-"score": 5.24
+"score": 5.12
 }
 },
 {
@@ -57648,7 +57644,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 1.62
+"score": 1.59
 }
 },
 {
@@ -57905,7 +57901,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.83
+"score": 2.77
 }
 },
 {
@@ -58234,7 +58230,7 @@
 "n30": 19,
 "n90": 20,
 "deals90": 19,
-"score": 43.8
+"score": 42.8
 }
 },
 {
@@ -58374,7 +58370,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.53
+"score": 2.47
 }
 },
 {
@@ -58517,7 +58513,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 1,
-"score": 3.22
+"score": 3.14
 }
 },
 {
@@ -59956,7 +59952,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.11
+"score": 1.09
 }
 },
 {
@@ -60588,7 +60584,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.47
+"score": 2.41
 }
 },
 {
@@ -61754,7 +61750,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 0,
-"score": 4.02
+"score": 3.93
 }
 },
 {
@@ -63379,7 +63375,7 @@
 "n30": 16,
 "n90": 16,
 "deals90": 16,
-"score": 39.27
+"score": 38.37
 }
 },
 {
@@ -63909,7 +63905,7 @@
 "n30": 2,
 "n90": 4,
 "deals90": 4,
-"score": 7.67
+"score": 7.5
 }
 },
 {
@@ -64005,7 +64001,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.31
+"score": 0.3
 }
 },
 {
@@ -64213,7 +64209,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.38
+"score": 2.33
 }
 },
 {
@@ -64360,7 +64356,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 2,
-"score": 4.71
+"score": 4.6
 }
 },
 {
@@ -64596,10 +64592,10 @@
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 43,
+"n30": 42,
 "n90": 60,
 "deals90": 34,
-"score": 95.46
+"score": 93.28
 }
 },
 {
@@ -64670,7 +64666,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 3.0
+"score": 2.93
 }
 },
 {
@@ -64811,7 +64807,7 @@
 "n30": 9,
 "n90": 9,
 "deals90": 9,
-"score": 21.71
+"score": 21.22
 }
 },
 {
@@ -65597,7 +65593,7 @@
 "n30": 4,
 "n90": 4,
 "deals90": 0,
-"score": 5.24
+"score": 5.12
 }
 },
 {
@@ -66409,7 +66405,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 0.91
+"score": 0.89
 }
 },
 {
@@ -66486,7 +66482,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.8
+"score": 2.74
 }
 },
 {
@@ -66605,7 +66601,7 @@
 "n30": 4,
 "n90": 4,
 "deals90": 0,
-"score": 5.06
+"score": 4.95
 }
 },
 {
@@ -66879,7 +66875,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 0,
-"score": 1.16
+"score": 1.14
 }
 },
 {
@@ -67614,7 +67610,7 @@
 "n30": 2,
 "n90": 2,
 "deals90": 0,
-"score": 2.12
+"score": 2.07
 }
 },
 {
@@ -67859,7 +67855,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 3,
-"score": 7.98
+"score": 7.8
 }
 },
 {
@@ -68307,7 +68303,7 @@
 "n30": 0,
 "n90": 1,
 "deals90": 0,
-"score": 0.39
+"score": 0.38
 }
 },
 {
@@ -70192,7 +70188,7 @@
 "n30": 0,
 "n90": 2,
 "deals90": 0,
-"score": 0.35
+"score": 0.34
 }
 },
 {
@@ -70361,7 +70357,7 @@
 "n30": 1,
 "n90": 1,
 "deals90": 1,
-"score": 2.86
+"score": 2.8
 }
 },
 {
@@ -70863,7 +70859,7 @@
 "n30": 3,
 "n90": 3,
 "deals90": 3,
-"score": 7.62
+"score": 7.44
 }
 },
 {
