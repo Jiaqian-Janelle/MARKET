@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "title": "From the Physical AI Atlas",
  "lead": "Our open market map tracks 480 companies and 991 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
  "link": "https://jiaqian-janelle.github.io/MARKET/",
@@ -145,19 +145,19 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "413",
+      "v": "404",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
-      "v": "282",
-      "pct": 68,
+      "v": "278",
+      "pct": 69,
       "hi": false
      },
      {
       "k": "Chips",
-      "v": "156",
+      "v": "153",
       "pct": 38,
       "hi": false
      },
@@ -169,13 +169,18 @@
      },
      {
       "k": "Energy",
-      "v": "12",
+      "v": "11",
       "pct": 3,
       "hi": false
      }
     ]
    },
    "foot": [
+    {
+     "k": "NTWO: Newbury Street II holders to vote Jan. 11 on Fort Robotics…",
+     "v": "M&A · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQamlZZ19Db0xBb3BkdW1iVktOZ1ZxTzNSZENNVnFjaXFZWVJxUjQzY1p6WERtaGtiZ3VEUVNTSkxLMkxUM1dyUFU4Y0VEMG5scDY4YlJmV0xMaTFFVW1sZVdJNkotaWhFdXhnbHc3Z3lIMlAwMlUwaGJhRDRSdVJKX0NrZ29tNldneThmWjBrOXF2bkREcmlCRlR3ODlFR0FuOUhmRVJB?oc=5"
+    },
     {
      "k": "Newbury Street II Seeks Shareholder Vote on Fort Robotics Merger",
      "v": "M&A · 2026-12",
@@ -185,11 +190,6 @@
      "k": "NTWO: SPAC Newbury Street II to merge with Fort Robotics, vote set…",
      "v": "M&A · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVJycmJ2Nm5XeXFLTGZFQk9ZNHYwQ1dvR01RQ3RJYTJQem5ERFF2ZDJsd29zOVJUaUR5cnpCS1ZWdHllS2lqS2hxdUx6Wm1uWm0taWpTNnZfZmZlZDlFMS1odGxnbzZXcnRoSXN5QlhVcjFaWm5DcFpoN1BCRXNkX1BiVV9IQjZaa3YwRk1fMnZjRklzWkVGVkNYejVpQQ?oc=5"
-    },
-    {
-     "k": "NTWO: SPAC Newbury Street II to merge with Fort Robotics, vote set…",
-     "v": "M&A · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMVhUeVFsTXU4a1NoaWFMYlZrdXlRSjZfZ3JGalBWVTdwQ3JoSlBjbmJTZjJtamhOTWgzWW5CbExCLWgydlhHQnY0aktuU2NTSjZKZ2Q1bVA1bExKR1pFZGt2WW9KM015UHJmVWJnN0tTb000ZExVM3UySmptMGRpaFJtR0JQdDFLcUZCTTNnNmk0QkRDajZheGdkNlRXMFJmdC1R?oc=5"
     }
    ]
   }
