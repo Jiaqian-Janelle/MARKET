@@ -145,20 +145,20 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "437",
+      "v": "440",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
-      "v": "285",
-      "pct": 65,
+      "v": "336",
+      "pct": 76,
       "hi": false
      },
      {
       "k": "Chips",
-      "v": "163",
-      "pct": 37,
+      "v": "168",
+      "pct": 38,
       "hi": false
      },
      {
@@ -177,6 +177,11 @@
    },
    "foot": [
     {
+     "k": "FORT Robotics SEC filing clears path for Nasdaq listing via SPAC deal",
+     "v": "Listing · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZG5rNTdZNEVsdmxTNzZINnlQQnJzYmJCaHhpX1AzRXF5dDRIUENPd080YklLZkpvVWZTTXlRNXZqQlZjcEpxUjlPLVRHeFhvZmxKemxvWFR5OVVUYjVMbTdmeGctU0FDYUx3OElGajhuVzlfdndnWlBvU1AtSTNsYVBxcFI5OWFhM3A4eVVBTEw5dXdNeUJyTEJSczRsWnFOS090M2ZhdFJtVi15YUNJSWQtVzBfQ040b3dqT2M1eFN4TGhH?oc=5"
+    },
+    {
      "k": "Mujin raises $168M to expand the software that runs factory robots",
      "v": "Funding · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQnBFZURKTEFRbXFOcjZGWUtISklFTXBsZVY1dTVubG1VVHpJMmhyVkRNczctZWRaT3FobGc5cUNQSGlZRWtaY0NZa1NxcjlLNlBzVTFnOWtoMnUzUVNudDVFcFliTlZaM0F0OUZ1NTVQZGdMRjJqcElVM2I1aFRlUHN2WQ?oc=5"
@@ -185,11 +190,6 @@
      "k": "Agility Robotics is the first humanoid robotics company to go public…",
      "v": "Listing · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2RVZmFlUmlCT29HRy1kQ0J5VDBlRjU1NXlyZDRmejR3VXlkY1BBd0Z5dkx6VWJETVdkMVNLbThqb2s0czBXaUw3LVJRcHhaUjdybEl5LUhfT2w4WjF5U1BmLXdZSldGM3hyWldmOG15NVMxb1F1ODNZYkNmc0lMSktCUXo1dDRRVjlpa19pd1d6cjI5SWhDTk54R25xU0pGeTNhcFJWOEx4SUhuRG9xMUVTUTNHdWZ2dkl6ZHRUemxESHNTc2c4?oc=5"
-    },
-    {
-     "k": "Mujin Secures $168 Million in Series D Extension to Accelerate…",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZHpfSlhqZ3NlV1JjcEE4NlRmTHZDTmZyY2xjX0JrS1VwaHB5NjR6VjBFOTE0clRQS2NNdWJOSUdDWTJTeGpsYXpJUV8zejhZSzZ6dHBwNi1oNkozNW9QNGJqUHRlYWNNRWlUeWZVWDY1cXdqUlBKZlpjMG95QzZLbnlhT1JVeUpH?oc=5"
     }
    ]
   }
