@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-22",
 "audit_as_of": "2026-12-22T19:40:40Z",
-"refreshed": "2026-12-22T21:11:22Z",
+"refreshed": "2026-12-22T22:25:04Z",
 "reviewed": "2026-12-06",
-"events": 630,
+"events": 633,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1262,6 +1262,36 @@
 }
 ],
 "feed": [
+{
+"t": "Constellation Energy Corp filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/0001868275-26-000134-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-22",
+"k": "filing",
+"c": [
+"c-constellation-energy"
+]
+},
+{
+"t": "Vistra Corp. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/0001140361-26-049274-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-22",
+"k": "filing",
+"c": [
+"c-vistra"
+]
+},
+{
+"t": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000093/0001069258-26-000093-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-22",
+"k": "filing",
+"c": [
+"c-kratos-defense-security-solutions"
+]
+},
 {
 "t": "Massimiliano Ossini riparte con  La città ideale :  La montagna mi ha insegnato a non avere fretta",
 "u": "https://www.adnkronos.com/spettacoli/massimiliano-ossini-riparte-con-la-citta-ideale-la-montagna-mi-ha-insegnato-a-non-avere-fretta_6lApRYOGrB8e1toaFDn8fU",
@@ -3246,36 +3276,6 @@
 "t": "Ukraine game changer : Rapid decision - making , breaking records on the battlefied",
 "u": "http://www.jpost.com/defense-and-tech/article-918485",
 "s": "jpost.com",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "【 每日收评 】 三大指数缩量震荡涨跌不一 ， 机器人产业链持续活跃 ， 网络安全概念股集体反弹 _ 东方财富网",
-"u": "https://finance.eastmoney.com/a/202612173957964631.html",
-"s": "finance.eastmoney.com",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "直击2026 RCAP亚太机器人世界杯长沙现场 机器人踢球全靠自己  拿主意 _ 经济 . 民生 _ 湖南频道 _ 红网",
-"u": "https://hn.rednet.cn/content/646056/51/16580663.html",
-"s": "hn.rednet.cn",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "赛力斯首款消费级四足机器人亮相 ！ 搭载豆包大模型 ： 自带8种可养成性格",
-"u": "https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkemupi1543180.shtml",
-"s": "finance.sina.com.cn",
 "d": "2026-12-17",
 "k": "news",
 "c": [
@@ -38255,7 +38255,18 @@
 }
 ],
 "founded": 1994,
-"news": [],
+"news": [
+{
+"t": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000093/0001069258-26-000093-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-22",
+"k": "filing",
+"c": [
+"c-kratos-defense-security-solutions"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:KTOS",
 "parent": "",
@@ -38264,10 +38275,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.5
 }
 },
 {
@@ -45948,6 +45959,16 @@
 ],
 "news": [
 {
+"t": "Constellation Energy Corp filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/0001868275-26-000134-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-22",
+"k": "filing",
+"c": [
+"c-constellation-energy"
+]
+},
+{
 "t": "Constellation Energy Corp filed SEC Form 8-K/A",
 "u": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000130/0001868275-26-000130-index.htm",
 "s": "SEC EDGAR",
@@ -45976,10 +45997,10 @@
 "val_usd": null,
 "round_ym": "2026-01",
 "activity": {
-"n30": 2,
-"n90": 2,
+"n30": 3,
+"n90": 3,
 "deals90": 0,
-"score": 2.27
+"score": 3.77
 }
 },
 {
@@ -46087,6 +46108,16 @@
 "news": [
 {
 "t": "Vistra Corp. filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/0001140361-26-049274-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-22",
+"k": "filing",
+"c": [
+"c-vistra"
+]
+},
+{
+"t": "Vistra Corp. filed SEC Form 8-K",
 "u": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/0001140361-26-048913-index.htm",
 "s": "SEC EDGAR",
 "d": "2026-12-21",
@@ -46104,10 +46135,10 @@
 "val_usd": null,
 "round_ym": "2026-01",
 "activity": {
-"n30": 1,
-"n90": 1,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 1.47
+"score": 2.97
 }
 },
 {
