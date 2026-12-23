@@ -80,7 +80,10 @@ function renderDataOverview() {
   const fmtN = n => n == null ? '—' : n >= 1e6 ? (n / 1e6).toFixed(1) + 'M' : n >= 1e4 ? Math.round(n / 1e3) + 'k' : n >= 1e3 ? (n / 1e3).toFixed(1) + 'k' : String(Math.round(n * 10) / 10);
   const srcA = s => [].concat(s || []).filter(Boolean).map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.title)}">${esc(x.title.replace(/\s*\(.*?\)\s*$/, ''))} ↗</a>`).join('<br>') || '—';
   $('#dv-asof').textContent = O.as_of; $('#dv-lede').textContent = O.lede;
-  if (O.monitor) $('#dv-lede').textContent += ` Daily monitor, ${O.monitor.as_of}: ${O.monitor.new_7d} new candidates found in the last 7 days, not yet screened or counted above.`;
+  if (O.monitor && O.monitor.total) $('#dv-lede').textContent += ` Daily monitor, ${O.monitor.as_of}: ${O.monitor.new_7d} new candidates found in the last 7 days, not yet screened or counted above.`;
+  if (O.audit && O.audit.sections) { $('#dv-audit-p').hidden = false;
+    $('#dv-audit').innerHTML = O.audit.sections.map(s => { const p = s.total ? Math.round(s.done / s.total * 100) : 0; return `<tr><td><b>${esc(s.id)}</b> ${esc(s.name)}</td><td>${esc(s.scope)}</td><td><div class="bt dv-bar" style="--c:#338ced"><i style="width:${p}%"></i></div><span class="note">${esc(s.done.toLocaleString('en-US'))} of ${esc((s.total || 0).toLocaleString('en-US'))} ${esc(s.unit)}</span></td></tr>`; }).join('');
+    $('#dv-audit-src').textContent = `Updated ${O.audit.as_of}. ${O.audit.cards.toLocaleString('en-US')} audit cards so far, backed by ${O.audit.evidence_rows.toLocaleString('en-US')} evidence rows, each with a source link.`; }
   const SC = C.scan || {};
   $('#dv-kpis').innerHTML = [[C.datasets.toLocaleString('en-US'), 'datasets in the census'], [C.companies.toLocaleString('en-US'), 'data companies'], [C.robots, 'robot designs profiled'], [(SC.repos || 0).toLocaleString('en-US'), 'Hugging Face repos scanned'], [(SC.formats ? Math.round(SC.formats[0][1] / SC.readable * 100) : 0) + '%', 'of readable repos in LeRobot format']].map(([v, k]) => `<div class="kpi"><div class="v mono">${esc(v)}</div><div class="k">${esc(k)}</div></div>`).join('');
   const cnt = {}; C.layers.forEach(l => { cnt[l.key] = l; });
