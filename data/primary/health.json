@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-23T19:01:42Z",
+ "as_of": "2026-12-23T19:07:41Z",
  "policy": {
   "tier1": "Original bytes archived: publisher may revise or withdraw (Treasury curve). FINRA files are tier 1 by nature, but their redistribution terms are still being checked, so only hashes and aggregates are public.",
   "tier2": "URL and sha256 only: the publisher keeps the document at a permanent address (SEC filings).",
@@ -18,7 +18,7 @@
     "filings": 0,
     "rows_added": 0,
     "errors": 0,
-    "ran": "2026-12-23T18:58:57Z"
+    "ran": "2026-12-23T19:02:56Z"
    },
    "checks": [
     {
@@ -460,11 +460,12 @@
    "home": "https://www.sec.gov/edgar/search/",
    "run": {
     "ok": true,
-    "index_days": 19,
-    "d_filings_scanned": 1706,
+    "backfill_to": "2026-11-23",
+    "index_days": 2,
+    "d_filings_scanned": 200,
     "matched": 0,
     "rows_added": 0,
-    "ran": "2026-12-23T19:00:01Z"
+    "ran": "2026-12-23T19:06:00Z"
    },
    "checks": [
     {
@@ -513,7 +514,7 @@
     "ok": true,
     "days": 20,
     "last": "2026-12-22",
-    "ran": "2026-12-23T19:01:42Z"
+    "ran": "2026-12-23T19:07:40Z"
    },
    "checks": [
     {
@@ -933,7 +934,7 @@
     "rows": 244,
     "values_added": 0,
     "fred": 16227,
-    "ran": "2026-12-23T19:01:42Z"
+    "ran": "2026-12-23T19:07:41Z"
    },
    "checks": [
     {
