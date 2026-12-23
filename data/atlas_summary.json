@@ -76,8 +76,8 @@
    "tag": "Who supplies robot data",
    "color": "acc",
    "main": {
-    "value": "883",
-    "label": "Robot-learning datasets in our census, plus 676 data companies",
+    "value": "778",
+    "label": "Distinct robot-learning datasets in our census, plus 676 data companies",
     "source": "Physical AI Atlas · robot data overview",
     "url": "https://jiaqian-janelle.github.io/MARKET/#dataov"
    },
