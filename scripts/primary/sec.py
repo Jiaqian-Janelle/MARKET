@@ -152,8 +152,35 @@ def form_d(st, backfill_days=30):
                     pass
         st['formd_last'] = day.isoformat()
         day += dt.timedelta(days=1)
+    # one-time backfill of 2026, 40 business days per run, walking backwards so recent rounds land first
+    bf = st.get('formd_backfill_to', '2026-11-25')
+    if bf > '2026-01-01':
+        d, n = dt.date.fromisoformat(bf), 0
+        while n < 40 and d.isoformat() > '2026-01-01':
+            d -= dt.timedelta(days=1)
+            if d.weekday() >= 5:
+                continue
+            found = efts_rows(d, {'D', 'D/A'}, ua)
+            if found is None:
+                break
+            n += 1; days += 1
+            for f in found:
+                scanned += 1
+                c = private.get(norm(f['name']))
+                if not c:
+                    continue
+                acc = f['file'].split('/')[-1].replace('.txt', '')
+                url = f"https://www.sec.gov/Archives/edgar/data/{int(f['cik'])}/{acc.replace('-', '')}/primary_doc.xml"
+                xb, r2 = A.fetch('sec_formd', url, acc, keep=False)
+                if xb:
+                    try:
+                        rows.append(parse_form_d(xb, dict(id=acc, accession=acc, form=f['form'], filer=f['name'], cik=int(f['cik']), filed=d.isoformat(), url=url,
+                                                          sha256=r2['sha256'], company=c['name'], atlas_round=c.get('round'), segment=c.get('group'))))
+                    except ET.ParseError:
+                        pass
+            st['formd_backfill_to'] = d.isoformat()
     added = A.append_jsonl('formd.jsonl', rows, 'id')
-    return dict(ok=True, index_days=days, d_filings_scanned=scanned, matched=len(rows), rows_added=added)
+    return dict(ok=True, backfill_to=st.get('formd_backfill_to'), index_days=days, d_filings_scanned=scanned, matched=len(rows), rows_added=added)
 
 
 def parse_form_d(xb, meta):
