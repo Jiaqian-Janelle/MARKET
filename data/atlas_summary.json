@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-23",
  "title": "From the Physical AI Atlas",
  "lead": "Our open market map tracks 483 companies and 1008 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
  "link": "https://jiaqian-janelle.github.io/MARKET/",
@@ -145,31 +145,31 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "390",
+      "v": "459",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
-      "v": "237",
-      "pct": 61,
+      "v": "337",
+      "pct": 73,
       "hi": false
      },
      {
       "k": "Chips",
-      "v": "148",
-      "pct": 38,
+      "v": "167",
+      "pct": 36,
       "hi": false
      },
      {
       "k": "Ecosystem",
-      "v": "16",
-      "pct": 4,
+      "v": "33",
+      "pct": 7,
       "hi": false
      },
      {
       "k": "Energy",
-      "v": "11",
+      "v": "15",
       "pct": 3,
       "hi": false
      }
@@ -177,19 +177,19 @@
    },
    "foot": [
     {
-     "k": "Amazon Acquires Fauna Robotics, Gains Sprout Robot",
-     "v": "M&A · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUJkd185UVdFekVoSG1xTnRRVS1TOVB1OHVZTGQteF9xWHZCZTNDVjRvNlFCZVZDY1N5ZU9FZUVJejNpMXdrTnA1bmhMbXdOSXBVUGxUU3E0dC1IV2Rlc2RxTlRqRHBlRDdiVWIwZE1IMG9sRVJ3NG85a1FBanR1WFRSNUFQSXc4bHk5d1ptX1hEVFplT0NhMzFFN1c?oc=5"
+     "k": "Mujin Raises $168M to Scale Its Robot Operating System",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KNzNRWGREd01fTGY2UUJTcUdWcG1CN3plcUMxb2VoQWRGTHk2WkhyQVhLalNyMUhaUVI0UjZiR19Nc3V4V3JnUENtay1xQmVQREtZ?oc=5"
     },
     {
-     "k": "Physical Intelligence Raises $1.5 Billion for a Robot Brain",
+     "k": "Quantum Systems Wins $11 Billion Valuation Weeks After Hack Idled Its…",
      "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mc0FBLS1nd29ocW9FcUJ4dlkwVll3T3pNZUEteVZrdWx0X2MtSkUtUTRaVWdUYWNnSDZCRUU5d0VXRGZvTXdDOUwxNHZtdjhLbFhNMmtnQVhmMW9IM3FSV3ZsVDhkU1VONnluc3VhRjd0UQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc2Y4ZU9XMUpSZ1BSN3N0ZUZLUzVlOFZLcnROUlowNWppcDZTWklGVXVsQkFXcTdDaWRQeXNpek9zSWdfVkQzUUdKaXY2S0FyQ0poQk45aTRPWHk3NENqeEw0N0JueGJiWURjNmZrOFY5NkJudlFkRWwyUm14QkNHTWl6bDdScmQ0a0xkRHZQbFVBdkJWZXVVNGZjMm4zejA3cFBvOWg5Wm1NbTZWR0cxZUVENklwbTRNejF4MnQyM192eElxR3BvT3lpVmxiTzNVMWRuMk1IUFkzeFA0dHlV?oc=5"
     },
     {
-     "k": "Clearpath Robotics Adds $5M in Series C Funding",
+     "k": "Bionic hand developer BionIT Labs raises €6.7 million to bring its…",
      "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ3JsSFFRS0FUSTJ5VndCX3h1Y3ZQNndNREV2c19DcWZXRkQ5THpvMXczMTJ3NTktSXRWUWdjeTM3QUZ0cndJZDBRVEpuNGNwMUdOLUlVa2Rna1pFdU1USHlSR3o0Y2Y4a2pvRmRZX0tWUWs2TWpnMVg2ODFjRzVGUjFselk?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRVVHNG42c1B5b25Rc0ZQZlc2dEJjQzJyUEJDM0twMU9LYnR3dl9IeURTNGhXYkQ4cmRESXZId0ZoYlJLYjN3cEJzTnJ4WGFsZGZRa2JxTEc1SVV3LXdrRV9NTmJEeTUza256VndVTkdkUEFJZVAweEtJb29mZ3FFYl9iVmV1ZXRteDVWZHhqWmV0NXhELVZYSElUUmxtb1R1MmNyOXhteUZELTlkZHNxQTBzakt3dGEzVktBNm1ja08yNUJiREFQVURXVmRXUQ?oc=5"
     }
    ]
   }
