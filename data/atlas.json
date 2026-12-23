@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-23",
 "audit_as_of": "2026-12-23T19:21:09Z",
-"refreshed": "2026-12-23T18:15:50Z",
+"refreshed": "2026-12-23T23:28:41Z",
 "reviewed": "2026-12-06",
-"events": 647,
+"events": 649,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -1263,6 +1263,26 @@
 }
 ],
 "feed": [
+{
+"t": "Super Micro Computer, Inc. filed SEC Form DEFA14A",
+"u": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000030/0001375365-26-000030-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-23",
+"k": "filing",
+"c": [
+"c-super-micro-computer"
+]
+},
+{
+"t": "Super Micro Computer, Inc. filed SEC Form DEF 14A",
+"u": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000029/0001375365-26-000029-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-23",
+"k": "filing",
+"c": [
+"c-super-micro-computer"
+]
+},
 {
 "t": "Mujin Raises $168M to Scale Its Robot Operating System",
 "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KNzNRWGREd01fTGY2UUJTcUdWcG1CN3plcUMxb2VoQWRGTHk2WkhyQVhLalNyMUhaUVI0UjZiR19Nc3V4V3JnUENtay1xQmVQREtZ?oc=5",
@@ -3263,26 +3283,6 @@
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
-]
-},
-{
-"t": "事关加息 ！ 海外将迎大消息 _ 股市要闻 _ 市场 _ 中金在线",
-"u": "https://sc.stock.cnfol.com/gushiyaowen/20261217/32449117.shtml",
-"s": "sc.stock.cnfol.com",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Could you get £150 off your energy bill this winter ?",
-"u": "https://metro.co.uk/2026/12/17/get-150-off-energy-bill-this-winter-29830045/",
-"s": "metro.co.uk",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-foxglove"
 ]
 },
 {
@@ -60832,7 +60832,28 @@
 }
 ],
 "founded": 1993,
-"news": [],
+"news": [
+{
+"t": "Super Micro Computer, Inc. filed SEC Form DEFA14A",
+"u": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000030/0001375365-26-000030-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-23",
+"k": "filing",
+"c": [
+"c-super-micro-computer"
+]
+},
+{
+"t": "Super Micro Computer, Inc. filed SEC Form DEF 14A",
+"u": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000029/0001375365-26-000029-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-23",
+"k": "filing",
+"c": [
+"c-super-micro-computer"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:SMCI",
 "parent": "",
@@ -60841,10 +60862,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 2,
+"n90": 2,
 "deals90": 0,
-"score": 0
+"score": 3.0
 }
 },
 {

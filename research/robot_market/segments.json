@@ -1,0 +1,14 @@
+[
+ {"key": "humanoid", "name": "Humanoid and general purpose", "share_basis": "units shipped worldwide in the third quarter", "share_year": 2026,
+  "share_source": {"title": "Counterpoint Research: Global humanoid robot shipments top 16,000 units in Q3 2026", "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service", "date": "2026-12-04"},
+  "note": "Counterpoint names only the top five, which hold 85 percent. Shares move fast. AgiBot had over 43 percent in the first half of 2026 and 28.8 percent in the third quarter. Dexterous hand makers are listed here without a share."},
+ {"key": "industrial_arm", "name": "Industrial arms and cobots", "share_basis": "units sold in China", "share_year": 2025,
+  "share_source": {"title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)", "url": "https://www.eefocus.com/article/2110504.html", "date": "2026-10-29"},
+  "note": "No free and recent global company ranking was found, so this uses China, the largest robot market. Shares are rounded to whole percent by the source. Companies that sell mostly outside China look smaller here than they are worldwide."},
+ {"key": "mobile", "name": "Mobile, logistics and quadrupeds", "share_basis": "revenue from autonomous mobile robot solutions worldwide", "share_year": 2024,
+  "share_source": {"title": "Geek+ Hong Kong prospectus, industry overview by CIC", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0709/11751502/sehk25062200167.pdf", "date": "2025-07-09"},
+  "note": "The table names only Geek+. The other leaders are anonymous in the source (7.2, 5.7 and 4.4 percent), so they are not matched to names here. The top four hold about 23.5 percent. Delivery robots and quadrupeds have no share on this basis."},
+ {"key": "service", "name": "Service, medical and home", "share_basis": "robot vacuum units shipped worldwide, first three quarters", "share_year": 2026,
+  "share_source": {"title": "IDC Worldwide Home Cleaning Robot Tracker, Q1 to Q3 2026, reported by Huanqiu (in Chinese)", "url": "https://finance.sina.cn/2026-12-10/detail-inkcsaym5351333.d.html", "date": "2026-12-10"},
+  "note": "Shares cover robot vacuums only. Surgical, floor cleaning and hospitality robots are separate markets. Surgical companies show robot revenue and installed systems instead."}
+]

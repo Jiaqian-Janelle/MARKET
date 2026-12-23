@@ -57,7 +57,7 @@ function boot(data) {
 }
 
 // ---------- routing ----------
-const VIEWS = ['terminal', 'analysis', 'exchange', 'predict', 'dataov', 'talent', 'learn', 'explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
+const VIEWS = ['terminal', 'analysis', 'exchange', 'robots', 'predict', 'dataov', 'talent', 'learn', 'explore', 'news', 'market', 'companies', 'investors', 'forecasts', 'pro', 'about'];
 function route() {
   let v = (location.hash || '#terminal').slice(1);
   if (v === 'robotdata') v = 'dataov';  // old links to the former directory tab
@@ -65,6 +65,7 @@ function route() {
   VIEWS.forEach(x => { const el = document.getElementById('v-' + x); if (el) el.hidden = x !== v; });
   document.querySelectorAll('nav.tabs a').forEach(a => a.setAttribute('aria-current', a.dataset.v === v ? 'page' : 'false'));
   if (v === 'exchange') { const f = document.getElementById('xc-frame'); if (f && !f.getAttribute('src')) f.setAttribute('src', 'exchange.html'); }
+  if (v === 'robots') { const f = document.getElementById('rb-frame'); if (f && !f.getAttribute('src')) f.setAttribute('src', 'robots.html'); }
   if (v === 'explore' && G.svg) G.resize();
   if (v === 'terminal' && G.termRedraw) G.termRedraw();
   if (v === 'analysis' && G.anaRedraw) G.anaRedraw();
@@ -82,7 +83,7 @@ function renderDataOverview() {
   $('#dv-asof').textContent = O.as_of; $('#dv-lede').textContent = O.lede;
   if (O.monitor && O.monitor.total) $('#dv-lede').textContent += ` Daily monitor, ${O.monitor.as_of}: ${O.monitor.new_7d} new candidates found in the last 7 days, not yet screened or counted above.`;
   const SC = C.scan || {};
-  $('#dv-kpis').innerHTML = [[C.datasets.toLocaleString('en-US'), 'datasets in the census'], [C.companies.toLocaleString('en-US'), 'data companies'], [C.robots, 'robot designs profiled'], [(SC.repos || 0).toLocaleString('en-US'), 'Hugging Face repos scanned'], [(SC.formats ? Math.round(SC.formats[0][1] / SC.readable * 100) : 0) + '%', 'of readable repos in LeRobot format']].map(([v, k]) => `<div class="kpi"><div class="v mono">${esc(v)}</div><div class="k">${esc(k)}</div></div>`).join('');
+  $('#dv-kpis').innerHTML = [[(C.distinct_datasets || C.datasets).toLocaleString('en-US'), `distinct datasets (${C.datasets.toLocaleString('en-US')} records with ports and copies)`], [C.hours ? fmtN(C.hours) : '—', 'hours reported in total'], [fmtN((C.layers.find(l => l.key === 'real') || {}).h), 'hours of real-robot teleoperation'], [C.companies.toLocaleString('en-US'), 'data companies'], [C.robots, 'robot designs profiled'], [(SC.repos || 0).toLocaleString('en-US'), 'Hugging Face repos scanned'], [(SC.formats ? Math.round(SC.formats[0][1] / SC.readable * 100) : 0) + '%', 'of readable repos in LeRobot format']].map(([v, k]) => `<div class="kpi"><div class="v mono">${esc(v)}</div><div class="k">${esc(k)}</div></div>`).join('');
   const cnt = {}; C.layers.forEach(l => { cnt[l.key] = l; });
   const mn = Math.max(...C.layers.map(l => l.n), 1);
   $('#dv-layers').innerHTML = `<p class="note dv-src">${esc(C.distinct_datasets)} distinct datasets after counting ports and copies of one release once. ${esc(C.hours_note || '')}</p>` + O.layers.map(l => { const c = cnt[l.key] || { n: 0 }; return `<div class="dv-layer dv-${l.key}"><div class="dv-lh"><h3>${esc(l.name)}</h3><div class="rd-st"><span><b>${c.n}</b> datasets</span><span>${Math.round(c.n / C.distinct_datasets * 100)}% of the census</span>${c.h != null ? `<span><b>${Number(c.h).toLocaleString('en-US')}</b> hours</span>` : ''}</div></div>`

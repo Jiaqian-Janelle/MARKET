@@ -1,0 +1,2068 @@
+{
+ "companies": [
+  {
+   "name": "Unitree",
+   "segment": "humanoid",
+   "listed": true,
+   "ticker": "SSE:688836",
+   "hq": "Hangzhou, China",
+   "country": "CN",
+   "founded": 2016,
+   "stage": "listed",
+   "share": {
+    "value": 0.261,
+    "unit": "share of Q3 2026 units shipped",
+    "year": 2026,
+    "source": {
+     "title": "Counterpoint Research: Global humanoid robot shipments top 16,000 units in Q3 2026",
+     "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+     "date": "2026-12-04"
+    }
+   },
+   "revenue": {
+    "value": 236000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "company total including quadrupeds, RMB 1.70 billion converted at 7.19",
+    "source": {
+     "title": "China Daily via SSE: Unitree IPO and prospectus figures",
+     "url": "https://english.sse.com.cn/news/newsrelease/voice/c/c_20260811_10828578.shtml",
+     "date": "2026-08-11"
+    }
+   },
+   "shipments": {
+    "value": 5500,
+    "unit": "units",
+    "year": 2025,
+    "source": {
+     "title": "China Daily via SSE: Unitree IPO and prospectus figures",
+     "url": "https://english.sse.com.cn/news/newsrelease/voice/c/c_20260811_10828578.shtml",
+     "date": "2026-08-11"
+    }
+   },
+   "valuation": {
+    "value": 40100000000,
+    "date": "2026-12-23",
+    "source": {
+     "title": "StockAnalysis: Yushu Technology 688836 quote",
+     "url": "https://stockanalysis.com/quote/sha/688836/",
+     "date": "2026-12-23"
+    },
+    "note": "market value CNY 270.99 billion converted at 6.75"
+   },
+   "funding_total": {
+    "value": 904000000,
+    "date": "2026-08-20",
+    "source": {
+     "title": "TechNode: Why Unitree became the first humanoid robot company to go public in China",
+     "url": "https://technode.com/2026/08/20/why-unitree-became-the-first-humanoid-robot-company-to-go-public-in-china/",
+     "date": "2026-08-20"
+    },
+    "note": "IPO proceeds only, RMB 6.099 billion converted at 6.75. Earlier private rounds not counted"
+   },
+   "one_line": "Maker of low-cost humanoid and quadruped robots. It listed on the Shanghai STAR Market on 19 August 2026.",
+   "products": [
+    {
+     "name": "G1",
+     "type": "humanoid",
+     "launched": "2024",
+     "status": "shipping",
+     "price_usd": 13500,
+     "price_source": {
+      "title": "Unitree G1 product page",
+      "url": "https://www.unitree.com/g1/",
+      "date": "2026"
+     },
+     "specs": {
+      "height_m": 1.32,
+      "weight_kg": 35,
+      "dof": 23,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.unitree.com/g1/"
+    },
+    {
+     "name": "R1",
+     "type": "humanoid",
+     "launched": "2025",
+     "status": "shipping",
+     "price_usd": 4900,
+     "price_source": {
+      "title": "Unitree R1 product page",
+      "url": "https://www.unitree.com/R1/",
+      "date": "2026"
+     },
+     "specs": {
+      "height_m": 1.23,
+      "weight_kg": 29,
+      "dof": 20,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.unitree.com/R1/"
+    },
+    {
+     "name": "H2",
+     "type": "humanoid",
+     "launched": "2025",
+     "status": "shipping",
+     "price_usd": 29900,
+     "price_source": {
+      "title": "Unitree H2 product page",
+      "url": "https://www.unitree.com/H2/",
+      "date": "2026"
+     },
+     "specs": {
+      "height_m": 1.82,
+      "weight_kg": 70,
+      "dof": 31,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.unitree.com/H2/"
+    }
+   ],
+   "technology": {
+    "actuators": null,
+    "hands": "Several dexterous hand options on H2",
+    "perception": null,
+    "compute": "H2 lists a 2070 TFLOPS (sparse FP4) chip (company claim)",
+    "software": "Motion control algorithms with over-the-air updates",
+    "ai_model": null,
+    "in_house": "Strengths in its own motors, mechanical design and motion control",
+    "note": "Makes quadrupeds as well as humanoids."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-08-19",
+     "event": "Listed on the STAR Market at RMB 150.80 a share and closed the first day up 460 percent",
+     "url": "https://www.yicaiglobal.com/news/unitree-robotics-soars-in-shanghai-trading-debut"
+    },
+    {
+     "date": "2026-08-20",
+     "event": "Reported raising about RMB 6.1 billion in the IPO",
+     "url": "https://technode.com/2026/08/20/why-unitree-became-the-first-humanoid-robot-company-to-go-public-in-china/"
+    }
+   ],
+   "strengths": "Ranked second by units in Q3 2026. It was profitable in 2025 and sells at low list prices. Overseas sales were about 44 percent of main business revenue in 2025.",
+   "risks": "The share price is well below its first-day high and the price to earnings ratio is above 400. Its AI is seen as less proven than its hardware.",
+   "sources": [
+    {
+     "title": "China Daily via SSE: Unitree IPO and prospectus figures",
+     "url": "https://english.sse.com.cn/news/newsrelease/voice/c/c_20260811_10828578.shtml",
+     "date": "2026-08-11"
+    },
+    {
+     "title": "Yicai: Unitree soars in Shanghai trading debut",
+     "url": "https://www.yicaiglobal.com/news/unitree-robotics-soars-in-shanghai-trading-debut",
+     "date": "2026-08-19"
+    },
+    {
+     "title": "TechNode: Why Unitree became the first humanoid robot company to go public in China",
+     "url": "https://technode.com/2026/08/20/why-unitree-became-the-first-humanoid-robot-company-to-go-public-in-china/",
+     "date": "2026-08-20"
+    },
+    {
+     "title": "StockAnalysis: Yushu Technology 688836 quote",
+     "url": "https://stockanalysis.com/quote/sha/688836/",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Counterpoint Research: Global humanoid robot shipments top 16,000 units in Q3 2026",
+     "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Counterpoint Research: Global humanoid robot shipments soar nearly 300 percent YoY in H1 2026",
+     "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+     "date": "2026-08-20"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "AgiBot",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Shanghai, China",
+   "country": "CN",
+   "founded": 2023,
+   "stage": "late",
+   "share": {
+    "value": 0.288,
+    "unit": "share of Q3 2026 units shipped",
+    "year": 2026,
+    "source": {
+     "title": "Counterpoint Research: Global humanoid robot shipments top 16,000 units in Q3 2026",
+     "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+     "date": "2026-12-04"
+    }
+   },
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": 9700,
+    "unit": "units",
+    "year": "2026 H1",
+    "source": {
+     "title": "Counterpoint Research: Global humanoid robot shipments soar nearly 300 percent YoY in H1 2026",
+     "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+     "date": "2026-08-20"
+    }
+   },
+   "valuation": {
+    "value": 8890000000,
+    "date": "2026-12-02",
+    "source": {
+     "title": "TechNode: AgiBot reportedly raises billions of yuan at valuation above 9 billion",
+     "url": "https://technode.com/2026/12/02/agibot-reportedly-raises-billions-of-yuan-at-valuation-above-9-billion/",
+     "date": "2026-12-02"
+    },
+    "note": "above RMB 60 billion converted at 6.75, press report of a completed round"
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Top humanoid shipper in 2026. It is not listed yet. It started a Hong Kong IPO process and controls the STAR Market company Swancor.",
+   "products": [
+    {
+     "name": "Expedition A3",
+     "type": "humanoid",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.73,
+      "weight_kg": 55,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": 10
+     },
+     "url": "https://www.agibot.com/products/A3"
+    }
+   ],
+   "technology": {
+    "actuators": null,
+    "hands": null,
+    "perception": null,
+    "compute": null,
+    "software": null,
+    "ai_model": null,
+    "in_house": null,
+    "note": "Controls Swancor, a STAR Market materials company, after a 2025 takeover."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-12-02",
+     "event": "Reported a new round of several billion yuan at a valuation above RMB 60 billion",
+     "url": "https://technode.com/2026/12/02/agibot-reportedly-raises-billions-of-yuan-at-valuation-above-9-billion/"
+    },
+    {
+     "date": "2026-07-24",
+     "event": "Said it had started the process to list in Hong Kong",
+     "url": "https://technode.com/2026/07/27/agibot-starts-hong-kong-ipo-process/"
+    },
+    {
+     "date": "2026-03-30",
+     "event": "Said its 10,000th robot came off the line (company claim)",
+     "url": "https://www.aap.com.au/aapreleases/cision20260330ae21903/"
+    }
+   ],
+   "strengths": "Ranked first by units in Q3 2026 and in H1 2026 with about 9,700 units. It went from 5,000 to 10,000 robots built in three months (company claim).",
+   "risks": "The Hong Kong listing is not done and late 2026 funding may push it past 2026. The latest valuation is a press report the company has not confirmed.",
+   "sources": [
+    {
+     "title": "TechNode: AgiBot starts Hong Kong IPO process",
+     "url": "https://technode.com/2026/07/27/agibot-starts-hong-kong-ipo-process/",
+     "date": "2026-07-27"
+    },
+    {
+     "title": "TechNode: AgiBot reportedly raises billions of yuan at valuation above 9 billion",
+     "url": "https://technode.com/2026/12/02/agibot-reportedly-raises-billions-of-yuan-at-valuation-above-9-billion/",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "AGIBOT release: 10,000 units",
+     "url": "https://www.aap.com.au/aapreleases/cision20260330ae21903/",
+     "date": "2026-03-30"
+    },
+    {
+     "title": "Yicai: Swancor names co-founder of its new controller AgiBot as chairman",
+     "url": "https://www.yicaiglobal.com/news/swancor-names-co-founder-of-its-new-controller-agibot-as-chairman",
+     "date": "2025"
+    },
+    {
+     "title": "AGIBOT A3 product page",
+     "url": "https://www.agibot.com/products/A3",
+     "date": "2026"
+    },
+    {
+     "title": "Counterpoint Research: Global humanoid robot shipments top 16,000 units in Q3 2026",
+     "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Counterpoint Research: Global humanoid robot shipments soar nearly 300 percent YoY in H1 2026",
+     "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+     "date": "2026-08-20"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "UBTECH",
+   "segment": "humanoid",
+   "listed": true,
+   "ticker": "HKEX:9880",
+   "hq": "Shenzhen, China",
+   "country": "CN",
+   "founded": 2012,
+   "stage": "listed",
+   "share": {
+    "value": 0.198,
+    "unit": "share of Q3 2026 units shipped",
+    "year": 2026,
+    "source": {
+     "title": "Counterpoint Research: Global humanoid robot shipments top 16,000 units in Q3 2026",
+     "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+     "date": "2026-12-04"
+    }
+   },
+   "revenue": {
+    "value": 86200000,
+    "currency": "USD",
+    "year": "2026 H1",
+    "scope": "full-size humanoid products and services only, H1 2026, RMB 590.3 million converted at 6.85",
+    "source": {
+     "title": "UBTECH interim results for six months ended 30 June 2026 (HKEX)",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801691.pdf",
+     "date": "2026-08-28"
+    }
+   },
+   "shipments": {
+    "value": 921,
+    "unit": "units",
+    "year": "2026 H1",
+    "source": {
+     "title": "UBTECH interim results for six months ended 30 June 2026 (HKEX)",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801691.pdf",
+     "date": "2026-08-28"
+    }
+   },
+   "valuation": {
+    "value": 4730000000,
+    "date": "2026-12-23",
+    "source": {
+     "title": "StockAnalysis: UBTech 9880 quote",
+     "url": "https://stockanalysis.com/quote/hkg/9880/",
+     "date": "2026-12-23"
+    },
+    "note": "market value HKD 36.86 billion converted at 7.8"
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Listed humanoid maker focused on factory and logistics work with its Walker series.",
+   "products": [
+    {
+     "name": "Walker S2",
+     "type": "humanoid",
+     "launched": "2025",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s2"
+    },
+    {
+     "name": "Cruzr Y1",
+     "type": "wheeled two-arm",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.ubtrobot.com/en/humanoid/products/cruzr-y1"
+    },
+    {
+     "name": "U1",
+     "type": "humanoid",
+     "launched": "2026",
+     "status": "announced",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": ""
+    }
+   ],
+   "technology": {
+    "actuators": null,
+    "hands": null,
+    "perception": null,
+    "compute": null,
+    "software": "BrainNet 2.0 and a Co-Agent for groups of industrial humanoids (company claim)",
+    "ai_model": null,
+    "in_house": "Says it verifies components, modules and whole robots in mass production",
+    "note": "Walker S2 can swap its own battery (company claim). Also sells education, logistics and consumer robots."
+   },
+   "customers": [
+    {
+     "name": "Airbus",
+     "what": "Acquired a Walker S2 to explore use in aircraft manufacturing",
+     "source": {
+      "title": "KrASIA: UBTech full-size humanoid revenue jumps in H1 2026",
+      "url": "https://kr-asia.com/ubtechs-full-size-humanoid-robot-revenue-jumps-1445-in-h1-2026",
+      "date": "2026"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": "Annual production target of 10,000 full-size humanoids for 2026 (company claim)",
+    "sites": [],
+    "source": {
+     "title": "UBTECH interim results for six months ended 30 June 2026 (HKEX)",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801691.pdf",
+     "date": "2026-08-28"
+    }
+   },
+   "recent": [
+    {
+     "date": "2026-08-28",
+     "event": "Reported H1 revenue of RMB 1,269 million with 921 full-size humanoids sold",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801691.pdf"
+    },
+    {
+     "date": "2026",
+     "event": "Airbus acquired a Walker S2 to explore aircraft manufacturing use",
+     "url": "https://kr-asia.com/ubtechs-full-size-humanoid-robot-revenue-jumps-1445-in-h1-2026"
+    }
+   ],
+   "strengths": "Full-size humanoid revenue rose 1,445 percent to RMB 590 million in H1 2026 and group gross margin was 44.7 percent.",
+   "risks": "Still loss making. Its annual production target of 10,000 full-size units is far above the 921 sold in H1.",
+   "sources": [
+    {
+     "title": "UBTECH interim results for six months ended 30 June 2026 (HKEX)",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801691.pdf",
+     "date": "2026-08-28"
+    },
+    {
+     "title": "KrASIA: UBTech full-size humanoid revenue jumps in H1 2026",
+     "url": "https://kr-asia.com/ubtechs-full-size-humanoid-robot-revenue-jumps-1445-in-h1-2026",
+     "date": "2026"
+    },
+    {
+     "title": "StockAnalysis: UBTech 9880 quote",
+     "url": "https://stockanalysis.com/quote/hkg/9880/",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Counterpoint Research: Global humanoid robot shipments top 16,000 units in Q3 2026",
+     "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+     "date": "2026-12-04"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Tesla",
+   "segment": "humanoid",
+   "listed": true,
+   "ticker": "NASDAQ:TSLA",
+   "hq": "Austin, United States",
+   "country": "US",
+   "founded": 2003,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Carmaker building the Optimus humanoid. Early production started at Fremont, with no outside sales yet.",
+   "products": [
+    {
+     "name": "Optimus Gen 3",
+     "type": "humanoid",
+     "launched": null,
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": ""
+    }
+   ],
+   "technology": {
+    "actuators": null,
+    "hands": null,
+    "perception": null,
+    "compute": null,
+    "software": null,
+    "ai_model": null,
+    "in_house": "Builds Optimus on its own production line at Fremont",
+    "note": "A much larger second line is planned at Giga Texas."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": "Fremont line planned for 1 million units a year and Giga Texas for 10 million (company claim)",
+    "sites": [
+     "Fremont, California",
+     "Giga Texas (planned)"
+    ],
+    "source": {
+     "title": "Not a Tesla App: Tesla officially begins Optimus production",
+     "url": "https://notateslaapp.com/news/4866/tesla-officially-begins-optimus-robot-production",
+     "date": "2026-10"
+    }
+   },
+   "recent": [
+    {
+     "date": "2026-10-21",
+     "event": "Said in its Q3 update that Optimus production had started at Fremont",
+     "url": "https://interestingengineering.com/ai-robotics/tesla-optimus-robot-enters-production"
+    }
+   ],
+   "strengths": "A very large planned production line and its own factories as a first place to use the robot.",
+   "risks": "Early output is expected to ramp slowly. Outside deliveries are not expected before late 2027.",
+   "sources": [
+    {
+     "title": "Interesting Engineering: Tesla starts Optimus production",
+     "url": "https://interestingengineering.com/ai-robotics/tesla-optimus-robot-enters-production",
+     "date": "2026-10-21"
+    },
+    {
+     "title": "Not a Tesla App: Tesla officially begins Optimus production",
+     "url": "https://notateslaapp.com/news/4866/tesla-officially-begins-optimus-robot-production",
+     "date": "2026-10"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Hyundai Motor (Boston Dynamics)",
+   "segment": "humanoid",
+   "listed": true,
+   "ticker": "KRX:005380",
+   "hq": "Seoul, South Korea",
+   "country": "KR",
+   "founded": 1967,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Hyundai Motor Group controls Boston Dynamics, maker of Atlas, Spot and Stretch. Hyundai Motor is one of its shareholders.",
+   "products": [
+    {
+     "name": "Atlas",
+     "type": "humanoid",
+     "launched": "2026",
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": 56,
+      "hand_dof": null,
+      "payload_kg": 30,
+      "reach_m": 2.3,
+      "speed_mps": null,
+      "battery_h": 4
+     },
+     "url": "https://bostondynamics.com/products/atlas/"
+    },
+    {
+     "name": "Spot",
+     "type": "quadruped",
+     "launched": "2020",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 20.43,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://bostondynamics.com/products/spot/"
+    },
+    {
+     "name": "Stretch",
+     "type": "service",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://bostondynamics.com/products/stretch/"
+    }
+   ],
+   "technology": {
+    "actuators": "Fully electric",
+    "hands": null,
+    "perception": null,
+    "compute": null,
+    "software": "Orbit software connects Atlas to factory and warehouse systems and oversees the fleet",
+    "ai_model": "New AI foundation models for industrial tasks",
+    "in_house": null,
+    "note": "Atlas swaps its own battery."
+   },
+   "customers": [
+    {
+     "name": "Hyundai Robotics Metaplant Application Center",
+     "what": "Atlas fleet deployment in 2026",
+     "source": {
+      "title": "Boston Dynamics: new Atlas unveiled at CES 2026",
+      "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+      "date": "2026-01-05"
+     }
+    },
+    {
+     "name": "Google DeepMind",
+     "what": "Atlas fleet deployment in 2026",
+     "source": {
+      "title": "Boston Dynamics: new Atlas unveiled at CES 2026",
+      "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+      "date": "2026-01-05"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": "Factory for 30,000 robots a year planned by 2028 (company claim)",
+    "sites": [],
+    "source": {
+     "title": "Reuters via The Star: Boston Dynamics IPO unlikely in 2027",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/09/14/exclusive-ipo-for-humanoid-robot-maker-boston-dynamics-unlikely-in-2027-executive-says",
+     "date": "2026-09-14"
+    }
+   },
+   "recent": [
+    {
+     "date": "2026-09-14",
+     "event": "A Hyundai executive said a Boston Dynamics IPO is unlikely in 2027",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/09/14/exclusive-ipo-for-humanoid-robot-maker-boston-dynamics-unlikely-in-2027-executive-says"
+    },
+    {
+     "date": "2026-01-05",
+     "event": "Unveiled the product version of Atlas and said 2026 deployments were fully committed",
+     "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/"
+    }
+   ],
+   "strengths": "Hyundai gives Boston Dynamics its own factories as a customer and plans capacity of 30,000 robots a year by 2028. Atlas lifts 50 kg briefly and 30 kg sustained (company claim).",
+   "risks": "Boston Dynamics lost 528.4 billion won in 2025. Wide factory use is not proven yet.",
+   "sources": [
+    {
+     "title": "Boston Dynamics: new Atlas unveiled at CES 2026",
+     "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+     "date": "2026-01-05"
+    },
+    {
+     "title": "Boston Dynamics Atlas product page",
+     "url": "https://bostondynamics.com/products/atlas/",
+     "date": "2026"
+    },
+    {
+     "title": "Boston Dynamics Spot product page",
+     "url": "https://bostondynamics.com/products/spot/",
+     "date": "2026"
+    },
+    {
+     "title": "Reuters via The Star: Boston Dynamics IPO unlikely in 2027",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/09/14/exclusive-ipo-for-humanoid-robot-maker-boston-dynamics-unlikely-in-2027-executive-says",
+     "date": "2026-09-14"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "XPeng",
+   "segment": "humanoid",
+   "listed": true,
+   "ticker": "HKEX:9868",
+   "hq": "Guangzhou, China",
+   "country": "CN",
+   "founded": 2014,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 6300000000,
+    "date": "2026-08-24",
+    "source": {
+     "title": "Electrek: XPeng robotics raises 900 million",
+     "url": "https://electrek.co/2026/08/24/xpeng-robotics-900m-iron-humanoid-robot-valuation/",
+     "date": "2026-08-24"
+    },
+    "note": "robotics subsidiary only, post-money, not the listed parent"
+   },
+   "funding_total": {
+    "value": 900000000,
+    "date": "2026-08-24",
+    "source": {
+     "title": "Electrek: XPeng robotics raises 900 million",
+     "url": "https://electrek.co/2026/08/24/xpeng-robotics-900m-iron-humanoid-robot-valuation/",
+     "date": "2026-08-24"
+    },
+    "note": "one round for the robotics subsidiary, includes money from XPeng and its executives"
+   },
+   "one_line": "Electric car maker building the IRON humanoid through a robotics subsidiary. A production line started in Guangzhou in 2026.",
+   "products": [
+    {
+     "name": "IRON",
+     "type": "humanoid",
+     "launched": null,
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": 22,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.xpeng.com/technology/ai_robot_iron"
+    }
+   ],
+   "technology": {
+    "actuators": null,
+    "hands": "Dexterous hand with 22 degrees of freedom (company claim)",
+    "perception": null,
+    "compute": "Three of its own Turing AI chips, up to 2,250 TOPS (company claim)",
+    "software": null,
+    "ai_model": null,
+    "in_house": "Turing AI chips and its own production line",
+    "note": "Body has 76 degrees of freedom as reported in September 2026 (company claim)."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [
+     "Guangzhou"
+    ],
+    "source": {
+     "title": "Electrek: XPeng starts IRON humanoid robot production",
+     "url": "https://electrek.co/2026/09/07/xpeng-iron-humanoid-robot-production-line/",
+     "date": "2026-09-07"
+    }
+   },
+   "recent": [
+    {
+     "date": "2026-09-07",
+     "event": "Showed IRON coming off a new production line in Guangzhou",
+     "url": "https://electrek.co/2026/09/07/xpeng-iron-humanoid-robot-production-line/"
+    },
+    {
+     "date": "2026-08-24",
+     "event": "Robotics unit announced a raise of over USD 900 million at a valuation above USD 6.3 billion",
+     "url": "https://electrek.co/2026/08/24/xpeng-robotics-900m-iron-humanoid-robot-valuation/"
+    }
+   ],
+   "strengths": "Its own AI chips and a large outside funding round for the robotics unit. It aims to build more than 1,000 robots a month (company claim).",
+   "risks": "No robot has shipped to a paying customer yet. First uses are in its own stores and campuses.",
+   "sources": [
+    {
+     "title": "XPENG IRON product page",
+     "url": "https://www.xpeng.com/technology/ai_robot_iron",
+     "date": "2026"
+    },
+    {
+     "title": "Electrek: XPeng starts IRON humanoid robot production",
+     "url": "https://electrek.co/2026/09/07/xpeng-iron-humanoid-robot-production-line/",
+     "date": "2026-09-07"
+    },
+    {
+     "title": "Electrek: XPeng robotics raises 900 million",
+     "url": "https://electrek.co/2026/08/24/xpeng-robotics-900m-iron-humanoid-robot-valuation/",
+     "date": "2026-08-24"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Leju Robotics",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Shenzhen, China",
+   "country": "CN",
+   "founded": 2016,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": 35900000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "company total, RMB 258 million converted at 7.19",
+    "source": {
+     "title": "TMTPost: Tencent-backed Leju Robot files for an IPO in Shenzhen",
+     "url": "https://www.tmtpost.com/7997435.html",
+     "date": "2026-05-21"
+    }
+   },
+   "shipments": {
+    "value": 650,
+    "unit": "units",
+    "year": "2026 H1",
+    "source": {
+     "title": "Counterpoint Research: Global humanoid robot shipments soar nearly 300 percent YoY in H1 2026",
+     "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+     "date": "2026-08-20"
+    }
+   },
+   "valuation": {
+    "value": 601800000,
+    "date": "2026-05-21",
+    "source": {
+     "title": "TMTPost: Tencent-backed Leju Robot files for an IPO in Shenzhen",
+     "url": "https://www.tmtpost.com/7997435.html",
+     "date": "2026-05-21"
+    },
+    "note": "RMB 4.327 billion post-money from the latest round in the prospectus, converted at 7.19"
+   },
+   "funding_total": {
+    "value": 208600000,
+    "date": "2025-10-22",
+    "source": {
+     "title": "Robotics and Automation News: Leju raises pre-IPO funding",
+     "url": "https://roboticsandautomationnews.com/2025/10/22/chinese-humanoid-robot-maker-leju-robot-secures-207-million-in-pre-ipo-funding/95727",
+     "date": "2025-10-22"
+    },
+    "note": "one pre-IPO round of RMB 1.5 billion converted at 7.19, not the total raised"
+   },
+   "one_line": "Maker of the Kuavo humanoid. Its application to list on the Shenzhen ChiNext board was accepted in May 2026. It is not listed.",
+   "products": [
+    {
+     "name": "Kuavo",
+     "type": "humanoid",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": ""
+    }
+   ],
+   "technology": {
+    "actuators": null,
+    "hands": null,
+    "perception": null,
+    "compute": null,
+    "software": null,
+    "ai_model": null,
+    "in_house": null,
+    "note": "Began in programming education and small humanoids. Moved into full-size humanoids in 2018."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-05-19",
+     "event": "Shenzhen Stock Exchange accepted its ChiNext IPO application",
+     "url": "https://www.tmtpost.com/7997435.html"
+    },
+    {
+     "date": "2025-10-22",
+     "event": "Announced pre-IPO funding of about RMB 1.5 billion",
+     "url": "https://roboticsandautomationnews.com/2025/10/22/chinese-humanoid-robot-maker-leju-robot-secures-207-million-in-pre-ipo-funding/95727"
+    }
+   ],
+   "strengths": "Sold 577 full-size Kuavo units in 2025, up from 32 in 2024. It shipped 650 units in H1 2026 (Counterpoint).",
+   "risks": "Losses widened and gross margin fell for two years. It does not expect profit before 2028.",
+   "sources": [
+    {
+     "title": "TMTPost: Tencent-backed Leju Robot files for an IPO in Shenzhen",
+     "url": "https://www.tmtpost.com/7997435.html",
+     "date": "2026-05-21"
+    },
+    {
+     "title": "Robotics and Automation News: Leju raises pre-IPO funding",
+     "url": "https://roboticsandautomationnews.com/2025/10/22/chinese-humanoid-robot-maker-leju-robot-secures-207-million-in-pre-ipo-funding/95727",
+     "date": "2025-10-22"
+    },
+    {
+     "title": "Leju Robotics English site",
+     "url": "https://www.lejurobot.com/en",
+     "date": "2026"
+    },
+    {
+     "title": "Counterpoint Research: Global humanoid robot shipments soar nearly 300 percent YoY in H1 2026",
+     "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+     "date": "2026-08-20"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Galbot",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Beijing, China",
+   "country": "CN",
+   "founded": 2023,
+   "stage": "late",
+   "share": {
+    "value": 0.05,
+    "unit": "share of Q3 2026 units shipped",
+    "year": 2026,
+    "source": {
+     "title": "Counterpoint Research: Global humanoid robot shipments top 16,000 units in Q3 2026",
+     "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+     "date": "2026-12-04"
+    }
+   },
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 3260000000,
+    "date": "2026-08-27",
+    "source": {
+     "title": "TechNode: Galbot industrial AI journey",
+     "url": "https://technode.com/2026/08/27/how-far-are-robots-from-actually-working-on-production-lines-galbots-industrial-ai-journey/",
+     "date": "2026-08-27"
+    },
+    "note": "reported above RMB 22 billion, converted at 6.75"
+   },
+   "funding_total": {
+    "value": 800000000,
+    "date": "2025-12-20",
+    "source": {
+     "title": "AI Insider: Galbot secures over 300 million in new funding",
+     "url": "https://theaiinsider.tech/2025/12/20/galbot-secures-over-300-million-in-new-funding/",
+     "date": "2025-12-20"
+    },
+    "note": "total at December 2025, before the March 2026 round"
+   },
+   "one_line": "Maker of wheeled two-arm humanoids for retail, pharmacy and factory work. It is not listed and was reported to be preparing a Hong Kong IPO.",
+   "products": [
+    {
+     "name": "Galbot G1",
+     "type": "wheeled two-arm",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.73,
+      "weight_kg": 92.5,
+      "dof": 21,
+      "hand_dof": null,
+      "payload_kg": 10,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": 8
+     },
+     "url": "https://www.galbot.com/g1/"
+    }
+   ],
+   "technology": {
+    "actuators": null,
+    "hands": null,
+    "perception": "Stereo head camera, torso RGB cameras, wrist depth cameras and force sensors, 3D lidar and ultrasonic sensors",
+    "compute": "NVIDIA AGX Orin 64GB, 275 TOPS",
+    "software": null,
+    "ai_model": null,
+    "in_house": null,
+    "note": "The 21 degrees of freedom exclude the chassis and end effectors. Payload is 5 kg per arm."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-08-27",
+     "event": "Valuation reported above RMB 22 billion",
+     "url": "https://technode.com/2026/08/27/how-far-are-robots-from-actually-working-on-production-lines-galbots-industrial-ai-journey/"
+    },
+    {
+     "date": "2026-03-03",
+     "event": "Raised new funding and was reported to be preparing a Hong Kong listing",
+     "url": "https://www.caixinglobal.com/2026-03-03/galbot-raises-362-million-in-fresh-funding-eyes-hong-kong-ipo-102418742.html"
+    }
+   ],
+   "strengths": "Among the best funded Chinese humanoid makers, with about USD 800 million raised by December 2025.",
+   "risks": "No listing yet. Deployment figures are mostly company claims.",
+   "sources": [
+    {
+     "title": "Galbot G1 product page",
+     "url": "https://www.galbot.com/g1/",
+     "date": "2026"
+    },
+    {
+     "title": "AI Insider: Galbot secures over 300 million in new funding",
+     "url": "https://theaiinsider.tech/2025/12/20/galbot-secures-over-300-million-in-new-funding/",
+     "date": "2025-12-20"
+    },
+    {
+     "title": "TechNode: Galbot industrial AI journey",
+     "url": "https://technode.com/2026/08/27/how-far-are-robots-from-actually-working-on-production-lines-galbots-industrial-ai-journey/",
+     "date": "2026-08-27"
+    },
+    {
+     "title": "Caixin: Galbot raises 362 million, eyes Hong Kong IPO",
+     "url": "https://www.caixinglobal.com/2026-03-03/galbot-raises-362-million-in-fresh-funding-eyes-hong-kong-ipo-102418742.html",
+     "date": "2026-03-03"
+    },
+    {
+     "title": "Counterpoint Research: Global humanoid robot shipments top 16,000 units in Q3 2026",
+     "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+     "date": "2026-12-04"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Rainbow Robotics",
+   "segment": "humanoid",
+   "listed": true,
+   "ticker": "KOSDAQ:277810",
+   "hq": "Daejeon, South Korea",
+   "country": "KR",
+   "founded": 2011,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 25400000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "company total including cobots, KRW 34.12 billion converted at 1345.85, a September 2026 rate",
+    "source": {
+     "title": "StockAnalysis: Rainbow Robotics revenue",
+     "url": "https://stockanalysis.com/quote/kosdaq/277810/revenue/",
+     "date": "2026"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 7560000000,
+    "date": "2026-12-23",
+    "source": {
+     "title": "StockAnalysis: Rainbow Robotics 277810 quote",
+     "url": "https://stockanalysis.com/quote/kosdaq/277810/",
+     "date": "2026-12-23"
+    },
+    "note": "market value KRW 10.18 trillion converted at 1345.85"
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Korean maker of cobots and wheeled two-arm robots. Samsung Electronics is its largest shareholder.",
+   "products": [
+    {
+     "name": "RB-Y1",
+     "type": "wheeled two-arm",
+     "launched": "2024",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 3,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://rainbow-robotics.com/en/products/rb-y1/"
+    }
+   ],
+   "technology": {
+    "actuators": null,
+    "hands": null,
+    "perception": null,
+    "compute": null,
+    "software": null,
+    "ai_model": null,
+    "in_house": null,
+    "note": "RB-Y1 is sold as a research platform with an SDK. Payload is 3 kg per arm."
+   },
+   "customers": [
+    {
+     "name": "Samsung Electronics",
+     "what": "Largest shareholder and buyer of its products",
+     "source": {
+      "title": "The Robot Report: Samsung increases stake in Rainbow Robotics",
+      "url": "https://www.therobotreport.com/samsung-increases-stake-in-rainbow-robotics-establishes-future-robotics-office/",
+      "date": "2024"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-12-23",
+     "event": "Market value about KRW 10.18 trillion",
+     "url": "https://stockanalysis.com/quote/kosdaq/277810/"
+    }
+   ],
+   "strengths": "Samsung raised its stake to 35 percent in late 2024 and is both owner and customer.",
+   "risks": "Trailing revenue of KRW 48 billion is small against a market value of about KRW 10 trillion. It still shows a small net loss.",
+   "sources": [
+    {
+     "title": "StockAnalysis: Rainbow Robotics 277810 quote",
+     "url": "https://stockanalysis.com/quote/kosdaq/277810/",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "StockAnalysis: Rainbow Robotics revenue",
+     "url": "https://stockanalysis.com/quote/kosdaq/277810/revenue/",
+     "date": "2026"
+    },
+    {
+     "title": "Rainbow Robotics RB-Y1 product page",
+     "url": "https://rainbow-robotics.com/en/products/rb-y1/",
+     "date": "2026"
+    },
+    {
+     "title": "The Robot Report: Samsung increases stake in Rainbow Robotics",
+     "url": "https://www.therobotreport.com/samsung-increases-stake-in-rainbow-robotics-establishes-future-robotics-office/",
+     "date": "2024"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Xiaomi",
+   "segment": "humanoid",
+   "listed": true,
+   "ticker": "HKEX:1810",
+   "hq": "Beijing, China",
+   "country": "CN",
+   "founded": 2010,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Electronics and car maker testing its own humanoid in its electric car factory.",
+   "products": [
+    {
+     "name": "Xiaomi humanoid robot",
+     "type": "humanoid",
+     "launched": "2026",
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": ""
+    }
+   ],
+   "technology": {
+    "actuators": null,
+    "hands": null,
+    "perception": null,
+    "compute": null,
+    "software": null,
+    "ai_model": "Xiaomi-Robotics-1",
+    "in_house": null,
+    "note": "Still in trials in its own factory."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-03",
+     "event": "Said its humanoid completed an 8-hour shift at one car factory station (company claim)",
+     "url": "https://pandaily.com/xiaomi-humanoid-robot-8-hour-car-factory-shift-xiaomi-robotics-1-youth-apartment-trial"
+    },
+    {
+     "date": "2026-03-03",
+     "event": "Said humanoids had begun trial work at its car factory",
+     "url": "https://technode.com/2026/03/03/xiaomi-says-humanoid-robots-begin-factory-trials-targets-large-scale-deployment-within-five-years/"
+    }
+   ],
+   "strengths": "It can test robots in its own car plants and aims to deploy many of them within five years (company claim).",
+   "risks": "No robot is on sale. Performance figures come from the company.",
+   "sources": [
+    {
+     "title": "Pandaily: Xiaomi humanoid works first 8-hour car factory shift",
+     "url": "https://pandaily.com/xiaomi-humanoid-robot-8-hour-car-factory-shift-xiaomi-robotics-1-youth-apartment-trial",
+     "date": "2026-11-03"
+    },
+    {
+     "title": "TechNode: Xiaomi says humanoid robots begin factory trials",
+     "url": "https://technode.com/2026/03/03/xiaomi-says-humanoid-robots-begin-factory-trials-targets-large-scale-deployment-within-five-years/",
+     "date": "2026-03-03"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "LG Electronics",
+   "segment": "humanoid",
+   "listed": true,
+   "ticker": "KRX:066570",
+   "hq": "Seoul, South Korea",
+   "country": "KR",
+   "founded": 1958,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Appliance maker developing the CLOiD home and factory robot and its own AXIUM robot actuators.",
+   "products": [
+    {
+     "name": "CLOiD",
+     "type": "wheeled two-arm",
+     "launched": "2026",
+     "status": "announced",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/"
+    }
+   ],
+   "technology": {
+    "actuators": "Its own AXIUM actuator brand",
+    "hands": "Five independently driven fingers on each hand",
+    "perception": null,
+    "compute": null,
+    "software": "Links to the LG ThinQ home platform",
+    "ai_model": null,
+    "in_house": "Actuators",
+    "note": "Each arm has seven degrees of freedom. The torso tilts to change height."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-12-01",
+     "event": "Said it will show a bipedal CLOiD at CES 2027",
+     "url": "https://www.koreatimes.co.kr/business/companies/20261201/lg-to-unveil-bipedal-humanoid-robot-at-ces-2027"
+    },
+    {
+     "date": "2026-06-12",
+     "event": "Reported running CLOiD robots in mock homes and factory lines to collect training data",
+     "url": "https://www.koreaherald.com/article/10770563"
+    },
+    {
+     "date": "2026-01-04",
+     "event": "Showed CLOiD at CES 2026",
+     "url": "https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/"
+    }
+   ],
+   "strengths": "Makes its own actuators and has appliance plants and a home platform to use the robot in.",
+   "risks": "No price or release date for CLOiD has been announced.",
+   "sources": [
+    {
+     "title": "LG newsroom: LG CLOiD home robot at CES 2026",
+     "url": "https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/",
+     "date": "2026-01-04"
+    },
+    {
+     "title": "The Korea Times: LG to unveil bipedal humanoid robot at CES 2027",
+     "url": "https://www.koreatimes.co.kr/business/companies/20261201/lg-to-unveil-bipedal-humanoid-robot-at-ces-2027",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "The Korea Herald: LG runs CLOiD robots through mock homes and factory lines",
+     "url": "https://www.koreaherald.com/article/10770563",
+     "date": "2026-06-12"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Mobileye (Mentee Robotics)",
+   "segment": "humanoid",
+   "listed": true,
+   "ticker": "NASDAQ:MBLY",
+   "hq": "Jerusalem, Israel",
+   "country": "IL",
+   "founded": 1999,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Driver assistance chip maker that agreed in January 2026 to buy the humanoid maker Mentee Robotics for about USD 900 million.",
+   "products": [
+    {
+     "name": "MenteeBot",
+     "type": "humanoid",
+     "launched": null,
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": ""
+    }
+   ],
+   "technology": {
+    "actuators": null,
+    "hands": null,
+    "perception": null,
+    "compute": null,
+    "software": null,
+    "ai_model": null,
+    "in_house": null,
+    "note": "Mentee describes its third-generation humanoid as vertically integrated."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-01-06",
+     "event": "Agreed to acquire Mentee Robotics. Mentee runs as an independent unit",
+     "url": "https://mobileye.com/news/mobileye-to-acquire-mentee-robotics-to-accelerate-physical-ai-leadership/"
+    }
+   ],
+   "strengths": "Brings Mobileye AI and production experience to a vertically integrated humanoid.",
+   "risks": "Customer proof-of-concept deployments were only expected from 2026 and no commercial sales are reported.",
+   "sources": [
+    {
+     "title": "Mobileye release: Mobileye to acquire Mentee Robotics",
+     "url": "https://mobileye.com/news/mobileye-to-acquire-mentee-robotics-to-accelerate-physical-ai-leadership/",
+     "date": "2026-01-06"
+    },
+    {
+     "title": "Bloomberg: Mobileye to buy Mentee for 900 million",
+     "url": "https://www.bloomberg.com/news/articles/2026-01-06/mobileye-to-buy-humanoid-robot-maker-mentee-for-900-million",
+     "date": "2026-01-06"
+    },
+    {
+     "title": "Gasgoo: Mobileye Q3 2026 revenue",
+     "url": "https://autonews.gasgoo.com/articles/news/mobileye-q3-fy2026-revenue-edges-down-2-yoy-to-492-million-2117455559707742209",
+     "date": "2026-10"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Zhaowei Machinery",
+   "segment": "humanoid",
+   "listed": true,
+   "ticker": "SZSE:003021",
+   "hq": "Shenzhen, China",
+   "country": "CN",
+   "founded": 2001,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 4040000000,
+    "date": "2026-12-23",
+    "source": {
+     "title": "StockAnalysis: Zhaowei 003021 quote",
+     "url": "https://stockanalysis.com/quote/she/003021/",
+     "date": "2026-12-23"
+    },
+    "note": "A share quote market value CNY 27.29 billion converted at 6.75, whole group"
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Micro drive maker that also sells dexterous robot hands. Listed in Shenzhen and, since March 2026, in Hong Kong (2692).",
+   "products": [
+    {
+     "name": "ZW Hand dexterous hand",
+     "type": "hand",
+     "launched": "2025",
+     "status": "announced",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": 17,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": ""
+    }
+   ],
+   "technology": {
+    "actuators": "Its own micro drive systems",
+    "hands": "Models with 17 to 20 degrees of freedom (company claim)",
+    "perception": null,
+    "compute": null,
+    "software": null,
+    "ai_model": null,
+    "in_house": "Micro drive and transmission systems",
+    "note": null
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-03-09",
+     "event": "Listed H shares in Hong Kong, raising about HKD 1.9 billion",
+     "url": "https://www.bakermckenzie.com/en/newsroom/2026/03/shenzhen-zhaowei-dual-listing-in-hk"
+    }
+   ],
+   "strengths": "Long experience in micro drives, the core part of a robot hand.",
+   "risks": "Hand revenue is not reported separately. Group net income fell about 21 percent over the last twelve months.",
+   "sources": [
+    {
+     "title": "Baker McKenzie: Shenzhen Zhaowei dual listing in Hong Kong",
+     "url": "https://www.bakermckenzie.com/en/newsroom/2026/03/shenzhen-zhaowei-dual-listing-in-hk",
+     "date": "2026-03"
+    },
+    {
+     "title": "ZHAOWEI release: dexterous hand at CES 2025",
+     "url": "https://www.prnewswire.com/news-releases/global-debut-zhaoweis-dexterous-hand-is-ready-to-shine-at-ces-2025-302340089.html",
+     "date": "2024-12-30"
+    },
+    {
+     "title": "StockAnalysis: Zhaowei 003021 quote",
+     "url": "https://stockanalysis.com/quote/she/003021/",
+     "date": "2026-12-23"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Fourier",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Shanghai, China",
+   "country": "CN",
+   "founded": 2015,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Maker of rehabilitation robots and the GR series humanoids. No listing or IPO filing was found.",
+   "products": [
+    {
+     "name": "GR-3",
+     "type": "humanoid",
+     "launched": "2025",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.65,
+      "weight_kg": 71,
+      "dof": 55,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://technode.com/2025/08/07/fourier-intelligence-unveils-the-care-bot-gr-3-its-first-full-sized-companion-humanoid-robot/"
+    }
+   ],
+   "technology": {
+    "actuators": null,
+    "hands": null,
+    "perception": null,
+    "compute": null,
+    "software": null,
+    "ai_model": null,
+    "in_house": null,
+    "note": "GR-3 is designed for companionship, nursing homes and rehabilitation."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-01-06",
+     "event": "Showed GR-3 at CES",
+     "url": "https://tools.prnewswire.com/en-us/live/20813/release/20260106EN55830"
+    },
+    {
+     "date": "2025-08-06",
+     "event": "Launched the GR-3 care robot",
+     "url": "https://technode.com/2025/08/07/fourier-intelligence-unveils-the-care-bot-gr-3-its-first-full-sized-companion-humanoid-robot/"
+    }
+   ],
+   "strengths": "A rehabilitation background and a humanoid aimed at care settings.",
+   "risks": "Paid humanoid deployments have not been publicly shown.",
+   "sources": [
+    {
+     "title": "TechNode: Fourier unveils the GR-3 care robot",
+     "url": "https://technode.com/2025/08/07/fourier-intelligence-unveils-the-care-bot-gr-3-its-first-full-sized-companion-humanoid-robot/",
+     "date": "2025-08-07"
+    },
+    {
+     "title": "PR Newswire: Fourier CES debut with GR-3",
+     "url": "https://tools.prnewswire.com/en-us/live/20813/release/20260106EN55830",
+     "date": "2026-01-06"
+    },
+    {
+     "title": "Wikipedia: Fourier (company)",
+     "url": "https://en.wikipedia.org/wiki/Fourier_%28company%29",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Toyota",
+   "segment": "humanoid",
+   "listed": true,
+   "ticker": "TSE:7203",
+   "hq": "Toyota City, Japan",
+   "country": "JP",
+   "founded": 1937,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Carmaker developing the ELEY two-arm mobile robot in research and planning wide factory robot use from 2028.",
+   "products": [
+    {
+     "name": "ELEY",
+     "type": "wheeled two-arm",
+     "launched": null,
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://global.toyota/jp/mobility/frontier-research/44105139.html"
+    }
+   ],
+   "technology": {
+    "actuators": "Quasi direct drive arm joints for gentle contact",
+    "hands": null,
+    "perception": null,
+    "compute": null,
+    "software": "Learns tasks from human demonstrations",
+    "ai_model": null,
+    "in_house": null,
+    "note": "Successor to its Human Support Robot research."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-09-18",
+     "event": "Reported to plan 400,000 factory robots from 2028, humanoid and other types",
+     "url": "https://www.automotiveworld.com/news/toyota-plans-to-deploy-400000-factory-robots-from-2028/"
+    },
+    {
+     "date": "2026-03-31",
+     "event": "Described the ELEY research robot",
+     "url": "https://global.toyota/jp/mobility/frontier-research/44105139.html"
+    },
+    {
+     "date": "2026-02-19",
+     "event": "Toyota Canada signed for seven Agility Digit robots",
+     "url": "https://techcrunch.com/2026/02/19/toyota-hires-seven-agility-humanoid-robots-for-canadian-factory/"
+    }
+   ],
+   "strengths": "Very large own factory network as a place to use robots.",
+   "risks": "ELEY is a research robot and is not sold. The 400,000 figure covers many robot types and is press reporting.",
+   "sources": [
+    {
+     "title": "Toyota: ELEY research robot (Japanese)",
+     "url": "https://global.toyota/jp/mobility/frontier-research/44105139.html",
+     "date": "2026-03-31"
+    },
+    {
+     "title": "Automotive World: Toyota plans 400,000 factory robots from 2028",
+     "url": "https://www.automotiveworld.com/news/toyota-plans-to-deploy-400000-factory-robots-from-2028/",
+     "date": "2026-09-18"
+    },
+    {
+     "title": "TechCrunch: Toyota hires seven Agility humanoids for Canadian factory",
+     "url": "https://techcrunch.com/2026/02/19/toyota-hires-seven-agility-humanoid-robots-for-canadian-factory/",
+     "date": "2026-02-19"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Agility Robotics",
+   "segment": "humanoid",
+   "listed": true,
+   "ticker": "NASDAQ:AGLT",
+   "hq": "Salem, United States",
+   "country": "US",
+   "founded": 2015,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": 465000000,
+    "date": "2026-11-05",
+    "source": {
+     "title": "Agility release: begins trading on Nasdaq",
+     "url": "https://finviz.com/news/416681/agility-becomes-first-us-publicly-listed-pure-play-humanoid-robotics-company-begins-trading-today-on-nasdaq-as-aglt",
+     "date": "2026-11-05"
+    },
+    "note": "gross capital from the SPAC merger and related financing only"
+   },
+   "one_line": "Maker of the Digit humanoid for warehouses and factories. It listed on Nasdaq on 5 November 2026 through a SPAC merger.",
+   "products": [
+    {
+     "name": "Digit 5",
+     "type": "humanoid",
+     "launched": "2026",
+     "status": "announced",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 23,
+      "reach_m": 2.2,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.agilityrobotics.com/solutions/digit-5"
+    }
+   ],
+   "technology": {
+    "actuators": null,
+    "hands": null,
+    "perception": null,
+    "compute": null,
+    "software": "Arc cloud fleet platform",
+    "ai_model": null,
+    "in_house": null,
+    "note": "Digit 5 is built to work safely near people. Run to charge ratio is 10 to 1 (company claim)."
+   },
+   "customers": [
+    {
+     "name": "Toyota Canada",
+     "what": "Seven Digit robots for a factory",
+     "source": {
+      "title": "TechCrunch: Toyota hires seven Agility humanoids for Canadian factory",
+      "url": "https://techcrunch.com/2026/02/19/toyota-hires-seven-agility-humanoid-robots-for-canadian-factory/",
+      "date": "2026-02-19"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-05",
+     "event": "Began trading on Nasdaq as AGLT with about USD 465 million in gross capital",
+     "url": "https://finviz.com/news/416681/agility-becomes-first-us-publicly-listed-pure-play-humanoid-robotics-company-begins-trading-today-on-nasdaq-as-aglt"
+    },
+    {
+     "date": "2026-09-15",
+     "event": "Unveiled Digit 5",
+     "url": "https://gcn.com/digit-5-agility-robotics-unveils-humanoid/21950/"
+    }
+   ],
+   "strengths": "Nearly three years of real deployments, more than 65,000 operating hours and over USD 300 million in committed Digit 5 orders (company claim).",
+   "risks": "The Digit 5 orders depend on milestones and features.",
+   "sources": [
+    {
+     "title": "Agility release: begins trading on Nasdaq",
+     "url": "https://finviz.com/news/416681/agility-becomes-first-us-publicly-listed-pure-play-humanoid-robotics-company-begins-trading-today-on-nasdaq-as-aglt",
+     "date": "2026-11-05"
+    },
+    {
+     "title": "Agility Digit 5 product page",
+     "url": "https://www.agilityrobotics.com/solutions/digit-5",
+     "date": "2026"
+    },
+    {
+     "title": "GCN: Agility unveils Digit 5",
+     "url": "https://gcn.com/digit-5-agility-robotics-unveils-humanoid/21950/",
+     "date": "2026-09-26"
+    },
+    {
+     "title": "Bloomberg via Advisor Perspectives: Agility goes public",
+     "url": "https://www.advisorperspectives.com/articles/2026/11/05/nvidia-backed-humanoid-maker-public-first-for-us",
+     "date": "2026-11-05"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  }
+ ]
+}

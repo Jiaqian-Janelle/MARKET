@@ -1,0 +1,1777 @@
+{
+ "companies": [
+  {
+   "name": "Geek+",
+   "segment": "mobile",
+   "listed": true,
+   "ticker": "HKEX:2590",
+   "hq": "Beijing, China",
+   "country": "CN",
+   "founded": null,
+   "stage": "listed",
+   "share": {
+    "value": 0.062,
+    "unit": "share of 2024 global AMR solution revenue",
+    "year": 2024,
+    "source": {
+     "title": "Geek+ Hong Kong prospectus, industry overview by CIC",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0709/11751502/sehk25062200167.pdf",
+     "date": "2025-07-09"
+    }
+   },
+   "revenue": {
+    "value": 441000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "whole company, RMB 3,171 million converted at 7.19",
+    "source": {
+     "title": "Geekplus 2025 annual results release",
+     "url": "https://www.geekplus.com/resources/news/geekplus-hits-profitability-milestone-with-31.6-yoy-revenue-growth-fueled-by-embodied-intelligence-driven-tech-innovation",
+     "date": "2026-03-31"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Hong Kong listed maker of warehouse AMRs, picking and shuttle systems, now adding the Gino 1 wheeled humanoid.",
+   "products": [
+    {
+     "name": "PopPick goods-to-person system",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.geekplus.com/resources/news/geekplus-hits-profitability-milestone-with-31.6-yoy-revenue-growth-fueled-by-embodied-intelligence-driven-tech-innovation"
+    },
+    {
+     "name": "RoboShuttle tote-handling system",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.geekplus.com/resources/news/geekplus-hits-profitability-milestone-with-31.6-yoy-revenue-growth-fueled-by-embodied-intelligence-driven-tech-innovation"
+    },
+    {
+     "name": "Gino 1",
+     "type": "wheeled two-arm",
+     "launched": "2026",
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.unite.ai/geekplus-ships-gino-1-humanoids-for-live-warehouse-validation/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "Geekplus Brain embodied intelligence system (company claim)",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-12-09",
+     "event": "Shipped Gino 1 robots in batches to live warehouses for validation",
+     "url": "https://www.unite.ai/geekplus-ships-gino-1-humanoids-for-live-warehouse-validation/"
+    },
+    {
+     "date": "2026-03-30",
+     "event": "2025 revenue up 31.6 percent and orders RMB 4.14 billion. Adjusted net profit turned positive",
+     "url": "https://www.geekplus.com/resources/news/geekplus-hits-profitability-milestone-with-31.6-yoy-revenue-growth-fueled-by-embodied-intelligence-driven-tech-innovation"
+    }
+   ],
+   "strengths": "Largest named AMR solution supplier with 6.2 percent of 2024 global revenue and 9.0 percent of warehouse fulfilment AMR revenue (CIC). 75.3 percent of 2025 revenue came from outside mainland China.",
+   "risks": "The 2025 pre-tax result was still a small loss. The market is fragmented.",
+   "sources": [
+    {
+     "title": "Geek+ Hong Kong prospectus, industry overview by CIC",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0709/11751502/sehk25062200167.pdf",
+     "date": "2025-07-09"
+    },
+    {
+     "title": "Geekplus 2025 annual results release",
+     "url": "https://www.geekplus.com/resources/news/geekplus-hits-profitability-milestone-with-31.6-yoy-revenue-growth-fueled-by-embodied-intelligence-driven-tech-innovation",
+     "date": "2026-03-31"
+    },
+    {
+     "title": "Geekplus ships Gino 1 humanoids for live warehouse validation",
+     "url": "https://www.unite.ai/geekplus-ships-gino-1-humanoids-for-live-warehouse-validation/",
+     "date": "2026-12-09"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Hikrobot",
+   "segment": "mobile",
+   "listed": true,
+   "ticker": "SZSE:002415",
+   "hq": "Hangzhou, China",
+   "country": "CN",
+   "founded": 2016,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 897000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "all Hikrobot revenue including machine vision and arms, RMB 6.45 billion converted at 7.19",
+    "source": {
+     "title": "Hikrobot conference coverage with 2025 revenue",
+     "url": "https://eu.36kr.com/en/p/3782137908403457",
+     "date": "2026-04"
+    }
+   },
+   "shipments": {
+    "value": 180000,
+    "unit": "mobile robots, cumulative",
+    "year": 2025,
+    "source": {
+     "title": "Hikrobot conference coverage with 2025 revenue",
+     "url": "https://eu.36kr.com/en/p/3782137908403457",
+     "date": "2026-04"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Mobile robot and machine vision subsidiary of Hikvision. Its own ChiNext IPO was suspended on 2026-09-30 pending updated financials.",
+   "products": [
+    {
+     "name": "Hikrobot mobile robots",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.hikrobotics.com/en/mobilerobot/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-09-30",
+     "event": "Shenzhen exchange suspended the ChiNext IPO review because financial data expired",
+     "url": "https://m.mp.oeeee.com/a/BAAFRD0000202610091679515.html"
+    },
+    {
+     "date": "2026-04",
+     "event": "Reported over 180,000 mobile robots produced in total (company claim)",
+     "url": "https://eu.36kr.com/en/p/3782137908403457"
+    }
+   ],
+   "strengths": "Very large installed volume of mobile robots and over 20,000 customers across its product lines (company claim).",
+   "risks": "The IPO review has been suspended seven times and press reports question its independence from the parent.",
+   "sources": [
+    {
+     "title": "Hikrobot conference coverage with 2025 revenue",
+     "url": "https://eu.36kr.com/en/p/3782137908403457",
+     "date": "2026-04"
+    },
+    {
+     "title": "Hikrobot ChiNext IPO review suspended for the seventh time (Chinese)",
+     "url": "https://m.mp.oeeee.com/a/BAAFRD0000202610091679515.html",
+     "date": "2026-10-09"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Symbotic",
+   "segment": "mobile",
+   "listed": true,
+   "ticker": "NASDAQ:SYM",
+   "hq": "Wilmington, United States",
+   "country": "US",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 2800000000,
+    "currency": "USD",
+    "year": 2026,
+    "scope": "whole company, fiscal year ended 2026-09-26, rounded",
+    "source": {
+     "title": "Symbotic fourth quarter and fiscal year 2026 results",
+     "url": "https://finviz.com/news/426405/symbotic-reports-fourth-quarter-and-fiscal-year-2026-results",
+     "date": "2026-11-23"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Builds AI-run warehouse systems where fleets of SymBot mobile robots move cases for large retailers.",
+   "products": [
+    {
+     "name": "SymBot",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 27.2,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://symbotic.com/symbotic-system/robotics/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "In-house warehouse orchestration software with AI",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-23",
+     "event": "Fiscal 2026 revenue about $2.8 billion, up 25 percent, first full year of GAAP profit",
+     "url": "https://finviz.com/news/426405/symbotic-reports-fourth-quarter-and-fiscal-year-2026-results"
+    },
+    {
+     "date": "2026-05",
+     "event": "Passed 2 billion cases handled (company claim)",
+     "url": "https://www.therobotreport.com/symbotic-moves-more-than-2b-cases-physical-ai-demand-accelerates/"
+    }
+   ],
+   "strengths": "Backlog of $22.3 billion at fiscal 2026 year end and first full year of GAAP profit.",
+   "risks": "Guidance points to modest sequential growth with revenue of $805 million to $825 million next quarter.",
+   "sources": [
+    {
+     "title": "Symbotic fourth quarter and fiscal year 2026 results",
+     "url": "https://finviz.com/news/426405/symbotic-reports-fourth-quarter-and-fiscal-year-2026-results",
+     "date": "2026-11-23"
+    },
+    {
+     "title": "Symbotic robotics page",
+     "url": "https://symbotic.com/symbotic-system/robotics/",
+     "date": "2026"
+    },
+    {
+     "title": "Symbotic and Nyobolt power technology for SymBot",
+     "url": "https://www.robotics247.com/article/symbotic_nyobolt_announce_new_power_technology_for_symbot_autonomous_mobile_robots",
+     "date": "2025"
+    },
+    {
+     "title": "Symbotic moves more than 2B cases",
+     "url": "https://www.therobotreport.com/symbotic-moves-more-than-2b-cases-physical-ai-demand-accelerates/",
+     "date": "2026-05"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Amazon Robotics",
+   "segment": "mobile",
+   "listed": true,
+   "ticker": "NASDAQ:AMZN",
+   "hq": "United States",
+   "country": "US",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": 1000000,
+    "unit": "robots deployed in own operations, cumulative",
+    "year": 2025,
+    "source": {
+     "title": "Amazon deploys its one millionth robot",
+     "url": "https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model",
+     "date": "2025-07-01"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Amazon's in-house robotics unit, with over one million robots in its own warehouses. It does not sell them.",
+   "products": [
+    {
+     "name": "Proteus",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.aboutamazon.com/news/operations/amazon-proteus-robot-europe-investment-employee-support"
+    },
+    {
+     "name": "Vulcan",
+     "type": "arm",
+     "launched": "2025",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.aboutamazon.com/news/operations/amazon-proteus-robot-europe-investment-employee-support"
+    },
+    {
+     "name": "STARK",
+     "type": "arm",
+     "launched": null,
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.aboutamazon.com/news/operations/amazon-proteus-robot-europe-investment-employee-support"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "Next-gen Proteus takes natural language commands (company claim)",
+    "ai_model": "DeepFleet fleet coordination model",
+    "in_house": "Robots and fleet software designed in-house",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "Amazon",
+     "what": "Own fulfillment network",
+     "source": {
+      "title": "Amazon deploys its one millionth robot",
+      "url": "https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model",
+      "date": "2025-07-01"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-06-04",
+     "event": "Showed next-generation Proteus and a plan to invest over 10 billion euros in European fulfillment centers",
+     "url": "https://www.aboutamazon.com/news/operations/amazon-proteus-robot-europe-investment-employee-support"
+    },
+    {
+     "date": "2025-07-01",
+     "event": "Deployed its one millionth robot and released DeepFleet",
+     "url": "https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model"
+    }
+   ],
+   "strengths": "Largest known warehouse robot fleet. DeepFleet cuts robot travel time by 10 percent (company claim).",
+   "risks": "Robots serve only Amazon, so there is no external robot revenue or market share.",
+   "sources": [
+    {
+     "title": "Amazon deploys its one millionth robot",
+     "url": "https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model",
+     "date": "2025-07-01"
+    },
+    {
+     "title": "Amazon unveils new Proteus robot",
+     "url": "https://www.aboutamazon.com/news/operations/amazon-proteus-robot-europe-investment-employee-support",
+     "date": "2026-06-04"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "AutoStore",
+   "segment": "mobile",
+   "listed": true,
+   "ticker": "OSE:AUTO",
+   "hq": "Norway",
+   "country": "NO",
+   "founded": 1996,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 538600000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "whole company",
+    "source": {
+     "title": "AutoStore Q4 2025 financial results",
+     "url": "https://news.cision.com/autostore-as/r/autostore--q4-2025-financial-results,c4306434",
+     "date": "2026-02-12"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Maker of the cube storage system where small robots run on top of a dense grid of bins.",
+   "products": [
+    {
+     "name": "R5 robot family",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.autostoresystem.com/system/robot-r5"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-05",
+     "event": "Q3 2026 revenue about $192 million, up 38 percent. Full year guidance raised to about $750 million",
+     "url": "https://www.inderes.dk/en/releases/autostore-q3-2026-financial-result"
+    },
+    {
+     "date": "2026-02-12",
+     "event": "2025 revenue fell 10.4 percent with a record backlog of $557 million",
+     "url": "https://news.cision.com/autostore-as/r/autostore--q4-2025-financial-results,c4306434"
+    }
+   ],
+   "strengths": "Full year 2025 adjusted EBITDA margin of 42.3 percent. Orders and revenue recovered in 2026.",
+   "risks": "Revenue fell in 2025 as customers took longer to decide.",
+   "sources": [
+    {
+     "title": "AutoStore Q4 2025 financial results",
+     "url": "https://news.cision.com/autostore-as/r/autostore--q4-2025-financial-results,c4306434",
+     "date": "2026-02-12"
+    },
+    {
+     "title": "AutoStore Q3 2026 financial results",
+     "url": "https://www.inderes.dk/en/releases/autostore-q3-2026-financial-result",
+     "date": "2026-11-05"
+    },
+    {
+     "title": "AutoStore R5 robot page",
+     "url": "https://www.autostoresystem.com/system/robot-r5",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Ocado",
+   "segment": "mobile",
+   "listed": true,
+   "ticker": "LSE:OCDO",
+   "hq": "United Kingdom",
+   "country": "GB",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 741000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "Technology Solutions segment, GBP 561.2 million converted at 1.32, year to 2025-11-30",
+    "source": {
+     "title": "Ocado Group full year results 2025",
+     "url": "https://www.ocadogroup.com/investors/results-and-presentations/ocado-group-full-year-results-2025",
+     "date": "2026-02-26"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "UK group selling robotic grocery warehouse technology, plus Chuck and Porter mobile robots for other warehouses.",
+   "products": [
+    {
+     "name": "Chuck AMR",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.ocadogroup.com/investors/results-and-presentations/ocado-group-full-year-results-2025"
+    },
+    {
+     "name": "Porter AMR",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.ocadogroup.com/investors/results-and-presentations/ocado-group-full-year-results-2025"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "Kroger",
+     "what": "Robotic fulfillment centers, with three sites being closed",
+     "source": {
+      "title": "Kroger to pay Ocado $350M to shut down three sites",
+      "url": "https://www.automatedwarehouseonline.com/kroger-to-pay-ocado-350m-to-shut-down-three-sites/",
+      "date": "2025-12"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-02-26",
+     "event": "Technology Solutions revenue up 13 percent. Guided to about GBP 500 million for FY26 and about 1,000 job cuts",
+     "url": "https://www.ocadogroup.com/investors/results-and-presentations/ocado-group-full-year-results-2025"
+    },
+    {
+     "date": "2025-11-18",
+     "event": "Kroger said it will close three robotic sites and pay $350 million",
+     "url": "https://www.automatedwarehouseonline.com/kroger-to-pay-ocado-350m-to-shut-down-three-sites/"
+    }
+   ],
+   "strengths": "Technology Solutions revenue grew 13 percent in FY25.",
+   "risks": "Kroger closures cut about $50 million of fee revenue in FY26.",
+   "sources": [
+    {
+     "title": "Ocado Group full year results 2025",
+     "url": "https://www.ocadogroup.com/investors/results-and-presentations/ocado-group-full-year-results-2025",
+     "date": "2026-02-26"
+    },
+    {
+     "title": "Kroger to pay Ocado $350M to shut down three sites",
+     "url": "https://www.automatedwarehouseonline.com/kroger-to-pay-ocado-350m-to-shut-down-three-sites/",
+     "date": "2025-12"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Daifuku",
+   "segment": "mobile",
+   "listed": true,
+   "ticker": "TSE:6383",
+   "hq": "Japan",
+   "country": "JP",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 4410000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "whole company, JPY 660.7 billion converted at 149.7",
+    "source": {
+     "title": "Daifuku Q4 2025 earnings summary",
+     "url": "https://quartr.com/events/daifuku-co-ltd-6383-q4-2026_F9NWE6up",
+     "date": "2026-02-12"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Japanese material handling group with automated storage, transport vehicles and new AMRs.",
+   "products": [
+    {
+     "name": "SOTR AMR series",
+     "type": "AMR",
+     "launched": null,
+     "status": "announced",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2609/28/news058.html"
+    },
+    {
+     "name": "SOTR-F unmanned forklift",
+     "type": "AMR",
+     "launched": null,
+     "status": "announced",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2609/28/news058.html"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-09-08",
+     "event": "Showed SOTR AMR models with automated storage and a humanoid development plan",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2609/28/news058.html"
+    },
+    {
+     "date": "2026-02-12",
+     "event": "Record 2025 sales of JPY 660.7 billion and operating income up 24.4 percent",
+     "url": "https://quartr.com/events/daifuku-co-ltd-6383-q4-2026_F9NWE6up"
+    }
+   ],
+   "strengths": "Record orders and sales in 2025 with operating margin above 15 percent.",
+   "risks": "Mobile robots are not reported separately, so their size is unknown.",
+   "sources": [
+    {
+     "title": "Daifuku Q4 2025 earnings summary",
+     "url": "https://quartr.com/events/daifuku-co-ltd-6383-q4-2026_F9NWE6up",
+     "date": "2026-02-12"
+    },
+    {
+     "title": "Daifuku at International Logistics Exhibition 2026 (Japanese)",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2609/28/news058.html",
+     "date": "2026-09-28"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "KION Group",
+   "segment": "mobile",
+   "listed": true,
+   "ticker": "XETRA:KGX",
+   "hq": "Germany",
+   "country": "DE",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 3470000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "Supply Chain Solutions (Dematic) segment only, not all robots, EUR 3.07 billion converted at 1.13",
+    "source": {
+     "title": "KION with solid financial year 2025",
+     "url": "https://www.kiongroup.com/en/Newsroom/Story-Categories/Growth/Article/KION-with-solid-financial-year-2025-–-strong-order-intake.html",
+     "date": "2026-02-26"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Owner of Linde forklifts and Dematic warehouse automation, adding autonomous trucks and partner AMRs.",
+   "products": [
+    {
+     "name": "KION autonomous forklift",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.kiongroup.com/en/Newsroom/Story-Categories/Innovation/Article/Strong-Partnerships-Smarter-Warehouses.html"
+    },
+    {
+     "name": "Dematic AMR solutions with partner robots",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.dematic.com/en-gb/newsroom/press-releases/2026/dematic-and-hai-robotics-now-partnering-to-provide-flexible-amr-robotics-solutions/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "GXO",
+     "what": "Fleet of autonomous vehicles in Epinoy, France",
+     "source": {
+      "title": "KION: Strong partnerships, smarter warehouses",
+      "url": "https://www.kiongroup.com/en/Newsroom/Story-Categories/Innovation/Article/Strong-Partnerships-Smarter-Warehouses.html",
+      "date": "2026-10"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-10",
+     "event": "Autonomous vehicle fleet running at GXO after an early 2026 pilot",
+     "url": "https://www.kiongroup.com/en/Newsroom/Story-Categories/Innovation/Article/Strong-Partnerships-Smarter-Warehouses.html"
+    },
+    {
+     "date": "2026-01",
+     "event": "Dematic signed a European AMR integration agreement with Hai Robotics",
+     "url": "https://www.dematic.com/en-gb/newsroom/press-releases/2026/dematic-and-hai-robotics-now-partnering-to-provide-flexible-amr-robotics-solutions/"
+    }
+   ],
+   "strengths": "Supply Chain Solutions order intake rose 39.5 percent in 2025. Large forklift and integration base.",
+   "risks": "Group revenue fell 1.8 percent in 2025. Some AMRs come from partners.",
+   "sources": [
+    {
+     "title": "KION with solid financial year 2025",
+     "url": "https://www.kiongroup.com/en/Newsroom/Story-Categories/Growth/Article/KION-with-solid-financial-year-2025-–-strong-order-intake.html",
+     "date": "2026-02-26"
+    },
+    {
+     "title": "KION: Strong partnerships, smarter warehouses",
+     "url": "https://www.kiongroup.com/en/Newsroom/Story-Categories/Innovation/Article/Strong-Partnerships-Smarter-Warehouses.html",
+     "date": "2026-10"
+    },
+    {
+     "title": "Dematic and Hai Robotics partnership",
+     "url": "https://www.dematic.com/en-gb/newsroom/press-releases/2026/dematic-and-hai-robotics-now-partnering-to-provide-flexible-amr-robotics-solutions/",
+     "date": "2026-01"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Jungheinrich",
+   "segment": "mobile",
+   "listed": true,
+   "ticker": "XETRA:JUN3",
+   "hq": "Germany",
+   "country": "DE",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 6220000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "whole group, mostly not robots, EUR 5,502 million converted at 1.13",
+    "source": {
+     "title": "Jungheinrich achieves operating growth in 2025",
+     "url": "https://www.jungheinrich.com/en/newsroom/jungheinrich-achieves-operating-growth-in-2025--2383590",
+     "date": "2026"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "German forklift and warehouse equipment maker with its own autonomous mobile robots.",
+   "products": [
+    {
+     "name": "EAC 212a",
+     "type": "AMR",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.jungheinrich.com/en/newsroom/jungheinrich-at-logimat-2026-2380388"
+    },
+    {
+     "name": "arculee M",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.jungheinrich.co.uk/automation/mobile-robots/autonomous-mobile-robots-1111026"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026",
+     "event": "Started sales of the EAC 212a mobile robot for high-lift work",
+     "url": "https://www.jungheinrich.com/en/newsroom/jungheinrich-at-logimat-2026-2380388"
+    },
+    {
+     "date": "2026",
+     "event": "2025 revenue up 2.0 percent with growth in automation projects",
+     "url": "https://www.jungheinrich.com/en/newsroom/jungheinrich-achieves-operating-growth-in-2025--2383590"
+    }
+   ],
+   "strengths": "Large sales and service network. Automation projects drove new business growth in 2025.",
+   "risks": "2025 profit was hit by EUR 220 million of one-off effects. Robot revenue is not disclosed.",
+   "sources": [
+    {
+     "title": "Jungheinrich achieves operating growth in 2025",
+     "url": "https://www.jungheinrich.com/en/newsroom/jungheinrich-achieves-operating-growth-in-2025--2383590",
+     "date": "2026"
+    },
+    {
+     "title": "Jungheinrich at LogiMAT 2026",
+     "url": "https://www.jungheinrich.com/en/newsroom/jungheinrich-at-logimat-2026-2380388",
+     "date": "2026"
+    },
+    {
+     "title": "Jungheinrich autonomous mobile robots",
+     "url": "https://www.jungheinrich.co.uk/automation/mobile-robots/autonomous-mobile-robots-1111026",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Toyota Industries",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": "Japan",
+   "country": "JP",
+   "founded": null,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": 18260000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "materials handling equipment segment, mostly not robots, JPY 2,786.3 billion for year to 2025-03 converted at 152.6",
+    "source": {
+     "title": "Toyota Industries Q4 2025 earnings summary",
+     "url": "https://quartr.com/events/toyota-industries-corporation-6201-q4-2025_FsayhBkT",
+     "date": "2025"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Largest forklift group with automated guided forklifts. Taken private by a Toyota tender offer and delisted on 2026-06-01.",
+   "products": [
+    {
+     "name": "CB18 automated guided forklift",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 1814,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.toyotaforklift.com/lifts/automated-guided-vehicles/cb18-automated-guided-forklift"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-06-01",
+     "event": "Delisted from the Tokyo Stock Exchange after the take-private",
+     "url": "https://www.jpx.co.jp/english/news/1023/20260512-12.html"
+    },
+    {
+     "date": "2026-03",
+     "event": "Tender offer succeeded at 20,600 yen a share",
+     "url": "https://www.nationthailand.com/news/world/40064211"
+    }
+   ],
+   "strengths": "Very large materials handling business with an automated forklift line.",
+   "risks": "Now private, so less public reporting. Robot revenue is not disclosed.",
+   "sources": [
+    {
+     "title": "JPX notice on Toyota Industries delisting",
+     "url": "https://www.jpx.co.jp/english/news/1023/20260512-12.html",
+     "date": "2026-05-12"
+    },
+    {
+     "title": "Toyota tender offer for Toyota Industries ends in success",
+     "url": "https://www.nationthailand.com/news/world/40064211",
+     "date": "2026-03"
+    },
+    {
+     "title": "Toyota Industries Q4 2025 earnings summary",
+     "url": "https://quartr.com/events/toyota-industries-corporation-6201-q4-2025_FsayhBkT",
+     "date": "2025"
+    },
+    {
+     "title": "Toyota CB18 automated guided forklift",
+     "url": "https://www.toyotaforklift.com/lifts/automated-guided-vehicles/cb18-automated-guided-forklift",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Serve Robotics",
+   "segment": "mobile",
+   "listed": true,
+   "ticker": "NASDAQ:SERV",
+   "hq": "San Francisco, United States",
+   "country": "US",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 2800000,
+    "currency": "USD",
+    "year": 2026,
+    "scope": "third quarter 2026 only, whole company",
+    "source": {
+     "title": "Serve Robotics third quarter 2026 results",
+     "url": "https://greenstocknews.com/news/nasdaq/serv/serve-robotics-announces-third-quarter-2026-results",
+     "date": "2026-11-05"
+    }
+   },
+   "shipments": {
+    "value": 2000,
+    "unit": "robots deployed, cumulative, more than",
+    "year": 2026,
+    "source": {
+     "title": "Serve Robotics third quarter 2026 results",
+     "url": "https://greenstocknews.com/news/nasdaq/serv/serve-robotics-announces-third-quarter-2026-results",
+     "date": "2026-11-05"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Runs a fleet of sidewalk delivery robots for food delivery apps in US cities.",
+   "products": [
+    {
+     "name": "Serve Gen3",
+     "type": "delivery",
+     "launched": "2024",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": 4.9,
+      "battery_h": 14
+     },
+     "url": "https://www.nasdaq.com/press-release/serve-robotics-rolls-out-third-generation-autonomous-delivery-robot-platform-upgrade"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "Cameras and Ouster lidar",
+    "compute": "Nvidia Jetson Orin",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "Uber Eats",
+     "what": "Food delivery",
+     "source": {
+      "title": "Serve rolls out third-generation delivery robot",
+      "url": "https://www.nasdaq.com/press-release/serve-robotics-rolls-out-third-generation-autonomous-delivery-robot-platform-upgrade",
+      "date": "2024"
+     }
+    },
+    {
+     "name": "DoorDash",
+     "what": "Food delivery",
+     "source": {
+      "title": "Serve Robotics third quarter 2026 results",
+      "url": "https://greenstocknews.com/news/nasdaq/serv/serve-robotics-announces-third-quarter-2026-results",
+      "date": "2026-11-05"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-05",
+     "event": "Q3 revenue about $2.8 million, up over 300 percent. Full year guidance raised to $12 million",
+     "url": "https://greenstocknews.com/news/nasdaq/serv/serve-robotics-announces-third-quarter-2026-results"
+    },
+    {
+     "date": "2026-10",
+     "event": "Launched its first international city, in Australia",
+     "url": "https://greenstocknews.com/news/nasdaq/serv/serve-robotics-announces-third-quarter-2026-results"
+    }
+   ],
+   "strengths": "Large sidewalk robot fleet and over $198 million of cash and securities at the end of Q3 2026.",
+   "risks": "Losses far exceed revenue and gross margin is negative.",
+   "sources": [
+    {
+     "title": "Serve Robotics third quarter 2026 results",
+     "url": "https://greenstocknews.com/news/nasdaq/serv/serve-robotics-announces-third-quarter-2026-results",
+     "date": "2026-11-05"
+    },
+    {
+     "title": "Serve rolls out third-generation delivery robot",
+     "url": "https://www.nasdaq.com/press-release/serve-robotics-rolls-out-third-generation-autonomous-delivery-robot-platform-upgrade",
+     "date": "2024"
+    },
+    {
+     "title": "Electrek on Serve Gen3 specs",
+     "url": "https://electrek.co/?p=384471",
+     "date": "2024"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "SEER Robotics",
+   "segment": "mobile",
+   "listed": true,
+   "ticker": "HKEX:6106",
+   "hq": "Shanghai, China",
+   "country": "CN",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 61500000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "whole company, RMB 442 million converted at 7.19",
+    "source": {
+     "title": "Seer Robotics Hong Kong debut",
+     "url": "https://kr-asia.com/seer-robotics-rides-24-hour-market-swing-in-hong-kong-debut",
+     "date": "2026-06-24"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Maker of mobile robot controllers, software and robots. Listed in Hong Kong on 2026-06-24.",
+   "products": [
+    {
+     "name": "SEER robot controllers",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://seer-robotics.ai/"
+    },
+    {
+     "name": "SEER autonomous forklifts",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://seer-robotics.ai/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "Robot controllers and software",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-06-24",
+     "event": "Listed in Hong Kong in an offer of about HK$1.07 billion",
+     "url": "https://www.cooley.com/news/coverage/2026/2026-06-24-seer-robotics-announces-hk$1-07-billion-ipo"
+    }
+   ],
+   "strengths": "Reported 24.8 percent share of robot controllers by sales volume. Ranked seventh globally in industrial intelligent robot revenue with 1.1 percent (prospectus).",
+   "risks": "Controllers are a narrow niche sold mostly to integrators. The valuation at debut was about 25 times sales.",
+   "sources": [
+    {
+     "title": "Seer Robotics Hong Kong debut",
+     "url": "https://kr-asia.com/seer-robotics-rides-24-hour-market-swing-in-hong-kong-debut",
+     "date": "2026-06-24"
+    },
+    {
+     "title": "SEER Robotics IPO announcement",
+     "url": "https://www.cooley.com/news/coverage/2026/2026-06-24-seer-robotics-announces-hk$1-07-billion-ipo",
+     "date": "2026-06-24"
+    },
+    {
+     "title": "SEER Robotics site",
+     "url": "https://seer-robotics.ai/",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Ghost Robotics",
+   "segment": "mobile",
+   "listed": true,
+   "ticker": "KRX:079550",
+   "hq": "Philadelphia, United States",
+   "country": "US",
+   "founded": 2015,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 400000000,
+    "date": "2024-07",
+    "source": {
+     "title": "LIG Nex1 takes controlling shares of Ghost Robotics for $240M",
+     "url": "https://www.therobotreport.com/lig-nex1-takes-controlling-shares-of-ghost-robotics-for-240m/",
+     "date": "2024"
+    },
+    "note": "value of the subsidiary implied by the $240 million purchase of 60 percent, not the parent market value"
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Defense quadruped maker, 60 percent owned since 2024 by Korea's LIG Nex1, now named LIG Defense and Aerospace (the listed parent).",
+   "products": [
+    {
+     "name": "Vision 60",
+     "type": "quadruped",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 10,
+      "reach_m": null,
+      "speed_mps": 2.5,
+      "battery_h": 3
+     },
+     "url": "https://ghostrobotics.io/vision-60"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "US Air Force",
+     "what": "Base security patrols with Vision 60",
+     "source": {
+      "title": "LIG Nex1 takes controlling shares of Ghost Robotics for $240M",
+      "url": "https://www.therobotreport.com/lig-nex1-takes-controlling-shares-of-ghost-robotics-for-240m/",
+      "date": "2024"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2024-07-26",
+     "event": "LIG Nex1 and a partner closed the purchase of a 60 percent stake",
+     "url": "https://www.koreatimes.co.kr/business/companies/20240730/defense-firm-lig-nex1-acquires-60-percent-stake-in-us-based-robotics-tech-firm-ghost-robotics"
+    }
+   ],
+   "strengths": "Established defense customers and an IP67 quadruped with over 3 hours of walking (company claim).",
+   "risks": "Depends mainly on defense and government buyers.",
+   "sources": [
+    {
+     "title": "LIG Nex1 acquires 60% stake in Ghost Robotics",
+     "url": "https://www.koreatimes.co.kr/business/companies/20240730/defense-firm-lig-nex1-acquires-60-percent-stake-in-us-based-robotics-tech-firm-ghost-robotics",
+     "date": "2024-07-30"
+    },
+    {
+     "title": "LIG Nex1 takes controlling shares of Ghost Robotics for $240M",
+     "url": "https://www.therobotreport.com/lig-nex1-takes-controlling-shares-of-ghost-robotics-for-240m/",
+     "date": "2024"
+    },
+    {
+     "title": "Ghost Robotics Vision 60",
+     "url": "https://ghostrobotics.io/vision-60",
+     "date": "2026"
+    },
+    {
+     "title": "LIG Defense and Aerospace quote page",
+     "url": "https://stockanalysis.com/quote/krx/079550/",
+     "date": "2026-12-23"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "DEEP Robotics",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": "Hangzhou, China",
+   "country": "CN",
+   "founded": 2017,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": 46900000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "whole company, RMB 337 million converted at 7.19",
+    "source": {
+     "title": "Deep Robotics STAR Market IPO application accepted",
+     "url": "https://eu.36kr.com/en/p/3815570333589254",
+     "date": "2026-05-19"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Quadruped and wheel-legged robot maker for power inspection and industry. Its STAR Market IPO was accepted on 2026-05-18 and it is not yet listed.",
+   "products": [
+    {
+     "name": "X30",
+     "type": "quadruped",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://eu.36kr.com/en/p/3815570333589254"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "State Grid",
+     "what": "Power inspection trials and use since 2019",
+     "source": {
+      "title": "Deep Robotics STAR Market IPO application accepted",
+      "url": "https://eu.36kr.com/en/p/3815570333589254",
+      "date": "2026-05-19"
+     }
+    },
+    {
+     "name": "SP Group",
+     "what": "Utility tunnel inspection in Singapore",
+     "source": {
+      "title": "Deep Robotics STAR Market IPO application accepted",
+      "url": "https://eu.36kr.com/en/p/3815570333589254",
+      "date": "2026-05-19"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-05-18",
+     "event": "Shanghai exchange accepted the STAR Market IPO application, seeking RMB 2.5 billion",
+     "url": "https://eu.36kr.com/en/p/3815570333589254"
+    },
+    {
+     "date": "2026-09-28",
+     "event": "Updated the prospectus with 2026 revenue guidance",
+     "url": "https://wap.stockstar.com/detail/RB2026092800026879"
+    }
+   ],
+   "strengths": "Revenue grew from RMB 50 million in 2023 to RMB 337 million in 2025. Industry uses were 78.95 percent of revenue.",
+   "risks": "The IPO is still under review.",
+   "sources": [
+    {
+     "title": "Deep Robotics STAR Market IPO application accepted",
+     "url": "https://eu.36kr.com/en/p/3815570333589254",
+     "date": "2026-05-19"
+    },
+    {
+     "title": "Deep Robotics IPO status and 2026 update (Chinese)",
+     "url": "https://wap.stockstar.com/detail/RB2026092800026879",
+     "date": "2026-09-28"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  }
+ ]
+}

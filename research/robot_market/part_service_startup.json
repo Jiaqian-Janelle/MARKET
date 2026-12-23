@@ -1,0 +1,1967 @@
+{
+ "companies": [
+  {
+   "name": "Dreame Technology",
+   "segment": "service",
+   "listed": false,
+   "ticker": null,
+   "hq": "Suzhou, China",
+   "country": "CN",
+   "founded": 2017,
+   "stage": "late",
+   "share": {
+    "value": 0.194,
+    "unit": "share of robot vacuum units, Q1 to Q3 2026",
+    "year": 2026,
+    "source": {
+     "title": "IDC Worldwide Home Cleaning Robot Tracker, Q1 to Q3 2026, reported by Huanqiu (in Chinese)",
+     "url": "https://finance.sina.cn/2026-12-10/detail-inkcsaym5351333.d.html",
+     "date": "2026-12-10"
+    }
+   },
+   "revenue": {
+    "value": 5560000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "whole company, not only robots, over RMB 40 billion converted at 7.19",
+    "source": {
+     "title": "Dreame Technology weighs Hong Kong IPO (TNW, citing Bloomberg)",
+     "url": "https://thenextweb.com/news/dreame-technology-hong-kong-ipo-robot-vacuum",
+     "date": "2026"
+    }
+   },
+   "shipments": {
+    "value": 4200000,
+    "unit": "robot vacuums, Q1 to Q3 2026",
+    "year": 2026,
+    "source": {
+     "title": "IDC Worldwide Home Cleaning Robot Tracker, Q1 to Q3 2026, reported by Huanqiu (in Chinese)",
+     "url": "https://finance.sina.cn/2026-12-10/detail-inkcsaym5351333.d.html",
+     "date": "2026-12-10"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese maker of robot vacuums, mowers and pool cleaners, started in the Xiaomi ecosystem. Not listed.",
+   "products": [
+    {
+     "name": "Dreame X60 Ultra",
+     "type": "vacuum",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://dreametech.com/products/x60-ultra-robot-vacuum"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026",
+     "event": "Weighing a Hong Kong IPO as soon as next year. No filing confirmed",
+     "url": "https://thenextweb.com/news/dreame-technology-hong-kong-ipo-robot-vacuum"
+    },
+    {
+     "date": "2026-03",
+     "event": "Launched the X60 flagship series in Korea",
+     "url": "https://www.asiae.co.kr/en/article/2026030908253404245"
+    }
+   ],
+   "strengths": "Holds 19.4% of robot vacuum units in Q1 to Q3 2026 (IDC). A pre-IPO round was reported at a $9.6 billion valuation.",
+   "risks": "The company is also expanding into cars and chips, which spreads money and attention.",
+   "sources": [
+    {
+     "title": "IDC Worldwide Home Cleaning Robot Tracker, Q1 to Q3 2026, reported by Huanqiu (in Chinese)",
+     "url": "https://finance.sina.cn/2026-12-10/detail-inkcsaym5351333.d.html",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Dreame Technology weighs Hong Kong IPO (TNW, citing Bloomberg)",
+     "url": "https://thenextweb.com/news/dreame-technology-hong-kong-ipo-robot-vacuum",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Narwal",
+   "segment": "service",
+   "listed": false,
+   "ticker": null,
+   "hq": "Dongguan, China",
+   "country": "CN",
+   "founded": 2016,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese maker of self-washing mopping robot vacuums. Private and working toward an IPO.",
+   "products": [
+    {
+     "name": "Narwal Flow 2",
+     "type": "vacuum",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://appleinsider.com/articles/26/01/04/flow-2-robot-vacuum-anchors-narwals-ces-2026-product-refresh"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-13",
+     "event": "Reported to be working toward an IPO",
+     "url": "https://www.therobotreport.com/narwal-builds-robot-vacuums-to-serve-regional-needs/"
+    },
+    {
+     "date": "2026-01-04",
+     "event": "Showed Flow 2 at CES",
+     "url": "https://appleinsider.com/articles/26/01/04/flow-2-robot-vacuum-anchors-narwals-ces-2026-product-refresh"
+    },
+    {
+     "date": "2025-04-15",
+     "event": "Raised $100 million with Tencent among the leads",
+     "url": "https://www.thestar.com.my/tech/tech-news/2025/04/15/tencent-backed-household-robot-maker-narwal-raises-us100mil-ahead-of-pre-ipo-round"
+    }
+   ],
+   "strengths": "Says it serves over 6 million households (company claim). Tencent is a backer.",
+   "risks": "No published global share or revenue. The IPO has no filing or date yet.",
+   "sources": [
+    {
+     "title": "Narwal Celebrates 10 Years of Innovation",
+     "url": "https://technode.global/prnasia/narwal-celebrates-10-years-of-innovation-bringing-smart-floor-care-to-over-6-million-households-worldwide/",
+     "date": "2026"
+    },
+    {
+     "title": "Narwal builds robot vacuums to serve regional needs",
+     "url": "https://www.therobotreport.com/narwal-builds-robot-vacuums-to-serve-regional-needs/",
+     "date": "2026-11-13"
+    },
+    {
+     "title": "Tencent-backed Narwal raises US$100 million ahead of pre-IPO round",
+     "url": "https://www.thestar.com.my/tech/tech-news/2025/04/15/tencent-backed-household-robot-maker-narwal-raises-us100mil-ahead-of-pre-ipo-round",
+     "date": "2025-04-15"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "iRobot",
+   "segment": "service",
+   "listed": false,
+   "ticker": null,
+   "hq": "Bedford, United States",
+   "country": "US",
+   "founded": null,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Roomba maker. Went through Chapter 11 and has been wholly owned by China's Picea since January 2026.",
+   "products": [
+    {
+     "name": "Roomba",
+     "type": "vacuum",
+     "launched": "2002",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.irobot.com/en_US/roomba.html"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "Parent Picea was already the main contract manufacturer",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-01-23",
+     "event": "Picea completed the deal and owns 100%. iRobot emerged from Chapter 11",
+     "url": "https://media.irobot.com/2026-01-23-iRobot-Completes-Court-Supervised-Transaction-with-Picea,-Enabling-the-Next-Chapter-of-Growth"
+    },
+    {
+     "date": "2025-12-15",
+     "event": "Filed a pre-packaged Chapter 11 with a sale to Picea",
+     "url": "https://www.axios.com/local/boston/2025/12/15/irobot-roomba-bankruptcy-chapter-11-picea-chinese-manufacturer-bedford-massachusetts"
+    }
+   ],
+   "strengths": "Roomba is a known brand, sold since 2002. Picea says it has made over 20 million robot vacuums (company claim).",
+   "risks": "Came out of bankruptcy in 2026 under a new owner. A separate US unit was set up to protect consumer data.",
+   "sources": [
+    {
+     "title": "iRobot Completes Court-Supervised Transaction with Picea",
+     "url": "https://media.irobot.com/2026-01-23-iRobot-Completes-Court-Supervised-Transaction-with-Picea,-Enabling-the-Next-Chapter-of-Growth",
+     "date": "2026-01-23"
+    },
+    {
+     "title": "Roomba maker iRobot sold to Chinese company",
+     "url": "https://www.axios.com/local/boston/2025/12/15/irobot-roomba-bankruptcy-chapter-11-picea-chinese-manufacturer-bedford-massachusetts",
+     "date": "2025-12-15"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Pudu Robotics",
+   "segment": "service",
+   "listed": false,
+   "ticker": null,
+   "hq": "Shenzhen, China",
+   "country": "CN",
+   "founded": null,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 1500000000,
+    "date": "2026-04-23",
+    "source": {
+     "title": "Pudu Robotics raises nearly USD 150 million",
+     "url": "https://www.prnewswire.com/apac/news-releases/pudu-robotics-raises-nearly-usd-150-million-exceeds-usd-1-5-billion-valuation-302751135.html",
+     "date": "2026-04-23"
+    },
+    "note": "company says over USD 1.5 billion"
+   },
+   "funding_total": {
+    "value": 300000000,
+    "date": "2026-04-23",
+    "source": {
+     "title": "Pudu Robotics raises nearly USD 150 million",
+     "url": "https://www.prnewswire.com/apac/news-releases/pudu-robotics-raises-nearly-usd-150-million-exceeds-usd-1-5-billion-valuation-302751135.html",
+     "date": "2026-04-23"
+    },
+    "note": "company says over USD 300 million"
+   },
+   "one_line": "Chinese maker of delivery and commercial cleaning robots. Private, with a Hong Kong listing talked about but no filing found.",
+   "products": [
+    {
+     "name": "PUDU CC1",
+     "type": "service",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.pudurobotics.com/en/products/cc1"
+    },
+    {
+     "name": "BellaBot",
+     "type": "delivery",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.pudurobotics.com/en/products/bellabot"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "Carrefour",
+     "what": "Uses Pudu robots (company claim)",
+     "source": {
+      "title": "Pudu Robotics raises nearly USD 150 million",
+      "url": "https://www.prnewswire.com/apac/news-releases/pudu-robotics-raises-nearly-usd-150-million-exceeds-usd-1-5-billion-valuation-302751135.html",
+      "date": "2026-04-23"
+     }
+    },
+    {
+     "name": "Walmart",
+     "what": "Uses Pudu robots (company claim)",
+     "source": {
+      "title": "Pudu Robotics raises nearly USD 150 million",
+      "url": "https://www.prnewswire.com/apac/news-releases/pudu-robotics-raises-nearly-usd-150-million-exceeds-usd-1-5-billion-valuation-302751135.html",
+      "date": "2026-04-23"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-08-20",
+     "event": "Counterpoint ranked it first in commercial cleaning robot shipments and revenue (company release)",
+     "url": "https://en.antaranews.com/news/427872/pudu-robotics-ranked-no-1-globally-in-commercial-cleaning-robot-shipments-and-revenue-by-counterpoint-research"
+    },
+    {
+     "date": "2026-04-23",
+     "event": "Raised nearly $150 million at a valuation over $1.5 billion",
+     "url": "https://www.prnewswire.com/apac/news-releases/pudu-robotics-raises-nearly-usd-150-million-exceeds-usd-1-5-billion-valuation-302751135.html"
+    }
+   ],
+   "strengths": "Frost & Sullivan puts it first in commercial service robots, about 23% of 2025 shipments (company claim). Cleaning is over 70% of revenue (company claim).",
+   "risks": "Share figures come from company releases. No audited revenue is public.",
+   "sources": [
+    {
+     "title": "Pudu Robotics raises nearly USD 150 million",
+     "url": "https://www.prnewswire.com/apac/news-releases/pudu-robotics-raises-nearly-usd-150-million-exceeds-usd-1-5-billion-valuation-302751135.html",
+     "date": "2026-04-23"
+    },
+    {
+     "title": "Pudu ranked No.1 in four dimensions by Frost & Sullivan",
+     "url": "https://www.prnewswire.com/apac/news-releases/pudu-robotics-ranked-no1-globally-in-four-commercial-service-robotics-dimensions-by-frost--sullivan-302827560.html",
+     "date": "2026-07-16"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Keenon Robotics",
+   "segment": "service",
+   "listed": false,
+   "ticker": null,
+   "hq": "Shanghai, China",
+   "country": "CN",
+   "founded": 2010,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": 100000,
+    "unit": "robots shipped, cumulative, over (company claim)",
+    "year": 2026,
+    "source": {
+     "title": "KEENON at LEAP East 2026",
+     "url": "https://www.keenon.com/en/news/ksigpsreale2",
+     "date": "2026"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese maker of delivery, cleaning and humanoid service robots. Private. No Hong Kong filing found.",
+   "products": [
+    {
+     "name": "DINERBOT T10",
+     "type": "delivery",
+     "launched": "2023",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.399,
+      "weight_kg": 58,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 40,
+      "reach_m": null,
+      "speed_mps": 1.0,
+      "battery_h": null
+     },
+     "url": "https://www.keenon.com/en/product/T10"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026",
+     "event": "DINERBOT T10 won a Digital Innovation Award in South Korea",
+     "url": "https://www.keenon.com/en/news/keenon-dinerbot-t10-wins-2026-digital-innovation-award-in-south-korea"
+    },
+    {
+     "date": "2026",
+     "event": "Showed humanoid, delivery and cleaning robots at LEAP East",
+     "url": "https://www.keenon.com/en/news/ksigpsreale2"
+    }
+   ],
+   "strengths": "Says IDC ranks it first in commercial service robot shipments with 22.7% (company claim). Deployed in over 70 countries (company claim).",
+   "risks": "No published revenue or valuation. Frost & Sullivan and IDC claims by rivals conflict on who leads.",
+   "sources": [
+    {
+     "title": "KEENON at LEAP East 2026",
+     "url": "https://www.keenon.com/en/news/ksigpsreale2",
+     "date": "2026"
+    },
+    {
+     "title": "DINERBOT T10 product page",
+     "url": "https://www.keenon.com/en/product/T10",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Gausium",
+   "segment": "service",
+   "listed": false,
+   "ticker": null,
+   "hq": "Shanghai, China",
+   "country": "CN",
+   "founded": 2013,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese maker of commercial floor cleaning robots. Private. A Hong Kong IPO is planned but no filing was found.",
+   "products": [
+    {
+     "name": "Phantas",
+     "type": "service",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://gausium.com/products/phantas/"
+    },
+    {
+     "name": "Beetle 2.0",
+     "type": "service",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://gausium.com/news/gausium-launches-weathersense-guard-bringing-intelligent-weather-awareness-to-the-beetle-outdoor-sweeper/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "Rossmann",
+     "what": "Phantas robots in over 200 stores (company claim)",
+     "source": {
+      "title": "Gausium Phantas page",
+      "url": "https://gausium.com/products/phantas/",
+      "date": "2025-04-24"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-07",
+     "event": "Said IDC ranks it first in commercial cleaning robots by shipments and revenue (company claim)",
+     "url": "https://tirto.id/gausium-ranked-worlds-no1-commercial-cleaning-robot-supplier-by-idc-shifting-from-flagship-wins-to-scalable-growth-hzJu"
+    },
+    {
+     "date": "2026-04",
+     "event": "Showed new sweepers at Interclean Amsterdam",
+     "url": "https://gausium.com/ko/news/gausium-returns-to-interclean-amsterdam-2026/"
+    },
+    {
+     "date": "2024-05",
+     "event": "Series D reached $50 million",
+     "url": "https://prnewswire.com/news-releases/gausium-secures-landmark-50-million-usd-in-series-d-financing-302144786.html"
+    }
+   ],
+   "strengths": "IDC is cited as ranking it first in commercial cleaning robots (company claim). Says it has over 6,500 customers in over 70 countries (company claim).",
+   "risks": "Listing timing is open. Pudu claims the same top rank from another research firm.",
+   "sources": [
+    {
+     "title": "Gausium ranked No.1 commercial cleaning robot supplier by IDC (company release)",
+     "url": "https://tirto.id/gausium-ranked-worlds-no1-commercial-cleaning-robot-supplier-by-idc-shifting-from-flagship-wins-to-scalable-growth-hzJu",
+     "date": "2026-07"
+    },
+    {
+     "title": "Gausium Secures 50 Million USD in Series D",
+     "url": "https://prnewswire.com/news-releases/gausium-secures-landmark-50-million-usd-in-series-d-financing-302144786.html",
+     "date": "2024-05"
+    },
+    {
+     "title": "Chinese robot maker plans to list in Hong Kong (The Standard)",
+     "url": "https://www.thestandard.com.hk/innovation/article/315797/Exclusive-Chinese-robot-maker-plans-to-list-in-Hong-Kong-in-2026",
+     "date": "2025"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Brain Corp",
+   "segment": "service",
+   "listed": false,
+   "ticker": null,
+   "hq": "San Diego, United States",
+   "country": "US",
+   "founded": null,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": 50000,
+    "unit": "BrainOS robots deployed, cumulative, over (company claim)",
+    "year": 2026,
+    "source": {
+     "title": "Brain Corp reports 68% growth in global deployments",
+     "url": "https://www.roboticstomorrow.com/news/2026/08/06/brain-corp-reports-68-growth-in-global-deployments-as-enterprise-robots-log-more-than-53-million-autonomous-hours-in-h1-2026/26920",
+     "date": "2026-08-06"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "US software firm whose BrainOS runs autonomous floor cleaners and inventory robots made by partners.",
+   "products": [
+    {
+     "name": "BrainOS Clean 2.0",
+     "type": "service",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://braincorp.com/resources/brain-corp-launches-brainos-r-clean-2-0-with-selfpath-tm-ai-advancing-adaptive-autonomy-for-tennant-company-floor-cleaning-robots"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "BrainOS autonomy platform with SelfPath route planning",
+    "ai_model": "",
+    "in_house": "Software. Partners build the robots",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "Tennant",
+     "what": "Runs X-series floor cleaning robots on BrainOS",
+     "source": {
+      "title": "BrainOS Clean 2.0 for Tennant floor cleaning robots",
+      "url": "https://braincorp.com/resources/brain-corp-launches-brainos-r-clean-2-0-with-selfpath-tm-ai-advancing-adaptive-autonomy-for-tennant-company-floor-cleaning-robots",
+      "date": "2026-03-31"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-10-20",
+     "event": "Resolved patent litigation with Avidbots",
+     "url": "https://avidbots.com/news/"
+    },
+    {
+     "date": "2026-08-06",
+     "event": "Passed 50,000 BrainOS robots with 68% yearly growth in H1",
+     "url": "https://www.roboticstomorrow.com/news/2026/08/06/brain-corp-reports-68-growth-in-global-deployments-as-enterprise-robots-log-more-than-53-million-autonomous-hours-in-h1-2026/26920"
+    },
+    {
+     "date": "2026-03-31",
+     "event": "Launched BrainOS Clean 2.0",
+     "url": "https://braincorp.com/resources/brain-corp-launches-brainos-r-clean-2-0-with-selfpath-tm-ai-advancing-adaptive-autonomy-for-tennant-company-floor-cleaning-robots"
+    }
+   ],
+   "strengths": "Large installed fleet, over 5.3 million autonomous hours in H1 2026 (company claim).",
+   "risks": "Depends on hardware partners. No revenue or recent valuation is public.",
+   "sources": [
+    {
+     "title": "Brain Corp reports 68% growth in global deployments",
+     "url": "https://www.roboticstomorrow.com/news/2026/08/06/brain-corp-reports-68-growth-in-global-deployments-as-enterprise-robots-log-more-than-53-million-autonomous-hours-in-h1-2026/26920",
+     "date": "2026-08-06"
+    },
+    {
+     "title": "BrainOS Clean 2.0 for Tennant floor cleaning robots",
+     "url": "https://braincorp.com/resources/brain-corp-launches-brainos-r-clean-2-0-with-selfpath-tm-ai-advancing-adaptive-autonomy-for-tennant-company-floor-cleaning-robots",
+     "date": "2026-03-31"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Avidbots",
+   "segment": "service",
+   "listed": false,
+   "ticker": null,
+   "hq": "Kitchener, Canada",
+   "country": "CA",
+   "founded": null,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": 36000000,
+    "date": "2019-03",
+    "source": {
+     "title": "Avidbots raises $23.6M in Series B",
+     "url": "https://www.avidbots.com/news/avidbots-news-avidbots-raises-23-6m-in-series-b-funding/",
+     "date": "2019-03"
+    },
+    "note": "venture funding as of Series B. Later rounds not confirmed"
+   },
+   "one_line": "Canadian maker of the Neo autonomous floor scrubber. Private.",
+   "products": [
+    {
+     "name": "Neo",
+     "type": "service",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.therobotreport.com/avidbots-commercial-floor-cleaning-robots/"
+    },
+    {
+     "name": "Kas",
+     "type": "service",
+     "launched": "2024",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://avidbots.com/news/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [
+     "Kitchener, Ontario"
+    ],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-10-20",
+     "event": "Resolved patent litigation with Brain Corp",
+     "url": "https://avidbots.com/news/"
+    },
+    {
+     "date": "2024-06-20",
+     "event": "Kas rollout with new production units",
+     "url": "https://avidbots.com/news/"
+    }
+   ],
+   "strengths": "Makes its own purpose-built cleaning robots and software line.",
+   "risks": "Small funding next to Chinese rivals. No recent round or revenue is public.",
+   "sources": [
+    {
+     "title": "Avidbots raises $23.6M in Series B",
+     "url": "https://www.avidbots.com/news/avidbots-news-avidbots-raises-23-6m-in-series-b-funding/",
+     "date": "2019-03"
+    },
+    {
+     "title": "Avidbots news page",
+     "url": "https://avidbots.com/news/",
+     "date": "2026-10-20"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "CMR Surgical",
+   "segment": "service",
+   "listed": false,
+   "ticker": null,
+   "hq": "Cambridge, United Kingdom",
+   "country": "GB",
+   "founded": null,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "UK maker of the Versius surgical robot. Stryker invested about $400 million in 2026 with an option to buy the rest.",
+   "products": [
+    {
+     "name": "Versius Plus",
+     "type": "surgical",
+     "launched": "2025",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://us.cmrsurgical.com/versius"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-10-15",
+     "event": "Stryker invested about $400 million and became US sales agent",
+     "url": "https://www.therobotreport.com/stryker-invests-400m-into-cmr-surgical"
+    },
+    {
+     "date": "2026-04-29",
+     "event": "Filed with FDA to add gynecology use",
+     "url": "https://us.cmrsurgical.com/news/cmr-surgical-submits-510k-application-to-us-fda-to-expand-versius-plus-into-gynecology"
+    },
+    {
+     "date": "2026-03-26",
+     "event": "Passed 45,000 patients treated and entered the US",
+     "url": "https://us.cmrsurgical.com/news/announces-45k-patients-treated-globally-as-robotic-assisted-surgery-company-makes-its-us-debut"
+    }
+   ],
+   "strengths": "Calls itself the second most used surgical robot platform (company claim). Stryker adds US sales reach.",
+   "risks": "US clearance started with gallbladder removal only. Intuitive dominates the market.",
+   "sources": [
+    {
+     "title": "CMR Surgical announces 45,000 patients treated",
+     "url": "https://us.cmrsurgical.com/news/announces-45k-patients-treated-globally-as-robotic-assisted-surgery-company-makes-its-us-debut",
+     "date": "2026-03-26"
+    },
+    {
+     "title": "Stryker invests $400M into CMR Surgical",
+     "url": "https://www.therobotreport.com/stryker-invests-400m-into-cmr-surgical",
+     "date": "2026-10-15"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Medicaroid",
+   "segment": "service",
+   "listed": false,
+   "ticker": null,
+   "hq": "Kobe, Japan",
+   "country": "JP",
+   "founded": 2013,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": 100,
+    "unit": "systems installed in Japan, over",
+    "year": 2026,
+    "source": {
+     "title": "Robotic-assisted surgery with hinotori (Kobe University Hospital)",
+     "url": "https://www.hosp.kobe-u.ac.jp/imcc/robotic-assisted-surgery-with-hinotori/",
+     "date": "2026"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Japanese maker of the hinotori surgical robot, a joint venture of Kawasaki Heavy Industries and Sysmex. Not listed itself.",
+   "products": [
+    {
+     "name": "hinotori",
+     "type": "surgical",
+     "launched": "2020",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.medicaroid.com/en/product/hinotori/"
+    }
+   ],
+   "technology": {
+    "actuators": "Arm technology from Kawasaki robots",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "Kobe University Hospital",
+     "what": "Uses hinotori for surgery",
+     "source": {
+      "title": "Robotic-assisted surgery with hinotori (Kobe University Hospital)",
+      "url": "https://www.hosp.kobe-u.ac.jp/imcc/robotic-assisted-surgery-with-hinotori/",
+      "date": "2026"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-07-10",
+     "event": "Received the CE mark for Europe",
+     "url": "https://www.medtechdive.com/news/medicaroid-wins-europes-ce-mark-for-hinotori-surgical-robot/824959/"
+    }
+   ],
+   "strengths": "First Japanese maker to get a surgical robot approved in Japan. Backed by Kawasaki and Sysmex.",
+   "risks": "No US approval. The company is still evaluating that market.",
+   "sources": [
+    {
+     "title": "Medicaroid wins Europe CE mark for Hinotori",
+     "url": "https://www.medtechdive.com/news/medicaroid-wins-europes-ce-mark-for-hinotori-surgical-robot/824959/",
+     "date": "2026-07-10"
+    },
+    {
+     "title": "Robotic-assisted surgery with hinotori (Kobe University Hospital)",
+     "url": "https://www.hosp.kobe-u.ac.jp/imcc/robotic-assisted-surgery-with-hinotori/",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Bear Robotics",
+   "segment": "service",
+   "listed": true,
+   "ticker": "KRX:066570",
+   "hq": "Redwood City, United States",
+   "country": "US",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "US maker of Servi restaurant robots. LG Electronics owns 51% since January 2025, so the ticker is LG's.",
+   "products": [
+    {
+     "name": "Servi Plus",
+     "type": "delivery",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 39.9,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.bearrobotics.ai/servi-plus"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2025-01-24",
+     "event": "LG took 51% and planned to merge its CLOi server robots into Bear",
+     "url": "https://www.lg.com/global/newsroom/news/corporate/lg-acquires-majority-stake-in-bear-robotics-to-bolster-robotics-capabilities/"
+    }
+   ],
+   "strengths": "LG gives manufacturing and sales scale.",
+   "risks": "Restaurant delivery robots face many low-cost Chinese rivals. No unit or revenue figures are public.",
+   "sources": [
+    {
+     "title": "LG acquires majority stake in Bear Robotics",
+     "url": "https://www.lg.com/global/newsroom/news/corporate/lg-acquires-majority-stake-in-bear-robotics-to-bolster-robotics-capabilities/",
+     "date": "2025-01-24"
+    },
+    {
+     "title": "Servi Plus page",
+     "url": "https://www.bearrobotics.ai/servi-plus",
+     "date": "2026"
+    },
+    {
+     "title": "LG takes majority stake in Bear Robotics (TechCrunch)",
+     "url": "https://techcrunch.com/2025/01/24/lg-electronics-takes-majority-stake-in-bear-robotics-reportedly-valuing-startup-at-600m",
+     "date": "2025-01-24"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "OrionStar Robotics",
+   "segment": "service",
+   "listed": true,
+   "ticker": "NYSE:CMCM",
+   "hq": "Beijing, China",
+   "country": "CN",
+   "founded": 2016,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese service robot maker controlled by Cheetah Mobile, founded by Fu Sheng. The ticker is Cheetah's.",
+   "products": [
+    {
+     "name": "CarryBot",
+     "type": "AMR",
+     "launched": "2024",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://en.orionstar.com/PressReleases.html"
+    },
+    {
+     "name": "Compact commercial cleaning robots",
+     "type": "service",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://en.orionstar.com/PressReleases.html"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-19",
+     "event": "Showed compact cleaning robots in Tokyo",
+     "url": "https://en.orionstar.com/PressReleases.html"
+    },
+    {
+     "date": "2026-12-04",
+     "event": "Cheetah robotics and others revenue rose 48.3% in Q3 to RMB 62.2 million",
+     "url": "https://www.kosmo.com.my/2026/12/04/cheetah-mobile-announces-third-quarter-2026-unaudited-consolidated-financial-results/"
+    }
+   ],
+   "strengths": "Parent reports fast growth in its robotics segment.",
+   "risks": "Small next to the leaders. Parent revenue fell in Q3 2026.",
+   "sources": [
+    {
+     "title": "OrionStar press releases",
+     "url": "https://en.orionstar.com/PressReleases.html",
+     "date": "2026-11-19"
+    },
+    {
+     "title": "Cheetah Mobile Q3 2026 results",
+     "url": "https://www.kosmo.com.my/2026/12/04/cheetah-mobile-announces-third-quarter-2026-unaudited-consolidated-financial-results/",
+     "date": "2026-12-04"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "SoftBank Robotics",
+   "segment": "service",
+   "listed": true,
+   "ticker": "TSE:9984",
+   "hq": "Tokyo, Japan",
+   "country": "JP",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "SoftBank Group's robotics arm, selling Whiz and partner-built cleaning robots. The ticker is SoftBank Group's.",
+   "products": [
+    {
+     "name": "Whiz",
+     "type": "service",
+     "launched": "2018",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://us.softbankrobotics.com/whiz"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "Whiz runs on BrainOS",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2018-11-19",
+     "event": "Launched Whiz after Pepper",
+     "url": "https://www.bloomberg.com/news/articles/2018-11-19/softbank-s-next-robot-after-pepper-skips-chit-chat-mops-floors"
+    }
+   ],
+   "strengths": "Acts as an integrator with cleaning services and several robot brands.",
+   "risks": "Resells and integrates partner hardware. No separate financials are public.",
+   "sources": [
+    {
+     "title": "SoftBank Robotics group page (SoftBank Corp.)",
+     "url": "https://www.softbank.jp/en/corp/group/sbr/",
+     "date": "2026"
+    },
+    {
+     "title": "Whiz product page",
+     "url": "https://us.softbankrobotics.com/whiz",
+     "date": "2026"
+    }
+   ],
+   "verify": "S",
+   "image": null
+  },
+  {
+   "name": "Knightscope",
+   "segment": "service",
+   "listed": true,
+   "ticker": "NASDAQ:KSCP",
+   "hq": "United States",
+   "country": "US",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 11300000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "whole company, robots and services",
+    "source": {
+     "title": "Knightscope reports 2025 results",
+     "url": "https://www.businesswire.com/news/home/20260330703849/en/",
+     "date": "2026-03-30"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "US security robot maker that now also sells guard services after buying Event Risk in 2026.",
+   "products": [
+    {
+     "name": "K5",
+     "type": "service",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.knightscope.com/products/k5"
+    },
+    {
+     "name": "K7",
+     "type": "service",
+     "launched": "2026",
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.morningstar.com/news/business-wire/20261112382771/knightscope-reports-third-quarter-revenue-up-177-year-over-year-to-87-million"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-12",
+     "event": "Q3 revenue $8.7 million, up 177%. Net loss $11.8 million",
+     "url": "https://www.morningstar.com/news/business-wire/20261112382771/knightscope-reports-third-quarter-revenue-up-177-year-over-year-to-87-million"
+    },
+    {
+     "date": "2026-03-30",
+     "event": "2025 revenue $11.3 million and net loss $33.8 million",
+     "url": "https://www.businesswire.com/news/home/20260330703849/en/"
+    },
+    {
+     "date": "2026-02-27",
+     "event": "Bought guard firm Event Risk",
+     "url": "https://www.businesswire.com/news/home/20260330703849/en/"
+    }
+   ],
+   "strengths": "Revenue jumped in 2026, about $23.7 million in nine months, mostly services.",
+   "risks": "Large losses and going concern risk. Much of the growth comes from the guard business, not robots.",
+   "sources": [
+    {
+     "title": "Knightscope reports 2025 results",
+     "url": "https://www.businesswire.com/news/home/20260330703849/en/",
+     "date": "2026-03-30"
+    },
+    {
+     "title": "Knightscope third quarter 2026 results",
+     "url": "https://www.morningstar.com/news/business-wire/20261112382771/knightscope-reports-third-quarter-revenue-up-177-year-over-year-to-87-million",
+     "date": "2026-11-12"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Mammotion",
+   "segment": "service",
+   "listed": false,
+   "ticker": null,
+   "hq": "Shenzhen, China",
+   "country": "CN",
+   "founded": 2016,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese maker of wire-free robot lawn mowers and pool cleaners. Private.",
+   "products": [
+    {
+     "name": "LUBA 4 AWD",
+     "type": "service",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://technode.global/prnasia/see-every-angle-finish-every-edge-mammotions-luba-4-awd-brings-a-gardeners-standard-to-robotic-mowing/"
+    },
+    {
+     "name": "Maston",
+     "type": "service",
+     "launched": "2026",
+     "status": "announced",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://androidguys.com/news/mammotion-tops-global-wire-free-robotic-mower-sales-debuts-commercial-maston-solution-at-ces-2026/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "RTK satellite positioning for wire-free mowing",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-09",
+     "event": "Launched LUBA 4 AWD at IFA",
+     "url": "https://technode.global/prnasia/see-every-angle-finish-every-edge-mammotions-luba-4-awd-brings-a-gardeners-standard-to-robotic-mowing/"
+    },
+    {
+     "date": "2026-01",
+     "event": "Showed the Maston commercial mower at CES",
+     "url": "https://androidguys.com/news/mammotion-tops-global-wire-free-robotic-mower-sales-debuts-commercial-maston-solution-at-ces-2026/"
+    }
+   ],
+   "strengths": "Says Frost & Sullivan ranks it first in wire-free robot mower sales (company claim). Over 750,000 customers in over 30 countries (company claim).",
+   "risks": "Crowded mower market. No revenue or recent funding is public.",
+   "sources": [
+    {
+     "title": "MAMMOTION LUBA 4 AWD launch",
+     "url": "https://technode.global/prnasia/see-every-angle-finish-every-edge-mammotions-luba-4-awd-brings-a-gardeners-standard-to-robotic-mowing/",
+     "date": "2026-09"
+    },
+    {
+     "title": "Mammotion at GARDEX (in Japanese)",
+     "url": "https://prtimes.jp/main/html/rd/p/000000002.000183827.html",
+     "date": "2026-09"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Diligent Robotics",
+   "segment": "service",
+   "listed": true,
+   "ticker": "NASDAQ:SERV",
+   "hq": "Austin, United States",
+   "country": "US",
+   "founded": 2017,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Maker of the Moxi hospital robot. Bought by Serve Robotics in 2026 and now its subsidiary.",
+   "products": [
+    {
+     "name": "Moxi",
+     "type": "service",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.diligentrobots.com/moxi"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "US hospitals",
+     "what": "Moxi in over 25 hospital sites (company claim)",
+     "source": {
+      "title": "Serve Robotics to acquire Diligent Robotics",
+      "url": "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-acquire-diligent-robotics-expanding-physical-ai",
+      "date": "2026-01-20"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-01-20",
+     "event": "Serve agreed to buy it for $29 million plus up to $5.3 million on milestones",
+     "url": "https://www.therobotreport.com/serve-robotics-acquires-diligent-robotics/"
+    }
+   ],
+   "strengths": "Over 1.25 million tasks done in hospitals (company claim).",
+   "risks": "Small footprint. Hospital rollout now depends on Serve's funding.",
+   "sources": [
+    {
+     "title": "Serve Robotics to acquire Diligent Robotics",
+     "url": "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-acquire-diligent-robotics-expanding-physical-ai",
+     "date": "2026-01-20"
+    },
+    {
+     "title": "Serve Robotics acquires Diligent Robotics",
+     "url": "https://www.therobotreport.com/serve-robotics-acquires-diligent-robotics/",
+     "date": "2026-01"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Distalmotion",
+   "segment": "service",
+   "listed": false,
+   "ticker": null,
+   "hq": "Epalinges, Switzerland",
+   "country": "CH",
+   "founded": 2012,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Swiss maker of the Dexter surgical robot, aimed at US outpatient surgery centres.",
+   "products": [
+    {
+     "name": "Dexter",
+     "type": "surgical",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.massdevice.com/distalmotion-fda-nod-dexter-surgical-robot/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-10-26",
+     "event": "Took a loan facility of up to $70 million",
+     "url": "https://www.massdevice.com/distalmotion-secures-70m-loan-facility-for-asc-robotics-push/"
+    },
+    {
+     "date": "2026-06",
+     "event": "FDA cleared more gynecology procedures",
+     "url": "https://www.massdevice.com/distalmotion-fda-expanded-gynecology-indications-dexter/"
+    },
+    {
+     "date": "2026-01",
+     "event": "J&J's venture arm invested",
+     "url": "https://www.bioworld.com/articles/727832-distalmotion-secures-investment-from-j-and-j-for-dexter"
+    },
+    {
+     "date": "2025-11",
+     "event": "Raised $150 million Series G",
+     "url": "https://www.therobotreport.com/distalmotion-raises-150m-accelerate-u-s-dexter-surgical-robot-adoption/"
+    }
+   ],
+   "strengths": "Has FDA clearance for hernia and gynecology use and backing from J&J.",
+   "risks": "Early in US adoption against Intuitive. No installed base figure is public.",
+   "sources": [
+    {
+     "title": "Distalmotion raises $150M",
+     "url": "https://www.therobotreport.com/distalmotion-raises-150m-accelerate-u-s-dexter-surgical-robot-adoption/",
+     "date": "2025-11"
+    },
+    {
+     "title": "Distalmotion secures investment from J&J",
+     "url": "https://www.bioworld.com/articles/727832-distalmotion-secures-investment-from-j-and-j-for-dexter",
+     "date": "2026-01"
+    },
+    {
+     "title": "Distalmotion secures $70M loan facility",
+     "url": "https://www.massdevice.com/distalmotion-secures-70m-loan-facility-for-asc-robotics-push/",
+     "date": "2026-10-26"
+    },
+    {
+     "title": "Distalmotion FDA clearance for gynecology",
+     "url": "https://www.massdevice.com/distalmotion-fda-expanded-gynecology-indications-dexter/",
+     "date": "2026-06"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  }
+ ]
+}
