@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17",
+ "as_of": "2026-12-23",
  "lede": "How robot-learning data is put together: where it comes from, how a dataset is laid out on disk, which formats carry it, how datasets and policies are measured, and which robots record it. Counts come from our private census of companies and datasets and from a structure scan of Hugging Face. Names are shared on request.",
  "layers": [
   {
