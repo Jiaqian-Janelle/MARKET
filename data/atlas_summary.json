@@ -86,32 +86,32 @@
     "rows": [
      {
       "k": "Real-robot",
-      "v": "205",
+      "v": "490",
       "pct": 100,
       "hi": true
      },
      {
       "k": "Simulation",
-      "v": "126",
-      "pct": 61,
+      "v": "133",
+      "pct": 27,
       "hi": false
      },
      {
       "k": "Egocentric video",
-      "v": "101",
-      "pct": 49,
+      "v": "102",
+      "pct": 21,
       "hi": false
      },
      {
       "k": "Handheld and wearable",
-      "v": "40",
-      "pct": 20,
+      "v": "43",
+      "pct": 9,
       "hi": false
      },
      {
       "k": "Mixed",
       "v": "5",
-      "pct": 2,
+      "pct": 1,
       "hi": false
      }
     ]

@@ -119672,7 +119672,7 @@
 ]
 ],
 "rdoverview": {
-"as_of": "2026-12-17",
+"as_of": "2026-12-23",
 "lede": "How robot-learning data is put together: where it comes from, how a dataset is laid out on disk, which formats carry it, how datasets and policies are measured, and which robots record it. Counts come from our private census of companies and datasets and from a structure scan of Hugging Face. Names are shared on request.",
 "layers": [
 {
@@ -120114,37 +120114,43 @@ null
 ]
 ],
 "counts": {
-"as_of": "2026-12-17",
+"as_of": "2026-12-23",
 "datasets": 883,
 "distinct_datasets": 780,
 "companies": 676,
 "robots": 78,
-"hours": null,
-"hours_note": "Hours are being deduplicated and checked against primary sources. Pooled datasets that repeat other datasets are counted once. Totals are published after that check.",
+"hours": 1689039,
+"hours_note": "Hours are counted once per distinct dataset, with annotation layers and pooled sets that repeat other datasets left out. They are mostly author or company figures, and one reported figure of one million hours of egocentric video makes up 59% of the total, so robot-recorded teleoperation is about 38,500 hours. 285 datasets without a stated source were placed by rule from their metadata on 23 Dec and are being confirmed in the audit.",
 "layers": [
 {
 "key": "real",
-"n": 205
+"n": 490,
+"h": 38547
 },
 {
 "key": "handheld",
-"n": 40
+"n": 43,
+"h": 101473
 },
 {
 "key": "sim",
-"n": 126
+"n": 133,
+"h": 31955
 },
 {
 "key": "ego",
-"n": 101
+"n": 102,
+"h": 1480998
 },
 {
 "key": "mixed",
-"n": 5
+"n": 5,
+"h": 35000
 },
 {
 "key": "unclassified",
-"n": 303
+"n": 7,
+"h": 1066
 }
 ],
 "scan": {
