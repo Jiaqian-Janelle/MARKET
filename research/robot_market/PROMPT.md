@@ -55,6 +55,19 @@ Rules: every number has a dated source. Plain English, short sentences, NO semic
 except a founder or CEO when it is the company's public fact. strengths and risks are one or two sentences each, from
 the sources, not opinion.
 
+## Images (one per company, on its flagship product)
+The page shows a photo on each card, so images must be ones we are allowed to show:
+1. First choice: Wikimedia Commons. Find the product or company robot on commons.wikimedia.org, check the licence on
+   the file page (CC0, public domain, CC BY or CC BY-SA only, not "fair use" or non-commercial), and record the
+   author for the credit line.
+2. Second choice: the company's own press or media kit page, only if that page says the images may be used by the
+   press or the public. Record that page as the licence source.
+3. Otherwise no image. Never take a picture from news sites, shops, social media or search results.
+Download the chosen file, resize it to at most 640 px wide (sips -Z 640 on the Mac), save it as
+assets/robots/<company-id>.jpg (or .png), and add to the company record:
+`"image": {"file": "assets/robots/<id>.jpg", "page": "<file or press page url>", "licence": "CC BY-SA 4.0 | CC BY 4.0 | CC0 | public domain | press kit", "credit": "<author or company>", "product": "<which product it shows>"}`
+Use `"image": null` when there is none. Keep each file under 200 KB.
+
 ## Finish
 1. `python3 research/robot_market/validate.py` must pass with 0 errors (fix and rerun).
 2. Commit "data: robot market cards <date>" and push to main.

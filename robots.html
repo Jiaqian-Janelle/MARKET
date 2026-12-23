@@ -30,7 +30,7 @@ input[type=search]{font:inherit;font-size:12px;color:var(--ink);background:var(-
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media (max-width:860px){.cols{grid-template-columns:1fr}}
 .colh{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin:8px 0 6px;display:flex;justify-content:space-between}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;cursor:pointer;display:flex;flex-direction:column;gap:6px;min-width:0;text-align:left;font:inherit;color:inherit}
 .card:hover,.card:focus-visible{border-color:#2f4256;outline:none;background:#0d1520}
 .ct{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
@@ -58,6 +58,17 @@ table{border-collapse:collapse;width:100%;font-size:12px}th,td{padding:6px 9px;b
 th{color:var(--mut);font-weight:600;font-size:11px;background:var(--panel2);white-space:nowrap}td.n{font-family:var(--mono);text-align:right;white-space:nowrap}
 dl.tech{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 12px;margin:0}dl.tech dt{color:var(--mut)}dl.tech dd{margin:0}
 @media (max-width:560px){dl.tech{grid-template-columns:1fr}dl.tech dt{margin-top:6px}}
+.card{padding:0;overflow:hidden}
+.ph{position:relative;aspect-ratio:4/3;max-width:100%;background:radial-gradient(120% 90% at 50% 0%,#16263a,#0a1220 70%);display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
+.ph img{width:100%;height:100%;object-fit:contain;padding:10px;display:block}
+.ph svg{width:46%;height:auto;opacity:.35}
+.ph .badge{position:absolute;top:10px;right:10px;background:#05080ccc;backdrop-filter:blur(4px)}
+.ph .rank{position:absolute;top:10px;left:10px;background:#05080ccc;border:1px solid var(--line);border-radius:999px;padding:1px 8px;color:var(--ink)}
+.ph .cr{position:absolute;bottom:4px;right:8px;font-size:9px;color:#8aa0b4cc;max-width:90%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cb{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px}
+.hero{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:16px;align-items:start}
+.hero .ph{border:1px solid var(--line);border-radius:10px}
+@media (max-width:640px){.hero{grid-template-columns:1fr}}
 a{color:var(--acc)}
 .src{font-size:11px;color:var(--mut)}.src a{word-break:break-word}
 .note{color:var(--mut);font-size:12px}
@@ -84,6 +95,11 @@ const num=v=>v==null?'—':(+v).toLocaleString('en-US');
 const pct=v=>v==null?'—':(v*100).toFixed(v<0.1?1:0)+'%';
 const val=o=>o&&typeof o==='object'?o.value:null;
 const srcl=s=>s&&s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||new URL(s.url).hostname)}</a>${s.date?' · '+esc(s.date):''}`:'';
+const ICON={humanoid:'<svg viewBox="0 0 64 96" fill="#9fb3c8"><circle cx="32" cy="10" r="8"/><rect x="20" y="21" width="24" height="32" rx="6"/><rect x="8" y="23" width="9" height="28" rx="4"/><rect x="47" y="23" width="9" height="28" rx="4"/><rect x="21" y="55" width="9" height="36" rx="4"/><rect x="34" y="55" width="9" height="36" rx="4"/></svg>',
+ industrial_arm:'<svg viewBox="0 0 96 96" fill="#9fb3c8"><rect x="14" y="80" width="40" height="10" rx="3"/><rect x="28" y="56" width="12" height="26" rx="4"/><rect x="30" y="30" width="44" height="11" rx="5" transform="rotate(-30 34 50)"/><circle cx="34" cy="54" r="8"/><circle cx="70" cy="30" r="6"/><rect x="72" y="32" width="6" height="16" rx="2"/></svg>',
+ mobile:'<svg viewBox="0 0 96 72" fill="#9fb3c8"><rect x="12" y="20" width="72" height="30" rx="8"/><circle cx="26" cy="56" r="8"/><circle cx="70" cy="56" r="8"/><rect x="40" y="8" width="16" height="12" rx="3"/></svg>',
+ service:'<svg viewBox="0 0 96 96" fill="#9fb3c8"><circle cx="48" cy="56" r="30"/><circle cx="48" cy="56" r="10" fill="#0a1220"/><rect x="44" y="10" width="8" height="18" rx="3"/></svg>'};
+const photo=(c,big)=>{const im=c.image;return `<div class="ph">${im&&im.file?`<img src="${esc(im.file)}" alt="${esc(im.product||c.name)}" loading="lazy" onerror="this.replaceWith(document.createRange().createContextualFragment(ICON['${c.segment}']||''))">`:(ICON[c.segment]||'')}${im&&im.credit?`<span class="cr">${big?'':'© '}${esc(im.credit)}${big?' · '+esc(im.licence):''}</span>`:''}${big?'':''}</div>`};
 let D=null,st={seg:null,mode:'split',sort:'share',q:''};
 try{const h=location.hash.slice(1);if(SEGN[h])st.seg=h;}catch(e){}
 function score(c){const s=st.sort;if(s==='share')return val(c.share)??-1;if(s==='revenue')return val(c.revenue)??-1;if(s==='shipments')return val(c.shipments)??-1;if(s==='funding')return val(c.valuation)??val(c.funding_total)??-1;return 0}
@@ -92,9 +108,9 @@ function list(){const q=st.q.toLowerCase();let L=D.companies.filter(c=>c.segment
 function card(c,i,maxShare){const p=(c.products||[])[0]||{},sp=p.specs||{};
  const chips=[sp.height_m&&sp.height_m+' m',sp.dof&&sp.dof+' DoF',sp.hand_dof&&sp.hand_dof+' DoF hand',sp.payload_kg&&sp.payload_kg+' kg payload',sp.reach_m&&sp.reach_m+' m reach',sp.battery_h&&sp.battery_h+' h battery',p.price_usd&&money(p.price_usd)].filter(Boolean);
  const sh=val(c.share),alt=val(c.revenue)!=null?['revenue',money(val(c.revenue))+(c.revenue.year?' · '+c.revenue.year:'')]:val(c.shipments)!=null?['shipped',num(val(c.shipments))+(c.shipments.year?' · '+c.shipments.year:'')]:val(c.valuation)!=null?['valuation',money(val(c.valuation))]:val(c.funding_total)!=null?['raised',money(val(c.funding_total))]:null;
- return `<button class="card" data-n="${esc(c.name)}"><div class="ct"><div><span class="rank">#${i+1}</span> <span class="cn">${esc(c.name)}</span><div class="meta">${esc(c.hq||c.country||'')}${c.founded?' · '+c.founded:''}</div></div><span class="badge ${c.listed?'l':'s'}">${c.listed?esc(c.ticker||'listed'):esc(c.stage||'startup')}</span></div>`
+ return `<button class="card" data-n="${esc(c.name)}">${photo(c).replace('<div class="ph">',`<div class="ph"><span class="rank">#${i+1}</span><span class="badge ${c.listed?'l':'s'}">${c.listed?esc(c.ticker||'listed'):esc(c.stage||'startup')}</span>`)}<div class="cb"><div><span class="cn">${esc(c.name)}</span><div class="meta">${esc(c.hq||c.country||'')}${c.founded?' · '+c.founded:''}</div></div>`
   +(sh!=null?`<div class="sh"><span class="t"><i style="width:${Math.max(2,sh/maxShare*100)}%"></i></span><span>${pct(sh)}</span></div>`:alt?`<div class="pr">${alt[0]} <b>${esc(alt[1])}</b></div>`:'')
-  +`<div class="ol">${esc(c.one_line)}</div>`+(p.name?`<div class="pr">Flagship <b>${esc(p.name)}</b>${p.status?' · '+esc(p.status):''}</div>`:'')+(chips.length?`<div class="chips">${chips.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:'')+'</button>'}
+  +`<div class="ol">${esc(c.one_line)}</div>`+(p.name?`<div class="pr">Flagship <b>${esc(p.name)}</b>${p.status?' · '+esc(p.status):''}</div>`:'')+(chips.length?`<div class="chips">${chips.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:'')+'</div></button>'}
 function render(){const L=list(),seg=D.segments.find(s=>s.key===st.seg)||{};const mx=Math.max(...L.map(c=>val(c.share)||0),0.0001);
  document.querySelectorAll('#seg button').forEach(b=>b.classList.toggle('on',b.dataset.k===st.seg));document.querySelectorAll('#mode button').forEach(b=>b.classList.toggle('on',b.dataset.k===st.mode));
  const sc=L.filter(c=>val(c.share)!=null).sort((a,b)=>val(b.share)-val(a.share)).slice(0,10),rest=Math.max(0,1-sc.reduce((a,c)=>a+val(c.share),0));
@@ -110,7 +126,7 @@ function open(n){const c=D.companies.find(x=>x.name===n);if(!c)return;const T=c.
  const F=[['Market share',val(c.share)!=null?pct(val(c.share))+' of '+(c.share.unit||''):'—',c.share&&c.share.source],['Revenue',val(c.revenue)!=null?money(val(c.revenue))+' · '+(c.revenue.year||'')+(c.revenue.scope?' · '+c.revenue.scope:''):'—',c.revenue&&c.revenue.source],['Shipments',val(c.shipments)!=null?num(val(c.shipments))+' '+(c.shipments.unit||'')+' · '+(c.shipments.year||''):'—',c.shipments&&c.shipments.source],
   [c.listed?'Market value':'Valuation',val(c.valuation)!=null?money(val(c.valuation))+(c.valuation.date?' · '+c.valuation.date:''):'—',c.valuation&&c.valuation.source],['Funding raised',val(c.funding_total)!=null?money(val(c.funding_total)):'—',c.funding_total&&c.funding_total.source]];
  const P=c.products||[];
- let h=`<p class="ol" style="font-size:13px">${esc(c.one_line)}</p><div class="facts">${F.map(([k,v,s])=>`<div><b>${esc(v)}</b><span>${esc(k)}${s&&s.url?` · <a href="${esc(s.url)}" target="_blank" rel="noopener">source</a>`:''}</span></div>`).join('')}</div>`;
+ let h=`<div class="hero">${photo(c,true)}<div><p class="ol" style="font-size:13px;margin-top:0">${esc(c.one_line)}</p>${c.image&&c.image.page?`<p class="src">Image: <a href="${esc(c.image.page)}" target="_blank" rel="noopener">${esc(c.image.product||'source')}</a> · ${esc(c.image.credit)} · ${esc(c.image.licence)}</p>`:''}</div></div><div class="facts">${F.map(([k,v,s])=>`<div><b>${esc(v)}</b><span>${esc(k)}${s&&s.url?` · <a href="${esc(s.url)}" target="_blank" rel="noopener">source</a>`:''}</span></div>`).join('')}</div>`;
  if(P.length)h+=`<div class="lab">Products</div><div class="tw"><table><tr><th>Product</th><th>Type</th><th>Status</th><th>Launched</th><th>Height</th><th>DoF</th><th>Hand DoF</th><th>Payload</th><th>Reach</th><th>Speed</th><th>Battery</th><th>Price</th></tr>${P.map(p=>{const s=p.specs||{};return `<tr><td>${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a>`:esc(p.name)}</td><td>${esc(p.type)}</td><td>${esc(p.status)}</td><td class="n">${esc(p.launched)}</td><td class="n">${s.height_m??'—'}</td><td class="n">${s.dof??'—'}</td><td class="n">${s.hand_dof??'—'}</td><td class="n">${s.payload_kg!=null?s.payload_kg+' kg':'—'}</td><td class="n">${s.reach_m!=null?s.reach_m+' m':'—'}</td><td class="n">${s.speed_mps!=null?s.speed_mps+' m/s':'—'}</td><td class="n">${s.battery_h!=null?s.battery_h+' h':'—'}</td><td class="n">${p.price_usd!=null?(p.price_source&&p.price_source.url?`<a href="${esc(p.price_source.url)}" target="_blank" rel="noopener">${money(p.price_usd)}</a>`:money(p.price_usd)):'—'}</td></tr>`}).join('')}</table></div>`;
  const TK=[['Actuators',T.actuators],['Hands',T.hands],['Perception',T.perception],['Compute',T.compute],['Software',T.software],['AI model',T.ai_model],['Made in house',T.in_house],['Note',T.note]].filter(([,v])=>v);
  if(TK.length)h+=`<div class="lab">Technology</div><dl class="tech">${TK.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`;
