@@ -90,6 +90,16 @@ function renderDataOverview() {
     + `<dl class="dv-gl"><dt>Gives</dt><dd>${esc(l.gives)}</dd><dt>Missing</dt><dd>${esc(l.lacks)}</dd>${l.eg && l.eg !== '—' ? `<dt>Known examples</dt><dd>${esc(l.eg)}</dd>` : ''}</dl></div>`; }).join('');
   const bars = (rows, tot) => { const m = Math.max(...rows.map(r => r[1]), 1); return `<div class="bars">${rows.map(([k, n]) => `<div class="mbar"><span class="bl">${esc(k)}</span><span class="bt"><i style="width:${n / m * 100}%"></i></span><span class="bv">${n.toLocaleString('en-US')}${tot ? ` · ${Math.round(n / tot * 100)}%` : ''}</span></div>`).join('')}</div>`; };
   const lr = SC.formats ? SC.formats[0][1] : 0;
+  const G = O.generalization, GR = O.growth;
+  if (G && $('#dv-gen')) {
+    const AX = { scenes: 'Scenes', objects: 'Objects', tasks: 'Tasks', embodiments: 'Robots and hands', viewpoints: 'Camera viewpoints', lighting_clutter: 'Lighting and clutter', language: 'Language variety', operators: 'Operators' };
+    const sc = [['3 · transfer measured', G.by_score['3']], ['2 · tested in unseen conditions', G.by_score['2']], ['1 · varied, never tested', G.by_score['1']], ['0 · one setting', G.by_score['0']], ['not enough information', G.by_score['null']]];
+    const ax = Object.entries(G.axis_coverage || {}).sort((a, b) => b[1] - a[1]).map(([k, v]) => [AX[k] || k, Math.round(v * G.in_scope)]);
+    const yr = GR ? Object.entries(GR.by_release_year).filter(([k]) => /^\d{4}$/.test(k) && +k >= 2020) : [];
+    $('#dv-gen').innerHTML = `<h3 class="dv-h3">Generalization · ${esc(G.in_scope)} most used or largest datasets</h3><p class="note dv-src">${esc(G.note)} ${esc(G.held_out_splits)} provide held-out splits and ${esc(G.with_transfer_evidence)} have any published test of transfer.</p>`
+      + `<div class="dv-scan-g"><div><h3 class="dv-h3">Score</h3>${bars(sc, G.in_scope)}</div><div><h3 class="dv-h3">Which kinds of variation are recorded</h3>${bars(ax, G.in_scope)}</div></div>`
+      + (yr.length ? `<h3 class="dv-h3">New datasets per year</h3>${bars(yr)}<p class="note">${esc(GR.note)}</p>` : '');
+  }
   $('#dv-scan').innerHTML = SC.repos ? `<div class="dv-scan-h"><b>Measured on Hugging Face</b><span class="note">${esc(SC.repos.toLocaleString('en-US'))} dataset repos · ${esc(SC.readable.toLocaleString('en-US'))} readable · ${esc(SC.gated)} gated · ${esc(SC.method)}</span></div>`
     + `<div class="dv-scan-g"><div><h3 class="dv-h3">Format of readable repos</h3>${bars(SC.formats, SC.readable)}</div><div><h3 class="dv-h3">LeRobot version</h3>${bars(SC.lerobot_versions, lr)}<h3 class="dv-h3">Robot type declared, top 10</h3>${bars(SC.robot_types, lr)}<p class="note">${esc(SC.no_robot_type.toLocaleString('en-US'))} LeRobot repos declare no robot type.</p></div></div>` : '';
   $('#dv-tree').innerHTML = O.structure.levels.map(([k, d], i) => `<div class="dv-lv" style="margin-left:${i * 18}px"><b>${esc(k)}</b><span>${esc(d)}</span></div>`).join('');

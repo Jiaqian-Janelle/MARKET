@@ -498,3 +498,4 @@ header.bar .wrap{flex-wrap:nowrap}
 .dv-scan .mbar{grid-template-columns:minmax(0,190px) minmax(40px,1fr) 92px}
 .dv-scan .bv{white-space:nowrap;text-align:right}
 .dv-scan-g>div{min-width:0}
+.dv-gen .mbar{grid-template-columns:minmax(0,210px) minmax(40px,1fr) 92px}.dv-gen{margin-top:18px}
