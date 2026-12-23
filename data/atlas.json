@@ -120269,69 +120269,6 @@ null
 "as_of": "2026-12-23",
 "new_7d": 0,
 "total": 0
-},
-"audit": {
-"as_of": "2026-12-23",
-"cards": 469,
-"evidence_rows": 26677,
-"sections": [
-{
-"id": "T1",
-"name": "New datasets",
-"scope": "screen candidate datasets from curated lists and build an audit card for each new one",
-"done": 300,
-"total": 5927,
-"unit": "candidates screened"
-},
-{
-"id": "T2",
-"name": "Gaps in cards",
-"scope": "fill values the first pass could not find, files first, then documentation",
-"done": 0,
-"total": 2186,
-"unit": "values filled"
-},
-{
-"id": "T3",
-"name": "Environment and layout",
-"scope": "kind of place, scenes, layout, objects, initial-state distribution, resets",
-"done": 91,
-"total": 469,
-"unit": "records audited"
-},
-{
-"id": "T4",
-"name": "Hardware and viewpoints",
-"scope": "robots, cameras and their placement, calibration released or not",
-"done": 91,
-"total": 469,
-"unit": "records audited"
-},
-{
-"id": "T5",
-"name": "Simulation engines",
-"scope": "physics engine behind each simulated dataset, with version and licence",
-"done": 117,
-"total": 163,
-"unit": "simulated records with an engine named"
-},
-{
-"id": "T6",
-"name": "Hardware documentation",
-"scope": "joints, sensors, communication and control, price and market share of robot hardware makers",
-"done": 0,
-"total": 132,
-"unit": "companies audited"
-},
-{
-"id": "T7",
-"name": "Data companies",
-"scope": "data factories, teleoperation, annotation and marketplaces",
-"done": 0,
-"total": 676,
-"unit": "companies audited"
-}
-]
 }
 }
 }
