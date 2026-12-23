@@ -32,6 +32,8 @@ def finra(st, days=20):
         key = d.isoformat()
         if key in done and done[key].get('ok') and not done[key].get('recheck'):
             continue
+        if key in ('2026-11-26', '2026-12-25', '2027-01-01', '2027-01-18'):  # NYSE holidays: no file
+            continue
         url = f'https://cdn.finra.org/equity/regsho/daily/CNMSshvol{d:%Y%m%d}.txt'
         b, rec = A.fetch('finra_shvol', url, f'CNMSshvol{d:%Y%m%d}', keep=False)
         if not b:

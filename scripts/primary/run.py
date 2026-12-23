@@ -20,8 +20,8 @@ def rate(ok, n):
     return round(ok / n, 4) if n else None
 
 
-def check(name, ok, n, what, examples=()):
-    return dict(name=name, passed=int(ok), total=int(n), rate=rate(ok, n), what=what, examples=list(examples)[:5])
+def check(name, ok, n, what, examples=(), kind='integrity'):
+    return dict(name=name, passed=int(ok), total=int(n), rate=rate(ok, n), what=what, examples=list(examples)[:5], kind=kind)
 
 
 def form4_checks():
@@ -44,7 +44,7 @@ def form4_checks():
     ok = n = 0; bad = []
     by = {}
     for r in rows:
-        by.setdefault((r['accession'], r.get('security'), r.get('direct')), []).append(r)
+        by.setdefault((r['accession'], r.get('security'), r.get('direct'), r.get('nature')), []).append(r)
     for g in by.values():
         g.sort(key=lambda r: r['seq'])
         for a, b in zip(g, g[1:]):
@@ -56,7 +56,7 @@ def form4_checks():
                 ok += 1
             else:
                 bad.append(b['url'])
-    C.append(check('Holdings arithmetic adds up', ok, n, 'Shares owned after each trade equal the previous balance plus or minus the shares traded.', bad))
+    C.append(check('Holdings arithmetic adds up', ok, n, 'Shares owned after each trade equal the previous balance plus or minus the shares traded. Filers sometimes list trades out of order or report one end-of-day balance, so a miss is a flag about the filing, not about our parsing.', bad, kind='flag'))
     lag = [bdays(r['date'], r['filed']) for r in rows if r.get('date') and r['date'] <= r['filed'] and r['form'] == '4']
     late = sum(l > 2 for l in lag)
     beh = dict(transactions=len(rows), filings=len({r['accession'] for r in rows}), issuers=len({r['symbol'] for r in rows}),
@@ -96,14 +96,17 @@ def formd_checks():
     agree = [c for c in cmp_ if 0.75 <= c['ratio'] <= 1.33]
     C.append(check('Form D amount agrees with the Atlas round (within 25%)', len(agree), len(cmp_),
                    'Cross-check of a news-sourced round size against the company\'s own filing. A mismatch can be a different round or tranche, so it is a flag for review, not an error.',
-                   [c['url'] for c in cmp_ if c not in agree]))
+                   [c['url'] for c in cmp_ if c not in agree], kind='flag'))
     sample = [dict(filed=r['filed'], company=r['company'], form=r['form'], offering=r.get('offering_raw'), sold=r.get('sold'), investors=r.get('investors'),
                    first_sale=r.get('first_sale'), industry=r.get('industry'), url=r['url'], sha256=r['sha256'][:12]) for r in sorted(rows, key=lambda r: r['filed'], reverse=True)[:25]]
     return C, dict(filings=len(rows), companies=len({r['company'] for r in rows}), compared=cmp_), sample
 
 
 def finra_checks(st):
-    days = {k: v for k, v in st.get('finra_days', {}).items()}
+    HOL = {'2026-01-01', '2026-01-19', '2026-02-16', '2026-04-03', '2026-05-25', '2026-06-19', '2026-07-03', '2026-09-07', '2026-11-26', '2026-12-25',
+           '2027-01-01', '2027-01-18', '2027-02-15', '2027-03-26', '2027-05-31', '2027-06-18', '2027-07-05', '2027-09-06', '2027-11-25', '2027-12-24'}
+    cutoff = (A.now() - dt.timedelta(hours=23)).date().isoformat()  # FINRA posts by 6pm ET, so today's file may not exist yet
+    days = {k: v for k, v in st.get('finra_days', {}).items() if k not in HOL and (v.get('ok') or k < cutoff)}
     got = [v for v in days.values() if v.get('ok')]
     C = [check('File published for each weekday', len(got), len(days), 'A missing weekday is either a market holiday or a gap. FINRA posts by 6pm ET.',
                [v.get('url') for v in days.values() if not v.get('ok')]),
@@ -140,7 +143,7 @@ def treasury_checks(st, fred):
 
 
 def status(checks, fresh):
-    rates = [c['rate'] for c in checks if c['rate'] is not None]
+    rates = [c['rate'] for c in checks if c['rate'] is not None and c.get('kind') != 'flag']
     if not rates or not fresh:
         return 'red' if not rates else 'amber'
     return 'green' if min(rates) >= 0.99 else 'amber'

@@ -109,7 +109,8 @@ def parse_form4(xb, meta):
                         price=num(x(t, 'transactionAmounts/transactionPricePerShare')),
                         ad=x(t, 'transactionAmounts/transactionAcquiredDisposedCode'),
                         after=num(x(t, 'postTransactionAmounts/sharesOwnedFollowingTransaction')),
-                        direct=x(t, 'ownershipNature/directOrIndirectOwnership')))
+                        direct=x(t, 'ownershipNature/directOrIndirectOwnership'),
+                        nature=x(t, 'ownershipNature/natureOfOwnership')))
     return out
 
 
@@ -126,35 +127,29 @@ def form_d(st, backfill_days=30):
     day = dt.date.fromisoformat(last) + dt.timedelta(days=1) if last else (A.now() - dt.timedelta(days=backfill_days)).date()
     today = A.now().date()
     rows, days, scanned = [], 0, 0
-    while day < today:
+    from edgar import efts_rows  # SEC stopped the daily form index after 4 Dec 2026, so read Form D from full-text search
+    ua = A.UA
+    while day < today - dt.timedelta(days=0):
         if day.weekday() < 5:
-            q = (day.month - 1) // 3 + 1
-            b, rec = A.fetch('sec_index', f'https://www.sec.gov/Archives/edgar/daily-index/{day.year}/QTR{q}/form.{day:%Y%m%d}.idx', f'form.{day:%Y%m%d}', keep=False)
-            if b is None and rec.get('status') not in (404,):
-                break  # not published yet or blocked: resume next run
-            if b:
-                days += 1
-                for line in b.decode('latin-1').splitlines():
-                    if not (line.startswith('D ') or line.startswith('D/A ')):
-                        continue
-                    scanned += 1
-                    m = re.match(r'^(D/A|D)\s+(.+?)\s{2,}(\d+)\s+(\d{4}-?\d{2}-?\d{2})\s+(\S+)\s*$', line)
-                    if not m:
-                        continue
-                    form, filer, cik, fdate, path = m.groups()
-                    c = private.get(norm(filer))
-                    if not c:
-                        continue
-                    acc = path.split('/')[-1].replace('.txt', '')
-                    url = f'https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace("-", "")}/primary_doc.xml'
-                    xb, r2 = A.fetch('sec_formd', url, acc, keep=False)  # tier 2
-                    if not xb:
-                        continue
-                    try:
-                        rows.append(parse_form_d(xb, dict(id=acc, accession=acc, form=form, filer=filer, cik=int(cik), filed=day.isoformat(), url=url,
-                                                          sha256=r2['sha256'], company=c['name'], atlas_round=c.get('round'), segment=c.get('group'))))
-                    except ET.ParseError:
-                        pass
+            found = efts_rows(day, {'D', 'D/A'}, ua)
+            if found is None:
+                break  # search unavailable: resume from this day next run
+            days += 1
+            for f in found:
+                scanned += 1
+                c = private.get(norm(f['name']))
+                if not c:
+                    continue
+                acc = f['file'].split('/')[-1].replace('.txt', '')
+                url = f"https://www.sec.gov/Archives/edgar/data/{int(f['cik'])}/{acc.replace('-', '')}/primary_doc.xml"
+                xb, r2 = A.fetch('sec_formd', url, acc, keep=False)  # tier 2
+                if not xb:
+                    continue
+                try:
+                    rows.append(parse_form_d(xb, dict(id=acc, accession=acc, form=f['form'], filer=f['name'], cik=int(f['cik']), filed=day.isoformat(), url=url,
+                                                      sha256=r2['sha256'], company=c['name'], atlas_round=c.get('round'), segment=c.get('group'))))
+                except ET.ParseError:
+                    pass
         st['formd_last'] = day.isoformat()
         day += dt.timedelta(days=1)
     added = A.append_jsonl('formd.jsonl', rows, 'id')
