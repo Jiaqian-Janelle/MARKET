@@ -447,7 +447,7 @@
   "companies": 676,
   "robots": 78,
   "hours": 1679647,
-  "hours_note": "Hours are counted once per distinct dataset, with annotation layers and pooled sets that repeat other datasets left out. Most hours are author or company figures, and a single reported figure of one million hours of egocentric video makes up 60% of the total, so robot-recorded teleoperation is about 36,700 hours. On 23 Dec every source layer was checked against the dataset card or paper, and the hours of the 121 largest or self-reported datasets were checked at source for whether they are actually released.",
+  "hours_note": "Hours are counted once per distinct dataset, with annotation layers and pooled sets that repeat other datasets left out. Most hours are author or company figures, and a single reported figure of one million hours of egocentric video makes up 60% of the total, so robot-recorded teleoperation is about 36,700 hours. On 23 Dec the 296 source layers that had been placed by rule were checked against the dataset card or paper, and the hours of the 121 largest or self-reported datasets were checked at source for whether they are actually released.",
   "layers": [
    {
     "key": "real",
