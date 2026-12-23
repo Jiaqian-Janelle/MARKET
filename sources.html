@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data sources · Physical AI Atlas</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/jetbrains-mono@5/index.css">
+<style>
+:root{--bg:#05080c;--panel:#0b1119;--panel2:#0e1621;--line:#18232f;--ink:#e7eef6;--mut:#7a8ea3;--up:#34d399;--dn:#f87171;--amb:#f59e0b;--acc:#38bdf8;
+ --sans:'Inter Variable',Inter,system-ui,sans-serif;--mono:'JetBrains Mono Variable','JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:13px;line-height:1.55}
+.wrap{max-width:1180px;margin:0 auto;padding:18px max(16px,env(safe-area-inset-right,0px)) 40px max(16px,env(safe-area-inset-left,0px))}
+header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:11px}
+.logo{font-weight:800;letter-spacing:.16em;font-size:14px}.logo b{color:var(--up)}
+header a{color:var(--mut);text-decoration:none;font-size:12px;font-weight:600}header a:hover{color:var(--ink)}
+h1{font-size:22px;margin:22px 0 4px;text-wrap:balance}
+.lede{color:#c4d2e0;max-width:780px;margin:0 0 16px}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:12px 0 18px}
+.tiers div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.tiers b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:3px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin:14px 0;overflow:hidden}
+.card h2{font-size:15px;margin:0;padding:12px 14px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}.green{background:var(--up)}.amber{background:var(--amb)}.red{background:var(--dn)}
+.meta{color:var(--mut);font-size:12px;font-weight:500}
+.body{padding:10px 14px 14px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 10px;color:var(--mut);font-size:12px}.facts b{color:var(--ink);font-family:var(--mono);font-weight:600}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:12px}
+th,td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--mut);font-weight:600;font-size:11px;letter-spacing:.04em;background:var(--panel2);white-space:nowrap}
+td.n{text-align:right;font-family:var(--mono);white-space:nowrap}
+.ok{color:var(--up)}.bad{color:var(--dn)}.warn{color:var(--amb)}
+a{color:var(--acc)}
+.lab{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin:12px 0 4px}
+.note{color:var(--mut);font-size:12px}
+.bars{display:flex;align-items:flex-end;gap:6px;height:120px;padding:6px 0}
+.bars div{flex:1;min-width:0;background:var(--acc);border-radius:4px 4px 0 0;position:relative}
+.bars span{position:absolute;top:-16px;left:50%;transform:translateX(-50%);font-size:10px;color:var(--mut);font-family:var(--mono);white-space:nowrap}
+.bx{display:flex;gap:6px;font-size:10px;color:var(--mut)}.bx span{flex:1;min-width:0;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+svg{width:100%;max-width:640px;height:auto;display:block}
+</style></head><body><div class="wrap">
+<header><span class="logo">PHYSICAL AI <b>ATLAS</b></span><a href="./">Atlas</a><a href="exchange.html">Exchange</a><a href="sources.html" style="color:var(--ink)">Data sources</a><span class="meta" id="asof" style="margin-left:auto"></span></header>
+<h1>Data sources and how we check them</h1>
+<p class="lede">Every number here comes straight from the official publisher. Each record keeps the address of the original document and a fingerprint (sha256) of the exact file, so anyone can download it again and confirm nothing changed. The checks below run automatically on every collection.</p>
+<div class="tiers" id="tiers"></div>
+<div id="cards"><p class="note">Loading…</p></div>
+<p class="note">Prices on the Exchange come from a licensed vendor and TradingView widgets, not from this page. Nothing here is investment advice.</p>
+</div>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pct=x=>x==null?'—':(x*100).toFixed(x>=.995&&x<1?1:0)+'%',num=x=>x==null?'—':(+x).toLocaleString('en-US',{maximumFractionDigits:2});
+const usd=x=>x==null?'—':'$'+(x>=1e9?(x/1e9).toFixed(2)+'B':x>=1e6?(x/1e6).toFixed(1)+'M':x>=1e3?(x/1e3).toFixed(0)+'K':num(x));
+function checks(cs){return '<div class="tw"><table><tr><th>Check</th><th>Result</th><th>What it means</th><th>Flagged</th></tr>'+cs.map(c=>{
+ const cl=c.total===0?'warn':c.rate>=.99?'ok':c.kind==='flag'?'warn':c.rate>=.9?'warn':'bad';
+ return `<tr><td>${esc(c.name)}${c.kind==='flag'?' <span class="note">· review flag</span>':''}</td><td class="n ${cl}">${c.display||(c.total?c.passed+' / '+c.total+' · '+pct(c.rate):'no data yet')}</td><td class="note">${esc(c.what)}</td><td>${(c.examples||[]).map((e,i)=>/^https?:/.test(e)?`<a href="${esc(e)}" target="_blank" rel="noopener">${i+1}</a>`:`<span class="note">${esc(e)}</span>`).join(' ')||'<span class="note">none</span>'}</td></tr>`}).join('')+'</table></div>'}
+function run(r){if(!r)return '';return r.ok===false?`<span class="bad">last run failed: ${esc(r.error||r.status||'')}</span>`:`last run ${esc((r.ran||'').replace('T',' ').replace('Z',' UTC'))}`}
+function card(s){
+ let h=`<div class="card" id="${s.key}"><h2><span class="dot ${s.status}" title="${s.status}"></span>${esc(s.name)}<span class="meta">${esc(s.publisher)} · storage tier ${s.tier} · ${run(s.run)} · <a href="${esc(s.home)}" target="_blank" rel="noopener">publisher site</a></span></h2><div class="body">`;
+ const f=s.facts||{};
+ if(0){}else if(s.key==='form4'){
+  h+=`<div class="facts"><span>transactions <b>${num(f.transactions)}</b></span><span>filings <b>${num(f.filings)}</b></span><span>companies <b>${num(f.issuers)}</b></span><span>median filing lag <b>${f.median_lag_bdays??'—'} business days</b></span><span>filed after the 2-day deadline <b>${pct(f.late_share)}</b></span><span>under a 10b5-1 plan <b>${pct(f.plan_10b5_1_share)}</b></span><span>open-market buys <b>${usd(f.open_market_buy_value)}</b></span><span>open-market sells <b>${usd(f.open_market_sell_value)}</b></span></div>`+checks(s.checks);
+  h+='<div class="lab">Latest open-market trades by insiders (P buy · S sell)</div><div class="tw"><table><tr><th>Accepted</th><th>Company</th><th>Insider</th><th>Role</th><th>Code</th><th>Shares</th><th>Price</th><th>Value</th><th>Original</th></tr>'+
+   (s.sample||[]).map(r=>`<tr><td class="mono">${esc(r.accepted.slice(0,16).replace('T',' '))}</td><td>${esc(r.company)} <span class="note">${esc(r.symbol)}</span></td><td>${esc(r.owner)}</td><td class="note">${esc(r.role)}${r.plan?' · 10b5-1':''}</td><td class="${r.code==='P'?'ok':'bad'}">${r.code}</td><td class="n">${num(r.shares)}</td><td class="n">${num(r.price)}</td><td class="n">${usd((r.shares||0)*(r.price||0))}</td><td><a href="${esc(r.url)}" target="_blank" rel="noopener">SEC</a> <span class="note mono">${esc(r.sha256)}</span></td></tr>`).join('')+'</table></div>';
+ } else if(s.key==='formd'){
+  h+=`<div class="facts"><span>filings matched to Atlas companies <b>${num(f.filings)}</b></span><span>companies <b>${num(f.companies)}</b></span></div>`+checks(s.checks);
+  h+='<div class="lab">Private offerings filed by Atlas companies</div><div class="tw"><table><tr><th>Filed</th><th>Company</th><th>Form</th><th>Offering</th><th>Sold</th><th>Investors</th><th>First sale</th><th>Original</th></tr>'+
+   ((s.sample||[]).map(r=>`<tr><td class="mono">${esc(r.filed)}</td><td>${esc(r.company)}</td><td>${esc(r.form)}</td><td class="n">${/^\d/.test(r.offering||'')?usd(+r.offering):esc(r.offering)}</td><td class="n">${usd(r.sold)}</td><td class="n">${num(r.investors)}</td><td class="mono">${esc(r.first_sale)}</td><td><a href="${esc(r.url)}" target="_blank" rel="noopener">SEC</a> <span class="note mono">${esc(r.sha256)}</span></td></tr>`).join('')||'<tr><td colspan="8" class="note">No Form D from an Atlas company in the window yet.</td></tr>')+'</table></div>';
+ } else if(s.key==='finra'){
+  h+=`<div class="facts"><span>days collected <b>${num(f.days)}</b></span><span>files FINRA later updated <b>${num(f.updated_files)}</b></span></div><p class="note">${esc(s.note)} Per-security rows stay at FINRA while its redistribution terms are checked, so this page shows fingerprints and medians only.</p>`+checks(s.checks);
+  const S=s.series||[];if(S.length>1){const all=S.map(x=>x.all),at=S.map(x=>x.atlas),v=[...all,...at].filter(x=>x!=null),lo=Math.min(...v)-.02,hi=Math.max(...v)+.02,X=i=>i/(S.length-1)*400,Y=x=>190-(x-lo)/(hi-lo)*170;
+   const path=a=>a.map((x,i)=>x==null?'':(i&&a[i-1]!=null?'L':'M')+X(i).toFixed(1)+' '+Y(x).toFixed(1)).join('');
+   h+=`<div class="lab">Median short share of off-exchange volume · <span style="color:var(--acc)">all symbols</span> · <span style="color:var(--amb)">Atlas companies</span></div><svg viewBox="0 0 400 200" role="img" aria-label="Median short volume ratio"><path d="${path(all)}" fill="none" stroke="#38bdf8" stroke-width="2"/><path d="${path(at)}" fill="none" stroke="#f59e0b" stroke-width="2"/><text x="4" y="12" fill="#7a8ea3" font-size="10">${pct(hi)}</text><text x="4" y="198" fill="#7a8ea3" font-size="10">${pct(lo)}</text><text x="396" y="198" fill="#7a8ea3" font-size="10" text-anchor="end">${S[S.length-1].date}</text><text x="40" y="198" fill="#7a8ea3" font-size="10">${S[0].date}</text></svg>`;}
+  h+='<div class="tw"><table><tr><th>Trade date</th><th>Rows</th><th>Atlas covered</th><th>Median all</th><th>Median Atlas</th><th>File</th></tr>'+S.slice(-10).reverse().map(x=>`<tr><td class="mono">${x.date}</td><td class="n">${num(x.rows)}</td><td class="n">${x.covered} / ${x.expected}</td><td class="n">${pct(x.all)}</td><td class="n">${pct(x.atlas)}</td><td><a href="${esc(x.url)}" target="_blank" rel="noopener">FINRA</a> <span class="note mono">${esc(x.sha256)}</span>${x.changed?' <span class="warn">updated</span>':''}</td></tr>`).join('')+'</table></div>';
+ } else if(s.key==='treasury'){
+  h+=`<div class="facts"><span>dates <b>${num(f.dates)}</b></span><span>values <b>${num(f.values)}</b></span><span>revisions seen <b>${num(f.revisions)}</b></span><span>latest <b>${esc(f.last)}</b></span><span><a href="${esc(f.url)}" target="_blank" rel="noopener">original file</a> <span class="mono note">${esc(f.sha256)}</span></span></div>`+checks(s.checks);
+  const C=s.curve||[];if(C.length){const mx=Math.max(...C.map(c=>c.value));h+=`<div class="lab">Par yield curve on ${esc(f.last)}</div><div class="bars">${C.map(c=>`<div style="height:${(c.value/mx*100).toFixed(0)}%"><span>${c.value.toFixed(2)}</span></div>`).join('')}</div><div class="bx">${C.map(c=>`<span>${esc(c.tenor)}</span>`).join('')}</div>`;}
+ }
+ return h+'</div></div>';
+}
+fetch('data/primary/health.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(H=>{
+ $('#asof').textContent='checked '+H.as_of.replace('T',' ').replace('Z',' UTC');
+ $('#tiers').innerHTML=[['Tier 1 · keep the original',H.policy.tier1],['Tier 2 · address and fingerprint',H.policy.tier2],['Tier 3 · licensed source plus spot checks',H.policy.tier3]].map(([a,b])=>`<div><b>${a}</b>${esc(b)}</div>`).join('');
+ $('#cards').innerHTML=H.sources.map(card).join('')+'<div id="pricechk"></div>';
+ fetch('data/battlefield.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(B=>{if(!B||!B.price_checks)return;const P=B.price_checks,cv=B.coverage||{};
+  const row=(n,x,what,flag)=>({name:n,passed:x&&x.passed||0,total:x&&x.total||0,rate:x&&x.rate,what,examples:[],kind:flag?'flag':'integrity'});
+  const cs=[row('Daily bars are internally consistent',P.ohlc,'Low is at or below open and close, high at or above them, prices above zero.'),
+   row('Insider trade prices fall inside the day\'s range',P.form4_price,`Every open-market price an insider swore to on SEC Form 4 must sit between the vendor's low and high for that day (1% tolerance). ${P.form4_price&&P.form4_price.explained_by_adr_ratio?P.form4_price.explained_by_adr_ratio+' trades in ADRs match once the ADR share ratio is applied.':''}`),
+   row('Off-exchange volume fits inside total volume',P.finra_volume,`FINRA off-exchange volume is part of total volume, so it must not exceed the vendor's figure. Median off-exchange share ${P.finra_volume&&P.finra_volume.median_off_exchange_share!=null?pct(P.finra_volume.median_off_exchange_share):'pending'}.`),
+   row('Day moves above 40%, to confirm against news',P.jumps,'Large moves are usually real (earnings, deals). Each one is a flag to confirm against news, not an error.',1),
+   {name:'Our forecasts: 80% ranges contain about 80% of outcomes',passed:0,total:1,rate:cv.realised,display:`${pct(cv.realised)} vs ${pct(cv.claimed)} claimed`,what:`Calibration of our own judgment. Claimed ${pct(cv.claimed)}, realised ${pct(cv.realised)} on every forecast so far. Close to the claim means the ranges are honest, not that the model makes money.`,examples:[],kind:'flag'}];
+  const st=cs.filter(c=>c.kind!=='flag'&&c.rate!=null).every(c=>c.rate>=.99)?'green':'amber';
+  document.getElementById('pricechk').innerHTML=`<div class="card"><h2><span class="dot ${st}"></span>Prices · vendor cross-checks<span class="meta">licensed vendor, checked against SEC and FINRA · storage tier 3 · ${P.symbols} symbols · ${num(P.rows)} daily bars · to ${esc(P.as_of)}</span></h2><div class="body"><p class="note">Price rows come from a licensed vendor whose terms do not allow republishing them, so this page shows only how they hold up against independent official sources.</p>${checks(cs)}</div></div>`;});
+}).catch(()=>{$('#cards').innerHTML='<p class="note">The first collection has not run yet.</p>'});
+</script></body></html>

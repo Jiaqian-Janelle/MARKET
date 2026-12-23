@@ -224,7 +224,7 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 </style></head><body><div class="wrap">
 <header>
   <div class="logo">PHYSICAL AI <b>EXCHANGE</b></div>
-  <nav class="tabs"><a data-view="trade" class="on">Trade</a><a data-view="analytics">Analysis</a><a data-view="learn">Strategies</a><a data-view="firms">Firms</a><a data-view="holdings">13F</a><a data-view="compare">Compare</a><a data-view="terminal">Sectors</a><a data-view="battle">Battlefield</a><a data-view="data">Data &amp; model</a></nav>
+  <nav class="tabs"><a data-view="trade" class="on">Trade</a><a data-view="analytics">Analysis</a><a data-view="learn">Strategies</a><a data-view="firms">Firms</a><a data-view="holdings">13F</a><a data-view="compare">Compare</a><a data-view="terminal">Sectors</a><a data-view="battle">Battlefield</a><a data-view="data">Data &amp; model</a><a href="sources.html" style="text-decoration:none">Sources ↗</a></nav>
   <span class="pill live"><i></i>LIVE SIMULATION</span>
   <span class="badge" id="cond"></span>
   <span class="clock mono" id="clock"></span>
@@ -327,7 +327,7 @@ header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px
 
 <div id="view-battle" class="hide">
   <div class="card house" id="house"><h2>House model vs standard strategies · real prices <span style="color:var(--mut);text-transform:none;letter-spacing:0;font-weight:500" id="house-meta"></span></h2>
-    <div class="htbl"><table class="lb"><thead><tr><th>Strategy</th><th>1D</th><th>1W</th><th>1M</th><th>3M</th><th>Total</th><th>CAGR</th><th>Vol</th><th>Sharpe</th><th>Max DD</th><th>Up days</th><th>Best month</th><th>Worst month</th></tr></thead><tbody id="house-lb"></tbody></table></div>
+    <div class="htbl"><table class="lb"><thead><tr><th>Strategy</th><th>1D</th><th>1W</th><th>1M</th><th>3M</th><th>Total</th><th>CAGR</th><th>Vol</th><th>Sharpe</th><th>Max DD</th><th>Sortino</th><th>Calmar</th><th>Up days</th><th>Bull yr</th><th>Bear yr</th><th>Live</th><th>Best month</th><th>Worst month</th></tr></thead><tbody id="house-lb"></tbody></table></div>
     <div class="hleg" id="house-leg"></div>
     <div class="hlab" style="padding:8px 12px 0">Public strategies running with real money · factor and theme ETFs, live quotes by TradingView</div><div id="house-etf" style="min-height:72px;padding:0 12px"></div>
     <div class="hgrid3"><div><div class="hlab">Value, rebased to 1</div><svg id="house-nav" viewBox="0 0 400 200" preserveAspectRatio="none" role="img" aria-label="Strategy values"></svg></div>
@@ -620,7 +620,7 @@ function renderHouse(){const d=HOUSE,box=document.getElementById('house');if(!d)
   const S=d.strategies,names=Object.keys(S),pc=v=>v==null?'—':(v>=0?'+':'')+(v*100).toFixed(1)+'%',cl=v=>v==null?'':v>=0?'pos':'neg';
   document.getElementById('house-meta').textContent=`· out of sample ${d.start} to ${d.as_of} · ${d.universe} US-listed companies · same simulated exchange for all`;
   document.getElementById('house-lb').innerHTML=names.map(n=>{const x=S[n];return `<tr class="${n==='House model'?'me':''}"><td><i style="display:inline-block;width:10px;height:3px;margin-right:6px;vertical-align:middle;background:${HC[n]}"></i>${esc(n)}</td>`+
-    [x.r1d,x.r1w,x.r1m,x.r3m,x.total,x.cagr].map(v=>`<td class="${cl(v)}">${pc(v)}</td>`).join('')+`<td>${(x.vol*100).toFixed(1)}%</td><td>${x.sharpe.toFixed(2)}</td><td class="neg">${pc(x.maxdd)}</td><td>${(x.win_days*100).toFixed(0)}%</td><td class="pos">${pc(x.best_month)}</td><td class="neg">${pc(x.worst_month)}</td></tr>`;}).join('');
+    [x.r1d,x.r1w,x.r1m,x.r3m,x.total,x.cagr].map(v=>`<td class="${cl(v)}">${pc(v)}</td>`).join('')+`<td>${(x.vol*100).toFixed(1)}%</td><td>${x.sharpe.toFixed(2)}</td><td class="neg">${pc(x.maxdd)}</td><td>${x.sortino==null?'—':x.sortino.toFixed(2)}</td><td>${x.calmar==null?'—':x.calmar.toFixed(2)}</td><td>${(x.win_days*100).toFixed(0)}%</td><td class="${cl(x.bull_ann)}">${x.bull_ann==null?'—':pc(x.bull_ann)}</td><td class="${cl(x.bear_ann)}">${x.bear_ann==null?'—':pc(x.bear_ann)}</td><td class="${cl(x.live)}">${x.live==null?(d.live_start?'from '+d.live_start.slice(5):'—'):pc(x.live)}</td><td class="pos">${pc(x.best_month)}</td><td class="neg">${pc(x.worst_month)}</td></tr>`;}).join('');
   const ef=document.getElementById('house-etf');if(ef&&!ef.dataset.done){ef.dataset.done='1';tvWidget(ef,'tickers',{symbols:[{proName:'BATS:MTUM',title:'Momentum factor (MTUM)'},{proName:'BATS:USMV',title:'Minimum volatility (USMV)'},{proName:'BATS:QUAL',title:'Quality factor (QUAL)'},{proName:'BATS:VLUE',title:'Value factor (VLUE)'},{proName:'NASDAQ:BOTZ',title:'Robotics & AI (BOTZ)'},{proName:'AMEX:ROBO',title:'Robotics (ROBO)'},{proName:'NASDAQ:SOXX',title:'Semiconductors (SOXX)'}],isTransparent:true,showSymbolLogo:true,colorTheme:'dark',locale:'en'});}
   document.getElementById('house-leg').innerHTML=names.map(n=>`<span><i style="background:${HC[n]}"></i>${esc(n)}</span>`).join('');
   const W=400,Hh=200,p=8,N=d.dates.length-1,x=i=>p+i/N*(W-2*p);
@@ -927,7 +927,7 @@ function renderFirms(){const order=['quant','factor','multi','mm'];
         ${f.cnote?`<p class="fc-note">${esc(f.cnote)}</p>`:''}</div>`;}).join('');
     h+='</div></div>';});
   document.getElementById('view-firms').innerHTML=h;}
-document.querySelectorAll('.tabs a').forEach(a=>a.addEventListener('click',()=>{
+document.querySelectorAll('.tabs a[data-view]').forEach(a=>a.addEventListener('click',()=>{
   document.querySelectorAll('.tabs a').forEach(x=>x.classList.toggle('on',x===a));const v=a.dataset.view;
   VIEWS.forEach(x=>document.getElementById('view-'+x).classList.toggle('hide',x!==v));
   if(v==='battle')runAndRenderBattle();if(v==='analytics')renderAnalytics();if(v==='learn')renderLearn();if(v==='firms')renderFirms();if(v==='holdings')renderHoldings();if(v==='compare')renderCompare();}));

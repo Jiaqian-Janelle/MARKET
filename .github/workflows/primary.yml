@@ -1,0 +1,35 @@
+name: primary-data
+# First-hand public data (SEC Form 4 and Form D, FINRA daily short sale volume, Treasury par yield curve) with
+# reliability checks. Writes data/primary/ and the Data sources page reads data/primary/health.json.
+on:
+  schedule:
+    - cron: '19 23 * * 1-5'   # after FINRA posts (6pm ET) and the Treasury curve
+    - cron: '7 12 * * 2-6'    # morning pass for late Form 4 filings and FINRA updated files
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: collect
+  cancel-in-progress: false
+jobs:
+  primary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Collect and check
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: cd scripts/primary && python3 run.py
+      - name: Commit
+        run: |
+          git config user.name "atlas-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/primary
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "data: primary sources $(date -u +%F)"
+          git pull --rebase -X theirs origin main || true
+          git push
