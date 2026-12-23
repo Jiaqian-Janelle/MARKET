@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-23T18:56:55Z",
+ "as_of": "2026-12-23T19:01:42Z",
  "policy": {
   "tier1": "Original bytes archived: publisher may revise or withdraw (Treasury curve). FINRA files are tier 1 by nature, but their redistribution terms are still being checked, so only hashes and aggregates are public.",
   "tier2": "URL and sha256 only: the publisher keeps the document at a permanent address (SEC filings).",
@@ -15,10 +15,10 @@
    "run": {
     "ok": true,
     "issuers": 70,
-    "filings": 918,
-    "rows_added": 2525,
+    "filings": 0,
+    "rows_added": 0,
     "errors": 0,
-    "ran": "2026-12-23T18:51:43Z"
+    "ran": "2026-12-23T18:58:57Z"
    },
    "checks": [
     {
@@ -27,7 +27,8 @@
      "total": 2525,
      "rate": 1.0,
      "what": "Owner, transaction date, code and share count are all filled in.",
-     "examples": []
+     "examples": [],
+     "kind": "integrity"
     },
     {
      "name": "Transaction date not after filing date",
@@ -35,7 +36,8 @@
      "total": 2525,
      "rate": 1.0,
      "what": "A Form 4 cannot report a trade that has not happened yet.",
-     "examples": []
+     "examples": [],
+     "kind": "integrity"
     },
     {
      "name": "Issuer symbol in the filing matches our ticker",
@@ -45,7 +47,8 @@
      "what": "The ticker printed inside the XML is the one we mapped from the SEC ticker file.",
      "examples": [
       "https://www.sec.gov/Archives/edgar/data/2074973/000121390026116087/ownership.xml"
-     ]
+     ],
+     "kind": "integrity"
     },
     {
      "name": "Open-market buys and sells carry a price",
@@ -53,21 +56,23 @@
      "total": 1445,
      "rate": 1.0,
      "what": "Codes P and S are market trades, so the price must be above zero.",
-     "examples": []
+     "examples": [],
+     "kind": "integrity"
     },
     {
      "name": "Holdings arithmetic adds up",
      "passed": 1551,
      "total": 1641,
      "rate": 0.9452,
-     "what": "Shares owned after each trade equal the previous balance plus or minus the shares traded.",
+     "what": "Shares owned after each trade equal the previous balance plus or minus the shares traded. Filers sometimes list trades out of order or report one end-of-day balance, so a miss is a flag about the filing, not about our parsing.",
      "examples": [
       "https://www.sec.gov/Archives/edgar/data/2488/000000248826000197/wk-form4_1794870238.xml",
       "https://www.sec.gov/Archives/edgar/data/820318/000089914026001100/form4.xml",
       "https://www.sec.gov/Archives/edgar/data/1047127/000115892626000008/wk-form4_1796081797.xml",
       "https://www.sec.gov/Archives/edgar/data/1047127/000115892226000004/wk-form4_1796080751.xml",
       "https://www.sec.gov/Archives/edgar/data/1047127/000115892226000004/wk-form4_1796080751.xml"
-     ]
+     ],
+     "kind": "flag"
     }
    ],
    "facts": {
@@ -445,7 +450,7 @@
     }
    ],
    "last_record": "2026-12-22T22:31:47.000Z",
-   "status": "amber"
+   "status": "green"
   },
   {
    "key": "formd",
@@ -455,11 +460,11 @@
    "home": "https://www.sec.gov/edgar/search/",
    "run": {
     "ok": true,
-    "index_days": 3,
-    "d_filings_scanned": 838,
+    "index_days": 19,
+    "d_filings_scanned": 1706,
     "matched": 0,
     "rows_added": 0,
-    "ran": "2026-12-23T18:53:27Z"
+    "ran": "2026-12-23T19:00:01Z"
    },
    "checks": [
     {
@@ -468,7 +473,8 @@
      "total": 0,
      "rate": null,
      "what": "Total sold cannot exceed the total offering amount.",
-     "examples": []
+     "examples": [],
+     "kind": "integrity"
     },
     {
      "name": "Sold plus remaining equals offering",
@@ -476,7 +482,8 @@
      "total": 0,
      "rate": null,
      "what": "The three amounts on the form must add up.",
-     "examples": []
+     "examples": [],
+     "kind": "integrity"
     },
     {
      "name": "Form D amount agrees with the Atlas round (within 25%)",
@@ -484,7 +491,8 @@
      "total": 0,
      "rate": null,
      "what": "Cross-check of a news-sourced round size against the company's own filing. A mismatch can be a different round or tranche, so it is a flag for review, not an error.",
-     "examples": []
+     "examples": [],
+     "kind": "flag"
     }
    ],
    "facts": {
@@ -505,19 +513,17 @@
     "ok": true,
     "days": 20,
     "last": "2026-12-22",
-    "ran": "2026-12-23T18:56:54Z"
+    "ran": "2026-12-23T19:01:42Z"
    },
    "checks": [
     {
      "name": "File published for each weekday",
      "passed": 18,
-     "total": 20,
-     "rate": 0.9,
+     "total": 18,
+     "rate": 1.0,
      "what": "A missing weekday is either a market holiday or a gap. FINRA posts by 6pm ET.",
-     "examples": [
-      "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261126.txt",
-      "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261223.txt"
-     ]
+     "examples": [],
+     "kind": "integrity"
     },
     {
      "name": "Header is the documented format",
@@ -525,7 +531,8 @@
      "total": 18,
      "rate": 1.0,
      "what": "Date | Symbol | ShortVolume | ShortExemptVolume | TotalVolume | Market.",
-     "examples": []
+     "examples": [],
+     "kind": "integrity"
     },
     {
      "name": "Short volume never above total volume",
@@ -533,7 +540,8 @@
      "total": 18,
      "rate": 1.0,
      "what": "Checked on every row of every file.",
-     "examples": []
+     "examples": [],
+     "kind": "integrity"
     },
     {
      "name": "Exempt short volume never above short volume",
@@ -541,7 +549,8 @@
      "total": 18,
      "rate": 1.0,
      "what": "Checked on every row of every file.",
-     "examples": []
+     "examples": [],
+     "kind": "integrity"
     },
     {
      "name": "Every row carries the file date",
@@ -549,7 +558,8 @@
      "total": 18,
      "rate": 1.0,
      "what": "Rows dated on another day would mean a stale or mixed file.",
-     "examples": []
+     "examples": [],
+     "kind": "integrity"
     },
     {
      "name": "No duplicate symbols",
@@ -557,7 +567,8 @@
      "total": 18,
      "rate": 1.0,
      "what": "Each symbol appears once per file.",
-     "examples": []
+     "examples": [],
+     "kind": "integrity"
     }
    ],
    "facts": {
@@ -570,12 +581,12 @@
      "all": 0.4748,
      "atlas": 0.4412,
      "seg": {
-      "machines": 0.5099,
       "compute": 0.4618,
-      "materials": 0.4585,
-      "semis": 0.3749,
       "ecosystem": 0.4928,
-      "energy": 0.5132
+      "energy": 0.5132,
+      "machines": 0.5099,
+      "materials": 0.4585,
+      "semis": 0.3749
      },
      "rows": 12522,
      "covered": 70,
@@ -589,12 +600,12 @@
      "all": 0.4774,
      "atlas": 0.4443,
      "seg": {
-      "machines": 0.5101,
       "compute": 0.4669,
-      "materials": 0.4422,
-      "semis": 0.4268,
       "ecosystem": 0.3568,
-      "energy": 0.4445
+      "energy": 0.4445,
+      "machines": 0.5101,
+      "materials": 0.4422,
+      "semis": 0.4268
      },
      "rows": 12376,
      "covered": 70,
@@ -608,12 +619,12 @@
      "all": 0.4741,
      "atlas": 0.4847,
      "seg": {
-      "machines": 0.4983,
       "compute": 0.5278,
-      "materials": 0.4485,
-      "semis": 0.434,
       "ecosystem": 0.4176,
-      "energy": 0.5068
+      "energy": 0.5068,
+      "machines": 0.4983,
+      "materials": 0.4485,
+      "semis": 0.434
      },
      "rows": 12379,
      "covered": 70,
@@ -627,12 +638,12 @@
      "all": 0.4777,
      "atlas": 0.4785,
      "seg": {
-      "machines": 0.5012,
       "compute": 0.4654,
-      "materials": 0.5412,
-      "semis": 0.45,
       "ecosystem": 0.3525,
-      "energy": 0.4896
+      "energy": 0.4896,
+      "machines": 0.5012,
+      "materials": 0.5412,
+      "semis": 0.45
      },
      "rows": 12435,
      "covered": 70,
@@ -646,12 +657,12 @@
      "all": 0.4662,
      "atlas": 0.4556,
      "seg": {
-      "machines": 0.5112,
       "compute": 0.4716,
-      "materials": 0.4154,
-      "semis": 0.45,
       "ecosystem": 0.3548,
-      "energy": 0.4473
+      "energy": 0.4473,
+      "machines": 0.5112,
+      "materials": 0.4154,
+      "semis": 0.45
      },
      "rows": 12365,
      "covered": 70,
@@ -665,12 +676,12 @@
      "all": 0.4714,
      "atlas": 0.4631,
      "seg": {
-      "machines": 0.4866,
       "compute": 0.4617,
-      "materials": 0.5867,
-      "semis": 0.4238,
       "ecosystem": 0.3332,
-      "energy": 0.476
+      "energy": 0.476,
+      "machines": 0.4866,
+      "materials": 0.5867,
+      "semis": 0.4238
      },
      "rows": 12368,
      "covered": 70,
@@ -684,12 +695,12 @@
      "all": 0.4605,
      "atlas": 0.4329,
      "seg": {
-      "machines": 0.4984,
       "compute": 0.4188,
-      "materials": 0.5309,
-      "semis": 0.3207,
       "ecosystem": 0.3797,
-      "energy": 0.4379
+      "energy": 0.4379,
+      "machines": 0.4984,
+      "materials": 0.5309,
+      "semis": 0.3207
      },
      "rows": 12374,
      "covered": 70,
@@ -703,12 +714,12 @@
      "all": 0.4712,
      "atlas": 0.4601,
      "seg": {
-      "machines": 0.5265,
       "compute": 0.4376,
-      "materials": 0.4819,
-      "semis": 0.4125,
       "ecosystem": 0.38,
-      "energy": 0.4595
+      "energy": 0.4595,
+      "machines": 0.5265,
+      "materials": 0.4819,
+      "semis": 0.4125
      },
      "rows": 12354,
      "covered": 70,
@@ -722,12 +733,12 @@
      "all": 0.4713,
      "atlas": 0.4548,
      "seg": {
-      "machines": 0.4713,
       "compute": 0.4394,
-      "materials": 0.533,
-      "semis": 0.4122,
       "ecosystem": 0.4877,
-      "energy": 0.5013
+      "energy": 0.5013,
+      "machines": 0.4713,
+      "materials": 0.533,
+      "semis": 0.4122
      },
      "rows": 12324,
      "covered": 70,
@@ -741,12 +752,12 @@
      "all": 0.4684,
      "atlas": 0.4838,
      "seg": {
-      "machines": 0.499,
       "compute": 0.521,
-      "materials": 0.5418,
-      "semis": 0.4549,
       "ecosystem": 0.436,
-      "energy": 0.5117
+      "energy": 0.5117,
+      "machines": 0.499,
+      "materials": 0.5418,
+      "semis": 0.4549
      },
      "rows": 12349,
      "covered": 70,
@@ -760,12 +771,12 @@
      "all": 0.4672,
      "atlas": 0.4351,
      "seg": {
-      "machines": 0.4429,
       "compute": 0.4556,
-      "materials": 0.4657,
-      "semis": 0.4346,
       "ecosystem": 0.3477,
-      "energy": 0.4258
+      "energy": 0.4258,
+      "machines": 0.4429,
+      "materials": 0.4657,
+      "semis": 0.4346
      },
      "rows": 12318,
      "covered": 70,
@@ -779,12 +790,12 @@
      "all": 0.4535,
      "atlas": 0.4645,
      "seg": {
-      "machines": 0.514,
       "compute": 0.3911,
-      "materials": 0.5265,
-      "semis": 0.4429,
       "ecosystem": 0.3319,
-      "energy": 0.4919
+      "energy": 0.4919,
+      "machines": 0.514,
+      "materials": 0.5265,
+      "semis": 0.4429
      },
      "rows": 12364,
      "covered": 70,
@@ -798,12 +809,12 @@
      "all": 0.4651,
      "atlas": 0.4562,
      "seg": {
-      "machines": 0.5097,
       "compute": 0.4123,
-      "materials": 0.4893,
-      "semis": 0.3949,
       "ecosystem": 0.2897,
-      "energy": 0.4807
+      "energy": 0.4807,
+      "machines": 0.5097,
+      "materials": 0.4893,
+      "semis": 0.3949
      },
      "rows": 12393,
      "covered": 70,
@@ -817,12 +828,12 @@
      "all": 0.4606,
      "atlas": 0.4686,
      "seg": {
-      "machines": 0.4417,
       "compute": 0.4195,
-      "materials": 0.4409,
-      "semis": 0.4685,
       "ecosystem": 0.3109,
-      "energy": 0.5255
+      "energy": 0.5255,
+      "machines": 0.4417,
+      "materials": 0.4409,
+      "semis": 0.4685
      },
      "rows": 12357,
      "covered": 70,
@@ -836,12 +847,12 @@
      "all": 0.4547,
      "atlas": 0.4651,
      "seg": {
-      "machines": 0.4642,
       "compute": 0.469,
-      "materials": 0.4353,
-      "semis": 0.4828,
       "ecosystem": 0.3778,
-      "energy": 0.495
+      "energy": 0.495,
+      "machines": 0.4642,
+      "materials": 0.4353,
+      "semis": 0.4828
      },
      "rows": 12319,
      "covered": 70,
@@ -855,12 +866,12 @@
      "all": 0.4609,
      "atlas": 0.4607,
      "seg": {
-      "machines": 0.4341,
       "compute": 0.4869,
-      "materials": 0.4695,
-      "semis": 0.4653,
       "ecosystem": 0.4348,
-      "energy": 0.5121
+      "energy": 0.5121,
+      "machines": 0.4341,
+      "materials": 0.4695,
+      "semis": 0.4653
      },
      "rows": 12374,
      "covered": 70,
@@ -874,12 +885,12 @@
      "all": 0.4463,
      "atlas": 0.456,
      "seg": {
-      "machines": 0.4982,
       "compute": 0.5,
-      "materials": 0.5616,
-      "semis": 0.4362,
       "ecosystem": 0.4126,
-      "energy": 0.4481
+      "energy": 0.4481,
+      "machines": 0.4982,
+      "materials": 0.5616,
+      "semis": 0.4362
      },
      "rows": 12376,
      "covered": 70,
@@ -893,12 +904,12 @@
      "all": 0.4536,
      "atlas": 0.4678,
      "seg": {
-      "machines": 0.5592,
       "compute": 0.4457,
-      "materials": 0.6125,
-      "semis": 0.426,
       "ecosystem": 0.3824,
-      "energy": 0.4625
+      "energy": 0.4625,
+      "machines": 0.5592,
+      "materials": 0.6125,
+      "semis": 0.426
      },
      "rows": 12322,
      "covered": 70,
@@ -909,7 +920,7 @@
     }
    ],
    "note": "Off-exchange trades only, not consolidated with exchange volume, and not the same as short interest.",
-   "status": "amber"
+   "status": "green"
   },
   {
    "key": "treasury",
@@ -920,9 +931,9 @@
    "run": {
     "ok": true,
     "rows": 244,
-    "values_added": 3416,
+    "values_added": 0,
     "fred": 16227,
-    "ran": "2026-12-23T18:56:55Z"
+    "ran": "2026-12-23T19:01:42Z"
    },
    "checks": [
     {
@@ -931,7 +942,8 @@
      "total": 3416,
      "rate": 1.0,
      "what": "Guards against unit or parsing errors.",
-     "examples": []
+     "examples": [],
+     "kind": "integrity"
     },
     {
      "name": "Published dates are weekdays",
@@ -939,7 +951,8 @@
      "total": 244,
      "rate": 1.0,
      "what": "Treasury publishes the curve on business days only.",
-     "examples": []
+     "examples": [],
+     "kind": "integrity"
     },
     {
      "name": "10-year matches FRED DGS10",
@@ -947,7 +960,8 @@
      "total": 243,
      "rate": 1.0,
      "what": "FRED re-publishes the Treasury 10-year constant maturity yield, so the two must agree to the basis point.",
-     "examples": []
+     "examples": [],
+     "kind": "integrity"
     }
    ],
    "facts": {
