@@ -443,41 +443,41 @@
  "counts": {
   "as_of": "2026-12-23",
   "datasets": 883,
-  "distinct_datasets": 780,
+  "distinct_datasets": 778,
   "companies": 676,
   "robots": 78,
-  "hours": 1689039,
-  "hours_note": "Hours are counted once per distinct dataset, with annotation layers and pooled sets that repeat other datasets left out. They are mostly author or company figures, and one reported figure of one million hours of egocentric video makes up 59% of the total, so robot-recorded teleoperation is about 38,500 hours. 285 datasets without a stated source were placed by rule from their metadata on 23 Dec and are being confirmed in the audit.",
+  "hours": 1679647,
+  "hours_note": "Hours are counted once per distinct dataset, with annotation layers and pooled sets that repeat other datasets left out. Most hours are author or company figures, and a single reported figure of one million hours of egocentric video makes up 60% of the total, so robot-recorded teleoperation is about 36,700 hours. On 23 Dec every source layer was checked against the dataset card or paper, and the hours of the 121 largest or self-reported datasets were checked at source for whether they are actually released.",
   "layers": [
    {
     "key": "real",
-    "n": 490,
-    "h": 38547
+    "n": 454,
+    "h": 36732
    },
    {
     "key": "handheld",
-    "n": 43,
-    "h": 101473
+    "n": 41,
+    "h": 89480
    },
    {
     "key": "sim",
-    "n": 133,
-    "h": 31955
+    "n": 137,
+    "h": 31298
    },
    {
     "key": "ego",
     "n": 102,
-    "h": 1480998
+    "h": 1482358
    },
    {
     "key": "mixed",
-    "n": 5,
-    "h": 35000
+    "n": 7,
+    "h": 36780
    },
    {
     "key": "unclassified",
-    "n": 7,
-    "h": 1066
+    "n": 37,
+    "h": 2999
    }
   ],
   "scan": {
