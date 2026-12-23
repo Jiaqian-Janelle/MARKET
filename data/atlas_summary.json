@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "title": "From the Physical AI Atlas",
  "lead": "Our open market map tracks 480 companies and 991 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
  "link": "https://jiaqian-janelle.github.io/MARKET/",
@@ -145,51 +145,51 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "441",
+      "v": "440",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
-      "v": "336",
-      "pct": 76,
+      "v": "331",
+      "pct": 75,
       "hi": false
      },
      {
       "k": "Chips",
-      "v": "168",
-      "pct": 38,
+      "v": "163",
+      "pct": 37,
       "hi": false
      },
      {
       "k": "Ecosystem",
-      "v": "34",
-      "pct": 8,
+      "v": "33",
+      "pct": 7,
       "hi": false
      },
      {
       "k": "Energy",
-      "v": "16",
-      "pct": 4,
+      "v": "15",
+      "pct": 3,
       "hi": false
      }
     ]
    },
    "foot": [
     {
+     "k": "Agility Robotics surges after Morgan Stanley humanoid robot listing",
+     "v": "Listing · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPck9uUl9TZTMyZGRWTnMyVlEwM2hXS0FrY2ktdG1sU0JBUkVyd0REcjRXMG01Y1RyeGNQTFV5ckhJQjBwRUNINFNCMWRuNUpQVE91Q3dUTXhLNGVYcktYcUV2amRQN1ZxcEc1Rm5URWh2akM0dGZmRGxCVTZaOW1UTzhKYVhBbHNxVU13NlpvcERJbC12dWNGcjBlbW9vNGNPRnEtc0pUMElpQQ?oc=5"
+    },
+    {
+     "k": "Mujin Raises $168 Million In Series D Extension To Expand Physical AI…",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMkJaSnVncUk0eFlsNlA5N2drU0lfV3FlWTZJbnN1c2JrNkxxN1l3c3pfaWs0bWxoM0VtUHNHcnlLNXY5QWx4OFVhdV9CV2dHX1hXUjljVWJWcGNVTHdKeHdDV1ptbk1VMWpJX1lCcVY0Mk1FcnVnZ0pYQTRIWnd0LXNVNWNJeXB3WTVrYzFUTERDSkpkUzNFYzNZT2ZidVk2N1ZN?oc=5"
+    },
+    {
      "k": "FORT Robotics SEC filing clears path for Nasdaq listing via SPAC deal",
      "v": "Listing · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZG5rNTdZNEVsdmxTNzZINnlQQnJzYmJCaHhpX1AzRXF5dDRIUENPd080YklLZkpvVWZTTXlRNXZqQlZjcEpxUjlPLVRHeFhvZmxKemxvWFR5OVVUYjVMbTdmeGctU0FDYUx3OElGajhuVzlfdndnWlBvU1AtSTNsYVBxcFI5OWFhM3A4eVVBTEw5dXdNeUJyTEJSczRsWnFOS090M2ZhdFJtVi15YUNJSWQtVzBfQ040b3dqT2M1eFN4TGhH?oc=5"
-    },
-    {
-     "k": "Mujin raises $168M to expand the software that runs factory robots",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQnBFZURKTEFRbXFOcjZGWUtISklFTXBsZVY1dTVubG1VVHpJMmhyVkRNczctZWRaT3FobGc5cUNQSGlZRWtaY0NZa1NxcjlLNlBzVTFnOWtoMnUzUVNudDVFcFliTlZaM0F0OUZ1NTVQZGdMRjJqcElVM2I1aFRlUHN2WQ?oc=5"
-    },
-    {
-     "k": "Agility Robotics is the first humanoid robotics company to go public…",
-     "v": "Listing · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2RVZmFlUmlCT29HRy1kQ0J5VDBlRjU1NXlyZDRmejR3VXlkY1BBd0Z5dkx6VWJETVdkMVNLbThqb2s0czBXaUw3LVJRcHhaUjdybEl5LUhfT2w4WjF5U1BmLXdZSldGM3hyWldmOG15NVMxb1F1ODNZYkNmc0lMSktCUXo1dDRRVjlpa19pd1d6cjI5SWhDTk54R25xU0pGeTNhcFJWOEx4SUhuRG9xMUVTUTNHdWZ2dkl6ZHRUemxESHNTc2c4?oc=5"
     }
    ]
   }
