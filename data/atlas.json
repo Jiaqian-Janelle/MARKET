@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-23",
 "audit_as_of": "2026-12-22T23:59:43Z",
-"refreshed": "2026-12-23T01:54:57Z",
+"refreshed": "2026-12-23T18:15:50Z",
 "reviewed": "2026-12-06",
-"events": 636,
+"events": 647,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,89 @@
 ],
 "feed": [
 {
+"t": "Mujin Raises $168M to Scale Its Robot Operating System",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KNzNRWGREd01fTGY2UUJTcUdWcG1CN3plcUMxb2VoQWRGTHk2WkhyQVhLalNyMUhaUVI0UjZiR19Nc3V4V3JnUENtay1xQmVQREtZ?oc=5",
+"s": "Google News",
+"d": "2026-12-23",
+"k": "funding",
+"c": [
+"c-mujin"
+]
+},
+{
+"t": "Quantum Systems Wins $11 Billion Valuation Weeks After Hack Idled Its German Military Drones",
+"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc2Y4ZU9XMUpSZ1BSN3N0ZUZLUzVlOFZLcnROUlowNWppcDZTWklGVXVsQkFXcTdDaWRQeXNpek9zSWdfVkQzUUdKaXY2S0FyQ0poQk45aTRPWHk3NENqeEw0N0JueGJiWURjNmZrOFY5NkJudlFkRWwyUm14QkNHTWl6bDdScmQ0a0xkRHZQbFVBdkJWZXVVNGZjMm4zejA3cFBvOWg5Wm1NbTZWR0cxZUVENklwbTRNejF4MnQyM192eElxR3BvT3lpVmxiTzNVMWRuMk1IUFkzeFA0dHlV?oc=5",
+"s": "Google News",
+"d": "2026-12-23",
+"k": "funding",
+"c": [
+"c-quantum-systems"
+]
+},
+{
+"t": "The Top 5 Robotics Stories of 2026",
+"u": "https://spectrum.ieee.org/top-robots-stories-2026",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-23",
+"k": "news",
+"c": [
+"c-agility-robotics",
+"c-humanoid-skl-robotics",
+"c-persona-ai",
+"c-walden-robotics"
+]
+},
+{
+"t": "Bangladesh ex - minister books flight home despite death sentence",
+"u": "https://dunyanews.tv/en/World/989828-bangladesh-exminister-books-flight-home-despite-death-sentence",
+"s": "dunyanews.tv",
+"d": "2026-12-23",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Tripoli Rejects Saddam Haftar as Eastern Army Commander – Medafrica Times",
+"u": "https://medafricatimes.com/47601-tripoli-rejects-saddam-haftar-as-eastern-army-commander.html",
+"s": "medafricatimes.com",
+"d": "2026-12-23",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots - EU-Startups",
+"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRVVHNG42c1B5b25Rc0ZQZlc2dEJjQzJyUEJDM0twMU9LYnR3dl9IeURTNGhXYkQ4cmRESXZId0ZoYlJLYjN3cEJzTnJ4WGFsZGZRa2JxTEc1SVV3LXdrRV9NTmJEeTUza256VndVTkdkUEFJZVAweEtJb29mZ3FFYl9iVmV1ZXRteDVWZHhqWmV0NXhELVZYSElUUmxtb1R1MmNyOXhteUZELTlkZHNxQTBzakt3dGEzVktBNm1ja08yNUJiREFQVURXVmRXUQ?oc=5",
+"s": "Google News",
+"d": "2026-12-23",
+"k": "funding",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Keli Sensing takes $4.47M strategic stake in Pudu Robotics",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3A2Z2FFdnN4NzQxTzJmRW5Cam50WDAyQ2xIOXNoSU9uQi1zTWZ2eHR6OGtFT3lsSWFIa2kwQVhuYzZLbDZfSmlrQl9wekdLM0tkNFI4VDVYRGVpTE81aUhxZnZrTVh3bzNFdk9pQjJVYmluWlVKVktSQ3Q5YlRwZ080dnJsbkhyV2t3UVpkcUZ3ZU50aXc?oc=5",
+"s": "Google News",
+"d": "2026-12-23",
+"k": "ma",
+"c": [
+"c-pudu-robotics"
+]
+},
+{
+"t": "Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbnJWVjFoUzc3UnF3czlSV1h4RVNFeFJ2MFFhSXR4ZEhtOTZmXzVRWVNGNTRoWWM4WWt0OVZVdm9jREt5ajBjQlF4V093d3JBVXNaaVppSEdwemFiYUcxWk9OWUdhTVJqMVFtRV84UHQ5RENNWFhiVm96QnQ4Z1g2Y0stZHgzOVNLRFVGQVoyVXJ5T3c2Q3A5c29XTTA3TWM?oc=5",
+"s": "Google News",
+"d": "2026-12-23",
+"k": "ipo",
+"c": [
+"c-agility-robotics"
+]
+},
+{
 "t": "Agility Robotics surges after Morgan Stanley humanoid robot listing",
 "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPck9uUl9TZTMyZGRWTnMyVlEwM2hXS0FrY2ktdG1sU0JBUkVyd0REcjRXMG01Y1RyeGNQTFV5ckhJQjBwRUNINFNCMWRuNUpQVE91Q3dUTXhLNGVYcktYcUV2amRQN1ZxcEc1Rm5URWh2akM0dGZmRGxCVTZaOW1UTzhKYVhBbHNxVU13NlpvcERJbC12dWNGcjBlbW9vNGNPRnEtc0pUMElpQQ?oc=5",
 "s": "Google News",
@@ -1485,6 +1568,16 @@
 ]
 },
 {
+"t": "FORT Robotics SEC filing clears path for Nasdaq listing via SPAC deal",
+"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMW01WnVpMnNWNUlBZ2YxOG0ydm9kbE1UeU51VElCeGJVSGxmZ292S0cxTnJFYVJBZ3puV00wa2RxSUpDMzctN3FrZFNSa0c5am5sa1ZUWlhwOTczQ0pkQnh0NU00aEo3cmJGajg4Q25QWUVwZEEwOEduaWNrQ0I3M1JvbHpsdkZsZlEzeVh4QldMOTI3X0NQZ1VoMmo0a1VVTUtOdTlBSTh3aVdnZjNOcTJzYkI3dXQyZWRIQktsLWoxMUpjZHl5RkdB?oc=5",
+"s": "Google News",
+"d": "2026-12-22",
+"k": "ipo",
+"c": [
+"c-fort-robotics"
+]
+},
+{
 "t": "Agility Robotics is the first humanoid robotics company to go public in the U.S. The company's robots are already hard at work inside Amazon, Toyota and GXO facilities. But what will it take to turn this into a profitable business? At CES 2027, Chief Business Edi",
 "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2RVZmFlUmlCT29HRy1kQ0J5VDBlRjU1NXlyZDRmejR3VXlkY1BBd0Z5dkx6VWJETVdkMVNLbThqb2s0czBXaUw3LVJRcHhaUjdybEl5LUhfT2w4WjF5U1BmLXdZSldGM3hyWldmOG15NVMxb1F1ODNZYkNmc0lMSktCUXo1dDRRVjlpa19pd1d6cjI5SWhDTk54R25xU0pGeTNhcFJWOEx4SUhuRG9xMUVTUTNHdWZ2dkl6ZHRUemxESHNTc2c4?oc=5",
 "s": "Google News",
@@ -1539,6 +1632,16 @@
 {
 "t": "FORT Robotics and Newbury Street II Acquisition Corp",
 "u": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPWmtUQXNKQ0tuTkxsNjRnaUkwbkdIVUR5SU9aUk1tcEV4VG9xbXFkWmVrUXNRcGVUMDVULTBPWlZBQzZoaElKMlJDRkRBa1E4VmJqUXVBaUZNUlA4dDhyMWtEWDFwNGsxX0RheWU0UFR1Y1NzVms3UW9XOEZtemFWdGpGMFFpSGhhTUxZa1pMdnZQc0I0SHk5WDNrbXdjS2hCa3loXzNZMWw2Q1NnRXZKLU9JUVVRVEpiZm04VUhtMDltNTl3Rlc4a1pOY2d2d1VxQnJVQXg5X21XbGVqOVlIMkt1QlRLX3FxbE5PSWpqcG84U3FfWWxNVGlRRUVOY1I0TzRTSjktOE1Xa2VLSnAtdHg4c0tXOU0xcGwtbVc1WFlzcVlKaUVubUo0SUYyRTExUGlOSTlVLWFHZHpGZVJQUDhaVC1abktROGZJMnpEbTk?oc=5",
+"s": "Google News",
+"d": "2026-12-22",
+"k": "ma",
+"c": [
+"c-fort-robotics"
+]
+},
+{
+"t": "FORT Robotics and Newbury Street II Acquisition Corp Announce Effectiveness of Form S-4 Registration Statement in Connection with Proposed Business Combination",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTTY5UVVmTUEzNWRJSDBYQllnbExhME9YTFdSMUlKaFlUc0RyMXJBY3k0c0QxQkNFUzNQWnZ1XzNzdENOV00ySUUzSWdaa1d4cndtX0V0NGdQbUJRQk50S1hJdDFQOEJqb2J2eFR5T01VWGJ5MXBtMXZCZXpnTFU4YWotLVJGMTR5RWJDQnF5WW5vZG5qVlhaWjRyRQ?oc=5",
 "s": "Google News",
 "d": "2026-12-22",
 "k": "ma",
@@ -1966,6 +2069,16 @@
 "k": "ipo",
 "c": [
 "c-foxconn-hon-hai"
+]
+},
+{
+"t": "Innoviz Technologies Ltd. filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1835654/000117891326005818/0001178913-26-005818-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-22",
+"k": "filing",
+"c": [
+"c-innoviz-technologies"
 ]
 },
 {
@@ -3169,118 +3282,6 @@
 "k": "news",
 "c": [
 "c-foxglove"
-]
-},
-{
-"t": "Il débarrasse la table en faisant le moonwalk  : ce nouveau robot est capable de faire les tâches ménagères avec le style de Michael Jackson",
-"u": "https://www.tf1info.fr/high-tech/il-debarrasse-la-table-en-faisant-le-moonwalk-ce-nouveau-robot-est-capable-de-faire-les-taches-menageres-avec-le-style-de-michael-jackson-2483125.html",
-"s": "tf1info.fr",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "智通AH统计|12月17日 _ 股市直播 _ 市场 _ 中金在线",
-"u": "https://sc.stock.cnfol.com/gushizhibo/20261217/32449097.shtml",
-"s": "sc.stock.cnfol.com",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Cadeau de fin dannée : le robot aspirateur laveur LEFANT M280 à moins de 270 € au lieu de 699 € avec ce code promo Amazon",
-"u": "https://www.ladepeche.fr/2026/12/17/cadeau-de-fin-dannee-le-robot-aspirateur-laveur-lefant-m280-a-moins-de-270-eur-au-lieu-de-699-eur-avec-ce-code-promo-amazon-13704531.php",
-"s": "ladepeche.fr",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-amazon",
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Nearly 70 % of humanoid robot shipments still go to research , demonstrations , and data collection",
-"u": "https://www.digitimes.com/news/a20261217PD219/robot-shipments-data-production-taiwan.html",
-"s": "digitimes.com",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot",
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Luca , le premier robot ophtalmologique à deux bras est développé à Montpellier",
-"u": "https://www.ici.fr/emissions/ici-ca-marche-dans-l-herault/luca-le-premier-robot-ophtalmologique-a-deux-bras-est-developpe-a-montpellier-6345137",
-"s": "ici.fr",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Testin XAgent的任务规划 、 多智能体协同与自动化执行实践",
-"u": "https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkemupz0369099.shtml",
-"s": "finance.sina.com.cn",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "AI customer service , private data , social media harm to kids : Here are new CA consumer laws going into effect Jan . 1",
-"u": "https://abc7news.com/post/ai-customer-service-private-data-social-media-harm-kids-here-are-new-ca-consumer-laws-going-effect-jan-1/20169089/",
-"s": "abc7news.com",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "换道  AI+制造  菏泽的路子有啥不一样 ？ |郓城|刘亚|牡丹区|菏泽市|巨野县|ai+制造",
-"u": "https://www.163.com/dy/article/LECA4B7V0514R9KU.html",
-"s": "163.com",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "МегаФон предоставит абонентам усиленную защиту от мошенников на новогодние праздники – Tverlife . ru свежие новости Твери и Тверской области",
-"u": "https://tverlife.ru/lenta/megafon-predostavit-abonentam-usilennuju-zashhitu-ot-moshennikov-na-novogodnie-prazdniki/",
-"s": "tverlife.ru",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "ソフトバンクと西鉄 、 施設運営にAIやロボ活用 福岡 ・ ワンビルで",
-"u": "https://www.nikkei.com/article/DGXZQOJC157YX0V11C26A2000000/",
-"s": "nikkei.com",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "端侧AI量产预期升温 ， 消费电子产业链迎放量窗口",
-"u": "https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkemupi1562227.shtml",
-"s": "finance.sina.com.cn",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
 ]
 },
 {
@@ -5981,6 +5982,30 @@
 ],
 "candidates": [
 {
+"t": "Kraken Robotics Cools Off After Surge of Naval Orders and Acquisition Activity",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOG1TVExMdWZjOTZ0bTg0WXpJdDkwbXA5bGlxMlJGUFBacThVc0g1ZDRQOFgyS2MxdDdxdGN5aXQ1TkwtakpUbUpaOGJBdVl4VGNuZkdKSTNWaW1MaXluQkUxeVM2RzV1VlJ2SjJObkU5cThuWldXdjQ0am54eDlacllhSVdiOElXWHZpaFJiR3ZiOG1Fc2xxZVVVOEFOcTcycXB4eG9VRVZvOUJKVHRkU1g4LUc?oc=5",
+"s": "Google News",
+"d": "2026-12-23",
+"k": "ma",
+"c": []
+},
+{
+"t": "Drone Maker Quantum Extends Funding Round At $11bn Valuation",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdnVsbzhaeEFfeUhGTzFNcmZnVUVXUEVwSUk1LUtjN2dZQ1AyTEZmNEpLZHR2dF9kMHBvby1QcG5pdzE5Y3otVE8xcENyVDk1dW50Y050TjlVeVFNd1dZb01yWWxZRmFmUDlYcUh1SzQ4YUtjbEV6YllTR2kxVEk1Rk5B?oc=5",
+"s": "Google News",
+"d": "2026-12-23",
+"k": "funding",
+"c": []
+},
+{
+"t": "HK IPO Subscription: UiBot Robotics Subscription Analysis",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uUFdpZlpSc3Nqc1cxYkdRV1BOYnVRYlNJNGtBekpFU0RRaEtuXzRwM2NRVExHUElYdEh6TFV5eXRFT2hGN1RJVm1lRGl0Rkdudnow?oc=5",
+"s": "Google News",
+"d": "2026-12-23",
+"k": "ipo",
+"c": []
+},
+{
 "t": "Epicure Robotics raises $1M to expand smoothie kiosk network",
 "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWkJzdmdoYU8yaUpuWHkybFo3bU5wNmZpajFQNEg2TU1YSEVTcURXbEpBcF9zZ0FGWE9rNE82LTlWaDI5U0YwcEpVb3AyeXhHeGw0N2ROTHpyYXRCWDlaa3lZM2dYeFRfempTTDU2VlEyZnlNT0tIZkZfdDBUdEQyUndNVEF5ZHlJVzZhLTBPajRtYnk2U1pZMEpZbkZvZ3M?oc=5",
 "s": "Google News",
@@ -6010,6 +6035,14 @@
 "s": "Google News",
 "d": "2026-12-22",
 "k": "ipo",
+"c": []
+},
+{
+"t": "DroneBase, Inc. filed SEC Form D",
+"u": "https://www.sec.gov/Archives/edgar/data/1676896/000167689626000004/0001676896-26-000004-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-22",
+"k": "funding",
 "c": []
 },
 {
@@ -6265,38 +6298,6 @@
 "u": "https://www.sec.gov/Archives/edgar/data/2166283/000216628326000001/0002166283-26-000001-index.htm",
 "s": "SEC EDGAR",
 "d": "2026-12-17",
-"k": "funding",
-"c": []
-},
-{
-"t": "Aktoria Robotics raises $6 million for real-world robot training data",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNakpmMzNrWHh6V181VnFNNXBvVldlZlIzZWl6NHZNRkU4cmtLTkpHd1lNTlIwSkV3OXV1bmJ5b0ZHTTlwT3NWM2pvT0JSelhMU3lGR3NsaFFJYlRNV2FZY0E5YVBCc3k1a2pPRmZFZHpIUXd3cHRIZWdSYTNlQ0ZSRzJvU201Sjl4eHpWbm5INi1ZWFJlY3pnVFd2MTd5LUVtc05uOVZoWQ?oc=5",
-"s": "Google News",
-"d": "2026-12-16",
-"k": "funding",
-"c": []
-},
-{
-"t": "Industry Insights: Robotics Raises: LatentWorlds, Mecka, Overland AI, Reflection Robotics, Slip Robotics",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObTZCNE5BOFlwMG5HYXBNUHNYcWcxRzVzYndxN21GYzRseWQ4UXphbGlJb2FNVVhuZ2FuRUthTUtFYjdBVUpKODJ1ZEtVNDBzYlJoczRpWmdLdlZhRTN6RjRYZThqQ0VkVHA0NEJfVTRnZlZXdzM1WjJHdmpnY3hMMDF3TzZwNlFoMklnV2wzY3VoT3F5S3pjcW9FeUtRMlZ3WGdRVDRjZ0o5LTZiTkFEWW1MdzVvTlZWSmhCWXBWbUwzVktNVXZQaHRCR2dibF8yNEE?oc=5",
-"s": "Google News",
-"d": "2026-12-16",
-"k": "funding",
-"c": []
-},
-{
-"t": "Industry Insights: Robotics Raises: LatentWorlds, Mecka, Overland AI, Reflection Robotics, Slip Robotics",
-"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb3p0NFZpTGRqcDVJRVotS1hVVnJGZ3hXOEp3eFIzRHlja3ZwSEd3Ul83U3NLWTVJTWNOYm5FT0hGWVA0d1dXTHpFaDRSQjN5RklabHBLc0NxNUJJa1A5SXZaRWFGdmxYZFhTRWVGVEJXeTZpZEw4YThKZmdpY2N2SV9tY3BYVzJKTW9mY2RVNFBiQlphZUtCaWlEQThWT1EyRHRyeEx6VWp6aHlzZHJ4aEc5MDU2bmdSUHEwWThvbkFnb1l1TkFJN3A3ZUI?oc=5",
-"s": "Google News",
-"d": "2026-12-16",
-"k": "funding",
-"c": []
-},
-{
-"t": "Polarity Surgical raises $10.5m for oncologic MRI-robotic platform advance",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2RkV2NrTGYzMkVld0NTRU5JM3hLbFk3c0NRLUNVcm0wQmV2U3NOVzRKQVJSbnZiN1Etb2NndmVESWR0RHowZEFUcTJkZGZwM0dzLUtfMHdKMndxT1RNSFFFWnVLRmk3b1BFeFRrUGZaVnRRb29VbFFfOXJPaTd5SFBHblJWZDduUnpOSjY0LVE1eDFSa0c1aTZjTU85UTBUSDYzQjRkckRoaE1OcUxOemNkcG93WDA?oc=5",
-"s": "Google News",
-"d": "2026-12-16",
 "k": "funding",
 "c": []
 }
@@ -24129,6 +24130,26 @@
 "region": "us",
 "news": [
 {
+"t": "Bangladesh ex - minister books flight home despite death sentence",
+"u": "https://dunyanews.tv/en/World/989828-bangladesh-exminister-books-flight-home-despite-death-sentence",
+"s": "dunyanews.tv",
+"d": "2026-12-23",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Tripoli Rejects Saddam Haftar as Eastern Army Commander – Medafrica Times",
+"u": "https://medafricatimes.com/47601-tripoli-rejects-saddam-haftar-as-eastern-army-commander.html",
+"s": "medafricatimes.com",
+"d": "2026-12-23",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
 "t": "Ohio legislative seat flips to a Democrat after recounts of overlooked ballots",
 "u": "https://abcnews.com/US/wireStory/ohio-legislative-seat-flips-democrat-after-recounts-overlooked-139120623",
 "s": "abcnews.com",
@@ -24187,26 +24208,6 @@
 "c": [
 "c-ouster"
 ]
-},
-{
-"t": "Cuba leader vows  hell on Earth  if attacked",
-"u": "https://www.hurriyetdailynews.com/cuba-leader-vows-hell-on-earth-if-attacked-230799",
-"s": "hurriyetdailynews.com",
-"d": "2026-12-20",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | 100 . 7 MIX - FM | Today Hit Music",
-"u": "https://mymixfm.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster/",
-"s": "mymixfm.com",
-"d": "2026-12-19",
-"k": "news",
-"c": [
-"c-ouster"
-]
 }
 ],
 "ticker": {
@@ -24217,10 +24218,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 49,
-"n90": 49,
+"n30": 51,
+"n90": 51,
 "deals90": 1,
-"score": 43.01
+"score": 45.01
 }
 },
 {
@@ -26708,6 +26709,16 @@
 },
 {
 "t": "FORT Robotics SEC filing clears path for Nasdaq listing via SPAC deal",
+"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMW01WnVpMnNWNUlBZ2YxOG0ydm9kbE1UeU51VElCeGJVSGxmZ292S0cxTnJFYVJBZ3puV00wa2RxSUpDMzctN3FrZFNSa0c5am5sa1ZUWlhwOTczQ0pkQnh0NU00aEo3cmJGajg4Q25QWUVwZEEwOEduaWNrQ0I3M1JvbHpsdkZsZlEzeVh4QldMOTI3X0NQZ1VoMmo0a1VVTUtOdTlBSTh3aVdnZjNOcTJzYkI3dXQyZWRIQktsLWoxMUpjZHl5RkdB?oc=5",
+"s": "Google News",
+"d": "2026-12-22",
+"k": "ipo",
+"c": [
+"c-fort-robotics"
+]
+},
+{
+"t": "FORT Robotics SEC filing clears path for Nasdaq listing via SPAC deal",
 "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTG9FRk04cHZZVDVaa0pHblBaU2tvNEtFZE12WHBwUUxRUWh5eDZhT2ZvLUVjTmtfQ2F6QzNLSG5vakhzdGFkS09zSjBSRUhMUXY4d2Nka2FjTXNCRXFRVjdONHRWRVJwOFNJeWVDS0RQU0t6X2laR25mbC1nd1plMjVsVkxsdHVURFpwdHFpV3RoOGQwbllTUDRlX2FtenAxS3R3Y2tINXRZc2tNbmJHSXdqREx6c05WcG5tckJHNFVNTnNpXzFJdy1B?oc=5",
 "s": "Google News",
 "d": "2026-12-22",
@@ -26737,6 +26748,16 @@
 ]
 },
 {
+"t": "FORT Robotics and Newbury Street II Acquisition Corp Announce Effectiveness of Form S-4 Registration Statement in Connection with Proposed Business Combination",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTTY5UVVmTUEzNWRJSDBYQllnbExhME9YTFdSMUlKaFlUc0RyMXJBY3k0c0QxQkNFUzNQWnZ1XzNzdENOV00ySUUzSWdaa1d4cndtX0V0NGdQbUJRQk50S1hJdDFQOEJqb2J2eFR5T01VWGJ5MXBtMXZCZXpnTFU4YWotLVJGMTR5RWJDQnF5WW5vZG5qVlhaWjRyRQ?oc=5",
+"s": "Google News",
+"d": "2026-12-22",
+"k": "ma",
+"c": [
+"c-fort-robotics"
+]
+},
+{
 "t": "NTWO: Newbury Street II holders to vote Jan. 11 on Fort Robotics merger",
 "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQamlZZ19Db0xBb3BkdW1iVktOZ1ZxTzNSZENNVnFjaXFZWVJxUjQzY1p6WERtaGtiZ3VEUVNTSkxLMkxUM1dyUFU4Y0VEMG5scDY4YlJmV0xMaTFFVW1sZVdJNkotaWhFdXhnbHc3Z3lIMlAwMlUwaGJhRDRSdVJKX0NrZ29tNldneThmWjBrOXF2bkREcmlCRlR3ODlFR0FuOUhmRVJB?oc=5",
 "s": "Google News",
@@ -26755,35 +26776,15 @@
 "c": [
 "c-fort-robotics"
 ]
-},
-{
-"t": "NTWO: SPAC Newbury Street II to merge with Fort Robotics, vote set Jan 11",
-"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVJycmJ2Nm5XeXFLTGZFQk9ZNHYwQ1dvR01RQ3RJYTJQem5ERFF2ZDJsd29zOVJUaUR5cnpCS1ZWdHllS2lqS2hxdUx6Wm1uWm0taWpTNnZfZmZlZDlFMS1odGxnbzZXcnRoSXN5QlhVcjFaWm5DcFpoN1BCRXNkX1BiVV9IQjZaa3YwRk1fMnZjRklzWkVGVkNYejVpQQ?oc=5",
-"s": "Google News",
-"d": "2026-12-21",
-"k": "ma",
-"c": [
-"c-fort-robotics"
-]
-},
-{
-"t": "NTWO: SPAC Newbury Street II to merge with Fort Robotics, vote set Jan 11",
-"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMVhUeVFsTXU4a1NoaWFMYlZrdXlRSjZfZ3JGalBWVTdwQ3JoSlBjbmJTZjJtamhOTWgzWW5CbExCLWgydlhHQnY0aktuU2NTSjZKZ2Q1bVA1bExKR1pFZGt2WW9KM015UHJmVWJnN0tTb000ZExVM3UySmptMGRpaFJtR0JQdDFLcUZCTTNnNmk0QkRDajZheGdkNlRXMFJmdC1R?oc=5",
-"s": "Google News",
-"d": "2026-12-21",
-"k": "ma",
-"c": [
-"c-fort-robotics"
-]
 }
 ],
 "val_usd": 556600000.0,
 "round_ym": "2026-11",
 "activity": {
-"n30": 19,
-"n90": 19,
-"deals90": 19,
-"score": 46.68
+"n30": 21,
+"n90": 21,
+"deals90": 21,
+"score": 52.55
 },
 "key_people": [
 {
@@ -29460,6 +29461,29 @@
 "region": "us",
 "news": [
 {
+"t": "The Top 5 Robotics Stories of 2026",
+"u": "https://spectrum.ieee.org/top-robots-stories-2026",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-23",
+"k": "news",
+"c": [
+"c-agility-robotics",
+"c-humanoid-skl-robotics",
+"c-persona-ai",
+"c-walden-robotics"
+]
+},
+{
+"t": "Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbnJWVjFoUzc3UnF3czlSV1h4RVNFeFJ2MFFhSXR4ZEhtOTZmXzVRWVNGNTRoWWM4WWt0OVZVdm9jREt5ajBjQlF4V093d3JBVXNaaVppSEdwemFiYUcxWk9OWUdhTVJqMVFtRV84UHQ5RENNWFhiVm96QnQ4Z1g2Y0stZHgzOVNLRFVGQVoyVXJ5T3c2Q3A5c29XTTA3TWM?oc=5",
+"s": "Google News",
+"d": "2026-12-23",
+"k": "ipo",
+"c": [
+"c-agility-robotics"
+]
+},
+{
 "t": "Agility Robotics surges after Morgan Stanley humanoid robot listing",
 "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPck9uUl9TZTMyZGRWTnMyVlEwM2hXS0FrY2ktdG1sU0JBUkVyd0REcjRXMG01Y1RyeGNQTFV5ckhJQjBwRUNINFNCMWRuNUpQVE91Q3dUTXhLNGVYcktYcUV2amRQN1ZxcEc1Rm5URWh2akM0dGZmRGxCVTZaOW1UTzhKYVhBbHNxVU13NlpvcERJbC12dWNGcjBlbW9vNGNPRnEtc0pUMElpQQ?oc=5",
 "s": "Google News",
@@ -29521,26 +29545,6 @@
 "c": [
 "c-agility-robotics"
 ]
-},
-{
-"t": "Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcEdVRlVsdXBIUW50YWx0YW1sQTJvMWJvQWNMS0tYZ1JPb2ZScnJiVEVOeWN2b1FWV09fd1JiYXlRVkxNNVJaejRiWnZDZUIxZGZmVlJ6RzhUcFFmNDI4dU1NVkF4ZWN3U2dOUGVuNXUwVW4ybVFDQXJZdzR4SHRyWHpTYktMRW9pOTQ3X3pJQ1BxRGlNQndHMFA1UDZqQzFVc3c?oc=5",
-"s": "Google News",
-"d": "2026-12-14",
-"k": "funding",
-"c": [
-"c-agility-robotics"
-]
-},
-{
-"t": "Agility Robotics Shares Rise 14% to $10.42 on Nasdaq Debut Week Follow-Up Trading",
-"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMkFaT2NQdktYanpsblBHUWVDU21idXdvZ0FSbnBqeUVsUk5LSDhvc2ZoaFEwN29xRUpKSWlFQ1NhLU55bkZHV3pnR3NsdFNBRi1DaDVhSndvcHBnSzktS3ItZFI4T3NsWFRQc1Nydmc0NjNGOHVUal9yS01VaEJVNnJvNA?oc=5",
-"s": "Google News",
-"d": "2026-12-11",
-"k": "ipo",
-"c": [
-"c-agility-robotics"
-]
 }
 ],
 "ticker": {
@@ -29551,10 +29555,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 10,
-"n90": 13,
-"deals90": 9,
-"score": 23.68
+"n30": 12,
+"n90": 15,
+"deals90": 10,
+"score": 27.68
 }
 },
 {
@@ -42818,6 +42822,19 @@
 "founded": 2024,
 "news": [
 {
+"t": "The Top 5 Robotics Stories of 2026",
+"u": "https://spectrum.ieee.org/top-robots-stories-2026",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-23",
+"k": "news",
+"c": [
+"c-agility-robotics",
+"c-humanoid-skl-robotics",
+"c-persona-ai",
+"c-walden-robotics"
+]
+},
+{
 "t": "Video Friday: Quadruped Robot Solves Giant Rubik’s Cube by Itself",
 "u": "https://spectrum.ieee.org/video-friday-rubiks-cube-robot",
 "s": "IEEE Spectrum Robotics",
@@ -42834,10 +42851,10 @@
 "val_usd": null,
 "round_ym": "2026-08",
 "activity": {
-"n30": 0,
-"n90": 1,
+"n30": 1,
+"n90": 2,
 "deals90": 0,
-"score": 0.24
+"score": 1.24
 }
 },
 {
@@ -51921,6 +51938,16 @@
 "founded": 2016,
 "news": [
 {
+"t": "Keli Sensing takes $4.47M strategic stake in Pudu Robotics",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3A2Z2FFdnN4NzQxTzJmRW5Cam50WDAyQ2xIOXNoSU9uQi1zTWZ2eHR6OGtFT3lsSWFIa2kwQVhuYzZLbDZfSmlrQl9wekdLM0tkNFI4VDVYRGVpTE81aUhxZnZrTVh3bzNFdk9pQjJVYmluWlVKVktSQ3Q5YlRwZ080dnJsbkhyV2t3UVpkcUZ3ZU50aXc?oc=5",
+"s": "Google News",
+"d": "2026-12-23",
+"k": "ma",
+"c": [
+"c-pudu-robotics"
+]
+},
+{
 "t": "Meituan, HSG to trim stakes in IPO-aspirant Pudu Robotics",
 "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5reVZMQkRQZXFrakJIREpEbkRaOEZpYlpBYmFJY0x0Nm11VEhrRUFKN29MaExITm1ac2pjMVdmY1dmcGxacDZnR2hROVhxOTZPV1hPYy1WMUtpZF9vRXpLSjgzQlBQMG5DRTVyWjJZVy1pVU9zUWprTjJYOA?oc=5",
 "s": "Google News",
@@ -51955,10 +51982,10 @@
 "val_usd": 1500000000.0,
 "round_ym": "2026-04",
 "activity": {
-"n30": 3,
-"n90": 3,
-"deals90": 3,
-"score": 8.1
+"n30": 4,
+"n90": 4,
+"deals90": 4,
+"score": 11.1
 },
 "key_people": [
 {
@@ -52331,6 +52358,19 @@
 "founded": 2026,
 "news": [
 {
+"t": "The Top 5 Robotics Stories of 2026",
+"u": "https://spectrum.ieee.org/top-robots-stories-2026",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-23",
+"k": "news",
+"c": [
+"c-agility-robotics",
+"c-humanoid-skl-robotics",
+"c-persona-ai",
+"c-walden-robotics"
+]
+},
+{
 "t": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
 "u": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
 "s": "IEEE Spectrum Robotics",
@@ -52348,10 +52388,10 @@
 "val_usd": 1100000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 0,
-"n90": 1,
+"n30": 1,
+"n90": 2,
 "deals90": 0,
-"score": 0.47
+"score": 1.47
 },
 "key_people": [
 {
@@ -64360,6 +64400,16 @@
 "founded": 2015,
 "news": [
 {
+"t": "Quantum Systems Wins $11 Billion Valuation Weeks After Hack Idled Its German Military Drones",
+"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc2Y4ZU9XMUpSZ1BSN3N0ZUZLUzVlOFZLcnROUlowNWppcDZTWklGVXVsQkFXcTdDaWRQeXNpek9zSWdfVkQzUUdKaXY2S0FyQ0poQk45aTRPWHk3NENqeEw0N0JueGJiWURjNmZrOFY5NkJudlFkRWwyUm14QkNHTWl6bDdScmQ0a0xkRHZQbFVBdkJWZXVVNGZjMm4zejA3cFBvOWg5Wm1NbTZWR0cxZUVENklwbTRNejF4MnQyM192eElxR3BvT3lpVmxiTzNVMWRuMk1IUFkzeFA0dHlV?oc=5",
+"s": "Google News",
+"d": "2026-12-23",
+"k": "funding",
+"c": [
+"c-quantum-systems"
+]
+},
+{
 "t": "German drone maker Quantum Systems reaches $11B valuation in latest funding round",
 "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdlh3SnBrS1BYbnEyUy11Tjh0aGJBakdDVk01Q1RUNUxTSS1kdVVmS3dwVk9zdmh1cWVJcEVUb3pkOU5qSjRpSU9rX1pCT0hsY3FOaWdjV2xvRDFFUnBxa3ZCSno0OVVTQlhGUmF0UXMyX0F2Z0Q1OEJqMmpxdlVfVFhrMFUySnZPVWlzNFV0OHdjSFNPUGJsbFZ4ZExLMk5PX2J2R3pnNHQ0aWVEbjEtOUszekhvNlNhUk1BeVdvRWhzZjEyTzJQT2Z4ZGRBNzFjQndKNHRyV0pmbVE?oc=5",
 "s": "Google News",
@@ -64403,10 +64453,10 @@
 "val_usd": 8000000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 4,
-"n90": 4,
-"deals90": 4,
-"score": 11.73
+"n30": 5,
+"n90": 5,
+"deals90": 5,
+"score": 14.73
 }
 },
 {
@@ -64770,6 +64820,29 @@
 "founded": 2024,
 "news": [
 {
+"t": "The Top 5 Robotics Stories of 2026",
+"u": "https://spectrum.ieee.org/top-robots-stories-2026",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-23",
+"k": "news",
+"c": [
+"c-agility-robotics",
+"c-humanoid-skl-robotics",
+"c-persona-ai",
+"c-walden-robotics"
+]
+},
+{
+"t": "Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots - EU-Startups",
+"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRVVHNG42c1B5b25Rc0ZQZlc2dEJjQzJyUEJDM0twMU9LYnR3dl9IeURTNGhXYkQ4cmRESXZId0ZoYlJLYjN3cEJzTnJ4WGFsZGZRa2JxTEc1SVV3LXdrRV9NTmJEeTUza256VndVTkdkUEFJZVAweEtJb29mZ3FFYl9iVmV1ZXRteDVWZHhqWmV0NXhELVZYSElUUmxtb1R1MmNyOXhteUZELTlkZHNxQTBzakt3dGEzVktBNm1ja08yNUJiREFQVURXVmRXUQ?oc=5",
+"s": "Google News",
+"d": "2026-12-23",
+"k": "funding",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
 "t": "Agility Robotics surges after Morgan Stanley humanoid robot listing",
 "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPck9uUl9TZTMyZGRWTnMyVlEwM2hXS0FrY2ktdG1sU0JBUkVyd0REcjRXMG01Y1RyeGNQTFV5ckhJQjBwRUNINFNCMWRuNUpQVE91Q3dUTXhLNGVYcktYcUV2amRQN1ZxcEc1Rm5URWh2akM0dGZmRGxCVTZaOW1UTzhKYVhBbHNxVU13NlpvcERJbC12dWNGcjBlbW9vNGNPRnEtc0pUMElpQQ?oc=5",
 "s": "Google News",
@@ -64838,36 +64911,15 @@
 "c-nvidia",
 "c-nvidia-gr00t-isaac"
 ]
-},
-{
-"t": "First Hydrogen Takes 15% Stake in RoboticsCo to Tap Humanoid Robotics Actuation Market",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaFdXUjBEUUpZOE5SeVE1ZzdRVVVNUnE3MlByTUFvdnpHY2tYekI0M0ZwV01Sbkh1UEFRUUFxRWFNYnJpbWtiSVBQSTFkcm5QMDBKMnBJQ2xnclNfRTY5OWFuNnh5UjE3Ulp4UXdVV09PZTJPVlVRUXc1T2hXWlAyMFoxRDhwd09aVUJZbzMzRTkySnhoc1FIdWdldFAtQTRTVGpjR0xWQnlocHNWcm03Y05kbWNKcGljMHc?oc=5",
-"s": "Google News",
-"d": "2026-12-17",
-"k": "ma",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Nearly 70 % of humanoid robot shipments still go to research , demonstrations , and data collection",
-"u": "https://www.digitimes.com/news/a20261217PD219/robot-shipments-data-production-taiwan.html",
-"s": "digitimes.com",
-"d": "2026-12-17",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot",
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 48,
-"n90": 66,
-"deals90": 37,
-"score": 99.51
+"n30": 50,
+"n90": 68,
+"deals90": 38,
+"score": 103.51
 }
 },
 {
@@ -66060,7 +66112,18 @@
 "pid": "p-omer-keilaf"
 }
 ],
-"news": [],
+"news": [
+{
+"t": "Innoviz Technologies Ltd. filed SEC Form 6-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1835654/000117891326005818/0001178913-26-005818-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-22",
+"k": "filing",
+"c": [
+"c-innoviz-technologies"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:INVZ",
 "parent": "",
@@ -66069,10 +66132,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.47
 }
 },
 {
@@ -68348,6 +68411,16 @@
 "founded": 2011,
 "news": [
 {
+"t": "Mujin Raises $168M to Scale Its Robot Operating System",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KNzNRWGREd01fTGY2UUJTcUdWcG1CN3plcUMxb2VoQWRGTHk2WkhyQVhLalNyMUhaUVI0UjZiR19Nc3V4V3JnUENtay1xQmVQREtZ?oc=5",
+"s": "Google News",
+"d": "2026-12-23",
+"k": "funding",
+"c": [
+"c-mujin"
+]
+},
+{
 "t": "Mujin Raises $168 Million In Series D Extension To Expand Physical AI And Robotics",
 "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMkJaSnVncUk0eFlsNlA5N2drU0lfV3FlWTZJbnN1c2JrNkxxN1l3c3pfaWs0bWxoM0VtUHNHcnlLNXY5QWx4OFVhdV9CV2dHX1hXUjljVWJWcGNVTHdKeHdDV1ptbk1VMWpJX1lCcVY0Mk1FcnVnZ0pYQTRIWnd0LXNVNWNJeXB3WTVrYzFUTERDSkpkUzNFYzNZT2ZidVk2N1ZN?oc=5",
 "s": "Google News",
@@ -68381,10 +68454,10 @@
 "val_usd": 1000000000.0,
 "round_ym": "2025-12",
 "activity": {
-"n30": 3,
-"n90": 3,
-"deals90": 3,
-"score": 8.79
+"n30": 4,
+"n90": 4,
+"deals90": 4,
+"score": 11.79
 }
 },
 {

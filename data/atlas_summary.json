@@ -145,20 +145,20 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "440",
+      "v": "459",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
-      "v": "331",
-      "pct": 75,
+      "v": "337",
+      "pct": 73,
       "hi": false
      },
      {
       "k": "Chips",
-      "v": "163",
-      "pct": 37,
+      "v": "167",
+      "pct": 36,
       "hi": false
      },
      {
@@ -177,19 +177,19 @@
    },
    "foot": [
     {
-     "k": "Agility Robotics surges after Morgan Stanley humanoid robot listing",
-     "v": "Listing · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPck9uUl9TZTMyZGRWTnMyVlEwM2hXS0FrY2ktdG1sU0JBUkVyd0REcjRXMG01Y1RyeGNQTFV5ckhJQjBwRUNINFNCMWRuNUpQVE91Q3dUTXhLNGVYcktYcUV2amRQN1ZxcEc1Rm5URWh2akM0dGZmRGxCVTZaOW1UTzhKYVhBbHNxVU13NlpvcERJbC12dWNGcjBlbW9vNGNPRnEtc0pUMElpQQ?oc=5"
-    },
-    {
-     "k": "Mujin Raises $168 Million In Series D Extension To Expand Physical AI…",
+     "k": "Mujin Raises $168M to Scale Its Robot Operating System",
      "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMkJaSnVncUk0eFlsNlA5N2drU0lfV3FlWTZJbnN1c2JrNkxxN1l3c3pfaWs0bWxoM0VtUHNHcnlLNXY5QWx4OFVhdV9CV2dHX1hXUjljVWJWcGNVTHdKeHdDV1ptbk1VMWpJX1lCcVY0Mk1FcnVnZ0pYQTRIWnd0LXNVNWNJeXB3WTVrYzFUTERDSkpkUzNFYzNZT2ZidVk2N1ZN?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KNzNRWGREd01fTGY2UUJTcUdWcG1CN3plcUMxb2VoQWRGTHk2WkhyQVhLalNyMUhaUVI0UjZiR19Nc3V4V3JnUENtay1xQmVQREtZ?oc=5"
     },
     {
-     "k": "FORT Robotics SEC filing clears path for Nasdaq listing via SPAC deal",
-     "v": "Listing · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZG5rNTdZNEVsdmxTNzZINnlQQnJzYmJCaHhpX1AzRXF5dDRIUENPd080YklLZkpvVWZTTXlRNXZqQlZjcEpxUjlPLVRHeFhvZmxKemxvWFR5OVVUYjVMbTdmeGctU0FDYUx3OElGajhuVzlfdndnWlBvU1AtSTNsYVBxcFI5OWFhM3A4eVVBTEw5dXdNeUJyTEJSczRsWnFOS090M2ZhdFJtVi15YUNJSWQtVzBfQ040b3dqT2M1eFN4TGhH?oc=5"
+     "k": "Quantum Systems Wins $11 Billion Valuation Weeks After Hack Idled Its…",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc2Y4ZU9XMUpSZ1BSN3N0ZUZLUzVlOFZLcnROUlowNWppcDZTWklGVXVsQkFXcTdDaWRQeXNpek9zSWdfVkQzUUdKaXY2S0FyQ0poQk45aTRPWHk3NENqeEw0N0JueGJiWURjNmZrOFY5NkJudlFkRWwyUm14QkNHTWl6bDdScmQ0a0xkRHZQbFVBdkJWZXVVNGZjMm4zejA3cFBvOWg5Wm1NbTZWR0cxZUVENklwbTRNejF4MnQyM192eElxR3BvT3lpVmxiTzNVMWRuMk1IUFkzeFA0dHlV?oc=5"
+    },
+    {
+     "k": "Bionic hand developer BionIT Labs raises €6.7 million to bring its…",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRVVHNG42c1B5b25Rc0ZQZlc2dEJjQzJyUEJDM0twMU9LYnR3dl9IeURTNGhXYkQ4cmRESXZId0ZoYlJLYjN3cEJzTnJ4WGFsZGZRa2JxTEc1SVV3LXdrRV9NTmJEeTUza256VndVTkdkUEFJZVAweEtJb29mZ3FFYl9iVmV1ZXRteDVWZHhqWmV0NXhELVZYSElUUmxtb1R1MmNyOXhteUZELTlkZHNxQTBzakt3dGEzVktBNm1ja08yNUJiREFQVURXVmRXUQ?oc=5"
     }
    ]
   }
