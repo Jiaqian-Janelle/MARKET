@@ -1,0 +1,1022 @@
+{
+ "as_of": "2026-12-23T18:56:55Z",
+ "policy": {
+  "tier1": "Original bytes archived: publisher may revise or withdraw (Treasury curve). FINRA files are tier 1 by nature, but their redistribution terms are still being checked, so only hashes and aggregates are public.",
+  "tier2": "URL and sha256 only: the publisher keeps the document at a permanent address (SEC filings).",
+  "tier3": "Licensed secondary source with spot checks against official closes (prices, private repository)."
+ },
+ "sources": [
+  {
+   "key": "form4",
+   "name": "SEC Form 4 · insider transactions",
+   "publisher": "U.S. Securities and Exchange Commission",
+   "tier": 2,
+   "home": "https://www.sec.gov/edgar/search/",
+   "run": {
+    "ok": true,
+    "issuers": 70,
+    "filings": 918,
+    "rows_added": 2525,
+    "errors": 0,
+    "ran": "2026-12-23T18:51:43Z"
+   },
+   "checks": [
+    {
+     "name": "Required fields present",
+     "passed": 2525,
+     "total": 2525,
+     "rate": 1.0,
+     "what": "Owner, transaction date, code and share count are all filled in.",
+     "examples": []
+    },
+    {
+     "name": "Transaction date not after filing date",
+     "passed": 2525,
+     "total": 2525,
+     "rate": 1.0,
+     "what": "A Form 4 cannot report a trade that has not happened yet.",
+     "examples": []
+    },
+    {
+     "name": "Issuer symbol in the filing matches our ticker",
+     "passed": 2524,
+     "total": 2525,
+     "rate": 0.9996,
+     "what": "The ticker printed inside the XML is the one we mapped from the SEC ticker file.",
+     "examples": [
+      "https://www.sec.gov/Archives/edgar/data/2074973/000121390026116087/ownership.xml"
+     ]
+    },
+    {
+     "name": "Open-market buys and sells carry a price",
+     "passed": 1445,
+     "total": 1445,
+     "rate": 1.0,
+     "what": "Codes P and S are market trades, so the price must be above zero.",
+     "examples": []
+    },
+    {
+     "name": "Holdings arithmetic adds up",
+     "passed": 1551,
+     "total": 1641,
+     "rate": 0.9452,
+     "what": "Shares owned after each trade equal the previous balance plus or minus the shares traded.",
+     "examples": [
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248826000197/wk-form4_1794870238.xml",
+      "https://www.sec.gov/Archives/edgar/data/820318/000089914026001100/form4.xml",
+      "https://www.sec.gov/Archives/edgar/data/1047127/000115892626000008/wk-form4_1796081797.xml",
+      "https://www.sec.gov/Archives/edgar/data/1047127/000115892226000004/wk-form4_1796080751.xml",
+      "https://www.sec.gov/Archives/edgar/data/1047127/000115892226000004/wk-form4_1796080751.xml"
+     ]
+    }
+   ],
+   "facts": {
+    "transactions": 2525,
+    "filings": 831,
+    "issuers": 63,
+    "late_share": 0.0325,
+    "median_lag_bdays": 2,
+    "codes": {
+     "A": 209,
+     "C": 16,
+     "D": 14,
+     "F": 291,
+     "G": 104,
+     "I": 1,
+     "J": 38,
+     "M": 407,
+     "P": 73,
+     "S": 1372
+    },
+    "plan_10b5_1_share": 0.516,
+    "open_market_buy_value": 80216610,
+    "open_market_sell_value": 2376659596
+   },
+   "sample": [
+    {
+     "accepted": "2026-12-22T22:31:47.000Z",
+     "company": "Vistra",
+     "symbol": "VST",
+     "owner": "Moore Stephanie Zapata",
+     "role": "officer",
+     "code": "S",
+     "shares": 200.0,
+     "price": 150.005,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1692819/000170363426000010/wk-form4_1797978705.xml",
+     "sha256": "f87e489ce94e",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-22T21:19:48.000Z",
+     "company": "Oklo",
+     "symbol": "OKLO",
+     "owner": "Narayanadas Vivek",
+     "role": "officer",
+     "code": "S",
+     "shares": 88.0,
+     "price": 22.75,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000043/wk-form4_1797974386.xml",
+     "sha256": "6a146e65e8f2",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-22T21:08:49.000Z",
+     "company": "Talen Energy",
+     "symbol": "TLN",
+     "owner": "Wright Andrew M",
+     "role": "officer",
+     "code": "S",
+     "shares": 3048.0,
+     "price": 400.4639,
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/wk-form4_1797973726.xml",
+     "sha256": "fe04ebb819a0",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-22T21:08:49.000Z",
+     "company": "Talen Energy",
+     "symbol": "TLN",
+     "owner": "Wright Andrew M",
+     "role": "officer",
+     "code": "S",
+     "shares": 626.0,
+     "price": 401.5422,
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/wk-form4_1797973726.xml",
+     "sha256": "fe04ebb819a0",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-22T21:08:49.000Z",
+     "company": "Talen Energy",
+     "symbol": "TLN",
+     "owner": "Wright Andrew M",
+     "role": "officer",
+     "code": "S",
+     "shares": 1878.0,
+     "price": 402.589,
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/wk-form4_1797973726.xml",
+     "sha256": "fe04ebb819a0",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-22T21:08:49.000Z",
+     "company": "Talen Energy",
+     "symbol": "TLN",
+     "owner": "Wright Andrew M",
+     "role": "officer",
+     "code": "S",
+     "shares": 1179.0,
+     "price": 403.4535,
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/wk-form4_1797973726.xml",
+     "sha256": "fe04ebb819a0",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-22T21:08:49.000Z",
+     "company": "Talen Energy",
+     "symbol": "TLN",
+     "owner": "Wright Andrew M",
+     "role": "officer",
+     "code": "S",
+     "shares": 1839.0,
+     "price": 404.5246,
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/wk-form4_1797973726.xml",
+     "sha256": "fe04ebb819a0",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-22T21:08:49.000Z",
+     "company": "Talen Energy",
+     "symbol": "TLN",
+     "owner": "Wright Andrew M",
+     "role": "officer",
+     "code": "S",
+     "shares": 2709.0,
+     "price": 405.5004,
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/wk-form4_1797973726.xml",
+     "sha256": "fe04ebb819a0",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-22T21:08:49.000Z",
+     "company": "Talen Energy",
+     "symbol": "TLN",
+     "owner": "Wright Andrew M",
+     "role": "officer",
+     "code": "S",
+     "shares": 3207.0,
+     "price": 406.4044,
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/wk-form4_1797973726.xml",
+     "sha256": "fe04ebb819a0",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-22T21:08:49.000Z",
+     "company": "Talen Energy",
+     "symbol": "TLN",
+     "owner": "Wright Andrew M",
+     "role": "officer",
+     "code": "S",
+     "shares": 514.0,
+     "price": 407.0774,
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/wk-form4_1797973726.xml",
+     "sha256": "fe04ebb819a0",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-22T16:04:57.000Z",
+     "company": "Tower Semiconductor",
+     "symbol": "TSEM",
+     "owner": "Mor Rafy",
+     "role": "officer",
+     "code": "S",
+     "shares": 181.0,
+     "price": 142.39,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/928876/000197640826001067/primary_doc.xml",
+     "sha256": "3246093f21f0",
+     "plan": false
+    },
+    {
+     "accepted": "2026-12-22T16:04:57.000Z",
+     "company": "Tower Semiconductor",
+     "symbol": "TSEM",
+     "owner": "Mor Rafy",
+     "role": "officer",
+     "code": "S",
+     "shares": 252.0,
+     "price": 143.32,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/928876/000197640826001067/primary_doc.xml",
+     "sha256": "3246093f21f0",
+     "plan": false
+    },
+    {
+     "accepted": "2026-12-22T16:04:57.000Z",
+     "company": "Tower Semiconductor",
+     "symbol": "TSEM",
+     "owner": "Mor Rafy",
+     "role": "officer",
+     "code": "S",
+     "shares": 113.0,
+     "price": 144.63,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/928876/000197640826001067/primary_doc.xml",
+     "sha256": "3246093f21f0",
+     "plan": false
+    },
+    {
+     "accepted": "2026-12-22T16:04:57.000Z",
+     "company": "Tower Semiconductor",
+     "symbol": "TSEM",
+     "owner": "Mor Rafy",
+     "role": "officer",
+     "code": "S",
+     "shares": 470.0,
+     "price": 145.77,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/928876/000197640826001067/primary_doc.xml",
+     "sha256": "3246093f21f0",
+     "plan": false
+    },
+    {
+     "accepted": "2026-12-22T16:04:57.000Z",
+     "company": "Tower Semiconductor",
+     "symbol": "TSEM",
+     "owner": "Mor Rafy",
+     "role": "officer",
+     "code": "S",
+     "shares": 636.0,
+     "price": 146.48,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/928876/000197640826001067/primary_doc.xml",
+     "sha256": "3246093f21f0",
+     "plan": false
+    },
+    {
+     "accepted": "2026-12-22T16:04:57.000Z",
+     "company": "Tower Semiconductor",
+     "symbol": "TSEM",
+     "owner": "Mor Rafy",
+     "role": "officer",
+     "code": "S",
+     "shares": 613.0,
+     "price": 147.58,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/928876/000197640826001067/primary_doc.xml",
+     "sha256": "3246093f21f0",
+     "plan": false
+    },
+    {
+     "accepted": "2026-12-22T16:04:57.000Z",
+     "company": "Tower Semiconductor",
+     "symbol": "TSEM",
+     "owner": "Mor Rafy",
+     "role": "officer",
+     "code": "S",
+     "shares": 83.0,
+     "price": 148.79,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/928876/000197640826001067/primary_doc.xml",
+     "sha256": "3246093f21f0",
+     "plan": false
+    },
+    {
+     "accepted": "2026-12-22T00:39:31.000Z",
+     "company": "Agility Robotics",
+     "symbol": "AGLT",
+     "owner": "DCVC V GP, LLC",
+     "role": "10% owner",
+     "code": "S",
+     "shares": 400000.0,
+     "price": 12.57,
+     "date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2074973/000110465926139762/tm2632494-1_4seq1.xml",
+     "sha256": "6c308f43f741",
+     "plan": false
+    },
+    {
+     "accepted": "2026-12-22T00:31:38.000Z",
+     "company": "Arista Networks",
+     "symbol": "ANET",
+     "owner": "Breithaupt Chantelle Yvette",
+     "role": "officer",
+     "code": "S",
+     "shares": 1224.0,
+     "price": 215.0,
+     "date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000338/edgardoc.xml",
+     "sha256": "0117c4d8a845",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-21T21:10:55.000Z",
+     "company": "Oklo",
+     "symbol": "OKLO",
+     "owner": "Narayanadas Vivek",
+     "role": "officer",
+     "code": "S",
+     "shares": 192.0,
+     "price": 20.5695,
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000041/wk-form4_1797887452.xml",
+     "sha256": "28d36d732839",
+     "plan": false
+    },
+    {
+     "accepted": "2026-12-21T21:09:52.000Z",
+     "company": "Jabil",
+     "symbol": "JBL",
+     "owner": "Priestley Andrew",
+     "role": "officer",
+     "code": "S",
+     "shares": 2805.0,
+     "price": 316.0,
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/898293/000122520826009825/doc4.xml",
+     "sha256": "b7b07a9bf62e",
+     "plan": false
+    },
+    {
+     "accepted": "2026-12-21T21:09:51.000Z",
+     "company": "Jabil",
+     "symbol": "JBL",
+     "owner": "Hebard Gregory B",
+     "role": "officer",
+     "code": "S",
+     "shares": 5231.0,
+     "price": 311.1301,
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/898293/000122520826009824/doc4.xml",
+     "sha256": "6a7a61fe264c",
+     "plan": false
+    },
+    {
+     "accepted": "2026-12-21T21:08:50.000Z",
+     "company": "Jabil",
+     "symbol": "JBL",
+     "owner": "McKay Francis",
+     "role": "officer",
+     "code": "S",
+     "shares": 9714.0,
+     "price": 311.2601,
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/898293/000122520826009823/doc4.xml",
+     "sha256": "46e6c3d1b067",
+     "plan": false
+    },
+    {
+     "accepted": "2026-12-21T21:06:24.000Z",
+     "company": "Qualcomm",
+     "symbol": "QCOM",
+     "owner": "Palkhiwala Akash J.",
+     "role": "officer",
+     "code": "S",
+     "shares": 233.0,
+     "price": 164.7397,
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000148/edgardoc.xml",
+     "sha256": "c13378a28294",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-21T21:06:24.000Z",
+     "company": "Qualcomm",
+     "symbol": "QCOM",
+     "owner": "Palkhiwala Akash J.",
+     "role": "officer",
+     "code": "S",
+     "shares": 303.0,
+     "price": 165.7344,
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000148/edgardoc.xml",
+     "sha256": "c13378a28294",
+     "plan": true
+    }
+   ],
+   "last_record": "2026-12-22T22:31:47.000Z",
+   "status": "amber"
+  },
+  {
+   "key": "formd",
+   "name": "SEC Form D · private offerings",
+   "publisher": "U.S. Securities and Exchange Commission",
+   "tier": 2,
+   "home": "https://www.sec.gov/edgar/search/",
+   "run": {
+    "ok": true,
+    "index_days": 3,
+    "d_filings_scanned": 838,
+    "matched": 0,
+    "rows_added": 0,
+    "ran": "2026-12-23T18:53:27Z"
+   },
+   "checks": [
+    {
+     "name": "Amount sold not above offering size",
+     "passed": 0,
+     "total": 0,
+     "rate": null,
+     "what": "Total sold cannot exceed the total offering amount.",
+     "examples": []
+    },
+    {
+     "name": "Sold plus remaining equals offering",
+     "passed": 0,
+     "total": 0,
+     "rate": null,
+     "what": "The three amounts on the form must add up.",
+     "examples": []
+    },
+    {
+     "name": "Form D amount agrees with the Atlas round (within 25%)",
+     "passed": 0,
+     "total": 0,
+     "rate": null,
+     "what": "Cross-check of a news-sourced round size against the company's own filing. A mismatch can be a different round or tranche, so it is a flag for review, not an error.",
+     "examples": []
+    }
+   ],
+   "facts": {
+    "filings": 0,
+    "companies": 0
+   },
+   "compared": [],
+   "sample": [],
+   "status": "amber"
+  },
+  {
+   "key": "finra",
+   "name": "FINRA Reg SHO · daily short sale volume",
+   "publisher": "FINRA",
+   "tier": 1,
+   "home": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
+   "run": {
+    "ok": true,
+    "days": 20,
+    "last": "2026-12-22",
+    "ran": "2026-12-23T18:56:54Z"
+   },
+   "checks": [
+    {
+     "name": "File published for each weekday",
+     "passed": 18,
+     "total": 20,
+     "rate": 0.9,
+     "what": "A missing weekday is either a market holiday or a gap. FINRA posts by 6pm ET.",
+     "examples": [
+      "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261126.txt",
+      "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261223.txt"
+     ]
+    },
+    {
+     "name": "Header is the documented format",
+     "passed": 18,
+     "total": 18,
+     "rate": 1.0,
+     "what": "Date | Symbol | ShortVolume | ShortExemptVolume | TotalVolume | Market.",
+     "examples": []
+    },
+    {
+     "name": "Short volume never above total volume",
+     "passed": 18,
+     "total": 18,
+     "rate": 1.0,
+     "what": "Checked on every row of every file.",
+     "examples": []
+    },
+    {
+     "name": "Exempt short volume never above short volume",
+     "passed": 18,
+     "total": 18,
+     "rate": 1.0,
+     "what": "Checked on every row of every file.",
+     "examples": []
+    },
+    {
+     "name": "Every row carries the file date",
+     "passed": 18,
+     "total": 18,
+     "rate": 1.0,
+     "what": "Rows dated on another day would mean a stale or mixed file.",
+     "examples": []
+    },
+    {
+     "name": "No duplicate symbols",
+     "passed": 18,
+     "total": 18,
+     "rate": 1.0,
+     "what": "Each symbol appears once per file.",
+     "examples": []
+    }
+   ],
+   "facts": {
+    "days": 18,
+    "updated_files": 0
+   },
+   "series": [
+    {
+     "date": "2026-11-27",
+     "all": 0.4748,
+     "atlas": 0.4412,
+     "seg": {
+      "machines": 0.5099,
+      "compute": 0.4618,
+      "materials": 0.4585,
+      "semis": 0.3749,
+      "ecosystem": 0.4928,
+      "energy": 0.5132
+     },
+     "rows": 12522,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "aedd5567d2cd",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261127.txt"
+    },
+    {
+     "date": "2026-11-30",
+     "all": 0.4774,
+     "atlas": 0.4443,
+     "seg": {
+      "machines": 0.5101,
+      "compute": 0.4669,
+      "materials": 0.4422,
+      "semis": 0.4268,
+      "ecosystem": 0.3568,
+      "energy": 0.4445
+     },
+     "rows": 12376,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "493562b380d9",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261130.txt"
+    },
+    {
+     "date": "2026-12-01",
+     "all": 0.4741,
+     "atlas": 0.4847,
+     "seg": {
+      "machines": 0.4983,
+      "compute": 0.5278,
+      "materials": 0.4485,
+      "semis": 0.434,
+      "ecosystem": 0.4176,
+      "energy": 0.5068
+     },
+     "rows": 12379,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "70a5039e50d2",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261201.txt"
+    },
+    {
+     "date": "2026-12-02",
+     "all": 0.4777,
+     "atlas": 0.4785,
+     "seg": {
+      "machines": 0.5012,
+      "compute": 0.4654,
+      "materials": 0.5412,
+      "semis": 0.45,
+      "ecosystem": 0.3525,
+      "energy": 0.4896
+     },
+     "rows": 12435,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "3eec8e270805",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261202.txt"
+    },
+    {
+     "date": "2026-12-03",
+     "all": 0.4662,
+     "atlas": 0.4556,
+     "seg": {
+      "machines": 0.5112,
+      "compute": 0.4716,
+      "materials": 0.4154,
+      "semis": 0.45,
+      "ecosystem": 0.3548,
+      "energy": 0.4473
+     },
+     "rows": 12365,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "a33e8d4c46e5",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261203.txt"
+    },
+    {
+     "date": "2026-12-04",
+     "all": 0.4714,
+     "atlas": 0.4631,
+     "seg": {
+      "machines": 0.4866,
+      "compute": 0.4617,
+      "materials": 0.5867,
+      "semis": 0.4238,
+      "ecosystem": 0.3332,
+      "energy": 0.476
+     },
+     "rows": 12368,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "814261d5f692",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261204.txt"
+    },
+    {
+     "date": "2026-12-07",
+     "all": 0.4605,
+     "atlas": 0.4329,
+     "seg": {
+      "machines": 0.4984,
+      "compute": 0.4188,
+      "materials": 0.5309,
+      "semis": 0.3207,
+      "ecosystem": 0.3797,
+      "energy": 0.4379
+     },
+     "rows": 12374,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "c5dc09c77ec5",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261207.txt"
+    },
+    {
+     "date": "2026-12-08",
+     "all": 0.4712,
+     "atlas": 0.4601,
+     "seg": {
+      "machines": 0.5265,
+      "compute": 0.4376,
+      "materials": 0.4819,
+      "semis": 0.4125,
+      "ecosystem": 0.38,
+      "energy": 0.4595
+     },
+     "rows": 12354,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "f6d314a5ec9b",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261208.txt"
+    },
+    {
+     "date": "2026-12-09",
+     "all": 0.4713,
+     "atlas": 0.4548,
+     "seg": {
+      "machines": 0.4713,
+      "compute": 0.4394,
+      "materials": 0.533,
+      "semis": 0.4122,
+      "ecosystem": 0.4877,
+      "energy": 0.5013
+     },
+     "rows": 12324,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "412902276aef",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261209.txt"
+    },
+    {
+     "date": "2026-12-10",
+     "all": 0.4684,
+     "atlas": 0.4838,
+     "seg": {
+      "machines": 0.499,
+      "compute": 0.521,
+      "materials": 0.5418,
+      "semis": 0.4549,
+      "ecosystem": 0.436,
+      "energy": 0.5117
+     },
+     "rows": 12349,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "a3bd8f9984de",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261210.txt"
+    },
+    {
+     "date": "2026-12-11",
+     "all": 0.4672,
+     "atlas": 0.4351,
+     "seg": {
+      "machines": 0.4429,
+      "compute": 0.4556,
+      "materials": 0.4657,
+      "semis": 0.4346,
+      "ecosystem": 0.3477,
+      "energy": 0.4258
+     },
+     "rows": 12318,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "897b6e466175",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261211.txt"
+    },
+    {
+     "date": "2026-12-14",
+     "all": 0.4535,
+     "atlas": 0.4645,
+     "seg": {
+      "machines": 0.514,
+      "compute": 0.3911,
+      "materials": 0.5265,
+      "semis": 0.4429,
+      "ecosystem": 0.3319,
+      "energy": 0.4919
+     },
+     "rows": 12364,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "d4670b1ca16a",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261214.txt"
+    },
+    {
+     "date": "2026-12-15",
+     "all": 0.4651,
+     "atlas": 0.4562,
+     "seg": {
+      "machines": 0.5097,
+      "compute": 0.4123,
+      "materials": 0.4893,
+      "semis": 0.3949,
+      "ecosystem": 0.2897,
+      "energy": 0.4807
+     },
+     "rows": 12393,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "4ab06a1e1d1d",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261215.txt"
+    },
+    {
+     "date": "2026-12-16",
+     "all": 0.4606,
+     "atlas": 0.4686,
+     "seg": {
+      "machines": 0.4417,
+      "compute": 0.4195,
+      "materials": 0.4409,
+      "semis": 0.4685,
+      "ecosystem": 0.3109,
+      "energy": 0.5255
+     },
+     "rows": 12357,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "c2552a600370",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261216.txt"
+    },
+    {
+     "date": "2026-12-17",
+     "all": 0.4547,
+     "atlas": 0.4651,
+     "seg": {
+      "machines": 0.4642,
+      "compute": 0.469,
+      "materials": 0.4353,
+      "semis": 0.4828,
+      "ecosystem": 0.3778,
+      "energy": 0.495
+     },
+     "rows": 12319,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "5188cafb59f8",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261217.txt"
+    },
+    {
+     "date": "2026-12-18",
+     "all": 0.4609,
+     "atlas": 0.4607,
+     "seg": {
+      "machines": 0.4341,
+      "compute": 0.4869,
+      "materials": 0.4695,
+      "semis": 0.4653,
+      "ecosystem": 0.4348,
+      "energy": 0.5121
+     },
+     "rows": 12374,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "6cdaa0ed442e",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261218.txt"
+    },
+    {
+     "date": "2026-12-21",
+     "all": 0.4463,
+     "atlas": 0.456,
+     "seg": {
+      "machines": 0.4982,
+      "compute": 0.5,
+      "materials": 0.5616,
+      "semis": 0.4362,
+      "ecosystem": 0.4126,
+      "energy": 0.4481
+     },
+     "rows": 12376,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "b727628d8fbf",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261221.txt"
+    },
+    {
+     "date": "2026-12-22",
+     "all": 0.4536,
+     "atlas": 0.4678,
+     "seg": {
+      "machines": 0.5592,
+      "compute": 0.4457,
+      "materials": 0.6125,
+      "semis": 0.426,
+      "ecosystem": 0.3824,
+      "energy": 0.4625
+     },
+     "rows": 12322,
+     "covered": 70,
+     "expected": 70,
+     "changed": false,
+     "sha256": "7d4d4a0451f1",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261222.txt"
+    }
+   ],
+   "note": "Off-exchange trades only, not consolidated with exchange volume, and not the same as short interest.",
+   "status": "amber"
+  },
+  {
+   "key": "treasury",
+   "name": "U.S. Treasury · daily par yield curve",
+   "publisher": "U.S. Department of the Treasury",
+   "tier": 1,
+   "home": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+   "run": {
+    "ok": true,
+    "rows": 244,
+    "values_added": 3416,
+    "fred": 16227,
+    "ran": "2026-12-23T18:56:55Z"
+   },
+   "checks": [
+    {
+     "name": "Yields in a plausible range (0 to 20%)",
+     "passed": 3416,
+     "total": 3416,
+     "rate": 1.0,
+     "what": "Guards against unit or parsing errors.",
+     "examples": []
+    },
+    {
+     "name": "Published dates are weekdays",
+     "passed": 244,
+     "total": 244,
+     "rate": 1.0,
+     "what": "Treasury publishes the curve on business days only.",
+     "examples": []
+    },
+    {
+     "name": "10-year matches FRED DGS10",
+     "passed": 243,
+     "total": 243,
+     "rate": 1.0,
+     "what": "FRED re-publishes the Treasury 10-year constant maturity yield, so the two must agree to the basis point.",
+     "examples": []
+    }
+   ],
+   "facts": {
+    "dates": 244,
+    "values": 3416,
+    "revisions": 0,
+    "last": "2026-12-22",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+    "sha256": "cb07093bf4dc"
+   },
+   "curve": [
+    {
+     "tenor": "1 Mo",
+     "value": 4.34
+    },
+    {
+     "tenor": "1.5 Month",
+     "value": 4.41
+    },
+    {
+     "tenor": "2 Mo",
+     "value": 4.45
+    },
+    {
+     "tenor": "3 Mo",
+     "value": 4.45
+    },
+    {
+     "tenor": "4 Mo",
+     "value": 4.55
+    },
+    {
+     "tenor": "6 Mo",
+     "value": 4.65
+    },
+    {
+     "tenor": "1 Yr",
+     "value": 4.74
+    },
+    {
+     "tenor": "2 Yr",
+     "value": 4.85
+    },
+    {
+     "tenor": "3 Yr",
+     "value": 4.85
+    },
+    {
+     "tenor": "5 Yr",
+     "value": 4.86
+    },
+    {
+     "tenor": "7 Yr",
+     "value": 4.92
+    },
+    {
+     "tenor": "10 Yr",
+     "value": 5.02
+    },
+    {
+     "tenor": "20 Yr",
+     "value": 5.44
+    },
+    {
+     "tenor": "30 Yr",
+     "value": 5.41
+    }
+   ],
+   "status": "green"
+  }
+ ]
+}
