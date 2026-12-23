@@ -120269,6 +120269,46 @@ null
 "as_of": "2026-12-23",
 "new_7d": 0,
 "total": 0
+},
+"generalization": {
+"in_scope": 150,
+"scored": 122,
+"by_score": {
+"0": 4,
+"1": 63,
+"2": 49,
+"3": 6,
+"null": 28
+},
+"axis_coverage": {
+"scenes": 0.553,
+"objects": 0.18,
+"tasks": 0.807,
+"embodiments": 0.68,
+"viewpoints": 0.633,
+"lighting_clutter": 0.12,
+"language": 0.053,
+"operators": 0.147
+},
+"held_out_splits": 21,
+"with_transfer_evidence": 48,
+"as_of": "2026-12-23",
+"note": "Scored 0 to 3 for the 150 most used or largest datasets. 0 means one scene, one object set and one robot. 1 means variation on two or more axes but no test of it. 2 means held-out splits or a published test in unseen conditions. 3 means measured positive transfer across scenes or robots confirmed outside the authors' own setup. Third-party evidence is thin, so a missing test does not prove there is none."
+},
+"growth": {
+"by_release_year": {
+"2018": 1,
+"2019": 2,
+"2020": 1,
+"2021": 3,
+"2022": 7,
+"2023": 13,
+"2024": 18,
+"2025": 150,
+"2026": 447,
+"not stated": 136
+},
+"note": "Year the dataset repository was created where no release date is stated, which tilts the count toward recent years."
 }
 }
 }
