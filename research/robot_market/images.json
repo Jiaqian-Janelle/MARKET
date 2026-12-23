@@ -1,0 +1,303 @@
+{
+ "AgiBot": {
+  "file": "assets/robots/agibot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:AGIBOT-X2-_by_JxFile_MWC26.jpg",
+  "licence": "CC BY 4.0",
+  "credit": "Jorge Jaramillo",
+  "product": "AgiBot X2 humanoid"
+ },
+ "Hyundai Motor (Boston Dynamics)": {
+  "file": "assets/robots/hyundai-motor.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Boston_Dynamics_Atlas_(1).jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Damian B Oh",
+  "product": "Boston Dynamics Atlas"
+ },
+ "LG Electronics": {
+  "file": "assets/robots/lg-electronics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:LG,_IFA_2018,_Berlin_(P1070244).jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Matti Blume",
+  "product": "LG CLOi CleanBot (2018), an earlier robot"
+ },
+ "Toyota": {
+  "file": "assets/robots/toyota.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Toyota_partner_Robot.JPG",
+  "licence": "CC0",
+  "credit": "Tokumeigakarinoaoshima",
+  "product": "Toyota Partner Robot, an earlier robot"
+ },
+ "Unitree": {
+  "file": "assets/robots/unitree.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Unitree_G1.jpg",
+  "licence": "CC0",
+  "credit": "Sayanesy",
+  "product": "Unitree G1"
+ },
+ "XPeng": {
+  "file": "assets/robots/xpeng.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:XPeng_Iron_at_Auto_Guangzhou_2025_20251123.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Tim Wu",
+  "product": "XPeng IRON"
+ },
+ "UBTECH": {
+  "file": "assets/robots/ubtech.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cruzr_S2_of_UBTech_at_2026_Web_Summit.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Runawaymo",
+  "product": "UBTECH Cruzr S2"
+ },
+ "Tesla": {
+  "file": "assets/robots/tesla.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tesla_Bot_2023.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Premeditated",
+  "product": "Tesla Bot (Optimus) display model"
+ },
+ "LimX Dynamics": {
+  "file": "assets/robots/limx-dynamics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:044_MNACTEC_(Terrassa),_exposici%C3%B3_temporal_Robots,_robot_androide_LimX_Luna.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Enric",
+  "product": "LimX Luna humanoid"
+ },
+ "Shadow Robot": {
+  "file": "assets/robots/shadow-robot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shadow_Hand_Bulb_large.jpg",
+  "licence": "CC BY-SA 3.0",
+  "credit": "Richard Greenhill and Hugo Elias of the Shadow Robot Company",
+  "product": "Shadow Dexterous Hand"
+ },
+ "Yaskawa": {
+  "file": "assets/robots/yaskawa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Welding_Robot_resized.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Ptmetindoerasakti",
+  "product": "Yaskawa welding robot"
+ },
+ "ABB Robotics": {
+  "file": "assets/robots/abb-robotics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ABB_welding_robot.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Ana 2016",
+  "product": "ABB welding robot"
+ },
+ "Fanuc": {
+  "file": "assets/robots/fanuc.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fanuc_LR_Mate_200iD_7L_aka_%E2%80%9CRoberta%E2%80%9D_counts_meds_and_fills_prescriptions_Luke_AFB.jpg",
+  "licence": "public domain",
+  "credit": "Caleb F. Butler",
+  "product": "FANUC LR Mate 200iD/7L"
+ },
+ "KUKA": {
+  "file": "assets/robots/kuka.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:3D_Printshow_2014_London_-_Industrial_robot_3D_printer_v01_(14964343917).jpg",
+  "licence": "CC BY 2.0",
+  "credit": "Creative Tools from Halmstad, Sweden",
+  "product": "KUKA industrial robot used for 3D printing"
+ },
+ "Dobot": {
+  "file": "assets/robots/dobot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dobot_Magician_in_Robotics_Laboratory_01.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Giacomo Alessandroni",
+  "product": "Dobot Magician desktop arm"
+ },
+ "Staubli Robotics": {
+  "file": "assets/robots/staubli-robotics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Staeubli_Robots_line.jpg",
+  "licence": "CC0",
+  "credit": "Clemenspool",
+  "product": "Staubli robots on a production line"
+ },
+ "Teradyne Robotics (Universal Robots and MiR)": {
+  "file": "assets/robots/teradyne-robotics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:UR16e_robot_arm.png",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Auledas",
+  "product": "Universal Robots UR16e"
+ },
+ "Comau": {
+  "file": "assets/robots/comau.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Comau_robotics.jpg",
+  "licence": "CC BY-SA 3.0",
+  "credit": "S211897polito",
+  "product": "Comau industrial robot"
+ },
+ "Agile Robots": {
+  "file": "assets/robots/agile-robots.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Franka_Emika2.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Ims",
+  "product": "Franka Emika arm (Franka Robotics is part of Agile Robots)"
+ },
+ "Ocado": {
+  "file": "assets/robots/ocado.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ocado_warehouse_bots.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Techwords",
+  "product": "Ocado grid robots"
+ },
+ "Amazon Robotics": {
+  "file": "assets/robots/amazon-robotics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Amazon_warehouse_robot_2020.JPG",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Geni",
+  "product": "Amazon warehouse drive robot"
+ },
+ "ANYbotics": {
+  "file": "assets/robots/anybotics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Anymal-robot-inspection-power-grid.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Cvoellmy",
+  "product": "ANYbotics ANYmal D"
+ },
+ "Coco Robotics": {
+  "file": "assets/robots/coco-robotics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Coco_delivery_robot_2.jpg",
+  "licence": "CC0",
+  "credit": "Mx. Granger",
+  "product": "Coco delivery robot"
+ },
+ "Jungheinrich": {
+  "file": "assets/robots/jungheinrich.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jungheinrich_Autonomous_Mobile_Robot_arculee_M.jpg",
+  "licence": "CC BY 4.0",
+  "credit": "Marc Auledas Noguera (Auledas)",
+  "product": "Jungheinrich arculee M"
+ },
+ "Nuro": {
+  "file": "assets/robots/nuro.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nuro_P2_test_car_(San_Francisco,_July_2025)_-1.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "HaeB",
+  "product": "Nuro P2 test car"
+ },
+ "Serve Robotics": {
+  "file": "assets/robots/serve-robotics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Serve_Robotics_Food_Delivery_Robot.jpg",
+  "licence": "CC BY 4.0",
+  "credit": "The Squirrel Game",
+  "product": "Serve delivery robot"
+ },
+ "Ghost Robotics": {
+  "file": "assets/robots/ghost-robotics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Ghost_Robotics_Vision_60_prototype_walks_with_a_security_forces_Airman_at_a_simulated_austere_base_during_the_Advanced_Battle_Management_System_exercise_on_Nellis_Air_Force_Base,_Nevada,_Sept._1,_2020.jpg",
+  "licence": "public domain",
+  "credit": "Airman 1st Class Zachary Rufus",
+  "product": "Ghost Robotics Vision 60 prototype"
+ },
+ "Zipline": {
+  "file": "assets/robots/zipline.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zipline_droid_drone.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "BrokenSegue",
+  "product": "Zipline delivery droid"
+ },
+ "OTTO Motors (Rockwell Automation)": {
+  "file": "assets/robots/otto-motors.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:OTTO_1500_.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "M P Hennessey",
+  "product": "OTTO 1500"
+ },
+ "Starship Technologies": {
+  "file": "assets/robots/starship-technologies.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Starship_Robot_Side_View.jpg",
+  "licence": "CC BY 4.0",
+  "credit": "Mbrickn",
+  "product": "Starship delivery robot"
+ },
+ "Intuitive Surgical": {
+  "file": "assets/robots/intuitive-surgical.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:New_Da_Vinci_Xi.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Alvarogarciamd",
+  "product": "da Vinci Xi"
+ },
+ "Ecovacs": {
+  "file": "assets/robots/ecovacs.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ecovacs_Bot_at_Hanqingqiao_station-20240715.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Shwangtianyuan",
+  "product": "Ecovacs commercial cleaning robot"
+ },
+ "Roborock": {
+  "file": "assets/robots/roborock.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Roborock_Q8_Max_plus_robotst%C3%B8vsuger.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Ssu",
+  "product": "Roborock Q8 Max+"
+ },
+ "Xiaomi (robot vacuums)": {
+  "file": "assets/robots/xiaomi-robot-vacuums.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Xiaomi_robot_vacuum.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Nowforever",
+  "product": "Xiaomi robot vacuum"
+ },
+ "SharkNinja": {
+  "file": "assets/robots/sharkninja.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shark_IQ_2_in_1_Vacuum.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "TaurusEmerald",
+  "product": "Shark IQ 2 in 1 robot vacuum"
+ },
+ "Husqvarna": {
+  "file": "assets/robots/husqvarna.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Husqvarna_automower_430X.jpg",
+  "licence": "CC0",
+  "credit": "Syced",
+  "product": "Husqvarna Automower 430X"
+ },
+ "iRobot": {
+  "file": "assets/robots/irobot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:IRobot_Roomba_i7%2B.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Auledas",
+  "product": "iRobot Roomba i7+"
+ },
+ "Pudu Robotics": {
+  "file": "assets/robots/pudu-robotics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:BellaBot.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Patryk2710",
+  "product": "Pudu BellaBot"
+ },
+ "Tennant": {
+  "file": "assets/robots/tennant.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:X4_ROVR_Autonomous_Floor_Scrubber_in_Morrisons,_Worthing_2025-12-08.jpg",
+  "licence": "CC0",
+  "credit": "Andy Li",
+  "product": "Tennant X4 ROVR"
+ },
+ "SoftBank Robotics": {
+  "file": "assets/robots/softbank-robotics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Innorobo_2015_-_Aldebaran_-_Pepper.JPG",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Xavier Caré",
+  "product": "Pepper humanoid robot"
+ },
+ "Gausium": {
+  "file": "assets/robots/gausium.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HK_KTD_%E8%A7%80%E5%A1%98_Kwun_Tong_APM_mall_void_Gaussian_Robotics_autonomous_cleaning_robot_at_work_April_2022_Px3_05.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Baishen228 Thaiafdre",
+  "product": "Gausium (Gaussian Robotics) cleaning robot"
+ },
+ "Avidbots": {
+  "file": "assets/robots/avidbots.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:AvidbotsNeo1.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "MrVollbrecht",
+  "product": "Avidbots Neo"
+ },
+ "Knightscope": {
+  "file": "assets/robots/knightscope.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:KnightScope_K5_robot.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Votpuske",
+  "product": "Knightscope K5"
+ }
+}

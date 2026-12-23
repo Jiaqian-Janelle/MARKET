@@ -1,0 +1,723 @@
+{
+ "Robotera": {
+  "founded": 2023,
+  "hq": "Beijing, China",
+  "sources": [
+   {
+    "title": "ROBOTERA member profile - EtherCAT Technology Group",
+    "url": "https://www.ethercat.org/es/members/members_D8BC9CADDE844FE1B389405E489847D0.htm",
+    "date": "2026"
+   }
+  ]
+ },
+ "Astribot": {
+  "founded": 2022,
+  "hq": "Shenzhen, China",
+  "sources": [
+   {
+    "title": "The Wire China on Astribot",
+    "url": "https://www.thewirechina.com/?p=71114",
+    "date": "2026"
+   }
+  ]
+ },
+ "Sunday Robotics": {
+  "founded": 2024,
+  "hq": "Mountain View, United States",
+  "sources": [
+   {
+    "title": "Sunday company profile - Sacra",
+    "url": "https://sacra.com/c/sunday/",
+    "date": "2026"
+   }
+  ]
+ },
+ "Fanuc": {
+  "founded": 1958,
+  "hq": "Oshino, Japan",
+  "sources": [
+   {
+    "title": "FANUC - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/FANUC",
+    "date": "2026"
+   }
+  ]
+ },
+ "Standard Bots": {
+  "hq": "Glen Cove, United States",
+  "sources": [
+   {
+    "title": "Standard Bots Glen Cove - Long Island Press",
+    "url": "https://www.longislandpress.com/2025/06/13/standard-bots-glen-cove",
+    "date": "2025-06-13"
+   }
+  ]
+ },
+ "UFACTORY": {
+  "founded": 2013,
+  "hq": "Shenzhen, China",
+  "sources": [
+   {
+    "title": "UFactory company profile - Dealroom",
+    "url": "https://app.dealroom.co/companies/ufactory",
+    "date": "2026"
+   }
+  ]
+ },
+ "Geek+": {
+  "founded": 2015,
+  "hq": "Beijing, China",
+  "sources": [
+   {
+    "title": "About Geek+",
+    "url": "https://www.geekplus.com/about/",
+    "date": "2026"
+   }
+  ]
+ },
+ "Symbotic": {
+  "founded": 2007,
+  "hq": "Wilmington, United States",
+  "sources": [
+   {
+    "title": "Symbotic - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Symbotic",
+    "date": "2026"
+   }
+  ]
+ },
+ "Amazon Robotics": {
+  "founded": 2003,
+  "hq": "United States",
+  "sources": [
+   {
+    "title": "Amazon Robotics - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Amazon_Robotics",
+    "date": "2026"
+   }
+  ]
+ },
+ "Ocado": {
+  "founded": 2000,
+  "hq": "Hatfield, United Kingdom",
+  "sources": [
+   {
+    "title": "Ocado Group - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ocado_Group",
+    "date": "2026"
+   }
+  ]
+ },
+ "Daifuku": {
+  "founded": 1937,
+  "hq": "Osaka, Japan",
+  "sources": [
+   {
+    "title": "Daifuku corporate summary",
+    "url": "https://www.daifuku.com/company/profile/",
+    "date": "2026"
+   }
+  ]
+ },
+ "KION Group": {
+  "founded": 2006,
+  "hq": "Frankfurt, Germany",
+  "sources": [
+   {
+    "title": "KION Group - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/KION_Group",
+    "date": "2026"
+   }
+  ]
+ },
+ "Jungheinrich": {
+  "founded": 1953,
+  "hq": "Hamburg, Germany",
+  "sources": [
+   {
+    "title": "Jungheinrich - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jungheinrich",
+    "date": "2026"
+   }
+  ]
+ },
+ "Toyota Industries": {
+  "founded": 1926,
+  "hq": "Kariya, Japan",
+  "sources": [
+   {
+    "title": "Toyota Industries - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Industries",
+    "date": "2026"
+   }
+  ]
+ },
+ "Serve Robotics": {
+  "founded": 2017,
+  "hq": "Redwood City, United States",
+  "sources": [
+   {
+    "title": "Serve Robotics - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Serve_Robotics",
+    "date": "2026"
+   }
+  ]
+ },
+ "SEER Robotics": {
+  "hq": "Shanghai, China",
+  "sources": [
+   {
+    "title": "SEER Robotics company profile - CB Insights",
+    "url": "https://www.cbinsights.com/company/seer-intelligent-technology",
+    "date": "2026"
+   }
+  ]
+ },
+ "Quicktron": {
+  "founded": 2014,
+  "hq": "Shanghai, China",
+  "sources": [
+   {
+    "title": "Quicktron company profile - CB Insights",
+    "url": "https://www.cbinsights.com/company/kuaicang",
+    "date": "2026"
+   },
+   {
+    "title": "Quicktron financials - CB Insights",
+    "url": "https://www.cbinsights.com/company/kuaicang/financials",
+    "date": "2026"
+   }
+  ],
+  "funding_total": {
+   "value": 136960000,
+   "date": "2026",
+   "source": {
+    "title": "Quicktron financials - CB Insights",
+    "url": "https://www.cbinsights.com/company/kuaicang/financials",
+    "date": "2026"
+   },
+   "note": "database total"
+  }
+ },
+ "Multiway Robotics": {
+  "founded": 2019,
+  "hq": "Shenzhen, China",
+  "sources": [
+   {
+    "title": "Multiway Robotics company profile - CB Insights",
+    "url": "https://www.cbinsights.com/company/multiway",
+    "date": "2026"
+   },
+   {
+    "title": "Multiway Robotics A2 round breaks 100M yuan - Pandaily",
+    "url": "https://pandaily.com/multiway-robotics-a2-round-financing-breaks-100m-yuan",
+    "date": "2022-02-24"
+   }
+  ],
+  "funding_total": {
+   "value": 15800000,
+   "date": "2022-02-24",
+   "source": {
+    "title": "Multiway Robotics A2 round breaks 100M yuan - Pandaily",
+    "url": "https://pandaily.com/multiway-robotics-a2-round-financing-breaks-100m-yuan",
+    "date": "2022-02-24"
+   },
+   "note": "A2 round only, over RMB 100 million"
+  }
+ },
+ "VisionNav Robotics": {
+  "founded": 2016,
+  "hq": "Shenzhen, China",
+  "sources": [
+   {
+    "title": "VisionNav Robotics company profile - CB Insights",
+    "url": "https://www.cbinsights.com/company/visionnav-robotics",
+    "date": "2026"
+   }
+  ]
+ },
+ "Locus Robotics": {
+  "founded": 2014,
+  "hq": "Wilmington, United States",
+  "sources": [
+   {
+    "title": "Locus Robotics company profile - CB Insights",
+    "url": "https://www.cbinsights.com/company/locus-robotics",
+    "date": "2026"
+   },
+   {
+    "title": "Locus Robotics raises $117M Series F - Robotics 24/7",
+    "url": "https://www.robotics247.com/article/locus_robotics_raises_117m_series_f_round_bringing_valuation_nearly_2b",
+    "date": "2022-11-29"
+   }
+  ],
+  "valuation": {
+   "value": 2000000000,
+   "date": "2022-11-29",
+   "source": {
+    "title": "Locus Robotics raises $117M Series F - Robotics 24/7",
+    "url": "https://www.robotics247.com/article/locus_robotics_raises_117m_series_f_round_bringing_valuation_nearly_2b",
+    "date": "2022-11-29"
+   },
+   "note": "nearly US$2 billion"
+  }
+ },
+ "GreyOrange": {
+  "founded": 2012,
+  "hq": "Roswell, United States",
+  "sources": [
+   {
+    "title": "GreyOrange company profile - CB Insights",
+    "url": "https://www.cbinsights.com/company/grey-orange-robotics",
+    "date": "2026"
+   },
+   {
+    "title": "GreyOrange financials - CB Insights",
+    "url": "https://www.cbinsights.com/company/grey-orange-robotics/financials",
+    "date": "2026"
+   }
+  ],
+  "funding_total": {
+   "value": 568010000,
+   "date": "2026",
+   "source": {
+    "title": "GreyOrange financials - CB Insights",
+    "url": "https://www.cbinsights.com/company/grey-orange-robotics/financials",
+    "date": "2026"
+   },
+   "note": "database total, other databases differ"
+  }
+ },
+ "Coco Robotics": {
+  "founded": 2020,
+  "sources": [
+   {
+    "title": "Coco delivery robot in Jersey City - AOL",
+    "url": "https://www.aol.com/articles/introducing-coco-jersey-city-delivery-120103589.html",
+    "date": "2026"
+   }
+  ]
+ },
+ "Neolix": {
+  "founded": 2018,
+  "hq": "Beijing, China",
+  "sources": [
+   {
+    "title": "Neolix company profile - CB Insights",
+    "url": "https://www.cbinsights.com/company/neolix",
+    "date": "2026"
+   }
+  ]
+ },
+ "ANYbotics": {
+  "founded": 2016,
+  "hq": "Zurich, Switzerland",
+  "sources": [
+   {
+    "title": "ANYbotics - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/ANYbotics",
+    "date": "2026"
+   }
+  ]
+ },
+ "Zipline": {
+  "founded": 2014,
+  "hq": "South San Francisco, United States",
+  "sources": [
+   {
+    "title": "Zipline (drone delivery company) - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Zipline_(drone_delivery_company)",
+    "date": "2026"
+   }
+  ]
+ },
+ "Seegrid": {
+  "founded": 2003,
+  "hq": "Pittsburgh, United States",
+  "sources": [
+   {
+    "title": "Seegrid company profile - CB Insights",
+    "url": "https://www.cbinsights.com/company/seegrid",
+    "date": "2026"
+   },
+   {
+    "title": "Seegrid financials - CB Insights",
+    "url": "https://www.cbinsights.com/company/seegrid/financials",
+    "date": "2026"
+   }
+  ],
+  "funding_total": {
+   "value": 251730000,
+   "date": "2026",
+   "source": {
+    "title": "Seegrid financials - CB Insights",
+    "url": "https://www.cbinsights.com/company/seegrid/financials",
+    "date": "2026"
+   },
+   "note": "database total"
+  }
+ },
+ "OTTO Motors (Rockwell Automation)": {
+  "founded": 2015,
+  "hq": "Kitchener, Canada",
+  "sources": [
+   {
+    "title": "Clearpath announces shift into self-driving vehicles for industry",
+    "url": "https://roboticstomorrow.com/news/2015/09/23/clearpath-announces-shift-into-self-driving-vehicles-for-industry/6833",
+    "date": "2015-09-23"
+   }
+  ]
+ },
+ "Roborock": {
+  "founded": 2014,
+  "hq": "Beijing, China",
+  "sources": [
+   {
+    "title": "Roborock - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Roborock",
+    "date": "2026"
+   }
+  ]
+ },
+ "Xiaomi (robot vacuums)": {
+  "founded": 2010,
+  "hq": "Beijing, China",
+  "sources": [
+   {
+    "title": "Xiaomi - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Xiaomi",
+    "date": "2026"
+   }
+  ]
+ },
+ "Anker Innovations (Eufy)": {
+  "founded": 2011,
+  "hq": "Changsha, China",
+  "sources": [
+   {
+    "title": "Anker Innovations - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Anker_Innovations",
+    "date": "2026"
+   }
+  ]
+ },
+ "SharkNinja": {
+  "founded": 1994,
+  "hq": "Needham, United States",
+  "sources": [
+   {
+    "title": "SharkNinja - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/SharkNinja",
+    "date": "2026"
+   }
+  ]
+ },
+ "Segway-Ninebot (Navimow)": {
+  "founded": 2012,
+  "hq": "Beijing, China",
+  "sources": [
+   {
+    "title": "About Segway-Ninebot",
+    "url": "https://robotics.segway.com/?p=80",
+    "date": "2026"
+   }
+  ]
+ },
+ "Husqvarna": {
+  "hq": "Stockholm, Sweden",
+  "sources": [
+   {
+    "title": "Husqvarna Group - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Husqvarna_Group",
+    "date": "2026"
+   }
+  ]
+ },
+ "Johnson & Johnson (Ottava, Monarch)": {
+  "founded": 1886,
+  "hq": "New Brunswick, United States",
+  "sources": [
+   {
+    "title": "Johnson & Johnson - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Johnson_%26_Johnson",
+    "date": "2026"
+   }
+  ]
+ },
+ "MicroPort MedBot (Toumai)": {
+  "founded": 2015,
+  "hq": "Shanghai, China",
+  "sources": [
+   {
+    "title": "MicroPort MedBot company profile",
+    "url": "https://www.medbotsurgical.com/about",
+    "date": "2026"
+   }
+  ]
+ },
+ "Richtech Robotics": {
+  "hq": "Las Vegas, United States",
+  "sources": [
+   {
+    "title": "Richtech Robotics 10-K - SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390025003458/ea0226831-10k_richtech.htm",
+    "date": "2025-01-14"
+   }
+  ]
+ },
+ "Tennant": {
+  "founded": 1870,
+  "hq": "Eden Prairie, United States",
+  "sources": [
+   {
+    "title": "Tennant Company - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tennant_Company",
+    "date": "2026"
+   }
+  ]
+ },
+ "Stryker (Mako)": {
+  "founded": 1941,
+  "hq": "Portage, United States",
+  "sources": [
+   {
+    "title": "Stryker Corporation - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Stryker_Corporation",
+    "date": "2026"
+   }
+  ]
+ },
+ "Medtronic (Hugo)": {
+  "founded": 1949,
+  "hq": "Galway, Ireland",
+  "sources": [
+   {
+    "title": "Medtronic - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Medtronic",
+    "date": "2026"
+   }
+  ]
+ },
+ "Zimmer Biomet (ROSA)": {
+  "founded": 1927,
+  "hq": "Warsaw, United States",
+  "sources": [
+   {
+    "title": "Zimmer Biomet - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Zimmer_Biomet",
+    "date": "2026"
+   }
+  ]
+ },
+ "Globus Medical (ExcelsiusGPS)": {
+  "founded": 2003,
+  "hq": "Audubon, United States",
+  "sources": [
+   {
+    "title": "Globus Medical - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Globus_Medical",
+    "date": "2026"
+   }
+  ]
+ },
+ "1X Technologies": {
+  "funding_total": {
+   "value": 136000000,
+   "date": "2024-01",
+   "source": {
+    "title": "1X company report - Contrary Research",
+    "url": "https://research.contrary.com/company/1x",
+    "date": "2024-01"
+   },
+   "note": "total after the January 2024 Series B"
+  },
+  "sources": [
+   {
+    "title": "1X company report - Contrary Research",
+    "url": "https://research.contrary.com/company/1x",
+    "date": "2024-01"
+   }
+  ]
+ },
+ "Fourier": {
+  "funding_total": {
+   "value": 111000000,
+   "date": "2025-01-07",
+   "source": {
+    "title": "Fourier completes nearly 800 million yuan Series E - TMTPost",
+    "url": "https://www.tmtpost.com/7410476.html",
+    "date": "2025-01-07"
+   },
+   "note": "Series E round only, nearly RMB 800 million, converted at 7.2"
+  },
+  "sources": [
+   {
+    "title": "Fourier completes nearly 800 million yuan Series E - TMTPost",
+    "url": "https://www.tmtpost.com/7410476.html",
+    "date": "2025-01-07"
+   }
+  ]
+ },
+ "MagicLab": {
+  "funding_total": {
+   "value": 68500000,
+   "date": "2026-03-10",
+   "source": {
+    "title": "MagicLab Bags $68.5M - Pandaily",
+    "url": "https://pandaily.com/magic-lab-bags-68-5-m-unveils-1-37-b-fund-for-embodied-ai",
+    "date": "2026-03-10"
+   },
+   "note": "Series A round only, over RMB 500 million"
+  },
+  "sources": [
+   {
+    "title": "MagicLab Bags $68.5M - Pandaily",
+    "url": "https://pandaily.com/magic-lab-bags-68-5-m-unveils-1-37-b-fund-for-embodied-ai",
+    "date": "2026-03-10"
+   }
+  ]
+ },
+ "Noetix": {
+  "funding_total": {
+   "value": 140000000,
+   "date": "2026-03-02",
+   "source": {
+    "title": "Noetix Robotics raises nearly 1 billion yuan - Caixin Global",
+    "url": "https://www.caixinglobal.com/2026-03-02/noetix-robotics-raises-nearly-1-billion-yuan-after-spring-festival-gala-skit-102418646.html",
+    "date": "2026-03-02"
+   },
+   "note": "Series B round only, nearly RMB 1 billion, about US$140 million"
+  },
+  "sources": [
+   {
+    "title": "Noetix Robotics raises nearly 1 billion yuan - Caixin Global",
+    "url": "https://www.caixinglobal.com/2026-03-02/noetix-robotics-raises-nearly-1-billion-yuan-after-spring-festival-gala-skit-102418646.html",
+    "date": "2026-03-02"
+   }
+  ]
+ },
+ "JAKA Robotics": {
+  "funding_total": {
+   "value": 206180000,
+   "date": "2026",
+   "source": {
+    "title": "JAKA company profile - CB Insights",
+    "url": "https://www.cbinsights.com/company/jaka-robot",
+    "date": "2026"
+   },
+   "note": "database total"
+  },
+  "sources": [
+   {
+    "title": "JAKA company profile - CB Insights",
+    "url": "https://www.cbinsights.com/company/jaka-robot",
+    "date": "2026"
+   }
+  ]
+ },
+ "Flexiv": {
+  "funding_total": {
+   "value": 221810000,
+   "date": "2026",
+   "source": {
+    "title": "Flexiv financials - CB Insights",
+    "url": "https://www.cbinsights.com/company/flexiv-robotic/financials",
+    "date": "2026"
+   },
+   "note": "database total"
+  },
+  "sources": [
+   {
+    "title": "Flexiv financials - CB Insights",
+    "url": "https://www.cbinsights.com/company/flexiv-robotic/financials",
+    "date": "2026"
+   }
+  ]
+ },
+ "Kinova": {
+  "funding_total": {
+   "value": 48000000,
+   "date": "2022",
+   "source": {
+    "title": "Kinova raises $60 million funding - Canadian Lawyer",
+    "url": "https://canadianlawyermag.com/cl-plus/deals/1406",
+    "date": "2022"
+   },
+   "note": "one round of C$60 million, converted at 1.25"
+  },
+  "sources": [
+   {
+    "title": "Kinova raises $60 million funding - Canadian Lawyer",
+    "url": "https://canadianlawyermag.com/cl-plus/deals/1406",
+    "date": "2022"
+   }
+  ]
+ },
+ "Machina Labs": {
+  "funding_total": {
+   "value": 124000000,
+   "date": "2026-02-04",
+   "source": {
+    "title": "Machina Labs raises $124M - The AI Insider",
+    "url": "https://theaiinsider.tech/2026/02/04/machina-labs-raises-124m-to-scale-manufacturing-infrastructure-for-defense-and-advanced-mobility/",
+    "date": "2026-02-04"
+   },
+   "note": "Series C round only"
+  },
+  "sources": [
+   {
+    "title": "Machina Labs raises $124M - The AI Insider",
+    "url": "https://theaiinsider.tech/2026/02/04/machina-labs-raises-124m-to-scale-manufacturing-infrastructure-for-defense-and-advanced-mobility/",
+    "date": "2026-02-04"
+   }
+  ]
+ },
+ "Comau": {
+  "shipments": {
+   "value": 43000,
+   "unit": "installed machines, over (company claim)",
+   "year": 2026,
+   "source": {
+    "title": "Comau Corporate Intro July 2026",
+    "url": "https://www.comau.com/wp-content/uploads/2026/07/2026_Comau-Corporate-Intro_July2026_ENG.pdf",
+    "date": "2026-07"
+   }
+  },
+  "sources": [
+   {
+    "title": "Comau Corporate Intro July 2026",
+    "url": "https://www.comau.com/wp-content/uploads/2026/07/2026_Comau-Corporate-Intro_July2026_ENG.pdf",
+    "date": "2026-07"
+   }
+  ]
+ },
+ "Hyundai Motor (Boston Dynamics)": {
+  "shipments": {
+   "value": 2000,
+   "unit": "Spot units in operation, roughly (company claim)",
+   "year": 2025,
+   "source": {
+    "title": "Boston Dynamics robot dogs in police departments - Bloomberg",
+    "url": "https://techpolicylab.uw.edu/wp-content/uploads/2025/12/Boston-Dynamic-Robot-Dogs-Increasingly-Used-By-Police-Departments-Bloomberg-1.pdf",
+    "date": "2025-12"
+   }
+  },
+  "sources": [
+   {
+    "title": "Boston Dynamics robot dogs in police departments - Bloomberg",
+    "url": "https://techpolicylab.uw.edu/wp-content/uploads/2025/12/Boston-Dynamic-Robot-Dogs-Increasingly-Used-By-Police-Departments-Bloomberg-1.pdf",
+    "date": "2025-12"
+   }
+  ]
+ },
+ "Mobileye (Mentee Robotics)": {
+  "strengths": "Brings Mobileye AI and production experience to a vertically integrated humanoid. Mobileye agreed to pay about US$900 million for Mentee, announced January 2026.",
+  "sources": [
+   {
+    "title": "Mobileye to acquire Mentee Robotics",
+    "url": "https://mobileye.com/news/mobileye-to-acquire-mentee-robotics-to-accelerate-physical-ai-leadership/",
+    "date": "2026-01-06"
+   }
+  ]
+ }
+}

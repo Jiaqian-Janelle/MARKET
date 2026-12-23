@@ -1,0 +1,2083 @@
+{
+ "companies": [
+  {
+   "name": "JAKA Robotics",
+   "segment": "industrial_arm",
+   "listed": false,
+   "ticker": null,
+   "hq": "Shanghai, China",
+   "country": "CN",
+   "founded": 2014,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese cobot maker that has not listed and is expanding into wheeled humanoids.",
+   "products": [
+    {
+     "name": "JAKA Zu 5",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": 23,
+      "dof": 6,
+      "hand_dof": null,
+      "payload_kg": 5,
+      "reach_m": 0.954,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://cdn.shopify.com/s/files/1/0498/3753/9492/files/product_catalogue_of_JAKA_robotics.pdf"
+    },
+    {
+     "name": "JAKA Kargo50",
+     "type": "wheeled two-arm",
+     "launched": "2026",
+     "status": "announced",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": ""
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "Free-drive teaching and app programming",
+    "ai_model": "",
+    "in_house": "",
+    "note": "Zu 5 specs come from a JAKA catalogue copy hosted by a reseller."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-10-11",
+     "event": "Announced Zu50 heavy cobot and Kargo50 wheeled humanoid for the China industry fair.",
+     "url": "https://news.10jqka.com.cn/20261011/c680561764.shtml"
+    },
+    {
+     "date": "2026-03-30",
+     "event": "Raised a new equity round led by a Lingang fund. The amount was not given.",
+     "url": "https://news.10jqka.com.cn/20260330/c675637024.shtml"
+    }
+   ],
+   "strengths": "A press report puts its 2024 China cobot share at 21.9 percent, the largest in the country.",
+   "risks": "It filed for a STAR Market listing in 2023 and had not listed as of this research.",
+   "sources": [
+    {
+     "title": "Shanghai Securities News: JAKA CIIF 2026 launches",
+     "url": "https://news.10jqka.com.cn/20261011/c680561764.shtml",
+     "date": "2026-10-11"
+    },
+    {
+     "title": "Shanghai Securities News: JAKA new equity round",
+     "url": "https://news.10jqka.com.cn/20260330/c675637024.shtml",
+     "date": "2026-03-30"
+    },
+    {
+     "title": "Caixin Global: JAKA files for STAR Market IPO",
+     "url": "https://www.caixinglobal.com/2023-05-11/chinas-jaka-robotics-files-for-108-million-ipo-on-star-market-102051046.html",
+     "date": "2023-05-11"
+    },
+    {
+     "title": "JAKA Zu product catalogue",
+     "url": "https://cdn.shopify.com/s/files/1/0498/3753/9492/files/product_catalogue_of_JAKA_robotics.pdf",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Rokae",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "HKEX:3752",
+   "hq": "Shandong, China",
+   "country": "CN",
+   "founded": 2014,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 72600000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "whole company, RMB 522 million converted at 7.19",
+    "source": {
+     "title": "ifeng: Rokae passes Hong Kong listing hearing",
+     "url": "https://finance.ifeng.com/c/8uGBaPZEooc",
+     "date": "2026-06-26"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Industrial, cobot and force-controlled arm maker that listed in Hong Kong in July 2026.",
+   "products": [
+    {
+     "name": "xMate SR3",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": 13.8,
+      "dof": 6,
+      "hand_dof": null,
+      "payload_kg": 3,
+      "reach_m": 0.705,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.rokae.com/en/product/show/349/SR-Cobots.html"
+    },
+    {
+     "name": "NB4",
+     "type": "arm",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": 22,
+      "dof": 6,
+      "hand_dof": null,
+      "payload_kg": 4,
+      "reach_m": 0.58,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.rokae.com/en/product/show/241/NB4.html"
+    }
+   ],
+   "technology": {
+    "actuators": "Integrated force-controlled joints",
+    "hands": "",
+    "perception": "Torque sensor in each cobot joint",
+    "compute": "",
+    "software": "Force control and a Rokae AI training platform",
+    "ai_model": "",
+    "in_house": "Force-controlled joint modules",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "Xiaomi, Goertek, Valeo",
+     "what": "Listed as customers among more than 1,000",
+     "source": {
+      "title": "PEdaily: Rokae IPO filing",
+      "url": "https://news.pedaily.cn/202604/562602.shtml",
+      "date": "2026-04"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-12",
+     "event": "Completed tutoring registration in Shandong for a second listing in Shenzhen.",
+     "url": "https://thebambooworks.com/rokae-powers-to-shenzhen-listing-just-six-months-after-hong-kong-ipo/"
+    },
+    {
+     "date": "2026-07-09",
+     "event": "Listed in Hong Kong at HK$38 a share, raising up to about HK$1.0 billion.",
+     "url": "https://cj.sina.com.cn/articles/view/5115326071/130e5ae7702002xb7m"
+    }
+   ],
+   "strengths": "Revenue rose about 60 percent in 2025. By revenue it ranked sixth in China cobots with 4.8 percent in 2025.",
+   "risks": "Still loss making, with an adjusted net loss of RMB 42 million in 2025.",
+   "sources": [
+    {
+     "title": "ifeng: Rokae passes Hong Kong listing hearing",
+     "url": "https://finance.ifeng.com/c/8uGBaPZEooc",
+     "date": "2026-06-26"
+    },
+    {
+     "title": "Sina Finance: Rokae lists in Hong Kong",
+     "url": "https://cj.sina.com.cn/articles/view/5115326071/130e5ae7702002xb7m",
+     "date": "2026-07-09"
+    },
+    {
+     "title": "The Bamboo Works: Rokae starts Shenzhen listing process",
+     "url": "https://thebambooworks.com/rokae-powers-to-shenzhen-listing-just-six-months-after-hong-kong-ipo/",
+     "date": "2026-12"
+    },
+    {
+     "title": "Jiemian: Rokae files in Hong Kong",
+     "url": "https://www.jiemian.com/article/14206455.html",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Aubo Robotics",
+   "segment": "industrial_arm",
+   "listed": false,
+   "ticker": null,
+   "hq": "Beijing, China",
+   "country": "CN",
+   "founded": 2015,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Private Beijing cobot maker with a wide payload range.",
+   "products": [
+    {
+     "name": "AUBO i5",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": 24,
+      "dof": 6,
+      "hand_dof": null,
+      "payload_kg": 5,
+      "reach_m": 0.8865,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://encycam.com/component-library/aubo-i5/"
+    },
+    {
+     "name": "AUBO G series (G35, G40)",
+     "type": "cobot",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.aubo-robotics.cn/productlist/8/13.html"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "Torque sensing in every joint on the G series",
+    "compute": "",
+    "software": "Shared controller software across the i series",
+    "ai_model": "",
+    "in_house": "",
+    "note": "i5 specs are from a third-party robot library."
+   },
+   "customers": [
+    {
+     "name": "BYD",
+     "what": "Renewed an order for 7,500 cobots in January 2023",
+     "source": {
+      "title": "China Daily Shandong: cobot supply chain in Zibo",
+      "url": "https://shandong.chinadaily.com.cn/2023-02/09/c_858271.htm",
+      "date": "2023-02-09"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-05",
+     "event": "Launched G35 and G40 cobots with torque sensing in every joint (third-party profile).",
+     "url": "https://yespress.io/aubo-robotics"
+    },
+    {
+     "date": "2025-12-28",
+     "event": "Delivered its 12,000th cobot of 2025 (company claim, via a third-party profile).",
+     "url": "https://yespress.io/aubo-robotics"
+    }
+   ],
+   "strengths": "More than 12,000 cobots delivered in 2025 (company claim, secondary source).",
+   "risks": "No audited revenue or shipment data was found.",
+   "sources": [
+    {
+     "title": "YesPress company profile: AUBO Robotics",
+     "url": "https://yespress.io/aubo-robotics",
+     "date": "2026"
+    },
+    {
+     "title": "China Daily Shandong: cobot supply chain in Zibo",
+     "url": "https://shandong.chinadaily.com.cn/2023-02/09/c_858271.htm",
+     "date": "2023-02-09"
+    },
+    {
+     "title": "ENCY robot library: AUBO i5",
+     "url": "https://encycam.com/component-library/aubo-i5/",
+     "date": "2026"
+    }
+   ],
+   "verify": "S",
+   "image": null
+  },
+  {
+   "name": "Elite Robots",
+   "segment": "industrial_arm",
+   "listed": false,
+   "ticker": null,
+   "hq": "Suzhou, China",
+   "country": "CN",
+   "founded": 2016,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 1390000000,
+    "date": "2026-03",
+    "note": "nearly RMB 10 billion after the D+ round, press report, converted at 7.19",
+    "source": {
+     "title": "Economic Information Daily: Elite Robots profile",
+     "url": "https://finance.eastmoney.com/a/202610083889071662.html",
+     "date": "2026-10-08"
+    }
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Private cobot maker that also builds mobile manipulators and wheeled humanoids.",
+   "products": [
+    {
+     "name": "CS63",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": 15,
+      "dof": 6,
+      "hand_dof": null,
+      "payload_kg": 3,
+      "reach_m": 0.624,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.elibot.com/product/collaborative/cs/8"
+    },
+    {
+     "name": "CS616",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": 33,
+      "dof": 6,
+      "hand_dof": null,
+      "payload_kg": 16,
+      "reach_m": 1.1,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.elibot.com/product/collaborative/cs/12"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "In-house embodied brain under development",
+    "in_house": "Control system, core parts, robot and software (company claim)",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-07-21",
+     "event": "Announced work with Generalist AI on embodied AI.",
+     "url": "https://tools.prnewswire.com/en-us/live/20813/release/20260721EN08854"
+    },
+    {
+     "date": "2026-03-25",
+     "event": "Closed a RMB 600 million D+ round.",
+     "url": "https://news.pedaily.cn/202603/562059.shtml"
+    }
+   ],
+   "strengths": "Press says AI supply chain work is close to half of its business.",
+   "risks": "No audited revenue or shipment data was found.",
+   "sources": [
+    {
+     "title": "PEdaily: Elite Robots closes RMB 600 million D+ round",
+     "url": "https://news.pedaily.cn/202603/562059.shtml",
+     "date": "2026-03-25"
+    },
+    {
+     "title": "Economic Information Daily: Elite Robots profile",
+     "url": "https://finance.eastmoney.com/a/202610083889071662.html",
+     "date": "2026-10-08"
+    },
+    {
+     "title": "Elite Robots and Generalist AI announcement",
+     "url": "https://tools.prnewswire.com/en-us/live/20813/release/20260721EN08854",
+     "date": "2026-07-21"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Huayan Robotics (formerly Han's Robot)",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "HKEX:1021",
+   "hq": "Foshan, China",
+   "country": "CN",
+   "founded": 2017,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 53800000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "whole company, RMB 387 million converted at 7.19",
+    "source": {
+     "title": "China Business Journal: Huayan 2025 annual report",
+     "url": "https://finance.eastmoney.com/a/202605023727495828.html",
+     "date": "2026-05-02"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "The former Han's Robot, renamed in 2025 and listed in Hong Kong on its own in March 2026. Han's Laser is a minority holder.",
+   "products": [
+    {
+     "name": "Elfin series",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": 6,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.huayan-robotics.com/elfin"
+    },
+    {
+     "name": "Elfin-Pro series",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.huayan-robotics.com/elfin-pro"
+    }
+   ],
+   "technology": {
+    "actuators": "Own modular drive motors and motion parts",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "Core motion components, which it also sells to others",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "Han's Laser",
+     "what": "Buys cobots and servo drives under a framework agreement",
+     "source": {
+      "title": "21st Century Business Herald: Huayan Robotics Hong Kong filing",
+      "url": "https://stock.10jqka.com.cn/20260324/c675514237.shtml",
+      "date": "2026-03-24"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-04-27",
+     "event": "Reported 2025 revenue of RMB 387 million, up 24.6 percent.",
+     "url": "https://finance.eastmoney.com/a/202605023727495828.html"
+    },
+    {
+     "date": "2026-03-30",
+     "event": "Listed in Hong Kong.",
+     "url": "https://finance.eastmoney.com/a/202605023727495828.html"
+    }
+   ],
+   "strengths": "Prospectus data rank it second among Chinese cobot makers with 10.3 percent in 2024, and 3.5 percent worldwide.",
+   "risks": "It lost RMB 15.6 million in the first nine months of 2025. Top five customers have long been over half of revenue.",
+   "sources": [
+    {
+     "title": "21st Century Business Herald: Huayan Robotics Hong Kong filing",
+     "url": "https://stock.10jqka.com.cn/20260324/c675514237.shtml",
+     "date": "2026-03-24"
+    },
+    {
+     "title": "China Business Journal: Huayan 2025 annual report",
+     "url": "https://finance.eastmoney.com/a/202605023727495828.html",
+     "date": "2026-05-02"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Fairino",
+   "segment": "industrial_arm",
+   "listed": false,
+   "ticker": null,
+   "hq": "Suzhou, China",
+   "country": "CN",
+   "founded": 2019,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "",
+    "source": null
+   },
+   "shipments": {
+    "value": 11000,
+    "unit": "cobots, more than this number (company data)",
+    "year": 2025,
+    "source": {
+     "title": "CLS: Fairino closes about US$100 million C round",
+     "url": "https://www.cls.cn/detail/2325935",
+     "date": "2026-03-26"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Fast-growing low-cost cobot maker preparing a mainland listing.",
+   "products": [
+    {
+     "name": "FR5",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": 6,
+      "hand_dof": null,
+      "payload_kg": 5,
+      "reach_m": 0.922,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.fairino.us/collaborative-robot/fairino/fr5"
+    },
+    {
+     "name": "FR10",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 10,
+      "reach_m": 1.4,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.fairino.us/collaborative-robot/fairino/fr10"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "All core parts developed in house (company claim)",
+    "note": "ART series force-controlled humanoid arms launched in August 2026."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-10-16",
+     "event": "Announced C+ and D rounds of nearly RMB 1 billion together, led by Meituan funds.",
+     "url": "https://tech.ifeng.com/c/8xH4rjCRwRW"
+    },
+    {
+     "date": "2026-09",
+     "event": "Registered for pre-IPO tutoring in Jiangsu.",
+     "url": "https://tech.ifeng.com/c/8xH4rjCRwRW"
+    },
+    {
+     "date": "2026-03-26",
+     "event": "Closed a C round of about US$100 million.",
+     "url": "https://www.cls.cn/detail/2325935"
+    }
+   ],
+   "strengths": "Orders topped 13,000 units in 2025 and overseas shipments rose 176 percent (company claim).",
+   "risks": "Growth figures are company data. The listing is only at the tutoring stage.",
+   "sources": [
+    {
+     "title": "CLS: Fairino closes about US$100 million C round",
+     "url": "https://www.cls.cn/detail/2325935",
+     "date": "2026-03-26"
+    },
+    {
+     "title": "ifeng: Fairino closes C+ and D rounds",
+     "url": "https://tech.ifeng.com/c/8xH4rjCRwRW",
+     "date": "2026-10-16"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Flexiv",
+   "segment": "industrial_arm",
+   "listed": false,
+   "ticker": null,
+   "hq": "Santa Clara, United States",
+   "country": "US",
+   "founded": 2016,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Maker of seven-axis force-controlled adaptive robots with teams in the US and China.",
+   "products": [
+    {
+     "name": "Rizon",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": 7,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.flexiv.com/product/rizon"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "Force control based sensing",
+    "compute": "",
+    "software": "Adaptive robot control software",
+    "ai_model": "",
+    "in_house": "",
+    "note": "Core team came from the Stanford Robotics and AI Lab."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-03-18",
+     "event": "Raised new strategic investment led by Invus. The amount was not disclosed.",
+     "url": "https://www.flexiv.com/news/Flexiv_Secures_Capital_from_Leading_Evergreen_Investor"
+    }
+   ],
+   "strengths": "Seven axes and force control suit contact tasks that rigid programmed arms handle poorly (company claim).",
+   "risks": "No revenue or shipment data is public.",
+   "sources": [
+    {
+     "title": "Flexiv news: new strategic investment led by Invus",
+     "url": "https://www.flexiv.com/news/Flexiv_Secures_Capital_from_Leading_Evergreen_Investor",
+     "date": "2026-03-18"
+    },
+    {
+     "title": "Flexiv about page",
+     "url": "https://www.flexiv.com/about",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Agile Robots",
+   "segment": "industrial_arm",
+   "listed": false,
+   "ticker": null,
+   "hq": "Munich, Germany",
+   "country": "DE",
+   "founded": 2018,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": 346000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "whole group, about EUR 300 million, CEO interview",
+    "source": {
+     "title": "Robotics and Automation News: Agile Robots revenue outlook",
+     "url": "https://roboticsandautomationnews.com/2026/08/04/softbank-backed-agile-robots-expects-revenue-to-double-this-year/103873/",
+     "date": "2026-08-04"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 8500000000,
+    "date": "2026-11-12",
+    "source": {
+     "title": "Agile Robots: US$500 million Series F",
+     "url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/",
+     "date": "2026-11-12"
+    }
+   },
+   "funding_total": {
+    "value": 2000000000,
+    "date": "2026-11-12",
+    "note": "total invested capital (company claim)",
+    "source": {
+     "title": "Agile Robots: US$500 million Series F",
+     "url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/",
+     "date": "2026-11-12"
+    }
+   },
+   "one_line": "German maker of force-controlled arms, hands and humanoids that owns Franka Robotics.",
+   "products": [
+    {
+     "name": "Diana 7",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": 7,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.agile-robots.com/en/products/diana-7/"
+    },
+    {
+     "name": "Franka Research 3",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": 7,
+      "hand_dof": null,
+      "payload_kg": 3,
+      "reach_m": 0.855,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://franka.de/franka-research-3"
+    },
+    {
+     "name": "Thor series",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.agile-robots.com/en/products/thor-series/"
+    },
+    {
+     "name": "Agile Hand",
+     "type": "hand",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": 1.5,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.agile-robots.com/en/products/agile-hand/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "Agile Hand with 21 joints",
+    "perception": "Torque sensors in all seven axes of Diana 7",
+    "compute": "",
+    "software": "AgileCore platform",
+    "ai_model": "Uses Google DeepMind Gemini Robotics models under a 2026 partnership",
+    "in_house": "",
+    "note": "Franka Robotics was founded in 2016 and joined in 2023."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-12",
+     "event": "Raised a US$500 million Series F at a US$8.5 billion valuation, led by SoftBank.",
+     "url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/"
+    },
+    {
+     "date": "2026-03-24",
+     "event": "Announced a research partnership with Google DeepMind.",
+     "url": "https://tools.prnewswire.com/en-us/live/20813/release/20260324EN16841"
+    }
+   ],
+   "strengths": "Large funding and revenue that it expects to about double to EUR 600 million in 2026 (company claim).",
+   "risks": "It does not expect to be profitable for another two to three years.",
+   "sources": [
+    {
+     "title": "Agile Robots: US$500 million Series F",
+     "url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/",
+     "date": "2026-11-12"
+    },
+    {
+     "title": "Robotics and Automation News: Agile Robots revenue outlook",
+     "url": "https://roboticsandautomationnews.com/2026/08/04/softbank-backed-agile-robots-expects-revenue-to-double-this-year/103873/",
+     "date": "2026-08-04"
+    },
+    {
+     "title": "Agile Robots and Google DeepMind partnership",
+     "url": "https://tools.prnewswire.com/en-us/live/20813/release/20260324EN16841",
+     "date": "2026-03-24"
+    },
+    {
+     "title": "Franka Robotics company page",
+     "url": "https://franka.de/company",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Comau",
+   "segment": "industrial_arm",
+   "listed": false,
+   "ticker": null,
+   "hq": "Turin, Italy",
+   "country": "IT",
+   "founded": 1973,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Italian automation and robot maker, majority owned by One Equity Partners since the 2025 split from Stellantis.",
+   "products": [
+    {
+     "name": "MyCo",
+     "type": "cobot",
+     "launched": "2025",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.comau.com/en/our-offer/products-and-solutions/robot-team/myco-10-1000/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "ROS and ROS 2 support on MyCo",
+    "ai_model": "",
+    "in_house": "",
+    "note": "Six MyCo models carry 3 to 30 kg. The wider robot range carries 3 to 650 kg."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-10-27",
+     "event": "Planned to show a hygienic robot family for food and beverage.",
+     "url": "https://www.roboticstomorrow.com/news/2026/10/27/comau-and-automha-bring-end-to-end-automation-for-foodbeverage-to-cibus-tec-2026/27310/"
+    },
+    {
+     "date": "2026-02-11",
+     "event": "Launched the MATE-XT GO wearable exoskeleton.",
+     "url": "https://www.comau.com/en/2026/02/11/comau-expands-wearable-robotics-with-the-new-mate-xt-go-exoskeleton/"
+    }
+   ],
+   "strengths": "Long record as an automation integrator with industrial, collaborative and mobile robots.",
+   "risks": "It is private and publishes little robot-level data.",
+   "sources": [
+    {
+     "title": "Comau history page",
+     "url": "https://www.comau.com/en/about-us/history/",
+     "date": "2026"
+    },
+    {
+     "title": "Robotics 24/7: One Equity Partners takes majority of Comau",
+     "url": "https://www.robotics247.com/article/one_equity_partners_becomes_comau_majority_shareholder",
+     "date": "2025-01"
+    },
+    {
+     "title": "Comau: MATE-XT GO exoskeleton",
+     "url": "https://www.comau.com/en/2026/02/11/comau-expands-wearable-robotics-with-the-new-mate-xt-go-exoskeleton/",
+     "date": "2026-02-11"
+    },
+    {
+     "title": "RoboticsTomorrow: Comau and Automha at CIBUS TEC 2026",
+     "url": "https://www.roboticstomorrow.com/news/2026/10/27/comau-and-automha-bring-end-to-end-automation-for-foodbeverage-to-cibus-tec-2026/27310/",
+     "date": "2026-10-27"
+    },
+    {
+     "title": "Comau robot offering",
+     "url": "https://www.comau.com/en/our-offer/products-and-solutions/robot-team/",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Staubli Robotics",
+   "segment": "industrial_arm",
+   "listed": false,
+   "ticker": null,
+   "hq": "Pfaffikon, Switzerland",
+   "country": "CH",
+   "founded": 1892,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Robotics division of the private Swiss Staubli group, known for clean and hygienic arms. The founding year is the group's.",
+   "products": [
+    {
+     "name": "TX2 six-axis robots",
+     "type": "arm",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": ""
+    },
+    {
+     "name": "TS2 SCARA robots",
+     "type": "arm",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": ""
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "Staubli Robotics Suite",
+    "ai_model": "",
+    "in_house": "",
+    "note": "Hygienic and Stericlean versions for food and pharma. No product page could be loaded."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-05-20",
+     "event": "Previewed a SCARA controller and its FL1500 mobile forklift for Automate 2026.",
+     "url": "https://www.staubli.com/global/en/news/global/2026/automate-2026.html"
+    },
+    {
+     "date": "2026",
+     "event": "Showed hygienic TX2-60L and TS2-80 versions at Interpack.",
+     "url": "https://www.pressebox.com/pressrelease/staeubli-tec-systems-gmbh-robotics/process-reliability-and-hygiene-in-focus/boxid/1289274"
+    }
+   ],
+   "strengths": "Strong niche in cleanroom, food, pharma and medical use.",
+   "risks": "Division revenue and unit volumes are not published.",
+   "sources": [
+    {
+     "title": "Wikipedia: Staubli",
+     "url": "https://en.wikipedia.org/wiki/St%C3%A4ubli",
+     "date": "2026"
+    },
+    {
+     "title": "Staubli: Automate 2026 preview",
+     "url": "https://www.staubli.com/global/en/news/global/2026/automate-2026.html",
+     "date": "2026-05-20"
+    },
+    {
+     "title": "PresseBox: Staubli hygienic robots at Interpack 2026",
+     "url": "https://www.pressebox.com/pressrelease/staeubli-tec-systems-gmbh-robotics/process-reliability-and-hygiene-in-focus/boxid/1289274",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Standard Bots",
+   "segment": "industrial_arm",
+   "listed": false,
+   "ticker": null,
+   "hq": "Glen Cove, United States",
+   "country": "US",
+   "founded": null,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 1000000000,
+    "date": "2026-06-09",
+    "source": {
+     "title": "SiliconANGLE: Standard Bots raises US$200 million",
+     "url": "https://siliconangle.com/2026/06/09/standard-bots-raises-200m-1b-valuation-revolutionize-ai-native-industrial-robotics/",
+     "date": "2026-06-09"
+    }
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "US maker of AI-programmed six-axis arms, valued at US$1 billion in June 2026.",
+   "products": [
+    {
+     "name": "Core",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": 39900,
+     "price_source": {
+      "title": "Standard Bots Core product page",
+      "url": "https://standardbots.com/products/core",
+      "date": "2026"
+     },
+     "specs": {
+      "height_m": null,
+      "weight_kg": 32.5,
+      "dof": 6,
+      "hand_dof": null,
+      "payload_kg": 18,
+      "reach_m": 1.3,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://standardbots.com/products/core"
+    },
+    {
+     "name": "Thor",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": 49900,
+     "price_source": {
+      "title": "Standard Bots Thor product page",
+      "url": "https://standardbots.com/products/thor",
+      "date": "2026"
+     },
+     "specs": {
+      "height_m": null,
+      "weight_kg": 79,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 30,
+      "reach_m": 2.0,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://standardbots.com/products/thor"
+    }
+   ],
+   "technology": {
+    "actuators": "Own actuators (company claim)",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "No-code programming",
+    "ai_model": "",
+    "in_house": "Nearly all parts designed in house (company claim)",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [
+     "Glen Cove, New York"
+    ],
+    "source": {
+     "title": "Standard Bots Thor product page",
+     "url": "https://standardbots.com/products/thor",
+     "date": "2026"
+    }
+   },
+   "recent": [
+    {
+     "date": "2026-06-09",
+     "event": "Raised a US$200 million Series C at a US$1 billion valuation to expand US manufacturing.",
+     "url": "https://standardbots.com/articles/standard-bots-raises-200m-series-c-at-1b-valuation-as-americas-largest-manufacturer-of-ai-native-industrial-robots"
+    }
+   ],
+   "strengths": "Published list prices and US assembly.",
+   "risks": "Revenue and unit volumes are not disclosed.",
+   "sources": [
+    {
+     "title": "Standard Bots: US$200 million Series C",
+     "url": "https://standardbots.com/articles/standard-bots-raises-200m-series-c-at-1b-valuation-as-americas-largest-manufacturer-of-ai-native-industrial-robots",
+     "date": "2026-06-09"
+    },
+    {
+     "title": "SiliconANGLE: Standard Bots raises US$200 million",
+     "url": "https://siliconangle.com/2026/06/09/standard-bots-raises-200m-1b-valuation-revolutionize-ai-native-industrial-robotics/",
+     "date": "2026-06-09"
+    },
+    {
+     "title": "Standard Bots Thor product page",
+     "url": "https://standardbots.com/products/thor",
+     "date": "2026"
+    },
+    {
+     "title": "Standard Bots Core product page",
+     "url": "https://standardbots.com/products/core",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Kinova",
+   "segment": "industrial_arm",
+   "listed": false,
+   "ticker": null,
+   "hq": "Boisbriand, Canada",
+   "country": "CA",
+   "founded": 2006,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Canadian maker of light arms for research, assistive, medical and industrial use.",
+   "products": [
+    {
+     "name": "Gen3 (7 DoF)",
+     "type": "arm",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": 8.2,
+      "dof": 7,
+      "hand_dof": null,
+      "payload_kg": 4,
+      "reach_m": 0.902,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.kinovarobotics.com/product/gen3-robots"
+    },
+    {
+     "name": "Link 6",
+     "type": "cobot",
+     "launched": "2022",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": 23.45,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 6,
+      "reach_m": 1.149,
+      "speed_mps": 2,
+      "battery_h": null
+     },
+     "url": "https://www.kinovarobotics.com/product/link-6"
+    },
+    {
+     "name": "KIMA medical arm",
+     "type": "arm",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": ""
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "ROS 2 support",
+    "ai_model": "",
+    "in_house": "",
+    "note": "The founding year follows the 20th anniversary marked in 2026."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-06",
+     "event": "Launched the KIMA medical robotic arm.",
+     "url": "https://www.newswire.ca/news-releases/kinova-celebrates-20-years-of-innovation-with-the-launch-of-kima-its-medical-robotic-arm-875537715.html"
+    }
+   ],
+   "strengths": "Established in research and assistive arms.",
+   "risks": "Industrial cobot volumes are not published.",
+   "sources": [
+    {
+     "title": "Kinova Link 6 product page",
+     "url": "https://www.kinovarobotics.com/product/link-6",
+     "date": "2026"
+    },
+    {
+     "title": "Kinova Gen3 product page",
+     "url": "https://www.kinovarobotics.com/product/gen3-robots",
+     "date": "2026"
+    },
+    {
+     "title": "PR Newswire: Kinova launches Link 6",
+     "url": "https://www.prnewswire.com/news-releases/kinova-launches-link-6-the-first-canadian-industrial-collaborative-robot-301507673.html",
+     "date": "2022-03-22"
+    },
+    {
+     "title": "Newswire: Kinova launches KIMA medical arm",
+     "url": "https://www.newswire.ca/news-releases/kinova-celebrates-20-years-of-innovation-with-the-launch-of-kima-its-medical-robotic-arm-875537715.html",
+     "date": "2026-06"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "UFACTORY",
+   "segment": "industrial_arm",
+   "listed": false,
+   "ticker": null,
+   "hq": "Shenzhen, China",
+   "country": "CN",
+   "founded": null,
+   "stage": "early",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Maker of low-cost arms popular with researchers and developers.",
+   "products": [
+    {
+     "name": "xArm series (5, 6, 7 axis)",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": 5299,
+     "price_source": {
+      "title": "UFACTORY xArm series page",
+      "url": "https://www.ufactory.cc/products/ufactory-xarm-series",
+      "date": "2026"
+     },
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 5,
+      "reach_m": 0.7,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.ufactory.cc/products/ufactory-xarm-series"
+    },
+    {
+     "name": "UFACTORY 850",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": 8999,
+     "price_source": {
+      "title": "UFACTORY 850 page",
+      "url": "https://www.ufactory.cc/products/ufactory-850",
+      "date": "2026"
+     },
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": 6,
+      "hand_dof": null,
+      "payload_kg": 5,
+      "reach_m": 0.85,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.ufactory.cc/products/ufactory-850"
+    }
+   ],
+   "technology": {
+    "actuators": "Harmonic drives and servo motors",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "Python, C++ and ROS 2 support",
+    "ai_model": "",
+    "in_house": "",
+    "note": "The xArm price is the starting price of the series."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [],
+   "strengths": "Public prices from US$5,299 and open developer tools.",
+   "risks": "No funding, revenue or shipment figures were confirmed.",
+   "sources": [
+    {
+     "title": "UFACTORY xArm series page",
+     "url": "https://www.ufactory.cc/products/ufactory-xarm-series",
+     "date": "2026"
+    },
+    {
+     "title": "UFACTORY 850 page",
+     "url": "https://www.ufactory.cc/products/ufactory-850",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Mech-Mind Robotics",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "HKEX:9615",
+   "hq": "Xiong'an, China",
+   "country": "CN",
+   "founded": 2016,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 54100000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "whole company, RMB 388.8 million converted at 7.19",
+    "source": {
+     "title": "Eastmoney: Mech-Mind prospectus financials",
+     "url": "https://finance.eastmoney.com/a/202608173842904868.html",
+     "date": "2026-08-17"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 1600000000,
+    "date": "2026-09-01",
+    "note": "first day market value about HK$12.5 billion converted at 7.8",
+    "source": {
+     "title": "Eastmoney: Mech-Mind lists in Hong Kong",
+     "url": "https://finance.eastmoney.com/a/202609013861618434.html",
+     "date": "2026-09-01"
+    }
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Sells 3D cameras, AI software and hands that guide other makers' robots. Listed in Hong Kong in September 2026.",
+   "products": [
+    {
+     "name": "Mech-Eye 3D cameras with Mech-Vision and Mech-GPT",
+     "type": "arm",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.mech-mind.com/products/mech-eye-industrial-3d-camera.html"
+    },
+    {
+     "name": "Mech-Hand five-finger hand",
+     "type": "hand",
+     "launched": null,
+     "status": "announced",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.mech-mind.com/products/embodied-intelligence-eye-brain-hand-robot-station.html"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "Mech-Hand dexterous hand",
+    "perception": "Mech-Eye industrial 3D cameras",
+    "compute": "",
+    "software": "Mech-Vision, Mech-Viz and Mech-DLK",
+    "ai_model": "Mech-GPT multimodal model",
+    "in_house": "",
+    "note": "It does not make robot arms. The camera entry is typed as arm only because no vision type exists."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-09-01",
+     "event": "Listed in Hong Kong and closed the first day at HK$99.8, below the HK$101.7 offer.",
+     "url": "https://finance.eastmoney.com/a/202609013861618434.html"
+    }
+   ],
+   "strengths": "Ranked first in AI plus 3D vision guided robot components in 2025 with 22.1 percent by revenue. Overseas sales were half of revenue.",
+   "risks": "Adjusted net loss was RMB 109 million in 2025.",
+   "sources": [
+    {
+     "title": "Eastmoney: Mech-Mind lists in Hong Kong",
+     "url": "https://finance.eastmoney.com/a/202609013861618434.html",
+     "date": "2026-09-01"
+    },
+    {
+     "title": "Eastmoney: Mech-Mind prospectus financials",
+     "url": "https://finance.eastmoney.com/a/202608173842904868.html",
+     "date": "2026-08-17"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Dexterity",
+   "segment": "industrial_arm",
+   "listed": false,
+   "ticker": null,
+   "hq": "Redwood City, United States",
+   "country": "US",
+   "founded": 2017,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 1650000000,
+    "date": "2025-03-11",
+    "source": {
+     "title": "TechCrunch: Dexterity raises US$95 million",
+     "url": "https://techcrunch.com/2025/03/11/yet-another-ai-robotics-firm-lands-major-funding-as-dexterity-closes-latest-round/",
+     "date": "2025-03-11"
+    }
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "US physical AI company that builds a two-arm mobile robot for truck loading and other warehouse work.",
+   "products": [
+    {
+     "name": "Mech",
+     "type": "wheeled two-arm",
+     "launched": "2025",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://dexterity.ai/mech"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "Platform that runs more than 68 skills (company claim)",
+    "ai_model": "Foresight world model for truck loading",
+    "in_house": "",
+    "note": "Press reports give a lift of about 29 kg per arm."
+   },
+   "customers": [
+    {
+     "name": "FedEx, UPS, GXO",
+     "what": "Logistics users of Dexterity robots",
+     "source": {
+      "title": "Robotics 24/7: Dexterity valued at US$1.65 billion",
+      "url": "https://www.robotics247.com/article/ai-powered-dexterity-valued-at-1.65-billion/fedex",
+      "date": "2025-03"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-03",
+     "event": "Introduced Foresight, a model that decides box placement in truck loading.",
+     "url": "https://dexterity.ai/blog/foresight"
+    },
+    {
+     "date": "2025-03-11",
+     "event": "Raised US$95 million at a US$1.65 billion valuation.",
+     "url": "https://techcrunch.com/2025/03/11/yet-another-ai-robotics-firm-lands-major-funding-as-dexterity-closes-latest-round/"
+    }
+   ],
+   "strengths": "Deployed with large logistics firms and focused on a hard task.",
+   "risks": "Revenue and fleet size are not disclosed.",
+   "sources": [
+    {
+     "title": "Dexterity about page",
+     "url": "https://dexterity.ai/about",
+     "date": "2026"
+    },
+    {
+     "title": "TechCrunch: Dexterity raises US$95 million",
+     "url": "https://techcrunch.com/2025/03/11/yet-another-ai-robotics-firm-lands-major-funding-as-dexterity-closes-latest-round/",
+     "date": "2025-03-11"
+    },
+    {
+     "title": "Dexterity Mech page",
+     "url": "https://dexterity.ai/mech",
+     "date": "2026"
+    },
+    {
+     "title": "Dexterity: introducing Foresight",
+     "url": "https://dexterity.ai/blog/foresight",
+     "date": "2026-03"
+    },
+    {
+     "title": "Robotics 24/7: Dexterity valued at US$1.65 billion",
+     "url": "https://www.robotics247.com/article/ai-powered-dexterity-valued-at-1.65-billion/fedex",
+     "date": "2025-03"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Machina Labs",
+   "segment": "industrial_arm",
+   "listed": false,
+   "ticker": null,
+   "hq": "Chatsworth, United States",
+   "country": "US",
+   "founded": 2019,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "US firm that uses AI-driven robot arms to form metal parts for aerospace and defense.",
+   "products": [
+    {
+     "name": "RoboCraftsman cell",
+     "type": "arm",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": ""
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "AI process control",
+    "ai_model": "",
+    "in_house": "RoboForming process and the RoboCraftsman cell",
+    "note": "One containerized cell forms, trims, scans and heat treats metal."
+   },
+   "customers": [
+    {
+     "name": "Lockheed Martin, US Air Force",
+     "what": "Aerospace and defense customers",
+     "source": {
+      "title": "Robotics and Automation News: Machina Labs raises US$124 million",
+      "url": "https://roboticsandautomationnews.com/2026/02/08/machina-labs-raises-124-million-to-scale-manufacturing-infrastructure/98760/",
+      "date": "2026-02-08"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": "Planned 200,000 square foot factory with up to 50 RoboCraftsman cells",
+    "sites": [
+     "United States"
+    ],
+    "source": {
+     "title": "Robotics and Automation News: Machina Labs raises US$124 million",
+     "url": "https://roboticsandautomationnews.com/2026/02/08/machina-labs-raises-124-million-to-scale-manufacturing-infrastructure/98760/",
+     "date": "2026-02-08"
+    }
+   },
+   "recent": [
+    {
+     "date": "2026-02-04",
+     "event": "Raised a US$124 million Series C to build a large factory in the United States.",
+     "url": "https://www.businesswire.com/news/home/20260204756837/en"
+    }
+   ],
+   "strengths": "Forms large metal parts without custom dies.",
+   "risks": "The factory scale-up is capital heavy and depends largely on defense demand.",
+   "sources": [
+    {
+     "title": "BusinessWire: Machina Labs US$124 million Series C",
+     "url": "https://www.businesswire.com/news/home/20260204756837/en",
+     "date": "2026-02-04"
+    },
+    {
+     "title": "Pulse 2.0: Machina Labs Series C",
+     "url": "https://pulse2.com/machina-labs-124-million-series-c/",
+     "date": "2026-02"
+    },
+    {
+     "title": "Robotics and Automation News: Machina Labs raises US$124 million",
+     "url": "https://roboticsandautomationnews.com/2026/02/08/machina-labs-raises-124-million-to-scale-manufacturing-infrastructure/98760/",
+     "date": "2026-02-08"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  }
+ ]
+}

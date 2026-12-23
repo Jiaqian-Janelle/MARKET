@@ -1,0 +1,2291 @@
+{
+ "companies": [
+  {
+   "name": "Roborock",
+   "segment": "service",
+   "listed": true,
+   "ticker": "SSE:688169",
+   "hq": "Beijing, China",
+   "country": "CN",
+   "founded": null,
+   "stage": "listed",
+   "share": {
+    "value": 0.235,
+    "unit": "share of robot vacuum units, Q1 to Q3 2026",
+    "year": 2026,
+    "source": {
+     "title": "IDC Worldwide Home Cleaning Robot Tracker, Q1 to Q3 2026, reported by Huanqiu (in Chinese)",
+     "url": "https://finance.sina.cn/2026-12-10/detail-inkcsaym5351333.d.html",
+     "date": "2026-12-10"
+    }
+   },
+   "revenue": {
+    "value": 2600000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "total company, RMB 18.695 billion converted at 7.19",
+    "source": {
+     "title": "Roborock Reports 56.51% Revenue Growth in 2025, Q1 2026 Revenue Up 23.31%",
+     "url": "https://newsroom.roborock.com/gl/news/roborock-reports-56-51-revenue-growth-in-2025-q1-2026-revenue-up-23-31-",
+     "date": "2026-04-22"
+    }
+   },
+   "shipments": {
+    "value": 5100000,
+    "unit": "robot vacuums, Q1 to Q3 2026",
+    "year": 2026,
+    "source": {
+     "title": "IDC Worldwide Home Cleaning Robot Tracker, Q1 to Q3 2026, reported by Huanqiu (in Chinese)",
+     "url": "https://finance.sina.cn/2026-12-10/detail-inkcsaym5351333.d.html",
+     "date": "2026-12-10"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Largest robot vacuum maker by units shipped in the first three quarters of 2026.",
+   "products": [
+    {
+     "name": "Roborock Saros 20",
+     "type": "vacuum",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": 1599.99,
+     "price_source": {
+      "title": "Roborock Launches Saros 20 in North America",
+      "url": "https://technode.global/prnasia/roborock-launches-saros-20-in-north-america-engineered-for-complex-high-end-homes-and-real-world-ai-cleaning/",
+      "date": "2026-03-23"
+     },
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://technode.global/prnasia/roborock-launches-saros-20-in-north-america-engineered-for-complex-high-end-homes-and-real-world-ai-cleaning/"
+    },
+    {
+     "name": "Roborock Saros Z70 (vacuum with a 5-axis arm)",
+     "type": "vacuum",
+     "launched": "2025",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://newsroom.roborock.com/gl/news/roborock-reports-56-51-revenue-growth-in-2025-q1-2026-revenue-up-23-31-"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "Saros Z70 carries a 5-axis mechanical arm (company claim)",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-09-05",
+     "event": "Reported first half 2026 revenue growth of 27.6% (company claim).",
+     "url": "https://www.aap.com.au/aapreleases/cision20260905ae39795/"
+    },
+    {
+     "date": "2026-03-23",
+     "event": "Launched the Saros 20 in North America at a $1,599.99 list price.",
+     "url": "https://technode.global/prnasia/roborock-launches-saros-20-in-north-america-engineered-for-complex-high-end-homes-and-real-world-ai-cleaning/"
+    }
+   ],
+   "strengths": "IDC puts it first with 23.5% of units. Revenue rose 56.5% in 2025 and overseas sales were 56% of the total (company claim).",
+   "risks": "Net profit fell about 31% in 2025 even as revenue rose.",
+   "sources": [
+    {
+     "title": "IDC Worldwide Home Cleaning Robot Tracker, Q1 to Q3 2026, reported by Huanqiu (in Chinese)",
+     "url": "https://finance.sina.cn/2026-12-10/detail-inkcsaym5351333.d.html",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Roborock Reports 56.51% Revenue Growth in 2025, Q1 2026 Revenue Up 23.31%",
+     "url": "https://newsroom.roborock.com/gl/news/roborock-reports-56-51-revenue-growth-in-2025-q1-2026-revenue-up-23-31-",
+     "date": "2026-04-22"
+    },
+    {
+     "title": "Roborock Launches Saros 20 in North America",
+     "url": "https://technode.global/prnasia/roborock-launches-saros-20-in-north-america-engineered-for-complex-high-end-homes-and-real-world-ai-cleaning/",
+     "date": "2026-03-23"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Ecovacs",
+   "segment": "service",
+   "listed": true,
+   "ticker": "SSE:603486",
+   "hq": "Suzhou, China",
+   "country": "CN",
+   "founded": 1998,
+   "stage": "listed",
+   "share": {
+    "value": 0.157,
+    "unit": "share of robot vacuum units, Q1 to Q3 2026",
+    "year": 2026,
+    "source": {
+     "title": "IDC Worldwide Home Cleaning Robot Tracker, Q1 to Q3 2026, reported by Huanqiu (in Chinese)",
+     "url": "https://finance.sina.cn/2026-12-10/detail-inkcsaym5351333.d.html",
+     "date": "2026-12-10"
+    }
+   },
+   "revenue": {
+    "value": 2648000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "total company, RMB 19.04 billion converted at 7.19, third party summary",
+    "source": {
+     "title": "Ecovacs Robotics Q4 2025 earnings summary",
+     "url": "https://quartr.com/events/ecovacs-robotics-co-ltd-603486-q4-2025_Fgqw9Hyg",
+     "date": "2026"
+    }
+   },
+   "shipments": {
+    "value": 3400000,
+    "unit": "robot vacuums, Q1 to Q3 2026",
+    "year": 2026,
+    "source": {
+     "title": "IDC Worldwide Home Cleaning Robot Tracker, Q1 to Q3 2026, reported by Huanqiu (in Chinese)",
+     "url": "https://finance.sina.cn/2026-12-10/detail-inkcsaym5351333.d.html",
+     "date": "2026-12-10"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Maker of Deebot robot vacuums, second by units shipped in the first three quarters of 2026.",
+   "products": [
+    {
+     "name": "Deebot X12S OmniCyclone",
+     "type": "vacuum",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": 1299.99,
+     "price_source": {
+      "title": "Ecovacs Deebot X12S OmniCyclone at IFA 2026",
+      "url": "https://9to5toys.com/2026/09/04/ecovacs-deebot-x12s-omnicyclone-robot-vacuum-and-mop-ifa-2026/",
+      "date": "2026-09-04"
+     },
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.ecovacs.com/us/shop/deebot-robotic-vacuum-cleaner/deebot-x12s-omnicyclone"
+    },
+    {
+     "name": "Deebot T90 Pro Omni",
+     "type": "vacuum",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.zawya.com/en/economy/global/ecovacs-deebot-t90-pro-omni-with-ozmo-roller-30-and-powerboost-technology-simple-by-design-powerful-in-action-paxgvado"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-09-04",
+     "event": "Launched the Deebot X12S OmniCyclone at IFA.",
+     "url": "https://9to5toys.com/2026/09/04/ecovacs-deebot-x12s-omnicyclone-robot-vacuum-and-mop-ifa-2026/"
+    },
+    {
+     "date": "2026-04",
+     "event": "Launched the Deebot X12 OmniCyclone.",
+     "url": "https://www.ubergizmo.com/2026/04/ecovacs-deebot-x12-omnicyclone/"
+    }
+   ],
+   "strengths": "IDC puts it second with 15.7% of units. A third party summary shows net profit up 118% in 2025.",
+   "risks": "Trade press reports that Chinese vacuum leaders face shrinking margins despite record sales.",
+   "sources": [
+    {
+     "title": "IDC Worldwide Home Cleaning Robot Tracker, Q1 to Q3 2026, reported by Huanqiu (in Chinese)",
+     "url": "https://finance.sina.cn/2026-12-10/detail-inkcsaym5351333.d.html",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Ecovacs Robotics Q4 2025 earnings summary",
+     "url": "https://quartr.com/events/ecovacs-robotics-co-ltd-603486-q4-2025_Fgqw9Hyg",
+     "date": "2026"
+    },
+    {
+     "title": "ECOVACS GROUP 25th Anniversary",
+     "url": "https://www.ecovacs.com/us/newsroom/official-news/ecovacs-25th-anniversary",
+     "date": "2023"
+    },
+    {
+     "title": "Ecovacs Deebot X12S OmniCyclone at IFA 2026",
+     "url": "https://9to5toys.com/2026/09/04/ecovacs-deebot-x12s-omnicyclone-robot-vacuum-and-mop-ifa-2026/",
+     "date": "2026-09-04"
+    },
+    {
+     "title": "Record sales, shrinking profits: China's robot vacuum leaders face their next test",
+     "url": "https://kr-asia.com/record-sales-shrinking-profits-chinas-robot-vacuum-leaders-face-their-next-test",
+     "date": "2026"
+    }
+   ],
+   "verify": "S",
+   "image": null
+  },
+  {
+   "name": "Xiaomi (robot vacuums)",
+   "segment": "service",
+   "listed": true,
+   "ticker": "HKEX:1810",
+   "hq": null,
+   "country": "CN",
+   "founded": null,
+   "stage": "listed",
+   "share": {
+    "value": 0.107,
+    "unit": "share of robot vacuum units, Q1 to Q3 2026",
+    "year": 2026,
+    "source": {
+     "title": "IDC Worldwide Home Cleaning Robot Tracker, Q1 to Q3 2026, reported by Huanqiu (in Chinese)",
+     "url": "https://finance.sina.cn/2026-12-10/detail-inkcsaym5351333.d.html",
+     "date": "2026-12-10"
+    }
+   },
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": 2300000,
+    "unit": "robot vacuums, Q1 to Q3 2026",
+    "year": 2026,
+    "source": {
+     "title": "IDC Worldwide Home Cleaning Robot Tracker, Q1 to Q3 2026, reported by Huanqiu (in Chinese)",
+     "url": "https://finance.sina.cn/2026-12-10/detail-inkcsaym5351333.d.html",
+     "date": "2026-12-10"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Robot vacuum line of the listed Xiaomi group, third by units shipped in the first three quarters of 2026.",
+   "products": [
+    {
+     "name": "Xiaomi Robot Vacuum 6 Max",
+     "type": "vacuum",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.notebookcheck.net/Xiaomi-Robot-Vacuum-6-Max-expands-to-more-international-markets-with-high-end-features.1395675.0.html"
+    },
+    {
+     "name": "Xiaomi Robot Vacuum H50 Pro",
+     "type": "vacuum",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.gizmochina.com/2026/05/29/xiaomi-launches-two-new-robot-vacuums-globally-with-self-cleaning-docks/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-08-27",
+     "event": "Began selling the Robot Vacuum 6 and 6 Max in Japan.",
+     "url": "https://gori.me/?p=169429"
+    },
+    {
+     "date": "2026-05-29",
+     "event": "Launched the H50 and H50 Pro outside China.",
+     "url": "https://www.gizmochina.com/2026/05/29/xiaomi-launches-two-new-robot-vacuums-globally-with-self-cleaning-docks/"
+    }
+   ],
+   "strengths": "IDC puts it third with 10.7% of units, with models sold in China, Europe, Japan and South Africa.",
+   "risks": "Robot vacuum revenue is not reported separately.",
+   "sources": [
+    {
+     "title": "IDC Worldwide Home Cleaning Robot Tracker, Q1 to Q3 2026, reported by Huanqiu (in Chinese)",
+     "url": "https://finance.sina.cn/2026-12-10/detail-inkcsaym5351333.d.html",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Xiaomi launches its most advanced robot vacuum yet with robotic legs and 35000Pa suction",
+     "url": "https://www.gizmochina.com/2026/03/11/xiaomi-launches-its-most-advanced-robot-vacuum-yet-with-robotic-legs-and-35000pa-suction/",
+     "date": "2026-03-11"
+    },
+    {
+     "title": "Xiaomi launches two new robot vacuums globally with self-cleaning docks",
+     "url": "https://www.gizmochina.com/2026/05/29/xiaomi-launches-two-new-robot-vacuums-globally-with-self-cleaning-docks/",
+     "date": "2026-05-29"
+    },
+    {
+     "title": "Xiaomi Robot Vacuum 6 Max expands to more international markets",
+     "url": "https://www.notebookcheck.net/Xiaomi-Robot-Vacuum-6-Max-expands-to-more-international-markets-with-high-end-features.1395675.0.html",
+     "date": "2026-09"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Anker Innovations (Eufy)",
+   "segment": "service",
+   "listed": true,
+   "ticker": "SZSE:300866",
+   "hq": null,
+   "country": "CN",
+   "founded": null,
+   "stage": "listed",
+   "share": {
+    "value": 0.044,
+    "unit": "share of robot vacuum units, Q1 to Q3 2026",
+    "year": 2026,
+    "source": {
+     "title": "IDC Worldwide Home Cleaning Robot Tracker, Q1 to Q3 2026, reported by Huanqiu (in Chinese)",
+     "url": "https://finance.sina.cn/2026-12-10/detail-inkcsaym5351333.d.html",
+     "date": "2026-12-10"
+    }
+   },
+   "revenue": {
+    "value": 1150000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "Eufy brand including non-robot smart home products, RMB 8.271 billion converted at 7.19",
+    "source": {
+     "title": "Anker Innovations 2025 annual report summary",
+     "url": "https://www.minichart.com.sg/2026/04/09/anker-innovations-2025-annual-report-summary-revenue-growth-product-innovations-global-expansion-and-dividend-distribution/",
+     "date": "2026-04-09"
+    }
+   },
+   "shipments": {
+    "value": 900000,
+    "unit": "robot vacuums, Q1 to Q3 2026",
+    "year": 2026,
+    "source": {
+     "title": "IDC Worldwide Home Cleaning Robot Tracker, Q1 to Q3 2026, reported by Huanqiu (in Chinese)",
+     "url": "https://finance.sina.cn/2026-12-10/detail-inkcsaym5351333.d.html",
+     "date": "2026-12-10"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Consumer electronics group whose Eufy brand sells robot vacuums.",
+   "products": [
+    {
+     "name": "Eufy Robot Vacuum Omni S2",
+     "type": "vacuum",
+     "launched": "2025",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.eufy.com/products/t2081111"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-05-27",
+     "event": "Began selling the Omni S2 in Japan.",
+     "url": "https://corp.ankerjapan.com/posts/621"
+    }
+   ],
+   "strengths": "Eufy revenue rose 30.5% in 2025.",
+   "risks": "IDC share of 4.4% is well behind the three leaders.",
+   "sources": [
+    {
+     "title": "IDC Worldwide Home Cleaning Robot Tracker, Q1 to Q3 2026, reported by Huanqiu (in Chinese)",
+     "url": "https://finance.sina.cn/2026-12-10/detail-inkcsaym5351333.d.html",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Anker Innovations 2025 annual report summary",
+     "url": "https://www.minichart.com.sg/2026/04/09/anker-innovations-2025-annual-report-summary-revenue-growth-product-innovations-global-expansion-and-dividend-distribution/",
+     "date": "2026-04-09"
+    },
+    {
+     "title": "Anker Innovations unveils next generation products",
+     "url": "https://www.anker-in.com/posts/anker-innovations-unveils-next-generation-products-powered-by-advanced-ai-robotics-and-ultimate-innovation",
+     "date": "2025-09-04"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "SharkNinja",
+   "segment": "service",
+   "listed": true,
+   "ticker": "NYSE:SN",
+   "hq": null,
+   "country": "US",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 6399200000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "total company including non-robot appliances",
+    "source": {
+     "title": "SharkNinja Reports Fourth Quarter and Full Year 2025 Results",
+     "url": "https://www.nasdaq.com/press-release/sharkninja-reports-fourth-quarter-and-full-year-2025-results-2026-02-11",
+     "date": "2026-02-11"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "US appliance maker that sells Shark robot vacuums and mops.",
+   "products": [
+    {
+     "name": "Shark PowerDetect UV Reveal",
+     "type": "vacuum",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": 1299.99,
+     "price_source": {
+      "title": "Shark Launches PowerDetect UV Reveal",
+      "url": "https://ir.sharkninja.com/news/news-details/2026/Shark-Launches-PowerDetect-UV-Reveal--The-First-Robot-Vacuum--Mop-to-Use-UV-Technology-to-Detect-Invisible-Messes/default.aspx",
+      "date": "2026-03-03"
+     },
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://ir.sharkninja.com/news/news-details/2026/Shark-Launches-PowerDetect-UV-Reveal--The-First-Robot-Vacuum--Mop-to-Use-UV-Technology-to-Detect-Invisible-Messes/default.aspx"
+    },
+    {
+     "name": "Shark PowerDetect ThermaCharged",
+     "type": "vacuum",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://newsroom.sharkninja.com/shark-introduces-powerdetect-thermacharged-robot-with-thermal-heated-mop-wash-and-dry-technology-for-next-level-home-hygiene/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "UV light to detect hard to see stains (company claim)",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-09-29",
+     "event": "Announced the PowerDetect NeverTouch Pro robot.",
+     "url": "https://s202.q4cdn.com/977000893/files/doc_news/Shark-Expands-Its-Robot-Vacuum-Lineup-with-Navigator-2-in-1-Robot-Vacuum-and-Mop-2026.pdf"
+    },
+    {
+     "date": "2026-03-03",
+     "event": "Launched the PowerDetect UV Reveal robot.",
+     "url": "https://ir.sharkninja.com/news/news-details/2026/Shark-Launches-PowerDetect-UV-Reveal--The-First-Robot-Vacuum--Mop-to-Use-UV-Technology-to-Detect-Invisible-Messes/default.aspx"
+    }
+   ],
+   "strengths": "Net sales rose 15.7% in 2025. Management cites robotics as a driver of fourth quarter cleaning sales.",
+   "risks": "Cleaning appliances grew only 6.9% in 2025, the slowest category. Robot sales are not broken out.",
+   "sources": [
+    {
+     "title": "SharkNinja Reports Fourth Quarter and Full Year 2025 Results",
+     "url": "https://www.nasdaq.com/press-release/sharkninja-reports-fourth-quarter-and-full-year-2025-results-2026-02-11",
+     "date": "2026-02-11"
+    },
+    {
+     "title": "Shark Launches PowerDetect UV Reveal",
+     "url": "https://ir.sharkninja.com/news/news-details/2026/Shark-Launches-PowerDetect-UV-Reveal--The-First-Robot-Vacuum--Mop-to-Use-UV-Technology-to-Detect-Invisible-Messes/default.aspx",
+     "date": "2026-03-03"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Segway-Ninebot (Navimow)",
+   "segment": "service",
+   "listed": true,
+   "ticker": "SSE:689009",
+   "hq": null,
+   "country": "CN",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 119700000,
+    "currency": "USD",
+    "year": 2024,
+    "scope": "Navimow robotic mower segment, RMB 861 million converted at 7.19",
+    "source": {
+     "title": "Ninebot Reports Record Growth as It Expands Into E-Bikes, Robotics, and Smart Mobility",
+     "url": "https://www.tmtpost.com/7572356.html",
+     "date": "2025"
+    }
+   },
+   "shipments": {
+    "value": 1000000,
+    "unit": "robotic mowers, cumulative production (company claim)",
+    "year": 2026,
+    "source": {
+     "title": "Segway Navimow Reaches 1 Million Units in Global Cumulative Mass Production",
+     "url": "https://www.aap.com.au/aapreleases/cision20260428ae43841/",
+     "date": "2026-04-28"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Electric mobility group whose Navimow brand sells wire-free robotic lawn mowers.",
+   "products": [
+    {
+     "name": "Navimow X4 series",
+     "type": "service",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": 2499,
+     "price_source": {
+      "title": "Navimow robot mowers unveiled at CES 2026",
+      "url": "https://voi.id/en/teknologi/549836",
+      "date": "2026-01"
+     },
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://tools.prnewswire.com/en-us/live/20823/release/20260203EN77446"
+    },
+    {
+     "name": "Navimow i2 AWD series",
+     "type": "service",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": 999,
+     "price_source": {
+      "title": "Navimow robot mowers unveiled at CES 2026",
+      "url": "https://voi.id/en/teknologi/549836",
+      "date": "2026-01"
+     },
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://voi.id/en/teknologi/549836"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-04-28",
+     "event": "Passed 1 million mowers in cumulative mass production (company claim).",
+     "url": "https://www.aap.com.au/aapreleases/cision20260428ae43841/"
+    },
+    {
+     "date": "2026-01",
+     "event": "Showed the X4 and i2 AWD mowers at CES.",
+     "url": "https://voi.id/en/teknologi/549836"
+    }
+   ],
+   "strengths": "Says it ranked first in wire-free robotic mower retail volume for 2024 and 2025 (company claim).",
+   "risks": "A broker note ties 2025 mower growth partly to stocking ahead of European anti-dumping measures.",
+   "sources": [
+    {
+     "title": "Ninebot Reports Record Growth as It Expands Into E-Bikes, Robotics, and Smart Mobility",
+     "url": "https://www.tmtpost.com/7572356.html",
+     "date": "2025"
+    },
+    {
+     "title": "Segway Navimow Reaches 1 Million Units in Global Cumulative Mass Production",
+     "url": "https://www.aap.com.au/aapreleases/cision20260428ae43841/",
+     "date": "2026-04-28"
+    },
+    {
+     "title": "Segway Navimow unveils its most advanced robotic lawn mower lineup",
+     "url": "https://tools.prnewswire.com/en-us/live/20823/release/20260203EN77446",
+     "date": "2026-02-03"
+    },
+    {
+     "title": "Navimow robot mowers unveiled at CES 2026",
+     "url": "https://voi.id/en/teknologi/549836",
+     "date": "2026-01"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Husqvarna",
+   "segment": "service",
+   "listed": true,
+   "ticker": "STO:HUSQ-B",
+   "hq": null,
+   "country": "SE",
+   "founded": 1689,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 4752000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "total company including non-robot products, SEK 46.613 billion converted at 9.81",
+    "source": {
+     "title": "Husqvarna Group Year-end Report January to December 2025",
+     "url": "https://www.husqvarnagroup.com/en/report/year-end-report-january-december-2025",
+     "date": "2026"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Outdoor power products group and maker of Automower robotic lawn mowers.",
+   "products": [
+    {
+     "name": "Automower 308V and 312V",
+     "type": "service",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.husqvarna.com/uk/learn-and-discover/press-room/2026/husqvarna-unveils-a-trio-of-robotic-mowers-with-ai-empowered-vision-tech-for-suburban-gardens/"
+    },
+    {
+     "name": "Automower 560 EPOS",
+     "type": "service",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.husqvarna.com/us/discover/press-room/2026/560epos/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "AI vision on new models (company claim)",
+    "compute": "",
+    "software": "EPOS wire-free navigation",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-04-30",
+     "event": "Launched the 560 EPOS commercial mower in North America.",
+     "url": "https://www.husqvarna.com/us/discover/press-room/2026/560epos/"
+    }
+   ],
+   "strengths": "Calls itself the global leader in robotic lawn mowers (company claim). Robotic mowers drove growth in 2025.",
+   "risks": "Group net sales fell 4% in 2025. Robotic mower revenue is not broken out.",
+   "sources": [
+    {
+     "title": "Husqvarna Group Annual Report 2025",
+     "url": "https://mb.cision.com/Main/996/4325929/4002191.pdf",
+     "date": "2026-03-26"
+    },
+    {
+     "title": "Husqvarna Group Year-end Report January to December 2025",
+     "url": "https://www.husqvarnagroup.com/en/report/year-end-report-january-december-2025",
+     "date": "2026"
+    },
+    {
+     "title": "Husqvarna unveils a trio of robotic mowers with AI vision",
+     "url": "https://www.husqvarna.com/uk/learn-and-discover/press-room/2026/husqvarna-unveils-a-trio-of-robotic-mowers-with-ai-empowered-vision-tech-for-suburban-gardens/",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Intuitive Surgical",
+   "segment": "service",
+   "listed": true,
+   "ticker": "NASDAQ:ISRG",
+   "hq": "Sunnyvale, United States",
+   "country": "US",
+   "founded": 1995,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 10064700000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "total company",
+    "source": {
+     "title": "Intuitive Surgical Form 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+     "date": "2026"
+    }
+   },
+   "shipments": {
+    "value": 12094,
+    "unit": "da Vinci systems installed at 2026-09-30",
+    "year": 2026,
+    "source": {
+     "title": "Intuitive Announces Third Quarter Earnings",
+     "url": "https://www.morningstar.com/news/globe-newswire/9849716/intuitive-announces-third-quarter-earnings",
+     "date": "2026-10"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Maker of the da Vinci surgical robot and the Ion bronchoscopy robot.",
+   "products": [
+    {
+     "name": "da Vinci 5",
+     "type": "surgical",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.intuitive.com/en-us/products-and-services/da-vinci/5"
+    },
+    {
+     "name": "Ion endoluminal system",
+     "type": "surgical",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.morningstar.com/news/globe-newswire/9849716/intuitive-announces-third-quarter-earnings"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-09-30",
+     "event": "Placed 546 da Vinci systems in the third quarter, 315 of them da Vinci 5.",
+     "url": "https://www.morningstar.com/news/globe-newswire/9849716/intuitive-announces-third-quarter-earnings"
+    }
+   ],
+   "strengths": "The da Vinci installed base grew 12% in a year to 12,094. Third quarter 2026 revenue rose 22% to $3.05 billion.",
+   "risks": "Trade press reports slowing US da Vinci procedure growth in 2026.",
+   "sources": [
+    {
+     "title": "Intuitive Announces Third Quarter Earnings",
+     "url": "https://www.morningstar.com/news/globe-newswire/9849716/intuitive-announces-third-quarter-earnings",
+     "date": "2026-10"
+    },
+    {
+     "title": "Intuitive Surgical Form 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Stryker (Mako)",
+   "segment": "service",
+   "listed": true,
+   "ticker": "NYSE:SYK",
+   "hq": "Portage, United States",
+   "country": "US",
+   "founded": 1941,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": 3000,
+    "unit": "Mako systems installed, more than",
+    "year": 2025,
+    "source": {
+     "title": "Stryker Q4 2025 earnings call transcript",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/01/29/stryker-syk-q4-2025-earnings-call-transcript",
+     "date": "2026-01-29"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Orthopaedic device group that sells the Mako joint replacement robot.",
+   "products": [
+    {
+     "name": "Mako SmartRobotics",
+     "type": "surgical",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html"
+    },
+    {
+     "name": "Mako RPS handheld",
+     "type": "surgical",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.stryker.com/us/en/about/news/2026/stryker-expands-mako-robotics-portfolio.html"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-07",
+     "event": "Full US launch of the Mako RPS handheld knee robot.",
+     "url": "https://www.stryker.com/us/en/about/news/2026/stryker-expands-mako-robotics-portfolio.html"
+    }
+   ],
+   "strengths": "More than 3,000 Mako systems installed. Over two thirds of its US knees are done with Mako (company claim).",
+   "risks": "Mako revenue is not reported separately.",
+   "sources": [
+    {
+     "title": "Stryker Q4 2025 earnings call transcript",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/01/29/stryker-syk-q4-2025-earnings-call-transcript",
+     "date": "2026-01-29"
+    },
+    {
+     "title": "Stryker expands Mako robotics portfolio with full market release of Mako RPS",
+     "url": "https://www.stryker.com/us/en/about/news/2026/stryker-expands-mako-robotics-portfolio.html",
+     "date": "2026"
+    },
+    {
+     "title": "16 orthopedic, spine device companies for ASC leaders to know",
+     "url": "https://www.beckersasc.com/orthopedics-tjr/16-orthopedic-spine-device-companies-for-asc-leaders-to-know/",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Medtronic (Hugo)",
+   "segment": "service",
+   "listed": true,
+   "ticker": "NYSE:MDT",
+   "hq": "Dublin, Ireland",
+   "country": "IE",
+   "founded": 1949,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Medical technology group that sells the Hugo soft tissue surgical robot.",
+   "products": [
+    {
+     "name": "Hugo RAS system",
+     "type": "surgical",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.medtronic.com/en-us/healthcare-professionals/specialties/surgical-robotics/hugo.html"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "Cleveland Clinic",
+     "what": "First US commercial case with Hugo",
+     "source": {
+      "title": "Medtronic announces first US surgery with Hugo at Cleveland Clinic",
+      "url": "https://news.medtronic.com/2026-02-17-Medtronic-announces-first-surgery-with-Hugo-TM-robotic-assisted-surgery-system-in-the-U-S-performed-at-Cleveland-Clinic",
+      "date": "2026-02-17"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-17",
+     "event": "FDA cleared Hugo for general surgery procedures.",
+     "url": "https://news.medtronic.com/2026-11-17-Medtronic-announces-FDA-clearance-of-general-surgery-procedures-for-the-Hugo-TM-robotic-assisted-surgery-RAS-system"
+    },
+    {
+     "date": "2026-02-17",
+     "event": "First US commercial surgery with Hugo.",
+     "url": "https://news.medtronic.com/2026-02-17-Medtronic-announces-first-surgery-with-Hugo-TM-robotic-assisted-surgery-system-in-the-U-S-performed-at-Cleveland-Clinic"
+    }
+   ],
+   "strengths": "Now cleared in the US for urology and general surgery. Says global Hugo procedures grow at more than twice the robotic surgery market (company claim).",
+   "risks": "It entered the US market only in 2026. Hugo revenue is not disclosed.",
+   "sources": [
+    {
+     "title": "Medtronic announces first US surgery with Hugo at Cleveland Clinic",
+     "url": "https://news.medtronic.com/2026-02-17-Medtronic-announces-first-surgery-with-Hugo-TM-robotic-assisted-surgery-system-in-the-U-S-performed-at-Cleveland-Clinic",
+     "date": "2026-02-17"
+    },
+    {
+     "title": "Medtronic announces FDA clearance of general surgery procedures for Hugo",
+     "url": "https://news.medtronic.com/2026-11-17-Medtronic-announces-FDA-clearance-of-general-surgery-procedures-for-the-Hugo-TM-robotic-assisted-surgery-RAS-system",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "16 orthopedic, spine device companies for ASC leaders to know",
+     "url": "https://www.beckersasc.com/orthopedics-tjr/16-orthopedic-spine-device-companies-for-asc-leaders-to-know/",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Johnson & Johnson (Ottava, Monarch)",
+   "segment": "service",
+   "listed": true,
+   "ticker": "NYSE:JNJ",
+   "hq": null,
+   "country": "US",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Healthcare group with the Monarch flexible robot and the newly authorized Ottava surgical robot.",
+   "products": [
+    {
+     "name": "Monarch Platform",
+     "type": "surgical",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-launches-monarch-platform-for-urology-in-the-u-s-first-commercial-cases-completed"
+    },
+    {
+     "name": "Ottava",
+     "type": "surgical",
+     "launched": null,
+     "status": "announced",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-receives-fda-market-authorization-in-the-u-s-for-its-ottava-robotic-surgical-system"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "UCI Health",
+     "what": "First US commercial urology cases with Monarch",
+     "source": {
+      "title": "Johnson & Johnson launches MONARCH Platform for Urology in the US",
+      "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-launches-monarch-platform-for-urology-in-the-u-s-first-commercial-cases-completed",
+      "date": "2026-12-03"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-12-03",
+     "event": "US commercial launch of Monarch for urology.",
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-launches-monarch-platform-for-urology-in-the-u-s-first-commercial-cases-completed"
+    },
+    {
+     "date": "2026-07-22",
+     "event": "FDA De Novo authorization for Ottava.",
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-receives-fda-market-authorization-in-the-u-s-for-its-ottava-robotic-surgical-system"
+    }
+   ],
+   "strengths": "Monarch covers both bronchoscopy and urology. Ottava is built into the operating table (company claim).",
+   "risks": "Ottava is a late entrant to a market led by da Vinci. Robot revenue is not disclosed.",
+   "sources": [
+    {
+     "title": "Johnson & Johnson receives FDA market authorization for OTTAVA",
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-receives-fda-market-authorization-in-the-u-s-for-its-ottava-robotic-surgical-system",
+     "date": "2026-07-22"
+    },
+    {
+     "title": "Johnson & Johnson launches MONARCH Platform for Urology in the US",
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-launches-monarch-platform-for-urology-in-the-u-s-first-commercial-cases-completed",
+     "date": "2026-12-03"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Zimmer Biomet (ROSA)",
+   "segment": "service",
+   "listed": true,
+   "ticker": "NYSE:ZBH",
+   "hq": "Warsaw, United States",
+   "country": "US",
+   "founded": 1927,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Orthopaedic device group with the ROSA surgical robot.",
+   "products": [
+    {
+     "name": "ROSA Knee System",
+     "type": "surgical",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.zimmerbiomet.com/en/products-and-solutions/specialties/knee/rosa--knee-system.html"
+    },
+    {
+     "name": "mBOS",
+     "type": "surgical",
+     "launched": null,
+     "status": "announced",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://investor.zimmerbiomet.com/news-and-events/news/2026/02-10-2026-113027310"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-08-05",
+     "event": "Reported FDA clearance of the next generation ROSA Shoulder system.",
+     "url": "https://investor.zimmerbiomet.com/news-and-events/news/2026/08-05-2026-113057327"
+    },
+    {
+     "date": "2026-02-10",
+     "event": "Reported FDA clearance of ROSA Knee with OptimiZe.",
+     "url": "https://investor.zimmerbiomet.com/news-and-events/news/2026/02-10-2026-113027310"
+    }
+   ],
+   "strengths": "ROSA covers knee and shoulder. The Monogram purchase adds a more autonomous orthopaedic robot.",
+   "risks": "Robot revenue is not reported separately. A US sales force change weighs on 2026 guidance.",
+   "sources": [
+    {
+     "title": "Zimmer Biomet Announces Fourth Quarter and Full Year 2025 Financial Results",
+     "url": "https://investor.zimmerbiomet.com/news-and-events/news/2026/02-10-2026-113027310",
+     "date": "2026-02-10"
+    },
+    {
+     "title": "Zimmer Biomet second quarter 2026 financial results",
+     "url": "https://investor.zimmerbiomet.com/news-and-events/news/2026/08-05-2026-113057327",
+     "date": "2026-08-05"
+    },
+    {
+     "title": "16 orthopedic, spine device companies for ASC leaders to know",
+     "url": "https://www.beckersasc.com/orthopedics-tjr/16-orthopedic-spine-device-companies-for-asc-leaders-to-know/",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Globus Medical (ExcelsiusGPS)",
+   "segment": "service",
+   "listed": true,
+   "ticker": "NYSE:GMED",
+   "hq": "Audubon, United States",
+   "country": "US",
+   "founded": 2003,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 141000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "enabling technologies segment, includes navigation and imaging",
+    "source": {
+     "title": "Globus Medical Reports Fourth Quarter and Full Year 2025 Results",
+     "url": "https://www.barchart.com/story/news/398355/globus-medical-reports-fourth-quarter-and-full-year-2025-results",
+     "date": "2026"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Spine and orthopaedic company that sells the ExcelsiusGPS robotic navigation system.",
+   "products": [
+    {
+     "name": "ExcelsiusGPS",
+     "type": "surgical",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.globusmedical.com/musculoskeletal-solutions/excelsiustechnology/excelsiusgps/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [],
+   "strengths": "Enabling technology sales grew 18.5% in the fourth quarter of 2025.",
+   "risks": "Enabling technologies are a small part of $2.9 billion total sales.",
+   "sources": [
+    {
+     "title": "Globus Medical Reports Fourth Quarter and Full Year 2025 Results",
+     "url": "https://www.barchart.com/story/news/398355/globus-medical-reports-fourth-quarter-and-full-year-2025-results",
+     "date": "2026"
+    },
+    {
+     "title": "16 orthopedic, spine device companies for ASC leaders to know",
+     "url": "https://www.beckersasc.com/orthopedics-tjr/16-orthopedic-spine-device-companies-for-asc-leaders-to-know/",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "MicroPort MedBot (Toumai)",
+   "segment": "service",
+   "listed": true,
+   "ticker": "HKEX:2252",
+   "hq": "Shanghai, China",
+   "country": "CN",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 76600000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "total company, RMB 551.1 million converted at 7.19",
+    "source": {
+     "title": "MicroPort MedBot annual results announcement for 2025",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032603342.pdf",
+     "date": "2026-03-26"
+    }
+   },
+   "shipments": {
+    "value": 200,
+    "unit": "Toumai commercial installations (company claim)",
+    "year": 2026,
+    "source": {
+     "title": "MicroPort MedBot H1 2026 profit alert coverage (in Chinese)",
+     "url": "https://m.gelonghui.com/news/5292365",
+     "date": "2026-07"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Surgical robot maker behind the Toumai laparoscopic robot. Its shares have been suspended since September 2026.",
+   "products": [
+    {
+     "name": "Toumai laparoscopic surgical robot",
+     "type": "surgical",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.guandian.cn/article/20261124/632579.html"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "HM Hospitales, Spain",
+     "what": "Site of the 200th commercial Toumai installation",
+     "source": {
+      "title": "MicroPort MedBot H1 2026 profit alert coverage (in Chinese)",
+      "url": "https://m.gelonghui.com/news/5292365",
+      "date": "2026-07"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-24",
+     "event": "Toumai commercial orders passed 400 units (company claim).",
+     "url": "https://www.guandian.cn/article/20261124/632579.html"
+    },
+    {
+     "date": "2026-09-01",
+     "event": "Share trading suspended with the interim results delayed.",
+     "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0901/2026083103073.pdf"
+    }
+   ],
+   "strengths": "Revenue rose 114% in 2025 and 73% of it came from overseas.",
+   "risks": "Shares are suspended, interim results were delayed and press reports a governance review.",
+   "sources": [
+    {
+     "title": "MicroPort MedBot annual results announcement for 2025",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032603342.pdf",
+     "date": "2026-03-26"
+    },
+    {
+     "title": "Toumai global commercial orders pass 400 units (in Chinese)",
+     "url": "https://www.guandian.cn/article/20261124/632579.html",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "MicroPort MedBot H1 2026 profit alert coverage (in Chinese)",
+     "url": "https://m.gelonghui.com/news/5292365",
+     "date": "2026-07"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Edge Medical",
+   "segment": "service",
+   "listed": true,
+   "ticker": "HKEX:2675",
+   "hq": "Shenzhen, China",
+   "country": "CN",
+   "founded": 2017,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 63400000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "total company, RMB 456 million converted at 7.19, from a broker report",
+    "source": {
+     "title": "Guojin Securities surgical robot industry report (in Chinese)",
+     "url": "https://pdf.dfcfw.com/pdf/H3_AP202604281821675137_1.pdf",
+     "date": "2026-04-28"
+    }
+   },
+   "shipments": {
+    "value": 158,
+    "unit": "surgical robots installed or delivered at 2026-06-30",
+    "year": 2026,
+    "source": {
+     "title": "Edge Medical interim results for the six months ended 30 June 2026",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082804018.pdf",
+     "date": "2026-08-28"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese surgical robot maker listed in Hong Kong in January 2026.",
+   "products": [
+    {
+     "name": "Edge Multi-Port Endoscopic Surgical Robot",
+     "type": "surgical",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082804018.pdf"
+    },
+    {
+     "name": "Edge Single-Port Endoscopic Surgical Robot",
+     "type": "surgical",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082804018.pdf"
+    },
+    {
+     "name": "Edge Bronchoscope Robot",
+     "type": "surgical",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082804018.pdf"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-08-28",
+     "event": "First half 2026 revenue up 113.8% to RMB 319.3 million.",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082804018.pdf"
+    },
+    {
+     "date": "2026-01-08",
+     "event": "Listed on the Hong Kong Main Board.",
+     "url": "https://www.clearygottlieb.com/news-and-insights/news-listing/edge-medicals-successful-hkex-main-board-listing"
+    }
+   ],
+   "strengths": "First half 2026 revenue more than doubled, driven by overseas sales of the multi-port robot.",
+   "risks": "It is still a young commercial business with 158 robots installed or delivered.",
+   "sources": [
+    {
+     "title": "Edge Medical interim results for the six months ended 30 June 2026",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082804018.pdf",
+     "date": "2026-08-28"
+    },
+    {
+     "title": "Edge Medical HKEX Main Board listing",
+     "url": "https://www.clearygottlieb.com/news-and-insights/news-listing/edge-medicals-successful-hkex-main-board-listing",
+     "date": "2026-01"
+    },
+    {
+     "title": "Guojin Securities surgical robot industry report (in Chinese)",
+     "url": "https://pdf.dfcfw.com/pdf/H3_AP202604281821675137_1.pdf",
+     "date": "2026-04-28"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Yunji Technology",
+   "segment": "service",
+   "listed": true,
+   "ticker": "HKEX:2670",
+   "hq": "Beijing, China",
+   "country": "CN",
+   "founded": 2014,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 41900000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "total company including AI software, RMB 301 million converted at 7.19",
+    "source": {
+     "title": "Yunji Technology 2025 revenue rises 23% to RMB301 million",
+     "url": "https://en.prnasia.com/releases/apac/yunji-technology-2025-revenue-rises-23-to-rmb301-million-ai-agent-revenue-jumps-194--531422.shtml",
+     "date": "2026"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Hotel delivery and service robot maker listed in Hong Kong in October 2025.",
+   "products": [
+    {
+     "name": "GOGO dual-compartment delivery robot",
+     "type": "delivery",
+     "launched": "2021",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042906272.pdf"
+    },
+    {
+     "name": "UP series robot",
+     "type": "service",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042906272.pdf"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-04-29",
+     "event": "Published the 2025 annual report, revenue up 23.1%.",
+     "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042906272.pdf"
+    }
+   ],
+   "strengths": "Ranked first in China hotel robot service agents with 13.9% revenue share, per Frost & Sullivan (company claim).",
+   "risks": "Net loss was RMB 295 million in 2025. Hotels are 81% of revenue.",
+   "sources": [
+    {
+     "title": "Beijing Yunji Technology 2025 Annual Report",
+     "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042906272.pdf",
+     "date": "2026-04-29"
+    },
+    {
+     "title": "Yunji Technology 2025 revenue rises 23% to RMB301 million",
+     "url": "https://en.prnasia.com/releases/apac/yunji-technology-2025-revenue-rises-23-to-rmb301-million-ai-agent-revenue-jumps-194--531422.shtml",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Richtech Robotics",
+   "segment": "service",
+   "listed": true,
+   "ticker": "NASDAQ:RR",
+   "hq": null,
+   "country": "US",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 5045000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "total company, fiscal year ended September 2025",
+    "source": {
+     "title": "Richtech Robotics company profile with FY2025 results",
+     "url": "https://medici-list.vercel.app/company/richtech-robotics-inc-1963685",
+     "date": "2026"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Small US maker of service robots such as the ADAM drink-making robot.",
+   "products": [
+    {
+     "name": "ADAM robot barista",
+     "type": "service",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.richtechrobotics.com/solutions/adam"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [],
+   "strengths": "Revenue grew about 19% in fiscal 2025 with positive gross profit.",
+   "risks": "Revenue is about $5 million against a net loss of $15.8 million. The fiscal 2025 annual report was filed late.",
+   "sources": [
+    {
+     "title": "Richtech Robotics company profile with FY2025 results",
+     "url": "https://medici-list.vercel.app/company/richtech-robotics-inc-1963685",
+     "date": "2026"
+    },
+    {
+     "title": "Richtech Robotics ADAM product page",
+     "url": "https://www.richtechrobotics.com/solutions/adam",
+     "date": "2026"
+    },
+    {
+     "title": "Why Richtech Robotics stock popped",
+     "url": "https://finance.yahoo.com/news/why-richtech-robotics-stock-popped-182048173.html",
+     "date": "2026"
+    }
+   ],
+   "verify": "S",
+   "image": null
+  },
+  {
+   "name": "Tennant",
+   "segment": "service",
+   "listed": true,
+   "ticker": "NYSE:TNC",
+   "hq": null,
+   "country": "US",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 85000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "autonomous robot sales including recurring autonomy fees",
+    "source": {
+     "title": "Tennant Q4 2025 earnings call highlights",
+     "url": "https://finance.yahoo.com/news/tennant-q4-earnings-call-highlights-124834564.html",
+     "date": "2026-02"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Cleaning equipment maker that sells autonomous ROVR floor scrubbers.",
+   "products": [
+    {
+     "name": "X6 ROVR autonomous scrubber",
+     "type": "service",
+     "launched": "2025",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://finance.yahoo.com/news/tennant-q4-earnings-call-highlights-124834564.html"
+    },
+    {
+     "name": "X4 ROVR autonomous scrubber",
+     "type": "service",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://finance.yahoo.com/news/tennant-q4-earnings-call-highlights-124834564.html"
+    },
+    {
+     "name": "P1 autonomous vacuum",
+     "type": "service",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.morningstar.com/news/business-wire/20261102093886/tennant-company-reports-third-quarter-2026-results"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-02",
+     "event": "Third quarter robotics sales rose 71% to about $37.3 million.",
+     "url": "https://www.morningstar.com/news/business-wire/20261102093886/tennant-company-reports-third-quarter-2026-results"
+    }
+   ],
+   "strengths": "Robotics sales in 2026 had passed the full 2025 total by the third quarter (company claim).",
+   "risks": "Total 2025 sales fell 6.5%. Robots are still a small part of the business.",
+   "sources": [
+    {
+     "title": "Tennant Company Reports Third Quarter 2026 Results",
+     "url": "https://www.morningstar.com/news/business-wire/20261102093886/tennant-company-reports-third-quarter-2026-results",
+     "date": "2026-11-02"
+    },
+    {
+     "title": "Tennant Q4 2025 earnings call highlights",
+     "url": "https://finance.yahoo.com/news/tennant-q4-earnings-call-highlights-124834564.html",
+     "date": "2026-02"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  }
+ ]
+}

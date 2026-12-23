@@ -1,0 +1,2668 @@
+{
+ "companies": [
+  {
+   "name": "Figure AI",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "San Jose, United States",
+   "country": "US",
+   "founded": 2022,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 39000000000,
+    "date": "2025-09-16",
+    "source": {
+     "title": "Figure Exceeds $1B in Series C Funding at $39B Post-Money Valuation",
+     "url": "https://figure.ai/news/series-c",
+     "date": "2025-09-16"
+    },
+    "note": "post-money at Series C"
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "US maker of the Figure 03 humanoid for factory and home work, running its own Helix AI.",
+   "products": [
+    {
+     "name": "Figure 03",
+     "type": "humanoid",
+     "launched": "2025",
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.73,
+      "weight_kg": 61,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 20,
+      "reach_m": null,
+      "speed_mps": 1.2,
+      "battery_h": 5
+     },
+     "url": "https://figure.ai/figure"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "Fleet-scale reinforcement learning (company claim)",
+    "ai_model": "Helix, in-house (Helix 02 and 2.5 released in 2026)",
+    "in_house": "Actuators and battery packs built at its BotQ plant (company claim)",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "BMW",
+     "what": "F.02 and F.03 robots at a car plant",
+     "source": {
+      "title": "Figure News",
+      "url": "https://figure.ai/news",
+      "date": "2026-12-22"
+     }
+    },
+    {
+     "name": "Catalyst Brands",
+     "what": "Commercial agreement to scale humanoid work",
+     "source": {
+      "title": "Figure News",
+      "url": "https://figure.ai/news",
+      "date": "2026-12-22"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": "Up to 12,000 robots a year on the first BotQ line (company claim)",
+    "sites": [
+     "BotQ, California"
+    ],
+    "source": {
+     "title": "Figure 03 humanoids walk out of BotQ",
+     "url": "https://the-gadgeteer.com/2026/11/03/figure-03-humanoids-walk-out-of-botq/",
+     "date": "2026-11-03"
+    }
+   },
+   "recent": [
+    {
+     "date": "2026-12-22",
+     "event": "Introduced The Loop, reinforcement learning on the robot fleet",
+     "url": "https://figure.ai/news"
+    },
+    {
+     "date": "2026-07-23",
+     "event": "Marked the 1,000th Figure 03 built",
+     "url": "https://the-gadgeteer.com/2026/11/03/figure-03-humanoids-walk-out-of-botq/"
+    },
+    {
+     "date": "2026-06-30",
+     "event": "Figure 03 arrived at BMW",
+     "url": "https://figure.ai/news"
+    }
+   ],
+   "strengths": "Very large funding and a reported 1,000th Figure 03 built in July 2026. It makes its own AI and key hardware.",
+   "risks": "Actual output ran far below the rated line capacity, per press. The valuation is very high and unit shipments to paying customers are not disclosed.",
+   "sources": [
+    {
+     "title": "Figure Exceeds $1B in Series C Funding at $39B Post-Money Valuation",
+     "url": "https://figure.ai/news/series-c",
+     "date": "2025-09-16"
+    },
+    {
+     "title": "Figure News",
+     "url": "https://figure.ai/news",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Figure 03 product page",
+     "url": "https://figure.ai/figure",
+     "date": "2026"
+    },
+    {
+     "title": "Figure 03 humanoids walk out of BotQ",
+     "url": "https://the-gadgeteer.com/2026/11/03/figure-03-humanoids-walk-out-of-botq/",
+     "date": "2026-11-03"
+    },
+    {
+     "title": "Figure AI (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Figure_AI",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Apptronik",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Austin, United States",
+   "country": "US",
+   "founded": 2016,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 5300000000,
+    "date": "2026-02-11",
+    "source": {
+     "title": "Humanoid robot startup Apptronik has now raised $935M at a $5B+ valuation",
+     "url": "https://techcrunch.com/2026/02/11/humanoid-robot-startup-apptronik-has-now-raised-935m-at-a-5b-valuation/",
+     "date": "2026-02-11"
+    },
+    "note": "reported by TechCrunch, not disclosed by the company. Other press says more than $5.5 billion"
+   },
+   "funding_total": {
+    "value": 935000000,
+    "date": "2026-02-11",
+    "source": {
+     "title": "Humanoid robot startup Apptronik has now raised $935M at a $5B+ valuation",
+     "url": "https://techcrunch.com/2026/02/11/humanoid-robot-startup-apptronik-has-now-raised-935m-at-a-5b-valuation/",
+     "date": "2026-02-11"
+    },
+    "note": "Series A total of $935 million, not all money ever raised"
+   },
+   "one_line": "Texas company behind the Apollo humanoid, a University of Texas spinout with Google DeepMind as AI partner.",
+   "products": [
+    {
+     "name": "Apollo",
+     "type": "humanoid",
+     "launched": "2023",
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.73,
+      "weight_kg": 72.6,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 25,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": 4
+     },
+     "url": "https://techcrunch.com/2023/08/23/this-is-apptroniks-humanoid-robot-apollo/"
+    },
+    {
+     "name": "Apollo 2",
+     "type": "humanoid",
+     "launched": null,
+     "status": "announced",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://apptronik.com/apollo/apollo-2"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "Builds humanoids for Google DeepMind, per TechCrunch",
+    "in_house": "",
+    "note": "Contract manufacturer is Jabil"
+   },
+   "customers": [
+    {
+     "name": "Google DeepMind",
+     "what": "Builder of humanoid robots for DeepMind",
+     "source": {
+      "title": "Humanoid robot startup Apptronik has now raised $935M at a $5B+ valuation",
+      "url": "https://techcrunch.com/2026/02/11/humanoid-robot-startup-apptronik-has-now-raised-935m-at-a-5b-valuation/",
+      "date": "2026-02-11"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-02-11",
+     "event": "Added $520 million to its Series A",
+     "url": "https://techcrunch.com/2026/02/11/humanoid-robot-startup-apptronik-has-now-raised-935m-at-a-5b-valuation/"
+    }
+   ],
+   "strengths": "Raised nearly $1 billion and has large industrial and AI partners.",
+   "risks": "Apollo is still mainly in pilots. The company does not publish shipment numbers.",
+   "sources": [
+    {
+     "title": "Humanoid robot startup Apptronik has now raised $935M at a $5B+ valuation",
+     "url": "https://techcrunch.com/2026/02/11/humanoid-robot-startup-apptronik-has-now-raised-935m-at-a-5b-valuation/",
+     "date": "2026-02-11"
+    },
+    {
+     "title": "This is Apptronik's humanoid robot, Apollo",
+     "url": "https://techcrunch.com/2023/08/23/this-is-apptroniks-humanoid-robot-apollo/",
+     "date": "2023-08-23"
+    },
+    {
+     "title": "Apollo 2 product page",
+     "url": "https://apptronik.com/apollo/apollo-2",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Agility Robotics",
+   "segment": "humanoid",
+   "listed": true,
+   "ticker": "NASDAQ:AGLT",
+   "hq": "Salem, United States",
+   "country": "US",
+   "founded": 2015,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 1781967,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "company net sales from the Form S-4, about 64 percent to a related party",
+    "source": {
+     "title": "Agility Robotics AGLT stock debuts on Nasdaq with $1.8M sales and $138M net loss",
+     "url": "https://www.techtimes.com/articles/330157/20261106/agility-robotics-aglt-stock-debuts-nasdaq-18m-sales-138m-net-loss.htm",
+     "date": "2026-11-06"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 2500000000,
+    "date": "2026-11-06",
+    "source": {
+     "title": "Agility Robotics AGLT stock debuts on Nasdaq with $1.8M sales and $138M net loss",
+     "url": "https://www.techtimes.com/articles/330157/20261106/agility-robotics-aglt-stock-debuts-nasdaq-18m-sales-138m-net-loss.htm",
+     "date": "2026-11-06"
+    },
+    "note": "pre-money value in the SPAC deal, not a market price"
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Oregon maker of the Digit warehouse humanoid, listed on Nasdaq in November 2026 through a SPAC merger.",
+   "products": [
+    {
+     "name": "Digit",
+     "type": "humanoid",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.75,
+      "weight_kg": 65,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 16,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://robotsguide.com/robots/digit"
+    },
+    {
+     "name": "Digit 5",
+     "type": "humanoid",
+     "launched": "2026",
+     "status": "announced",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": "Digit 5 adds a safety system for work near people without a cage"
+   },
+   "customers": [
+    {
+     "name": "GXO",
+     "what": "Digit deployed in warehouses",
+     "source": {
+      "title": "Agility Robotics becomes first public pure-play humanoid robot maker",
+      "url": "https://gcn.com/humanoid-robot-agility-robotics-becomes-first/23082/",
+      "date": "2026-11-07"
+     }
+    },
+    {
+     "name": "Amazon",
+     "what": "Tested Digit for moving empty totes from 2023",
+     "source": {
+      "title": "Agility Robotics becomes first public pure-play humanoid robot maker",
+      "url": "https://gcn.com/humanoid-robot-agility-robotics-becomes-first/23082/",
+      "date": "2026-11-07"
+     }
+    },
+    {
+     "name": "Toyota Motor Manufacturing Canada",
+     "what": "Industrial deployment",
+     "source": {
+      "title": "Agility Robotics unveils Digit 5 humanoid with $300 million in orders",
+      "url": "https://gcn.com/digit-5-agility-robotics-unveils-humanoid/21950/",
+      "date": "2026-09"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-05",
+     "event": "Began trading on Nasdaq as AGLT after the Churchill Capital Corp XI merger, with about $465 million gross proceeds",
+     "url": "https://gcn.com/humanoid-robot-agility-robotics-becomes-first/23082/"
+    },
+    {
+     "date": "2026-09",
+     "event": "Unveiled Digit 5 and reported over $300 million of multi-year orders (company claim)",
+     "url": "https://gcn.com/digit-5-agility-robotics-unveils-humanoid/21950/"
+    }
+   ],
+   "strengths": "Digit is deployed with named industrial customers such as GXO.",
+   "risks": "2025 net sales were only $1.78 million against a $138 million net loss. The $300 million order figure covers 1,000 robots on a single three-year contract.",
+   "sources": [
+    {
+     "title": "Agility Robotics becomes first public pure-play humanoid robot maker",
+     "url": "https://gcn.com/humanoid-robot-agility-robotics-becomes-first/23082/",
+     "date": "2026-11-07"
+    },
+    {
+     "title": "Agility Robotics unveils Digit 5 humanoid with $300 million in orders",
+     "url": "https://gcn.com/digit-5-agility-robotics-unveils-humanoid/21950/",
+     "date": "2026-09"
+    },
+    {
+     "title": "Agility Robotics AGLT stock debuts on Nasdaq with $1.8M sales and $138M net loss",
+     "url": "https://www.techtimes.com/articles/330157/20261106/agility-robotics-aglt-stock-debuts-nasdaq-18m-sales-138m-net-loss.htm",
+     "date": "2026-11-06"
+    },
+    {
+     "title": "Digit (ROBOTS guide)",
+     "url": "https://robotsguide.com/robots/digit",
+     "date": "2026"
+    },
+    {
+     "title": "Agility Robotics (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Agility_Robotics",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "1X Technologies",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "San Carlos, United States",
+   "country": "US",
+   "founded": 2014,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Norwegian-founded company selling NEO, a soft, light humanoid for the home.",
+   "products": [
+    {
+     "name": "NEO",
+     "type": "humanoid",
+     "launched": "2025",
+     "status": "announced",
+     "price_usd": 20000,
+     "price_source": {
+      "title": "Order NEO",
+      "url": "https://www.1x.tech/order",
+      "date": "2026"
+     },
+     "specs": {
+      "height_m": 1.68,
+      "weight_kg": 30,
+      "dof": null,
+      "hand_dof": 22,
+      "payload_kg": 25,
+      "reach_m": null,
+      "speed_mps": 1.4,
+      "battery_h": 4
+     },
+     "url": "https://www.1x.tech/neo"
+    }
+   ],
+   "technology": {
+    "actuators": "Low inertia tendon drives",
+    "hands": "22 degrees of freedom per hand",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "Redwood AI, in-house",
+    "in_house": "Builds NEO in its own vertically integrated factory (company claim)",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": "Up to 10,000 NEO robots a year (company claim)",
+    "sites": [
+     "Hayward, California"
+    ],
+    "source": {
+     "title": "1X Opens NEO Factory",
+     "url": "https://www.globenewswire.com/news-release/2026/04/30/3285118/0/en/1X-Opens-NEO-Factory.html",
+     "date": "2026-04-30"
+    }
+   },
+   "recent": [
+    {
+     "date": "2026-04-30",
+     "event": "Opened the NEO factory in Hayward",
+     "url": "https://www.globenewswire.com/news-release/2026/04/30/3285118/0/en/1X-Opens-NEO-Factory.html"
+    }
+   ],
+   "strengths": "One of few humanoids with a public consumer price, $20,000 or $499 a month. It has its own factory.",
+   "risks": "Home use is unproven and deliveries only start in 2026. No new closed funding round was found.",
+   "sources": [
+    {
+     "title": "Order NEO",
+     "url": "https://www.1x.tech/order",
+     "date": "2026"
+    },
+    {
+     "title": "NEO product page",
+     "url": "https://www.1x.tech/neo",
+     "date": "2026"
+    },
+    {
+     "title": "1X Opens NEO Factory",
+     "url": "https://www.globenewswire.com/news-release/2026/04/30/3285118/0/en/1X-Opens-NEO-Factory.html",
+     "date": "2026-04-30"
+    },
+    {
+     "title": "1X Technologies (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/1X_Technologies",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Sanctuary AI",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Vancouver, Canada",
+   "country": "CA",
+   "founded": 2018,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": 148600000,
+    "date": "2026-04",
+    "source": {
+     "title": "Sanctuary AI company profile",
+     "url": "https://sacra.com/c/sanctuary-ai/",
+     "date": "2026"
+    },
+    "note": "disclosed funding through April 2026, tracker estimate"
+   },
+   "one_line": "Canadian maker of the Phoenix humanoid and dexterous hands, now also putting its AI on industrial robots.",
+   "products": [
+    {
+     "name": "Phoenix (sixth generation specs)",
+     "type": "humanoid",
+     "launched": "2023",
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.7,
+      "weight_kg": 70,
+      "dof": null,
+      "hand_dof": 20,
+      "payload_kg": 25,
+      "reach_m": null,
+      "speed_mps": 1.34,
+      "battery_h": null
+     },
+     "url": "https://www.robotics247.com/article/sanctuary_ai_unveils_phoenix_sixth_generation_humanoid_general_purpose_robot/sanctuary_ai"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "Dexterous hand with in-hand manipulation demonstrations",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "Carbon, its own AI control system",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-06-17",
+     "event": "Shifted to deploying its physical AI on existing industrial robots, with a test at a Tier 1 automotive supplier",
+     "url": "https://www.roboticstomorrow.com/news/2026/06/17/sanctuary-ai-expands-physical-ai-strategy-to-industrial-robotics-demonstrating-production-ready-ai-performance/26733/"
+    }
+   ],
+   "strengths": "Known for dexterous hand and manipulation research.",
+   "risks": "It is no longer waiting for humanoids to reach mass sales. Funding is small next to US and Chinese peers.",
+   "sources": [
+    {
+     "title": "Sanctuary AI Expands Physical AI Strategy to Industrial Robotics",
+     "url": "https://www.roboticstomorrow.com/news/2026/06/17/sanctuary-ai-expands-physical-ai-strategy-to-industrial-robotics-demonstrating-production-ready-ai-performance/26733/",
+     "date": "2026-06-17"
+    },
+    {
+     "title": "Sanctuary AI company profile",
+     "url": "https://sacra.com/c/sanctuary-ai/",
+     "date": "2026"
+    },
+    {
+     "title": "Sanctuary AI unveils Phoenix, sixth generation humanoid",
+     "url": "https://www.robotics247.com/article/sanctuary_ai_unveils_phoenix_sixth_generation_humanoid_general_purpose_robot/sanctuary_ai",
+     "date": "2023-05"
+    },
+    {
+     "title": "Sanctuary AI unveils general-purpose humanoid robot",
+     "url": "https://www.therobotreport.com/sanctuary-ai-unveils-general-purpose-humanoid-robot/",
+     "date": "2023"
+    }
+   ],
+   "verify": "S",
+   "image": null
+  },
+  {
+   "name": "NEURA Robotics",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Metzingen, Germany",
+   "country": "DE",
+   "founded": 2019,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 7000000000,
+    "date": "2026-06-10",
+    "source": {
+     "title": "NEURA Robotics raises up to $1.4B in record robotics round",
+     "url": "https://thenextweb.com/news/neura-robotics-1-4b-series-c-physical-ai",
+     "date": "2026-06-10"
+    },
+    "note": "about $7 billion per Bloomberg, for a Series C announced as up to $1.4 billion. Final close not confirmed"
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "German maker of cognitive robots, from cobot arms to the 4NE1 humanoid.",
+   "products": [
+    {
+     "name": "4NE1",
+     "type": "humanoid",
+     "launched": null,
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.8,
+      "weight_kg": 80,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 20,
+      "reach_m": null,
+      "speed_mps": 1.39,
+      "battery_h": null
+     },
+     "url": "https://neura-robotics.com/products/4ne1/"
+    },
+    {
+     "name": "MAiRA",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://neura-robotics.com/products/maira/"
+    },
+    {
+     "name": "MiPA",
+     "type": "service",
+     "launched": null,
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://neura-robotics.com/products/mipa/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "Neuraverse robot platform",
+    "ai_model": "",
+    "in_house": "",
+    "note": "Runs NEURA Gym training sites to collect real-world data"
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-06-10",
+     "event": "Announced a Series C of up to $1.4 billion with Tether, Nvidia, Amazon, Bosch and Qualcomm among backers",
+     "url": "https://thenextweb.com/news/neura-robotics-1-4b-series-c-physical-ai"
+    }
+   ],
+   "strengths": "Broad product range and an order backlog and pipeline above $1 billion (company claim).",
+   "risks": "The round is stated as up to $1.4 billion and the backlog figure mixes orders with pipeline.",
+   "sources": [
+    {
+     "title": "NEURA Robotics raises up to $1.4B in record robotics round",
+     "url": "https://thenextweb.com/news/neura-robotics-1-4b-series-c-physical-ai",
+     "date": "2026-06-10"
+    },
+    {
+     "title": "4NE1 product page",
+     "url": "https://neura-robotics.com/products/4ne1/",
+     "date": "2026"
+    },
+    {
+     "title": "Neura Robotics (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Neura_Robotics",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Booster Robotics",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Beijing, China",
+   "country": "CN",
+   "founded": 2023,
+   "stage": "growth",
+   "share": {
+    "value": 0.053,
+    "unit": "share of Q3 2026 units shipped",
+    "year": 2026,
+    "source": {
+     "title": "Counterpoint Research: Global humanoid robot shipments top 16,000 units in Q3 2026",
+     "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+     "date": "2026-12-04"
+    }
+   },
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": 1000,
+    "unit": "K1 units, cumulative, more than (company claim)",
+    "year": 2026,
+    "source": {
+     "title": "Embodied AI Company Booster Robotics Completes Nearly 1 Billion Yuan Financing",
+     "url": "https://autonews.gasgoo.com/articles/news/embodied-ai-company-booster-robotics-completes-nearly-1-billion-yuan-financing-2046225660790435840",
+     "date": "2026-04"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Beijing maker of small humanoids for education, research and robot football.",
+   "products": [
+    {
+     "name": "Booster K1",
+     "type": "humanoid",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 0.95,
+      "weight_kg": 19.5,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": 1.17
+     },
+     "url": "https://www.booster.tech/booster-k1/"
+    },
+    {
+     "name": "Booster T1",
+     "type": "humanoid",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.18,
+      "weight_kg": 30,
+      "dof": 23,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": 2
+     },
+     "url": "https://www.robotshop.com/products/booster-t1-humanoid-robot-standard"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-04",
+     "event": "Raised nearly 1 billion yuan",
+     "url": "https://autonews.gasgoo.com/articles/news/embodied-ai-company-booster-robotics-completes-nearly-1-billion-yuan-financing-2046225660790435840"
+    }
+   ],
+   "strengths": "Low-priced small robots sold to about 400 customers in more than 20 countries (company claim).",
+   "risks": "The focus is education and research, a smaller and price-sensitive market.",
+   "sources": [
+    {
+     "title": "Embodied AI Company Booster Robotics Completes Nearly 1 Billion Yuan Financing",
+     "url": "https://autonews.gasgoo.com/articles/news/embodied-ai-company-booster-robotics-completes-nearly-1-billion-yuan-financing-2046225660790435840",
+     "date": "2026-04"
+    },
+    {
+     "title": "Booster K1 product page",
+     "url": "https://www.booster.tech/booster-k1/",
+     "date": "2026"
+    },
+    {
+     "title": "Counterpoint Research: Global humanoid robot shipments top 16,000 units in Q3 2026",
+     "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Booster T1 listing",
+     "url": "https://www.robotshop.com/products/booster-t1-humanoid-robot-standard",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "EngineAI",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Shenzhen, China",
+   "country": "CN",
+   "founded": 2023,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 1500000000,
+    "date": "2026-06-12",
+    "source": {
+     "title": "Humanoid robot maker EngineAI files for a Hong Kong IPO",
+     "url": "https://thenextweb.com/news/engineai-hong-kong-ipo-humanoid-robots",
+     "date": "2026-06-12"
+    },
+    "note": "more than RMB 10 billion at the April 2026 Series B"
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Shenzhen maker of agile humanoids such as PM01 and T800.",
+   "products": [
+    {
+     "name": "T800",
+     "type": "humanoid",
+     "launched": null,
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.73,
+      "weight_kg": null,
+      "dof": 29,
+      "hand_dof": 7,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": 4
+     },
+     "url": "https://www.engineai.com.cn/product-t800.html"
+    },
+    {
+     "name": "PM01",
+     "type": "humanoid",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.38,
+      "weight_kg": null,
+      "dof": 24,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.engineai.com.cn/product-pm01.html"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": "Building toward 10,000 units (company claim)",
+    "sites": [
+     "Shenzhen"
+    ],
+    "source": {
+     "title": "Humanoid robot maker EngineAI files for a Hong Kong IPO",
+     "url": "https://thenextweb.com/news/engineai-hong-kong-ipo-humanoid-robots",
+     "date": "2026-06-12"
+    }
+   },
+   "recent": [
+    {
+     "date": "2026-06-12",
+     "event": "Reported to have filed confidentially for a Hong Kong IPO",
+     "url": "https://thenextweb.com/news/engineai-hong-kong-ipo-humanoid-robots"
+    },
+    {
+     "date": "2026-04",
+     "event": "Closed a $200 million Series B",
+     "url": "https://thenextweb.com/news/engineai-hong-kong-ipo-humanoid-robots"
+    }
+   ],
+   "strengths": "Fresh funding and a wide humanoid line.",
+   "risks": "The IPO filing is confidential and not a listing. Demand is not yet proven.",
+   "sources": [
+    {
+     "title": "Humanoid robot maker EngineAI files for a Hong Kong IPO",
+     "url": "https://thenextweb.com/news/engineai-hong-kong-ipo-humanoid-robots",
+     "date": "2026-06-12"
+    },
+    {
+     "title": "EngineAI T800 product page",
+     "url": "https://www.engineai.com.cn/product-t800.html",
+     "date": "2026"
+    },
+    {
+     "title": "EngineAI PM01 product page",
+     "url": "https://www.engineai.com.cn/product-pm01.html",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "LimX Dynamics",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Shenzhen, China",
+   "country": "CN",
+   "founded": 2022,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 2210000000,
+    "date": "2026-07-14",
+    "source": {
+     "title": "China's LimX raises $200m as the humanoid IPO race heats up",
+     "url": "https://thenextweb.com/news/limx-dynamics-2-2-billion-humanoid-pre-ipo",
+     "date": "2026-07-14"
+    },
+    "note": "RMB 15 billion post-money"
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Shenzhen maker of the Oli humanoid and other legged robots that is preparing to list.",
+   "products": [
+    {
+     "name": "Oli",
+     "type": "humanoid",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.65,
+      "weight_kg": 55,
+      "dof": 31,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.limxdynamics.com/en/products/oli/spec"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-07-14",
+     "event": "Closed a pre-IPO round of nearly $200 million",
+     "url": "https://www.limxdynamics.com/ja/news/BK000064"
+    },
+    {
+     "date": "2026-02",
+     "event": "Raised $200 million in a Series B",
+     "url": "https://www.caixinglobal.com/2026-02-03/chinese-robot-startup-limx-dynamics-raises-200-million-102411020.html"
+    }
+   ],
+   "strengths": "About $400 million raised in six months, per press.",
+   "risks": "It has not listed. More than 100 Chinese humanoid firms are competing for investors.",
+   "sources": [
+    {
+     "title": "China's LimX raises $200m as the humanoid IPO race heats up",
+     "url": "https://thenextweb.com/news/limx-dynamics-2-2-billion-humanoid-pre-ipo",
+     "date": "2026-07-14"
+    },
+    {
+     "title": "LimX Dynamics Closes US$200 Million Pre-IPO Round",
+     "url": "https://www.limxdynamics.com/ja/news/BK000064",
+     "date": "2026-07-14"
+    },
+    {
+     "title": "LimX Oli specifications",
+     "url": "https://www.limxdynamics.com/en/products/oli/spec",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "X Square Robot",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Shenzhen, China",
+   "country": "CN",
+   "founded": 2023,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 2800000000,
+    "date": "2026-06-29",
+    "source": {
+     "title": "Chinese robotics outfits AI2 Robotics, X Square Robot secure funding at around $2.8B valuation",
+     "url": "https://siliconangle.com/2026/06/29/chinese-robotics-outfits-ai2-robotics-x-square-robots-secure-funding-2-8b-valuation/",
+     "date": "2026-06-29"
+    },
+    "note": "more than US$2.8 billion after four rounds"
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Shenzhen company building embodied AI foundation models and wheeled two-arm robots.",
+   "products": [
+    {
+     "name": "Quanta X2",
+     "type": "wheeled two-arm",
+     "launched": null,
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.64,
+      "weight_kg": null,
+      "dof": 62,
+      "hand_dof": null,
+      "payload_kg": 6,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://x2robot.com/product/quantum2"
+    },
+    {
+     "name": "Quanta X1 Pro",
+     "type": "wheeled two-arm",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": 19,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://x2robot.com/product/quantum1"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "Own embodied foundation models (company claim)",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-06-29",
+     "event": "Closed four rounds ending in a Series C at over $2.8 billion",
+     "url": "https://siliconangle.com/2026/06/29/chinese-robotics-outfits-ai2-robotics-x-square-robots-secure-funding-2-8b-valuation/"
+    },
+    {
+     "date": "2026-01-13",
+     "event": "Raised about $140 million in a Series A++",
+     "url": "https://www.aap.com.au/aapreleases/cision20260112ae61937"
+    }
+   ],
+   "strengths": "Backed by all four major Chinese technology firms, per press.",
+   "risks": "Amounts of the latest rounds were not disclosed and public shipment data is missing.",
+   "sources": [
+    {
+     "title": "Chinese robotics outfits AI2 Robotics, X Square Robot secure funding at around $2.8B valuation",
+     "url": "https://siliconangle.com/2026/06/29/chinese-robotics-outfits-ai2-robotics-x-square-robots-secure-funding-2-8b-valuation/",
+     "date": "2026-06-29"
+    },
+    {
+     "title": "X Square Robot Secures $140 Million in Series A++ Funding",
+     "url": "https://www.aap.com.au/aapreleases/cision20260112ae61937",
+     "date": "2026-01-13"
+    },
+    {
+     "title": "Quanta X2 product page",
+     "url": "https://x2robot.com/product/quantum2",
+     "date": "2026"
+    },
+    {
+     "title": "Quanta X1 Pro product page",
+     "url": "https://x2robot.com/product/quantum1",
+     "date": "2026"
+    },
+    {
+     "title": "X Square Robot secures four consecutive financing rounds, surpasses US$2.8 billion valuation",
+     "url": "https://en.antaranews.com/news/421060/x-square-robot-secures-four-consecutive-financing-rounds-surpasses-us28-billion-valuation",
+     "date": "2026-06"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Robotera",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Beijing, China",
+   "country": "CN",
+   "founded": null,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 1410000000,
+    "date": "2026-03-23",
+    "source": {
+     "title": "ROBOTERA Raises RMB 1 Billion in Strategic Round, Valuation Exceeds RMB 10 Billion",
+     "url": "https://www.aap.com.au/aapreleases/cision20260323ae16430/",
+     "date": "2026-03-23"
+    },
+    "note": "more than RMB 10 billion (company claim), converted at 7.1"
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Beijing humanoid maker with the L7 full-size biped.",
+   "products": [
+    {
+     "name": "L7",
+     "type": "humanoid",
+     "launched": "2025",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.71,
+      "weight_kg": 65,
+      "dof": 55,
+      "hand_dof": null,
+      "payload_kg": 20,
+      "reach_m": null,
+      "speed_mps": 4,
+      "battery_h": null
+     },
+     "url": "https://rbtx.de/en-GB/components/humanoid/robotera-l7-humanoid-robot-55-dof"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-05-08",
+     "event": "Raised over $200 million led by SF Group",
+     "url": "https://www.aap.com.au/aapreleases/cision20260508ae54818/"
+    },
+    {
+     "date": "2026-03-23",
+     "event": "Raised RMB 1 billion",
+     "url": "https://www.aap.com.au/aapreleases/cision20260323ae16430/"
+    }
+   ],
+   "strengths": "Strong funding with a logistics group as lead investor. L7 has set jump records (company claim).",
+   "risks": "No shipment or revenue numbers were found.",
+   "sources": [
+    {
+     "title": "ROBOTERA Raises RMB 1 Billion in Strategic Round, Valuation Exceeds RMB 10 Billion",
+     "url": "https://www.aap.com.au/aapreleases/cision20260323ae16430/",
+     "date": "2026-03-23"
+    },
+    {
+     "title": "ROBOTERA Raises Over USD 200 Million in New Round",
+     "url": "https://www.aap.com.au/aapreleases/cision20260508ae54818/",
+     "date": "2026-05-08"
+    },
+    {
+     "title": "ROBOTERA L7 listing",
+     "url": "https://rbtx.de/en-GB/components/humanoid/robotera-l7-humanoid-robot-55-dof",
+     "date": "2026"
+    },
+    {
+     "title": "L7 humanoid robot runs at a speed of 14.4 km/h",
+     "url": "https://www.heise.de/en/news/Record-breaking-L7-humanoid-robot-runs-at-a-speed-of-14-4-km-h-10499687.html",
+     "date": "2025"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Astribot",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Shenzhen, China",
+   "country": "CN",
+   "founded": null,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 2110000000,
+    "date": "2026-11-03",
+    "source": {
+     "title": "Astribot Reaches RMB 15 Billion Valuation After Four Funding Rounds",
+     "url": "https://en.prnasia.com/releases/apac/astribot-reaches-rmb-15-billion-valuation-after-four-funding-rounds-highlights-scaling-deliveries-and-profitability-at-hong-kong-fintech-week-554516.shtml",
+     "date": "2026-11-03"
+    },
+    "note": "RMB 15 billion (company claim), converted at 7.1"
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Shenzhen maker of the S1 wheeled two-arm robot.",
+   "products": [
+    {
+     "name": "Astribot S1",
+     "type": "wheeled two-arm",
+     "launched": "2024",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.7,
+      "weight_kg": 80,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 5,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": 4
+     },
+     "url": "https://www.astribot.com/en/product/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-03",
+     "event": "Said it reached a RMB 15 billion valuation after four rounds since March",
+     "url": "https://en.prnasia.com/releases/apac/astribot-reaches-rmb-15-billion-valuation-after-four-funding-rounds-highlights-scaling-deliveries-and-profitability-at-hong-kong-fintech-week-554516.shtml"
+    },
+    {
+     "date": "2026-06",
+     "event": "Series B took the valuation past RMB 10 billion",
+     "url": "https://pandaily.com/astribot-billion-dollar-valuation-series-b-jun2026"
+    }
+   ],
+   "strengths": "Reports scaling deliveries and profitability (company claim).",
+   "risks": "Unit shipments and revenue are not disclosed.",
+   "sources": [
+    {
+     "title": "Astribot Reaches RMB 15 Billion Valuation After Four Funding Rounds",
+     "url": "https://en.prnasia.com/releases/apac/astribot-reaches-rmb-15-billion-valuation-after-four-funding-rounds-highlights-scaling-deliveries-and-profitability-at-hong-kong-fintech-week-554516.shtml",
+     "date": "2026-11-03"
+    },
+    {
+     "title": "Astribot S1 product page",
+     "url": "https://www.astribot.com/en/product/",
+     "date": "2026"
+    },
+    {
+     "title": "Astribot hits billion-dollar valuation after rapid Series B close",
+     "url": "https://pandaily.com/astribot-billion-dollar-valuation-series-b-jun2026",
+     "date": "2026-06"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "MagicLab",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Wuxi, China",
+   "country": "CN",
+   "founded": 2024,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese maker of MagicBot humanoids and dexterous hands.",
+   "products": [
+    {
+     "name": "MagicBot Gen1",
+     "type": "humanoid",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.74,
+      "weight_kg": 70,
+      "dof": 42,
+      "hand_dof": null,
+      "payload_kg": 7.5,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.magiclab.top/en/human"
+    },
+    {
+     "name": "MagicBot Z1",
+     "type": "humanoid",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.37,
+      "weight_kg": 40,
+      "dof": 24,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.magiclab.top/en/z1"
+    },
+    {
+     "name": "MagicHand S01",
+     "type": "hand",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": 11,
+      "payload_kg": 5,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.magiclab.top/en/parts/hand"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "MagicHand S01, developed in-house",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "Magic-Mix world model",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-04-29",
+     "event": "Unveiled the MagicBot X1 and Magic-Mix world model",
+     "url": "https://www.aap.com.au/aapreleases/cision20260429ae46475/"
+    },
+    {
+     "date": "2026-03-09",
+     "event": "Raised more than RMB 500 million in a Series A",
+     "url": "https://autonews.gasgoo.com/articles/news/seeds-magiclab-officially-announces-500-million-yuan-new-funding-2031616054575349761"
+    },
+    {
+     "date": "2026-03-06",
+     "event": "Founder and CEO departed and new executives were named",
+     "url": "https://autonews.gasgoo.com/articles/news/major-personnel-reshuffle-what-game-is-magiclab-playing-2031210142819794944"
+    }
+   ],
+   "strengths": "Wide product line and sales in 50 countries (company claim).",
+   "risks": "A leadership reshuffle happened in March 2026. No valuation or shipment numbers are public.",
+   "sources": [
+    {
+     "title": "MagicLab Officially Announces 500 Million Yuan New Funding",
+     "url": "https://autonews.gasgoo.com/articles/news/seeds-magiclab-officially-announces-500-million-yuan-new-funding-2031616054575349761",
+     "date": "2026-03"
+    },
+    {
+     "title": "MagicLab Robotics Unveils Its Embodied AI Vision in Silicon Valley",
+     "url": "https://www.aap.com.au/aapreleases/cision20260429ae46475/",
+     "date": "2026-04-29"
+    },
+    {
+     "title": "MagicBot Gen1 product page",
+     "url": "https://www.magiclab.top/en/human",
+     "date": "2026"
+    },
+    {
+     "title": "MagicBot Z1 product page",
+     "url": "https://www.magiclab.top/en/z1",
+     "date": "2026"
+    },
+    {
+     "title": "MagicHand S01 page",
+     "url": "https://www.magiclab.top/en/parts/hand",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Noetix",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Beijing, China",
+   "country": "CN",
+   "founded": 2023,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Beijing maker of low-cost small humanoids, including the RMB 9,998 Bumi.",
+   "products": [
+    {
+     "name": "Bumi",
+     "type": "humanoid",
+     "launched": "2025",
+     "status": "shipping",
+     "price_usd": 1400,
+     "price_source": {
+      "title": "Beijing startup Noetix Robotics launches consumer-grade humanoid robot at $1,400",
+      "url": "https://roboticsandautomationnews.com/2025/10/22/beijing-startup-noetix-robotics-launches-consumer-grade-humanoid-robot-at-1400/95731",
+      "date": "2025-10-22"
+     },
+     "specs": {
+      "height_m": 0.94,
+      "weight_kg": 12,
+      "dof": 21,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": 1
+     },
+     "url": "https://e.vnexpress.net/news/tech/tech-news/chinese-robotics-company-unveils-humanoid-priced-like-a-smartphone-4955407.html"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-10-26",
+     "event": "Reported to have filed confidentially for a Hong Kong IPO",
+     "url": "https://technode.com/2026/10/26/affordable-humanoid-robot-maker-noetix-reportedly-files-for-hong-kong-ipo/"
+    },
+    {
+     "date": "2026-03-02",
+     "event": "Raised nearly 1 billion yuan in a Series B",
+     "url": "https://www.caixinglobal.com/2026-03-02/noetix-robotics-raises-nearly-1-billion-yuan-after-spring-festival-gala-skit-102418646.html"
+    }
+   ],
+   "strengths": "Very low price, about $1,400 for Bumi, aimed at education and families.",
+   "risks": "Low-priced robots do limited work. The IPO is only a confidential filing.",
+   "sources": [
+    {
+     "title": "Affordable humanoid robot maker Noetix reportedly files for Hong Kong IPO",
+     "url": "https://technode.com/2026/10/26/affordable-humanoid-robot-maker-noetix-reportedly-files-for-hong-kong-ipo/",
+     "date": "2026-10-26"
+    },
+    {
+     "title": "Noetix Robotics raises nearly 1 billion yuan after Spring Festival Gala skit",
+     "url": "https://www.caixinglobal.com/2026-03-02/noetix-robotics-raises-nearly-1-billion-yuan-after-spring-festival-gala-skit-102418646.html",
+     "date": "2026-03-02"
+    },
+    {
+     "title": "Beijing startup Noetix Robotics launches consumer-grade humanoid robot at $1,400",
+     "url": "https://roboticsandautomationnews.com/2025/10/22/beijing-startup-noetix-robotics-launches-consumer-grade-humanoid-robot-at-1400/95731",
+     "date": "2025-10-22"
+    },
+    {
+     "title": "Chinese robotics company unveils humanoid priced like a smartphone",
+     "url": "https://e.vnexpress.net/news/tech/tech-news/chinese-robotics-company-unveils-humanoid-priced-like-a-smartphone-4955407.html",
+     "date": "2025"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Humanoid",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "London, United Kingdom",
+   "country": "GB",
+   "founded": 2024,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 1350000000,
+    "date": "2026-07-21",
+    "source": {
+     "title": "Humanoid raises $152M at $1.35B valuation",
+     "url": "https://siliconangle.com/2026/07/21/humanoid-raises-152m-1-35b-valuation-bring-human-like-robots-factories/",
+     "date": "2026-07-21"
+    },
+    "note": "post-money"
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "London company, legally SKL Robotics, building the HMND 01 wheeled and bipedal robots for industry.",
+   "products": [
+    {
+     "name": "HMND 01 Alpha wheeled",
+     "type": "wheeled two-arm",
+     "launched": null,
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 2.2,
+      "weight_kg": 300,
+      "dof": 29,
+      "hand_dof": 12,
+      "payload_kg": 15,
+      "reach_m": null,
+      "speed_mps": 2,
+      "battery_h": 4
+     },
+     "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/"
+    },
+    {
+     "name": "HMND 01 Alpha bipedal",
+     "type": "humanoid",
+     "launched": null,
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": 1.79,
+      "weight_kg": 90,
+      "dof": 29,
+      "hand_dof": 12,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": 2,
+      "battery_h": 4
+     },
+     "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "KinetIQ, in-house",
+    "in_house": "",
+    "note": "Bosch is the manufacturing partner"
+   },
+   "customers": [
+    {
+     "name": "Schaeffler",
+     "what": "Binding phased plan to deploy more than 1,000 robots",
+     "source": {
+      "title": "Humanoid partners with Bosch, Schaeffler to scale robot production",
+      "url": "https://www.therobotreport.com/humanoid-partners-with-bosch-schaeffler-scale-robot-production/",
+      "date": "2026"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-07-21",
+     "event": "Raised $152 million Series A at $1.35 billion",
+     "url": "https://siliconangle.com/2026/07/21/humanoid-raises-152m-1-35b-valuation-bring-human-like-robots-factories/"
+    },
+    {
+     "date": "2026-05",
+     "event": "Signed a phased deployment deal with Schaeffler",
+     "url": "https://www.therobotreport.com/humanoid-partners-with-bosch-schaeffler-scale-robot-production/"
+    }
+   ],
+   "strengths": "Industrial partners Bosch and Schaeffler cover both production and demand.",
+   "risks": "Robots are still early versions and the large deployment is phased over years.",
+   "sources": [
+    {
+     "title": "Humanoid raises $152M at $1.35B valuation",
+     "url": "https://siliconangle.com/2026/07/21/humanoid-raises-152m-1-35b-valuation-bring-human-like-robots-factories/",
+     "date": "2026-07-21"
+    },
+    {
+     "title": "Humanoid partners with Bosch, Schaeffler to scale robot production",
+     "url": "https://www.therobotreport.com/humanoid-partners-with-bosch-schaeffler-scale-robot-production/",
+     "date": "2026"
+    },
+    {
+     "title": "HMND 01 Alpha wheeled product page",
+     "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+     "date": "2026"
+    },
+    {
+     "title": "HMND 01 Alpha bipedal product page",
+     "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+     "date": "2026"
+    },
+    {
+     "title": "London robotics startup Humanoid raises $152M Series A",
+     "url": "https://thenextweb.com/news/humanoid-152m-series-a-robotics-unicorn-bosch",
+     "date": "2026-07-21"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Sunday Robotics",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Mountain View, United States",
+   "country": "US",
+   "founded": null,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 1150000000,
+    "date": "2026-03-12",
+    "source": {
+     "title": "Sunday raises $165M at $1.15B valuation to launch Memo household robot",
+     "url": "https://siliconangle.com/2026/03/12/sunday-raises-165m-1-15b-valuation-launch-memo-household-robot/",
+     "date": "2026-03-12"
+    }
+   },
+   "funding_total": {
+    "value": 200000000,
+    "date": "2026",
+    "source": {
+     "title": "Sunday company profile",
+     "url": "https://sacra.com/c/sunday/",
+     "date": "2026"
+    },
+    "note": "about $200 million, tracker estimate"
+   },
+   "one_line": "US startup building Memo, a wheeled two-arm home robot.",
+   "products": [
+    {
+     "name": "Memo",
+     "type": "wheeled two-arm",
+     "launched": null,
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://techcrunch.com/2026/03/12/humanoid-robotics-maker-sunday-reaches-1-15b-valuation-to-build-household-robots/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-03-12",
+     "event": "Raised $165 million Series B led by Coatue and planned a home beta for late 2026",
+     "url": "https://siliconangle.com/2026/03/12/sunday-raises-165m-1-15b-valuation-launch-memo-household-robot/"
+    }
+   ],
+   "strengths": "Well-known investors and a focus on household chores.",
+   "risks": "The product was still heading into a home beta, so demand and reliability are unproven.",
+   "sources": [
+    {
+     "title": "Sunday raises $165M at $1.15B valuation to launch Memo household robot",
+     "url": "https://siliconangle.com/2026/03/12/sunday-raises-165m-1-15b-valuation-launch-memo-household-robot/",
+     "date": "2026-03-12"
+    },
+    {
+     "title": "Sunday company profile",
+     "url": "https://sacra.com/c/sunday/",
+     "date": "2026"
+    },
+    {
+     "title": "Humanoid robotics maker Sunday reaches $1.15B valuation",
+     "url": "https://techcrunch.com/2026/03/12/humanoid-robotics-maker-sunday-reaches-1-15b-valuation-to-build-household-robots/",
+     "date": "2026-03-12"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Linkerbot",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Beijing, China",
+   "country": "CN",
+   "founded": 2023,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 3000000000,
+    "date": "2026-05-04",
+    "source": {
+     "title": "China robot-hand-building unicorn Linkerbot targets $6B valuation (Reuters)",
+     "url": "https://e.vnexpress.net/news/world/china-robot-hand-building-unicorn-linkerbot-targets-6b-valuation-5069601.html",
+     "date": "2026-05-04"
+    },
+    "note": "Series B+ valuation, last closed round. A $6 billion figure is only the target for a next round"
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Beijing maker of dexterous robot hands.",
+   "products": [
+    {
+     "name": "Linker Hand L20",
+     "type": "hand",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": 21,
+      "payload_kg": 20,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.linkerbot.cn/details/LinkerHandL20/"
+    },
+    {
+     "name": "Linker Hand L6",
+     "type": "hand",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": 0.607,
+      "dof": null,
+      "hand_dof": 11,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.linkerbot.cn/details/LinkerHandL6/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": "Almost 5,000 units a month, planning 10,000 (company claim)",
+    "sites": [
+     "China"
+    ],
+    "source": {
+     "title": "China robot-hand-building unicorn Linkerbot targets $6B valuation (Reuters)",
+     "url": "https://e.vnexpress.net/news/world/china-robot-hand-building-unicorn-linkerbot-targets-6b-valuation-5069601.html",
+     "date": "2026-05-04"
+    }
+   },
+   "recent": [
+    {
+     "date": "2026-05-04",
+     "event": "Series B+ valued it at $3 billion and it said the next round will target $6 billion",
+     "url": "https://e.vnexpress.net/news/world/china-robot-hand-building-unicorn-linkerbot-targets-6b-valuation-5069601.html"
+    },
+    {
+     "date": "2026-02-13",
+     "event": "Raised nearly CNY 1.5 billion in a Series B",
+     "url": "https://equalocean.com/news/2026021321747"
+    }
+   ],
+   "strengths": "Ships high volumes of hands and says it holds over 80 percent of high degree-of-freedom hands (company claim).",
+   "risks": "The share figure is its own claim. Demand depends on the young humanoid market.",
+   "sources": [
+    {
+     "title": "China robot-hand-building unicorn Linkerbot targets $6B valuation (Reuters)",
+     "url": "https://e.vnexpress.net/news/world/china-robot-hand-building-unicorn-linkerbot-targets-6b-valuation-5069601.html",
+     "date": "2026-05-04"
+    },
+    {
+     "title": "Linkerbot Secures Nearly CNY 1.5 Billion in Series B Funding",
+     "url": "https://equalocean.com/news/2026021321747",
+     "date": "2026-02-13"
+    },
+    {
+     "title": "China's robot-hand unicorn Linkerbot is hunting a $6bn valuation",
+     "url": "https://thenextweb.com/news/linkerbot-china-robot-hand-6-billion-valuation",
+     "date": "2026-05"
+    },
+    {
+     "title": "Linker Hand L20 product page",
+     "url": "https://www.linkerbot.cn/details/LinkerHandL20/",
+     "date": "2026"
+    },
+    {
+     "title": "Linker Hand L6 product page",
+     "url": "https://www.linkerbot.cn/details/LinkerHandL6/",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Inspire Robots",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Beijing, China",
+   "country": "CN",
+   "founded": 2016,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": 10000,
+    "unit": "dexterous hands, more than (company claim)",
+    "year": 2025,
+    "source": {
+     "title": "Inspire-Robots raises several hundred million yuan, 2025 shipments over 10,000 (36Kr Japan)",
+     "url": "https://36kr.jp/487971/",
+     "date": "2026-04-09"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Beijing maker of dexterous hands and micro servo actuators.",
+   "products": [
+    {
+     "name": "RH56DFX",
+     "type": "hand",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://en.inspire-robots.com/product-category/the-dexterous-hands/"
+    },
+    {
+     "name": "RH5DG2",
+     "type": "hand",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": 13,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://en.inspire-robots.com/product-category/the-dexterous-hands/"
+    }
+   ],
+   "technology": {
+    "actuators": "Own micro motors, planetary roller screws and reducers",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "Motors, roller screws, reducers and sensors",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-02-24",
+     "event": "Announced C1 and C2 rounds of several hundred million yuan",
+     "url": "https://36kr.jp/487971/"
+    }
+   ],
+   "strengths": "Makes key hand parts itself and shipped over 10,000 hands in 2025 (company claim).",
+   "risks": "Faces fast-growing rivals in hands. No valuation or revenue is public.",
+   "sources": [
+    {
+     "title": "Inspire-Robots raises several hundred million yuan, 2025 shipments over 10,000 (36Kr Japan)",
+     "url": "https://36kr.jp/487971/",
+     "date": "2026-04-09"
+    },
+    {
+     "title": "Inspire Robots dexterous hands",
+     "url": "https://en.inspire-robots.com/product-category/the-dexterous-hands/",
+     "date": "2026"
+    },
+    {
+     "title": "Inspire Robots about us",
+     "url": "https://en.inspire-robots.com/about-us/",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "PaXini",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "Shenzhen, China",
+   "country": "CN",
+   "founded": 2021,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 1400000000,
+    "date": "2026-03-07",
+    "source": {
+     "title": "Robot sensor startup PaXini raises $145 million, tops $1.4 billion valuation",
+     "url": "https://www.caixinglobal.com/2026-03-07/robot-sensor-startup-paxini-raises-145-million-tops-14-billion-valuation-102420414.html",
+     "date": "2026-03-07"
+    },
+    "note": "more than RMB 10 billion"
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Shenzhen maker of tactile sensors, the DexH13 dexterous hand and TORA robots.",
+   "products": [
+    {
+     "name": "DexH13",
+     "type": "hand",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": 16,
+      "payload_kg": 5,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://paxini.com/cn/dex/gen2"
+    },
+    {
+     "name": "TORA ONE",
+     "type": "wheeled two-arm",
+     "launched": null,
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": 53,
+      "hand_dof": 16,
+      "payload_kg": 5,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": 8
+     },
+     "url": "https://paxini.com/cn/robot"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "DexH13 with touch and vision sensing",
+    "perception": "Own multi-axis tactile sensors",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "Tactile sensors",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-08",
+     "event": "Raised about RMB 1 billion in a strategic round",
+     "url": "https://dealroom.co/news/142702-paxini-raises-1b-yuan-strategic-round-pushing-tactile-sensing-total-to-3/"
+    },
+    {
+     "date": "2026-03-07",
+     "event": "Raised over RMB 1 billion in a Series B",
+     "url": "https://www.caixinglobal.com/2026-03-07/robot-sensor-startup-paxini-raises-145-million-tops-14-billion-valuation-102420414.html"
+    }
+   ],
+   "strengths": "Its own tactile sensing technology sets it apart.",
+   "risks": "Total funding reports conflict. A Hong Kong IPO is only being considered.",
+   "sources": [
+    {
+     "title": "Robot sensor startup PaXini raises $145 million, tops $1.4 billion valuation",
+     "url": "https://www.caixinglobal.com/2026-03-07/robot-sensor-startup-paxini-raises-145-million-tops-14-billion-valuation-102420414.html",
+     "date": "2026-03-07"
+    },
+    {
+     "title": "PaXini raises 1B yuan strategic round",
+     "url": "https://dealroom.co/news/142702-paxini-raises-1b-yuan-strategic-round-pushing-tactile-sensing-total-to-3/",
+     "date": "2026-08"
+    },
+    {
+     "title": "DexH13 product page",
+     "url": "https://paxini.com/cn/dex/gen2",
+     "date": "2026"
+    },
+    {
+     "title": "TORA ONE product page",
+     "url": "https://paxini.com/cn/robot",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Shadow Robot",
+   "segment": "humanoid",
+   "listed": false,
+   "ticker": null,
+   "hq": "London, United Kingdom",
+   "country": "GB",
+   "founded": 1997,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "British maker of high-end research hands, the Shadow Hand and DEX-EE.",
+   "products": [
+    {
+     "name": "DEX-EE",
+     "type": "hand",
+     "launched": "2024",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": 4.1,
+      "dof": null,
+      "hand_dof": 12,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://shadowrobot.com/dex-ee_series/"
+    },
+    {
+     "name": "DEX-EE Chiral",
+     "type": "hand",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": 4.1,
+      "dof": null,
+      "hand_dof": 12,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://shadowrobot.com/dex-ee_series/"
+    },
+    {
+     "name": "Shadow Dexterous Hand",
+     "type": "hand",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": 24,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://shadowrobot.com/dexterous-hand-series/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "Three-finger DEX-EE built to survive robot learning experiments",
+    "perception": "Shadow Tactile Sensors",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "Google DeepMind",
+     "what": "Co-developed DEX-EE for dexterity research",
+     "source": {
+      "title": "Shadow Robot unveils robot hand developed with Google DeepMind",
+      "url": "https://shadowrobot.com/shadow-robot-unveils-the-worlds-most-robust-dexterous-robot-hand-developed-in-partnership-with-google-deepmind/",
+      "date": "2024-05"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026",
+     "event": "Showed the DEX-EE Chiral with glove teleoperation at ICRA 2026",
+     "url": "https://shadowrobot.com/icra-2026-recap/"
+    }
+   ],
+   "strengths": "Long record in dexterous hands and a partnership with Google DeepMind.",
+   "risks": "It serves a research market. No shipment or revenue figures are public.",
+   "sources": [
+    {
+     "title": "DEX-EE series",
+     "url": "https://shadowrobot.com/dex-ee_series/",
+     "date": "2026"
+    },
+    {
+     "title": "ICRA 2026 recap",
+     "url": "https://shadowrobot.com/icra-2026-recap/",
+     "date": "2026"
+    },
+    {
+     "title": "Shadow Robot unveils robot hand developed with Google DeepMind",
+     "url": "https://shadowrobot.com/shadow-robot-unveils-the-worlds-most-robust-dexterous-robot-hand-developed-in-partnership-with-google-deepmind/",
+     "date": "2024-05"
+    },
+    {
+     "title": "Shadow Dexterous Hand series",
+     "url": "https://shadowrobot.com/dexterous-hand-series/",
+     "date": "2026"
+    },
+    {
+     "title": "Shadow Robot our story",
+     "url": "https://shadowrobot.com/our-story/",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  }
+ ]
+}

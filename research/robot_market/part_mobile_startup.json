@@ -1,0 +1,1897 @@
+{
+ "companies": [
+  {
+   "name": "Quicktron",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": "China",
+   "country": "CN",
+   "founded": null,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese maker of warehouse mobile robots. It filed for a Hong Kong IPO but is not listed.",
+   "products": [
+    {
+     "name": "QuickBin",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.sdcexec.com/warehousing/material-handling-equipment/news/22962832/quicktron-robotics-quicktron-robotics-debuts-one-platform-for-all-scenarios"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "Bin-to-person solution that uses two types of robots",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2025-09-02",
+     "event": "Reported to have filed confidentially for a Hong Kong IPO of at least $100 million",
+     "url": "https://kr-asia.com/pulses/157076"
+    }
+   ],
+   "strengths": "Backed by Alibaba. QuickBin bin-to-person systems are offered in the United States.",
+   "risks": "Draft filing excerpts show heavy reliance on customers in China's new energy industry. This needs checking against the full prospectus.",
+   "sources": [
+    {
+     "title": "Alibaba-backed Quicktron Robotics kick starts HK listing",
+     "url": "https://thestandard.com.hk/finance/article/310546/alibaba-backed-quicktron-robotics-kick-starts-hk-listing",
+     "date": "2025-09"
+    },
+    {
+     "title": "Quicktron files for Hong Kong IPO",
+     "url": "https://kr-asia.com/pulses/157076",
+     "date": "2025-09-03"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Hai Robotics",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": "Shenzhen, China",
+   "country": "CN",
+   "founded": 2016,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": 280500000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "company total, RMB 2.017 billion converted at 7.19",
+    "source": {
+     "title": "HAIROBOTICS resubmits Hong Kong listing application",
+     "url": "https://eu.36kr.com/en/p/3984588919953284",
+     "date": "2026-09"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Maker of tote and case handling warehouse robots. It has applied for a Hong Kong listing but is not listed.",
+   "products": [
+    {
+     "name": "HaiPick Climb",
+     "type": "AMR",
+     "launched": "2025",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.therobotreport.com/upgraded-haipick-climb-aims-to-make-the-aisle-obsolete/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": "Climbing robots travel up channels on standard racking and reach totes on both sides of the aisle"
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-09-13",
+     "event": "Refiled its Hong Kong listing application after the February filing lapsed",
+     "url": "https://eu.36kr.com/en/p/3984588919953284"
+    },
+    {
+     "date": "2026-02-13",
+     "event": "First Hong Kong listing application",
+     "url": "https://eu.36kr.com/en/p/3984588919953284"
+    }
+   ],
+   "strengths": "CIC ranks it first in automated case retrieval with 32.8 percent of 2025 revenue. Revenue grew 70.2 percent in the first half of 2026 to RMB 1.118 billion.",
+   "risks": "Cumulative loss of RMB 3.5 billion from 2023 to mid 2026. Operating cash flow is negative.",
+   "sources": [
+    {
+     "title": "HAIROBOTICS resubmits Hong Kong listing application",
+     "url": "https://eu.36kr.com/en/p/3984588919953284",
+     "date": "2026-09"
+    },
+    {
+     "title": "Hai Robotics marks 10 years in warehouse automation",
+     "url": "https://roboticsandautomationnews.com/2026/12/18/hai-robotics-marks-10-years-in-warehouse-automation/108966/",
+     "date": "2026-12-18"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Standard Robots",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": "Shenzhen, China",
+   "country": "CN",
+   "founded": 2016,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": 41900000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "company total, RMB 301.5 million converted at 7.19",
+    "source": {
+     "title": "Standard Robots files third Hong Kong IPO application",
+     "url": "https://equalocean.com/news/2026072922062-standard-robots-files-third-hong-kong-ipo-application-as-overseas-revenue",
+     "date": "2026-07-29"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Industrial mobile robot maker. Its third Hong Kong IPO application is pending and it is not listed.",
+   "products": [
+    {
+     "name": "Oasis series",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.grabarobot.com/robots/autonomous-mobile-robot/products/standard-robots-oasis-300e/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "Laser SLAM, dual lidar and 3D vision",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-07-27",
+     "event": "Filed its third Hong Kong listing application",
+     "url": "https://equalocean.com/news/2026072922062-standard-robots-files-third-hong-kong-ipo-application-as-overseas-revenue"
+    }
+   ],
+   "strengths": "Revenue rose 139 percent in the first four months of 2026 and 67.9 percent came from outside mainland China. Ranked fourth in China by 2025 unit sales with 4.0 percent (CIC).",
+   "risks": "The company is still loss-making. Two earlier applications lapsed.",
+   "sources": [
+    {
+     "title": "Standard Robots files third Hong Kong IPO application",
+     "url": "https://equalocean.com/news/2026072922062-standard-robots-files-third-hong-kong-ipo-application-as-overseas-revenue",
+     "date": "2026-07-29"
+    },
+    {
+     "title": "Standard Robots manufacturer profile",
+     "url": "https://www.mobile-robots.com/manufacturer/standard-robots/",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Multiway Robotics",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": null,
+   "country": "CN",
+   "founded": null,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese maker of driverless forklifts. It is private and no listing filing was found.",
+   "products": [
+    {
+     "name": "Autonomous forklift range",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://roboticsandautomationnews.com/2026/11/22/multiway-robotics-showcases-wheeled-humanoid-and-autonomous-forklifts-at-cemat-asia-2026/107492/"
+    },
+    {
+     "name": "H01",
+     "type": "wheeled two-arm",
+     "launched": null,
+     "status": "announced",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://roboticsandautomationnews.com/2026/11/22/multiway-robotics-showcases-wheeled-humanoid-and-autonomous-forklifts-at-cemat-asia-2026/107492/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "Samsung and LG",
+     "what": "Named as customers",
+     "source": {
+      "title": "Multiway secures Series B2 financing",
+      "url": "https://eu.36kr.com/en/p/3252708420985093",
+      "date": "2025-04-17"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-03",
+     "event": "Showed the H01 wheeled humanoid and four autonomous forklift types at CeMAT Asia",
+     "url": "https://roboticsandautomationnews.com/2026/11/22/multiway-robotics-showcases-wheeled-humanoid-and-autonomous-forklifts-at-cemat-asia-2026/107492/"
+    },
+    {
+     "date": "2025-04-17",
+     "event": "Series B2 round of hundreds of millions of yuan",
+     "url": "https://eu.36kr.com/en/p/3252708420985093"
+    }
+   ],
+   "strengths": "Overseas sales reached 40 percent of revenue by April 2025 (company claim).",
+   "risks": "No public revenue or total funding figure that sources agree on.",
+   "sources": [
+    {
+     "title": "Multiway Robotics at CeMAT Asia 2026",
+     "url": "https://roboticsandautomationnews.com/2026/11/22/multiway-robotics-showcases-wheeled-humanoid-and-autonomous-forklifts-at-cemat-asia-2026/107492/",
+     "date": "2026-11-22"
+    },
+    {
+     "title": "Multiway secures Series B2 financing",
+     "url": "https://eu.36kr.com/en/p/3252708420985093",
+     "date": "2025-04-17"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "VisionNav Robotics",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": "China",
+   "country": "CN",
+   "founded": null,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 500000000,
+    "date": "2022-04-29",
+    "source": {
+     "title": "VisionNav raises $76M at $500M valuation",
+     "url": "https://techcrunch.com/2022/04/29/chinas-logistics-robot-maker-visionnav-raises-79m-at-500m-valuation",
+     "date": "2022-04-29"
+    },
+    "note": "Valuation at the 2022 round. No newer value found."
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese maker of autonomous forklifts and tow tractors. It is private and no listing filing was found.",
+   "products": [
+    {
+     "name": "VNP15",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 1500,
+      "reach_m": null,
+      "speed_mps": 2.1,
+      "battery_h": null
+     },
+     "url": "https://www.grabarobot.com/robots/agv/products/visionnav-vnp15/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2022-04-29",
+     "event": "Raised about $76 million with Meituan among the leads",
+     "url": "https://techcrunch.com/2022/04/29/chinas-logistics-robot-maker-visionnav-raises-79m-at-500m-valuation"
+    }
+   ],
+   "strengths": "Raised a large round for driverless industrial vehicles in 2022 to fund research and global expansion.",
+   "risks": "No public funding round or revenue figure since 2022 was found.",
+   "sources": [
+    {
+     "title": "VisionNav raises $76M at $500M valuation",
+     "url": "https://techcrunch.com/2022/04/29/chinas-logistics-robot-maker-visionnav-raises-79m-at-500m-valuation",
+     "date": "2022-04-29"
+    },
+    {
+     "title": "VisionNav VNP15 listing",
+     "url": "https://www.grabarobot.com/robots/agv/products/visionnav-vnp15/",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Locus Robotics",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": "United States",
+   "country": "US",
+   "founded": null,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Warehouse mobile robots sold mainly to fulfillment operators. Private.",
+   "products": [
+    {
+     "name": "Locus Array",
+     "type": "AMR",
+     "launched": "2026",
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://locusrobotics.com/news/locus-robotics-locus-array-launch"
+    },
+    {
+     "name": "Locus Origin",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://locusrobotics.com/news/locus-robotics-locus-array-launch"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "Robot arm with vision for mobile picking. Agreed to acquire Nexera Robotics for grasping technology",
+    "perception": "",
+    "compute": "",
+    "software": "LocusONE fleet orchestration",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "DHL Supply Chain",
+     "what": "Early access user of Locus Array",
+     "source": {
+      "title": "Locus Robotics launches Locus Array",
+      "url": "https://locusrobotics.com/news/locus-robotics-locus-array-launch",
+      "date": "2026-04"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-04-10",
+     "event": "Launched Locus Array, a robots-to-goods system with a picking arm",
+     "url": "https://locusrobotics.com/news/locus-robotics-locus-array-launch"
+    }
+   ],
+   "strengths": "More than 1 billion picks completed (company claim). DHL Supply Chain is a long-standing customer.",
+   "risks": "Locus Array is in early access. No recent funding or revenue figure was found.",
+   "sources": [
+    {
+     "title": "Locus Robotics launches Locus Array",
+     "url": "https://locusrobotics.com/news/locus-robotics-locus-array-launch",
+     "date": "2026-04"
+    },
+    {
+     "title": "Locus Robotics launch release",
+     "url": "https://www.businesswire.com/news/home/20260410524554/en",
+     "date": "2026-04-10"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Exotec",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": "Wasquehal, France",
+   "country": "FR",
+   "founded": 2015,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 2000000000,
+    "date": "2022-01-17",
+    "source": {
+     "title": "Exotec raises $335M at $2B valuation",
+     "url": "https://freightwaves.com/news/warehouse-robotics-firm-exotec-raises-335m-reaches-2b-valuation",
+     "date": "2022-01-17"
+    },
+    "note": "Series D valuation. No newer value found."
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Designs and builds the Skypod storage and picking system with climbing robots. Private.",
+   "products": [
+    {
+     "name": "Skypod system",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 30,
+      "reach_m": null,
+      "speed_mps": 4,
+      "battery_h": null
+     },
+     "url": "https://exotec.com/system/robots/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "Skypod robots and system software",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "Decathlon",
+     "what": "Skypod rollout across seven European sites",
+     "source": {
+      "title": "Decathlon doubles warehouse output with Exotec robots",
+      "url": "https://thenextweb.com/news/decathlon-exotec-warehouse-robots-europe-productivity",
+      "date": "2026"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-03-24",
+     "event": "Named to Fast Company's most innovative companies list",
+     "url": "https://www.exotec.com/news/exotec-named-to-fast-companys-annual-list-of-the-worlds-most-innovative-companies-of-2026/"
+    }
+   ],
+   "strengths": "Robots move in three dimensions at up to 4 m/s and a workstation handles up to 600 bins an hour (company claim).",
+   "risks": "No audited revenue was found. The last disclosed round was in 2022.",
+   "sources": [
+    {
+     "title": "Exotec (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Exotec",
+     "date": "2026"
+    },
+    {
+     "title": "Exotec raises $335M at $2B valuation",
+     "url": "https://freightwaves.com/news/warehouse-robotics-firm-exotec-raises-335m-reaches-2b-valuation",
+     "date": "2022-01-17"
+    },
+    {
+     "title": "Exotec robots page",
+     "url": "https://exotec.com/system/robots/",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "GreyOrange",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": null,
+   "country": "US",
+   "founded": null,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Warehouse orchestration software and Ranger mobile robots. Private.",
+   "products": [
+    {
+     "name": "Ranger goods-to-person",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.supplychainbrain.com/articles/32785-the-greyorange-ranger-series-of-intelligent-fulfillment-robots"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "GreyMatter fulfillment orchestration",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2023-12-20",
+     "event": "First close of a $135 million Series D",
+     "url": "https://www.therobotreport.com/greyorange-gets-series-d-support-to-further-develop-orchestration-platform-mobile-robots/"
+    }
+   ],
+   "strengths": "Sells orchestration software together with a family of goods-to-person and picking robots.",
+   "risks": "No 2026 funding, revenue or fleet figure was found.",
+   "sources": [
+    {
+     "title": "GreyOrange gets Series D support",
+     "url": "https://www.therobotreport.com/greyorange-gets-series-d-support-to-further-develop-orchestration-platform-mobile-robots/",
+     "date": "2023-12-20"
+    },
+    {
+     "title": "The GreyOrange Ranger series",
+     "url": "https://www.supplychainbrain.com/articles/32785-the-greyorange-ranger-series-of-intelligent-fulfillment-robots",
+     "date": "2021-03"
+    }
+   ],
+   "verify": "S",
+   "image": null
+  },
+  {
+   "name": "Starship Technologies",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": "Tallinn, Estonia",
+   "country": "EE",
+   "founded": 2014,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": 3000,
+    "unit": "robots in fleet (more than)",
+    "year": 2026,
+    "source": {
+     "title": "Starship passes 10 million deliveries",
+     "url": "https://starship.xyz/press/autonomous-delivery-moves-into-the-mainstream-as-starship-technologies-passes-10-million-deliveries/",
+     "date": "2026-04-28"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": 280000000,
+    "date": "2025-10-15",
+    "source": {
+     "title": "Starship raises $50 million",
+     "url": "https://www.restaurantdive.com/news/starship-technologies-raises-50-million-us-robotics-delivery/802863/",
+     "date": "2025-10-15"
+    },
+    "note": "More than $280 million (company claim)"
+   },
+   "one_line": "Operates a large fleet of sidewalk delivery robots. Private.",
+   "products": [
+    {
+     "name": "Starship delivery robot",
+     "type": "delivery",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.starship.xyz/about/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-06-05",
+     "event": "Announced a grocery delivery push in the EU and United States",
+     "url": "https://www.businesswire.com/news/home/20260605921793/en/"
+    },
+    {
+     "date": "2026-04-28",
+     "event": "Passed 10 million autonomous deliveries",
+     "url": "https://starship.xyz/press/autonomous-delivery-moves-into-the-mainstream-as-starship-technologies-passes-10-million-deliveries/"
+    }
+   ],
+   "strengths": "More than 10 million deliveries and over 300 locations in 8 countries (company claim).",
+   "risks": "Small payload and walking speed limit the use cases. The plan to reach 12,000 robots by 2027 is a target.",
+   "sources": [
+    {
+     "title": "Starship passes 10 million deliveries",
+     "url": "https://starship.xyz/press/autonomous-delivery-moves-into-the-mainstream-as-starship-technologies-passes-10-million-deliveries/",
+     "date": "2026-04-28"
+    },
+    {
+     "title": "Starship raises $50 million",
+     "url": "https://www.restaurantdive.com/news/starship-technologies-raises-50-million-us-robotics-delivery/802863/",
+     "date": "2025-10-15"
+    },
+    {
+     "title": "Starship about page",
+     "url": "https://www.starship.xyz/about/",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Coco Robotics",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": "Los Angeles, United States",
+   "country": "US",
+   "founded": null,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": 1000,
+    "unit": "robots in fleet (about, company claim)",
+    "year": 2025,
+    "source": {
+     "title": "Coco Robotics raises $80M to scale its delivery fleet",
+     "url": "https://www.restaurantbusinessonline.com/technology/coco-robotics-raises-80m-scale-autonomous-delivery-fleet",
+     "date": "2025-06-12"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Food and retail delivery robot operator. Private.",
+   "products": [
+    {
+     "name": "Coco 2",
+     "type": "delivery",
+     "launched": "2026",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": 5.8,
+      "battery_h": null
+     },
+     "url": "https://www.cocodelivery.com/blog/coco-robotics-launches-next-gen-autonomous-robots-for-urban-deliveries"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "NVIDIA Jetson Orin NX",
+    "software": "Autonomous driving on sidewalks, and on streets and bike lanes where legal",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-03-10",
+     "event": "Partnership with Niantic Spatial for urban positioning",
+     "url": "https://nianticspatial.com/blog/coco-robotics"
+    },
+    {
+     "date": "2026-02-26",
+     "event": "Launched Coco 2",
+     "url": "https://www.cocodelivery.com/blog/coco-robotics-launches-next-gen-autonomous-robots-for-urban-deliveries"
+    }
+   ],
+   "strengths": "Large sidewalk driving dataset and a move from remote guidance to full autonomy (company claim).",
+   "risks": "Depends on city rules and on delivery platform partners. Total funding figures differ between sources.",
+   "sources": [
+    {
+     "title": "Coco Robotics launches Coco 2",
+     "url": "https://www.cocodelivery.com/blog/coco-robotics-launches-next-gen-autonomous-robots-for-urban-deliveries",
+     "date": "2026-02-26"
+    },
+    {
+     "title": "Coco Robotics raises $80M",
+     "url": "https://techcrunch.com/2025/06/11/sam-altman-backed-coco-robotics-raises-80m/",
+     "date": "2025-06-11"
+    },
+    {
+     "title": "Coco's new delivery robot hits the streets",
+     "url": "https://www.semafor.com/article/02/25/2026/cocos-new-delivery-robot-is-hitting-the-streets-literally-and-without-a-human-driver",
+     "date": "2026-02-25"
+    },
+    {
+     "title": "Coco Robotics raises $80M to scale its delivery fleet",
+     "url": "https://www.restaurantbusinessonline.com/technology/coco-robotics-raises-80m-scale-autonomous-delivery-fleet",
+     "date": "2025-06-12"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Neolix",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": "China",
+   "country": "CN",
+   "founded": null,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": 30000,
+    "unit": "Level 4 vehicles in global fleet (more than, company claim)",
+    "year": 2026,
+    "source": {
+     "title": "Neolix raises nearly US$400 million Series E",
+     "url": "https://equalocean.com/news/2026102222319-neolix-raises-nearly-us-400-million-series-e-expand-autonomous-delivery-network",
+     "date": "2026-10-22"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": 1400000000,
+    "date": "2026-10",
+    "source": {
+     "title": "Neolix raises nearly $400 million",
+     "url": "https://autonews.gasgoo.com/articles/market-industry/2112461646861062145",
+     "date": "2026-10"
+    },
+    "note": "Above RMB 10 billion (company claim)"
+   },
+   "one_line": "Chinese maker of Level 4 unmanned delivery vehicles. Private.",
+   "products": [
+    {
+     "name": "Neolix L4 delivery vehicle",
+     "type": "delivery",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://equalocean.com/news/2026102222319-neolix-raises-nearly-us-400-million-series-e-expand-autonomous-delivery-network"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-10-20",
+     "event": "Series E of nearly $400 million, co-led by Boyu Capital",
+     "url": "https://equalocean.com/news/2026102222319-neolix-raises-nearly-us-400-million-series-e-expand-autonomous-delivery-network"
+    },
+    {
+     "date": "2025-10-24",
+     "event": "Series D of more than $600 million",
+     "url": "https://www.caixinglobal.com/2025-10-24/chinas-neolix-raises-600-million-to-scale-autonomous-delivery-vehicles-globally-102374963.html"
+    }
+   ],
+   "strengths": "One of the largest unmanned delivery fleets, with deployments in nearly 20 countries (company claim).",
+   "risks": "Many overseas deployments are still tests or early commercial operation.",
+   "sources": [
+    {
+     "title": "Neolix raises nearly US$400 million Series E",
+     "url": "https://equalocean.com/news/2026102222319-neolix-raises-nearly-us-400-million-series-e-expand-autonomous-delivery-network",
+     "date": "2026-10-22"
+    },
+    {
+     "title": "Neolix raises nearly $400 million",
+     "url": "https://autonews.gasgoo.com/articles/market-industry/2112461646861062145",
+     "date": "2026-10"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Zelos (Jiushi)",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": "China",
+   "country": "CN",
+   "founded": 2021,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": 20000,
+    "unit": "vehicles in fleet (more than, company claim)",
+    "year": 2026,
+    "source": {
+     "title": "Zelos raises $300M as fleet tops 20,000",
+     "url": "https://dealroom.co/news/126133-zelos-raises-300m-as-robovan-fleet-tops-20-000-vehicles/",
+     "date": "2026-02-25"
+    }
+   },
+   "valuation": {
+    "value": 1400000000,
+    "date": "2026-02-25",
+    "source": {
+     "title": "Zelos reaches RMB 10 billion valuation",
+     "url": "https://kr-asia.com/zelos-achieves-rmb-10-billion-valuation-after-new-fundraise-and-cainiao-fleet-merger",
+     "date": "2026-02-25"
+    },
+    "note": "Above RMB 10 billion"
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Maker and operator of unmanned delivery vans, merged with Cainiao's unmanned vehicle business. Private.",
+   "products": [
+    {
+     "name": "Zelos L4 delivery van",
+     "type": "delivery",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://kr-asia.com/zelos-achieves-rmb-10-billion-valuation-after-new-fundraise-and-cainiao-fleet-merger"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-04-23",
+     "event": "Reported to plan a Hong Kong IPO of about $600 million",
+     "url": "https://www.chinadailyhk.com/article/632406"
+    },
+    {
+     "date": "2026-02-25",
+     "event": "Raised more than $300 million, its sixth round",
+     "url": "https://kr-asia.com/zelos-achieves-rmb-10-billion-valuation-after-new-fundraise-and-cainiao-fleet-merger"
+    },
+    {
+     "date": "2026-01",
+     "event": "Merged with Cainiao's unmanned vehicle business",
+     "url": "https://kr-asia.com/zelos-achieves-rmb-10-billion-valuation-after-new-fundraise-and-cainiao-fleet-merger"
+    }
+   ],
+   "strengths": "Vehicles in more than 300 cities and over 10 countries. The company says they cut last-mile cost by about half.",
+   "risks": "Not yet at break-even. It expects to break even at a fleet of 50,000 vehicles.",
+   "sources": [
+    {
+     "title": "Zelos reaches RMB 10 billion valuation",
+     "url": "https://kr-asia.com/zelos-achieves-rmb-10-billion-valuation-after-new-fundraise-and-cainiao-fleet-merger",
+     "date": "2026-02-25"
+    },
+    {
+     "title": "Zelos raises $300M as fleet tops 20,000",
+     "url": "https://dealroom.co/news/126133-zelos-raises-300m-as-robovan-fleet-tops-20-000-vehicles/",
+     "date": "2026-02-25"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Nuro",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": "Mountain View, United States",
+   "country": "US",
+   "founded": 2016,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 6000000000,
+    "date": "2025-08-21",
+    "source": {
+     "title": "Nvidia is latest investor to back Nuro",
+     "url": "https://techcrunch.com/2025/08/21/nvidia-is-latest-investor-to-back-av-startup-nuro-in-203m-funding-round",
+     "date": "2025-08-21"
+    },
+    "note": "Series E post-money. Down from $8.6 billion in 2021."
+   },
+   "funding_total": {
+    "value": 2300000000,
+    "date": "2025-08-21",
+    "source": {
+     "title": "Nvidia is latest investor to back Nuro",
+     "url": "https://techcrunch.com/2025/08/21/nvidia-is-latest-investor-to-back-av-startup-nuro-in-203m-funding-round",
+     "date": "2025-08-21"
+    },
+    "note": "$2.3 billion"
+   },
+   "one_line": "Started with delivery robots and now licenses self-driving technology, including for robotaxis. Private.",
+   "products": [
+    {
+     "name": "Nuro Driver",
+     "type": "delivery",
+     "launched": null,
+     "status": "pilot",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.techcrunch.com/2026/11/24/uber-and-nuro-begin-driverless-testing-of-lucid-robotaxis-ahead-of-2027-launch/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "Nuro Driver autonomy stack licensed to partners",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "Uber",
+     "what": "Robotaxi service on Lucid vehicles with the Nuro Driver",
+     "source": {
+      "title": "Uber and Nuro begin driverless testing of Lucid robotaxis",
+      "url": "https://www.techcrunch.com/2026/11/24/uber-and-nuro-begin-driverless-testing-of-lucid-robotaxis-ahead-of-2027-launch/",
+      "date": "2026-11-24"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-24",
+     "event": "Began driverless testing in the San Francisco Bay Area. Public launch moved to early 2027",
+     "url": "https://www.techcrunch.com/2026/11/24/uber-and-nuro-begin-driverless-testing-of-lucid-robotaxis-ahead-of-2027-launch/"
+    }
+   ],
+   "strengths": "Partnership with Uber and Lucid gives a large committed vehicle program.",
+   "risks": "The robotaxi launch slipped from 2026 to 2027. The business has moved away from its own delivery robots.",
+   "sources": [
+    {
+     "title": "Nuro closes $203 million Series E",
+     "url": "https://www.businesswire.com/news/home/20250821665495/en",
+     "date": "2025-08-21"
+    },
+    {
+     "title": "Uber and Nuro begin driverless testing of Lucid robotaxis",
+     "url": "https://www.techcrunch.com/2026/11/24/uber-and-nuro-begin-driverless-testing-of-lucid-robotaxis-ahead-of-2027-launch/",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Nuro (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Nuro",
+     "date": "2026"
+    },
+    {
+     "title": "Nvidia is latest investor to back Nuro",
+     "url": "https://techcrunch.com/2025/08/21/nvidia-is-latest-investor-to-back-av-startup-nuro-in-203m-funding-round",
+     "date": "2025-08-21"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "ANYbotics",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": "Zurich, Switzerland",
+   "country": "CH",
+   "founded": null,
+   "stage": "growth",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": 150000000,
+    "date": "2025-09-22",
+    "source": {
+     "title": "Climate Investment backs ANYbotics",
+     "url": "https://tech.eu/2025/09/22/climate-investment-backs-anybotics-to-advance-industrial-decarbonization/",
+     "date": "2025-09-22"
+    },
+    "note": "More than $150 million"
+   },
+   "one_line": "Swiss maker of four-legged robots for industrial inspection. Private.",
+   "products": [
+    {
+     "name": "ANYmal X",
+     "type": "quadruped",
+     "launched": "2022",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.anybotics.com/robotics/anymal-x/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "Autonomous inspection software",
+    "ai_model": "",
+    "in_house": "",
+    "note": "ANYmal X is built for ATEX and IECEx explosive atmosphere rules"
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-10-27",
+     "event": "Started customer deliveries of ANYmal X",
+     "url": "https://www.roboticstomorrow.com/news/2026/10/27/anybotics-starts-customer-deliveries-of-anymal-x-the-worlds-first-legged-robot-built-for-explosive-atmospheres/27296/"
+    }
+   ],
+   "strengths": "ANYmal X is described as the first legged robot built for explosive atmospheres (company claim).",
+   "risks": "Industrial inspection is a narrow market. No revenue figure was found.",
+   "sources": [
+    {
+     "title": "ANYbotics starts customer deliveries of ANYmal X",
+     "url": "https://www.roboticstomorrow.com/news/2026/10/27/anybotics-starts-customer-deliveries-of-anymal-x-the-worlds-first-legged-robot-built-for-explosive-atmospheres/27296/",
+     "date": "2026-10-27"
+    },
+    {
+     "title": "Climate Investment backs ANYbotics",
+     "url": "https://tech.eu/2025/09/22/climate-investment-backs-anybotics-to-advance-industrial-decarbonization/",
+     "date": "2025-09-22"
+    },
+    {
+     "title": "ANYbotics (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/ANYbotics",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Zipline",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": "South San Francisco, United States",
+   "country": "US",
+   "founded": null,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": 21500000000,
+    "date": "2026-11-05",
+    "source": {
+     "title": "Zipline raises $1.5B at $21.5B valuation",
+     "url": "https://www.unite.ai/zipline-raises-1-5b-at-21-5b-valuation-to-build-us-drone-network/",
+     "date": "2026-11-05"
+    },
+    "note": "Post-money on a $1.5 billion raise. One database lists a smaller amount for the round."
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Drone delivery company that designs, builds and operates its own aircraft. Private.",
+   "products": [
+    {
+     "name": "Platform 2",
+     "type": "delivery",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://newatlas.com/drones/droid-zipline-platform-2-drone-delivery/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "Designs and manufactures its delivery system",
+    "note": "A hovering drone lowers a small delivery droid on a tether"
+   },
+   "customers": [
+    {
+     "name": "Walmart",
+     "what": "Commercial commitment named in coverage of the round",
+     "source": {
+      "title": "Zipline raises $1.5B at $21.5B valuation",
+      "url": "https://www.unite.ai/zipline-raises-1-5b-at-21-5b-valuation-to-build-us-drone-network/",
+      "date": "2026-11-05"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-05",
+     "event": "Raised $1.5 billion at a $21.5 billion valuation",
+     "url": "https://www.unite.ai/zipline-raises-1-5b-at-21-5b-valuation-to-build-us-drone-network/"
+    },
+    {
+     "date": "2026-01-21",
+     "event": "Passed 2 million deliveries and raised more than $600 million at $7.6 billion",
+     "url": "https://www.zipline.com/newsroom/zipline-surpasses-2-million-deliveries-raises-more-than-600m-to-power-next-phase-of-growth-and-expands-operations-to-houston-and-phoenix"
+    }
+   ],
+   "strengths": "More than 2 million commercial deliveries and very large recent funding.",
+   "risks": "Growth depends on air rules and a costly national network buildout.",
+   "sources": [
+    {
+     "title": "Zipline raises $1.5B at $21.5B valuation",
+     "url": "https://www.unite.ai/zipline-raises-1-5b-at-21-5b-valuation-to-build-us-drone-network/",
+     "date": "2026-11-05"
+    },
+    {
+     "title": "Zipline surpasses 2 million deliveries",
+     "url": "https://www.zipline.com/newsroom/zipline-surpasses-2-million-deliveries-raises-more-than-600m-to-power-next-phase-of-growth-and-expands-operations-to-houston-and-phoenix",
+     "date": "2026-01-21"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Seegrid",
+   "segment": "mobile",
+   "listed": false,
+   "ticker": null,
+   "hq": null,
+   "country": "US",
+   "founded": null,
+   "stage": "late",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Maker of autonomous lift trucks and tow tractors for factories and warehouses. Private.",
+   "products": [
+    {
+     "name": "Lift CR1",
+     "type": "AMR",
+     "launched": "2024",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 1814,
+      "reach_m": null,
+      "speed_mps": 2.24,
+      "battery_h": null
+     },
+     "url": "https://seegrid.com/cr1"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": "Lifts up to 15 feet"
+   },
+   "customers": [
+    {
+     "name": "Whirlpool",
+     "what": "Quoted as a user on the product page",
+     "source": {
+      "title": "Seegrid Lift CR1 AMR",
+      "url": "https://seegrid.com/cr1",
+      "date": "2026"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2024-09",
+     "event": "Raised a $50 million Series D led by Giant Eagle and G2 Venture Partners",
+     "url": "https://www.robotics247.com/article/seegrid_announces_closing_of_50m_series_d_investment/seegrid"
+    }
+   ],
+   "strengths": "Heavy payload lift truck for factory work. The company reports 20 million autonomous miles (company claim).",
+   "risks": "No 2026 funding or revenue figure was found.",
+   "sources": [
+    {
+     "title": "Seegrid Lift CR1 AMR",
+     "url": "https://seegrid.com/cr1",
+     "date": "2026"
+    },
+    {
+     "title": "Seegrid announces $50M Series D",
+     "url": "https://www.robotics247.com/article/seegrid_announces_closing_of_50m_series_d_investment/seegrid",
+     "date": "2024-09"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "OTTO Motors (Rockwell Automation)",
+   "segment": "mobile",
+   "listed": true,
+   "ticker": "NYSE:ROK",
+   "hq": "Ontario, Canada",
+   "country": "CA",
+   "founded": null,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Factory mobile robot unit of Rockwell Automation, which bought it with Clearpath in 2023. It has not been closed.",
+   "products": [
+    {
+     "name": "OTTO 1500",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": 10
+     },
+     "url": "https://ottomotors.com/1500/"
+    },
+    {
+     "name": "OTTO 600",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.businesswire.com/news/home/20251030659923/en/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [
+     "Ontario, Canada",
+     "Milwaukee, United States"
+    ],
+    "source": {
+     "title": "First AMRs roll off the line at Rockwell Milwaukee",
+     "url": "https://www.businesswire.com/news/home/20251030659923/en/",
+     "date": "2025-10-30"
+    }
+   },
+   "recent": [
+    {
+     "date": "2026-11-18",
+     "event": "Rockwell agreed to buy AGILOX to combine with OTTO technology",
+     "url": "https://www.robotics247.com/article/rockwell-automation-to-acquire-agilox/OTTO_Motors"
+    },
+    {
+     "date": "2025-10-30",
+     "event": "OTTO robot assembly began at Rockwell in Milwaukee",
+     "url": "https://www.businesswire.com/news/home/20251030659923/en/"
+    }
+   ],
+   "strengths": "Has Rockwell's industrial sales reach and new production space in the United States.",
+   "risks": "Rockwell does not report OTTO revenue separately in the sources found. It now has to integrate AGILOX.",
+   "sources": [
+    {
+     "title": "Rockwell Automation to acquire AGILOX",
+     "url": "https://www.robotics247.com/article/rockwell-automation-to-acquire-agilox/OTTO_Motors",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "First AMRs roll off the line at Rockwell Milwaukee",
+     "url": "https://www.businesswire.com/news/home/20251030659923/en/",
+     "date": "2025-10-30"
+    },
+    {
+     "title": "OTTO 1500 product page",
+     "url": "https://ottomotors.com/1500/",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  }
+ ]
+}

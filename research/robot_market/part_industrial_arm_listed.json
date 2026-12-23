@@ -1,0 +1,2305 @@
+{
+ "companies": [
+  {
+   "name": "Fanuc",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "TSE:6954",
+   "hq": "Oshino, Japan",
+   "country": "JP",
+   "founded": null,
+   "stage": "listed",
+   "share": {
+    "value": 0.11,
+    "unit": "share of 2025 units sold in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "revenue": {
+    "value": 2512000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "ROBOT Division, year to March 2026, JPY 378.6 billion converted at 150.7",
+    "source": {
+     "title": "FANUC financial results for the year ended March 2026",
+     "url": "https://www.fanuc.co.jp/en/ir/announce/pdf/2026/financialresult202603_e.pdf",
+     "date": "2026-04-24"
+    }
+   },
+   "shipments": {
+    "value": 39134,
+    "unit": "units in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Japanese maker of industrial robots, CNC controls and machine tools.",
+   "products": [
+    {
+     "name": "CRX-10iA/L",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": 39,
+      "dof": 6,
+      "hand_dof": null,
+      "payload_kg": 10,
+      "reach_m": 1.418,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.fanucamerica.com/products/robot/crx-10ia-l"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "ROBOGUIDE simulation linked with NVIDIA Isaac Sim",
+    "ai_model": "Demonstrations with the NVIDIA Isaac GR00T N robot foundation model",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-05-15",
+     "event": "Deepened its NVIDIA tie-up with simulation and imitation learning demonstrations.",
+     "url": "https://www.fanuc.co.jp/en/profile/pr/newsrelease/2026/notice20260515.html"
+    },
+    {
+     "date": "2026-04-24",
+     "event": "Reported ROBOT Division sales of 378.6 billion yen, up 14.9%.",
+     "url": "https://www.fanuc.co.jp/en/ir/announce/pdf/2026/financialresult202603_e.pdf"
+    }
+   ],
+   "strengths": "ROBOT Division sales rose 14.9% to 44.1% of group sales in the year to March 2026.",
+   "risks": "Sales in Japan fell in the ROBOT Division as general industry demand stayed weak.",
+   "sources": [
+    {
+     "title": "FANUC financial results for the year ended March 2026",
+     "url": "https://www.fanuc.co.jp/en/ir/announce/pdf/2026/financialresult202603_e.pdf",
+     "date": "2026-04-24"
+    },
+    {
+     "title": "FANUC strengthens collaboration with NVIDIA",
+     "url": "https://www.fanuc.co.jp/en/profile/pr/newsrelease/2026/notice20260515.html",
+     "date": "2026-05-15"
+    },
+    {
+     "title": "FANUC America CRX-10iA/L product page",
+     "url": "https://www.fanucamerica.com/products/robot/crx-10ia-l",
+     "date": "2026"
+    },
+    {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "ABB Robotics",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "SIX:ABBN",
+   "hq": "Zurich, Switzerland",
+   "country": "CH",
+   "founded": 1988,
+   "stage": "listed",
+   "share": {
+    "value": 0.06,
+    "unit": "share of 2025 units sold in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "revenue": {
+    "value": 2300000000,
+    "currency": "USD",
+    "year": 2024,
+    "scope": "ABB Robotics division, 2024 revenue",
+    "source": {
+     "title": "ABB to divest Robotics division to SoftBank Group",
+     "url": "https://new.abb.com/news/detail/129776/abb-to-divest-robotics-division-to-softbank-group",
+     "date": "2025-10-08"
+    }
+   },
+   "shipments": {
+    "value": 22990,
+    "unit": "units in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "ABB robot division. SoftBank agreed to buy it for $5.4 billion, but the sale had not closed by 2026-12-23, so ABB still owns it.",
+   "products": [
+    {
+     "name": "GoFa CRB 15000",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 12,
+      "reach_m": 1.62,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://one.robotics.abb.com/en/robots/p/GoFa-CRB-15000"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-11-04",
+     "event": "China's security review office prohibited SoftBank from acquiring the China robotics business. The companies are in talks on next steps.",
+     "url": "https://www.manufacturingdive.com/news/softbank-abb-reenter-talks-after-china-blocked-robotics-acquisition-5b-deal/874244/"
+    },
+    {
+     "date": "2025-10-08",
+     "event": "ABB agreed to sell the division to SoftBank for an enterprise value of $5.375 billion.",
+     "url": "https://new.abb.com/news/detail/129776/abb-to-divest-robotics-division-to-softbank-group"
+    }
+   ],
+   "strengths": "About 7,000 staff and $2.3 billion of 2024 revenue.",
+   "risks": "The SoftBank sale is blocked for the China business, so the deal structure is uncertain.",
+   "sources": [
+    {
+     "title": "ABB to divest Robotics division to SoftBank Group",
+     "url": "https://new.abb.com/news/detail/129776/abb-to-divest-robotics-division-to-softbank-group",
+     "date": "2025-10-08"
+    },
+    {
+     "title": "Manufacturing Dive: SoftBank and ABB reenter talks after China blocked acquisition",
+     "url": "https://www.manufacturingdive.com/news/softbank-abb-reenter-talks-after-china-blocked-robotics-acquisition-5b-deal/874244/",
+     "date": "2026-11-10"
+    },
+    {
+     "title": "ABB GoFa CRB 15000 product page",
+     "url": "https://one.robotics.abb.com/en/robots/p/GoFa-CRB-15000",
+     "date": "2026"
+    },
+    {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Yaskawa",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "TSE:6506",
+   "hq": "Kitakyushu, Japan",
+   "country": "JP",
+   "founded": 1915,
+   "stage": "listed",
+   "share": {
+    "value": 0.07,
+    "unit": "share of 2025 units sold in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "revenue": {
+    "value": 1647000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "Robotics segment, year to February 2026, JPY 247.0 billion converted at 150",
+    "source": {
+     "title": "Yaskawa financial results for the year ended February 2026",
+     "url": "https://www.yaskawa-global.com/wp-content/uploads/2026/04/20260410_en.pdf",
+     "date": "2026-04-10"
+    }
+   },
+   "shipments": {
+    "value": 25145,
+    "unit": "units in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Japanese maker of MOTOMAN industrial robots, servo motors and inverters.",
+   "products": [
+    {
+     "name": "MOTOMAN NEXT NEX10",
+     "type": "arm",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 10,
+      "reach_m": 1.101,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.motoman.com/en-us/products/robots/industrial/assembly/nex-series/nex10"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "i3-Mechatronics solution concept",
+    "ai_model": "MOTOMAN NEXT autonomous AI robot",
+    "in_house": "Makes servo motors and controllers in its own motion control business",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-07-16",
+     "event": "Press report names Yaskawa as an NVIDIA partner for physical AI.",
+     "url": "https://www.eweek.com/news/nvidia-japan-robotics-smarter-factories-apac/"
+    },
+    {
+     "date": "2026-04-10",
+     "event": "Reported Robotics revenue of 247.0 billion yen, up 4.0%. Said it will deepen work on humanoid actuators.",
+     "url": "https://www.yaskawa-global.com/wp-content/uploads/2026/04/20260410_en.pdf"
+    }
+   ],
+   "strengths": "Robotics revenue grew 4.0% on general industry demand and large projects in China and Asia.",
+   "risks": "Robotics operating profit fell 14.0% and automotive sales declined in Japan, the Americas and Europe.",
+   "sources": [
+    {
+     "title": "Yaskawa financial results for the year ended February 2026",
+     "url": "https://www.yaskawa-global.com/wp-content/uploads/2026/04/20260410_en.pdf",
+     "date": "2026-04-10"
+    },
+    {
+     "title": "eWeek: Nvidia taps Japan robot makers for factory AI",
+     "url": "https://www.eweek.com/news/nvidia-japan-robotics-smarter-factories-apac/",
+     "date": "2026-07-16"
+    },
+    {
+     "title": "Motoman NEX10 product page",
+     "url": "https://www.motoman.com/en-us/products/robots/industrial/assembly/nex-series/nex10",
+     "date": "2026"
+    },
+    {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "KUKA",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "SZSE:000333",
+   "hq": "Augsburg, Germany",
+   "country": "DE",
+   "founded": 1898,
+   "stage": "listed",
+   "share": {
+    "value": 0.07,
+    "unit": "share of 2025 units sold in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "revenue": {
+    "value": 1142000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "KUKA Robotics segment sales, EUR 1,010.7 million converted at 1.13",
+    "source": {
+     "title": "KUKA Group Annual Report 2025",
+     "url": "https://www.kuka.com/-/media/kuka-corporate/documents/ir/reports-and-presentations/en/annual-report/annual-report-2025.pdf",
+     "date": "2026-03-27"
+    }
+   },
+   "shipments": {
+    "value": 25310,
+    "unit": "units in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "German robot and automation group owned by China's Midea, so the ticker is the parent's.",
+   "products": [
+    {
+     "name": "KR QUANTEC",
+     "type": "arm",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://kuka.com/en-de/products/robot-systems/industrial-robots/kr-quantec"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": "Robotics division offers industrial, collaborative and mobile robots with its own controller and software."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-03-27",
+     "event": "Reported 2025 group sales of EUR 3,897 million, up 4.4%. Robotics segment sales fell to EUR 1,011 million from EUR 1,092 million.",
+     "url": "https://www.kuka.com/-/media/kuka-corporate/documents/ir/reports-and-presentations/en/annual-report/annual-report-2025.pdf"
+    }
+   ],
+   "strengths": "Group sales rose 4.4% in 2025 and the China segment grew fastest.",
+   "risks": "Robotics segment sales fell about 7% in 2025.",
+   "sources": [
+    {
+     "title": "KUKA Group Annual Report 2025",
+     "url": "https://www.kuka.com/-/media/kuka-corporate/documents/ir/reports-and-presentations/en/annual-report/annual-report-2025.pdf",
+     "date": "2026-03-27"
+    },
+    {
+     "title": "KUKA KR QUANTEC product page",
+     "url": "https://kuka.com/en-de/products/robot-systems/industrial-robots/kr-quantec",
+     "date": "2026"
+    },
+    {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Estun",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "SZSE:002747",
+   "hq": "Nanjing, China",
+   "country": "CN",
+   "founded": 1993,
+   "stage": "listed",
+   "share": {
+    "value": 0.11,
+    "unit": "share of 2025 units sold in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "revenue": {
+    "value": 255800000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "industrial robots product line only (excludes workstations and systems), RMB 1.84 billion converted at 7.19",
+    "source": {
+     "title": "Estun Automation Annual Report 2025",
+     "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042403249.pdf",
+     "date": "2026-04-24"
+    }
+   },
+   "shipments": {
+    "value": 39281,
+    "unit": "units in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese maker of industrial robots and motion control parts. It added a Hong Kong listing (HKEX:2715) in 2026.",
+   "products": [
+    {
+     "name": "700 kg heavy-duty industrial robot",
+     "type": "arm",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 700,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": ""
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "Servo drives, motion control and integrated drive-control units for its own robots",
+    "note": "96 industrial robot models from 3 kg to 1,200 kg payload."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [
+     "Nanjing, China"
+    ],
+    "source": {
+     "title": "Estun Automation Annual Report 2025",
+     "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042403249.pdf",
+     "date": "2026-04-24"
+    }
+   },
+   "recent": [
+    {
+     "date": "2026-04-24",
+     "event": "Reported 2025 industrial robot revenue of RMB 1.84 billion, up from RMB 1.23 billion.",
+     "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042403249.pdf"
+    },
+    {
+     "date": "2026-03",
+     "event": "Listed H shares in Hong Kong.",
+     "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042403249.pdf"
+    }
+   ],
+   "strengths": "Says its 2025 China shipments passed foreign brands for the first time for a domestic maker (company claim, citing MIR data).",
+   "risks": "The company cites price competition and overcapacity in the China market.",
+   "sources": [
+    {
+     "title": "Estun Automation Annual Report 2025",
+     "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042403249.pdf",
+     "date": "2026-04-24"
+    },
+    {
+     "title": "StockAnalysis: Estun company profile",
+     "url": "https://stockanalysis.com/quote/she/002747/company/",
+     "date": "2026"
+    },
+    {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Inovance",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "SZSE:300124",
+   "hq": "Shenzhen, China",
+   "country": "CN",
+   "founded": 2003,
+   "stage": "listed",
+   "share": {
+    "value": 0.08,
+    "unit": "share of 2025 units sold in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": 27820,
+    "unit": "units in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese industrial automation group that also makes SCARA and six-axis robots. It does not report robot revenue on its own.",
+   "products": [
+    {
+     "name": "IR-S4 series SCARA",
+     "type": "arm",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.inovance.com/global/content/details_815_403268.html"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "Servo motors, drives and PLCs from its automation business",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-04-28",
+     "event": "Reported 2025 group revenue of RMB 45.1 billion, up 21.8%.",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-04-28/1225208487.PDF"
+    }
+   ],
+   "strengths": "Fourth in China industrial robot shipments and first in SCARA with about 28% (Frost and Sullivan, as cited in search results).",
+   "risks": "Robot sales are a small and undisclosed part of the group.",
+   "sources": [
+    {
+     "title": "Inovance 2025 annual report summary (in Chinese)",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-04-28/1225208487.PDF",
+     "date": "2026-04-28"
+    },
+    {
+     "title": "StockAnalysis: Inovance company profile",
+     "url": "https://stockanalysis.com/quote/she/300124/company/",
+     "date": "2026"
+    },
+    {
+     "title": "Inovance IR-S4 product page",
+     "url": "https://www.inovance.com/global/content/details_815_403268.html",
+     "date": "2026"
+    },
+    {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   ],
+   "verify": "S",
+   "image": null
+  },
+  {
+   "name": "Efort",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "SSE:688165",
+   "hq": "Wuhu, China",
+   "country": "CN",
+   "founded": 2007,
+   "stage": "listed",
+   "share": {
+    "value": 0.04,
+    "unit": "share of 2025 units sold in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "revenue": {
+    "value": 129600000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "total company including system integration, RMB 932 million converted at 7.19",
+    "source": {
+     "title": "StockAnalysis: EFORT revenue",
+     "url": "https://stockanalysis.com/quote/sha/688165/revenue/",
+     "date": "2026"
+    }
+   },
+   "shipments": {
+    "value": 15031,
+    "unit": "units in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese maker of industrial robots and automation systems.",
+   "products": [
+    {
+     "name": "ER210-3100",
+     "type": "arm",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": 6,
+      "hand_dof": null,
+      "payload_kg": 210,
+      "reach_m": 3.098,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://efort.com.cn/en/product/product.html"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": "Spent more than RMB 190 million on industrial robot and embodied AI R&D in 2025."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-04-15",
+     "event": "Published its 2025 annual report. Revenue fell 32% to RMB 932 million and the loss widened.",
+     "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101795.PDF"
+    }
+   ],
+   "strengths": "Has a broad range of robot models and raised R&D spending in 2025.",
+   "risks": "Revenue fell 32% in 2025 and the net loss was about RMB 500 million, partly from low-priced orders.",
+   "sources": [
+    {
+     "title": "EFORT 2025 annual report (in Chinese)",
+     "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101795.PDF",
+     "date": "2026-04-15"
+    },
+    {
+     "title": "StockAnalysis: EFORT revenue",
+     "url": "https://stockanalysis.com/quote/sha/688165/revenue/",
+     "date": "2026"
+    },
+    {
+     "title": "StockAnalysis: EFORT company profile",
+     "url": "https://stockanalysis.com/quote/sha/688165/company/",
+     "date": "2026"
+    },
+    {
+     "title": "EFORT robot products page",
+     "url": "https://efort.com.cn/en/product/product.html",
+     "date": "2026"
+    },
+    {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   ],
+   "verify": "S",
+   "image": null
+  },
+  {
+   "name": "Siasun",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "SZSE:300024",
+   "hq": "Shenyang, China",
+   "country": "CN",
+   "founded": 2000,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 573000000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "total company, not only robots, RMB 4.12 billion converted at 7.19",
+    "source": {
+     "title": "Securities Times: Siasun 2025 revenue RMB 4.1 billion (in Chinese)",
+     "url": "https://www.stcn.com/article/detail/3803140.html",
+     "date": "2026-04-24"
+    }
+   },
+   "shipments": {
+    "value": 13676,
+    "unit": "robots of all types",
+    "year": 2025,
+    "source": {
+     "title": "Securities Times: Siasun 2025 revenue RMB 4.1 billion (in Chinese)",
+     "url": "https://www.stcn.com/article/detail/3803140.html",
+     "date": "2026-04-24"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese robot maker with industrial, mobile and special robots plus semiconductor equipment.",
+   "products": [
+    {
+     "name": "Heavy-payload industrial robots",
+     "type": "arm",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": ""
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": "Launched 16 new industrial robot models in the SA, SN, SP and SR series in 2025."
+   },
+   "customers": [
+    {
+     "name": "Geely",
+     "what": "welding line robots",
+     "source": {
+      "title": "China Daily: Industrial robots reshaping smart manufacturing",
+      "url": "https://www.chinadaily.com.cn/a/202606/10/WS6a28bd59a310d6866eb4d5fd.html",
+      "date": "2026-06-10"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-06-10",
+     "event": "Geely and Siasun report nearly 100 domestic heavy-payload robots working on car welding lines.",
+     "url": "https://www.chinadaily.com.cn/a/202606/10/WS6a28bd59a310d6866eb4d5fd.html"
+    },
+    {
+     "date": "2026-04-24",
+     "event": "Reported 2025 revenue of RMB 4.12 billion and about 13,676 robots of all types sold, up 65%.",
+     "url": "https://www.stcn.com/article/detail/3803140.html"
+    }
+   ],
+   "strengths": "Robot unit sales rose 65% in 2025.",
+   "risks": "The company lost about RMB 400 million in 2025 (press figure) on lower margins.",
+   "sources": [
+    {
+     "title": "Securities Times: Siasun 2025 revenue RMB 4.1 billion (in Chinese)",
+     "url": "https://www.stcn.com/article/detail/3803140.html",
+     "date": "2026-04-24"
+    },
+    {
+     "title": "China Daily: Industrial robots reshaping smart manufacturing",
+     "url": "https://www.chinadaily.com.cn/a/202606/10/WS6a28bd59a310d6866eb4d5fd.html",
+     "date": "2026-06-10"
+    },
+    {
+     "title": "StockAnalysis: Siasun company profile",
+     "url": "https://stockanalysis.com/quote/she/300024/company/",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Kawasaki Heavy Industries",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "TSE:7012",
+   "hq": "Tokyo, Japan",
+   "country": "JP",
+   "founded": 1896,
+   "stage": "listed",
+   "share": {
+    "value": 0.02,
+    "unit": "share of 2025 units sold in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "revenue": {
+    "value": 616500000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "robotics revenue only, year to March 2026, JPY 92.9 billion converted at 150.7",
+    "source": {
+     "title": "Kawasaki Heavy FY2025 results presentation",
+     "url": "https://global.kawasaki.com/en/corp/ir/library/pdf/pre_260512-1e.pdf",
+     "date": "2026-05-12"
+    }
+   },
+   "shipments": {
+    "value": 7930,
+    "unit": "units in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Japanese heavy industry group with a robot business inside its Precision Machinery and Robot segment.",
+   "products": [
+    {
+     "name": "duAro2",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 3,
+      "reach_m": 0.785,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://kawasakirobotics.com/uk/products-robots/duaro2/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": "duAro2 is a two-arm SCARA robot. Payload is per arm."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-07-16",
+     "event": "Press report names Kawasaki as an NVIDIA partner for physical AI.",
+     "url": "https://www.eweek.com/news/nvidia-japan-robotics-smarter-factories-apac/"
+    },
+    {
+     "date": "2026-05-12",
+     "event": "Reported robot revenue of 92.9 billion yen, down slightly, and forecast 115 billion yen for FY2026.",
+     "url": "https://global.kawasaki.com/en/corp/ir/library/pdf/pre_260512-1e.pdf"
+    }
+   ],
+   "strengths": "Robot orders rose to 105.3 billion yen from 101.7 billion yen.",
+   "risks": "Robot revenue slipped in the year to March 2026.",
+   "sources": [
+    {
+     "title": "Kawasaki Heavy FY2025 results presentation",
+     "url": "https://global.kawasaki.com/en/corp/ir/library/pdf/pre_260512-1e.pdf",
+     "date": "2026-05-12"
+    },
+    {
+     "title": "eWeek: Nvidia taps Japan robot makers for factory AI",
+     "url": "https://www.eweek.com/news/nvidia-japan-robotics-smarter-factories-apac/",
+     "date": "2026-07-16"
+    },
+    {
+     "title": "Kawasaki Robotics duAro2 page",
+     "url": "https://kawasakirobotics.com/uk/products-robots/duaro2/",
+     "date": "2026"
+    },
+    {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Seiko Epson",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "TSE:6724",
+   "hq": "Suwa, Japan",
+   "country": "JP",
+   "founded": 1942,
+   "stage": "listed",
+   "share": {
+    "value": 0.05,
+    "unit": "share of 2025 units sold in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": 17916,
+    "unit": "units in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Japanese electronics company that makes compact SCARA and six-axis robots. It does not report robot revenue on its own.",
+   "products": [
+    {
+     "name": "GX4 SCARA (350 mm)",
+     "type": "arm",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 4,
+      "reach_m": 0.35,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://epson.com/For-Work/Robots/SCARA/GX4-SCARA-Robot---350mm/p/RGX4-A351SSTSD"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "Epson RC+ programming software",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-04-30",
+     "event": "Published FY2025 results. Robots sit inside the wider Industrial and Robotics segment.",
+     "url": "https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20260430515223/140120260430515223.pdf"
+    }
+   ],
+   "strengths": "Held 5% of China industrial robot units in 2025.",
+   "risks": "Robots are a small part of a group led by printing, and robot results are not disclosed.",
+   "sources": [
+    {
+     "title": "Seiko Epson FY2025 results",
+     "url": "https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20260430515223/140120260430515223.pdf",
+     "date": "2026-04-30"
+    },
+    {
+     "title": "Epson GX4 product page",
+     "url": "https://epson.com/For-Work/Robots/SCARA/GX4-SCARA-Robot---350mm/p/RGX4-A351SSTSD",
+     "date": "2026"
+    },
+    {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Yamaha Motor",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "TSE:7272",
+   "hq": "Iwata, Japan",
+   "country": "JP",
+   "founded": 1955,
+   "stage": "listed",
+   "share": {
+    "value": 0.03,
+    "unit": "share of 2025 units sold in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "revenue": {
+    "value": 744700000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "Robotics segment, includes more than robot arms, JPY 111.5 billion converted at 149.7",
+    "source": {
+     "title": "Yamaha Motor consolidated results for FY2025",
+     "url": "https://global.yamaha-motor.com/news/2026/0213/result.html",
+     "date": "2026-02-13"
+    }
+   },
+   "shipments": {
+    "value": 11412,
+    "unit": "units in China",
+    "year": 2025,
+    "source": {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Japanese vehicle maker whose Robotics segment sells SCARA robots and factory equipment.",
+   "products": [
+    {
+     "name": "YK400XG",
+     "type": "arm",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 5,
+      "reach_m": 0.4,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://global.yamaha-motor.com/business/robot/lineup/ykxg/small/spec/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": "YK-XG SCARA robots use a beltless structure."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-02-13",
+     "event": "Reported Robotics segment revenue of 111.5 billion yen for 2025, down from 113.3 billion yen.",
+     "url": "https://global.yamaha-motor.com/news/2026/0213/result.html"
+    }
+   ],
+   "strengths": "A beltless SCARA line with arm lengths across small and large sizes.",
+   "risks": "Robotics segment revenue slipped in 2025.",
+   "sources": [
+    {
+     "title": "Yamaha Motor consolidated results for FY2025",
+     "url": "https://global.yamaha-motor.com/news/2026/0213/result.html",
+     "date": "2026-02-13"
+    },
+    {
+     "title": "Yamaha YK-XG specification page",
+     "url": "https://global.yamaha-motor.com/business/robot/lineup/ykxg/small/spec/",
+     "date": "2026"
+    },
+    {
+     "title": "Wintelligence: 2025 China industrial robot market share ranking (in Chinese)",
+     "url": "https://www.eefocus.com/article/2110504.html",
+     "date": "2026-10-29"
+    }
+   ],
+   "verify": "S",
+   "image": null
+  },
+  {
+   "name": "Nachi-Fujikoshi",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "TSE:6474",
+   "hq": "Tokyo, Japan",
+   "country": "JP",
+   "founded": 1928,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 168300000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "robot sales, year to November 2025, JPY 25.25 billion converted at 150",
+    "source": {
+     "title": "Nachi-Fujikoshi results for fiscal 2025",
+     "url": "https://www.nachi-fujikoshi.co.jp/dcms_media/other/IR20260114_2en.pdf",
+     "date": "2026-01-14"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Japanese maker of bearings, tools, hydraulics and industrial robots.",
+   "products": [
+    {
+     "name": "MZ07F",
+     "type": "arm",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.nachi-fujikoshi.co.jp/product/en-rob/en-rob-01/en-pro-151"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-01-14",
+     "event": "Reported robot sales of 25.25 billion yen for the year to November 2025, down 18%, with 31.4 billion yen forecast.",
+     "url": "https://www.nachi-fujikoshi.co.jp/dcms_media/other/IR20260114_2en.pdf"
+    }
+   ],
+   "strengths": "Forecasts robot sales up 24% in fiscal 2026.",
+   "risks": "Robot sales fell 18% in fiscal 2025.",
+   "sources": [
+    {
+     "title": "Nachi-Fujikoshi results for fiscal 2025",
+     "url": "https://www.nachi-fujikoshi.co.jp/dcms_media/other/IR20260114_2en.pdf",
+     "date": "2026-01-14"
+    },
+    {
+     "title": "StockAnalysis: Nachi-Fujikoshi company profile",
+     "url": "https://stockanalysis.com/quote/tyo/6474/company/",
+     "date": "2026"
+    },
+    {
+     "title": "Nachi MZ07F product page",
+     "url": "https://www.nachi-fujikoshi.co.jp/product/en-rob/en-rob-01/en-pro-151",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Mitsubishi Electric",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "TSE:6503",
+   "hq": "Tokyo, Japan",
+   "country": "JP",
+   "founded": 1921,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Japanese electrical group that makes MELFA industrial and collaborative robots. It does not report robot revenue on its own.",
+   "products": [
+    {
+     "name": "MELFA ASSISTA RV-5AS-D",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": 6,
+      "hand_dof": null,
+      "payload_kg": 5,
+      "reach_m": 0.91,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://us.mitsubishielectric.com/fa/en/products/rbt/collaborative-robot/assista/catalog/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "MELFA Smart Plus intelligence functions",
+    "ai_model": "",
+    "in_house": "Its factory automation business makes servo and control products",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-10-21",
+     "event": "Announced a machining system where humanoid robots work with CNC machine tools through physical AI.",
+     "url": "https://www.mitsubishielectric.com/en/pr/2026/pdf/1021_rd.pdf"
+    }
+   ],
+   "strengths": "Combines robots with its own CNC and factory automation products.",
+   "risks": "Robot sales are not disclosed.",
+   "sources": [
+    {
+     "title": "Mitsubishi Electric: machining system with humanoid robots and CNC machine tools",
+     "url": "https://www.mitsubishielectric.com/en/pr/2026/pdf/1021_rd.pdf",
+     "date": "2026-10-21"
+    },
+    {
+     "title": "StockAnalysis: Mitsubishi Electric company profile",
+     "url": "https://stockanalysis.com/quote/tyo/6503/company/",
+     "date": "2026"
+    },
+    {
+     "title": "Mitsubishi Electric MELFA ASSISTA page",
+     "url": "https://us.mitsubishielectric.com/fa/en/products/rbt/collaborative-robot/assista/catalog/",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Denso (Denso Wave)",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "TSE:6902",
+   "hq": "Kariya, Japan",
+   "country": "JP",
+   "founded": 1949,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": null,
+    "currency": "USD",
+    "year": null,
+    "scope": "robotics segment only",
+    "source": null
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Japanese auto parts group whose Denso Wave unit makes industrial and collaborative robots. Founding year and head office are the parent's.",
+   "products": [
+    {
+     "name": "COBOTTA PRO 900",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": 29,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 6,
+      "reach_m": 0.9,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.densorobotics.com/products/collaborative/cobotta-pro/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "Mirror Control, where a COBOTTA guides a second industrial robot",
+    "ai_model": "",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-06-19",
+     "event": "Showed COBOTTA PRO and Mirror Control at Automate 2026.",
+     "url": "https://www.roboticstomorrow.com/news/2026/06/19/denso-exhibits-high-performance-robots-at-automate-2026/26746/"
+    }
+   ],
+   "strengths": "Compact cobots rated for cleanroom use (ISO class 5 on the COBOTTA PRO).",
+   "risks": "Robot sales are not disclosed.",
+   "sources": [
+    {
+     "title": "Denso Exhibits High-Performance Robots at Automate 2026",
+     "url": "https://www.roboticstomorrow.com/news/2026/06/19/denso-exhibits-high-performance-robots-at-automate-2026/26746/",
+     "date": "2026-06-19"
+    },
+    {
+     "title": "Denso Robotics COBOTTA PRO page",
+     "url": "https://www.densorobotics.com/products/collaborative/cobotta-pro/",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Teradyne Robotics (Universal Robots and MiR)",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "NASDAQ:TER",
+   "hq": "Odense, Denmark",
+   "country": "DK",
+   "founded": 2005,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 308300000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "Teradyne Robotics segment (UR and MiR)",
+    "source": {
+     "title": "Teradyne 2025 Form 10-K",
+     "url": "https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-26-127510/0001193125-26-127510.pdf",
+     "date": "2026"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Teradyne's robot group: Universal Robots cobots and MiR mobile robots. Founding year and head office are Universal Robots'.",
+   "products": [
+    {
+     "name": "UR20",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": 64,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 20,
+      "reach_m": 1.75,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.universal-robots.com/products/ur20/"
+    },
+    {
+     "name": "MiR1350",
+     "type": "AMR",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 1350,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://mobile-industrial-robots.com/products/robots/mir1350"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "Gen 7 platform with new controller and teach pendant",
+    "ai_model": "UR AI Trainer for imitation learning, built with Scale AI",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-09-14",
+     "event": "Universal Robots unveiled its Gen 7 platform.",
+     "url": "https://www.universal-robots.com/news-and-media/news-center/universal-robots-unveils-gen-7-new-platform-industrial-automation-physical-ai/"
+    },
+    {
+     "date": "2026-03",
+     "event": "Unveiled the UR AI Trainer with Scale AI at NVIDIA GTC.",
+     "url": "https://tools.prnewswire.com/en-us/live/20823/release/20260319EN13221"
+    }
+   ],
+   "strengths": "Large cobot brand with a mobile robot line beside it.",
+   "risks": "Robotics revenue fell 15.5% in 2025 to $308 million and the unit lost money.",
+   "sources": [
+    {
+     "title": "Teradyne 2025 Form 10-K",
+     "url": "https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-26-127510/0001193125-26-127510.pdf",
+     "date": "2026"
+    },
+    {
+     "title": "Universal Robots unveils Gen 7",
+     "url": "https://www.universal-robots.com/news-and-media/news-center/universal-robots-unveils-gen-7-new-platform-industrial-automation-physical-ai/",
+     "date": "2026-09-14"
+    },
+    {
+     "title": "Wikipedia: Universal Robots",
+     "url": "https://en.wikipedia.org/wiki/Universal_Robots",
+     "date": "2026"
+    },
+    {
+     "title": "UR20 product page",
+     "url": "https://www.universal-robots.com/products/ur20/",
+     "date": "2026"
+    },
+    {
+     "title": "MiR1350 product page",
+     "url": "https://mobile-industrial-robots.com/products/robots/mir1350",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Doosan Robotics",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "KRX:454910",
+   "hq": "Suwon, South Korea",
+   "country": "KR",
+   "founded": 2015,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 23200000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "total company, KRW 32.98 billion converted at 1422",
+    "source": {
+     "title": "StockAnalysis: Doosan Robotics revenue",
+     "url": "https://stockanalysis.com/quote/krx/454910/revenue/",
+     "date": "2026"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Korean cobot maker and a Doosan group subsidiary.",
+   "products": [
+    {
+     "name": "H2515",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 25,
+      "reach_m": 1.5,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.doosanrobotics.com/en/product-solutions/product/h-series/h2515/"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "Six torque sensors on the H2515",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": "Bought US system integrator ONExia in September 2025."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-10-06",
+     "event": "Won two national research projects on physical AI cobots.",
+     "url": "https://www.mt.co.kr/en/industry/2026/10/06/2026100608521448232"
+    }
+   ],
+   "strengths": "Trailing twelve month revenue to September 2026 was up 97% (StockAnalysis).",
+   "risks": "2025 revenue fell 30% to KRW 33 billion with a large operating loss.",
+   "sources": [
+    {
+     "title": "StockAnalysis: Doosan Robotics revenue",
+     "url": "https://stockanalysis.com/quote/krx/454910/revenue/",
+     "date": "2026"
+    },
+    {
+     "title": "StockAnalysis: Doosan Robotics company profile",
+     "url": "https://stockanalysis.com/quote/krx/454910/company/",
+     "date": "2026"
+    },
+    {
+     "title": "Money Today: Doosan Robotics physical AI projects",
+     "url": "https://www.mt.co.kr/en/industry/2026/10/06/2026100608521448232",
+     "date": "2026-10-06"
+    },
+    {
+     "title": "NVIDIA and Doosan Group collaborate on physical AI",
+     "url": "https://blogs.nvidia.com/blog/nvidia-and-doosan-group-physical-ai/",
+     "date": "2026"
+    },
+    {
+     "title": "Doosan H2515 product page",
+     "url": "https://www.doosanrobotics.com/en/product-solutions/product/h-series/h2515/",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Dobot",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "HKEX:2432",
+   "hq": "Shenzhen, China",
+   "country": "CN",
+   "founded": 2015,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 68500000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "total company, RMB 492.2 million converted at 7.19",
+    "source": {
+     "title": "Dobot annual results for 2025",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033001834.pdf",
+     "date": "2026-03-30"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese cobot maker that is moving into embodied AI robots. Says it has shipped more than 100,000 robots (company claim).",
+   "products": [
+    {
+     "name": "CR20A",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": 73,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 20,
+      "reach_m": 1.7,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.dobot-robots.com/products/cra-series/cr20a.html"
+    },
+    {
+     "name": "DOBOT Atom",
+     "type": "humanoid",
+     "launched": "2025",
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": ""
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": "Sells four-axis, six-axis and integrated cobots and embodied AI robots."
+   },
+   "customers": [],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-03-30",
+     "event": "Reported 2025 revenue of RMB 492 million, up 32%. Six-axis cobot sales rose 44.7%.",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033001834.pdf"
+    }
+   ],
+   "strengths": "Claims first place worldwide in 2025 cobot shipments (company claim).",
+   "risks": "Still loss making, with a 2025 net loss of about RMB 84 million (press figure).",
+   "sources": [
+    {
+     "title": "Dobot annual results for 2025",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033001834.pdf",
+     "date": "2026-03-30"
+    },
+    {
+     "title": "StockAnalysis: Dobot company profile",
+     "url": "https://stockanalysis.com/quote/hkg/2432/company/",
+     "date": "2026"
+    },
+    {
+     "title": "Dobot CR20A product page",
+     "url": "https://www.dobot-robots.com/products/cra-series/cr20a.html",
+     "date": "2026"
+    }
+   ],
+   "verify": "A",
+   "image": null
+  },
+  {
+   "name": "Techman Robot",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "TWSE:4585",
+   "hq": "Taoyuan, Taiwan",
+   "country": "TW",
+   "founded": 2015,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 58400000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "total company including system integration, NT$1.822 billion converted at 31.2",
+    "source": {
+     "title": "Commercial Times: Techman Robot 2025 revenue (in Chinese)",
+     "url": "https://www.ctee.com.tw/news/20260108700244-430502",
+     "date": "2026-01-08"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Taiwanese maker of cobots with built-in vision, part of the Quanta group.",
+   "products": [
+    {
+     "name": "TM25S",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": 82,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": 25,
+      "reach_m": 1.902,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm25s"
+    },
+    {
+     "name": "Wheeled humanoid robot",
+     "type": "wheeled two-arm",
+     "launched": "2025",
+     "status": "announced",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": null,
+      "hand_dof": null,
+      "payload_kg": null,
+      "reach_m": null,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": ""
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "Built-in machine vision",
+    "compute": "",
+    "software": "",
+    "ai_model": "Built-in large language model features (company claim)",
+    "in_house": "",
+    "note": ""
+   },
+   "customers": [
+    {
+     "name": "Quanta",
+     "what": "cobots for the parent group",
+     "source": {
+      "title": "Commercial Times: Techman Robot 2025 revenue (in Chinese)",
+      "url": "https://www.ctee.com.tw/news/20260108700244-430502",
+      "date": "2026-01-08"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-01-08",
+     "event": "Reported 2025 revenue of NT$1.82 billion, up 23%.",
+     "url": "https://www.ctee.com.tw/news/20260108700244-430502"
+    }
+   ],
+   "strengths": "Revenue grew 23% in 2025, helped by system integration projects.",
+   "risks": "Cobot arm shipments still go mainly to electronics customers, including parent group Quanta.",
+   "sources": [
+    {
+     "title": "Commercial Times: Techman Robot 2025 revenue (in Chinese)",
+     "url": "https://www.ctee.com.tw/news/20260108700244-430502",
+     "date": "2026-01-08"
+    },
+    {
+     "title": "StockAnalysis: Techman Robot company profile",
+     "url": "https://stockanalysis.com/quote/tpe/4585/company/",
+     "date": "2026"
+    },
+    {
+     "title": "Techman TM25S product page",
+     "url": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm25s",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  },
+  {
+   "name": "Rokae",
+   "segment": "industrial_arm",
+   "listed": true,
+   "ticker": "HKEX:3752",
+   "hq": "Beijing, China",
+   "country": "CN",
+   "founded": 2014,
+   "stage": "listed",
+   "share": null,
+   "revenue": {
+    "value": 72600000,
+    "currency": "USD",
+    "year": 2025,
+    "scope": "total company, RMB 522 million converted at 7.19",
+    "source": {
+     "title": "36Kr: Rokae Robotics Hong Kong listing",
+     "url": "https://eu.36kr.com/en/p/4104830040672002",
+     "date": "2026"
+    }
+   },
+   "shipments": {
+    "value": null,
+    "unit": "units",
+    "year": null,
+    "source": null
+   },
+   "valuation": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "funding_total": {
+    "value": null,
+    "date": null,
+    "source": null
+   },
+   "one_line": "Chinese maker of industrial robots and flexible cobots. Listed in Hong Kong on 2026-07-09.",
+   "products": [
+    {
+     "name": "xMate CR7",
+     "type": "cobot",
+     "launched": null,
+     "status": "shipping",
+     "price_usd": null,
+     "price_source": null,
+     "specs": {
+      "height_m": null,
+      "weight_kg": null,
+      "dof": 6,
+      "hand_dof": null,
+      "payload_kg": 7,
+      "reach_m": 0.988,
+      "speed_mps": null,
+      "battery_h": null
+     },
+     "url": "https://www.rokae.com/en/product/182/Collaborative-Robots.html"
+    }
+   ],
+   "technology": {
+    "actuators": "",
+    "hands": "",
+    "perception": "",
+    "compute": "",
+    "software": "",
+    "ai_model": "",
+    "in_house": "",
+    "note": "Industrial robots cover 4 kg to 220 kg payload."
+   },
+   "customers": [
+    {
+     "name": "Valeo",
+     "what": "industrial robots",
+     "source": {
+      "title": "ifeng: Rokae listing and product lines (in Chinese)",
+      "url": "https://finance.ifeng.com/c/8uszPLsCSbF",
+      "date": "2026"
+     }
+    },
+    {
+     "name": "Xiaomi",
+     "what": "car welding line robots",
+     "source": {
+      "title": "ifeng: Rokae listing and product lines (in Chinese)",
+      "url": "https://finance.ifeng.com/c/8uszPLsCSbF",
+      "date": "2026"
+     }
+    }
+   ],
+   "manufacturing": {
+    "capacity": null,
+    "sites": [],
+    "source": null
+   },
+   "recent": [
+    {
+     "date": "2026-12-07",
+     "event": "Filed for listing guidance for a mainland A-share IPO.",
+     "url": "https://www.jiemian.com/article/15419365.html"
+    },
+    {
+     "date": "2026-07-09",
+     "event": "Listed on the Hong Kong Main Board.",
+     "url": "https://autonews.gasgoo.com/articles/market-industry/rokae-robotics-officially-lists-on-hkex-main-board-2075415151187374081"
+    }
+   ],
+   "strengths": "Revenue rose from RMB 325 million in 2024 to RMB 522 million in 2025.",
+   "risks": "Still loss making.",
+   "sources": [
+    {
+     "title": "36Kr: Rokae Robotics Hong Kong listing",
+     "url": "https://eu.36kr.com/en/p/4104830040672002",
+     "date": "2026"
+    },
+    {
+     "title": "Gasgoo: ROKAE officially lists on HKEX",
+     "url": "https://autonews.gasgoo.com/articles/market-industry/rokae-robotics-officially-lists-on-hkex-main-board-2075415151187374081",
+     "date": "2026-07-10"
+    },
+    {
+     "title": "ifeng: Rokae listing and product lines (in Chinese)",
+     "url": "https://finance.ifeng.com/c/8uszPLsCSbF",
+     "date": "2026"
+    },
+    {
+     "title": "Jiemian: Rokae restarts A-share listing preparation (in Chinese)",
+     "url": "https://www.jiemian.com/article/15419365.html",
+     "date": "2026"
+    },
+    {
+     "title": "StockAnalysis: Rokae company profile",
+     "url": "https://stockanalysis.com/quote/hkg/3752/company/",
+     "date": "2026"
+    },
+    {
+     "title": "ROKAE collaborative robots page",
+     "url": "https://www.rokae.com/en/product/182/Collaborative-Robots.html",
+     "date": "2026"
+    }
+   ],
+   "verify": "B",
+   "image": null
+  }
+ ]
+}

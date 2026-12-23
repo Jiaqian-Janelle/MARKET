@@ -1,0 +1,127 @@
+{
+ "XPeng": {
+  "valuation": null,
+  "funding_total": null,
+  "one_line": "Electric car maker building the IRON humanoid through a robotics subsidiary, which raised over $900 million at a $6.3 billion post-money value in August 2026."
+ },
+ "Agility Robotics": {
+  "valuation": null
+ },
+ "Ghost Robotics": {
+  "valuation": null,
+  "strengths": "Established defense customers and an IP67 quadruped with over 3 hours of walking (company claim). The 2024 purchase of 60 percent for $240 million implied a value of $400 million."
+ },
+ "Toyota Industries": {
+  "revenue": null,
+  "strengths": "Very large materials handling business with an automated forklift line. Its materials handling segment, mostly not robots, had sales of JPY 2,786.3 billion in the year to March 2025. No robot revenue is published.",
+  "sources": [
+   {
+    "title": "JPX notice on Toyota Industries delisting",
+    "url": "https://www.jpx.co.jp/english/news/1023/20260512-12.html",
+    "date": "2026-05-12"
+   },
+   {
+    "title": "Toyota tender offer for Toyota Industries ends in success",
+    "url": "https://www.nationthailand.com/news/world/40064211",
+    "date": "2026-03"
+   },
+   {
+    "title": "Toyota Industries Q4 2025 earnings summary",
+    "url": "https://quartr.com/events/toyota-industries-corporation-6201-q4-2025_FsayhBkT",
+    "date": "2025"
+   },
+   {
+    "title": "Toyota CB18 automated guided forklift",
+    "url": "https://www.toyotaforklift.com/lifts/automated-guided-vehicles/cb18-automated-guided-forklift",
+    "date": "2026"
+   }
+  ]
+ },
+ "Jungheinrich": {
+  "revenue": null,
+  "strengths": "Large sales and service network. Automation projects drove new business growth in 2025. Group revenue, mostly not robots, was EUR 5,502 million in 2025. No robot revenue is published.",
+  "sources": [
+   {
+    "title": "Jungheinrich achieves operating growth in 2025",
+    "url": "https://www.jungheinrich.com/en/newsroom/jungheinrich-achieves-operating-growth-in-2025--2383590",
+    "date": "2026"
+   },
+   {
+    "title": "Jungheinrich at LogiMAT 2026",
+    "url": "https://www.jungheinrich.com/en/newsroom/jungheinrich-at-logimat-2026-2380388",
+    "date": "2026"
+   },
+   {
+    "title": "Jungheinrich autonomous mobile robots",
+    "url": "https://www.jungheinrich.co.uk/automation/mobile-robots/autonomous-mobile-robots-1111026",
+    "date": "2026"
+   }
+  ]
+ },
+ "Husqvarna": {
+  "revenue": null,
+  "strengths": "Calls itself the global leader in robotic lawn mowers (company claim). Robotic mowers drove growth in 2025. Group revenue, mostly not robots, was SEK 46.613 billion in 2025.",
+  "sources": [
+   {
+    "title": "Husqvarna Group Annual Report 2025",
+    "url": "https://mb.cision.com/Main/996/4325929/4002191.pdf",
+    "date": "2026-03-26"
+   },
+   {
+    "title": "Husqvarna Group Year-end Report January to December 2025",
+    "url": "https://www.husqvarnagroup.com/en/report/year-end-report-january-december-2025",
+    "date": "2026"
+   },
+   {
+    "title": "Husqvarna unveils a trio of robotic mowers with AI vision",
+    "url": "https://www.husqvarna.com/uk/learn-and-discover/press-room/2026/husqvarna-unveils-a-trio-of-robotic-mowers-with-ai-empowered-vision-tech-for-suburban-gardens/",
+    "date": "2026"
+   }
+  ]
+ },
+ "SharkNinja": {
+  "revenue": null,
+  "strengths": "Net sales rose 15.7% in 2025. Management cites robotics as a driver of fourth quarter cleaning sales. Group net sales, mostly not robots, were $6,399 million in 2025.",
+  "sources": [
+   {
+    "title": "SharkNinja Reports Fourth Quarter and Full Year 2025 Results",
+    "url": "https://www.nasdaq.com/press-release/sharkninja-reports-fourth-quarter-and-full-year-2025-results-2026-02-11",
+    "date": "2026-02-11"
+   },
+   {
+    "title": "Shark Launches PowerDetect UV Reveal",
+    "url": "https://ir.sharkninja.com/news/news-details/2026/Shark-Launches-PowerDetect-UV-Reveal--The-First-Robot-Vacuum--Mop-to-Use-UV-Technology-to-Detect-Invisible-Messes/default.aspx",
+    "date": "2026-03-03"
+   }
+  ]
+ },
+ "Dreame Technology": {
+  "revenue": {
+   "value": 5560000000,
+   "currency": "USD",
+   "year": 2025,
+   "scope": "whole company, not only robots, over RMB 40 billion converted at 7.19",
+   "source": {
+    "title": "TNW: Dreame Technology weighs a Hong Kong IPO, citing Bloomberg",
+    "url": "https://thenextweb.com/news/dreame-technology-hong-kong-ipo-robot-vacuum",
+    "date": "2026-06-12"
+   }
+  },
+  "valuation": {
+   "value": 9600000000,
+   "date": "2026-06-12",
+   "source": {
+    "title": "TNW: Dreame Technology weighs a Hong Kong IPO, citing Bloomberg",
+    "url": "https://thenextweb.com/news/dreame-technology-hong-kong-ipo-robot-vacuum",
+    "date": "2026-06-12"
+   },
+   "note": "recent pre-IPO round, press report"
+  }
+ },
+ "Avidbots": {
+  "funding_total": null
+ },
+ "Inovance": {
+  "strengths": "Third by units sold in China in 2025 and first in SCARA robots there, according to Wintelligence."
+ }
+}
