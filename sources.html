@@ -52,7 +52,7 @@ const pct=x=>x==null?'—':(x*100).toFixed(x>=.995&&x<1?1:0)+'%',num=x=>x==null?
 const usd=x=>x==null?'—':'$'+(x>=1e9?(x/1e9).toFixed(2)+'B':x>=1e6?(x/1e6).toFixed(1)+'M':x>=1e3?(x/1e3).toFixed(0)+'K':num(x));
 function checks(cs){return '<div class="tw"><table><tr><th>Check</th><th>Result</th><th>What it means</th><th>Flagged</th></tr>'+cs.map(c=>{
  const cl=c.total===0?'warn':c.rate>=.99?'ok':c.kind==='flag'?'warn':c.rate>=.9?'warn':'bad';
- return `<tr><td>${esc(c.name)}${c.kind==='flag'?' <span class="note">· review flag</span>':''}</td><td class="n ${cl}">${c.total?c.passed+' / '+c.total+' · '+pct(c.rate):'no data yet'}</td><td class="note">${esc(c.what)}</td><td>${(c.examples||[]).map((e,i)=>/^https?:/.test(e)?`<a href="${esc(e)}" target="_blank" rel="noopener">${i+1}</a>`:`<span class="note">${esc(e)}</span>`).join(' ')||'<span class="note">none</span>'}</td></tr>`}).join('')+'</table></div>'}
+ return `<tr><td>${esc(c.name)}${c.kind==='flag'?' <span class="note">· review flag</span>':''}</td><td class="n ${cl}">${c.display||(c.total?c.passed+' / '+c.total+' · '+pct(c.rate):'no data yet')}</td><td class="note">${esc(c.what)}</td><td>${(c.examples||[]).map((e,i)=>/^https?:/.test(e)?`<a href="${esc(e)}" target="_blank" rel="noopener">${i+1}</a>`:`<span class="note">${esc(e)}</span>`).join(' ')||'<span class="note">none</span>'}</td></tr>`}).join('')+'</table></div>'}
 function run(r){if(!r)return '';return r.ok===false?`<span class="bad">last run failed: ${esc(r.error||r.status||'')}</span>`:`last run ${esc((r.ran||'').replace('T',' ').replace('Z',' UTC'))}`}
 function card(s){
  let h=`<div class="card" id="${s.key}"><h2><span class="dot ${s.status}" title="${s.status}"></span>${esc(s.name)}<span class="meta">${esc(s.publisher)} · storage tier ${s.tier} · ${run(s.run)} · <a href="${esc(s.home)}" target="_blank" rel="noopener">publisher site</a></span></h2><div class="body">`;
@@ -80,6 +80,15 @@ function card(s){
 fetch('data/primary/health.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(H=>{
  $('#asof').textContent='checked '+H.as_of.replace('T',' ').replace('Z',' UTC');
  $('#tiers').innerHTML=[['Tier 1 · keep the original',H.policy.tier1],['Tier 2 · address and fingerprint',H.policy.tier2],['Tier 3 · licensed source plus spot checks',H.policy.tier3]].map(([a,b])=>`<div><b>${a}</b>${esc(b)}</div>`).join('');
- $('#cards').innerHTML=H.sources.map(card).join('');
+ $('#cards').innerHTML=H.sources.map(card).join('')+'<div id="pricechk"></div>';
+ fetch('data/battlefield.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(B=>{if(!B||!B.price_checks)return;const P=B.price_checks,cv=B.coverage||{};
+  const row=(n,x,what,flag)=>({name:n,passed:x&&x.passed||0,total:x&&x.total||0,rate:x&&x.rate,what,examples:[],kind:flag?'flag':'integrity'});
+  const cs=[row('Daily bars are internally consistent',P.ohlc,'Low is at or below open and close, high at or above them, prices above zero.'),
+   row('Insider trade prices fall inside the day\'s range',P.form4_price,`Every open-market price an insider swore to on SEC Form 4 must sit between the vendor's low and high for that day (1% tolerance). ${P.form4_price&&P.form4_price.explained_by_adr_ratio?P.form4_price.explained_by_adr_ratio+' trades in ADRs match once the ADR share ratio is applied.':''}`),
+   row('Off-exchange volume fits inside total volume',P.finra_volume,`FINRA off-exchange volume is part of total volume, so it must not exceed the vendor's figure. Median off-exchange share ${P.finra_volume&&P.finra_volume.median_off_exchange_share!=null?pct(P.finra_volume.median_off_exchange_share):'pending'}.`),
+   row('Day moves above 40%, to confirm against news',P.jumps,'Large moves are usually real (earnings, deals). Each one is a flag to confirm against news, not an error.',1),
+   {name:'Our forecasts: 80% ranges contain about 80% of outcomes',passed:0,total:1,rate:cv.realised,display:`${pct(cv.realised)} vs ${pct(cv.claimed)} claimed`,what:`Calibration of our own judgment. Claimed ${pct(cv.claimed)}, realised ${pct(cv.realised)} on every forecast so far. Close to the claim means the ranges are honest, not that the model makes money.`,examples:[],kind:'flag'}];
+  const st=cs.filter(c=>c.kind!=='flag'&&c.rate!=null).every(c=>c.rate>=.99)?'green':'amber';
+  document.getElementById('pricechk').innerHTML=`<div class="card"><h2><span class="dot ${st}"></span>Prices · vendor cross-checks<span class="meta">licensed vendor, checked against SEC and FINRA · storage tier 3 · ${P.symbols} symbols · ${num(P.rows)} daily bars · to ${esc(P.as_of)}</span></h2><div class="body"><p class="note">Price rows come from a licensed vendor whose terms do not allow republishing them, so this page shows only how they hold up against independent official sources.</p>${checks(cs)}</div></div>`;});
 }).catch(()=>{$('#cards').innerHTML='<p class="note">The first collection has not run yet.</p>'});
 </script></body></html>
