@@ -62,6 +62,7 @@ dl.tech{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 12px;marg
 .ph{position:relative;aspect-ratio:4/3;max-width:100%;background:radial-gradient(120% 90% at 50% 0%,#16263a,#0a1220 70%);display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
 .ph img{width:100%;height:100%;object-fit:contain;padding:10px;display:block}
 .ph svg{width:46%;height:auto;opacity:.35}
+.ph.noimg::after{content:'image unavailable';color:var(--mut);font-size:11px}
 .ph .badge{position:absolute;top:10px;right:10px;background:#05080ccc;backdrop-filter:blur(4px)}
 .ph .rank{position:absolute;top:10px;left:10px;background:#05080ccc;border:1px solid var(--line);border-radius:999px;padding:1px 8px;color:var(--ink)}
 .ph .cr{position:absolute;bottom:4px;right:8px;font-size:9px;color:#8aa0b4cc;max-width:90%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -99,7 +100,7 @@ const ICON={humanoid:'<svg viewBox="0 0 64 96" fill="#9fb3c8"><circle cx="32" cy
  industrial_arm:'<svg viewBox="0 0 96 96" fill="#9fb3c8"><rect x="14" y="80" width="40" height="10" rx="3"/><rect x="28" y="56" width="12" height="26" rx="4"/><rect x="30" y="30" width="44" height="11" rx="5" transform="rotate(-30 34 50)"/><circle cx="34" cy="54" r="8"/><circle cx="70" cy="30" r="6"/><rect x="72" y="32" width="6" height="16" rx="2"/></svg>',
  mobile:'<svg viewBox="0 0 96 72" fill="#9fb3c8"><rect x="12" y="20" width="72" height="30" rx="8"/><circle cx="26" cy="56" r="8"/><circle cx="70" cy="56" r="8"/><rect x="40" y="8" width="16" height="12" rx="3"/></svg>',
  service:'<svg viewBox="0 0 96 96" fill="#9fb3c8"><circle cx="48" cy="56" r="30"/><circle cx="48" cy="56" r="10" fill="#0a1220"/><rect x="44" y="10" width="8" height="18" rx="3"/></svg>'};
-const photo=(c,big)=>{const im=c.image;return `<div class="ph">${im&&im.file?`<img src="${esc(im.file)}" alt="${esc(im.product||c.name)}" loading="lazy" onerror="this.replaceWith(document.createRange().createContextualFragment(ICON['${c.segment}']||''))">`:(ICON[c.segment]||'')}${im&&im.credit?`<span class="cr">${big?'':'© '}${esc(im.credit)}${big?' · '+esc(im.licence):''}</span>`:''}${big?'':''}</div>`};
+const photo=(c,big)=>{const im=c.image;return `<div class="ph">${im&&im.file?`<img src="${esc(im.file)}" alt="${esc(im.product||c.name)}" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()">`:(ICON[c.segment]||'')+'<span class="cr">no licensed photo yet</span>'}${im&&im.credit?`<span class="cr">${big?'':'© '}${esc(im.credit)}${big?' · '+esc(im.licence):''}</span>`:''}${big?'':''}</div>`};
 let D=null,st={seg:null,mode:'split',sort:'share',q:''};
 try{const h=location.hash.slice(1);if(SEGN[h])st.seg=h;}catch(e){}
 function score(c){const s=st.sort;if(s==='share')return val(c.share)??-1;if(s==='revenue')return val(c.revenue)??-1;if(s==='shipments')return val(c.shipments)??-1;if(s==='funding')return val(c.valuation)??val(c.funding_total)??-1;return 0}
