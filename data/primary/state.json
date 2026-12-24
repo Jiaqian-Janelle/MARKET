@@ -653,7 +653,7 @@
    "wrong_date": 0
   },
   "2026-12-24": {
-   "fetched": "2026-12-24T03:26:32Z",
+   "fetched": "2026-12-24T18:43:39Z",
    "ok": false,
    "status": 403,
    "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261224.txt"
@@ -1603,7 +1603,7 @@
   "0002163509-26-000005",
   "0002164059-26-000004"
  ],
- "formd_backfill_to": "2026-09-28",
+ "formd_backfill_to": "2026-09-21",
  "formd_last": "2026-12-23",
  "treasury": {
   "columns": [
@@ -1623,7 +1623,7 @@
    "20 Yr",
    "30 Yr"
   ],
-  "fetched": "2026-12-24T03:26:32Z",
+  "fetched": "2026-12-24T18:43:40Z",
   "fred_ok": true,
   "fred_points": 16228,
   "rows": 245,
