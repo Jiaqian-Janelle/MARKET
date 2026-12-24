@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-24T03:26:33Z",
+ "as_of": "2026-12-24T18:43:40Z",
  "policy": {
   "tier1": "Original bytes archived: publisher may revise or withdraw (Treasury curve). FINRA files are tier 1 by nature, but their redistribution terms are still being checked, so only hashes and aggregates are public.",
   "tier2": "URL and sha256 only: the publisher keeps the document at a permanent address (SEC filings).",
@@ -15,10 +15,10 @@
    "run": {
     "ok": true,
     "issuers": 70,
-    "filings": 24,
-    "rows_added": 51,
+    "filings": 0,
+    "rows_added": 0,
     "errors": 0,
-    "ran": "2026-12-24T03:17:08Z"
+    "ran": "2026-12-24T18:39:31Z"
    },
    "checks": [
     {
@@ -460,12 +460,12 @@
    "home": "https://www.sec.gov/edgar/search/",
    "run": {
     "ok": true,
-    "backfill_to": "2026-09-28",
-    "index_days": 41,
-    "d_filings_scanned": 3817,
-    "matched": 1,
-    "rows_added": 1,
-    "ran": "2026-12-24T03:24:51Z"
+    "backfill_to": "2026-09-21",
+    "index_days": 5,
+    "d_filings_scanned": 435,
+    "matched": 0,
+    "rows_added": 0,
+    "ran": "2026-12-24T18:41:58Z"
    },
    "checks": [
     {
@@ -537,7 +537,7 @@
     "ok": true,
     "days": 21,
     "last": "2026-12-23",
-    "ran": "2026-12-24T03:26:32Z"
+    "ran": "2026-12-24T18:43:39Z"
    },
    "checks": [
     {
@@ -947,12 +947,12 @@
      "all": 0.4623,
      "atlas": 0.4684,
      "seg": {
-      "machines": 0.5287,
       "compute": 0.4638,
-      "materials": 0.5729,
-      "semis": 0.4133,
       "ecosystem": 0.4323,
-      "energy": 0.5335
+      "energy": 0.5335,
+      "machines": 0.5287,
+      "materials": 0.5729,
+      "semis": 0.4133
      },
      "rows": 12325,
      "covered": 70,
@@ -974,9 +974,9 @@
    "run": {
     "ok": true,
     "rows": 245,
-    "values_added": 14,
+    "values_added": 0,
     "fred": 16228,
-    "ran": "2026-12-24T03:26:33Z"
+    "ran": "2026-12-24T18:43:40Z"
    },
    "checks": [
     {
