@@ -824,7 +824,7 @@
     "software": "",
     "ai_model": "",
     "in_house": "",
-    "note": "Spent more than RMB 190 million on industrial robot and embodied AI R&D in 2025."
+    "note": "R&D spending rose by about RMB 62 million in 2025, according to its preliminary results."
    },
    "customers": [],
    "manufacturing": {
@@ -836,16 +836,21 @@
     {
      "date": "2026-04-15",
      "event": "Published its 2025 annual report. Revenue fell 32% to RMB 932 million and the loss widened.",
-     "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101795.PDF"
+     "url": "https://stock.stockstar.com/RB2026041600004765.shtml"
     }
    ],
    "strengths": "Has a broad range of robot models and raised R&D spending in 2025.",
-   "risks": "Revenue fell 32% in 2025 and the net loss was about RMB 500 million, partly from low-priced orders.",
+   "risks": "Revenue fell 32% in 2025 and the net loss was about RMB 497 million, partly from heavy losses in overseas system integration.",
    "sources": [
     {
-     "title": "EFORT 2025 annual report (in Chinese)",
-     "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101795.PDF",
-     "date": "2026-04-15"
+     "title": "Stockstar: EFORT 2025 annual report summary (in Chinese)",
+     "url": "https://stock.stockstar.com/RB2026041600004765.shtml",
+     "date": "2026-04-16"
+    },
+    {
+     "title": "Gelonghui: EFORT 2025 preliminary results (in Chinese)",
+     "url": "https://m.gelonghui.com/news/5176762",
+     "date": "2026-02"
     },
     {
      "title": "StockAnalysis: EFORT revenue",
