@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-23T19:07:41Z",
+ "as_of": "2026-12-24T03:26:33Z",
  "policy": {
   "tier1": "Original bytes archived: publisher may revise or withdraw (Treasury curve). FINRA files are tier 1 by nature, but their redistribution terms are still being checked, so only hashes and aggregates are public.",
   "tier2": "URL and sha256 only: the publisher keeps the document at a permanent address (SEC filings).",
@@ -15,16 +15,16 @@
    "run": {
     "ok": true,
     "issuers": 70,
-    "filings": 0,
-    "rows_added": 0,
+    "filings": 24,
+    "rows_added": 51,
     "errors": 0,
-    "ran": "2026-12-23T19:02:56Z"
+    "ran": "2026-12-24T03:17:08Z"
    },
    "checks": [
     {
      "name": "Required fields present",
-     "passed": 2525,
-     "total": 2525,
+     "passed": 2576,
+     "total": 2576,
      "rate": 1.0,
      "what": "Owner, transaction date, code and share count are all filled in.",
      "examples": [],
@@ -32,8 +32,8 @@
     },
     {
      "name": "Transaction date not after filing date",
-     "passed": 2525,
-     "total": 2525,
+     "passed": 2576,
+     "total": 2576,
      "rate": 1.0,
      "what": "A Form 4 cannot report a trade that has not happened yet.",
      "examples": [],
@@ -41,8 +41,8 @@
     },
     {
      "name": "Issuer symbol in the filing matches our ticker",
-     "passed": 2524,
-     "total": 2525,
+     "passed": 2575,
+     "total": 2576,
      "rate": 0.9996,
      "what": "The ticker printed inside the XML is the one we mapped from the SEC ticker file.",
      "examples": [
@@ -52,8 +52,8 @@
     },
     {
      "name": "Open-market buys and sells carry a price",
-     "passed": 1445,
-     "total": 1445,
+     "passed": 1477,
+     "total": 1477,
      "rate": 1.0,
      "what": "Codes P and S are market trades, so the price must be above zero.",
      "examples": [],
@@ -61,9 +61,9 @@
     },
     {
      "name": "Holdings arithmetic adds up",
-     "passed": 1551,
-     "total": 1641,
-     "rate": 0.9452,
+     "passed": 1572,
+     "total": 1662,
+     "rate": 0.9458,
      "what": "Shares owned after each trade equal the previous balance plus or minus the shares traded. Filers sometimes list trades out of order or report one end-of-day balance, so a miss is a flag about the filing, not about our parsing.",
      "examples": [
       "https://www.sec.gov/Archives/edgar/data/2488/000000248826000197/wk-form4_1794870238.xml",
@@ -76,380 +76,380 @@
     }
    ],
    "facts": {
-    "transactions": 2525,
-    "filings": 831,
+    "transactions": 2576,
+    "filings": 854,
     "issuers": 63,
-    "late_share": 0.0325,
+    "late_share": 0.0319,
     "median_lag_bdays": 2,
     "codes": {
-     "A": 209,
+     "A": 225,
      "C": 16,
      "D": 14,
      "F": 291,
-     "G": 104,
+     "G": 106,
      "I": 1,
      "J": 38,
-     "M": 407,
+     "M": 408,
      "P": 73,
-     "S": 1372
+     "S": 1404
     },
-    "plan_10b5_1_share": 0.516,
+    "plan_10b5_1_share": 0.5159,
     "open_market_buy_value": 80216610,
-    "open_market_sell_value": 2376659596
+    "open_market_sell_value": 2421090460
    },
    "sample": [
     {
-     "accepted": "2026-12-22T22:31:47.000Z",
-     "company": "Vistra",
-     "symbol": "VST",
-     "owner": "Moore Stephanie Zapata",
-     "role": "officer",
-     "code": "S",
-     "shares": 200.0,
-     "price": 150.005,
-     "date": "2026-12-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/1692819/000170363426000010/wk-form4_1797978705.xml",
-     "sha256": "f87e489ce94e",
-     "plan": true
-    },
-    {
-     "accepted": "2026-12-22T21:19:48.000Z",
-     "company": "Oklo",
-     "symbol": "OKLO",
-     "owner": "Narayanadas Vivek",
-     "role": "officer",
-     "code": "S",
-     "shares": 88.0,
-     "price": 22.75,
-     "date": "2026-12-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000043/wk-form4_1797974386.xml",
-     "sha256": "6a146e65e8f2",
-     "plan": true
-    },
-    {
-     "accepted": "2026-12-22T21:08:49.000Z",
-     "company": "Talen Energy",
-     "symbol": "TLN",
-     "owner": "Wright Andrew M",
-     "role": "officer",
-     "code": "S",
-     "shares": 3048.0,
-     "price": 400.4639,
-     "date": "2026-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/wk-form4_1797973726.xml",
-     "sha256": "fe04ebb819a0",
-     "plan": true
-    },
-    {
-     "accepted": "2026-12-22T21:08:49.000Z",
-     "company": "Talen Energy",
-     "symbol": "TLN",
-     "owner": "Wright Andrew M",
-     "role": "officer",
-     "code": "S",
-     "shares": 626.0,
-     "price": 401.5422,
-     "date": "2026-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/wk-form4_1797973726.xml",
-     "sha256": "fe04ebb819a0",
-     "plan": true
-    },
-    {
-     "accepted": "2026-12-22T21:08:49.000Z",
-     "company": "Talen Energy",
-     "symbol": "TLN",
-     "owner": "Wright Andrew M",
-     "role": "officer",
-     "code": "S",
-     "shares": 1878.0,
-     "price": 402.589,
-     "date": "2026-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/wk-form4_1797973726.xml",
-     "sha256": "fe04ebb819a0",
-     "plan": true
-    },
-    {
-     "accepted": "2026-12-22T21:08:49.000Z",
-     "company": "Talen Energy",
-     "symbol": "TLN",
-     "owner": "Wright Andrew M",
-     "role": "officer",
-     "code": "S",
-     "shares": 1179.0,
-     "price": 403.4535,
-     "date": "2026-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/wk-form4_1797973726.xml",
-     "sha256": "fe04ebb819a0",
-     "plan": true
-    },
-    {
-     "accepted": "2026-12-22T21:08:49.000Z",
-     "company": "Talen Energy",
-     "symbol": "TLN",
-     "owner": "Wright Andrew M",
-     "role": "officer",
-     "code": "S",
-     "shares": 1839.0,
-     "price": 404.5246,
-     "date": "2026-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/wk-form4_1797973726.xml",
-     "sha256": "fe04ebb819a0",
-     "plan": true
-    },
-    {
-     "accepted": "2026-12-22T21:08:49.000Z",
-     "company": "Talen Energy",
-     "symbol": "TLN",
-     "owner": "Wright Andrew M",
-     "role": "officer",
-     "code": "S",
-     "shares": 2709.0,
-     "price": 405.5004,
-     "date": "2026-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/wk-form4_1797973726.xml",
-     "sha256": "fe04ebb819a0",
-     "plan": true
-    },
-    {
-     "accepted": "2026-12-22T21:08:49.000Z",
-     "company": "Talen Energy",
-     "symbol": "TLN",
-     "owner": "Wright Andrew M",
-     "role": "officer",
-     "code": "S",
-     "shares": 3207.0,
-     "price": 406.4044,
-     "date": "2026-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/wk-form4_1797973726.xml",
-     "sha256": "fe04ebb819a0",
-     "plan": true
-    },
-    {
-     "accepted": "2026-12-22T21:08:49.000Z",
-     "company": "Talen Energy",
-     "symbol": "TLN",
-     "owner": "Wright Andrew M",
-     "role": "officer",
-     "code": "S",
-     "shares": 514.0,
-     "price": 407.0774,
-     "date": "2026-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/wk-form4_1797973726.xml",
-     "sha256": "fe04ebb819a0",
-     "plan": true
-    },
-    {
-     "accepted": "2026-12-22T16:04:57.000Z",
-     "company": "Tower Semiconductor",
-     "symbol": "TSEM",
-     "owner": "Mor Rafy",
-     "role": "officer",
-     "code": "S",
-     "shares": 181.0,
-     "price": 142.39,
-     "date": "2026-12-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/928876/000197640826001067/primary_doc.xml",
-     "sha256": "3246093f21f0",
-     "plan": false
-    },
-    {
-     "accepted": "2026-12-22T16:04:57.000Z",
-     "company": "Tower Semiconductor",
-     "symbol": "TSEM",
-     "owner": "Mor Rafy",
-     "role": "officer",
-     "code": "S",
-     "shares": 252.0,
-     "price": 143.32,
-     "date": "2026-12-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/928876/000197640826001067/primary_doc.xml",
-     "sha256": "3246093f21f0",
-     "plan": false
-    },
-    {
-     "accepted": "2026-12-22T16:04:57.000Z",
-     "company": "Tower Semiconductor",
-     "symbol": "TSEM",
-     "owner": "Mor Rafy",
-     "role": "officer",
-     "code": "S",
-     "shares": 113.0,
-     "price": 144.63,
-     "date": "2026-12-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/928876/000197640826001067/primary_doc.xml",
-     "sha256": "3246093f21f0",
-     "plan": false
-    },
-    {
-     "accepted": "2026-12-22T16:04:57.000Z",
-     "company": "Tower Semiconductor",
-     "symbol": "TSEM",
-     "owner": "Mor Rafy",
-     "role": "officer",
-     "code": "S",
-     "shares": 470.0,
-     "price": 145.77,
-     "date": "2026-12-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/928876/000197640826001067/primary_doc.xml",
-     "sha256": "3246093f21f0",
-     "plan": false
-    },
-    {
-     "accepted": "2026-12-22T16:04:57.000Z",
-     "company": "Tower Semiconductor",
-     "symbol": "TSEM",
-     "owner": "Mor Rafy",
-     "role": "officer",
-     "code": "S",
-     "shares": 636.0,
-     "price": 146.48,
-     "date": "2026-12-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/928876/000197640826001067/primary_doc.xml",
-     "sha256": "3246093f21f0",
-     "plan": false
-    },
-    {
-     "accepted": "2026-12-22T16:04:57.000Z",
-     "company": "Tower Semiconductor",
-     "symbol": "TSEM",
-     "owner": "Mor Rafy",
-     "role": "officer",
-     "code": "S",
-     "shares": 613.0,
-     "price": 147.58,
-     "date": "2026-12-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/928876/000197640826001067/primary_doc.xml",
-     "sha256": "3246093f21f0",
-     "plan": false
-    },
-    {
-     "accepted": "2026-12-22T16:04:57.000Z",
-     "company": "Tower Semiconductor",
-     "symbol": "TSEM",
-     "owner": "Mor Rafy",
-     "role": "officer",
-     "code": "S",
-     "shares": 83.0,
-     "price": 148.79,
-     "date": "2026-12-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/928876/000197640826001067/primary_doc.xml",
-     "sha256": "3246093f21f0",
-     "plan": false
-    },
-    {
-     "accepted": "2026-12-22T00:39:31.000Z",
-     "company": "Agility Robotics",
-     "symbol": "AGLT",
-     "owner": "DCVC V GP, LLC",
-     "role": "10% owner",
-     "code": "S",
-     "shares": 400000.0,
-     "price": 12.57,
-     "date": "2026-12-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/2074973/000110465926139762/tm2632494-1_4seq1.xml",
-     "sha256": "6c308f43f741",
-     "plan": false
-    },
-    {
-     "accepted": "2026-12-22T00:31:38.000Z",
+     "accepted": "2026-12-24T00:04:43.000Z",
      "company": "Arista Networks",
      "symbol": "ANET",
-     "owner": "Breithaupt Chantelle Yvette",
+     "owner": "Nightingale Todd",
      "role": "officer",
      "code": "S",
-     "shares": 1224.0,
-     "price": 215.0,
-     "date": "2026-12-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000338/edgardoc.xml",
-     "sha256": "0117c4d8a845",
+     "shares": 1250.0,
+     "price": 230.0,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000342/edgardoc.xml",
+     "sha256": "5c703c0ef16e",
      "plan": true
     },
     {
-     "accepted": "2026-12-21T21:10:55.000Z",
-     "company": "Oklo",
-     "symbol": "OKLO",
-     "owner": "Narayanadas Vivek",
-     "role": "officer",
+     "accepted": "2026-12-24T00:04:36.000Z",
+     "company": "Arista Networks",
+     "symbol": "ANET",
+     "owner": "Duda Kenneth",
+     "role": "director, officer",
      "code": "S",
-     "shares": 192.0,
-     "price": 20.5695,
-     "date": "2026-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000041/wk-form4_1797887452.xml",
-     "sha256": "28d36d732839",
-     "plan": false
-    },
-    {
-     "accepted": "2026-12-21T21:09:52.000Z",
-     "company": "Jabil",
-     "symbol": "JBL",
-     "owner": "Priestley Andrew",
-     "role": "officer",
-     "code": "S",
-     "shares": 2805.0,
-     "price": 316.0,
-     "date": "2026-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/898293/000122520826009825/doc4.xml",
-     "sha256": "b7b07a9bf62e",
-     "plan": false
-    },
-    {
-     "accepted": "2026-12-21T21:09:51.000Z",
-     "company": "Jabil",
-     "symbol": "JBL",
-     "owner": "Hebard Gregory B",
-     "role": "officer",
-     "code": "S",
-     "shares": 5231.0,
-     "price": 311.1301,
-     "date": "2026-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/898293/000122520826009824/doc4.xml",
-     "sha256": "6a7a61fe264c",
-     "plan": false
-    },
-    {
-     "accepted": "2026-12-21T21:08:50.000Z",
-     "company": "Jabil",
-     "symbol": "JBL",
-     "owner": "McKay Francis",
-     "role": "officer",
-     "code": "S",
-     "shares": 9714.0,
-     "price": 311.2601,
-     "date": "2026-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/898293/000122520826009823/doc4.xml",
-     "sha256": "46e6c3d1b067",
-     "plan": false
-    },
-    {
-     "accepted": "2026-12-21T21:06:24.000Z",
-     "company": "Qualcomm",
-     "symbol": "QCOM",
-     "owner": "Palkhiwala Akash J.",
-     "role": "officer",
-     "code": "S",
-     "shares": 233.0,
-     "price": 164.7397,
-     "date": "2026-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000148/edgardoc.xml",
-     "sha256": "c13378a28294",
+     "shares": 2160.0,
+     "price": 227.8974,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/edgardoc.xml",
+     "sha256": "73625223de4f",
      "plan": true
     },
     {
-     "accepted": "2026-12-21T21:06:24.000Z",
-     "company": "Qualcomm",
-     "symbol": "QCOM",
-     "owner": "Palkhiwala Akash J.",
+     "accepted": "2026-12-24T00:04:36.000Z",
+     "company": "Arista Networks",
+     "symbol": "ANET",
+     "owner": "Duda Kenneth",
+     "role": "director, officer",
+     "code": "S",
+     "shares": 4858.0,
+     "price": 228.7905,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/edgardoc.xml",
+     "sha256": "73625223de4f",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-24T00:04:36.000Z",
+     "company": "Arista Networks",
+     "symbol": "ANET",
+     "owner": "Duda Kenneth",
+     "role": "director, officer",
+     "code": "S",
+     "shares": 2462.0,
+     "price": 229.8591,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/edgardoc.xml",
+     "sha256": "73625223de4f",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-24T00:04:36.000Z",
+     "company": "Arista Networks",
+     "symbol": "ANET",
+     "owner": "Duda Kenneth",
+     "role": "director, officer",
+     "code": "S",
+     "shares": 6757.0,
+     "price": 230.8836,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/edgardoc.xml",
+     "sha256": "73625223de4f",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-24T00:04:36.000Z",
+     "company": "Arista Networks",
+     "symbol": "ANET",
+     "owner": "Duda Kenneth",
+     "role": "director, officer",
+     "code": "S",
+     "shares": 1096.0,
+     "price": 231.4303,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/edgardoc.xml",
+     "sha256": "73625223de4f",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-24T00:04:36.000Z",
+     "company": "Arista Networks",
+     "symbol": "ANET",
+     "owner": "Duda Kenneth",
+     "role": "director, officer",
+     "code": "S",
+     "shares": 1993.0,
+     "price": 227.8974,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/edgardoc.xml",
+     "sha256": "73625223de4f",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-24T00:04:36.000Z",
+     "company": "Arista Networks",
+     "symbol": "ANET",
+     "owner": "Duda Kenneth",
+     "role": "director, officer",
+     "code": "S",
+     "shares": 4484.0,
+     "price": 228.7905,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/edgardoc.xml",
+     "sha256": "73625223de4f",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-24T00:04:36.000Z",
+     "company": "Arista Networks",
+     "symbol": "ANET",
+     "owner": "Duda Kenneth",
+     "role": "director, officer",
+     "code": "S",
+     "shares": 2272.0,
+     "price": 229.8591,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/edgardoc.xml",
+     "sha256": "73625223de4f",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-24T00:04:36.000Z",
+     "company": "Arista Networks",
+     "symbol": "ANET",
+     "owner": "Duda Kenneth",
+     "role": "director, officer",
+     "code": "S",
+     "shares": 6239.0,
+     "price": 230.8836,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/edgardoc.xml",
+     "sha256": "73625223de4f",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-24T00:04:36.000Z",
+     "company": "Arista Networks",
+     "symbol": "ANET",
+     "owner": "Duda Kenneth",
+     "role": "director, officer",
+     "code": "S",
+     "shares": 1012.0,
+     "price": 231.4303,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/edgardoc.xml",
+     "sha256": "73625223de4f",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-24T00:04:36.000Z",
+     "company": "Arista Networks",
+     "symbol": "ANET",
+     "owner": "Duda Kenneth",
+     "role": "director, officer",
+     "code": "S",
+     "shares": 1246.0,
+     "price": 227.8974,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/edgardoc.xml",
+     "sha256": "73625223de4f",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-24T00:04:36.000Z",
+     "company": "Arista Networks",
+     "symbol": "ANET",
+     "owner": "Duda Kenneth",
+     "role": "director, officer",
+     "code": "S",
+     "shares": 2802.0,
+     "price": 228.7905,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/edgardoc.xml",
+     "sha256": "73625223de4f",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-24T00:04:36.000Z",
+     "company": "Arista Networks",
+     "symbol": "ANET",
+     "owner": "Duda Kenneth",
+     "role": "director, officer",
+     "code": "S",
+     "shares": 1420.0,
+     "price": 229.8591,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/edgardoc.xml",
+     "sha256": "73625223de4f",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-24T00:04:36.000Z",
+     "company": "Arista Networks",
+     "symbol": "ANET",
+     "owner": "Duda Kenneth",
+     "role": "director, officer",
+     "code": "S",
+     "shares": 3900.0,
+     "price": 230.8836,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/edgardoc.xml",
+     "sha256": "73625223de4f",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-24T00:04:36.000Z",
+     "company": "Arista Networks",
+     "symbol": "ANET",
+     "owner": "Duda Kenneth",
+     "role": "director, officer",
+     "code": "S",
+     "shares": 632.0,
+     "price": 231.4303,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/edgardoc.xml",
+     "sha256": "73625223de4f",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-24T00:03:09.000Z",
+     "company": "Broadcom",
+     "symbol": "AVGO",
+     "owner": "O'Toole Amie Thuener",
      "role": "officer",
      "code": "S",
-     "shares": 303.0,
-     "price": 165.7344,
-     "date": "2026-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000148/edgardoc.xml",
-     "sha256": "c13378a28294",
+     "shares": 787.0,
+     "price": 394.19,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000104/wk-form4_1798070586.xml",
+     "sha256": "ed0526bff20d",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-23T23:49:21.000Z",
+     "company": "Micron Technology",
+     "symbol": "MU",
+     "owner": "Wright MaryAnn",
+     "role": "director",
+     "code": "S",
+     "shares": 2000.0,
+     "price": 798.96,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/primarydocument.xml",
+     "sha256": "8840b816b7f7",
+     "plan": false
+    },
+    {
+     "accepted": "2026-12-23T23:49:21.000Z",
+     "company": "Micron Technology",
+     "symbol": "MU",
+     "owner": "Wright MaryAnn",
+     "role": "director",
+     "code": "S",
+     "shares": 1500.0,
+     "price": 776.51,
+     "date": "2026-12-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/primarydocument.xml",
+     "sha256": "8840b816b7f7",
+     "plan": false
+    },
+    {
+     "accepted": "2026-12-23T23:49:21.000Z",
+     "company": "Micron Technology",
+     "symbol": "MU",
+     "owner": "Wright MaryAnn",
+     "role": "director",
+     "code": "S",
+     "shares": 1500.0,
+     "price": 769.0,
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/primarydocument.xml",
+     "sha256": "8840b816b7f7",
+     "plan": false
+    },
+    {
+     "accepted": "2026-12-23T23:37:39.000Z",
+     "company": "Meta",
+     "symbol": "META",
+     "owner": "Olivan Javier",
+     "role": "officer",
+     "code": "S",
+     "shares": 837.0,
+     "price": 725.0,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/ownership.xml",
+     "sha256": "a232da186f99",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-23T23:37:39.000Z",
+     "company": "Meta",
+     "symbol": "META",
+     "owner": "Olivan Javier",
+     "role": "officer",
+     "code": "S",
+     "shares": 82.0,
+     "price": 725.0,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/ownership.xml",
+     "sha256": "a232da186f99",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-23T23:37:39.000Z",
+     "company": "Meta",
+     "symbol": "META",
+     "owner": "Olivan Javier",
+     "role": "officer",
+     "code": "S",
+     "shares": 57.0,
+     "price": 725.0,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/ownership.xml",
+     "sha256": "a232da186f99",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-23T23:37:39.000Z",
+     "company": "Meta",
+     "symbol": "META",
+     "owner": "Olivan Javier",
+     "role": "officer",
+     "code": "S",
+     "shares": 82.0,
+     "price": 725.0,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/ownership.xml",
+     "sha256": "a232da186f99",
+     "plan": true
+    },
+    {
+     "accepted": "2026-12-23T23:37:39.000Z",
+     "company": "Meta",
+     "symbol": "META",
+     "owner": "Olivan Javier",
+     "role": "officer",
+     "code": "S",
+     "shares": 408.0,
+     "price": 725.0,
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/ownership.xml",
+     "sha256": "a232da186f99",
      "plan": true
     }
    ],
-   "last_record": "2026-12-22T22:31:47.000Z",
+   "last_record": "2026-12-24T02:27:24.000Z",
    "status": "green"
   },
   {
@@ -460,12 +460,12 @@
    "home": "https://www.sec.gov/edgar/search/",
    "run": {
     "ok": true,
-    "backfill_to": "2026-11-23",
-    "index_days": 2,
-    "d_filings_scanned": 200,
-    "matched": 0,
-    "rows_added": 0,
-    "ran": "2026-12-23T19:06:00Z"
+    "backfill_to": "2026-09-28",
+    "index_days": 41,
+    "d_filings_scanned": 3817,
+    "matched": 1,
+    "rows_added": 1,
+    "ran": "2026-12-24T03:24:51Z"
    },
    "checks": [
     {
@@ -489,20 +489,43 @@
     {
      "name": "Form D amount agrees with the Atlas round (within 25%)",
      "passed": 0,
-     "total": 0,
-     "rate": null,
+     "total": 1,
+     "rate": 0.0,
      "what": "Cross-check of a news-sourced round size against the company's own filing. A mismatch can be a different round or tranche, so it is a flag for review, not an error.",
-     "examples": [],
+     "examples": [
+      "https://www.sec.gov/Archives/edgar/data/2149195/000095010326016191/primary_doc.xml"
+     ],
      "kind": "flag"
     }
    ],
    "facts": {
-    "filings": 0,
-    "companies": 0
+    "filings": 1,
+    "companies": 1
    },
-   "compared": [],
-   "sample": [],
-   "status": "amber"
+   "compared": [
+    {
+     "company": "FuriosaAI",
+     "atlas": 620000000.0,
+     "form_d": 29765855.0,
+     "ratio": 0.05,
+     "url": "https://www.sec.gov/Archives/edgar/data/2149195/000095010326016191/primary_doc.xml"
+    }
+   ],
+   "sample": [
+    {
+     "filed": "2026-10-27",
+     "company": "FuriosaAI",
+     "form": "D/A",
+     "offering": "Indefinite",
+     "sold": 29765855.0,
+     "investors": 5.0,
+     "first_sale": "",
+     "industry": "Other Technology",
+     "url": "https://www.sec.gov/Archives/edgar/data/2149195/000095010326016191/primary_doc.xml",
+     "sha256": "7fe4668b97ba"
+    }
+   ],
+   "status": "red"
   },
   {
    "key": "finra",
@@ -512,15 +535,15 @@
    "home": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
    "run": {
     "ok": true,
-    "days": 20,
-    "last": "2026-12-22",
-    "ran": "2026-12-23T19:07:40Z"
+    "days": 21,
+    "last": "2026-12-23",
+    "ran": "2026-12-24T03:26:32Z"
    },
    "checks": [
     {
      "name": "File published for each weekday",
-     "passed": 18,
-     "total": 18,
+     "passed": 19,
+     "total": 19,
      "rate": 1.0,
      "what": "A missing weekday is either a market holiday or a gap. FINRA posts by 6pm ET.",
      "examples": [],
@@ -528,8 +551,8 @@
     },
     {
      "name": "Header is the documented format",
-     "passed": 18,
-     "total": 18,
+     "passed": 19,
+     "total": 19,
      "rate": 1.0,
      "what": "Date | Symbol | ShortVolume | ShortExemptVolume | TotalVolume | Market.",
      "examples": [],
@@ -537,8 +560,8 @@
     },
     {
      "name": "Short volume never above total volume",
-     "passed": 18,
-     "total": 18,
+     "passed": 19,
+     "total": 19,
      "rate": 1.0,
      "what": "Checked on every row of every file.",
      "examples": [],
@@ -546,8 +569,8 @@
     },
     {
      "name": "Exempt short volume never above short volume",
-     "passed": 18,
-     "total": 18,
+     "passed": 19,
+     "total": 19,
      "rate": 1.0,
      "what": "Checked on every row of every file.",
      "examples": [],
@@ -555,8 +578,8 @@
     },
     {
      "name": "Every row carries the file date",
-     "passed": 18,
-     "total": 18,
+     "passed": 19,
+     "total": 19,
      "rate": 1.0,
      "what": "Rows dated on another day would mean a stale or mixed file.",
      "examples": [],
@@ -564,8 +587,8 @@
     },
     {
      "name": "No duplicate symbols",
-     "passed": 18,
-     "total": 18,
+     "passed": 19,
+     "total": 19,
      "rate": 1.0,
      "what": "Each symbol appears once per file.",
      "examples": [],
@@ -573,8 +596,8 @@
     }
    ],
    "facts": {
-    "days": 18,
-    "updated_files": 0
+    "days": 19,
+    "updated_files": 1
    },
    "series": [
     {
@@ -918,6 +941,25 @@
      "changed": false,
      "sha256": "7d4d4a0451f1",
      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261222.txt"
+    },
+    {
+     "date": "2026-12-23",
+     "all": 0.4623,
+     "atlas": 0.4684,
+     "seg": {
+      "machines": 0.5287,
+      "compute": 0.4638,
+      "materials": 0.5729,
+      "semis": 0.4133,
+      "ecosystem": 0.4323,
+      "energy": 0.5335
+     },
+     "rows": 12325,
+     "covered": 70,
+     "expected": 70,
+     "changed": true,
+     "sha256": "491c5d44b4c2",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261223.txt"
     }
    ],
    "note": "Off-exchange trades only, not consolidated with exchange volume, and not the same as short interest.",
@@ -931,16 +973,16 @@
    "home": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
    "run": {
     "ok": true,
-    "rows": 244,
-    "values_added": 0,
-    "fred": 16227,
-    "ran": "2026-12-23T19:07:41Z"
+    "rows": 245,
+    "values_added": 14,
+    "fred": 16228,
+    "ran": "2026-12-24T03:26:33Z"
    },
    "checks": [
     {
      "name": "Yields in a plausible range (0 to 20%)",
-     "passed": 3416,
-     "total": 3416,
+     "passed": 3430,
+     "total": 3430,
      "rate": 1.0,
      "what": "Guards against unit or parsing errors.",
      "examples": [],
@@ -948,8 +990,8 @@
     },
     {
      "name": "Published dates are weekdays",
-     "passed": 244,
-     "total": 244,
+     "passed": 245,
+     "total": 245,
      "rate": 1.0,
      "what": "Treasury publishes the curve on business days only.",
      "examples": [],
@@ -957,8 +999,8 @@
     },
     {
      "name": "10-year matches FRED DGS10",
-     "passed": 243,
-     "total": 243,
+     "passed": 244,
+     "total": 244,
      "rate": 1.0,
      "what": "FRED re-publishes the Treasury 10-year constant maturity yield, so the two must agree to the basis point.",
      "examples": [],
@@ -966,69 +1008,69 @@
     }
    ],
    "facts": {
-    "dates": 244,
-    "values": 3416,
+    "dates": 245,
+    "values": 3430,
     "revisions": 0,
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-    "sha256": "cb07093bf4dc"
+    "sha256": "5d8af37f48db"
    },
    "curve": [
     {
      "tenor": "1 Mo",
-     "value": 4.34
+     "value": 4.35
     },
     {
      "tenor": "1.5 Month",
-     "value": 4.41
+     "value": 4.42
     },
     {
      "tenor": "2 Mo",
-     "value": 4.45
+     "value": 4.46
     },
     {
      "tenor": "3 Mo",
-     "value": 4.45
+     "value": 4.46
     },
     {
      "tenor": "4 Mo",
-     "value": 4.55
+     "value": 4.57
     },
     {
      "tenor": "6 Mo",
-     "value": 4.65
+     "value": 4.66
     },
     {
      "tenor": "1 Yr",
-     "value": 4.74
+     "value": 4.75
     },
     {
      "tenor": "2 Yr",
-     "value": 4.85
-    },
-    {
-     "tenor": "3 Yr",
-     "value": 4.85
-    },
-    {
-     "tenor": "5 Yr",
      "value": 4.86
     },
     {
+     "tenor": "3 Yr",
+     "value": 4.86
+    },
+    {
+     "tenor": "5 Yr",
+     "value": 4.87
+    },
+    {
      "tenor": "7 Yr",
-     "value": 4.92
+     "value": 4.93
     },
     {
      "tenor": "10 Yr",
-     "value": 5.02
+     "value": 5.03
     },
     {
      "tenor": "20 Yr",
-     "value": 5.44
+     "value": 5.45
     },
     {
      "tenor": "30 Yr",
-     "value": 5.41
+     "value": 5.42
     }
    ],
    "status": "green"

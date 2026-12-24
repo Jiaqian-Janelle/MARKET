@@ -73,3 +73,12 @@ Use `"image": null` when there is none. Keep each file under 200 KB.
 2. Commit "data: robot market cards <date>" and push to main.
 3. Short reply in Chinese: companies per segment (listed vs startup), the share source used per segment, 3 to 5 key
    findings with URLs, what is still missing, tokens used.
+
+## Image pass 2 (more photos, cheap)
+1. `python3 research/robot_market/find_images.py` searches Wikimedia Commons for every company without an image and
+   writes up to 3 freely licensed candidates each to research/robot_market/image_candidates.json. No tokens used.
+2. For each company with candidates, look at the thumbnails (Read the thumb URL or open the file page) and accept only
+   one that clearly shows that company's robot: `python3 research/robot_market/find_images.py --accept "<company>" <n>`.
+   Reject look-alikes, logos, trade-show crowds and other companies' robots.
+3. For the rest, check the company's press or media kit page as in the Images section above.
+4. Run validate.py, commit "data: robot images <date>", push. Report how many companies now have a photo.

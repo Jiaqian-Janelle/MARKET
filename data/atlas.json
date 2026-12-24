@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-24",
 "audit_as_of": "2026-12-23T23:53:55Z",
-"refreshed": "2026-12-24T02:10:38Z",
+"refreshed": "2026-12-24T03:40:42Z",
 "reviewed": "2026-12-06",
-"events": 673,
+"events": 674,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -1384,6 +1384,16 @@
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
+]
+},
+{
+"t": "Agility Robotics, Inc. filed SEC Form SCHEDULE 13D/A",
+"u": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026132672/0001213900-26-132672-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-24",
+"k": "stake",
+"c": [
+"c-agility-robotics"
 ]
 },
 {
@@ -3276,16 +3286,6 @@
 "k": "funding",
 "c": [
 "c-physical-intelligence"
-]
-},
-{
-"t": "ICON PLC filed SEC Form 6-K",
-"u": "https://www.sec.gov/Archives/edgar/data/1060955/000162828026080459/0001628280-26-080459-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-18",
-"k": "filing",
-"c": [
-"c-icon"
 ]
 },
 {
@@ -29479,6 +29479,16 @@
 "region": "us",
 "news": [
 {
+"t": "Agility Robotics, Inc. filed SEC Form SCHEDULE 13D/A",
+"u": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026132672/0001213900-26-132672-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-24",
+"k": "stake",
+"c": [
+"c-agility-robotics"
+]
+},
+{
 "t": "The Top 5 Robotics Stories of 2026",
 "u": "https://spectrum.ieee.org/top-robots-stories-2026",
 "s": "IEEE Spectrum Robotics",
@@ -29553,16 +29563,6 @@
 "c": [
 "c-agility-robotics"
 ]
-},
-{
-"t": "Can Agility Robotics (NASDAQ:AGLT) Sustain a 23.51% Weekly Climb After Its Nasdaq Listing?",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3QzYUFCc2pDX1hVWnpGUGhDSlI0WENVNkUzZXpVenQzM2NNNVhKMXdVZUZtZkNGVlp2a1Q2ZzE2ekkxei1feF80dVdWT1hCT0JXSnBsWWNxNmJLLUVNZDRJY1JxRGJWakwwelMtT0FyRDFOWm4yTktfWmZWWkRkdVQzWkFGQlB4eXRibjVwWEpsMHVaNXltTEcxRFFScmJpNUdqd3BteEdGRnlETUQ1LTdUZ1NrVjhVXzF3?oc=5",
-"s": "Google News",
-"d": "2026-12-15",
-"k": "ipo",
-"c": [
-"c-agility-robotics"
-]
 }
 ],
 "ticker": {
@@ -29573,10 +29573,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 12,
-"n90": 15,
+"n30": 13,
+"n90": 16,
 "deals90": 10,
-"score": 27.05
+"score": 29.05
 }
 },
 {
