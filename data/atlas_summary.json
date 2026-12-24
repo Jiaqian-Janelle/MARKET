@@ -145,20 +145,20 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "465",
+      "v": "471",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
       "v": "353",
-      "pct": 76,
+      "pct": 75,
       "hi": false
      },
      {
       "k": "Chips",
       "v": "171",
-      "pct": 37,
+      "pct": 36,
       "hi": false
      },
      {
@@ -177,6 +177,11 @@
    },
    "foot": [
     {
+     "k": "Defense Drone Maker Quantum Systems Reaches $11B Valuation",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOQTk0NDJFWFdjUEt4R1E5VGdOLXVubHhVMHZlQmc0Rm5FVXVsdjdpWXoyUEd2NVpxb2FEeHhOU29kYnBXQWs1aFhRanpMTWl1Y2Nz?oc=5"
+    },
+    {
      "k": "Agility’s Digit 5 Humanoid Makes Its In-Person Debut at CES 2027…",
      "v": "Listing · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGYUFhWlR1Y1drTlA2M1FSS0dZUUVoRnEyS3JpY2IwRHRLcDNwbnpKNVJYQk5QXzRXVm9BNkJQSmdoRVRKa29kWFlBTzlzSHVoTks0aDhHaVlPRGYwRG9GVzBNWmNOY1VFYjRqal9rQ1pCQTBBRXRQNTFROA?oc=5"
@@ -185,11 +190,6 @@
      "k": "UISEE Files for Hong Kong IPO: Redefining Robotics Beyond Humanoid…",
      "v": "Listing · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3eEo5S09pTlVPdFlWcTZHMUN0alhVUjAzbHlINzQ3Mmg4WEwwVGFUZVJfMmdLaXFjQlhpdlpEMnRJamlsc19pczBtcURDQWlIYkhN?oc=5"
-    },
-    {
-     "k": "Sudu Technology hits $3.5B valuation as CATL deepens embodied-AI bet",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVm5rZ2p1YVlLRGMwc1lwMjF1WXQzVTVHNnNid2drRzZXcl9EUEVDVHlwZ3RUeGs4ay1ROWZyUWowei1ia3NFWHpxVFl5LV9yU2VTMF9iOWQyYzFjMnhvSXhpT0ZSS2NMNmVsVVMwVF94SlFEeUhUekFjdTV2WDdyTlB1ajRJNzZFVzBCNklTbUwxUlZNTVNjcGRCVmlNMXlpMGw4?oc=5"
     }
    ]
   }

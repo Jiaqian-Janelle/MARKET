@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-24",
 "audit_as_of": "2026-12-24T19:17:22Z",
-"refreshed": "2026-12-24T18:00:43Z",
+"refreshed": "2026-12-24T20:57:57Z",
 "reviewed": "2026-12-06",
-"events": 682,
+"events": 684,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,16 @@
 ],
 "feed": [
 {
+"t": "Defense Drone Maker Quantum Systems Reaches $11B Valuation",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOQTk0NDJFWFdjUEt4R1E5VGdOLXVubHhVMHZlQmc0Rm5FVXVsdjdpWXoyUEd2NVpxb2FEeHhOU29kYnBXQWs1aFhRanpMTWl1Y2Nz?oc=5",
+"s": "Google News",
+"d": "2026-12-24",
+"k": "funding",
+"c": [
+"c-quantum-systems"
+]
+},
+{
 "t": "Agility’s Digit 5 Humanoid Makes Its In-Person Debut at CES 2027, Still as a Prototype",
 "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGYUFhWlR1Y1drTlA2M1FSS0dZUUVoRnEyS3JpY2IwRHRLcDNwbnpKNVJYQk5QXzRXVm9BNkJQSmdoRVRKa29kWFlBTzlzSHVoTks0aDhHaVlPRGYwRG9GVzBNWmNOY1VFYjRqal9rQ1pCQTBBRXRQNTFROA?oc=5",
 "s": "Google News",
@@ -1300,6 +1310,16 @@
 "k": "funding",
 "c": [
 "c-catl"
+]
+},
+{
+"t": "AGLT S-1 - Agility Robotics Inc. sec form s-1 ipo registrations",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DWHZ0ZVczV1A4R2NZd0V4OWtpUWtUSGdoTmM2bWxYODdxZV9lTUdoSFVXbXAzaUwyRlAyT2NTalFjUkpib05ZMUU0Qm5CSGpraEx5WFhR?oc=5",
+"s": "Google News",
+"d": "2026-12-24",
+"k": "ipo",
+"c": [
+"c-agility-robotics"
 ]
 },
 {
@@ -3259,27 +3279,6 @@
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
-]
-},
-{
-"t": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro ouster in Venezuela",
-"u": "https://www.wmur.com/article/us-soldier-convicted-wire-fraud-polymarket-bets-maduro-venezuela/74747476",
-"s": "wmur.com",
-"d": "2026-12-19",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Op - Ed : Software vs Bootware",
-"u": "https://www.mining.com/op-ed-software-vs-bootware/",
-"s": "mining.com",
-"d": "2026-12-19",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot",
-"c-nvidia"
 ]
 },
 {
@@ -5980,8 +5979,24 @@
 ],
 "candidates": [
 {
+"t": "Air Force Drone Cell Gets Budget Role, Acquisition Link 'Complicated'",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMWlCbzJieW9QeVozT2xWYmctNEU1aXFzZlBCZENUUU0ycWp5dGwyVGZaNTNWeU1wZkhLRjJWRmdLWTQ2ZDNMa0l6d3I0V0RvMVNOdVdnVk1reUtoV0gyb2EwRUd1X0o3Szlfci16NUd2TWtwYkQwNjRqVk50cjJVaW1fMG56THJPcGgyRHVMdDI4RTdyQWhxU0RMMGk?oc=5",
+"s": "Google News",
+"d": "2026-12-24",
+"k": "ma",
+"c": []
+},
+{
 "t": "BionIT Labs Funding: €6.7M Series A SAFE to Bring Its Bionic Hand to Robots",
 "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GaFp5V0NKeGJTcVBncEVfQ1JIMlphcnVZZzI1N0JzYkcyYWkzQWxsM2VjOXZObkZncWJKZ1p2dmJCcmpfV0tpQ3ZLUEJZN04wdUc4MXhFLVdELVMyVUE?oc=5",
+"s": "Google News",
+"d": "2026-12-24",
+"k": "funding",
+"c": []
+},
+{
+"t": "Physical AI Robotics Startup CMES Robotics Raises USD 22.8M to Expand Dark Factory Business",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YanhvclBvX1d3N3Vodmp6M19aalBKX1VhNXprNVJnQmxUMnlEdDZ6SE5VNTlqVUtkWDBBeC02aWlrMDFGdmtvSjRWTVp1YnBPR2FN?oc=5",
 "s": "Google News",
 "d": "2026-12-24",
 "k": "funding",
@@ -5993,6 +6008,14 @@
 "s": "Google News",
 "d": "2026-12-24",
 "k": "ma",
+"c": []
+},
+{
+"t": "Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQXNleHprc0RicTFGTjJacTRiemFZcjM1RUZsWFpyWmdYVlhxVl9sQmZ2SG5idDFlengxMW1KWnVrUUR6bXFyVFJFQ0dCcXlBOFVWdUZ5YUZFYVZuU2dxWGMxMXhQQ3J6TWFHSC1vb21xbk5oR2JxYllOMVBfcVREcG80TUZrNEFrXzdQVkNVb041RHZIZi16MW95TTB0RjZlV09EVTdqXy1kWEtFY2xZ?oc=5",
+"s": "Google News",
+"d": "2026-12-23",
+"k": "funding",
 "c": []
 },
 {
@@ -6273,30 +6296,6 @@
 "s": "Google News",
 "d": "2026-12-18",
 "k": "ipo",
-"c": []
-},
-{
-"t": "China Buys an Army of UVD Robots to fight Coronavirus Infection",
-"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWFltRVpia3UzUU9ldTBLczJ4OGZFbURkNjZ2MVdYU3FCRWxNQ2UxWUtpRVdubUdOTHRoNW85a2tYbURHN2RjRjFpRHhsX1dVQklKWlhINDZPcmxSNEIwVDhUQUt1LV9ZZmF1M0M0b3Y2T3Z1MEVGR09FSkNQY1BNaUFTVElkWXNpT1gtZ0RhdFBJb0hxd1VCSFlXSQ?oc=5",
-"s": "Google News",
-"d": "2026-12-17",
-"k": "ma",
-"c": []
-},
-{
-"t": "Persim Labs Raises $12M to Train Robots on Human Video",
-"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZk1MWXFvenhicVRnUGx6QTBXUndJMmdpeGNqamF6MEJmeXN3aWhmc1RYRE01a1dyczNxT2VjUGNxYXF4em1zb3VYV3hFdGFwNFhTTnhoWVZ6Y3pHZG5RbzdNQW5NMEpmMFkxMjA1YVZPZ1JwZUhBQnpnV2J6TDlTazlEQnM?oc=5",
-"s": "Google News",
-"d": "2026-12-17",
-"k": "funding",
-"c": []
-},
-{
-"t": "Persim Labs Raises $12M in Seed Funding to Train Robots Using Human Videos and Simulation",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3djOWVxM2RBVzlzaHFSaGxSdTBHMmtsSzU2cTdrZHVqMWx3Ni1EaTZ5SUVHU1NTUHBKeHZzLUx3WHNMUkNxSHNWWklpZ05nNDZ4cG56VEJUYTBJdG8tZkctSkt2U1VOVDNTb0V4VFM3bHRIUndtZF9hdVdHb1FXWDUzMjZnbUhBWE9ucS1RNHFIZUdYek92ajJTQnBhTGpxZmVZSV9WWG05OU9nZ2VUUElBMWEyeGZxQUhNM21kTF81Vktv?oc=5",
-"s": "Google News",
-"d": "2026-12-17",
-"k": "funding",
 "c": []
 }
 ],
@@ -29461,6 +29460,16 @@
 "region": "us",
 "news": [
 {
+"t": "AGLT S-1 - Agility Robotics Inc. sec form s-1 ipo registrations",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DWHZ0ZVczV1A4R2NZd0V4OWtpUWtUSGdoTmM2bWxYODdxZV9lTUdoSFVXbXAzaUwyRlAyT2NTalFjUkpib05ZMUU0Qm5CSGpraEx5WFhR?oc=5",
+"s": "Google News",
+"d": "2026-12-24",
+"k": "ipo",
+"c": [
+"c-agility-robotics"
+]
+},
+{
 "t": "Agility Robotics, Inc. filed SEC Form SCHEDULE 13D/A",
 "u": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026132672/0001213900-26-132672-index.htm",
 "s": "SEC EDGAR",
@@ -29535,16 +29544,6 @@
 "c": [
 "c-agility-robotics"
 ]
-},
-{
-"t": "What Lifted Agility Robotics (NASDAQ:AGLT) by 23.51% in a Single Week After Its Debut?",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMFdNVWR0bUdhbVFJbGRISW1uNUdwdXUyN2JJMXpQVm9ZdkpkNGxuTHZ6eURMcFVmaFFuQi1zbFdDc3FPZFlINTMzWmQxTDRpdTdaWl9Sdk81QVVqa0FfU1I0c1ZaX014amk2aEczQU5ldnBobUpaZ3ZFZXY4SW01YU4wTVFmb05aSnBtdWxleE5SVzBUV1JFdGxCZmd2OFZEajFZTVFfUTZPdVFXSEQtd0lSWkZyNVBHZnNV?oc=5",
-"s": "Google News",
-"d": "2026-12-15",
-"k": "ipo",
-"c": [
-"c-agility-robotics"
-]
 }
 ],
 "ticker": {
@@ -29555,10 +29554,10 @@
 "val_usd": null,
 "round_ym": "2026-11",
 "activity": {
-"n30": 13,
-"n90": 16,
-"deals90": 10,
-"score": 29.05
+"n30": 14,
+"n90": 17,
+"deals90": 11,
+"score": 32.05
 }
 },
 {
@@ -64467,6 +64466,16 @@
 "founded": 2015,
 "news": [
 {
+"t": "Defense Drone Maker Quantum Systems Reaches $11B Valuation",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOQTk0NDJFWFdjUEt4R1E5VGdOLXVubHhVMHZlQmc0Rm5FVXVsdjdpWXoyUEd2NVpxb2FEeHhOU29kYnBXQWs1aFhRanpMTWl1Y2Nz?oc=5",
+"s": "Google News",
+"d": "2026-12-24",
+"k": "funding",
+"c": [
+"c-quantum-systems"
+]
+},
+{
 "t": "Quantum Systems Wins $11 Billion Valuation Weeks After Hack Idled Its German Military Drones",
 "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc2Y4ZU9XMUpSZ1BSN3N0ZUZLUzVlOFZLcnROUlowNWppcDZTWklGVXVsQkFXcTdDaWRQeXNpek9zSWdfVkQzUUdKaXY2S0FyQ0poQk45aTRPWHk3NENqeEw0N0JueGJiWURjNmZrOFY5NkJudlFkRWwyUm14QkNHTWl6bDdScmQ0a0xkRHZQbFVBdkJWZXVVNGZjMm4zejA3cFBvOWg5Wm1NbTZWR0cxZUVENklwbTRNejF4MnQyM192eElxR3BvT3lpVmxiTzNVMWRuMk1IUFkzeFA0dHlV?oc=5",
 "s": "Google News",
@@ -64520,10 +64529,10 @@
 "val_usd": 8000000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 5,
-"n90": 5,
-"deals90": 5,
-"score": 14.39
+"n30": 6,
+"n90": 6,
+"deals90": 6,
+"score": 17.39
 }
 },
 {
