@@ -145,19 +145,19 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "456",
+      "v": "465",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
       "v": "353",
-      "pct": 78,
+      "pct": 76,
       "hi": false
      },
      {
       "k": "Chips",
-      "v": "167",
+      "v": "171",
       "pct": 37,
       "hi": false
      },
@@ -169,27 +169,27 @@
      },
      {
       "k": "Energy",
-      "v": "15",
-      "pct": 3,
+      "v": "18",
+      "pct": 4,
       "hi": false
      }
     ]
    },
    "foot": [
     {
-     "k": "Foxconn pushes into semi-humanoid robots, backed by subsidiary…",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWDYzWXdXMXh0aFN2NklPcDhiMV8wQlJYYlJpSmpjUDFnWThIQk12UjVJb1U4LXRlTm9jWUR5OU5WUFd2aXc0S1ZPYTVPTHJ1S1dyLWtqYzVHT29NOXEteVN4UEZFMW1jeDlmdGFnWHd4U1BJXzJUNlFfWW1LMjZkc29ib3FqUTUtb0hkT05rLU5RQmI5V2hIRw?oc=5"
+     "k": "Agility’s Digit 5 Humanoid Makes Its In-Person Debut at CES 2027…",
+     "v": "Listing · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGYUFhWlR1Y1drTlA2M1FSS0dZUUVoRnEyS3JpY2IwRHRLcDNwbnpKNVJYQk5QXzRXVm9BNkJQSmdoRVRKa29kWFlBTzlzSHVoTks0aDhHaVlPRGYwRG9GVzBNWmNOY1VFYjRqal9rQ1pCQTBBRXRQNTFROA?oc=5"
     },
     {
-     "k": "Mujin Raises $168M to Scale Its Robot Operating System",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KNzNRWGREd01fTGY2UUJTcUdWcG1CN3plcUMxb2VoQWRGTHk2WkhyQVhLalNyMUhaUVI0UjZiR19Nc3V4V3JnUENtay1xQmVQREtZ?oc=5"
+     "k": "UISEE Files for Hong Kong IPO: Redefining Robotics Beyond Humanoid…",
+     "v": "Listing · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3eEo5S09pTlVPdFlWcTZHMUN0alhVUjAzbHlINzQ3Mmg4WEwwVGFUZVJfMmdLaXFjQlhpdlpEMnRJamlsc19pczBtcURDQWlIYkhN?oc=5"
     },
     {
-     "k": "Quantum Systems Wins $11 Billion Valuation Weeks After Hack Idled Its…",
+     "k": "Sudu Technology hits $3.5B valuation as CATL deepens embodied-AI bet",
      "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc2Y4ZU9XMUpSZ1BSN3N0ZUZLUzVlOFZLcnROUlowNWppcDZTWklGVXVsQkFXcTdDaWRQeXNpek9zSWdfVkQzUUdKaXY2S0FyQ0poQk45aTRPWHk3NENqeEw0N0JueGJiWURjNmZrOFY5NkJudlFkRWwyUm14QkNHTWl6bDdScmQ0a0xkRHZQbFVBdkJWZXVVNGZjMm4zejA3cFBvOWg5Wm1NbTZWR0cxZUVENklwbTRNejF4MnQyM192eElxR3BvT3lpVmxiTzNVMWRuMk1IUFkzeFA0dHlV?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVm5rZ2p1YVlLRGMwc1lwMjF1WXQzVTVHNnNid2drRzZXcl9EUEVDVHlwZ3RUeGs4ay1ROWZyUWowei1ia3NFWHpxVFl5LV9yU2VTMF9iOWQyYzFjMnhvSXhpT0ZSS2NMNmVsVVMwVF94SlFEeUhUekFjdTV2WDdyTlB1ajRJNzZFVzBCNklTbUwxUlZNTVNjcGRCVmlNMXlpMGw4?oc=5"
     }
    ]
   }

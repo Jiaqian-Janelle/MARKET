@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-24",
 "audit_as_of": "2026-12-23T23:53:55Z",
-"refreshed": "2026-12-24T03:40:42Z",
+"refreshed": "2026-12-24T18:00:43Z",
 "reviewed": "2026-12-06",
-"events": 674,
+"events": 682,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,46 @@
 ],
 "feed": [
 {
+"t": "Agility’s Digit 5 Humanoid Makes Its In-Person Debut at CES 2027, Still as a Prototype",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGYUFhWlR1Y1drTlA2M1FSS0dZUUVoRnEyS3JpY2IwRHRLcDNwbnpKNVJYQk5QXzRXVm9BNkJQSmdoRVRKa29kWFlBTzlzSHVoTks0aDhHaVlPRGYwRG9GVzBNWmNOY1VFYjRqal9rQ1pCQTBBRXRQNTFROA?oc=5",
+"s": "Google News",
+"d": "2026-12-24",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Humanoid Robots Take a Step Back From Legs",
+"u": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-24",
+"k": "news",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "UISEE Files for Hong Kong IPO: Redefining Robotics Beyond Humanoid Designs",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3eEo5S09pTlVPdFlWcTZHMUN0alhVUjAzbHlINzQ3Mmg4WEwwVGFUZVJfMmdLaXFjQlhpdlpEMnRJamlsc19pczBtcURDQWlIYkhN?oc=5",
+"s": "Google News",
+"d": "2026-12-24",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Sudu Technology hits $3.5B valuation as CATL deepens embodied-AI bet",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVm5rZ2p1YVlLRGMwc1lwMjF1WXQzVTVHNnNid2drRzZXcl9EUEVDVHlwZ3RUeGs4ay1ROWZyUWowei1ia3NFWHpxVFl5LV9yU2VTMF9iOWQyYzFjMnhvSXhpT0ZSS2NMNmVsVVMwVF94SlFEeUhUekFjdTV2WDdyTlB1ajRJNzZFVzBCNklTbUwxUlZNTVNjcGRCVmlNMXlpMGw4?oc=5",
+"s": "Google News",
+"d": "2026-12-24",
+"k": "funding",
+"c": [
+"c-catl"
+]
+},
+{
 "t": "Foxconn pushes into semi-humanoid robots, backed by subsidiary Pan-International, partner Nvidia",
 "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWDYzWXdXMXh0aFN2NklPcDhiMV8wQlJYYlJpSmpjUDFnWThIQk12UjVJb1U4LXRlTm9jWUR5OU5WUFd2aXc0S1ZPYTVPTHJ1S1dyLWtqYzVHT29NOXEteVN4UEZFMW1jeDlmdGFnWHd4U1BJXzJUNlFfWW1LMjZkc29ib3FqUTUtb0hkT05rLU5RQmI5V2hIRw?oc=5",
 "s": "Google News",
@@ -1467,6 +1507,16 @@
 ]
 },
 {
+"t": "Trump Gamble On Nvidia Becoming Deadly Serious After US Chips Reportedly Found In Iranian Drones",
+"u": "https://dailycaller.com/2026/12/23/iran-drones-american-chips-nvidia-middle-east-trump-lutnick-china/",
+"s": "dailycaller.com",
+"d": "2026-12-23",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
 "t": "Financial institutions issue new guidance on AI agents",
 "u": "https://www.kmbc.com/article/financial-institutions-issue-new-guidance-on-ai-agents/74783995",
 "s": "kmbc.com",
@@ -1621,6 +1671,26 @@
 ]
 },
 {
+"t": "MICRON TECHNOLOGY INC filed SEC Form SCHEDULE 13G",
+"u": "https://www.sec.gov/Archives/edgar/data/723125/000110465926140573/0001104659-26-140573-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-23",
+"k": "stake",
+"c": [
+"c-micron-technology"
+]
+},
+{
+"t": "Credo Technology Group Holding Ltd filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026081123/0001628280-26-081123-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-23",
+"k": "filing",
+"c": [
+"c-credo-technology"
+]
+},
+{
 "t": "Agility Robotics surges after Morgan Stanley humanoid robot listing",
 "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPck9uUl9TZTMyZGRWTnMyVlEwM2hXS0FrY2ktdG1sU0JBUkVyd0REcjRXMG01Y1RyeGNQTFV5ckhJQjBwRUNINFNCMWRuNUpQVE91Q3dUTXhLNGVYcktYcUV2amRQN1ZxcEc1Rm5URWh2akM0dGZmRGxCVTZaOW1UTzhKYVhBbHNxVU13NlpvcERJbC12dWNGcjBlbW9vNGNPRnEtc0pUMElpQQ?oc=5",
 "s": "Google News",
@@ -1719,6 +1789,16 @@
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
+]
+},
+{
+"t": "3 AI Chip Stocks to Buy in December and Hold for 10 Years",
+"u": "https://www.fool.com/investing/2026/12/22/artificial-intelligence-ai-chip-stocks-buy-december-hold-for-10-years/?source=iedfolrf0000001",
+"s": "fool.com",
+"d": "2026-12-22",
+"k": "news",
+"c": [
+"c-nvidia"
 ]
 },
 {
@@ -3200,91 +3280,6 @@
 "c": [
 "c-hugging-face-lerobot",
 "c-nvidia"
-]
-},
-{
-"t": "Chinese humanoid developer ROBOTERA raises over $200M",
-"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXEtU2gwQTZUZXJVNkVuZWR3QnFTMm1maWg0ZkhWQVFFZm1PRHhTSjk0RGVINDEyNFZua1BvaVNuM2hwS2FOcWhES1BwMzkwTG1oRTcyQnNOTnpFSXNtYWR1d3dXVzFyVV9jWS16cEpjTmE4Nl8tYktaMTQ3bS1HMkF3UUV0TVdMMlVLNQ?oc=5",
-"s": "Google News",
-"d": "2026-12-19",
-"k": "funding",
-"c": [
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Amazon Acquires Fauna Robotics, Gains Sprout Robot",
-"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUJkd185UVdFekVoSG1xTnRRVS1TOVB1OHVZTGQteF9xWHZCZTNDVjRvNlFCZVZDY1N5ZU9FZUVJejNpMXdrTnA1bmhMbXdOSXBVUGxUU3E0dC1IV2Rlc2RxTlRqRHBlRDdiVWIwZE1IMG9sRVJ3NG85a1FBanR1WFRSNUFQSXc4bHk5d1ptX1hEVFplT0NhMzFFN1c?oc=5",
-"s": "Google News",
-"d": "2026-12-18",
-"k": "ma",
-"c": [
-"c-amazon"
-]
-},
-{
-"t": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
-"u": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
-"s": "The Robot Report",
-"d": "2026-12-18",
-"k": "news",
-"c": [
-"c-boston-dynamics"
-]
-},
-{
-"t": "Video Friday: All Terrain Quadruped Rocks Arms",
-"u": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-12-18",
-"k": "news",
-"c": [
-"c-boston-dynamics",
-"c-deep-robotics",
-"c-humanoid-skl-robotics",
-"c-istituto-italiano-di-tecnologia-iit",
-"c-nvidia",
-"c-nvidia-gr00t-isaac"
-]
-},
-{
-"t": "Physical Intelligence Raises $1.5 Billion for a Robot Brain",
-"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mc0FBLS1nd29ocW9FcUJ4dlkwVll3T3pNZUEteVZrdWx0X2MtSkUtUTRaVWdUYWNnSDZCRUU5d0VXRGZvTXdDOUwxNHZtdjhLbFhNMmtnQVhmMW9IM3FSV3ZsVDhkU1VONnluc3VhRjd0UQ?oc=5",
-"s": "Google News",
-"d": "2026-12-18",
-"k": "funding",
-"c": [
-"c-physical-intelligence"
-]
-},
-{
-"t": "Clearpath Robotics Adds $5M in Series C Funding",
-"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ3JsSFFRS0FUSTJ5VndCX3h1Y3ZQNndNREV2c19DcWZXRkQ5THpvMXczMTJ3NTktSXRWUWdjeTM3QUZ0cndJZDBRVEpuNGNwMUdOLUlVa2Rna1pFdU1USHlSR3o0Y2Y4a2pvRmRZX0tWUWs2TWpnMVg2ODFjRzVGUjFselk?oc=5",
-"s": "Google News",
-"d": "2026-12-18",
-"k": "funding",
-"c": [
-"c-clearpath-robotics-otto-motors"
-]
-},
-{
-"t": "KLA CORP filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/0001193125-26-501779-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-18",
-"k": "filing",
-"c": [
-"c-kla"
-]
-},
-{
-"t": "Physical Intelligence Raises $1.5 Billion on Robot AI Prowess",
-"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOUlZejk1X3g3QkRUSXBZUEhKeXJib1BVNVE0dERvdkJDOUJPNEJUTWk0XzhGYlY4c3FkaG1iZHRnR0tzNlRzNDYtbUtPdW1MRmh3X1BobVdqQ01mUEx3VXJnd2tkRW1hcDM4VWNNWTFSLTBJcnE0bXFhNV9SdHBNNk1DSXRud0x5YlFqMVBubWQ3ZkhObHdPcWg5SmlGTnZiZ05N?oc=5",
-"s": "Google News",
-"d": "2026-12-18",
-"k": "funding",
-"c": [
-"c-physical-intelligence"
 ]
 },
 {
@@ -5985,6 +5980,30 @@
 ],
 "candidates": [
 {
+"t": "BionIT Labs Funding: €6.7M Series A SAFE to Bring Its Bionic Hand to Robots",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GaFp5V0NKeGJTcVBncEVfQ1JIMlphcnVZZzI1N0JzYkcyYWkzQWxsM2VjOXZObkZncWJKZ1p2dmJCcmpfV0tpQ3ZLUEJZN04wdUc4MXhFLVdELVMyVUE?oc=5",
+"s": "Google News",
+"d": "2026-12-24",
+"k": "funding",
+"c": []
+},
+{
+"t": "China’s robot takeover",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTTZ5TzBfcy14aTRmbFJRYnlLVlpkTkQ0Q0hKTW9zeEphUVhwVXVTYldMVFdqckFyTkxOQU1NSzl3SEVkWXM1STVNOE1hYnQzajlhR25kN3NQdkYtVnBtTHlUeUpyNzdrSVk2TVdlNm1QTmt2V3JTTHRKMGtTQmZZaGJ0d0Y?oc=5",
+"s": "Google News",
+"d": "2026-12-24",
+"k": "ma",
+"c": []
+},
+{
+"t": "BionIT Labs Raises €6.7M Series A SAFE to Develop Robotic Hands",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVFE4cld5SWdSM0YyV2F1MEM5ZDJ2T1pNTWVVb2ZqRm9tbHNlb0ExazNUdVp6UEl2Q1B0M3A4emVYZVJNQ1pjbGZDeV90ZktrQl93TXhlS2JpcE8tNTFLZnpTTm91S29rZmVXRXpKR0Jra2NfOGc2a1hjQzF2NHRyQTVCMDFtNndtRFh0VQ?oc=5",
+"s": "Google News",
+"d": "2026-12-23",
+"k": "funding",
+"c": []
+},
+{
 "t": "Kraken Robotics Cools Off After Surge of Naval Orders and Acquisition Activity",
 "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOG1TVExMdWZjOTZ0bTg0WXpJdDkwbXA5bGlxMlJGUFBacThVc0g1ZDRQOFgyS2MxdDdxdGN5aXQ1TkwtakpUbUpaOGJBdVl4VGNuZkdKSTNWaW1MaXluQkUxeVM2RzV1VlJ2SjJObkU5cThuWldXdjQ0am54eDlacllhSVdiOElXWHZpaFJiR3ZiOG1Fc2xxZVVVOEFOcTcycXB4eG9VRVZvOUJKVHRkU1g4LUc?oc=5",
 "s": "Google News",
@@ -6275,30 +6294,6 @@
 {
 "t": "Persim Labs Raises $12M in Seed Funding to Train Robots Using Human Videos and Simulation",
 "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3djOWVxM2RBVzlzaHFSaGxSdTBHMmtsSzU2cTdrZHVqMWx3Ni1EaTZ5SUVHU1NTUHBKeHZzLUx3WHNMUkNxSHNWWklpZ05nNDZ4cG56VEJUYTBJdG8tZkctSkt2U1VOVDNTb0V4VFM3bHRIUndtZF9hdVdHb1FXWDUzMjZnbUhBWE9ucS1RNHFIZUdYek92ajJTQnBhTGpxZmVZSV9WWG05OU9nZ2VUUElBMWEyeGZxQUhNM21kTF81Vktv?oc=5",
-"s": "Google News",
-"d": "2026-12-17",
-"k": "funding",
-"c": []
-},
-{
-"t": "12 charged over allegations of using insider info on Samsung acquisition of robotics firm to reap $1.78M",
-"u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWGZCSlZXSkloY0tSWjFVWFVLU0E5M0NXU3F1bzhDX1g5NXEtaWItYUZLOHM0TEhGcHRlOEt1MDhHNkZDVkpLQW1leFpVbmNVdnJYWGJXRjF6R1pjRTF2eDJpaXRDa3dyQUQwMEVSYXRSb2dHUGV6Y3lkb1c5a2Z4MHpFS24tSmwxMXVKWWs1T1JEM2VXTkY1eHczSHByUlNXMld3a0ZfeXFHUWdrV0JELTAxUWE2MXc3b0NNbGd3ZjVSbjAwUzFTRGhZc0hWXzdtb3djYS04alh3My0zd2Y4RlNZWm5CcTJEcTVN?oc=5",
-"s": "Google News",
-"d": "2026-12-17",
-"k": "ma",
-"c": []
-},
-{
-"t": "First Hydrogen Acquires Initial 15% Stake in RoboticsCo",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMzdZTkFVYWx0dTBRX1pLS1lpOWxwUGI5OUk0aDJlZWIwUzVBaUtqNG05STZQN0cwX2I2NW9LUElDNldET1FLbEZuVjQ0bmVhUkJDVHl1c1MyMnJoXzdpdFNjMlRlME81UHFqbzFiOGpjdlVFRnh4S0Z2M1pCeURUQ0lDUWs2djZVTlVkZmFnQzRESGZuWEpLSzhEeUV2RllU?oc=5",
-"s": "Google News",
-"d": "2026-12-17",
-"k": "ma",
-"c": []
-},
-{
-"t": "Robots That Think and Cook: U.S. Startup Valued at 27.8 Trillion Won",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3RKQy1VejhPTldWSk9BaU9vMnpsZlFkQ0pDS19BZC14WlZ2bzRXNkJDNU5ZUXJkOFVXWi1rMENabFFwNkxuNVdUbU1OakZsLWVvYkJkNGJycmpxQ2otdTQxa2FTb2U1LUV0dE5pRmtxcEtxSE05RFpHa2lueEJ4SnFkMUxjcGFNQ1NuY2Z1MjlXUVMtdmlUMTFR?oc=5",
 "s": "Google News",
 "d": "2026-12-17",
 "k": "funding",
@@ -23369,6 +23364,26 @@
 ]
 },
 {
+"t": "Trump Gamble On Nvidia Becoming Deadly Serious After US Chips Reportedly Found In Iranian Drones",
+"u": "https://dailycaller.com/2026/12/23/iran-drones-american-chips-nvidia-middle-east-trump-lutnick-china/",
+"s": "dailycaller.com",
+"d": "2026-12-23",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
+"t": "3 AI Chip Stocks to Buy in December and Hold for 10 Years",
+"u": "https://www.fool.com/investing/2026/12/22/artificial-intelligence-ai-chip-stocks-buy-december-hold-for-10-years/?source=iedfolrf0000001",
+"s": "fool.com",
+"d": "2026-12-22",
+"k": "news",
+"c": [
+"c-nvidia"
+]
+},
+{
 "t": "Op - Ed : Software vs Bootware",
 "u": "https://www.mining.com/op-ed-software-vs-bootware/",
 "s": "mining.com",
@@ -23427,27 +23442,6 @@
 "c": [
 "c-nvidia"
 ]
-},
-{
-"t": "SoftBank and Nvidia lead $500 million funding round for Agile Robots",
-"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13OG1SS3d0NjY1UnJBNlNkTUwwRGpRS2VMUHFHQUhFTThqamJ0UDh0bnF5dGtwdmVObjlNcFJvc3hsQWF0eXNyby1KSklyTjJQVUhmV3RDVWlnTTVybTlDcXROeDJUU3lVY0dmYnNFUFExbmxIaVpyQjdjNGxrUQ?oc=5",
-"s": "Google News",
-"d": "2026-12-10",
-"k": "funding",
-"c": [
-"c-agile-robots",
-"c-nvidia"
-]
-},
-{
-"t": "NVIDIA CORP filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-09",
-"k": "filing",
-"c": [
-"c-nvidia"
-]
 }
 ],
 "ticker": {
@@ -23458,10 +23452,10 @@
 "val_usd": null,
 "round_ym": "2025-08",
 "activity": {
-"n30": 20,
-"n90": 30,
+"n30": 22,
+"n90": 32,
 "deals90": 12,
-"score": 33.02
+"score": 34.95
 }
 },
 {
@@ -44477,7 +44471,18 @@
 "region": "cn",
 "founders": [],
 "founded": 2011,
-"news": [],
+"news": [
+{
+"t": "Sudu Technology hits $3.5B valuation as CATL deepens embodied-AI bet",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVm5rZ2p1YVlLRGMwc1lwMjF1WXQzVTVHNnNid2drRzZXcl9EUEVDVHlwZ3RUeGs4ay1ROWZyUWowei1ia3NFWHpxVFl5LV9yU2VTMF9iOWQyYzFjMnhvSXhpT0ZSS2NMNmVsVVMwVF94SlFEeUhUekFjdTV2WDdyTlB1ajRJNzZFVzBCNklTbUwxUlZNTVNjcGRCVmlNMXlpMGw4?oc=5",
+"s": "Google News",
+"d": "2026-12-24",
+"k": "funding",
+"c": [
+"c-catl"
+]
+}
+],
 "ticker": {
 "tv": "SZSE:300750",
 "parent": "",
@@ -44486,10 +44491,10 @@
 "val_usd": null,
 "round_ym": "2026-10",
 "activity": {
-"n30": 0,
-"n90": 0,
-"deals90": 0,
-"score": 0
+"n30": 1,
+"n90": 1,
+"deals90": 1,
+"score": 3.0
 }
 },
 {
@@ -58139,6 +58144,16 @@
 "founded": 1978,
 "news": [
 {
+"t": "MICRON TECHNOLOGY INC filed SEC Form SCHEDULE 13G",
+"u": "https://www.sec.gov/Archives/edgar/data/723125/000110465926140573/0001104659-26-140573-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-23",
+"k": "stake",
+"c": [
+"c-micron-technology"
+]
+},
+{
 "t": "MICRON TECHNOLOGY INC filed SEC Form 10-Q",
 "u": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/0000723125-26-000044-index.htm",
 "s": "SEC EDGAR",
@@ -58167,10 +58182,10 @@
 "val_usd": null,
 "round_ym": "2026-09",
 "activity": {
-"n30": 2,
-"n90": 2,
+"n30": 3,
+"n90": 3,
 "deals90": 0,
-"score": 2.58
+"score": 4.54
 }
 },
 {
@@ -60078,7 +60093,18 @@
 }
 ],
 "founded": 2008,
-"news": [],
+"news": [
+{
+"t": "Credo Technology Group Holding Ltd filed SEC Form 8-K",
+"u": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026081123/0001628280-26-081123-index.htm",
+"s": "SEC EDGAR",
+"d": "2026-12-23",
+"k": "filing",
+"c": [
+"c-credo-technology"
+]
+}
+],
 "ticker": {
 "tv": "NASDAQ:CRDO",
 "parent": "",
@@ -60087,10 +60113,10 @@
 "val_usd": null,
 "round_ym": "2026-12",
 "activity": {
-"n30": 0,
-"n90": 0,
+"n30": 1,
+"n90": 1,
 "deals90": 0,
-"score": 0
+"score": 1.47
 }
 },
 {
@@ -64861,6 +64887,36 @@
 "founded": 2024,
 "news": [
 {
+"t": "Agility’s Digit 5 Humanoid Makes Its In-Person Debut at CES 2027, Still as a Prototype",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGYUFhWlR1Y1drTlA2M1FSS0dZUUVoRnEyS3JpY2IwRHRLcDNwbnpKNVJYQk5QXzRXVm9BNkJQSmdoRVRKa29kWFlBTzlzSHVoTks0aDhHaVlPRGYwRG9GVzBNWmNOY1VFYjRqal9rQ1pCQTBBRXRQNTFROA?oc=5",
+"s": "Google News",
+"d": "2026-12-24",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Humanoid Robots Take a Step Back From Legs",
+"u": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-24",
+"k": "news",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "UISEE Files for Hong Kong IPO: Redefining Robotics Beyond Humanoid Designs",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3eEo5S09pTlVPdFlWcTZHMUN0alhVUjAzbHlINzQ3Mmg4WEwwVGFUZVJfMmdLaXFjQlhpdlpEMnRJamlsc19pczBtcURDQWlIYkhN?oc=5",
+"s": "Google News",
+"d": "2026-12-24",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
 "t": "Foxconn pushes into semi-humanoid robots, backed by subsidiary Pan-International, partner Nvidia",
 "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWDYzWXdXMXh0aFN2NklPcDhiMV8wQlJYYlJpSmpjUDFnWThIQk12UjVJb1U4LXRlTm9jWUR5OU5WUFd2aXc0S1ZPYTVPTHJ1S1dyLWtqYzVHT29NOXEteVN4UEZFMW1jeDlmdGFnWHd4U1BJXzJUNlFfWW1LMjZkc29ib3FqUTUtb0hkT05rLU5RQmI5V2hIRw?oc=5",
 "s": "Google News",
@@ -64916,48 +64972,15 @@
 "c-hugging-face-lerobot",
 "c-humanoid-skl-robotics"
 ]
-},
-{
-"t": "Agility Robotics is the first humanoid robotics company to go public in the U.S. The company's robots are already hard at work inside Amazon, Toyota and GXO facilities. But what will it take to turn this into a profitable business? At CES 2027, Chief Business Edi",
-"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2RVZmFlUmlCT29HRy1kQ0J5VDBlRjU1NXlyZDRmejR3VXlkY1BBd0Z5dkx6VWJETVdkMVNLbThqb2s0czBXaUw3LVJRcHhaUjdybEl5LUhfT2w4WjF5U1BmLXdZSldGM3hyWldmOG15NVMxb1F1ODNZYkNmc0lMSktCUXo1dDRRVjlpa19pd1d6cjI5SWhDTk54R25xU0pGeTNhcFJWOEx4SUhuRG9xMUVTUTNHdWZ2dkl6ZHRUemxESHNTc2c4?oc=5",
-"s": "Google News",
-"d": "2026-12-22",
-"k": "ipo",
-"c": [
-"c-agility-robotics",
-"c-amazon",
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "LG reportedly turns to AI and humanoid robots as Chinese rivals pressure appliance business",
-"u": "https://www.digitimes.com/news/a20261221VL209/lg-business-robot-nvidia-lg-electronics.html",
-"s": "digitimes.com",
-"d": "2026-12-21",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot",
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "Chinese humanoid developer ROBOTERA raises over $200M",
-"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXEtU2gwQTZUZXJVNkVuZWR3QnFTMm1maWg0ZkhWQVFFZm1PRHhTSjk0RGVINDEyNFZua1BvaVNuM2hwS2FOcWhES1BwMzkwTG1oRTcyQnNOTnpFSXNtYWR1d3dXVzFyVV9jWS16cEpjTmE4Nl8tYktaMTQ3bS1HMkF3UUV0TVdMMlVLNQ?oc=5",
-"s": "Google News",
-"d": "2026-12-19",
-"k": "funding",
-"c": [
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 51,
-"n90": 69,
-"deals90": 39,
-"score": 104.15
+"n30": 54,
+"n90": 72,
+"deals90": 41,
+"score": 111.15
 }
 },
 {
