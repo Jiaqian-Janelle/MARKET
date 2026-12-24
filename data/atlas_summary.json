@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "title": "From the Physical AI Atlas",
  "lead": "Our open market map tracks 483 companies and 1008 investors across physical AI, refreshed daily from filings and news. Three readings from it, with the full analysis one click away.",
  "link": "https://jiaqian-janelle.github.io/MARKET/",
@@ -145,25 +145,25 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "459",
+      "v": "456",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
-      "v": "337",
-      "pct": 73,
+      "v": "353",
+      "pct": 78,
       "hi": false
      },
      {
       "k": "Chips",
       "v": "167",
-      "pct": 36,
+      "pct": 37,
       "hi": false
      },
      {
       "k": "Ecosystem",
-      "v": "33",
+      "v": "32",
       "pct": 7,
       "hi": false
      },
@@ -177,6 +177,11 @@
    },
    "foot": [
     {
+     "k": "Foxconn pushes into semi-humanoid robots, backed by subsidiary…",
+     "v": "Funding · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWDYzWXdXMXh0aFN2NklPcDhiMV8wQlJYYlJpSmpjUDFnWThIQk12UjVJb1U4LXRlTm9jWUR5OU5WUFd2aXc0S1ZPYTVPTHJ1S1dyLWtqYzVHT29NOXEteVN4UEZFMW1jeDlmdGFnWHd4U1BJXzJUNlFfWW1LMjZkc29ib3FqUTUtb0hkT05rLU5RQmI5V2hIRw?oc=5"
+    },
+    {
      "k": "Mujin Raises $168M to Scale Its Robot Operating System",
      "v": "Funding · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KNzNRWGREd01fTGY2UUJTcUdWcG1CN3plcUMxb2VoQWRGTHk2WkhyQVhLalNyMUhaUVI0UjZiR19Nc3V4V3JnUENtay1xQmVQREtZ?oc=5"
@@ -185,11 +190,6 @@
      "k": "Quantum Systems Wins $11 Billion Valuation Weeks After Hack Idled Its…",
      "v": "Funding · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc2Y4ZU9XMUpSZ1BSN3N0ZUZLUzVlOFZLcnROUlowNWppcDZTWklGVXVsQkFXcTdDaWRQeXNpek9zSWdfVkQzUUdKaXY2S0FyQ0poQk45aTRPWHk3NENqeEw0N0JueGJiWURjNmZrOFY5NkJudlFkRWwyUm14QkNHTWl6bDdScmQ0a0xkRHZQbFVBdkJWZXVVNGZjMm4zejA3cFBvOWg5Wm1NbTZWR0cxZUVENklwbTRNejF4MnQyM192eElxR3BvT3lpVmxiTzNVMWRuMk1IUFkzeFA0dHlV?oc=5"
-    },
-    {
-     "k": "Bionic hand developer BionIT Labs raises €6.7 million to bring its…",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRVVHNG42c1B5b25Rc0ZQZlc2dEJjQzJyUEJDM0twMU9LYnR3dl9IeURTNGhXYkQ4cmRESXZId0ZoYlJLYjN3cEJzTnJ4WGFsZGZRa2JxTEc1SVV3LXdrRV9NTmJEeTUza256VndVTkdkUEFJZVAweEtJb29mZ3FFYl9iVmV1ZXRteDVWZHhqWmV0NXhELVZYSElUUmxtb1R1MmNyOXhteUZELTlkZHNxQTBzakt3dGEzVktBNm1ja08yNUJiREFQVURXVmRXUQ?oc=5"
     }
    ]
   }
