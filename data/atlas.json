@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-25",
 "audit_as_of": "2026-12-25T19:05:04Z",
-"refreshed": "2026-12-25T18:06:04Z",
+"refreshed": "2026-12-25T20:42:19Z",
 "reviewed": "2026-12-06",
-"events": 743,
+"events": 744,
 "companies": 480,
 "investors": 991,
 "corporates": 90,
@@ -1263,6 +1263,18 @@
 ],
 "feed": [
 {
+"t": "Video Friday: Happy Robot Holidays 2026!",
+"u": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-25",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-humanoid-skl-robotics",
+"c-kawasaki-robotics-kawasaki-heavy-industries"
+]
+},
+{
 "t": "הם יודעים שאנחנו בודקים אותם : הישראלים שמכירים את הצד האפל של ה - AI",
 "u": "https://www.ynet.co.il/digital/article/yokra14999724",
 "s": "ynet.co.il",
@@ -1710,7 +1722,8 @@
 "d": "2026-12-25",
 "k": "news",
 "c": [
-"c-hugging-face-lerobot"
+"c-hugging-face-lerobot",
+"c-nvidia"
 ]
 },
 {
@@ -3266,16 +3279,6 @@
 "k": "filing",
 "c": [
 "c-vistra"
-]
-},
-{
-"t": "Drone light show, fireworks and new zipline to debut at Yukon's Christmas in the Park",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONy13dlNJTXJkSXVlOUs0RWxMRGFEaEptYWdwTUFqRUxsYm13QmNYMlVhdnVJUW9jTnBHZWJJdGhSX0FnNDNPVGQ1ZXhpY1FVZkFod1VmeGxDUUhzODAya0xTZkJmM2ljMEZ0cTNfUUtJRHB3d1Z2OTFSSGxicEoybzhJRWEtQmYzUGFDY2p6aXZuZ1RpWmZuSktTbkFKblJ2b181MmZsNDhJUGdES3M2MTdZSm12bXJQTmd0ZlBYSFlCLW5RN1hPUg?oc=5",
-"s": "Google News",
-"d": "2026-12-21",
-"k": "ipo",
-"c": [
-"c-zipline"
 ]
 },
 {
@@ -5976,6 +5979,14 @@
 ],
 "candidates": [
 {
+"t": "US Army Taps Radio-Hunting Startup CX2 for $100M Drone Defense Buys",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQmhFbDdZME1JMDhxTFBpbG5tYmNZMHo2ZVQzNjUtaHA4TXppVVF3MHoyajU4cEY5Tk1UTUNjeThnQVhscGFORzc3ZHozNm90WUVxY20zQVB4eTBPOHViY0dQcU9qdC1nT19ZMnZpNllNLV9PX2JmMDhNQzNNY1Ywdi1LOW5JQnpyd1dZcnlCVkxfOFpqT2RibG1ZWGhIVmVxRm94dGdPX0w?oc=5",
+"s": "Google News",
+"d": "2026-12-25",
+"k": "ma",
+"c": []
+},
+{
 "t": "Aokefu raises tens of millions of yuan seed round for climbing robots",
 "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdEpWZUgzb1Q4bWJPOEhkOTVaUjN0Z2dScEx3TmQtbm9wLXd4S0pRMjNZdWQ4ZVkybThaQWgxM3NDcEtyb0tNN01EOGU2WVcxaWRTdmEtNWRpNmRsSHhLZDc3THJIamMyYkMycTJhRmxvQjRRcVhGRWpXakE2U1ljZFBFN2RsN3BaTXBUYzRYdnhxN2JQd0VjMUFKOXUta211TUhpd2pB?oc=5",
 "s": "Google News",
@@ -6282,14 +6293,6 @@
 {
 "t": "AIFU to acquire mobile charging robot firm in $11.93M stock deal",
 "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelZDQUpOVjI3SGk3QVVhajdVUk1jdUV3X1I3RzB1eU5sS0VIaFBPTVhBbko1WDRpam1pQmR3Q1FpNzJhN1dRLVNwbmFNSGtYWFdDN0R4cFFGaFVLSjY2ajluLWR1RVhfeWtncjVONlFCRkJKTUVLRFZjcXlnMm1tN0plWll2UnJscUs2eF9kZmtKQ1E2bDdKWjdpQmpEYXIycUw4WEUzbHcyRlRrdkRFdUlTRG96LXBpWG8w?oc=5",
-"s": "Google News",
-"d": "2026-12-18",
-"k": "ma",
-"c": []
-},
-{
-"t": "AIFU Inc. to Acquire TY Management Company Limited in All-Stock Deal to Expand into Intelligent Manufacturing and Robotics",
-"u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdmF4TTl4QmFWbFlITkJiOTltYnB6OTZTNVlLQUNPMVZSRzM0UTMxNzRhMDVSTVJKNld5M0FsSkp6T3M1QjRsXzhMSkdfTHlBTE1udE85QW5KcGNQamMtVDN3N2szbDlnUmlQUDc4QVRhazhTcVJwV3piWGkzTnZOR1Jma3duQ2wxZXpKeVhydEM3ODhKcnE1N08wZUxRd3laLXdrV3VaZjFoUG0yajRYQ1otcnJyYzdXeWtQT3R4MjdFRXNaX09xZGV6bG85NGo2bWR1TG5mbk5PcHlXS3NWZlQxbHNvaTVmYTdn?oc=5",
 "s": "Google News",
 "d": "2026-12-18",
 "k": "ma",
@@ -23348,6 +23351,17 @@
 "region": "us",
 "news": [
 {
+"t": "1  Magnificent Seven  Stock to Buy Ahead of 2027 , and 1 to Sell",
+"u": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/",
+"s": "fool.com",
+"d": "2026-12-25",
+"k": "news",
+"c": [
+"c-hugging-face-lerobot",
+"c-nvidia"
+]
+},
+{
 "t": "Foxconn pushes into semi-humanoid robots, backed by subsidiary Pan-International, partner Nvidia",
 "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWDYzWXdXMXh0aFN2NklPcDhiMV8wQlJYYlJpSmpjUDFnWThIQk12UjVJb1U4LXRlTm9jWUR5OU5WUFd2aXc0S1ZPYTVPTHJ1S1dyLWtqYzVHT29NOXEteVN4UEZFMW1jeDlmdGFnWHd4U1BJXzJUNlFfWW1LMjZkc29ib3FqUTUtb0hkT05rLU5RQmI5V2hIRw?oc=5",
 "s": "Google News",
@@ -23428,16 +23442,6 @@
 "c-nvidia",
 "c-unitree-robotics"
 ]
-},
-{
-"t": "Huang Secret Hearing Today Could Save Nvidia ( Nasdaq : NVDA ) or Sink It",
-"u": "https://www.investorideas.com/news/2026/technology/12101-huangs-secret-hearing-today-could-save-nvidia-nasdaq-nvda-or-sink-it.asp",
-"s": "investorideas.com",
-"d": "2026-12-10",
-"k": "news",
-"c": [
-"c-nvidia"
-]
 }
 ],
 "ticker": {
@@ -23448,10 +23452,10 @@
 "val_usd": null,
 "round_ym": "2025-08",
 "activity": {
-"n30": 22,
-"n90": 32,
+"n30": 23,
+"n90": 33,
 "deals90": 12,
-"score": 34.16
+"score": 35.16
 }
 },
 {
@@ -29949,6 +29953,18 @@
 "region": "us",
 "news": [
 {
+"t": "Video Friday: Happy Robot Holidays 2026!",
+"u": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-25",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-humanoid-skl-robotics",
+"c-kawasaki-robotics-kawasaki-heavy-industries"
+]
+},
+{
 "t": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
 "u": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
 "s": "The Robot Report",
@@ -30039,23 +30055,6 @@
 "c-limx-dynamics",
 "c-waymo"
 ]
-},
-{
-"t": "Video Friday: When Two Robots Become One",
-"u": "https://spectrum.ieee.org/video-friday-reconfigurable-robots",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-10-16",
-"k": "news",
-"c": [
-"c-apptronik",
-"c-boston-dynamics",
-"c-deep-robotics",
-"c-google-deepmind",
-"c-humanoid-skl-robotics",
-"c-kawasaki-robotics-kawasaki-heavy-industries",
-"c-sharpa",
-"c-ubtech-robotics"
-]
 }
 ],
 "ticker": {
@@ -30066,10 +30065,10 @@
 "val_usd": null,
 "round_ym": null,
 "activity": {
-"n30": 5,
-"n90": 10,
+"n30": 6,
+"n90": 11,
 "deals90": 0,
-"score": 4.92
+"score": 5.92
 }
 },
 {
@@ -64903,6 +64902,18 @@
 "founded": 2024,
 "news": [
 {
+"t": "Video Friday: Happy Robot Holidays 2026!",
+"u": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-25",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-humanoid-skl-robotics",
+"c-kawasaki-robotics-kawasaki-heavy-industries"
+]
+},
+{
 "t": "[Exclusive] Samsung Humanoid Robot to Make K-Pop Dance Debut at CES 2027",
 "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxcjhTY25NQ3NYRlB4NEprSE1rWHpuZXA2S3JSQlJPd2htUEFIUXBkV1FPZUw3cHhYOTNXc0kzNlhTa3hBN0JfMWNBTQ?oc=5",
 "s": "Google News",
@@ -64976,25 +64987,15 @@
 "c-persona-ai",
 "c-walden-robotics"
 ]
-},
-{
-"t": "Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots - EU-Startups",
-"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRVVHNG42c1B5b25Rc0ZQZlc2dEJjQzJyUEJDM0twMU9LYnR3dl9IeURTNGhXYkQ4cmRESXZId0ZoYlJLYjN3cEJzTnJ4WGFsZGZRa2JxTEc1SVV3LXdrRV9NTmJEeTUza256VndVTkdkUEFJZVAweEtJb29mZ3FFYl9iVmV1ZXRteDVWZHhqWmV0NXhELVZYSElUUmxtb1R1MmNyOXhteUZELTlkZHNxQTBzakt3dGEzVktBNm1ja08yNUJiREFQVURXVmRXUQ?oc=5",
-"s": "Google News",
-"d": "2026-12-23",
-"k": "funding",
-"c": [
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 56,
-"n90": 73,
+"n30": 57,
+"n90": 74,
 "deals90": 43,
-"score": 114.49
+"score": 115.49
 }
 },
 {
@@ -68167,6 +68168,18 @@
 "founded": 1968,
 "news": [
 {
+"t": "Video Friday: Happy Robot Holidays 2026!",
+"u": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+"s": "IEEE Spectrum Robotics",
+"d": "2026-12-25",
+"k": "news",
+"c": [
+"c-boston-dynamics",
+"c-humanoid-skl-robotics",
+"c-kawasaki-robotics-kawasaki-heavy-industries"
+]
+},
+{
 "t": "Video Friday: When Two Robots Become One",
 "u": "https://spectrum.ieee.org/video-friday-reconfigurable-robots",
 "s": "IEEE Spectrum Robotics",
@@ -68192,10 +68205,10 @@
 "val_usd": null,
 "round_ym": "2026-10",
 "activity": {
-"n30": 0,
-"n90": 1,
+"n30": 1,
+"n90": 2,
 "deals90": 0,
-"score": 0.2
+"score": 1.2
 }
 },
 {
