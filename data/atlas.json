@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-25",
 "audit_as_of": "2026-12-24T23:49:53Z",
-"refreshed": "2026-12-24T20:57:57Z",
+"refreshed": "2026-12-25T12:05:04Z",
 "reviewed": "2026-12-06",
-"events": 684,
+"events": 692,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -1264,6 +1264,46 @@
 ],
 "feed": [
 {
+"t": "Ex - Bangladesh FM urges Tarique Rahman to hold dialogue with Awami League , says Dhaka",
+"u": "http://www.afghanistannews.net/news/279524321/ex-bangladesh-fm-urges-tarique-rahman-to-hold-dialogue-with-awami-league-says-dhaka-living-in-a-fool-paradise",
+"s": "afghanistannews.net",
+"d": "2026-12-25",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Ex - Bangladesh FM urges Tarique Rahman to hold dialogue with Awami League , says Dhaka",
+"u": "http://www.southeastasiapost.com/news/279524321/ex-bangladesh-fm-urges-tarique-rahman-to-hold-dialogue-with-awami-league-says-dhaka-living-in-a-fool-paradise",
+"s": "southeastasiapost.com",
+"d": "2026-12-25",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "[Exclusive] Samsung Humanoid Robot to Make K-Pop Dance Debut at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxcjhTY25NQ3NYRlB4NEprSE1rWHpuZXA2S3JSQlJPd2htUEFIUXBkV1FPZUw3cHhYOTNXc0kzNlhTa3hBN0JfMWNBTQ?oc=5",
+"s": "Google News",
+"d": "2026-12-25",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Tesla Wins German Approval to Acquire EMAG Machine Tool Assets, Advancing Humanoid Robot Mass-Production Plans",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uX1F4N2VSakRJZzcyMlExQlRTdWJHMnRYc1dEeHViR2x1dlRrSjRreF9RRGpNa1B3cVlVblphVm1nNTdZajFqRXhscGVlNUJxZ0VRRHlNb0ZlZmZNU3BYaXNYMHd2UGVFbkU1dzZXWDQ3c3ZyaUE?oc=5",
+"s": "Google News",
+"d": "2026-12-25",
+"k": "ma",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
 "t": "Defense Drone Maker Quantum Systems Reaches $11B Valuation",
 "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOQTk0NDJFWFdjUEt4R1E5VGdOLXVubHhVMHZlQmc0Rm5FVXVsdjdpWXoyUEd2NVpxb2FEeHhOU29kYnBXQWs1aFhRanpMTWl1Y2Nz?oc=5",
 "s": "Google News",
@@ -1281,6 +1321,46 @@
 "k": "ipo",
 "c": [
 "c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Tarique Rahman Possible India Visit | What India must get right before a possible visit by Tarique Rahman",
+"u": "https://www.thedailystar.net/news/world/south-asia/news/what-india-must-get-right-possible-visit-tarique-rahman-4368786",
+"s": "thedailystar.net",
+"d": "2026-12-24",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced , and other Mideast news",
+"u": "https://toronto.citynews.ca/2026/12/24/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced-and-other-mideast-news/",
+"s": "toronto.citynews.ca",
+"d": "2026-12-24",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Guinea - Bissau foreign minister announces resignation",
+"u": "https://www.africanews.com/2026/12/24/guinea-bissaus-foreign-minister-announces-resignation/",
+"s": "africanews.com",
+"d": "2026-12-24",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Trump says he and Israel Eisenkot have  no immediate plan  for new military action against Iran",
+"u": "https://www.eldoradonews.com/news/2026/dec/23/trump-says-he-and-israels-eisenkot-have-no/",
+"s": "eldoradonews.com",
+"d": "2026-12-24",
+"k": "news",
+"c": [
+"c-ouster"
 ]
 },
 {
@@ -3199,87 +3279,6 @@
 "k": "news",
 "c": [
 "c-ouster"
-]
-},
-{
-"t": "Soldier convicted of fraud over bets on Maduro ouster | Honolulu Star - Advertiser",
-"u": "https://www.staradvertiser.com/2026/12/18/breaking-news/soldier-convicted-of-fraud-over-bets-on-maduros-ouster/",
-"s": "staradvertiser.com",
-"d": "2026-12-19",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | 104 . 1 WIKY",
-"u": "https://wiky.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster/",
-"s": "wiky.com",
-"d": "2026-12-19",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "OnlyFans sta morendo per colpa dellintelligenza artificiale , Sophie Rain e i guadagni ( milionari ) calati del 35 % – Padovanews",
-"u": "https://www.padovanews.it/2026/12/19/onlyfans-sta-morendo-per-colpa-dellintelligenza-artificiale-sophie-rain-e-i-guadagni-milionari-calati-del-35/",
-"s": "padovanews.it",
-"d": "2026-12-19",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "9天5板 龙头股暴涨 ！ 10万亿板块迎多重利好 _ 东方财富网",
-"u": "https://finance.eastmoney.com/a/202612193959687978.html",
-"s": "finance.eastmoney.com",
-"d": "2026-12-19",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | HOT 96 | The Tri State # 1 Hit Music Station",
-"u": "https://hot96.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster/",
-"s": "hot96.com",
-"d": "2026-12-19",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Abu Dhabi royal firm eyes  untapped potential  in Venezuela gold mines",
-"u": "https://www.mining.com/web/abu-dhabi-royals-firm-eyes-untapped-potential-in-venezuela-gold-mines/",
-"s": "mining.com",
-"d": "2026-12-19",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "突发 ， 法航一波音777客机紧急备降冰岛 ！ 以总理 ： 限哈马斯四个月解除武装 ； 美股存储股跳水 ， 美光科技跌超6 %； Anthropic涨超12 % ｜每经早参 _ 东方财富网",
-"u": "https://finance.eastmoney.com/a/202612193959689824.html",
-"s": "finance.eastmoney.com",
-"d": "2026-12-19",
-"k": "news",
-"c": [
-"c-anthropic",
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "汽车早报｜王兴在理想汽车的持股比例降至19 . 87 % 华境汽车获得独立造车资质",
-"u": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkermqu8886587.shtml",
-"s": "finance.sina.com.cn",
-"d": "2026-12-19",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
 ]
 },
 {
@@ -5991,6 +5990,30 @@
 ],
 "candidates": [
 {
+"t": "Aokefu raises tens of millions of yuan seed round for climbing robots",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdEpWZUgzb1Q4bWJPOEhkOTVaUjN0Z2dScEx3TmQtbm9wLXd4S0pRMjNZdWQ4ZVkybThaQWgxM3NDcEtyb0tNN01EOGU2WVcxaWRTdmEtNWRpNmRsSHhLZDc3THJIamMyYkMycTJhRmxvQjRRcVhGRWpXakE2U1ljZFBFN2RsN3BaTXBUYzRYdnhxN2JQd0VjMUFKOXUta211TUhpd2pB?oc=5",
+"s": "Google News",
+"d": "2026-12-25",
+"k": "funding",
+"c": []
+},
+{
+"t": "Musk makes a strategic move in upstream robotics equipment: Tesla approved to acquire German machine tool manufacturer, an industry \"hidden champion\"",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR21kTGgtR3hGUkVYNENISl9abldPdG5oSmlzNkNaVzJtVFhJTkVfa1duV3pYck5KdVBxUC1LVWU4aGNRYm90c3dHNk8yUkxVM0NFbHNvVVBHaDVkTTlvYlBob1QwUEhGeEpkNjR2UWFDTTl1M1NQcnAtdjE4NERwR3d0OXJOTDlvTkxpRTZWNS1SMnE4MW5kRVNNeHNKQ1VJbTI0X19yRnRiNmZK?oc=5",
+"s": "Google News",
+"d": "2026-12-25",
+"k": "ma",
+"c": []
+},
+{
+"t": "Transmit Security Acquires RainGuard AI to Combat Autonomous Threats",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYlV0cXpYUEhPU2NrOHhTSnllRUlmNmE0aDhnQnMyVDNzcm5ueDN6NXFsZERUUFBIMm9XYjRGVlVfdTRvTW5GV0tGOC1pWm5wUmQ0OVpkSnpWR0h5Rk1UN19fMnN0OEs4UFQzTE8yRmFibjA2SV9NQXpHbllNZmt6Y3h0eUFfREVBTW45T25JeTF6VW03Z2tYSW5yOTdhMk0?oc=5",
+"s": "Google News",
+"d": "2026-12-25",
+"k": "ma",
+"c": []
+},
+{
 "t": "Air Force Drone Cell Gets Budget Role, Acquisition Link 'Complicated'",
 "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMWlCbzJieW9QeVozT2xWYmctNEU1aXFzZlBCZENUUU0ycWp5dGwyVGZaNTNWeU1wZkhLRjJWRmdLWTQ2ZDNMa0l6d3I0V0RvMVNOdVdnVk1reUtoV0gyb2EwRUd1X0o3Szlfci16NUd2TWtwYkQwNjRqVk50cjJVaW1fMG56THJPcGgyRHVMdDI4RTdyQWhxU0RMMGk?oc=5",
 "s": "Google News",
@@ -6284,30 +6307,6 @@
 "s": "Google News",
 "d": "2026-12-18",
 "k": "ma",
-"c": []
-},
-{
-"t": "AIFU Announces Proposed Acquisition of TY Management, Expanding into the Mobile Charging Robot Business",
-"u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQX0k4clUzMVN6MThuOFFhUUVBMTNHX0hxOFpXaFNaQk90M3ozakpDdS0wdXljMkhnVHlleWk4dXpNZWxJLW5Pa0gyV3hZLWFXNHZockl4RnNpU09jRlZHOEFWRFY4eEJvcTdmNUkya2poQ3NKNHgwYU0wMm5PeFh5bVd0ZnJCMG56TmdKOVRxRENrNGlwdW5Cd3R6SzlzN2NoRlBpN1JsdkVCaFRTNzduMl9uVXNyTFVGUy1zdXB2dU1XQ2tlZGpfUXJ5d2FqV3hPZ1NtZHNwYUdIT0FNUTNZMnAyTnQ1UE5mWmZ4RVJROTRTdktKQzQ0MEJxU2ROQlBxVm56Qw?oc=5",
-"s": "Google News",
-"d": "2026-12-18",
-"k": "ma",
-"c": []
-},
-{
-"t": "Velodyne Lidar Sees a Bright Future As It Goes Public",
-"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOVJGam5kZC1UREhQWThvR3VuMXdXUG9uNmpwVnl0QUQ5ckhab09ha0hqQUFXWUpaLXlFRTEzc3MtNWNta0RkWnh3dWVsNDl0ZDVqSEV6dUFvWmI1ZUd0ZF91X1QzYUNPcTZRSDRWNkZ2Wmt1cmNFS0wzdEE2N0pua0FaRkJ3MUlZMDRxOXJB?oc=5",
-"s": "Google News",
-"d": "2026-12-18",
-"k": "ipo",
-"c": []
-},
-{
-"t": "Chinese robot maker Lumos Robotics eyes 2028 IPO",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNemNNX29QRUJRNkc5WkZkWUZXNWRUbDVZS1ZLbVlLbUlJb250VnI2LXN6OXZpSWU1LXVGVFpfZ3lpMFRRNUQxQnlmSnJ5RGN6Znp3NHM0aHM3UTN2Q2RMWTlLRzZvUGM0cVJoVXpDZDhsX3lhVFFxajlYMm1hSTcweEFxYWxxWXNiRnFtTXBFaFBYTUltRFBfRTdBODdpU2Ff?oc=5",
-"s": "Google News",
-"d": "2026-12-18",
-"k": "ipo",
 "c": []
 }
 ],
@@ -24139,6 +24138,66 @@
 "region": "us",
 "news": [
 {
+"t": "Ex - Bangladesh FM urges Tarique Rahman to hold dialogue with Awami League , says Dhaka",
+"u": "http://www.afghanistannews.net/news/279524321/ex-bangladesh-fm-urges-tarique-rahman-to-hold-dialogue-with-awami-league-says-dhaka-living-in-a-fool-paradise",
+"s": "afghanistannews.net",
+"d": "2026-12-25",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Ex - Bangladesh FM urges Tarique Rahman to hold dialogue with Awami League , says Dhaka",
+"u": "http://www.southeastasiapost.com/news/279524321/ex-bangladesh-fm-urges-tarique-rahman-to-hold-dialogue-with-awami-league-says-dhaka-living-in-a-fool-paradise",
+"s": "southeastasiapost.com",
+"d": "2026-12-25",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Tarique Rahman Possible India Visit | What India must get right before a possible visit by Tarique Rahman",
+"u": "https://www.thedailystar.net/news/world/south-asia/news/what-india-must-get-right-possible-visit-tarique-rahman-4368786",
+"s": "thedailystar.net",
+"d": "2026-12-24",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced , and other Mideast news",
+"u": "https://toronto.citynews.ca/2026/12/24/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced-and-other-mideast-news/",
+"s": "toronto.citynews.ca",
+"d": "2026-12-24",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Guinea - Bissau foreign minister announces resignation",
+"u": "https://www.africanews.com/2026/12/24/guinea-bissaus-foreign-minister-announces-resignation/",
+"s": "africanews.com",
+"d": "2026-12-24",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Trump says he and Israel Eisenkot have  no immediate plan  for new military action against Iran",
+"u": "https://www.eldoradonews.com/news/2026/dec/23/trump-says-he-and-israels-eisenkot-have-no/",
+"s": "eldoradonews.com",
+"d": "2026-12-24",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
 "t": "South Korean students flood streets against ruling party ouster of Chief Justice",
 "u": "https://article.wn.com/view/2026/12/23/South_Korean_students_flood_streets_against_ruling_partys_ou/",
 "s": "article.wn.com",
@@ -24157,66 +24216,6 @@
 "c": [
 "c-ouster"
 ]
-},
-{
-"t": "Tripoli Rejects Saddam Haftar as Eastern Army Commander – Medafrica Times",
-"u": "https://medafricatimes.com/47601-tripoli-rejects-saddam-haftar-as-eastern-army-commander.html",
-"s": "medafricatimes.com",
-"d": "2026-12-23",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Ohio legislative seat flips to a Democrat after recounts of overlooked ballots",
-"u": "https://abcnews.com/US/wireStory/ohio-legislative-seat-flips-democrat-after-recounts-overlooked-139120623",
-"s": "abcnews.com",
-"d": "2026-12-22",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Congress moves to ban prediction market bets on deaths , assassinations and wars",
-"u": "https://www.wmtw.com/article/congress-ban-prediction-market-bets-deaths-assassinations-wars/74763062",
-"s": "wmtw.com",
-"d": "2026-12-22",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Congress moves to ban prediction market bets on deaths , assassinations and wars",
-"u": "https://www.wapt.com/article/congress-ban-prediction-market-bets-deaths-assassinations-wars/74763062",
-"s": "wapt.com",
-"d": "2026-12-22",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Congress moves to ban prediction market bets on deaths , assassinations and wars",
-"u": "https://www.mynbc5.com/article/congress-ban-prediction-market-bets-deaths-assassinations-wars/74763062",
-"s": "mynbc5.com",
-"d": "2026-12-21",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "FAA officials privately push for AI to take over some air traffic duties",
-"u": "https://www.westhawaiitoday.com/2026/12/20/nation-world-news/faa-officials-privately-push-for-ai-to-take-over-some-air-traffic-duties/",
-"s": "westhawaiitoday.com",
-"d": "2026-12-20",
-"k": "news",
-"c": [
-"c-ouster"
-]
 }
 ],
 "ticker": {
@@ -24227,10 +24226,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 52,
-"n90": 52,
+"n30": 58,
+"n90": 58,
 "deals90": 1,
-"score": 43.94
+"score": 49.84
 }
 },
 {
@@ -65048,6 +65047,26 @@
 "founded": 2024,
 "news": [
 {
+"t": "[Exclusive] Samsung Humanoid Robot to Make K-Pop Dance Debut at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxcjhTY25NQ3NYRlB4NEprSE1rWHpuZXA2S3JSQlJPd2htUEFIUXBkV1FPZUw3cHhYOTNXc0kzNlhTa3hBN0JfMWNBTQ?oc=5",
+"s": "Google News",
+"d": "2026-12-25",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
+"t": "Tesla Wins German Approval to Acquire EMAG Machine Tool Assets, Advancing Humanoid Robot Mass-Production Plans",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uX1F4N2VSakRJZzcyMlExQlRTdWJHMnRYc1dEeHViR2x1dlRrSjRreF9RRGpNa1B3cVlVblphVm1nNTdZajFqRXhscGVlNUJxZ0VRRHlNb0ZlZmZNU3BYaXNYMHd2UGVFbkU1dzZXWDQ3c3ZyaUE?oc=5",
+"s": "Google News",
+"d": "2026-12-25",
+"k": "ma",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
 "t": "Agility’s Digit 5 Humanoid Makes Its In-Person Debut at CES 2027, Still as a Prototype",
 "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGYUFhWlR1Y1drTlA2M1FSS0dZUUVoRnEyS3JpY2IwRHRLcDNwbnpKNVJYQk5QXzRXVm9BNkJQSmdoRVRKa29kWFlBTzlzSHVoTks0aDhHaVlPRGYwRG9GVzBNWmNOY1VFYjRqal9rQ1pCQTBBRXRQNTFROA?oc=5",
 "s": "Google News",
@@ -65111,37 +65130,15 @@
 "c": [
 "c-humanoid-skl-robotics"
 ]
-},
-{
-"t": "Agility Robotics surges after Morgan Stanley humanoid robot listing",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPck9uUl9TZTMyZGRWTnMyVlEwM2hXS0FrY2ktdG1sU0JBUkVyd0REcjRXMG01Y1RyeGNQTFV5ckhJQjBwRUNINFNCMWRuNUpQVE91Q3dUTXhLNGVYcktYcUV2amRQN1ZxcEc1Rm5URWh2akM0dGZmRGxCVTZaOW1UTzhKYVhBbHNxVU13NlpvcERJbC12dWNGcjBlbW9vNGNPRnEtc0pUMElpQQ?oc=5",
-"s": "Google News",
-"d": "2026-12-22",
-"k": "ipo",
-"c": [
-"c-agility-robotics",
-"c-humanoid-skl-robotics"
-]
-},
-{
-"t": "1 New Under - the - Radar Humanoid Robot Stock Just Blew Past Wall Street Price Targets",
-"u": "https://www.aol.com/articles/1-under-radar-humanoid-robot-174334000.html",
-"s": "aol.com",
-"d": "2026-12-22",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot",
-"c-humanoid-skl-robotics"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 54,
-"n90": 71,
-"deals90": 41,
-"score": 108.49
+"n30": 56,
+"n90": 73,
+"deals90": 43,
+"score": 114.49
 }
 },
 {

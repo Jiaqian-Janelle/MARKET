@@ -145,20 +145,20 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "459",
+      "v": "465",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
       "v": "345",
-      "pct": 75,
+      "pct": 74,
       "hi": false
      },
      {
       "k": "Chips",
-      "v": "167",
-      "pct": 36,
+      "v": "173",
+      "pct": 37,
       "hi": false
      },
      {
@@ -177,19 +177,19 @@
    },
    "foot": [
     {
+     "k": "[Exclusive] Samsung Humanoid Robot to Make K-Pop Dance Debut at CES…",
+     "v": "Listing · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxcjhTY25NQ3NYRlB4NEprSE1rWHpuZXA2S3JSQlJPd2htUEFIUXBkV1FPZUw3cHhYOTNXc0kzNlhTa3hBN0JfMWNBTQ?oc=5"
+    },
+    {
+     "k": "Tesla Wins German Approval to Acquire EMAG Machine Tool Assets…",
+     "v": "M&A · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uX1F4N2VSakRJZzcyMlExQlRTdWJHMnRYc1dEeHViR2x1dlRrSjRreF9RRGpNa1B3cVlVblphVm1nNTdZajFqRXhscGVlNUJxZ0VRRHlNb0ZlZmZNU3BYaXNYMHd2UGVFbkU1dzZXWDQ3c3ZyaUE?oc=5"
+    },
+    {
      "k": "Defense Drone Maker Quantum Systems Reaches $11B Valuation",
      "v": "Funding · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOQTk0NDJFWFdjUEt4R1E5VGdOLXVubHhVMHZlQmc0Rm5FVXVsdjdpWXoyUEd2NVpxb2FEeHhOU29kYnBXQWs1aFhRanpMTWl1Y2Nz?oc=5"
-    },
-    {
-     "k": "Agility’s Digit 5 Humanoid Makes Its In-Person Debut at CES 2027…",
-     "v": "Listing · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGYUFhWlR1Y1drTlA2M1FSS0dZUUVoRnEyS3JpY2IwRHRLcDNwbnpKNVJYQk5QXzRXVm9BNkJQSmdoRVRKa29kWFlBTzlzSHVoTks0aDhHaVlPRGYwRG9GVzBNWmNOY1VFYjRqal9rQ1pCQTBBRXRQNTFROA?oc=5"
-    },
-    {
-     "k": "UISEE Files for Hong Kong IPO: Redefining Robotics Beyond Humanoid…",
-     "v": "Listing · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3eEo5S09pTlVPdFlWcTZHMUN0alhVUjAzbHlINzQ3Mmg4WEwwVGFUZVJfMmdLaXFjQlhpdlpEMnRJamlsc19pczBtcURDQWlIYkhN?oc=5"
     }
    ]
   }
