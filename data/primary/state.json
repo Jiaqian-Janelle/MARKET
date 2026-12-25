@@ -653,10 +653,38 @@
    "wrong_date": 0
   },
   "2026-12-24": {
-   "fetched": "2026-12-24T18:43:39Z",
-   "ok": false,
-   "status": 403,
-   "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261224.txt"
+   "atlas_expected": 70,
+   "atlas_found": 70,
+   "changed": true,
+   "dup_symbols": 0,
+   "exempt_gt_short": 0,
+   "fetched": "2026-12-25T03:17:12Z",
+   "header": [
+    "Date",
+    "Symbol",
+    "ShortVolume",
+    "ShortExemptVolume",
+    "TotalVolume",
+    "Market"
+   ],
+   "median_ratio_all": 0.4528,
+   "median_ratio_atlas": 0.4653,
+   "median_ratio_by_segment": {
+    "compute": 0.456,
+    "ecosystem": 0.5444,
+    "energy": 0.5238,
+    "machines": 0.4944,
+    "materials": 0.6301,
+    "semis": 0.3769
+   },
+   "ok": true,
+   "recheck": false,
+   "rows": 12507,
+   "sha256": "e6bcf744927d83d9d8d2d9bbcce125d6824ad20c1b63e2568d6763b400de6045",
+   "short_gt_total": 0,
+   "symbols": 12507,
+   "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261224.txt",
+   "wrong_date": 0
   }
  },
  "form4_seen": [
@@ -1603,8 +1631,8 @@
   "0002163509-26-000005",
   "0002164059-26-000004"
  ],
- "formd_backfill_to": "2026-09-21",
- "formd_last": "2026-12-23",
+ "formd_backfill_to": "2026-07-27",
+ "formd_last": "2026-12-24",
  "treasury": {
   "columns": [
    "Date",
@@ -1623,11 +1651,11 @@
    "20 Yr",
    "30 Yr"
   ],
-  "fetched": "2026-12-24T18:43:40Z",
+  "fetched": "2026-12-25T03:17:12Z",
   "fred_ok": true,
   "fred_points": 16228,
-  "rows": 245,
-  "sha256": "5d8af37f48dbde974833d672ac9d5c61959897fbbf2ada7d84d2004cca038331",
+  "rows": 246,
+  "sha256": "55fe5052bd6851db2d4591cb35d3ee2fc1b374d04e2d6a08ad8d5aa86a6c2bc7",
   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
  }
 }

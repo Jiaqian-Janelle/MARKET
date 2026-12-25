@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-24T18:43:40Z",
+ "as_of": "2026-12-25T03:17:13Z",
  "policy": {
   "tier1": "Original bytes archived: publisher may revise or withdraw (Treasury curve). FINRA files are tier 1 by nature, but their redistribution terms are still being checked, so only hashes and aggregates are public.",
   "tier2": "URL and sha256 only: the publisher keeps the document at a permanent address (SEC filings).",
@@ -18,7 +18,7 @@
     "filings": 0,
     "rows_added": 0,
     "errors": 0,
-    "ran": "2026-12-24T18:39:31Z"
+    "ran": "2026-12-25T03:10:02Z"
    },
    "checks": [
     {
@@ -460,37 +460,37 @@
    "home": "https://www.sec.gov/edgar/search/",
    "run": {
     "ok": true,
-    "backfill_to": "2026-09-21",
-    "index_days": 5,
-    "d_filings_scanned": 435,
-    "matched": 0,
-    "rows_added": 0,
-    "ran": "2026-12-24T18:41:58Z"
+    "backfill_to": "2026-07-27",
+    "index_days": 41,
+    "d_filings_scanned": 3433,
+    "matched": 1,
+    "rows_added": 1,
+    "ran": "2026-12-25T03:17:12Z"
    },
    "checks": [
     {
      "name": "Amount sold not above offering size",
-     "passed": 0,
-     "total": 0,
-     "rate": null,
+     "passed": 1,
+     "total": 1,
+     "rate": 1.0,
      "what": "Total sold cannot exceed the total offering amount.",
      "examples": [],
      "kind": "integrity"
     },
     {
      "name": "Sold plus remaining equals offering",
-     "passed": 0,
-     "total": 0,
-     "rate": null,
+     "passed": 1,
+     "total": 1,
+     "rate": 1.0,
      "what": "The three amounts on the form must add up.",
      "examples": [],
      "kind": "integrity"
     },
     {
      "name": "Form D amount agrees with the Atlas round (within 25%)",
-     "passed": 0,
-     "total": 1,
-     "rate": 0.0,
+     "passed": 1,
+     "total": 2,
+     "rate": 0.5,
      "what": "Cross-check of a news-sourced round size against the company's own filing. A mismatch can be a different round or tranche, so it is a flag for review, not an error.",
      "examples": [
       "https://www.sec.gov/Archives/edgar/data/2149195/000095010326016191/primary_doc.xml"
@@ -499,8 +499,8 @@
     }
    ],
    "facts": {
-    "filings": 1,
-    "companies": 1
+    "filings": 2,
+    "companies": 2
    },
    "compared": [
     {
@@ -509,6 +509,13 @@
      "form_d": 29765855.0,
      "ratio": 0.05,
      "url": "https://www.sec.gov/Archives/edgar/data/2149195/000095010326016191/primary_doc.xml"
+    },
+    {
+     "company": "Dexterity",
+     "atlas": 95000000.0,
+     "form_d": 104906666.0,
+     "ratio": 1.1,
+     "url": "https://www.sec.gov/Archives/edgar/data/2137857/000213785726000002/primary_doc.xml"
     }
    ],
    "sample": [
@@ -523,9 +530,21 @@
      "industry": "Other Technology",
      "url": "https://www.sec.gov/Archives/edgar/data/2149195/000095010326016191/primary_doc.xml",
      "sha256": "7fe4668b97ba"
+    },
+    {
+     "filed": "2026-08-17",
+     "company": "Dexterity",
+     "form": "D/A",
+     "offering": "120000000",
+     "sold": 104906666.0,
+     "investors": 195.0,
+     "first_sale": "",
+     "industry": "Other Technology",
+     "url": "https://www.sec.gov/Archives/edgar/data/2137857/000213785726000002/primary_doc.xml",
+     "sha256": "7b1e46d43cdf"
     }
    ],
-   "status": "red"
+   "status": "green"
   },
   {
    "key": "finra",
@@ -536,14 +555,14 @@
    "run": {
     "ok": true,
     "days": 21,
-    "last": "2026-12-23",
-    "ran": "2026-12-24T18:43:39Z"
+    "last": "2026-12-24",
+    "ran": "2026-12-25T03:17:12Z"
    },
    "checks": [
     {
      "name": "File published for each weekday",
-     "passed": 19,
-     "total": 19,
+     "passed": 20,
+     "total": 20,
      "rate": 1.0,
      "what": "A missing weekday is either a market holiday or a gap. FINRA posts by 6pm ET.",
      "examples": [],
@@ -551,8 +570,8 @@
     },
     {
      "name": "Header is the documented format",
-     "passed": 19,
-     "total": 19,
+     "passed": 20,
+     "total": 20,
      "rate": 1.0,
      "what": "Date | Symbol | ShortVolume | ShortExemptVolume | TotalVolume | Market.",
      "examples": [],
@@ -560,8 +579,8 @@
     },
     {
      "name": "Short volume never above total volume",
-     "passed": 19,
-     "total": 19,
+     "passed": 20,
+     "total": 20,
      "rate": 1.0,
      "what": "Checked on every row of every file.",
      "examples": [],
@@ -569,8 +588,8 @@
     },
     {
      "name": "Exempt short volume never above short volume",
-     "passed": 19,
-     "total": 19,
+     "passed": 20,
+     "total": 20,
      "rate": 1.0,
      "what": "Checked on every row of every file.",
      "examples": [],
@@ -578,8 +597,8 @@
     },
     {
      "name": "Every row carries the file date",
-     "passed": 19,
-     "total": 19,
+     "passed": 20,
+     "total": 20,
      "rate": 1.0,
      "what": "Rows dated on another day would mean a stale or mixed file.",
      "examples": [],
@@ -587,8 +606,8 @@
     },
     {
      "name": "No duplicate symbols",
-     "passed": 19,
-     "total": 19,
+     "passed": 20,
+     "total": 20,
      "rate": 1.0,
      "what": "Each symbol appears once per file.",
      "examples": [],
@@ -596,8 +615,8 @@
     }
    ],
    "facts": {
-    "days": 19,
-    "updated_files": 1
+    "days": 20,
+    "updated_files": 2
    },
    "series": [
     {
@@ -960,6 +979,25 @@
      "changed": true,
      "sha256": "491c5d44b4c2",
      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261223.txt"
+    },
+    {
+     "date": "2026-12-24",
+     "all": 0.4528,
+     "atlas": 0.4653,
+     "seg": {
+      "machines": 0.4944,
+      "compute": 0.456,
+      "materials": 0.6301,
+      "semis": 0.3769,
+      "ecosystem": 0.5444,
+      "energy": 0.5238
+     },
+     "rows": 12507,
+     "covered": 70,
+     "expected": 70,
+     "changed": true,
+     "sha256": "e6bcf744927d",
+     "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261224.txt"
     }
    ],
    "note": "Off-exchange trades only, not consolidated with exchange volume, and not the same as short interest.",
@@ -973,16 +1011,16 @@
    "home": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
    "run": {
     "ok": true,
-    "rows": 245,
-    "values_added": 0,
+    "rows": 246,
+    "values_added": 14,
     "fred": 16228,
-    "ran": "2026-12-24T18:43:40Z"
+    "ran": "2026-12-25T03:17:13Z"
    },
    "checks": [
     {
      "name": "Yields in a plausible range (0 to 20%)",
-     "passed": 3430,
-     "total": 3430,
+     "passed": 3444,
+     "total": 3444,
      "rate": 1.0,
      "what": "Guards against unit or parsing errors.",
      "examples": [],
@@ -990,8 +1028,8 @@
     },
     {
      "name": "Published dates are weekdays",
-     "passed": 245,
-     "total": 245,
+     "passed": 246,
+     "total": 246,
      "rate": 1.0,
      "what": "Treasury publishes the curve on business days only.",
      "examples": [],
@@ -1008,12 +1046,12 @@
     }
    ],
    "facts": {
-    "dates": 245,
-    "values": 3430,
+    "dates": 246,
+    "values": 3444,
     "revisions": 0,
-    "last": "2026-12-23",
+    "last": "2026-12-24",
     "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-    "sha256": "5d8af37f48db"
+    "sha256": "55fe5052bd68"
    },
    "curve": [
     {
@@ -1022,11 +1060,11 @@
     },
     {
      "tenor": "1.5 Month",
-     "value": 4.42
+     "value": 4.44
     },
     {
      "tenor": "2 Mo",
-     "value": 4.46
+     "value": 4.48
     },
     {
      "tenor": "3 Mo",
@@ -1042,19 +1080,19 @@
     },
     {
      "tenor": "1 Yr",
-     "value": 4.75
+     "value": 4.77
     },
     {
      "tenor": "2 Yr",
-     "value": 4.86
+     "value": 4.85
     },
     {
      "tenor": "3 Yr",
-     "value": 4.86
+     "value": 4.85
     },
     {
      "tenor": "5 Yr",
-     "value": 4.87
+     "value": 4.86
     },
     {
      "tenor": "7 Yr",
@@ -1062,15 +1100,15 @@
     },
     {
      "tenor": "10 Yr",
-     "value": 5.03
+     "value": 5.04
     },
     {
      "tenor": "20 Yr",
-     "value": 5.45
+     "value": 5.46
     },
     {
      "tenor": "30 Yr",
-     "value": 5.42
+     "value": 5.43
     }
    ],
    "status": "green"
