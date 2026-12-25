@@ -1631,7 +1631,7 @@
   "0002163509-26-000005",
   "0002164059-26-000004"
  ],
- "formd_backfill_to": "2026-07-27",
+ "formd_backfill_to": "2026-06-01",
  "formd_last": "2026-12-24",
  "treasury": {
   "columns": [
@@ -1651,7 +1651,7 @@
    "20 Yr",
    "30 Yr"
   ],
-  "fetched": "2026-12-25T03:17:12Z",
+  "fetched": "2026-12-25T18:40:11Z",
   "fred_ok": true,
   "fred_points": 16228,
   "rows": 246,
