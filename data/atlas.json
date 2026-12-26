@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-26",
 "audit_as_of": "2026-12-26T17:52:14Z",
-"refreshed": "2026-12-26T17:00:28Z",
+"refreshed": "2026-12-26T19:44:04Z",
 "reviewed": "2026-12-06",
-"events": 749,
+"events": 750,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -1311,6 +1311,16 @@
 "k": "news",
 "c": [
 "c-ouster"
+]
+},
+{
+"t": "Samsung’s first humanoid robot to make its debut with a K-pop dance at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTg2bTgxNUdSYTJSWlpMa01CaE9TSF9obnQ5dEs3RWN5djA0YzdJTzRCeGdjSTBIcklGcFhCSlh5WElVbmdXZE1lU3BKWV85SFZ6TEJHdHJUM2F6OE03cjVRRG1WUW13M2ExQUt1djdGbjdZRHdiVjhmbk13Q3UzdlNXenA4d0R2OU1qdDBmbTUydUVfNFUyTUNFNFpFLTRxdS1KTQ?oc=5",
+"s": "Google News",
+"d": "2026-12-25",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
 ]
 },
 {
@@ -3266,16 +3276,6 @@
 "t": "Отменен концерт хора московского Сретенского монастыря в Риме",
 "u": "https://www.intermedia.ru:443/news/408910",
 "s": "intermedia.ru",
-"d": "2026-12-21",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "8 вещей , которые нужно отключить перед отъездом из дома . О некоторых легко забыть",
-"u": "https://hi-news.ru/eto-interesno/chto-nelzya-ostavlyat-vklyuchennym-v-kvartire-uezzhaya-na-prazdniki.html",
-"s": "hi-news.ru",
 "d": "2026-12-21",
 "k": "news",
 "c": [
@@ -65054,6 +65054,16 @@
 "founded": 2024,
 "news": [
 {
+"t": "Samsung’s first humanoid robot to make its debut with a K-pop dance at CES 2027",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTg2bTgxNUdSYTJSWlpMa01CaE9TSF9obnQ5dEs3RWN5djA0YzdJTzRCeGdjSTBIcklGcFhCSlh5WElVbmdXZE1lU3BKWV85SFZ6TEJHdHJUM2F6OE03cjVRRG1WUW13M2ExQUt1djdGbjdZRHdiVjhmbk13Q3UzdlNXenA4d0R2OU1qdDBmbTUydUVfNFUyTUNFNFpFLTRxdS1KTQ?oc=5",
+"s": "Google News",
+"d": "2026-12-25",
+"k": "ipo",
+"c": [
+"c-humanoid-skl-robotics"
+]
+},
+{
 "t": "Video Friday: Happy Robot Holidays 2026!",
 "u": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
 "s": "IEEE Spectrum Robotics",
@@ -65126,28 +65136,15 @@
 "c-humanoid-skl-robotics",
 "c-nvidia"
 ]
-},
-{
-"t": "The Top 5 Robotics Stories of 2026",
-"u": "https://spectrum.ieee.org/top-robots-stories-2026",
-"s": "IEEE Spectrum Robotics",
-"d": "2026-12-23",
-"k": "news",
-"c": [
-"c-agility-robotics",
-"c-humanoid-skl-robotics",
-"c-persona-ai",
-"c-walden-robotics"
-]
 }
 ],
 "val_usd": 1350000000.0,
 "round_ym": "2026-07",
 "activity": {
-"n30": 57,
-"n90": 74,
-"deals90": 43,
-"score": 112.85
+"n30": 58,
+"n90": 75,
+"deals90": 44,
+"score": 115.78
 }
 },
 {

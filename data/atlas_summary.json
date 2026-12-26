@@ -145,14 +145,14 @@
     "rows": [
      {
       "k": "Machines",
-      "v": "458",
+      "v": "461",
       "pct": 100,
       "hi": true
      },
      {
       "k": "AI models",
       "v": "383",
-      "pct": 84,
+      "pct": 83,
       "hi": false
      },
      {
@@ -177,6 +177,11 @@
    },
    "foot": [
     {
+     "k": "Samsung’s first humanoid robot to make its debut with a K-pop dance…",
+     "v": "Listing · 2026-12",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTg2bTgxNUdSYTJSWlpMa01CaE9TSF9obnQ5dEs3RWN5djA0YzdJTzRCeGdjSTBIcklGcFhCSlh5WElVbmdXZE1lU3BKWV85SFZ6TEJHdHJUM2F6OE03cjVRRG1WUW13M2ExQUt1djdGbjdZRHdiVjhmbk13Q3UzdlNXenA4d0R2OU1qdDBmbTUydUVfNFUyTUNFNFpFLTRxdS1KTQ?oc=5"
+    },
+    {
      "k": "[Exclusive] Samsung Humanoid Robot to Make K-Pop Dance Debut at CES…",
      "v": "Listing · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxcjhTY25NQ3NYRlB4NEprSE1rWHpuZXA2S3JSQlJPd2htUEFIUXBkV1FPZUw3cHhYOTNXc0kzNlhTa3hBN0JfMWNBTQ?oc=5"
@@ -185,11 +190,6 @@
      "k": "Tesla Wins German Approval to Acquire EMAG Machine Tool Assets…",
      "v": "M&A · 2026-12",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uX1F4N2VSakRJZzcyMlExQlRTdWJHMnRYc1dEeHViR2x1dlRrSjRreF9RRGpNa1B3cVlVblphVm1nNTdZajFqRXhscGVlNUJxZ0VRRHlNb0ZlZmZNU3BYaXNYMHd2UGVFbkU1dzZXWDQ3c3ZyaUE?oc=5"
-    },
-    {
-     "k": "Defense Drone Maker Quantum Systems Reaches $11B Valuation",
-     "v": "Funding · 2026-12",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOQTk0NDJFWFdjUEt4R1E5VGdOLXVubHhVMHZlQmc0Rm5FVXVsdjdpWXoyUEd2NVpxb2FEeHhOU29kYnBXQWs1aFhRanpMTWl1Y2Nz?oc=5"
     }
    ]
   }
