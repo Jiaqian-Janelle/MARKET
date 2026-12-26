@@ -41,9 +41,9 @@
 "title": "Physical AI Atlas",
 "as_of": "2026-12-26",
 "audit_as_of": "2026-12-25T23:36:44Z",
-"refreshed": "2026-12-25T20:42:19Z",
+"refreshed": "2026-12-26T17:00:28Z",
 "reviewed": "2026-12-06",
-"events": 744,
+"events": 749,
 "companies": 483,
 "investors": 1008,
 "corporates": 90,
@@ -1263,6 +1263,56 @@
 }
 ],
 "feed": [
+{
+"t": "AP News in Brief at 11 : 04 p . m . EST",
+"u": "http://www.thegazette.com/news/national/ap-news-in-brief-at-11-04-p-m-est/article_29aca3cb-0cf5-52b7-a9ad-7c1ded080c85.html",
+"s": "thegazette.com",
+"d": "2026-12-26",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "In Syria Idlib , a Christmas mass signals a village comeback after years of dispossession | World News",
+"u": "http://www.thegazette.com/news/world/in-syria-s-idlib-a-christmas-mass-signals-a-village-s-comeback-after-years-of/article_b883fe3f-9264-519c-bbd1-729d87ca99e7.html",
+"s": "thegazette.com",
+"d": "2026-12-26",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Bangladesh ousted leader Hasina to return home Monday as tensions rise in the country",
+"u": "http://www.thegazette.com/news/world/bangladeshs-ousted-leader-hasina-to-return-home-monday-as-tensions-rise-in-the-country/article_3505817e-8320-580b-a4e1-3b0fd57f9cc2.html",
+"s": "thegazette.com",
+"d": "2026-12-26",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Bangladesh ousted leader Hasina to return home Monday as tensions rise in the country",
+"u": "https://www.clickorlando.com/news/world/2026/12/26/bangladeshs-ousted-leader-hasina-to-return-home-monday-as-tensions-rise-in-the-country/",
+"s": "clickorlando.com",
+"d": "2026-12-26",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "AP News in Brief at 12 : 04 a . m . EST",
+"u": "http://www.thegazette.com/news/national/ap-news-in-brief-at-12-04-a-m-est/article_664a0377-d79e-5d61-b6d8-cf8607bc52ce.html",
+"s": "thegazette.com",
+"d": "2026-12-26",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
 {
 "t": "Video Friday: Happy Robot Holidays 2026!",
 "u": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
@@ -3230,56 +3280,6 @@
 "k": "news",
 "c": [
 "c-hugging-face-lerobot"
-]
-},
-{
-"t": "UNAM moderniza robot de 40 años para entrenar a futuros ingenieros",
-"u": "https://www.elarsenal.net/unam-moderniza-robot-de-40-anos-para-entrenar-a-futuros-ingenieros/",
-"s": "elarsenal.net",
-"d": "2026-12-21",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "OpenAI Suspends Experimental Model After AI Agents Go Rogue",
-"u": "https://kfbk.iheart.com/content/2026-12-21-openai-suspends-experimental-model-after-ai-agents-go-rogue/",
-"s": "kfbk.iheart.com",
-"d": "2026-12-21",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Cirugía de cáncer de amígdalas y de la base de la lengua sin incisiones con el da Vinci 5 en HLA Moncloa",
-"u": "http://www.gentedigital.es/portada/noticia/4403982/cirugia-de-cancer-de-amigdalas-y-de-la-base-de-la-lengua-sin-incisiones-con-el-da-vinci-5-en-hla-moncloa/",
-"s": "gentedigital.es",
-"d": "2026-12-21",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Ce nest pas le robot qui opère  : à Nîmes , les chirurgiens du CHU parmi les meilleurs pour les prothèses de hanche",
-"u": "https://www.ici.fr/emissions/les-gens-d-ici-ici-gard-lozere/ce-n-est-pas-le-robot-qui-opere-a-nimes-les-chirurgiens-du-chu-parmi-les-meilleurs-pour-les-protheses-de-hanche-2574440",
-"s": "ici.fr",
-"d": "2026-12-21",
-"k": "news",
-"c": [
-"c-hugging-face-lerobot"
-]
-},
-{
-"t": "Vistra Corp. filed SEC Form 8-K",
-"u": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/0001140361-26-048913-index.htm",
-"s": "SEC EDGAR",
-"d": "2026-12-21",
-"k": "filing",
-"c": [
-"c-vistra"
 ]
 },
 {
@@ -5991,6 +5991,14 @@
 ],
 "candidates": [
 {
+"t": "Moke Robotics Funding: Angel-Plus Round of Hundreds of Millions of Yuan for Embodied AI",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlbGlUZjZabHJaUF9jakhhbXMxUW1SdGFxWFZUQ0xQMWpJRXF6MjlQN0kzSms1aFNQYkNZRko2RmhTWmlJN24xY2RsQ3VScFRhQ0xPdEZVc3NqN3JaYUFWaw?oc=5",
+"s": "Google News",
+"d": "2026-12-25",
+"k": "funding",
+"c": []
+},
+{
 "t": "US Army Taps Radio-Hunting Startup CX2 for $100M Drone Defense Buys",
 "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQmhFbDdZME1JMDhxTFBpbG5tYmNZMHo2ZVQzNjUtaHA4TXppVVF3MHoyajU4cEY5Tk1UTUNjeThnQVhscGFORzc3ZHozNm90WUVxY20zQVB4eTBPOHViY0dQcU9qdC1nT19ZMnZpNllNLV9PX2JmMDhNQzNNY1Ywdi1LOW5JQnpyd1dZcnlCVkxfOFpqT2RibG1ZWGhIVmVxRm94dGdPX0w?oc=5",
 "s": "Google News",
@@ -6297,14 +6305,6 @@
 {
 "t": "Cleaning robot maker LionsBot raises $84.4M to expand development",
 "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFhmczhUOG1IV1JOa0ZhMXhDOVczaXJYQ1ZXUXB6SC10ZldMSG14M2piWlBfMWxucXVKa1hrTkNkUlNKN3lvUFN1aURqY0tmZnVqSDJFb1dudmY2bE9OMGQzNXBja0pxYVoyX3Boblp2Rk5fb2s0dkpFczA0YU5fTDNMLW5GYzc4MzJUYWpuSE5xT1U2ZU5OZDRHb3VGUDJhRS1r?oc=5",
-"s": "Google News",
-"d": "2026-12-18",
-"k": "funding",
-"c": []
-},
-{
-"t": "Robotic barista maker Artly raises $8.8M to sell the AI that trains its coffee robots",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdjh5ZzVZR1lGTmNubXJPb3NuYXpIRnVRTlZnX25YOE5mMDhDdVFCaTJfaENVTTh0ODNsM21QYXF3ZDdoaEdFc3NJeDBPVDJKOTR3YWdQNXNwTjlOdy1BNkJoTXUxQ3ZRSHI0X2lSU1lQb1hIc1RfUnI4a2NZN2JZalk4ZFZqaHpJX0VsTk9mMXE5S1htTDN4ckllR0thMnBQS3drYWw3NXNYME4wc2Z4anNVdWhodw?oc=5",
 "s": "Google News",
 "d": "2026-12-18",
 "k": "funding",
@@ -24140,6 +24140,56 @@
 "region": "us",
 "news": [
 {
+"t": "AP News in Brief at 11 : 04 p . m . EST",
+"u": "http://www.thegazette.com/news/national/ap-news-in-brief-at-11-04-p-m-est/article_29aca3cb-0cf5-52b7-a9ad-7c1ded080c85.html",
+"s": "thegazette.com",
+"d": "2026-12-26",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "In Syria Idlib , a Christmas mass signals a village comeback after years of dispossession | World News",
+"u": "http://www.thegazette.com/news/world/in-syria-s-idlib-a-christmas-mass-signals-a-village-s-comeback-after-years-of/article_b883fe3f-9264-519c-bbd1-729d87ca99e7.html",
+"s": "thegazette.com",
+"d": "2026-12-26",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Bangladesh ousted leader Hasina to return home Monday as tensions rise in the country",
+"u": "http://www.thegazette.com/news/world/bangladeshs-ousted-leader-hasina-to-return-home-monday-as-tensions-rise-in-the-country/article_3505817e-8320-580b-a4e1-3b0fd57f9cc2.html",
+"s": "thegazette.com",
+"d": "2026-12-26",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "Bangladesh ousted leader Hasina to return home Monday as tensions rise in the country",
+"u": "https://www.clickorlando.com/news/world/2026/12/26/bangladeshs-ousted-leader-hasina-to-return-home-monday-as-tensions-rise-in-the-country/",
+"s": "clickorlando.com",
+"d": "2026-12-26",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
+"t": "AP News in Brief at 12 : 04 a . m . EST",
+"u": "http://www.thegazette.com/news/national/ap-news-in-brief-at-12-04-a-m-est/article_664a0377-d79e-5d61-b6d8-cf8607bc52ce.html",
+"s": "thegazette.com",
+"d": "2026-12-26",
+"k": "news",
+"c": [
+"c-ouster"
+]
+},
+{
 "t": "Ex - Bangladesh FM urges Tarique Rahman to hold dialogue with Awami League , says Dhaka",
 "u": "http://www.irishsun.com/news/279524321/ex-bangladesh-fm-urges-tarique-rahman-to-hold-dialogue-with-awami-league-says-dhaka-living-in-a-fool-paradise",
 "s": "irishsun.com",
@@ -24168,56 +24218,6 @@
 "c": [
 "c-ouster"
 ]
-},
-{
-"t": "Ex - Bangladesh FM urges Tarique Rahman to hold dialogue with Awami League , says Dhaka",
-"u": "http://www.japanherald.com/news/279524321/ex-bangladesh-fm-urges-tarique-rahman-to-hold-dialogue-with-awami-league-says-dhaka-living-in-a-fool-paradise",
-"s": "japanherald.com",
-"d": "2026-12-25",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Ex - Bangladesh FM urges Tarique Rahman to hold dialogue with Awami League , says Dhaka",
-"u": "http://www.afghanistannews.net/news/279524321/ex-bangladesh-fm-urges-tarique-rahman-to-hold-dialogue-with-awami-league-says-dhaka-living-in-a-fool-paradise",
-"s": "afghanistannews.net",
-"d": "2026-12-25",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Ex - Bangladesh FM urges Tarique Rahman to hold dialogue with Awami League , says Dhaka",
-"u": "http://www.southeastasiapost.com/news/279524321/ex-bangladesh-fm-urges-tarique-rahman-to-hold-dialogue-with-awami-league-says-dhaka-living-in-a-fool-paradise",
-"s": "southeastasiapost.com",
-"d": "2026-12-25",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Tarique Rahman Possible India Visit | What India must get right before a possible visit by Tarique Rahman",
-"u": "https://www.thedailystar.net/news/world/south-asia/news/what-india-must-get-right-possible-visit-tarique-rahman-4368786",
-"s": "thedailystar.net",
-"d": "2026-12-24",
-"k": "news",
-"c": [
-"c-ouster"
-]
-},
-{
-"t": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced , and other Mideast news",
-"u": "https://toronto.citynews.ca/2026/12/24/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced-and-other-mideast-news/",
-"s": "toronto.citynews.ca",
-"d": "2026-12-24",
-"k": "news",
-"c": [
-"c-ouster"
-]
 }
 ],
 "ticker": {
@@ -24228,10 +24228,10 @@
 "val_usd": null,
 "round_ym": "2026-02",
 "activity": {
-"n30": 62,
-"n90": 62,
+"n30": 67,
+"n90": 67,
 "deals90": 1,
-"score": 52.61
+"score": 57.61
 }
 },
 {
