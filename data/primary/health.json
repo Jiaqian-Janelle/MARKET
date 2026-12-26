@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25T18:40:11Z",
+ "as_of": "2026-12-26T03:06:58Z",
  "policy": {
   "tier1": "Original bytes archived: publisher may revise or withdraw (Treasury curve). FINRA files are tier 1 by nature, but their redistribution terms are still being checked, so only hashes and aggregates are public.",
   "tier2": "URL and sha256 only: the publisher keeps the document at a permanent address (SEC filings).",
@@ -18,7 +18,7 @@
     "filings": 0,
     "rows_added": 0,
     "errors": 0,
-    "ran": "2026-12-25T18:39:44Z"
+    "ran": "2026-12-26T03:03:47Z"
    },
    "checks": [
     {
@@ -460,18 +460,18 @@
    "home": "https://www.sec.gov/edgar/search/",
    "run": {
     "ok": true,
-    "backfill_to": "2026-06-01",
-    "index_days": 40,
-    "d_filings_scanned": 3479,
-    "matched": 0,
-    "rows_added": 0,
-    "ran": "2026-12-25T18:40:11Z"
+    "backfill_to": "2026-04-06",
+    "index_days": 41,
+    "d_filings_scanned": 3780,
+    "matched": 1,
+    "rows_added": 1,
+    "ran": "2026-12-26T03:06:58Z"
    },
    "checks": [
     {
      "name": "Amount sold not above offering size",
-     "passed": 1,
-     "total": 1,
+     "passed": 2,
+     "total": 2,
      "rate": 1.0,
      "what": "Total sold cannot exceed the total offering amount.",
      "examples": [],
@@ -479,8 +479,8 @@
     },
     {
      "name": "Sold plus remaining equals offering",
-     "passed": 1,
-     "total": 1,
+     "passed": 2,
+     "total": 2,
      "rate": 1.0,
      "what": "The three amounts on the form must add up.",
      "examples": [],
@@ -489,18 +489,19 @@
     {
      "name": "Form D amount agrees with the Atlas round (within 25%)",
      "passed": 1,
-     "total": 2,
-     "rate": 0.5,
+     "total": 3,
+     "rate": 0.3333,
      "what": "Cross-check of a news-sourced round size against the company's own filing. A mismatch can be a different round or tranche, so it is a flag for review, not an error.",
      "examples": [
-      "https://www.sec.gov/Archives/edgar/data/2149195/000095010326016191/primary_doc.xml"
+      "https://www.sec.gov/Archives/edgar/data/2149195/000095010326016191/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/2104151/000090679126000077/primary_doc.xml"
      ],
      "kind": "flag"
     }
    ],
    "facts": {
-    "filings": 2,
-    "companies": 2
+    "filings": 3,
+    "companies": 3
    },
    "compared": [
     {
@@ -516,6 +517,13 @@
      "form_d": 104906666.0,
      "ratio": 1.1,
      "url": "https://www.sec.gov/Archives/edgar/data/2137857/000213785726000002/primary_doc.xml"
+    },
+    {
+     "company": "Fluidstack",
+     "atlas": 1500000000.0,
+     "form_d": 842478689.0,
+     "ratio": 0.56,
+     "url": "https://www.sec.gov/Archives/edgar/data/2104151/000090679126000077/primary_doc.xml"
     }
    ],
    "sample": [
@@ -542,6 +550,18 @@
      "industry": "Other Technology",
      "url": "https://www.sec.gov/Archives/edgar/data/2137857/000213785726000002/primary_doc.xml",
      "sha256": "7b1e46d43cdf"
+    },
+    {
+     "filed": "2026-05-12",
+     "company": "Fluidstack",
+     "form": "D/A",
+     "offering": "849999997",
+     "sold": 842478689.0,
+     "investors": 30.0,
+     "first_sale": "",
+     "industry": "Other Technology",
+     "url": "https://www.sec.gov/Archives/edgar/data/2104151/000090679126000077/primary_doc.xml",
+     "sha256": "2827ac07ae6d"
     }
    ],
    "status": "green"
@@ -556,7 +576,7 @@
     "ok": true,
     "days": 21,
     "last": "2026-12-24",
-    "ran": "2026-12-25T18:40:11Z"
+    "ran": "2026-12-26T03:06:58Z"
    },
    "checks": [
     {
@@ -1014,7 +1034,7 @@
     "rows": 246,
     "values_added": 0,
     "fred": 16228,
-    "ran": "2026-12-25T18:40:11Z"
+    "ran": "2026-12-26T03:06:58Z"
    },
    "checks": [
     {
